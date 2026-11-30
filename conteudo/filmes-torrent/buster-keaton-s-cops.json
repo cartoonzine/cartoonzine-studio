@@ -1,8 +1,10 @@
 {
   "nome": "Buster Keaton's \"Cops\"",
   "links": [
-    "https://archive.org/download/Cops1922/Cops1922_archive.torrent",
     "https://archive.org/download/Cops1922/Cops-v2.mp4"
+  ],
+  "linksDesativados": [
+    "https://archive.org/download/Cops1922/Cops1922_archive.torrent"
   ],
   "capa": "https://archive.org/services/img/Cops1922",
   "fonte": "https://archive.org/details/Cops1922",
@@ -15,5 +17,5 @@
     "Joseph Schenck"
   ],
   "_origem": "auto:Filmes em domínio público (Internet Archive · torrent)",
-  "_completadoEm": "2026-11-29"
+  "_completadoEm": "2026-11-30"
 }

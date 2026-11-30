@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T17:01:48.561Z",
+  "geradoEm": "2026-11-30T21:30:02.161Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -24,15 +24,15 @@
     },
     {
       "colecao": "youtoon",
-      "total": 1056,
-      "publicados": 1056,
+      "total": 1053,
+      "publicados": 1053,
       "erros": [],
       "avisos": [],
       "porIdioma": {
-        "pt-BR": 259,
-        "es": 247,
+        "pt-BR": 258,
+        "es": 246,
         "en": 512,
-        "pt-PT": 38
+        "pt-PT": 37
       }
     },
     {

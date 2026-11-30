@@ -532,10 +532,7 @@
    ],
    "studio": "filmes-torrent/buster-keaton-s-cops",
    "thumb": "https://archive.org/services/img/Cops1922",
-   "url": "https://archive.org/download/Cops1922/Cops1922_archive.torrent",
-   "mirrors": [
-    "https://archive.org/download/Cops1922/Cops-v2.mp4"
-   ]
+   "url": "https://archive.org/download/Cops1922/Cops-v2.mp4"
   },
   {
    "title": "CC 1914 02 02 MakingALiving",
@@ -1111,7 +1108,7 @@
    "tmdbTipo": "movie",
    "tmdbPorNome": true,
    "rating": 6.5,
-   "popularity": 0.3,
+   "popularity": 0.2,
    "runtime": 29,
    "url": "https://archive.org/download/silent-santa-claus/silent-santa-claus_archive.torrent",
    "mirrors": [
