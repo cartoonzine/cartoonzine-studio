@@ -24,11 +24,12 @@ async function pegar(url, { ua = UA, ref, limite = 256 * 1024, faixa, timeout = 
         if (faixa) h.Range = faixa;
         const r = await fetch(url, { headers: h, redirect: 'follow', signal: ctl.signal });
         if (!r.ok && r.status !== 206) { try { r.body && r.body.cancel(); } catch (e) { /* */ } return { ok: false, status: r.status }; }
-        const leitor = r.body.getReader(); const partes = []; let n = 0;
-        while (n < limite) { const { done, value } = await leitor.read(); if (done) break; partes.push(value); n += value.length; }
+        const leitor = r.body.getReader(); const partes = []; let n = 0, cortado = false;
+        while (true) { const { done, value } = await leitor.read(); if (done) break; partes.push(value); n += value.length; if (n >= limite) { cortado = true; break; } }
         try { leitor.cancel(); } catch (e) { /* */ }
+        n = Math.min(n, limite);
         const buf = new Uint8Array(n); let o = 0; for (const p of partes) { buf.set(p.subarray(0, Math.min(p.length, n - o)), o); o += p.length; if (o >= n) break; }
-        return { ok: true, status: r.status, buf, tipo: r.headers.get('content-type') || '', final: r.url, tamanho: +(r.headers.get('content-range') || '').split('/')[1] || +r.headers.get('content-length') || 0 };
+        return { ok: true, status: r.status, buf, cortado, tipo: r.headers.get('content-type') || '', final: r.url, tamanho: +(r.headers.get('content-range') || '').split('/')[1] || +r.headers.get('content-length') || 0 };
     } catch (e) { return { ok: false, erro: e.name === 'AbortError' ? 'não respondeu em ' + timeout / 1000 + ' s' : e.message }; }
     finally { clearTimeout(t); }
 }
@@ -136,6 +137,8 @@ export default {
             if (!permitida(alvo)) return json({ erro: 'link inválido ou endereço interno' }, 400);
             const r = await pegar(alvo, { limite: 60 * 1024 * 1024, timeout: 30000 });
             if (!r.ok) return json({ erro: r.erro || 'HTTP ' + r.status }, 502);
+            // lista maior que o limite: avisa em vez de devolver cortada (antes chegava pela metade, sem aviso)
+            if (r.cortado) return json({ erro: 'a lista passa de 60 MB (grande demais para o testador grátis): abra pelo painel do PC' }, 413);
             return json({ texto: texto(r.buf), final: r.final });
         }
         return json({ ok: true, servico: 'Testador do Link Edit (Cartoonzine Studio)', tunel: true });

@@ -86,3 +86,14 @@ test('arquivos de vídeo: formato real pelos bytes e se o navegador toca', async
     assert.equal(containerDe(B('ID3\x04')), 'mp3');
     assert.equal(TOCA_NO_NAVEGADOR.avi, 'nao'); assert.equal(TOCA_NO_NAVEGADOR.mkv, 'talvez');
 });
+
+// 🧯 lista grande (a do Ramys tem ~90 MB): antes chegava CORTADA nos 60 MB, sem aviso (perdia ~1/3 dos itens)
+test('baixarLista: lista grande chega inteira e lista incompleta dá erro (não chega pela metade)', async () => {
+    const grande = '#EXTM3U\n' + '#EXTINF:-1,Item\nhttp://a/1.mp4\n'.repeat(2.2e6);          // ~70 MB
+    const fetchGrande = async () => new Response(grande, { status: 200 });
+    const r = await baixarLista('http://lista.exemplo/grande.m3u', { fetchFn: fetchGrande });
+    assert.equal(r.texto.length, grande.length);
+    // o servidor diz que manda 1000 bytes e fecha antes: erro (o robô usa a última versão boa)
+    const fetchCurto = async () => new Response('#EXTM3U\n', { status: 200, headers: { 'content-length': '1000' } });
+    await assert.rejects(baixarLista('http://lista.exemplo/curta.m3u', { fetchFn: fetchCurto }), /incompleta/);
+});

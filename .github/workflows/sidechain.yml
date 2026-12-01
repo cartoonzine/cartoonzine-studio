@@ -43,6 +43,9 @@ jobs:
           if [ ! -f sidechain/envios.json ]; then echo "Sem envios ainda."; exit 0; fi
           node tools/sidechain.mjs --max 4000
         env:
+          # ~600 mil itens na memória: o limite padrão do Node (~4 GB) estourava ("heap out of memory").
+          # A máquina do GitHub tem 16 GB.
+          NODE_OPTIONS: --max-old-space-size=12288
           TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
           OMDB_KEY: ${{ secrets.OMDB_KEY }}
 
@@ -59,7 +62,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # 🧬 mudaram as reservas para itens da Studio: refaz os DBs da Studio para o app já receber
           if ! git diff --quiet -- listas/sc-reservas.json 2>/dev/null || ! git ls-files --error-unmatch listas/sc-reservas.json >/dev/null 2>&1; then node tools/build.mjs && git add dist; fi
-          git add listas sidechain/estado.json sidechain/tmdb.json sidechain/copias.json 2>/dev/null || true
+          # um "git add" por caminho: se um não existir (ex.: o tmdb.json antigo, já migrado), os outros entram mesmo assim
+          for p in listas sidechain/estado.json sidechain/tmdb.json sidechain/tmdb sidechain/copias.json; do git add -A -- "$p" 2>/dev/null || true; done
           if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
           git commit -m "sidechain: listas atualizadas [skip sidechain]"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
