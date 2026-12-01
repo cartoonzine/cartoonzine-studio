@@ -1,5 +1,28 @@
 {
  "colecao": "filmes",
  "nome": "Filmes",
- "items": []
+ "items": [
+  {
+   "title": "Mazinger Z: Infinity",
+   "desc": "audios dublados em portugues do brasil de Mazinger Z",
+   "year": 2017,
+   "genre": [
+    "anime"
+   ],
+   "destaque": true,
+   "bgImg": "banner",
+   "bgPosY": 85,
+   "studio": "filmes/mazinger-z-infinity",
+   "thumb": "https://image.tmdb.org/t/p/original/muN1Gf5SnGz8Il2ViqsIX4pkfxA.jpg",
+   "bannerThumb": "https://image.tmdb.org/t/p/original/oLXOyWsCZ3EOsLhn3SWCIYfu5MG.jpg",
+   "previewThumb": "https://image.tmdb.org/t/p/original/7nCQjY6DXt96nTKAT63uqbSfaOA.jpg",
+   "audio": "Dublado",
+   "age": "L",
+   "audios": [
+    "dublado"
+   ],
+   "qualidadeMax": "FHD",
+   "url": "https://archive.org/download/4447_20220513/%5BTroidex%5D%5BU2%5D%20Mazinger%20Z%20-%20Infinity%20%282017%29%20%5BBluRay_1080p_x264_Dual%5D.mp4"
+  }
+ ]
 }
