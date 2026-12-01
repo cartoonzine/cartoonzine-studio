@@ -31,15 +31,19 @@ async function pegar(url, { ua = UA_PADRAO, referer, timeout = 8000, limite = 25
         if (intervalo) headers.Range = intervalo;
         const r = await fetchFn(url, { redirect: 'follow', signal: ctl.signal, headers });
         const ms = Date.now() - t0;
-        const partes = []; let n = 0;
+        const partes = []; let n = 0, cortado = false;
         if (r.body && r.body.getReader) {
             const leitor = r.body.getReader();
-            while (n < limite) { const { done, value } = await leitor.read(); if (done) break; partes.push(value); n += value.length; }
+            while (true) {
+                const { done, value } = await leitor.read(); if (done) break;
+                partes.push(value); n += value.length;
+                if (n >= limite) { cortado = true; break; }          // passou do limite: quem chamou decide (lista grande NÃO pode chegar cortada)
+            }
             try { await leitor.cancel(); } catch (e) { /* */ }
         }
-        const buf = Buffer.concat(partes.map(p => Buffer.from(p))).subarray(0, limite);
+        const buf = Buffer.concat(partes).subarray(0, limite);
         const cr = /\/(\d+)\s*$/.exec(r.headers.get('content-range') || ''), cl = +(r.headers.get('content-length') || 0);
-        return { ok: r.ok || r.status === 206, status: r.status, final: r.url || url, tipo: (r.headers.get('content-type') || '').split(';')[0].trim(), ms, buf, tamanho: cr ? +cr[1] : (r.status === 200 ? cl : 0) };
+        return { ok: r.ok || r.status === 206, status: r.status, final: r.url || url, tipo: (r.headers.get('content-type') || '').split(';')[0].trim(), ms, buf, cortado, tamanho: cr ? +cr[1] : (r.status === 200 ? cl : 0) };
     } catch (e) {
         return { ok: false, status: 0, erro: e.name === 'AbortError' ? 'sem resposta em ' + Math.round(timeout / 1000) + ' s' : ((e.cause && e.cause.code) || e.message), ms: Date.now() - t0 };
     } finally { clearTimeout(t); }
@@ -151,8 +155,13 @@ export async function testarCanal(url, { modo = 'completo', ua, referer, fetchFn
 /** Texto de uma lista (até 60 MB). */
 export async function baixarLista(url, { fetchFn = fetch } = {}) {
     if (!urlPermitida(url)) throw new Error('link inválido ou endereço interno');
-    const r = await pegar(url, { fetchFn, timeout: 45000, limite: 60 * 1024 * 1024 });
+    // listas grandes do Sidechain passam de 80 MB (a do Ramys tem ~90 MB): antes o limite era 60 MB e a lista chegava
+    // CORTADA sem aviso (perdia ~1/3 dos itens). Agora o limite é bem maior e, se passar dele, dá erro (o robô usa a última versão boa).
+    const LIMITE = 400 * 1024 * 1024;
+    const r = await pegar(url, { fetchFn, timeout: 120000, limite: LIMITE });
     if (!r.ok) throw new Error(r.erro || 'HTTP ' + r.status);
+    if (r.cortado) throw new Error('a lista passa de ' + Math.round(LIMITE / 1048576) + ' MB');
+    if (r.tamanho && r.buf.length < r.tamanho) throw new Error(`a lista chegou incompleta (${(r.buf.length / 1e6).toFixed(1)} de ${(r.tamanho / 1e6).toFixed(1)} MB)`);
     return { texto: r.buf.toString('utf8'), final: r.final };
 }
 

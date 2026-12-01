@@ -140,6 +140,7 @@
         catch (e) { erroDireto = erroDireto || e; if (/HTTP 404/.test(e.message)) throw e; }
         if (nuvem()) {
             const r = await fetch(urlNuvem('/lista', new URLSearchParams({ url })));
+            if (r.status === 413) { const j = await r.json().catch(() => ({})); throw new Error(j.erro || 'lista grande demais para o testador na nuvem'); }
             if (!r.ok) throw new Error('o testador na nuvem não conseguiu (HTTP ' + r.status + ')' + (r.status >= 500 ? ' — lista grande demais para o plano grátis? use o painel do PC' : ''));
             const j = await r.json(); if (j.erro) throw new Error(j.erro);
             return j.texto;
@@ -1001,7 +1002,15 @@
     async function lerTmdbRobo(forcar) {
         if (SC.tmdb && !forcar) return SC.tmdb;
         if (SC._tmdbP && !forcar) return SC._tmdbP;              // já está lendo (o arquivo tem dezenas de MB): espera a mesma leitura
-        SC._tmdbP = (async () => { try { SC.tmdb = (await S.ler('sidechain/tmdb.json')) || {}; } catch (x) { SC.tmdb = {}; } SC._tmdbP = null; return SC.tmdb; })();
+        // o robô guarda o TMDB em 16 partes (sidechain/tmdb/tmdb-00.json … tmdb-15.json); as antigas usavam um arquivo só
+        SC._tmdbP = (async () => {
+            const nada = () => null;
+            const partes = await Promise.all(Array.from({ length: 16 }, (_, i) => S.ler('sidechain/tmdb/tmdb-' + String(i).padStart(2, '0') + '.json').catch(nada)));
+            const t = {};
+            if (partes.some(Boolean)) partes.forEach(p => { if (p) Object.assign(t, p); });
+            else { try { Object.assign(t, (await S.ler('sidechain/tmdb.json')) || {}); } catch (x) { /* ainda não tem */ } }
+            SC.tmdb = t; SC._tmdbP = null; return SC.tmdb;
+        })();
         return SC._tmdbP;
     }
     async function lerSidechain(forcar) {
