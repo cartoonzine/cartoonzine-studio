@@ -1,16 +1,16 @@
 {
  "colecao": "bookzine",
- "total": 251,
+ "total": 1236,
  "estantes": {
+  "Livros": 986,
   "Almanaques": 18,
   "Tiras e Cartuns": 7,
-  "Quadrinhos": 225,
-  "Livros": 1
+  "Quadrinhos": 225
  },
  "formatos": {
-  "PDF": 251
+  "PDF": 1236
  },
  "idiomas": {
-  "Português": 251
+  "Português": 1236
  }
 }
