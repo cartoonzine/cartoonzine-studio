@@ -1,7 +1,7 @@
 {
   "projeto": "Cartoonzine Studio",
   "versaoStudio": "1.1.0",
-  "geradoEm": "2026-12-01T22:43:45.667Z",
+  "geradoEm": "2026-12-01T23:06:43.363Z",
   "baseUrl": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/",
   "colecoes": [
     {
@@ -124,7 +124,7 @@
       "nome": "Bookzine",
       "tipo": "livro",
       "app": "cartoonzine → views bookzine (biblioteca) e bookzine_leitor (leitor)",
-      "publicados": 250,
+      "publicados": 251,
       "comErro": 0,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/bookzine.json",
