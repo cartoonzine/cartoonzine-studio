@@ -105,8 +105,22 @@
           "links": [
             "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%206x16%20-%20Deja%20Boo%20(60%20min).mp4"
           ]
+        },
+        {
+          "numero": 18,
+          "titulo": "Encerramento sem créditos",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/extras/Encerramento%20sem%20cr%C3%A9ditos.mp4"
+          ]
+        },
+        {
+          "numero": 19,
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/extras/Real%20Ghostbusters%20Promo%20Pilot.mp4"
+          ]
         }
       ]
     }
-  ]
+  ],
+  "_rascunho": true
 }
