@@ -1,16 +1,10 @@
 {
   "nome": "Super Almanaque do Mauricio nº 1",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Super%20Almanaque%20do%20Mauricio%2001%20A.pdf"
   ],
-  "categoria": "Almanaques",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Super Almanaque do Mauricio",
-  "volume": 1,
-  "editora": "Editora Abril",
-  "capa": "https://archive.org/download/cebolinha-068/Super%20Almanaque%20do%20Mauricio%2001%20A_jp2.zip/Super%20Almanaque%20do%20Mauricio%2001%20A_jp2%2FSuper%20Almanaque%20do%20Mauricio%2001%20A_0000.jp2&ext=jpg&scale=4",
+  "capa": "https://rika.vtexassets.com/arquivos/ids/422974-800-auto?v=638164971038270000&width=800&height=auto&aspect=true",
+  "fonte": "https://archive.org/details/cebolinha-068/Super%20Almanaque%20do%20Mauricio%2001%20A",
   "descricao": "Super Almanaque do Mauricio nº 1 · gibi da Turma da Mônica (Super Almanaque do Mauricio), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Almanaque Infantil",
@@ -18,5 +12,11 @@
     "Turma da Mônica",
     "Super Almanaque do Mauricio"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Super%20Almanaque%20do%20Mauricio%2001%20A"
+  "idioma": "Português",
+  "categoria": "Almanaques",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Super Almanaque do Mauricio",
+  "volume": 1
 }
