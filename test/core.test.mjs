@@ -662,3 +662,20 @@ test('🛡 TMDB achado pelo nome sai marcado (tmdbPorNome) para o Cloud desconfi
     const manual = C.aplicarDadosExternos({ nome: 'Shrek', tmdb: 'movie/808', links: ['http://a/s.mp4'] }, { tmdb: 'movie/808', porBusca: true });
     assert.ok(!manual._tmdbPorBusca);
 });
+
+test('archive.org: pastas numeradas viram temporadas; link de pasta importa só aquela temporada', () => {
+    const files = [];
+    for (const p of ['G-Force Parte 01', 'G-Force Parte 02', 'G-Force Parte 03']) for (let i = 1; i <= 3; i++) files.push({ name: `${p}/G-Force ${String(i).padStart(2, '0')}.mp4` });
+    const meta = { metadata: { identifier: 'gf', title: 'G-Force' }, files };
+    const inteiro = C.itemDoArchive(meta, 'gf');
+    assert.deepEqual(inteiro.temporadas.map(t => [t.numero, t.episodios.length]), [[1, 3], [2, 3], [3, 3]]);
+    assert.match(inteiro.temporadas[1].episodios[0].links[0], /G-Force%20Parte%2002\/G-Force%2001\.mp4$/);
+    const so2 = C.itemDoArchive(meta, 'gf', { pasta: 'G-Force Parte 02', temporada: 2 });
+    assert.deepEqual(so2.temporadas.map(t => [t.numero, t.episodios.length]), [[2, 3]]);
+    assert.equal(C.pastaDoArchive('https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/'), 'G-Force Parte 02');
+    assert.equal(C.pastaDoArchive('https://archive.org/download/x/a/video.mp4'), null);
+    assert.equal(C.temporadaDaPasta('Temporada 3'), 3);
+    // pastas sem número (Dublado / Legendado) não viram temporadas
+    const dl = C.itemDoArchive({ metadata: { identifier: 'd' }, files: [{ name: 'Dublado/Ep 1.mp4' }, { name: 'Legendado/Ep 1.mp4' }] }, 'd');
+    assert.equal(dl.temporadas.length, 1);
+});

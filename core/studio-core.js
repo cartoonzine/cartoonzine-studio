@@ -111,6 +111,24 @@
         const m = /archive\.org\/(?:details|download|embed)\/([^/?#\s]+)/i.exec(String(u || ''));
         return m ? decodeURIComponent(m[1]) : null;
     }
+    /**
+     * Pasta dentro do item do archive.org ("…/download/<id>/G-Force Parte 02/" → "G-Force Parte 02"), ou null.
+     * Link de ARQUIVO (termina em .mp4, .pdf…) não é pasta.
+     */
+    function pastaDoArchive(u) {
+        const m = /archive\.org\/(?:details|download)\/[^/?#\s]+\/([^?#]+)/i.exec(String(u || ''));
+        if (!m) return null;
+        let p; try { p = decodeURIComponent(m[1]); } catch (e) { p = m[1]; }
+        p = p.replace(/\/+$/, '');
+        if (!p || /\.[a-z0-9]{2,4}$/i.test(p)) return null;
+        return p;
+    }
+    /** Número da temporada pelo nome da pasta: "Temporada 2", "Season 03", "S02", "Parte 02", "Vol. 3" → 2/3; sem número → null */
+    function temporadaDaPasta(nome) {
+        const n = String(nome || '').split('/').pop();
+        const m = /(?:temporada|season|temp\.?|parte|part|vol(?:ume)?\.?|disco|disc|livro|book|s)\s*0*(\d{1,3})\b/i.exec(n) || /\b0*(\d{1,3})\s*$/.exec(n);
+        return m ? parseInt(m[1], 10) : null;
+    }
 
     // ------------------------------------------------------------------
     // Nome de arquivo -> título, ano, temporada, episódio
@@ -627,7 +645,9 @@
         if (opts.livro) return livroDoArchive(meta, id);
         const md = (meta && meta.metadata) || {};
         id = id || md.identifier;
-        const arquivos = ((meta && meta.files) || []).filter(f => f && RE_ARCHIVE_VIDEO.test(f.name || ''));
+        // só uma pasta do item (link de pasta: …/download/<id>/Temporada 2/)
+        const pasta = opts.pasta ? String(opts.pasta).replace(/^\/+|\/+$/g, '') : '';
+        const arquivos = ((meta && meta.files) || []).filter(f => f && RE_ARCHIVE_VIDEO.test(f.name || '') && (!pasta || f.name.startsWith(pasta + '/')));
         // Mesmo vídeo em vários formatos (original + derivados): fica o .mp4
         const porBase = new Map();
         const peso = n => (/\.mp4$/i.test(n) ? (/\.ia\.mp4$/i.test(n) ? 2 : 3) : /\.(mkv|webm)$/i.test(n) ? 1 : 0);
@@ -659,15 +679,30 @@
                 return item;
             }
         }
-        if (videos.length <= 1) {
+        if (videos.length <= 1 && !(pasta && videos.length)) {
             if (videos[0]) item.links = [link(videos[0].name)];
             return item;
         }
+        // 📂 vídeos separados em PASTAS (ex.: "G-Force Parte 01/", "Parte 02/"…): cada pasta vira uma temporada,
+        // quando o nome do arquivo não diz a temporada. O número sai do nome da pasta (Parte 02 → 2) ou da ordem delas.
+        const pastaDe = (n) => (n.includes('/') ? n.slice(0, n.lastIndexOf('/')) : '');
+        const pastas = [...new Set(videos.map(v => pastaDe(v.name)))].sort((a, b) => a.localeCompare(b, 'pt', { numeric: true }));
+        const numPasta = new Map();
+        if (opts.temporada) pastas.forEach(p => numPasta.set(p, +opts.temporada));
+        // automático (link do item inteiro): só quando TODAS as pastas têm número (Parte 01, Temporada 2…);
+        // pastas como "Dublado/" e "Legendado/" não são temporadas
+        else if (pasta || (pastas.length > 1 && pastas.every(p => temporadaDaPasta(p)))) {
+            const usados = new Set();
+            pastas.forEach((p, i) => { let n = temporadaDaPasta(p); if (!n || usados.has(n)) n = i + 1; while (usados.has(n)) n++; usados.add(n); numPasta.set(p, n); });
+        }
+        const contPasta = new Map();
         const entradas = videos.map((v, i) => {
             const info = analisarNome(v.name.split('/').pop());
+            const p = pastaDe(v.name), k = (contPasta.get(p) || 0) + 1; contPasta.set(p, k);
+            const tPasta = numPasta.get(p);
             return {
-                temporada: info.temporada || 1,
-                episodio: info.episodio || i + 1,
+                temporada: opts.temporada ? +opts.temporada : (info.temporada || tPasta || 1),
+                episodio: info.episodio || (tPasta ? k : i + 1),
                 tituloEpisodio: info.tituloEpisodio || (info.serie ? undefined : (v.title || info.nome)),
                 links: [link(v.name)]
             };
@@ -740,6 +775,9 @@
 
     async function importarArchive(idOuLink, fetchFn, opts) {
         const id = idDoArchive(idOuLink) || String(idOuLink).trim();
+        // link de PASTA (…/download/<id>/Temporada 2/): só os vídeos dela
+        const pasta = (opts && opts.pasta) || pastaDoArchive(idOuLink);
+        if (pasta && !(opts && opts.livro)) opts = Object.assign({}, opts, { pasta });
         const f = fetchFn || (typeof fetch === 'function' ? fetch : null);
         const r = await f('https://archive.org/metadata/' + encodeURIComponent(id));
         if (!r.ok) throw new Error('Internet Archive respondeu ' + r.status + ' para ' + id);
@@ -2272,7 +2310,7 @@
         linkValido, nomeDoLink, idDoArchive, ehLinkDePaginaDoBot,
         qualidadeDoTexto, audiosDo, ordenarCopias, CRITERIOS_COPIAS, CLASSIFICACOES, QUALIDADES, analisarNome, lerM3U, lerTextoColado, agruparEntradas, gerarM3U, discosChd,
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
-        itemDoArchive, importarArchive, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
+        itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
         refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, midiasScreenScraper, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
