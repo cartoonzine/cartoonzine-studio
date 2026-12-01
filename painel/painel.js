@@ -1905,6 +1905,13 @@ https://archive.org/details/algum_desenho
             try { entradas.push(...C.lerListaArquivo(a.nome, a.texto, { base })); }
             catch (e) { aviso(e.message, 'ruim'); }
         }
+        // link do archive.org colado no "Endereço base" (e nada na caixa de cima): entende como o link a importar
+        if (!entradas.length && !rapido.arquivos.length && C.idDoArchive(base)) {
+            entradas.push(...C.lerTextoColado(base));
+            rapido.texto = base; $('#r-texto').value = base; $('#r-base').value = '';
+            guardar.gravar('czs-padroes-' + col.id, Object.assign({}, guardar.ler('czs-padroes-' + col.id) || {}, { _base: '' }));
+            aviso('O link estava no "Endereço base" (que é só para listas com caminhos ./roms/…): passei para a caixa "Cole aqui".', 'ok');
+        }
         if (!entradas.length) { aviso('Não achei nenhum link no texto colado nem nos arquivos.', 'ruim'); return; }
         btn.disabled = true;
         // 📂 archive.org (item ou PASTA com vários arquivos): cada arquivo vira um item
