@@ -662,3 +662,18 @@ test('🛡 TMDB achado pelo nome sai marcado (tmdbPorNome) para o Cloud desconfi
     const manual = C.aplicarDadosExternos({ nome: 'Shrek', tmdb: 'movie/808', links: ['http://a/s.mp4'] }, { tmdb: 'movie/808', porBusca: true });
     assert.ok(!manual._tmdbPorBusca);
 });
+
+test('capa da temporada: vai para o cloud em cada episódio (seasonThumb) e o merge não perde', () => {
+    const r = C.compilarColecao(col('cartoons'), [
+        { caminho: 'conteudo/cartoons/gforce.json', item: { nome: 'G-Force', temporadas: [
+            { numero: 1, capa: 'https://img/t1.jpg', episodios: [{ numero: 1, links: ['https://a.b/1.mp4'] }] },
+            { numero: 2, episodios: [{ numero: 1, links: ['https://a.b/2.mp4'] }] }] } }
+    ], config);
+    const j = JSON.parse(r.arquivos['cartoons.json']);
+    assert.equal(j.items[0].seasons[0].poster, 'https://img/t1.jpg');
+    assert.equal(j.items[0].seasons[0].episodes[0].seasonThumb, 'https://img/t1.jpg');
+    assert.equal(j.items[0].seasons[1].episodes[0].seasonThumb, undefined);
+    const m = C.mesclarItem({ temporadas: [{ numero: 1, capa: 'https://img/t1.jpg', episodios: [] }] }, { temporadas: [{ numero: 1, episodios: [{ numero: 1, links: ['x'] }] }, { numero: 2, capa: 'https://img/t2.jpg', episodios: [] }] });
+    assert.equal(m.temporadas[0].capa, 'https://img/t1.jpg');
+    assert.equal(m.temporadas[1].capa, 'https://img/t2.jpg');
+});
