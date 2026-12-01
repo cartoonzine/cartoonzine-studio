@@ -1,12 +1,17 @@
 {
-  "geradoEm": "2026-12-01T22:33:00.640Z",
+  "geradoEm": "2026-12-01T22:36:52.825Z",
   "colecoes": [
     {
       "colecao": "cartoons",
       "total": 2,
-      "publicados": 2,
+      "publicados": 1,
       "erros": [],
-      "avisos": []
+      "avisos": [
+        {
+          "caminho": "conteudo/cartoons/os-cacas-fantasmas.json",
+          "msg": "rascunho (_rascunho: true) — não publicado"
+        }
+      ]
     },
     {
       "colecao": "animes",
