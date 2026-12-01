@@ -1857,6 +1857,8 @@ https://archive.org/details/algum_desenho
               <div class="dica">Esses valores valem para todos os itens colados que não trouxerem o seu próprio.</div>` : ''}
             <div class="linha-acoes">
               ${col.tipo === 'video' ? `<label class="check"><input type="checkbox" id="r-wiki" ${salvos._wiki ? 'checked' : ''}> Buscar sinopse, capas e episódios ${chaves().tmdb ? '(TMDB' + (chaves().omdb ? ' + nota IMDb' : '') + ')' : '(Wikipedia — <a href="#" id="r-chaves">ponha a chave do TMDB</a> para mais)'}</label>` : '<input type="checkbox" id="r-wiki" hidden>'}
+              ${['livro', 'jogo', 'video'].includes(col.tipo) ? `<label class="check" title="Link de um item ou de uma PASTA do archive.org (…/download/item/pasta/): cada arquivo vira um item. Desmarcado: o item inteiro vira um só (no vídeo, uma série).">
+                <input type="checkbox" id="r-pasta" ${(salvos._pasta !== undefined ? salvos._pasta : col.tipo !== 'video') ? 'checked' : ''}> 📂 archive.org: cada arquivo da pasta vira um item (${col.tipo === 'livro' ? 'livros, gibis' : col.tipo === 'jogo' ? 'ROMs' : 'filmes'})</label>` : ''}
               <label class="check"><input type="checkbox" id="r-rasc" ${(salvos._rasc !== undefined ? salvos._rasc : col.tipo === 'jogo') ? 'checked' : ''}> Salvar tudo como <b>rascunho</b> (confira e publique depois — filtro "Só rascunhos")</label>
               ${col.tipo === 'jogo' && chaves().steamgrid ? `<label class="check"><input type="checkbox" id="r-artes" ${salvos._artes ? 'checked' : ''}> Buscar capas agora (SteamGridDB, mais lento)</label>` : ''}
               <div class="espaco"></div>
@@ -1896,15 +1898,33 @@ https://archive.org/details/algum_desenho
         const pad = lerCampos($('#conteudo-aba'), padroes.map(c => Object.assign({}, c)));
         const wiki = $('#r-wiki').checked;
         const rasc = $('#r-rasc').checked, artes = !!($('#r-artes') && $('#r-artes').checked), base = $('#r-base').value.trim();
-        guardar.gravar('czs-padroes-' + col.id, Object.assign({}, pad, { _wiki: wiki, _rasc: rasc, _artes: artes, _base: base }));
+        const cadaArquivo = !!($('#r-pasta') && $('#r-pasta').checked);
+        guardar.gravar('czs-padroes-' + col.id, Object.assign({}, pad, { _wiki: wiki, _rasc: rasc, _artes: artes, _base: base, _pasta: cadaArquivo }));
         const entradas = rapido.texto.trim() ? C.lerTextoColado(rapido.texto) : [];
         for (const a of rapido.arquivos) {
             try { entradas.push(...C.lerListaArquivo(a.nome, a.texto, { base })); }
             catch (e) { aviso(e.message, 'ruim'); }
         }
         if (!entradas.length) { aviso('Não achei nenhum link no texto colado nem nos arquivos.', 'ruim'); return; }
-        let itens = C.agruparEntradas(entradas, { series: col.tipo === 'video' });
         btn.disabled = true;
+        // 📂 archive.org (item ou PASTA com vários arquivos): cada arquivo vira um item
+        if (cadaArquivo) {
+            const tipoArq = col.tipo === 'jogo' ? 'jogo' : col.tipo === 'livro' ? 'livro' : 'video';
+            const abertas = [];
+            for (let i = entradas.length - 1; i >= 0; i--) {
+                const e = entradas[i], u = (e.links || [])[0] || '';
+                if (!e.archive || !C.idDoArchive(u)) continue;
+                btn.textContent = 'Abrindo a pasta do archive.org…';
+                try {
+                    const its = await C.importarItensArchive(u, fetchExterno, { tipo: tipoArq });
+                    if (!its.length) continue;                                     // nada do tipo: segue como antes (o item inteiro)
+                    entradas.splice(i, 1, ...its.slice(0, 3000));
+                    abertas.push(`${C.pastaDoArchive(u) || e.archive}: ${its.length} arquivo(s)${its.length > 3000 ? ' (os 3.000 primeiros)' : ''}`);
+                } catch (err) { aviso('archive.org: ' + err.message, 'ruim'); }
+            }
+            if (abertas.length) aviso('📂 ' + abertas.join(' · '), 'ok');
+        }
+        let itens = C.agruparEntradas(entradas, { series: col.tipo === 'video' });
         const linhas = [];
         for (let i = 0; i < itens.length; i++) {
             btn.textContent = `Analisando ${i + 1}/${itens.length}…`;
