@@ -115,12 +115,33 @@
         },
         {
           "numero": 19,
+          "titulo": "Real Ghostbusters Promo Pilot",
           "links": [
             "https://archive.org/download/20230504_20230504_1356/extras/Real%20Ghostbusters%20Promo%20Pilot.mp4"
+          ]
+        },
+        {
+          "numero": 20,
+          "titulo": "Slimer Won't Do That - Making of The Real Ghostbusters",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/extras/Slimer%20Won%27t%20Do%20That%20-%20Making%20of%20The%20Real%20Ghostbusters.mp4"
+          ]
+        },
+        {
+          "numero": 21,
+          "titulo": "The Real Ghostbusters Pilot Restoration Documentary.ia",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/extras/The%20Real%20Ghostbusters%20Pilot%20Restoration%20Documentary.ia.mp4"
+          ]
+        },
+        {
+          "numero": 22,
+          "titulo": "The Real Ghostbusters Pilot Restoration Documentary",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/extras/The%20Real%20Ghostbusters%20Pilot%20Restoration%20Documentary.mp4"
           ]
         }
       ]
     }
-  ],
-  "_rascunho": true
+  ]
 }
