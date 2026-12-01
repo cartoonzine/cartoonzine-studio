@@ -1,0 +1,665 @@
+{
+  "nome": "G-Force: Defensores do Espaço",
+  "classificacao": "L",
+  "qualidade": "HD",
+  "capa": "https://image.tmdb.org/t/p/original/qWRj8MoJyDFvJQ019MIMK7nZGft.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/cBUFwjc7tpbLZKh4uG1IhkZUuiX.jpg",
+  "previa": "https://image.tmdb.org/t/p/original/cBUFwjc7tpbLZKh4uG1IhkZUuiX.jpg",
+  "ano": 1972,
+  "generos": [
+    "Anime",
+    "Ação",
+    "Aventura"
+  ],
+  "audio": "Dublado",
+  "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 64,
+  "temporadas": [
+    {
+      "numero": 1,
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "O Robô Estegossauro",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep01%20-%20O%20Rob%C3%B4%20Estegossauro.mp4"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Batalha no fundo do mar",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep02%20-%20Batalha%20no%20fundo%20do%20mar.mp4"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "A pureza de um filho",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep03%20-%20A%20pureza%20de%20um%20filho.mp4"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "A Centopéia",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep04%20-%20A%20Centop%C3%A9ia.mp4"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Navios Fantasma",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep05%20-%20Navios%20Fantasma.mp4"
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Micros Robôs",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep06%20-%20Micros%20Rob%C3%B4s.mp4"
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "Grande show aéreo de Galactor",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep07%20-%20Grande%20show%20a%C3%A9reo%20de%20Galactor.mp4"
+          ]
+        },
+        {
+          "numero": 8,
+          "titulo": "A Base Secreta",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep08%20-%20A%20Base%20Secreta.mp4"
+          ]
+        },
+        {
+          "numero": 9,
+          "titulo": "O Escorpião Lunático",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep09%20-%20O%20Escorpi%C3%A3o%20Lun%C3%A1tico.mp4"
+          ]
+        },
+        {
+          "numero": 10,
+          "titulo": "O Exército de Formigas",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep10%20-%20O%20Ex%C3%A9rcito%20de%20Formigas.mp4"
+          ]
+        },
+        {
+          "numero": 11,
+          "titulo": "Falcão Azul",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep11%20-%20Falc%C3%A3o%20Azul.mp4"
+          ]
+        },
+        {
+          "numero": 12,
+          "titulo": "Amargando o Mundo",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep12%20-%20Amargando%20o%20Mundo.mp4"
+          ]
+        },
+        {
+          "numero": 13,
+          "titulo": "A Maldição da Areia Vermelha",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep13%20-%20A%20Maldi%C3%A7%C3%A3o%20da%20Areia%20Vermelha.mp4"
+          ]
+        },
+        {
+          "numero": 14,
+          "titulo": "Armamento Nuclear",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep14%20-%20Armamento%20Nuclear.mp4"
+          ]
+        },
+        {
+          "numero": 15,
+          "titulo": "A Medusa Gigante",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep15%20-%20A%20Medusa%20Gigante.mp4"
+          ]
+        },
+        {
+          "numero": 16,
+          "titulo": "Fábricas de Rôbos",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep16%20-%20F%C3%A1bricas%20de%20R%C3%B4bos.mp4"
+          ]
+        },
+        {
+          "numero": 17,
+          "titulo": "Robô Besouro",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep17%20-%20Rob%C3%B4%20Besouro.mp4"
+          ]
+        },
+        {
+          "numero": 18,
+          "titulo": "Vingança! A operação da baleia",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep18%20-%20Vingan%C3%A7a!%20A%20opera%C3%A7%C3%A3o%20da%20baleia.MP4"
+          ]
+        },
+        {
+          "numero": 19,
+          "titulo": "Hell's Speed ​​Race",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep19%20-%20%20Hell's%20Speed%20%E2%80%8B%E2%80%8BRace.MP4"
+          ]
+        },
+        {
+          "numero": 20,
+          "titulo": "Monstro Toupeira",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep20%20-%20Monstro%20Toupeira.mp4"
+          ]
+        },
+        {
+          "numero": 21,
+          "titulo": "Gênio Cibernético",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep21%20-%20G%C3%AAnio%20Cibern%C3%A9tico.mp4"
+          ]
+        },
+        {
+          "numero": 22,
+          "titulo": "O Dragão Gigante",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep22%20-%20O%20Drag%C3%A3o%20Gigante.MP4"
+          ]
+        },
+        {
+          "numero": 23,
+          "titulo": "A Bola de Ferro",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep23%20-%20A%20Bola%20de%20Ferro.mp4"
+          ]
+        },
+        {
+          "numero": 24,
+          "titulo": "O Sumiço dos Cientistas",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep24%20-%20O%20Sumi%C3%A7o%20dos%20Cientistas.mp4"
+          ]
+        },
+        {
+          "numero": 25,
+          "titulo": "Monstro de lava",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep25%20-%20Monstro%20de%20lava.mp4"
+          ]
+        },
+        {
+          "numero": 26,
+          "titulo": "Hoot Abandona G Force",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep26%20-%20Hoot%20Abandona%20G%20Force.MP4"
+          ]
+        },
+        {
+          "numero": 27,
+          "titulo": "O Último Rali de Ciborgue",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep27%20-%20O%20%C3%9Altimo%20Rali%20de%20Ciborgue.mp4"
+          ]
+        },
+        {
+          "numero": 28,
+          "titulo": "Exército invisível",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep28%20-%20Ex%C3%A9rcito%20invis%C3%ADvel.mp4"
+          ]
+        },
+        {
+          "numero": 29,
+          "titulo": "Projeto KickBoxer",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep29%20-%20Projeto%20KickBoxer.mp4"
+          ]
+        },
+        {
+          "numero": 30,
+          "titulo": "Seca Mundial",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep30%20-%20Seca%20Mundial.mp4"
+          ]
+        },
+        {
+          "numero": 31,
+          "titulo": "Plano Para Assassinar o Dr. Nambu",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep31%20-%20Plano%20Para%20Assassinar%20o%20Dr.%20Nambu.MP4"
+          ]
+        },
+        {
+          "numero": 32,
+          "titulo": "Na Mãos de Galático Parte01",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep32%20-%20Na%20M%C3%A3os%20de%20Gal%C3%A1tico%20Parte01.mp4"
+          ]
+        },
+        {
+          "numero": 33,
+          "titulo": "Na Mãos de Galático Parte02",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep33%20-%20Na%20M%C3%A3os%20de%20Gal%C3%A1tico%20Parte02.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "episodios": [
+        {
+          "numero": 25,
+          "titulo": "G-Force (Gatchaman) 41 - Música Assassina",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2041%20-%20M%C3%BAsica%20Assassina.mp4"
+          ]
+        },
+        {
+          "numero": 26,
+          "titulo": "G-Force (Gatchaman) 42 - A Grande Operação Truque de Desastre",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2042%20-%20A%20Grande%20Opera%C3%A7%C3%A3o%20Truque%20de%20Desastre.mp4"
+          ]
+        },
+        {
+          "numero": 27,
+          "titulo": "G-Force (Gatchaman) 47 - A Companhia Aérea do Diabo",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2047%20-%20A%20Companhia%20A%C3%A9rea%20do%20Diabo.mp4"
+          ]
+        },
+        {
+          "numero": 28,
+          "titulo": "G-Force (Gatchaman) 64 - Um Presente de Natal da Morte",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2064%20-%20Um%20Presente%20de%20Natal%20da%20Morte%20.mp4"
+          ]
+        },
+        {
+          "numero": 29,
+          "titulo": "G-Force (Gatchaman) 97 - Leona 3, a nave espacial sem amanhã",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2097%20-%20Leona%203%2C%20a%20nave%20espacial%20sem%20amanh%C3%A3.mp4"
+          ]
+        },
+        {
+          "numero": 30,
+          "titulo": "G-Force (Gatchaman) 98 - Grape Bomber, a Besta de Ferro Esférica",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2098%20-%20Grape%20Bomber%2C%20a%20Besta%20de%20Ferro%20Esf%C3%A9rica.mp4"
+          ]
+        },
+        {
+          "numero": 31,
+          "titulo": "G-Force (Gatchaman) 99 - O G-2 Ferido",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2099%20-%20O%20G-2%20Ferido.mp4"
+          ]
+        },
+        {
+          "numero": 32,
+          "titulo": "G-Force (Gatchaman) 100 - G-Force, 20 Anos Depois",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20100%20-%20G-Force%2C%2020%20Anos%20Depois.mp4"
+          ]
+        },
+        {
+          "numero": 33,
+          "titulo": "G-Force (Gatchaman) 101 - A Cobra Pesada do Grupo Sniper",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20101%20-%20A%20Cobra%20Pesada%20do%20Grupo%20Sniper%20.mp4"
+          ]
+        },
+        {
+          "numero": 34,
+          "titulo": "Operação Aurora",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep34%20-%20Opera%C3%A7%C3%A3o%20Aurora.mp4"
+          ]
+        },
+        {
+          "numero": 35,
+          "titulo": "Com a Ajuda dos Deuses",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep35%20-%20Com%20a%20Ajuda%20dos%20Deuses.mp4"
+          ]
+        },
+        {
+          "numero": 36,
+          "titulo": "O Monstro do Mar",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep36%20-%20O%20Monstro%20do%20Mar.mp4"
+          ]
+        },
+        {
+          "numero": 37,
+          "titulo": "O Melhor Amigo do Homem",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep37%20-%20O%20Melhor%20Amigo%20do%20Homem.mp4"
+          ]
+        },
+        {
+          "numero": 38,
+          "titulo": "Dinossauros Robôs",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep38%20-%20Dinossauros%20Rob%C3%B4s.mp4"
+          ]
+        },
+        {
+          "numero": 39,
+          "titulo": "As Plantas Monstros - Parte01",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep39%20-%20As%20Plantas%20Monstros%20-%20Parte01.mp4"
+          ]
+        },
+        {
+          "numero": 40,
+          "titulo": "As Plantas Monstros - Parte02",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep40%20-%20As%20Plantas%20Monstros%20-%20Parte02.mp4"
+          ]
+        },
+        {
+          "numero": 41,
+          "titulo": "G-Force (Gatchaman) 102 - Uma Reversão! Xeque-mate X",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20102%20-%20Uma%20Revers%C3%A3o!%20Xeque-mate%20X.mp4"
+          ]
+        },
+        {
+          "numero": 42,
+          "titulo": "G-Force (Gatchaman) 103 - G-2 Riscos de Morte",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20103%20-%20G-2%20Riscos%20de%20Morte.mp4"
+          ]
+        },
+        {
+          "numero": 43,
+          "titulo": "Robôs Humanos",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep43%20-%20Rob%C3%B4s%20Humanos.mp4"
+          ]
+        },
+        {
+          "numero": 44,
+          "titulo": "Ondas de Calor",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep44%20-%20Ondas%20de%20Calor.mp4"
+          ]
+        },
+        {
+          "numero": 45,
+          "titulo": "Equipe Ninja do Leão Marinho",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep45%20-%20Equipe%20Ninja%20do%20Le%C3%A3o%20Marinho.mp4"
+          ]
+        },
+        {
+          "numero": 46,
+          "titulo": "O Vale da Morte V.2",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep46%20-%20O%20Vale%20da%20Morte%20V.2.mp4"
+          ]
+        },
+        {
+          "numero": 47,
+          "titulo": "G-Force (Gatchaman) 104 - A Maligna Operação Buraco Negro!",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20104%20-%20A%20Maligna%20Opera%C3%A7%C3%A3o%20Buraco%20Negro!.mp4"
+          ]
+        },
+        {
+          "numero": 48,
+          "titulo": "The Camera Iron Beast, Shutterkiller",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep48%20-%20The%20Camera%20Iron%20Beast%2C%20Shutterkiller.mp4"
+          ]
+        },
+        {
+          "numero": 49,
+          "titulo": "Salvos Por Lagosta",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep49%20-%20Salvos%20Por%20Lagosta.mp4"
+          ]
+        },
+        {
+          "numero": 50,
+          "titulo": "O Caso das Reliquias",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep50%20-%20O%20Caso%20das%20Reliquias.mp4"
+          ]
+        },
+        {
+          "numero": 51,
+          "titulo": "Férias em Família",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep51%20-%20F%C3%A9rias%20em%20Fam%C3%ADlia.mp4"
+          ]
+        },
+        {
+          "numero": 52,
+          "titulo": "Recordações Parte01",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep52%20-%20Recorda%C3%A7%C3%B5es%20Parte01.mp4"
+          ]
+        },
+        {
+          "numero": 53,
+          "titulo": "Recordações Parte02",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep53%20-%20Recorda%C3%A7%C3%B5es%20Parte02.mp4"
+          ]
+        },
+        {
+          "numero": 54,
+          "titulo": "Vingança",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep54%20-%20Vingan%C3%A7a.mp4"
+          ]
+        },
+        {
+          "numero": 55,
+          "titulo": "O Micro-Submarino",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep55%20-%20O%20Micro-Submarino.mp4"
+          ]
+        },
+        {
+          "numero": 56,
+          "titulo": "Um Antigo Amor",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep56%20-%20Um%20Antigo%20Amor.mp4"
+          ]
+        },
+        {
+          "numero": 57,
+          "titulo": "Batalha do Pólo Norte",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep57%20-%20Batalha%20do%20P%C3%B3lo%20Norte.mp4"
+          ]
+        },
+        {
+          "numero": 58,
+          "titulo": "O Super-Lazer",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep58%20-%20O%20Super-Lazer.mp4"
+          ]
+        },
+        {
+          "numero": 59,
+          "titulo": "Mistério da Ilha Assombrada",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep59%20-%20Mist%C3%A9rio%20da%20Ilha%20Assombrada.mp4"
+          ]
+        },
+        {
+          "numero": 60,
+          "titulo": "O 6º Agente da G Force",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep60%20-%20O%206%C2%BA%20Agente%20da%20G%20Force.mp4"
+          ]
+        },
+        {
+          "numero": 61,
+          "titulo": "G-Force (Gatchaman) 105 - Destruição da Terra! 0002",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20105%20-%20Destrui%C3%A7%C3%A3o%20da%20Terra!%200002.mp4"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "episodios": [
+        {
+          "numero": 16,
+          "titulo": "G-Force (Gatchaman) 65 - Super Bem, a Besta",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G-Force%20(Gatchaman)%2065%20-%20Super%20Bem%2C%20a%20Besta.mp4"
+          ]
+        },
+        {
+          "numero": 17,
+          "titulo": "G-Force (Gatchaman) 66 - Desfile de Moda do Diabo",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G-Force%20(Gatchaman)%2066%20-%20Desfile%20de%20Moda%20do%20Diabo.mp4"
+          ]
+        },
+        {
+          "numero": 18,
+          "titulo": "G-Force (Gatchaman) 96 - Sede do Galactor da Tempestade!",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G-Force%20(Gatchaman)%2096%20-%20Sede%20do%20Galactor%20da%20Tempestade!.mp4"
+          ]
+        },
+        {
+          "numero": 19,
+          "titulo": "Gatchaman 73",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/Gatchaman%2073.mp4"
+          ]
+        },
+        {
+          "numero": 20,
+          "titulo": "Gatchaman 74",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/Gatchaman%2074.mp4"
+          ]
+        },
+        {
+          "numero": 54,
+          "titulo": "Vingança",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep54%20-%20Vingan%C3%A7a.mp4"
+          ]
+        },
+        {
+          "numero": 55,
+          "titulo": "O Micro-Submarino",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep55%20-%20O%20Micro-Submarino.mp4"
+          ]
+        },
+        {
+          "numero": 56,
+          "titulo": "Um Antigo Amor",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep56%20-%20Um%20Antigo%20Amor.mp4"
+          ]
+        },
+        {
+          "numero": 57,
+          "titulo": "Batalha do Pólo Norte",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep57%20-%20Batalha%20do%20P%C3%B3lo%20Norte.mp4"
+          ]
+        },
+        {
+          "numero": 58,
+          "titulo": "O Super-Lazer",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep58%20-%20O%20Super-Lazer.mp4"
+          ]
+        },
+        {
+          "numero": 59,
+          "titulo": "Mistério da Ilha Assombrada",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep59%20-%20Mist%C3%A9rio%20da%20Ilha%20Assombrada.mp4"
+          ]
+        },
+        {
+          "numero": 60,
+          "titulo": "O 6º Agente da G Force",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep60%20-%20O%206%C2%BA%20Agente%20da%20G%20Force.mp4"
+          ]
+        },
+        {
+          "numero": 61,
+          "titulo": "Sonho de Perigo",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep61%20-%20Sonho%20de%20Perigo.mp4"
+          ]
+        },
+        {
+          "numero": 62,
+          "titulo": "Os Robôs da G-Force",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep62%20-%20Os%20Rob%C3%B4s%20da%20G-Force.mp4"
+          ]
+        },
+        {
+          "numero": 63,
+          "titulo": "Jogo Perigoso",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep63%20-%20Jogo%20Perigoso.mp4"
+          ]
+        },
+        {
+          "numero": 68,
+          "titulo": "Ilha Radioativa",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep68%20-%20Ilha%20Radioativa.mp4"
+          ]
+        },
+        {
+          "numero": 69,
+          "titulo": "Amor de Mãe",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep69%20-%20Amor%20de%20M%C3%A3e.mp4"
+          ]
+        },
+        {
+          "numero": 70,
+          "titulo": "G Force e os Maniquins",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep70%20-%20G%20Force%20e%20os%20Maniquins.mp4"
+          ]
+        },
+        {
+          "numero": 71,
+          "titulo": "O Monstro da Neve",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep71%20-%20O%20Monstro%20da%20Neve.mp4"
+          ]
+        },
+        {
+          "numero": 72,
+          "titulo": "Praga de Gafanhotos",
+          "links": [
+            "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep72%20-%20Praga%20de%20Gafanhotos.mp4"
+          ]
+        }
+      ]
+    }
+  ]
+}
