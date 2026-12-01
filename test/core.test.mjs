@@ -663,6 +663,21 @@ test('🛡 TMDB achado pelo nome sai marcado (tmdbPorNome) para o Cloud desconfi
     assert.ok(!manual._tmdbPorBusca);
 });
 
+test('capa da temporada: vai para o cloud em cada episódio (seasonThumb) e o merge não perde', () => {
+    const r = C.compilarColecao(col('cartoons'), [
+        { caminho: 'conteudo/cartoons/gforce.json', item: { nome: 'G-Force', temporadas: [
+            { numero: 1, capa: 'https://img/t1.jpg', episodios: [{ numero: 1, links: ['https://a.b/1.mp4'] }] },
+            { numero: 2, episodios: [{ numero: 1, links: ['https://a.b/2.mp4'] }] }] } }
+    ], config);
+    const j = JSON.parse(r.arquivos['cartoons.json']);
+    assert.equal(j.items[0].seasons[0].poster, 'https://img/t1.jpg');
+    assert.equal(j.items[0].seasons[0].episodes[0].seasonThumb, 'https://img/t1.jpg');
+    assert.equal(j.items[0].seasons[1].episodes[0].seasonThumb, undefined);
+    const m = C.mesclarItem({ temporadas: [{ numero: 1, capa: 'https://img/t1.jpg', episodios: [] }] }, { temporadas: [{ numero: 1, episodios: [{ numero: 1, links: ['x'] }] }, { numero: 2, capa: 'https://img/t2.jpg', episodios: [] }] });
+    assert.equal(m.temporadas[0].capa, 'https://img/t1.jpg');
+    assert.equal(m.temporadas[1].capa, 'https://img/t2.jpg');
+});
+
 test('archive.org: pastas numeradas viram temporadas; link de pasta importa só aquela temporada', () => {
     const files = [];
     for (const p of ['G-Force Parte 01', 'G-Force Parte 02', 'G-Force Parte 03']) for (let i = 1; i <= 3; i++) files.push({ name: `${p}/G-Force ${String(i).padStart(2, '0')}.mp4` });

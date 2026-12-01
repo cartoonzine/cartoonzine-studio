@@ -899,6 +899,8 @@
               ${temps.map((t, ti) => `
                 <div class="temporada">
                   <header><b>Temporada <input class="campo" style="width:70px;display:inline-block;padding:4px 8px" type="number" value="${t.numero}" data-tnum="${ti}" aria-label="Número da temporada"></b>
+                    ${t.capa ? `<img src="${esc(t.capa)}" alt="" style="width:30px;height:44px;object-fit:cover;border-radius:4px;vertical-align:middle" onerror="this.style.display='none'">` : ''}
+                    <input class="campo" style="width:220px;display:inline-block;padding:4px 8px" value="${esc(t.capa || '')}" placeholder="🖼 Capa da temporada (opcional)" data-tcapa="${ti}" aria-label="Capa da temporada" title="Imagem vertical da temporada. Vazio = o ✨ Preencher automaticamente busca no TMDB; sem capa, o app usa a da série">
                     <button type="button" class="btn mini" data-addep="${ti}">+ Episódio</button>
                     <button type="button" class="btn mini perigo" data-deltemp="${ti}">Remover</button></header>
                   ${t.episodios.map((e, ei) => `
@@ -925,6 +927,7 @@
               </div>`;
             const sync = () => {
                 $$('[data-tnum]', box).forEach(i => { temps[+i.dataset.tnum].numero = parseInt(i.value, 10) || 1; });
+                $$('[data-tcapa]', box).forEach(i => { const v = i.value.trim(); if (v) temps[+i.dataset.tcapa].capa = v; else delete temps[+i.dataset.tcapa].capa; });
                 $$('[data-en]', box).forEach(i => { const [a, b] = i.dataset.en.split(':'); temps[a].episodios[b].numero = parseInt(i.value, 10) || 1; });
                 $$('[data-et]', box).forEach(i => { const [a, b] = i.dataset.et.split(':'); const v = i.value.trim(); if (v) temps[a].episodios[b].titulo = v; else delete temps[a].episodios[b].titulo; });
                 $$('[data-el]', box).forEach(i => { const [a, b] = i.dataset.el.split(':'); temps[a].episodios[b].links = i.value.split(/\s+/).filter(Boolean); });

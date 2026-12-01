@@ -970,6 +970,7 @@
                 const porNum = new Map(s.episodes.map(e => [e.episode_number, e]));
                 out.temporadasMeta.push({
                     numero: t.numero,
+                    capa: s.poster_path ? TMDB_IMG + 'w500' + s.poster_path : undefined,      // 🖼 capa da temporada
                     episodios: (t.episodios || []).map(e => {
                         const x = porNum.get(e.numero);
                         if (!x) return { numero: e.numero };
@@ -1049,7 +1050,7 @@
             out.temporadas = out.temporadas.map(t => {
                 const tm = temporadasMeta.find(x => x.numero === t.numero);
                 if (!tm) return t;
-                return Object.assign({}, t, {
+                return Object.assign({}, t, (!t.capa && tm.capa) ? { capa: tm.capa } : {}, {
                     episodios: t.episodios.map(e => {
                         const em = tm.episodios.find(x => x.numero === e.numero);
                         return em ? mesclarSemSobrescrever(e, em) : e;
@@ -1282,7 +1283,8 @@
                 if (a) {
                     out = aplicarDadosExternos(out, a);
                     const eps = (a.temporadasMeta || []).reduce((n, t) => n + t.episodios.filter(e => e.titulo || e.descricao || e.capa).length, 0);
-                    achados.push('TMDB: ' + a.tituloTMDB + (eps ? ` (${eps} episódios)` : ''));
+                    const capasT = (a.temporadasMeta || []).filter(t => t.capa).length;
+                    achados.push('TMDB: ' + a.tituloTMDB + (eps ? ` (${eps} episódios)` : '') + (capasT ? ` · ${capasT} capa(s) de temporada` : ''));
                     if (a.porBusca) avisos.push('Achado pelo nome no TMDB — confira se é a obra certa (ou cole o link do TMDB/IMDb).');
                 } else avisos.push('Não achei no TMDB.');
             } catch (e) { avisos.push(e.message); }
@@ -1686,6 +1688,7 @@
         if (tipo === 'video' && Array.isArray(b.temporadas) && b.temporadas.length) {
             out.temporadas = b.temporadas.map((t, i) => ({
                 numero: inteiro(t.numero ?? t.temporada ?? t.season) || i + 1,
+                ...(t.capa || t.poster ? { capa: String(t.capa || t.poster).trim() } : {}),     // 🖼 capa da temporada (opcional)
                 episodios: (t.episodios || t.episodes || []).map((e, j) => limparVazios({
                     numero: inteiro(e.numero ?? e.episodio ?? e.episode) || j + 1,
                     titulo: e.titulo || e.title ? String(e.titulo || e.title).trim() : undefined,
@@ -1842,11 +1845,13 @@
                     audios: audiosDo(item), qualidadeMax: item.qualidade || qualidadeDoItem(item)
                 });
                 if (item.temporadas && item.temporadas.length) {
-                    o.seasons = item.temporadas.map(t => ({
+                    o.seasons = item.temporadas.map(t => limparVazios({
                         season: t.numero,
+                        poster: t.capa,
+                        // a capa da temporada vai em cada episódio (o Cloud passa campos extras adiante): o app troca a capa ao trocar de temporada
                         episodes: t.episodios.map(e => limparVazios({
                             episode: e.numero, title: e.titulo, url: (e.links || [])[0],
-                            thumb: e.capa, overview: e.descricao,
+                            thumb: e.capa, overview: e.descricao, seasonThumb: t.capa,
                             reservas: (e.links || []).slice(1)
                         }))
                     }));
@@ -2131,10 +2136,11 @@
         out.links = unicos([].concat(existente.links || [], novo.links || []));
         if (!out.links.length) delete out.links;
         if (novo.temporadas && novo.temporadas.length) {
-            const temps = (existente.temporadas || []).map(t => ({ numero: t.numero, episodios: t.episodios.map(e => Object.assign({}, e)) }));
+            const temps = (existente.temporadas || []).map(t => Object.assign({ numero: t.numero }, t.capa ? { capa: t.capa } : {}, { episodios: t.episodios.map(e => Object.assign({}, e)) }));
             for (const tn of novo.temporadas) {
                 let t = temps.find(x => x.numero === tn.numero);
                 if (!t) { t = { numero: tn.numero, episodios: [] }; temps.push(t); }
+                if (!t.capa && tn.capa) t.capa = tn.capa;
                 for (const en of tn.episodios) {
                     const e = t.episodios.find(x => x.numero === en.numero);
                     if (e) {
