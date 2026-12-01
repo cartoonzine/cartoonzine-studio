@@ -538,8 +538,12 @@
    "desc": "audios dublados em portugues do brasil de Mazinger Z",
    "year": 2009,
    "genre": [
-    "Anime"
+    "Animação",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
    ],
+   "bannerlogo": "https://image.tmdb.org/t/p/w500/hNtIusWHtq2Fu2so5CqlE0VGq9m.png",
+   "logo": "https://image.tmdb.org/t/p/w500/hNtIusWHtq2Fu2so5CqlE0VGq9m.png",
    "bgImg": "banner",
    "bgPosY": 24,
    "studio": "animes/mazinger-edition-z-the-impact",
@@ -547,7 +551,14 @@
    "bannerThumb": "https://image.tmdb.org/t/p/original/kLAT3DgQWW1PfSpXvC0hhSen5JD.jpg",
    "previewThumb": "https://image.tmdb.org/t/p/original/kdEAwm4TyQhMw9gAHcXZmT6Rvhy.jpg",
    "audio": "Dublado",
+   "imdbId": "tt1411817",
+   "tmdbId": 36249,
+   "tmdbTipo": "tv",
+   "tmdbPorNome": true,
+   "rating": 8.2,
    "age": "L",
+   "popularity": 11.1,
+   "runtime": 25,
    "audios": [
     "dublado"
    ],
@@ -557,134 +568,160 @@
      "season": 1,
      "episodes": [
       {
-       "episode": 2,
+       "episode": 1,
        "title": "Mazinger Edition Z - The Impact! - 01 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2001%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2001%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/i69qMKtXKmMRo5bKskjXGKVHlI7.jpg"
+      },
+      {
+       "episode": 2,
+       "title": "Mazinger Edition Z - The Impact! - 02 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2002%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/p6GMJrJlq8EloXwGW4DEILsRPGY.jpg"
       },
       {
        "episode": 3,
-       "title": "Mazinger Edition Z - The Impact! - 02 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2002%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 03 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2003%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/rRkNyqehVVlHnCqdNfpOktoJgfe.jpg"
       },
       {
        "episode": 4,
-       "title": "Mazinger Edition Z - The Impact! - 03 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2003%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 04 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2004%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/eKgmW4Durq1y5rjGC2zfu7GU6D9.jpg"
       },
       {
        "episode": 5,
-       "title": "Mazinger Edition Z - The Impact! - 04 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2004%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 05 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2005%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/yGAmwbzI18O3wMBfpMqHdZgJxTI.jpg"
       },
       {
        "episode": 6,
-       "title": "Mazinger Edition Z - The Impact! - 05 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2005%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 06 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2006%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/fcFEVq65DBxTJnXENHJlBAPLnhf.jpg"
       },
       {
        "episode": 7,
-       "title": "Mazinger Edition Z - The Impact! - 06 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2006%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 07 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2007%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/5EtPBZOdcswJtTIMVpgQUakKrPD.jpg"
       },
       {
        "episode": 8,
-       "title": "Mazinger Edition Z - The Impact! - 07 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2007%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 08 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2008%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ogfoGCL8v5FGmFhSuPFli7uJZSW.jpg"
       },
       {
        "episode": 9,
-       "title": "Mazinger Edition Z - The Impact! - 08 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2008%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 09 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2009%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/6i6hzLb0T8J9gqLFdS80TvoQvaI.jpg"
       },
       {
        "episode": 10,
-       "title": "Mazinger Edition Z - The Impact! - 09 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2009%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 10 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2010%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/aLKPIS6LQRa7cehWd7M5xIUI86e.jpg"
       },
       {
        "episode": 11,
-       "title": "Mazinger Edition Z - The Impact! - 10 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2010%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 11 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2011%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/2dSgBQN30392PTgN0AbnXtKlIA7.jpg"
       },
       {
        "episode": 12,
-       "title": "Mazinger Edition Z - The Impact! - 11 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2011%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 12 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2012%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/haxmk3mgE8fhL1unWr6PEltMfve.jpg"
       },
       {
        "episode": 13,
-       "title": "Mazinger Edition Z - The Impact! - 12 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2012%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 13 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2013%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/504HLfzxSpQlt2amhwZ6O9mbvgc.jpg"
       },
       {
        "episode": 14,
-       "title": "Mazinger Edition Z - The Impact! - 13 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2013%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 14 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2014%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/sJtMrZExIjzTidiokSfYvIw7OS6.jpg"
       },
       {
        "episode": 15,
-       "title": "Mazinger Edition Z - The Impact! - 14 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2014%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 15 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2015%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/pHzQNGehuxqy1c3zozLBFtR8Kd9.jpg"
       },
       {
        "episode": 16,
-       "title": "Mazinger Edition Z - The Impact! - 15 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2015%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 16 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2016%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/zo9ScIuPeKiMNSqpw3JTWaPdQxg.jpg"
       },
       {
        "episode": 17,
-       "title": "Mazinger Edition Z - The Impact! - 16 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2016%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 17 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2017%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/6WNRdMPirnkD24xoWqQDAKuFh0n.jpg"
       },
       {
        "episode": 18,
-       "title": "Mazinger Edition Z - The Impact! - 17 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2017%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 18 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2018%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/r9Uwwpe8XwMs88WnmsIJt0V162C.jpg"
       },
       {
        "episode": 19,
-       "title": "Mazinger Edition Z - The Impact! - 18 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2018%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 19 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2019%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/3FuUQKO78ybTDKMx8lcJLZSrP8M.jpg"
       },
       {
        "episode": 20,
-       "title": "Mazinger Edition Z - The Impact! - 19 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2019%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 20 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2020%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/8DjgAvLl8rvemmHFSdXcXYAbB5W.jpg"
       },
       {
        "episode": 21,
-       "title": "Mazinger Edition Z - The Impact! - 20 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2020%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 21 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2021%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/iQH0qaN7YDBUZ3Cfp4trQzgZyN.jpg"
       },
       {
        "episode": 22,
-       "title": "Mazinger Edition Z - The Impact! - 21 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2021%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 22 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2022%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/rKk1QX8p9it2b9XoN90B1wxD10c.jpg"
       },
       {
        "episode": 23,
-       "title": "Mazinger Edition Z - The Impact! - 22 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2022%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 23 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2023%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/7L3fBoJE23hSk0ccnJ7mI1fugHQ.jpg"
       },
       {
        "episode": 24,
-       "title": "Mazinger Edition Z - The Impact! - 23 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2023%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 24 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2024%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/jcICV8BWIDmtOysrBRSN97YI8d8.jpg"
       },
       {
        "episode": 25,
-       "title": "Mazinger Edition Z - The Impact! - 24 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2024%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 25 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2025%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/khbDuSoKCLREPa6dv0m0ZSTWPbn.jpg"
       },
       {
        "episode": 26,
-       "title": "Mazinger Edition Z - The Impact! - 25 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2025%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
-      },
-      {
-       "episode": 27,
        "title": "Mazinger Edition Z - The Impact! - 26 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2026%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2026%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/g5LOHoydW2QZxgpy2j8n6IuiUFE.jpg"
       }
      ]
     }

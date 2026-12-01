@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T20:28:22.365Z",
+  "geradoEm": "2026-12-01T21:00:07.012Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -13,12 +13,7 @@
       "total": 2,
       "publicados": 2,
       "erros": [],
-      "avisos": [
-        {
-          "caminho": "conteudo/animes/mazinger-edition-z-the-impact.json",
-          "msg": "Tem link de filme E temporadas: o app mostra como série e o link avulso fica de fora"
-        }
-      ]
+      "avisos": []
     },
     {
       "colecao": "desenhos-24h",
