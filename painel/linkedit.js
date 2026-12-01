@@ -1126,6 +1126,10 @@
     const PASSOS_SC = ['Link', 'Que lista é?', 'Rotas', 'Conferir e salvar'];
     const COR_ROTA = { filmes: '#f59e0b', 'filmes-torrent': '#f97316', series: '#8b5cf6', animes: '#ec4899', cartoons: '#22d3ee', canais: '#10b981', 'desenhos-24h': '#14b8a6', radios: '#eab308', ignorar: '#64748b' };
     const numSC = (n) => Number(n || 0).toLocaleString('pt-BR');
+    // os números do Sidechain contam EPISÓDIOS; os cards mostram OBRAS (uma série = um card). Mostra os dois para não confundir.
+    const obraDe = (c) => (L.ehVideo(c) && L.chaveSerie(c)) || 'i:' + c.id;
+    const contarObras = (lista) => { const k = new Set(); for (const c of lista) k.add(obraDe(c)); return k.size; };
+    const rotuloObras = (ep, obras) => obras && obras < ep ? ` <small class="le-obras" title="${numSC(ep)} episódios/itens em ${numSC(obras)} obras (cada série é um card)">${numSC(obras)} obra${obras > 1 ? 's' : ''}</small>` : '';
     const chaveRota = (d) => d === 'ignorar' ? 'ignorar' : (d && d.colecao) || '';
     const corRota = (r) => COR_ROTA[chaveRota(r.destino)] || '#38bdf8';
     const nomeRota = (r, cols) => r.destino === 'ignorar' ? '🚫 Fica de fora' : L.destinoTexto(r.destino, cols);
@@ -1877,15 +1881,15 @@
     function pintarFichario() {
         const el = $('#le-fichario'); if (!el) return;
         if (!SC.modo) { el.hidden = true; el.innerHTML = ''; return; }
-        const n = new Map(); let principal = 0;
+        const n = new Map(), obras = new Map(), obrasPrincipal = new Set(); let principal = 0;
         const rv = SC.modo.envio.revisados || {}, jaFeitos = [];      // ✔ revisados (de antes do fichário) que ainda estão na lista principal
-        E.canais.forEach(c => { if (naFicha(c)) { const k = fichaDe(c); n.set(k, (n.get(k) || 0) + 1); } else { principal++; if (rv[L.chaveSC(c)] && fichaDe(c)) jaFeitos.push(c); } });
+        E.canais.forEach(c => { if (naFicha(c)) { const k = fichaDe(c); n.set(k, (n.get(k) || 0) + 1); if (!obras.has(k)) obras.set(k, new Set()); obras.get(k).add(obraDe(c)); } else { principal++; obrasPrincipal.add(obraDe(c)); if (rv[L.chaveSC(c)] && fichaDe(c)) jaFeitos.push(c); } });
         if (SC.ficha && SC.ficha !== '*' && !n.has(SC.ficha)) n.set(SC.ficha, 0);
         const ordem = colsSC().map(c => c.id).concat('ignorar').filter(k => n.has(k)).concat([...n.keys()].filter(k => k !== 'ignorar' && !colsSC().some(c => c.id === k)));
-        const aba = (k, rot, num, cor, dica) => `<button class="le-ficha${SC.ficha === k ? ' on' : ''}" role="tab" aria-selected="${SC.ficha === k}" data-ficha="${esc(k)}" style="--fc:${cor}" title="${esc(dica)}">${rot} <b>${numSC(num)}</b></button>`;
+        const aba = (k, rot, num, cor, dica, nObras) => `<button class="le-ficha${SC.ficha === k ? ' on' : ''}" role="tab" aria-selected="${SC.ficha === k}" data-ficha="${esc(k)}" style="--fc:${cor}" title="${esc(dica)}">${rot} <b>${numSC(num)}</b>${rotuloObras(num, nObras)}</button>`;
         el.hidden = false;
-        el.innerHTML = aba('', principal ? '📥 A organizar' : '✅ Tudo organizado', principal, '#e5e7eb', 'Lista principal: tudo que ainda não foi guardado numa ficha')
-            + ordem.map(k => aba(k, esc(nomeFicha(k)), n.get(k), corFicha(k), 'Itens guardados na ficha ' + nomeFicha(k) + ' (botão direito → ↩ Devolver à lista principal)')).join('')
+        el.innerHTML = aba('', principal ? '📥 A organizar' : '✅ Tudo organizado', principal, '#e5e7eb', 'Lista principal: tudo que ainda não foi guardado numa ficha', obrasPrincipal.size)
+            + ordem.map(k => aba(k, esc(nomeFicha(k)), n.get(k), corFicha(k), 'Itens guardados na ficha ' + nomeFicha(k) + ' (botão direito → ↩ Devolver à lista principal)', (obras.get(k) || new Set()).size)).join('')
             + aba('*', '∑ Tudo', E.canais.length, '#64748b', 'Todos os itens, organizados ou não')
             + (principal || !n.size ? '' : '<span class="le-ficha-ok">🎉 lista principal vazia: tudo no lugar!</span>')
             + (jaFeitos.length ? `<button class="le-bt le-ficha-rv" data-ficha-rv title="Os itens que você já tinha revisado (✔) e direcionado antes do fichário existir vão cada um para a ficha da sua rota">🗂 Guardar nas fichas os ${numSC(jaFeitos.length)} já revisados ✔</button>` : '')
@@ -1913,7 +1917,8 @@
         const e = SC.modo.envio, cols = colsSC();
         const n = { novos: 0, pendentes: 0, desviados: 0 };
         n.revisar = 0; const rvs = e.revisados || {};
-        E.canais.forEach(c => { const r = rotaSC(c); if (!rvs[L.chaveSC(c)]) n.revisar++; if (r.novo) n.novos++; if (r.motivo === 'pendente') n.pendentes++; if (r.motivo === 'manual' || r.motivo === 'regra' || r.motivo === 'ignorar') n.desviados++; });
+        const ob = { novos: new Set(), pendentes: new Set(), desviados: new Set() };
+        E.canais.forEach(c => { const r = rotaSC(c); if (!rvs[L.chaveSC(c)]) n.revisar++; if (r.novo) { n.novos++; ob.novos.add(obraDe(c)); } if (r.motivo === 'pendente') { n.pendentes++; ob.pendentes.add(obraDe(c)); } if (r.motivo === 'manual' || r.motivo === 'regra' || r.motivo === 'ignorar') { n.desviados++; ob.desviados.add(obraDe(c)); } });
         const sug = L.sugerirRegras(E.canais, e).slice(0, 3);
         el.hidden = false;
         const gr = SC.modo.grupo;
@@ -1921,7 +1926,7 @@
         const cab = gr ? `grupo <b>${esc(gr)}</b> → <b>${esc(rotaGr ? (rotaGr.destino === 'ignorar' ? 'fica de fora' : L.destinoTexto(rotaGr.destino, cols)) : 'sem rota')}</b>`
             : e.tipoLista === 'mista' ? `<b>lista mista</b> · ${e.rotas.length} rotas por grupo` : `padrão → <b>${esc(L.destinoTexto(e.destino, cols))}</b>`;
         el.innerHTML = `<b>🔀 SIDECHAIN</b><span>${esc(e.nome)} · ${cab}</span>
-          <div class="le-chips">${[['', 'Todos'], ['novos', `🔔 Novos ${n.novos}`], ['pendentes', `⏳ Esperando ${n.pendentes}`], ['desviados', `Desviados ${n.desviados}`], ['padrao', e.tipoLista === 'mista' ? 'Pela rota' : 'No padrão'], ['revisar', `⬜ Falta revisar ${n.revisar}`], ['revisados', `✔ Revisados ${E.canais.length - n.revisar}`]].map(([k, t]) => `<button class="le-chip ${SC.filtro === k ? 'on' : ''}" data-sc-filtro="${k}">${t}</button>`).join('')}</div>
+          <div class="le-chips">${[['', 'Todos'], ['novos', `🔔 Novos ${n.novos}${rotuloObras(n.novos, ob.novos.size)}`], ['pendentes', `⏳ Esperando ${n.pendentes}${rotuloObras(n.pendentes, ob.pendentes.size)}`], ['desviados', `Desviados ${n.desviados}${rotuloObras(n.desviados, ob.desviados.size)}`], ['padrao', e.tipoLista === 'mista' ? 'Pela rota' : 'No padrão'], ['revisar', `⬜ Falta revisar ${n.revisar}`], ['revisados', `✔ Revisados ${E.canais.length - n.revisar}`]].map(([k, t]) => `<button class="le-chip ${SC.filtro === k ? 'on' : ''}" data-sc-filtro="${k}">${t}</button>`).join('')}</div>
           <button class="le-bt" id="le-sc-rev" title="Marca os itens marcados (caixinhas) como revisados: fica gravado e aparece ✔ na próxima vez (R)">✔ Revisados</button>
           <button class="le-bt" id="le-sc-desrev" title="Tira o ✔ dos itens marcados">⬜ Tirar ✔</button>
           <button class="le-bt" id="le-sc-gravar" title="Grava agora tudo o que você fez (rotas, revisados, ajustes) e continua aqui">💾 Salvar progresso${SC.sujo ? ' ●' : ''}</button>
@@ -2503,6 +2508,9 @@
 .le-chips{display:flex;flex-wrap:wrap;gap:6px}
 .le-chip{padding:5px 10px;border-radius:999px;background:#161b24;color:#cbd5e1;font-size:12px;font-weight:700;border:1px solid transparent}
 .le-chip small{color:#6b7480;font-weight:600;margin-left:4px}
+.le-obras{margin-left:5px;padding:1px 6px;border-radius:8px;background:rgba(255,255,255,.08);color:#cbd5e1!important;font-size:10.5px;font-weight:700}
+.le-filtros-ativos{display:flex;flex-direction:column;gap:6px;margin:0 0 10px;padding:8px 10px;border-radius:9px;background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.45);color:#fde68a;font-size:11.5px;line-height:1.35}
+.le-filtros-ativos .le-bt{align-self:flex-start;border-color:#fbbf24;color:#fde68a}
 .le-chip.on{background:#102a31;color:#67e8f9;border-color:#1f5560}.le-chip.on small{color:#67e8f9}
 .le-chip.rosa.on{background:#2a1020;color:#ff7ac0;border-color:#5a1f40}
 .le-meio{display:flex;flex-direction:column;min-width:0;min-height:0}
@@ -2816,17 +2824,37 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
             return `<div class="le-lista"><div><b>${esc(l.nome)}</b><small>${esc(l.formato.toUpperCase())} · ${cs.length} canais · ${testados ? `<span style="color:#4ade80">${vivos} vivos</span>` : '<span style="color:#fbbf24">não testada</span>'}</small></div><button data-tirar-lista="${esc(l.id)}" title="Fechar a lista" aria-label="Fechar a lista ${esc(l.nome)}">✕</button></div>`;
         }).join('');
     }
+    // tudo o que está escondendo itens agora (lateral + busca), em palavras
+    const FILTRO_NOME = { soVivos: 'Só vivos', semLogo: 'Sem logo', semGuia: 'Sem guia', semCategoria: 'Sem categoria', duplicados: 'Duplicados', quarentena: 'Quarentena', naStudio: 'Já na Studio' };
+    const CAMPO_NOME = { naturezas: 'Tipo de item', generos: 'Gênero', grupos: 'Grupo', idiomas: 'Idioma', tipos: 'Tipo', paises: 'País', status: 'Status' };
+    function filtrosLigados() {
+        const a = [];
+        if (E.f.busca && E.f.busca.trim()) a.push('busca "' + E.f.busca.trim() + '"');
+        Object.keys(FILTRO_NOME).forEach(k => { if (E.f[k]) a.push(FILTRO_NOME[k]); });
+        Object.keys(CAMPO_NOME).forEach(k => { if (E.f[k] && E.f[k].size) a.push(CAMPO_NOME[k] + ': ' + [...E.f[k]].map(v => v === '?' ? 'sem info' : v).join(', ')); });
+        return a;
+    }
+    function limparFiltros() {
+        Object.keys(CAMPO_NOME).forEach(k => { if (E.f[k] && E.f[k].clear) E.f[k].clear(); });
+        Object.keys(FILTRO_NOME).forEach(k => { E.f[k] = false; });
+        E.f.busca = ''; const b = $('#le-busca'); if (b) b.value = '';
+        desenharFiltros(); desenharTabela();
+    }
     function desenharFiltros() {
         const el = $('#le-filtros'); if (!el) return;
         filtrados();
         const C = E.cont;
         const grupo = (rot, campo, mapa, rotulos = {}) => {
             const ops = [...mapa.entries()].sort((a, b) => b[1] - a[1]).slice(0, campo === 'grupos' ? 30 : campo === 'generos' ? 24 : 14);
+            // o que está LIGADO aparece sempre (antes um filtro fora dos primeiros da lista ficava ligado e invisível: não dava para desligar)
+            E.f[campo].forEach(k => { if (!ops.some(o => o[0] === k)) ops.push([k, mapa.get(k) || 0]); });
             if (ops.length < 2 && !E.f[campo].size) return '';
             return `<div style="margin-bottom:10px"><div class="le-dica" style="margin-bottom:5px">${esc(rot)}</div><div class="le-chips">${ops.map(([k, n]) => `<button class="le-chip ${E.f[campo].has(k) ? 'on' : ''}" data-f="${campo}" data-v="${esc(k)}">${esc(rotulos[k] || (k === '?' ? 'sem info' : k))}<small>${n}</small></button>`).join('')}</div></div>`;
         };
         const topo = (m, n) => { if (!m) return new Map(); const arr = [...m].sort((a, b) => b[1] - a[1]); const keep = arr.slice(0, n); arr.slice(n).forEach(x => { if (E.f.generos.has(x[0]) || E.f.grupos.has(x[0])) keep.push(x); }); return new Map(keep); };
+        const ativos = filtrosLigados();
         el.innerHTML = `
+          ${ativos.length ? `<div class="le-filtros-ativos"><span>🔎 <b>${ativos.length}</b> filtro${ativos.length > 1 ? 's' : ''} ligado${ativos.length > 1 ? 's' : ''}: ${esc(ativos.join(' · '))}</span><button class="le-bt" data-limpar-filtros title="Desliga todos os filtros e a busca (mostra a lista inteira)">✖ Limpar filtros</button></div>` : ''}
           <div class="le-chips" style="margin-bottom:10px">
             <button class="le-chip rosa ${E.f.soVivos ? 'on' : ''}" data-t="soVivos">Só vivos</button>
             <button class="le-chip ${E.f.semLogo ? 'on' : ''}" data-t="semLogo">Sem logo</button>
@@ -2991,7 +3019,8 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
         if (r) {
             const s = E.cont.status;
             const vivos = (s.get('vivo') || 0) + (s.get('lento') || 0) + (s.get('pede-ua') || 0);
-            r.innerHTML = `<span><b>${E.visiveis.length}</b> de ${E.canais.length} canais</span><span><b style="color:#4ade80">${vivos}</b> vivos</span><span><b style="color:#f87171">${(s.get('morto') || 0) + (s.get('bloqueado') || 0)}</b> com problema</span><span><b style="color:#a78bfa">${[...E.cont.chaves.values()].filter(n => n > 1).length}</b> canais com cópia</span><span><b style="color:#67e8f9">${E.sel.size}</b> selecionados</span>`;
+            const nObras = contarObras(E.visiveis), nAtivos = filtrosLigados().length;
+            r.innerHTML = `<span><b>${E.visiveis.length}</b> de ${E.canais.length} canais${nObras < E.visiveis.length ? ` · <b>${nObras}</b> obra${nObras > 1 ? 's' : ''}` : ''}${nAtivos ? ` · <b style="color:#fbbf24">${nAtivos} filtro${nAtivos > 1 ? 's' : ''} ligado${nAtivos > 1 ? 's' : ''}</b>` : ''}</span><span><b style="color:#4ade80">${vivos}</b> vivos</span><span><b style="color:#f87171">${(s.get('morto') || 0) + (s.get('bloqueado') || 0)}</b> com problema</span><span><b style="color:#a78bfa">${[...E.cont.chaves.values()].filter(n => n > 1).length}</b> canais com cópia</span><span><b style="color:#67e8f9">${E.sel.size}</b> selecionados</span>`;
         }
     }
     function pintarJanela() {
@@ -3634,6 +3663,7 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
             if (t.dataset.logo) return abrirLogo(E.canais.find(c => c.id === t.dataset.logo));
             if (t.dataset.f) { const s = E.f[t.dataset.f]; s.has(t.dataset.v) ? s.delete(t.dataset.v) : s.add(t.dataset.v); desenharFiltros(); desenharTabela(); return; }
             if (t.dataset.t) { E.f[t.dataset.t] = !E.f[t.dataset.t]; desenharFiltros(); desenharTabela(); return; }
+            if (t.dataset.limparFiltros != null) return limparFiltros();
             if (t.dataset.subir) return moverNaNova(+t.dataset.subir, -1);
             if (t.dataset.descer) return moverNaNova(+t.dataset.descer, 1);
             if (t.dataset.tirar) return tirarDaNova(+t.dataset.tirar);
