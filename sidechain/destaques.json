@@ -1,0 +1,36 @@
+{
+ "versao": 1,
+ "em": "2026-12-01T17:10:08.403Z",
+ "itens": [
+  {
+   "colecao": "cartoons",
+   "k": "s|a casa magica da doozie",
+   "nome": "A Casa Mágica da Doozie",
+   "ordem": 7
+  },
+  {
+   "colecao": "animes",
+   "k": "s|a returners magic should be special",
+   "nome": "A Returners Magic Should Be Special",
+   "ordem": 9
+  },
+  {
+   "colecao": "filmes",
+   "k": "f|tmdb3104",
+   "nome": "...E Frankenstein Criou a Mulher",
+   "ordem": 13
+  },
+  {
+   "colecao": "filmes",
+   "k": "f|tmdb681",
+   "nome": "007 Os Diamantes São Eternos",
+   "ordem": 14
+  },
+  {
+   "colecao": "filmes",
+   "k": "f|tmdb1171693",
+   "nome": "[L] (2024)",
+   "ordem": 15
+  }
+ ]
+}
