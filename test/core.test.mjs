@@ -694,3 +694,22 @@ test('archive.org: pastas numeradas viram temporadas; link de pasta importa só 
     const dl = C.itemDoArchive({ metadata: { identifier: 'd' }, files: [{ name: 'Dublado/Ep 1.mp4' }, { name: 'Legendado/Ep 1.mp4' }] }, 'd');
     assert.equal(dl.temporadas.length, 1);
 });
+
+test('📂 archive.org: cada arquivo de uma pasta vira um item (livros, ROMs, filmes)', () => {
+    const o = (name) => ({ name, source: 'original' }), d = (name) => ({ name, source: 'derivative' });
+    const meta = { metadata: { identifier: 'gibis' }, files: [
+        o('Mônica 001.pdf'), d('Mônica 001.epub'), d('Mônica 001_text.pdf'), d('Mônica 001_jp2.zip'), d('Mônica 001_djvu.txt'),
+        o('Cascão 002.pdf'), o('Cascão 002.cbz'), o('Extras/Capa.jpg'),
+        o('Jogos/Super Mario World (USA).sfc'), o('Jogos/Sonic (World).md'), d('Jogos/Sonic (World)_archive.zip'),
+        o('Filmes/Popeye (1933).mp4'), d('Filmes/Popeye (1933).ia.mp4'), o('Filmes/Betty Boop.mp4')] };
+    const livros = C.itensDaPastaArchive(meta, 'gibis', { tipo: 'livro' });
+    assert.deepEqual(livros.map(l => l.nome), ['Cascão 002', 'Mônica 001']);
+    assert.equal(livros[0].links.length, 2);                        // PDF + CBZ de reserva
+    assert.match(livros[1].links[0], /M%C3%B4nica%20001\.pdf$/);
+    assert.match(livros[1].capa, /_jp2\.zip\/.*_0000\.jp2&ext=jpg/); // tem as páginas: capa = 1ª página
+    const roms = C.itensDaPastaArchive(meta, 'gibis', { tipo: 'jogo', pasta: 'Jogos' });
+    assert.equal(roms.length, 2);
+    const filmes = C.itensDaPastaArchive(meta, 'gibis', { tipo: 'video', pasta: 'Filmes' });
+    assert.equal(filmes.length, 2);
+    assert.equal(filmes.find(f => /Popeye/.test(f.nome)).ano, 1933);
+});

@@ -773,6 +773,71 @@
         });
     }
 
+    /**
+     * 📂 Um item (ou uma PASTA) do archive.org com VÁRIOS arquivos → um item por arquivo (Adicionar rápido).
+     *   livro: PDF/EPUB/CBZ/CBR… (o mesmo livro em dois formatos vira 1 item com reserva; derivados do archive
+     *          como _text.pdf, _lcp.epub e _bw.pdf ficam de fora) · capa = 1ª página quando o archive tem as páginas
+     *   jogo:  ROMs (o console sai da extensão depois, no prepararJogoEmMassa)
+     *   video: cada vídeo vira um filme/desenho (o mesmo vídeo em vários formatos fica 1)
+     * → [{ nome, links, capa?, ano? }]  (vazio quando não há arquivos do tipo)
+     */
+    function itensDaPastaArchive(meta, id, opts = {}) {
+        id = id || (meta && meta.metadata && meta.metadata.identifier);
+        const pasta = opts.pasta ? String(opts.pasta).replace(/^\/+|\/+$/g, '') : '';
+        const todos = ((meta && meta.files) || []).filter(f => f && f.name && (!pasta || f.name.startsWith(pasta + '/')));
+        const nomes = new Set(todos.map(f => f.name));
+        const originais = todos.some(f => f.source) ? todos.filter(f => f.source === 'original') : todos;
+        const link = n => 'https://archive.org/download/' + encodeURIComponent(id) + '/' + n.split('/').map(encodeURIComponent).join('/');
+        const semExt = n => n.replace(/\.[a-z0-9]{2,5}$/i, '');
+        const bonito = n => semExt(n.split('/').pop()).replace(/[_]+/g, ' ').replace(/\s+/g, ' ').trim();
+        const ordem = (a, b) => a.localeCompare(b, 'pt', { numeric: true });
+        const tipo = opts.tipo || 'livro';
+        if (tipo === 'livro') {
+            const DERIVADO = /(_text\.pdf|_bw\.pdf|_lcp\.epub|_daisy\.zip|_djvu\.txt|_djvu\.xml|_chocr\.html\.gz|_hocr\.html|_jp2\.zip|_page_numbers\.json|_hocr_pageindex\.json\.gz|_hocr_searchtext\.txt\.gz)$/i;
+            const porBase = new Map();
+            for (const f of originais) {
+                if (DERIVADO.test(f.name)) continue;
+                const fmt = FORMATOS_LIVRO.findIndex(x => x.re.test(f.name)); if (fmt < 0) continue;
+                const b = semExt(f.name);
+                if (!porBase.has(b)) porBase.set(b, []);
+                porBase.get(b).push({ n: f.name, fmt });
+            }
+            return [...porBase.keys()].sort(ordem).map(b => {
+                const arqs = porBase.get(b).sort((x, y) => x.fmt - y.fmt);
+                const jp2 = b + '_jp2.zip', raiz = b.split('/').pop();
+                return limparVazios({
+                    nome: bonito(b),
+                    links: arqs.map(a => link(a.n)),
+                    capa: nomes.has(jp2) ? link(jp2) + '/' + encodeURIComponent(raiz + '_jp2') + '%2F' + encodeURIComponent(raiz + '_0000.jp2') + '&ext=jpg&scale=4' : undefined
+                });
+            });
+        }
+        if (tipo === 'jogo') {
+            return originais.filter(f => EXT_ROM.test(f.name) && !/_(jp2|archive)\.zip$/i.test(f.name)).map(f => f.name).sort(ordem)
+                .map(n => ({ nome: bonito(n), links: [link(n)] }));
+        }
+        if (tipo === 'video') {
+            const peso = n => (/\.mp4$/i.test(n) ? (/\.ia\.mp4$/i.test(n) ? 2 : 3) : /\.(mkv|webm)$/i.test(n) ? 1 : 0);
+            const porBase = new Map();
+            for (const f of todos.filter(f => RE_ARCHIVE_VIDEO.test(f.name))) {
+                const b = f.name.replace(/\.(ia\.)?[a-z0-9]+$/i, '').replace(/_512kb$/i, '').toLowerCase();
+                const at = porBase.get(b); if (!at || peso(f.name) > peso(at)) porBase.set(b, f.name);
+            }
+            // com o que o nome do arquivo diz (S01E02 etc.): episódios da mesma série ainda se juntam numa série só
+            return [...porBase.values()].sort(ordem).map(n => { const info = analisarNome(n.split('/').pop()); return Object.assign({}, info, { nome: info.nome || bonito(n), links: [link(n)] }); });
+        }
+        return [];
+    }
+    async function importarItensArchive(link, fetchFn, opts = {}) {
+        const id = idDoArchive(link) || String(link).trim();
+        const f = fetchFn || (typeof fetch === 'function' ? fetch : null);
+        const r = await f('https://archive.org/metadata/' + encodeURIComponent(id));
+        if (!r.ok) throw new Error('Internet Archive respondeu ' + r.status + ' para ' + id);
+        const meta = await r.json();
+        if (!meta || !meta.metadata) throw new Error('Item "' + id + '" não existe no Internet Archive');
+        return itensDaPastaArchive(meta, id, Object.assign({ pasta: pastaDoArchive(link) }, opts));
+    }
+
     async function importarArchive(idOuLink, fetchFn, opts) {
         const id = idDoArchive(idOuLink) || String(idOuLink).trim();
         // link de PASTA (…/download/<id>/Temporada 2/): só os vídeos dela
@@ -2316,7 +2381,7 @@
         linkValido, nomeDoLink, idDoArchive, ehLinkDePaginaDoBot,
         qualidadeDoTexto, audiosDo, ordenarCopias, CRITERIOS_COPIAS, CLASSIFICACOES, QUALIDADES, analisarNome, lerM3U, lerTextoColado, agruparEntradas, gerarM3U, discosChd,
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
-        itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
+        itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
         refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, midiasScreenScraper, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
