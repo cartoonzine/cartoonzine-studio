@@ -25,5 +25,88 @@
   "bannerOk": true,
   "posFundo": 0,
   "bannerLogo": "https://image.tmdb.org/t/p/w500/nKy5U2df7ipiwE8JmKOFZqwHwHW.png",
-  "_rascunho": true
+  "temporadas": [
+    {
+      "numero": 1,
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "Something's Going Around",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x01%20-%20Something's%20Going%20Around.mp4"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Three Men and an Egon",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x02%20-%20Three%20Men%20and%20an%20Egon.mp4"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "The Joke's on Ray",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%204x03%20-%20The%20Joke's%20on%20Ray.mp4"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Elementary My Dear Winston",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x03%20-%20Elementary%20My%20Dear%20Winston.mp4"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "If I Were a Witch Man",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x04%20-%20If%20I%20Were%20a%20Witch%20Man.mp4"
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Partners in Slime",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x05%20-%20Partners%20in%20Slime.mp4"
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "Future Tense",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x06%20-%20Future%20Tense.mp4"
+          ]
+        },
+        {
+          "numero": 8,
+          "titulo": "Jailbusters",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x07%20-%20Jailbusters.mp4"
+          ]
+        },
+        {
+          "numero": 9,
+          "titulo": "Live! From Al Capone's Tomb",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x08%20-%20Live!%20From%20Al%20Capone's%20Tomb.mp4"
+          ]
+        },
+        {
+          "numero": 16,
+          "titulo": "Deja Boo (30 min)",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%206x16%20-%20Deja%20Boo%20(30%20min).mp4"
+          ]
+        },
+        {
+          "numero": 17,
+          "titulo": "Deja Boo (60 min)",
+          "links": [
+            "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%206x16%20-%20Deja%20Boo%20(60%20min).mp4"
+          ]
+        }
+      ]
+    }
+  ]
 }
