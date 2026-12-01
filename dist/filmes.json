@@ -10,6 +10,7 @@
     "anime"
    ],
    "destaque": true,
+   "destaqueOrdem": 1,
    "bgImg": "banner",
    "bgPosY": 74,
    "studio": "filmes/mazinger-z-infinity",

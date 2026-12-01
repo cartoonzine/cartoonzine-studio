@@ -4,6 +4,20 @@
  "nome": "Inglês",
  "channels": [
   {
+   "title": "Adventure Time 24H",
+   "desc": "🔴 LIVE: FULL EPISODES | Adventure Time: Distant Lands | @AdventureTime  ⁩",
+   "genre": [
+    "Aventura"
+   ],
+   "destaque": true,
+   "destaqueOrdem": 12,
+   "logo": "https://i.ytimg.com/vi/X8rdQbshiRs/hqdefault.jpg?v=6aff5150",
+   "studio": "youtoon/ingles/adventure-time-24h",
+   "url": "https://www.youtube.com/channel/UCFuU-5B1eKAWaTeLUu3JuyA/live",
+   "idioma": "en",
+   "group": "Desenhos 24H"
+  },
+  {
    "title": "Adventure Time",
    "desc": "Canal oficial de Adventure Time no YouTube: episódios sem parar.",
    "genre": [
@@ -72,18 +86,6 @@
    "logo": "https://i.ytimg.com/vi/vOLUfqPdzgw/hqdefault.jpg",
    "studio": "youtoon/ingles/adventure-time-new-videos-adventure-time",
    "url": "https://www.youtube.com/playlist?list=PLNRIpq3d76AzQ-kyDf34xx1nK5ZIBYxPi",
-   "idioma": "en",
-   "group": "Desenhos 24H"
-  },
-  {
-   "title": "Adventure Time 24H",
-   "desc": "🔴 LIVE: FULL EPISODES | Adventure Time: Distant Lands | @AdventureTime  ⁩",
-   "genre": [
-    "Aventura"
-   ],
-   "logo": "https://i.ytimg.com/vi/X8rdQbshiRs/hqdefault.jpg?v=6aff5150",
-   "studio": "youtoon/ingles/adventure-time-24h",
-   "url": "https://www.youtube.com/channel/UCFuU-5B1eKAWaTeLUu3JuyA/live",
    "idioma": "en",
    "group": "Desenhos 24H"
   },

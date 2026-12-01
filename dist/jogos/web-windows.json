@@ -11,6 +11,7 @@
     "RPG"
    ],
    "destaque": true,
+   "destaqueOrdem": 2,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/9fa0bb67ba754c1b4e5921c3bc837ceb.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256978016/movie_max_vp9.webm?t=1698177291",
    "logo": "https://cdn2.steamgriddb.com/logo/9fa0bb67ba754c1b4e5921c3bc837ceb.png",
@@ -42,6 +43,7 @@
     "Guerra"
    ],
    "destaque": true,
+   "destaqueOrdem": 4,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/4e714dc795dc50b932e2a837e3efc472.png",
    "logo": "https://cdn2.steamgriddb.com/logo/4e714dc795dc50b932e2a837e3efc472.png",
    "bgImg": "banner",
@@ -69,6 +71,7 @@
     "role-playing"
    ],
    "destaque": true,
+   "destaqueOrdem": 8,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/a15612aee1f0b2fdf1768df0d2688bd1.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256660296/movie_max.webm?t=1454099186",
    "logo": "https://cdn2.steamgriddb.com/logo/a15612aee1f0b2fdf1768df0d2688bd1.png",
@@ -91,33 +94,6 @@
    "controls": "gamepad"
   },
   {
-   "title": "Taiko no Tatsujin",
-   "desc": "Acompanhe os carismáticos e coloridos tambores irmãos, Don-chan e Katsu-chan, em um universo vibrante onde o ritmo musical é a alma de tudo. O objetivo do jogador é simples, mas desafiador: dominar a arte do tradicional tambor japonês (Taiko) acertando notas frenéticas ao som de um catálogo musical massivo. O repertório mistura clássicos dos videogames, aberturas de animes famosos, músicas Vocaloid, clássicos da música erudita e sucessos do J-Pop.",
-   "year": 2022,
-   "genre": [
-    "Musical",
-    "Ritmo"
-   ],
-   "destaque": true,
-   "bannerlogo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
-   "logo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
-   "bgImg": "banner",
-   "bgPosY": 0,
-   "studio": "jogos-web/web-windows/taiko-no-tatsujin",
-   "url": "https://cjdgrevival.com/",
-   "thumb": "https://store-images.s-microsoft.com/image/apps.29856.13744419880759751.76c7be28-be8f-493a-80e6-4c0af4541010.1d928aed-e13a-47f7-9951-da8a72fabb3a",
-   "bannerThumb": "https://cms-assets.xboxservices.com/assets/3b/47/3b473d87-7723-40fb-a75d-a39eb23a5dd9.png?n=XB_ww_TaikoDF_DLC_TMP_SuperHeroArt_3840x2160.png&q=90&o=f&w=480&h=270",
-   "console": "web-windows",
-   "players": 2,
-   "core": "web",
-   "aparelhos": [
-    "tv",
-    "pc"
-   ],
-   "web": true,
-   "license": "livre"
-  },
-  {
    "title": "Terraria",
    "desc": "Terraria é um jogo de ação e aventura 2D em mundo aberto para um ou mais jogadores. O jogador acorda em um mundo gerado proceduralmente, composto por florestas, desertos, oceanos, cavernas e ruínas. Sobrevivência e exploração são os objetivos imediatos: coletar materiais, criar ferramentas e construir um abrigo antes do anoitecer, quando criaturas mais fortes começam a vagar. A progressão no jogo surge da exploração cada vez mais profunda e distante, da localização de recursos raros e do confronto com chefes poderosos que dão acesso a novos materiais e áreas. Derrotar um certo chefe no submundo transforma o mundo em um estado mais perigoso, conhecido como Modo Difícil, introduzindo inimigos mais fortes, novos minérios e biomas adicionais.\n\nA jogabilidade gira em torno de mineração, criação, construção e combate. A maioria dos blocos de terreno, plantas e mobílias podem ser minerados e colocados, e centenas de receitas de criação transformam madeira, minérios e itens obtidos de monstros em equipamentos, ferramentas, armas, móveis e veículos. A interface de criação mostra todas as receitas disponíveis nas estações próximas ao jogador. Os equipamentos abrangem arquétipos de combate corpo a corpo, à distância, mágicos e de invocação, com acessórios que concedem mobilidade e utilidade. Chefes e eventos recompensam com materiais exclusivos que desbloqueiam a próxima camada de receitas e exploração.",
    "year": 2011,
@@ -127,6 +103,7 @@
     "construção e gerenciamento em mundo aberto ."
    ],
    "destaque": true,
+   "destaqueOrdem": 10,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/af922fd52975aee0083fb8e0ba9c1d64.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256785003/movie_max_vp9.webm?t=1589654781",
    "logo": "https://cdn2.steamgriddb.com/logo/af922fd52975aee0083fb8e0ba9c1d64.png",
@@ -529,6 +506,32 @@
    "thumb": "https://gamesdb-images.launchbox.gg/r2_587b9a87-9011-4ae5-b016-fdf0decb37c8.png",
    "bannerThumb": "https://images.launchbox-app.com//b3453545-543e-442c-80ec-305fec9d845e.jpg",
    "console": "web-windows",
+   "core": "web",
+   "aparelhos": [
+    "tv",
+    "pc"
+   ],
+   "web": true,
+   "license": "livre"
+  },
+  {
+   "title": "Taiko no Tatsujin",
+   "desc": "Acompanhe os carismáticos e coloridos tambores irmãos, Don-chan e Katsu-chan, em um universo vibrante onde o ritmo musical é a alma de tudo. O objetivo do jogador é simples, mas desafiador: dominar a arte do tradicional tambor japonês (Taiko) acertando notas frenéticas ao som de um catálogo musical massivo. O repertório mistura clássicos dos videogames, aberturas de animes famosos, músicas Vocaloid, clássicos da música erudita e sucessos do J-Pop.",
+   "year": 2022,
+   "genre": [
+    "Musical",
+    "Ritmo"
+   ],
+   "bannerlogo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
+   "bgImg": "banner",
+   "bgPosY": 0,
+   "studio": "jogos-web/web-windows/taiko-no-tatsujin",
+   "url": "https://cjdgrevival.com/",
+   "thumb": "https://store-images.s-microsoft.com/image/apps.29856.13744419880759751.76c7be28-be8f-493a-80e6-4c0af4541010.1d928aed-e13a-47f7-9951-da8a72fabb3a",
+   "bannerThumb": "https://cms-assets.xboxservices.com/assets/3b/47/3b473d87-7723-40fb-a75d-a39eb23a5dd9.png?n=XB_ww_TaikoDF_DLC_TMP_SuperHeroArt_3840x2160.png&q=90&o=f&w=480&h=270",
+   "console": "web-windows",
+   "players": 2,
    "core": "web",
    "aparelhos": [
     "tv",

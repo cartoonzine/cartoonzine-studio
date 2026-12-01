@@ -10,6 +10,7 @@
     "RPG"
    ],
    "destaque": true,
+   "destaqueOrdem": 2,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/9fa0bb67ba754c1b4e5921c3bc837ceb.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256978016/movie_max_vp9.webm?t=1698177291",
    "logo": "https://cdn2.steamgriddb.com/logo/9fa0bb67ba754c1b4e5921c3bc837ceb.png",
@@ -41,6 +42,7 @@
     "Guerra"
    ],
    "destaque": true,
+   "destaqueOrdem": 4,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/4e714dc795dc50b932e2a837e3efc472.png",
    "logo": "https://cdn2.steamgriddb.com/logo/4e714dc795dc50b932e2a837e3efc472.png",
    "bgImg": "banner",
@@ -68,6 +70,7 @@
     "Tiro"
    ],
    "destaque": true,
+   "destaqueOrdem": 6,
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--duke-nukem-3d--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--duke-nukem-3d--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--duke-nukem-3d--logo.png",
@@ -92,37 +95,6 @@
    "repo": "https://github.com/digitalcybersoft/eduke32-wasm"
   },
   {
-   "title": "Gran Turismo 4",
-   "desc": "Gran Turismo está de volta com uma enorme variedade de carros, incluindo o Ford Modelo T, o Tank Car do Jay Leno e alguns dos famosos carros de Le Mans de todas as épocas. GT4 conta com pistas totalmente novas, incluindo o famoso Nürburgring, além de pistas em locais icônicos como Paris, o Grand Canyon e muitos outros. Há um novo Modo Foto em GT4, onde você pode tirar fotos de replays salvos ou durante a corrida e salvá-las no seu cartão de memória ou em um dispositivo de armazenamento USB. Há também um novo Modo B-Spec, onde você assume o papel de gerente de corrida, ou seja, deixa o computador fazer o trabalho, o que é útil para corridas de longa duração.",
-   "year": 2004,
-   "genre": [
-    "Corrida",
-    "Racing",
-    "simulador de carro"
-   ],
-   "destaque": true,
-   "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--logo.png",
-   "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--video.mp4",
-   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--logo.png",
-   "bgImg": "banner",
-   "bgPosY": 100,
-   "studio": "jogos-web/web-ps2/gran-turismo-4",
-   "url": "https://granturismo4.online/",
-   "thumb": "https://images.launchbox-app.com//5654012a-2918-4d54-b075-daf3532155e2.jpg",
-   "bannerThumb": "https://images.launchbox-app.com//909470c2-dace-490e-b1f8-f9b911f0c1bc.jpg",
-   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--video.mp4",
-   "previewThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--previa.png",
-   "console": "web-ps2",
-   "players": 2,
-   "core": "web",
-   "aparelhos": [
-    "tv",
-    "pc"
-   ],
-   "web": true,
-   "license": "autorizada"
-  },
-  {
    "title": "Stardew Valley",
    "desc": "Stardew Valley é um videogame RPG de simulação desenvolvido por Eric \"ConcernedApe\" Barone. Os jogadores assumem o papel de um personagem que herda a fazenda dilapidada de seu falecido avô em um lugar conhecido como Stardew Valley. O jogo foi lançado para Windows em fevereiro de 2016 antes de ser portado para outras plataformas. Stardew Valley é aberto, permitindo aos jogadores cultivar, criar gado, pescar, cozinhar, minerar, forragear e socializar com os habitantes da cidade, incluindo a capacidade de casar e ter filhos. Ele permite que até quatro jogadores joguem online juntos.\n\nBarone desenvolveu Stardew Valley sozinho ao longo de quatro anos e meio. Ele foi fortemente inspirado pela série Story of Seasons e pelo jogo Harvest Moon, com acréscimos para resolver algumas das deficiências desses jogos. Ele usou isso como um exercício para melhorar suas próprias habilidades de programação e design de jogos. O estúdio britânico Chucklefish abordou Barone no meio do desenvolvimento com a oferta de publicar o jogo, permitindo que ele se concentrasse mais em completá-lo.\n\nStardew Valley foi citado como um dos maiores videogames de todos os tempos, com elogios direcionados à sua música, personagens e qualidades relaxantes. Yasuhiro Wada, o criador de Story of Seasons, também elogiou o jogo por reter a liberdade que entradas posteriores de sua série haviam perdido. O jogo foi um sucesso comercial, vendendo mais de 41 milhões de cópias até dezembro de 2024.",
    "year": 2016,
@@ -132,6 +104,7 @@
     "role-playing"
    ],
    "destaque": true,
+   "destaqueOrdem": 8,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/a15612aee1f0b2fdf1768df0d2688bd1.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256660296/movie_max.webm?t=1454099186",
    "logo": "https://cdn2.steamgriddb.com/logo/a15612aee1f0b2fdf1768df0d2688bd1.png",
@@ -154,33 +127,6 @@
    "controls": "gamepad"
   },
   {
-   "title": "Taiko no Tatsujin",
-   "desc": "Acompanhe os carismáticos e coloridos tambores irmãos, Don-chan e Katsu-chan, em um universo vibrante onde o ritmo musical é a alma de tudo. O objetivo do jogador é simples, mas desafiador: dominar a arte do tradicional tambor japonês (Taiko) acertando notas frenéticas ao som de um catálogo musical massivo. O repertório mistura clássicos dos videogames, aberturas de animes famosos, músicas Vocaloid, clássicos da música erudita e sucessos do J-Pop.",
-   "year": 2022,
-   "genre": [
-    "Musical",
-    "Ritmo"
-   ],
-   "destaque": true,
-   "bannerlogo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
-   "logo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
-   "bgImg": "banner",
-   "bgPosY": 0,
-   "studio": "jogos-web/web-windows/taiko-no-tatsujin",
-   "url": "https://cjdgrevival.com/",
-   "thumb": "https://store-images.s-microsoft.com/image/apps.29856.13744419880759751.76c7be28-be8f-493a-80e6-4c0af4541010.1d928aed-e13a-47f7-9951-da8a72fabb3a",
-   "bannerThumb": "https://cms-assets.xboxservices.com/assets/3b/47/3b473d87-7723-40fb-a75d-a39eb23a5dd9.png?n=XB_ww_TaikoDF_DLC_TMP_SuperHeroArt_3840x2160.png&q=90&o=f&w=480&h=270",
-   "console": "web-windows",
-   "players": 2,
-   "core": "web",
-   "aparelhos": [
-    "tv",
-    "pc"
-   ],
-   "web": true,
-   "license": "livre"
-  },
-  {
    "title": "Terraria",
    "desc": "Terraria é um jogo de ação e aventura 2D em mundo aberto para um ou mais jogadores. O jogador acorda em um mundo gerado proceduralmente, composto por florestas, desertos, oceanos, cavernas e ruínas. Sobrevivência e exploração são os objetivos imediatos: coletar materiais, criar ferramentas e construir um abrigo antes do anoitecer, quando criaturas mais fortes começam a vagar. A progressão no jogo surge da exploração cada vez mais profunda e distante, da localização de recursos raros e do confronto com chefes poderosos que dão acesso a novos materiais e áreas. Derrotar um certo chefe no submundo transforma o mundo em um estado mais perigoso, conhecido como Modo Difícil, introduzindo inimigos mais fortes, novos minérios e biomas adicionais.\n\nA jogabilidade gira em torno de mineração, criação, construção e combate. A maioria dos blocos de terreno, plantas e mobílias podem ser minerados e colocados, e centenas de receitas de criação transformam madeira, minérios e itens obtidos de monstros em equipamentos, ferramentas, armas, móveis e veículos. A interface de criação mostra todas as receitas disponíveis nas estações próximas ao jogador. Os equipamentos abrangem arquétipos de combate corpo a corpo, à distância, mágicos e de invocação, com acessórios que concedem mobilidade e utilidade. Chefes e eventos recompensam com materiais exclusivos que desbloqueiam a próxima camada de receitas e exploração.",
    "year": 2011,
@@ -190,6 +136,7 @@
     "construção e gerenciamento em mundo aberto ."
    ],
    "destaque": true,
+   "destaqueOrdem": 10,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/af922fd52975aee0083fb8e0ba9c1d64.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256785003/movie_max_vp9.webm?t=1589654781",
    "logo": "https://cdn2.steamgriddb.com/logo/af922fd52975aee0083fb8e0ba9c1d64.png",
@@ -823,6 +770,36 @@
    "license": "autorizada"
   },
   {
+   "title": "Gran Turismo 4",
+   "desc": "Gran Turismo está de volta com uma enorme variedade de carros, incluindo o Ford Modelo T, o Tank Car do Jay Leno e alguns dos famosos carros de Le Mans de todas as épocas. GT4 conta com pistas totalmente novas, incluindo o famoso Nürburgring, além de pistas em locais icônicos como Paris, o Grand Canyon e muitos outros. Há um novo Modo Foto em GT4, onde você pode tirar fotos de replays salvos ou durante a corrida e salvá-las no seu cartão de memória ou em um dispositivo de armazenamento USB. Há também um novo Modo B-Spec, onde você assume o papel de gerente de corrida, ou seja, deixa o computador fazer o trabalho, o que é útil para corridas de longa duração.",
+   "year": 2004,
+   "genre": [
+    "Corrida",
+    "Racing",
+    "simulador de carro"
+   ],
+   "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--logo.png",
+   "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--video.mp4",
+   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--logo.png",
+   "bgImg": "banner",
+   "bgPosY": 100,
+   "studio": "jogos-web/web-ps2/gran-turismo-4",
+   "url": "https://granturismo4.online/",
+   "thumb": "https://images.launchbox-app.com//5654012a-2918-4d54-b075-daf3532155e2.jpg",
+   "bannerThumb": "https://images.launchbox-app.com//909470c2-dace-490e-b1f8-f9b911f0c1bc.jpg",
+   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--video.mp4",
+   "previewThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--previa.png",
+   "console": "web-ps2",
+   "players": 2,
+   "core": "web",
+   "aparelhos": [
+    "tv",
+    "pc"
+   ],
+   "web": true,
+   "license": "autorizada"
+  },
+  {
    "title": "GTA3Web",
    "desc": "webport of gta 3/gta iii by woahhcrackers. Jogo livre (sem licença), hospedado sem propaganda no Cartoonzine Jogos.",
    "year": 2026,
@@ -1229,6 +1206,32 @@
    "thumb": "https://cdn2.steamgriddb.com/grid/74795ed1eea8eff2d2ead49ad13475b3.png",
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/aba53da2f6340a8b89dc96d09d0d0430.png",
    "console": "web-arcade",
+   "core": "web",
+   "aparelhos": [
+    "tv",
+    "pc"
+   ],
+   "web": true,
+   "license": "livre"
+  },
+  {
+   "title": "Taiko no Tatsujin",
+   "desc": "Acompanhe os carismáticos e coloridos tambores irmãos, Don-chan e Katsu-chan, em um universo vibrante onde o ritmo musical é a alma de tudo. O objetivo do jogador é simples, mas desafiador: dominar a arte do tradicional tambor japonês (Taiko) acertando notas frenéticas ao som de um catálogo musical massivo. O repertório mistura clássicos dos videogames, aberturas de animes famosos, músicas Vocaloid, clássicos da música erudita e sucessos do J-Pop.",
+   "year": 2022,
+   "genre": [
+    "Musical",
+    "Ritmo"
+   ],
+   "bannerlogo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
+   "bgImg": "banner",
+   "bgPosY": 0,
+   "studio": "jogos-web/web-windows/taiko-no-tatsujin",
+   "url": "https://cjdgrevival.com/",
+   "thumb": "https://store-images.s-microsoft.com/image/apps.29856.13744419880759751.76c7be28-be8f-493a-80e6-4c0af4541010.1d928aed-e13a-47f7-9951-da8a72fabb3a",
+   "bannerThumb": "https://cms-assets.xboxservices.com/assets/3b/47/3b473d87-7723-40fb-a75d-a39eb23a5dd9.png?n=XB_ww_TaikoDF_DLC_TMP_SuperHeroArt_3840x2160.png&q=90&o=f&w=480&h=270",
+   "console": "web-windows",
+   "players": 2,
    "core": "web",
    "aparelhos": [
     "tv",
