@@ -676,6 +676,7 @@ test('capa da temporada: vai para o cloud em cada episódio (seasonThumb) e o me
     const m = C.mesclarItem({ temporadas: [{ numero: 1, capa: 'https://img/t1.jpg', episodios: [] }] }, { temporadas: [{ numero: 1, episodios: [{ numero: 1, links: ['x'] }] }, { numero: 2, capa: 'https://img/t2.jpg', episodios: [] }] });
     assert.equal(m.temporadas[0].capa, 'https://img/t1.jpg');
     assert.equal(m.temporadas[1].capa, 'https://img/t2.jpg');
+});
 
 test('archive.org: pastas numeradas viram temporadas; link de pasta importa só aquela temporada', () => {
     const files = [];
