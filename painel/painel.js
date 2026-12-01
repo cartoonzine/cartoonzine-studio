@@ -914,6 +914,12 @@
               <div class="linha-acoes" style="margin-top:10px">
                 <button type="button" class="btn mini" id="add-temp">+ Temporada</button>
                 <button type="button" class="btn mini" id="colar-eps">📋 Colar vários episódios</button>
+                <button type="button" class="btn mini" id="pasta-eps" title="Link de uma PASTA do archive.org (…/download/item/Temporada 2/): vira uma temporada com todos os episódios dela">📂 Temporada por pasta (archive.org)</button>
+              </div>
+              <div id="pasta-box" hidden style="margin-top:10px">
+                <textarea class="campo" id="pasta-txt" rows="3" placeholder="Cole o link de cada pasta, um por linha. Ex.:&#10;https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/&#10;https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/"></textarea>
+                <div class="dica">Cada pasta vira uma temporada. O número sai do nome da pasta (Parte 02 → temporada 2, Temporada 3 → 3); sem número, entra depois da última. O link do item inteiro também serve: as pastas numeradas viram as temporadas.</div>
+                <div class="linha-acoes"><button type="button" class="btn mini principal" id="pasta-ok">Importar temporada(s)</button></div>
               </div>
               <div id="colar-box" hidden style="margin-top:10px">
                 <textarea class="campo" id="colar-txt" rows="5" placeholder="Cole links (um por linha), mensagens do @CZStreamBot ou 'Nome S01E03 | link'. Temporada/episódio saem do nome do arquivo; sem número, entram em ordem."></textarea>
@@ -940,6 +946,31 @@
             $$('[data-delep]', box).forEach(b => b.onclick = () => { sync(); const [a, i] = b.dataset.delep.split(':'); temps[a].episodios.splice(i, 1); desenhar(); });
             $('#add-temp', box).onclick = () => { sync(); temps.push({ numero: temps.reduce((m, t) => Math.max(m, t.numero), 0) + 1, episodios: [] }); desenhar(); };
             $('#colar-eps', box).onclick = () => { $('#colar-box', box).hidden = false; $('#colar-txt', box).focus(); };
+            $('#pasta-eps', box).onclick = () => { $('#pasta-box', box).hidden = false; $('#pasta-txt', box).focus(); };
+            $('#pasta-ok', box).onclick = async () => {
+                sync();
+                const links = $('#pasta-txt', box).value.split(/\s*\n\s*/).map(x => x.trim()).filter(u => C.idDoArchive(u));
+                if (!links.length) { aviso('Cole o link de uma pasta do archive.org (…/download/<item>/<pasta>/).', 'ruim'); return; }
+                const bt = $('#pasta-ok', box); bt.disabled = true; bt.textContent = 'Importando…';
+                const feitos = [];
+                try {
+                    for (const u of links) {
+                        const pasta = C.pastaDoArchive(u);
+                        let tn = pasta ? C.temporadaDaPasta(pasta) : null;
+                        // pasta sem número: depois da última temporada (a mesma pasta de novo só completa: link repetido não entra)
+                        if (pasta && !tn) tn = temps.filter(t => t.episodios.length).reduce((m, t) => Math.max(m, t.numero), 0) + 1;
+                        const it = await C.importarArchive(u, fetchExterno, pasta ? { pasta, temporada: tn } : {});
+                        const novas = it.temporadas && it.temporadas.length ? it.temporadas
+                            : (it.links && it.links.length ? [{ numero: tn || 1, episodios: [{ numero: 1, links: it.links }] }] : []);
+                        if (!novas.length) { feitos.push(`${pasta || u}: nenhum vídeo`); continue; }
+                        temps = C.mesclarItem({ temporadas: temps }, { temporadas: novas }).temporadas;
+                        novas.forEach(t => feitos.push(`T${t.numero}: ${t.episodios.length} ep.`));
+                    }
+                    temps.sort((a, b) => a.numero - b.numero);
+                    aviso('Importado do archive.org — ' + feitos.join(' · ') + '. Confira antes de salvar.', 'ok');
+                    desenhar();
+                } catch (e) { aviso('Não deu para importar: ' + e.message, 'ruim'); bt.disabled = false; bt.textContent = 'Importar temporada(s)'; }
+            };
             $('#colar-ok', box).onclick = () => {
                 sync();
                 const entradas = C.lerTextoColado($('#colar-txt', box).value);
@@ -1126,7 +1157,8 @@
             b.disabled = true; b.textContent = 'Buscando…';
             try {
                 let atual = lerItem();
-                const arch = (atual.links || []).map(C.idDoArchive).find(Boolean) || atual.archive;
+                // o link inteiro (não só o id): link de PASTA do archive.org importa só os vídeos dela
+                const arch = (atual.links || []).find(u => C.idDoArchive(u)) || atual.archive;
                 const achados = [];
                 if (arch) {
                     const doArchive = await C.importarArchive(arch, fetchExterno, { torrent: !!col.torrent, livro: col.tipo === 'livro' });

@@ -3,12 +3,547 @@
  "nome": "Animes",
  "items": [
   {
+   "title": "G-Force: Defensores do Espaço",
+   "desc": "cinco jovens super-heróis treinados em artes ninjas e alta tecnologia. Munidos de trajes baseados em pássaros, eles formam a elite de defesa encarregada de salvar a Terra e seus recursos naturais contra as investidas da organização terrorista alienígena Galactor.",
+   "year": 1972,
+   "genre": [
+    "Animação",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "bannerlogo": "https://image.tmdb.org/t/p/w500/wiKcUggI44efXW9KCfvNgGAVRrz.png",
+   "logo": "https://image.tmdb.org/t/p/w500/wiKcUggI44efXW9KCfvNgGAVRrz.png",
+   "bgImg": "banner",
+   "bgPosY": 64,
+   "studio": "animes/g-force-defensores-do-espaco",
+   "thumb": "https://image.tmdb.org/t/p/original/qWRj8MoJyDFvJQ019MIMK7nZGft.jpg",
+   "bannerThumb": "https://image.tmdb.org/t/p/original/cBUFwjc7tpbLZKh4uG1IhkZUuiX.jpg",
+   "previewThumb": "https://image.tmdb.org/t/p/original/cBUFwjc7tpbLZKh4uG1IhkZUuiX.jpg",
+   "audio": "Dublado",
+   "imdbId": "tt0068792",
+   "tmdbId": 13549,
+   "tmdbTipo": "tv",
+   "tmdbPorNome": true,
+   "rating": 8.4,
+   "age": "L",
+   "popularity": 38.8,
+   "runtime": 30,
+   "audios": [
+    "dublado"
+   ],
+   "qualidadeMax": "HD",
+   "seasons": [
+    {
+     "season": 1,
+     "episodes": [
+      {
+       "episode": 1,
+       "title": "O Robô Estegossauro",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep01%20-%20O%20Rob%C3%B4%20Estegossauro.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/5K1P8pRnbvKTct8TOE28GFawt5Z.jpg"
+      },
+      {
+       "episode": 2,
+       "title": "Batalha no fundo do mar",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep02%20-%20Batalha%20no%20fundo%20do%20mar.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/qPQdHnUblI8dCHPk34ZmFPl8wuc.jpg"
+      },
+      {
+       "episode": 3,
+       "title": "A pureza de um filho",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep03%20-%20A%20pureza%20de%20um%20filho.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/3xEdVWegIz8MmlC7Xa5tx5fQCpl.jpg"
+      },
+      {
+       "episode": 4,
+       "title": "A Centopéia",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep04%20-%20A%20Centop%C3%A9ia.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/nlQyYMKCrkdJtxSNcQX78nYGJK7.jpg"
+      },
+      {
+       "episode": 5,
+       "title": "Navios Fantasma",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep05%20-%20Navios%20Fantasma.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/sQdOziFM8ManpCCfSH96zObG46L.jpg"
+      },
+      {
+       "episode": 6,
+       "title": "Micros Robôs",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep06%20-%20Micros%20Rob%C3%B4s.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/tZyslCWmbcdnaLhI0DIFsPeGar4.jpg"
+      },
+      {
+       "episode": 7,
+       "title": "Grande show aéreo de Galactor",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep07%20-%20Grande%20show%20a%C3%A9reo%20de%20Galactor.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/12t4BqyTDTjmKWztW60PeeoJCWv.jpg"
+      },
+      {
+       "episode": 8,
+       "title": "A Base Secreta",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep08%20-%20A%20Base%20Secreta.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/wbL3cuh2fdxNAQDfCgHdadaX3Ne.jpg"
+      },
+      {
+       "episode": 9,
+       "title": "O Escorpião Lunático",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep09%20-%20O%20Escorpi%C3%A3o%20Lun%C3%A1tico.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/oomzgDnKCetnRWFfWomOJ7dlZqk.jpg"
+      },
+      {
+       "episode": 10,
+       "title": "O Exército de Formigas",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep10%20-%20O%20Ex%C3%A9rcito%20de%20Formigas.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/wZ1vlcP2zSQvIp33J47GWsh3zKE.jpg"
+      },
+      {
+       "episode": 11,
+       "title": "Falcão Azul",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep11%20-%20Falc%C3%A3o%20Azul.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/jHi4G32Hgo9oV7eYGzeUmA1KolV.jpg"
+      },
+      {
+       "episode": 12,
+       "title": "Amargando o Mundo",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep12%20-%20Amargando%20o%20Mundo.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/i2DcxxPpBtvSmKKQo9IhE5v3yhL.jpg"
+      },
+      {
+       "episode": 13,
+       "title": "A Maldição da Areia Vermelha",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep13%20-%20A%20Maldi%C3%A7%C3%A3o%20da%20Areia%20Vermelha.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/3KhTbXkIOvYehteheFk2fXbCUba.jpg"
+      },
+      {
+       "episode": 14,
+       "title": "Armamento Nuclear",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep14%20-%20Armamento%20Nuclear.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/tHiNfq4rJoSRXTQCD5YET6pkx5W.jpg"
+      },
+      {
+       "episode": 15,
+       "title": "A Medusa Gigante",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep15%20-%20A%20Medusa%20Gigante.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/vuAOkYVKC413026fBsUMO2c3BiL.jpg"
+      },
+      {
+       "episode": 16,
+       "title": "Fábricas de Rôbos",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep16%20-%20F%C3%A1bricas%20de%20R%C3%B4bos.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/6P9xsJalo6Qo7TXnMXAS6IIWVbw.jpg"
+      },
+      {
+       "episode": 17,
+       "title": "Robô Besouro",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep17%20-%20Rob%C3%B4%20Besouro.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/3byJfKjNmPj7GWZkGlEZ9cuBKKo.jpg"
+      },
+      {
+       "episode": 18,
+       "title": "Vingança! A operação da baleia",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep18%20-%20Vingan%C3%A7a!%20A%20opera%C3%A7%C3%A3o%20da%20baleia.MP4",
+       "thumb": "https://image.tmdb.org/t/p/w300/bZbey3JFtKvAigUH0RGEHIJhNhm.jpg"
+      },
+      {
+       "episode": 19,
+       "title": "Hell's Speed ​​Race",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep19%20-%20%20Hell's%20Speed%20%E2%80%8B%E2%80%8BRace.MP4",
+       "thumb": "https://image.tmdb.org/t/p/w300/6i5Zn1CIrUHyBlWUwaWSTGJIe3Y.jpg"
+      },
+      {
+       "episode": 20,
+       "title": "Monstro Toupeira",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep20%20-%20Monstro%20Toupeira.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/VWzEV8oFlKedTG6CdDGI9zPa4M.jpg"
+      },
+      {
+       "episode": 21,
+       "title": "Gênio Cibernético",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep21%20-%20G%C3%AAnio%20Cibern%C3%A9tico.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/2aEMS99gHH6J3YCwM5nqR2aeyEL.jpg"
+      },
+      {
+       "episode": 22,
+       "title": "O Dragão Gigante",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep22%20-%20O%20Drag%C3%A3o%20Gigante.MP4",
+       "thumb": "https://image.tmdb.org/t/p/w300/jiTxlEZH8ibs9jTAh1qdc36nB63.jpg"
+      },
+      {
+       "episode": 23,
+       "title": "A Bola de Ferro",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep23%20-%20A%20Bola%20de%20Ferro.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/pbh1E4VqCxCvkamLYlZd1N8816.jpg"
+      },
+      {
+       "episode": 24,
+       "title": "O Sumiço dos Cientistas",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep24%20-%20O%20Sumi%C3%A7o%20dos%20Cientistas.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/i8EnqGAKDUqBBd7BIcN7u56jsAl.jpg"
+      },
+      {
+       "episode": 25,
+       "title": "Monstro de lava",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep25%20-%20Monstro%20de%20lava.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/sRDWW6jQZRkmSmLyQebDQFvEX2f.jpg"
+      },
+      {
+       "episode": 26,
+       "title": "Hoot Abandona G Force",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep26%20-%20Hoot%20Abandona%20G%20Force.MP4",
+       "thumb": "https://image.tmdb.org/t/p/w300/e4O6dfZcGb2YKtDgZEZmlZwTnCs.jpg"
+      },
+      {
+       "episode": 27,
+       "title": "O Último Rali de Ciborgue",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep27%20-%20O%20%C3%9Altimo%20Rali%20de%20Ciborgue.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/9BaI0nrgwKMeB53hxvvURSd9KSC.jpg"
+      },
+      {
+       "episode": 28,
+       "title": "Exército invisível",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep28%20-%20Ex%C3%A9rcito%20invis%C3%ADvel.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/vLKJAm42wcTNU21hMFnqaOlR5FL.jpg"
+      },
+      {
+       "episode": 29,
+       "title": "Projeto KickBoxer",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep29%20-%20Projeto%20KickBoxer.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/tLMexDdb5KO1Db5ybPGzSzQ6cEm.jpg"
+      },
+      {
+       "episode": 30,
+       "title": "Seca Mundial",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep30%20-%20Seca%20Mundial.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/2OljIHMoBmHzpGm26iRdxkp0KC1.jpg"
+      },
+      {
+       "episode": 31,
+       "title": "Plano Para Assassinar o Dr. Nambu",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep31%20-%20Plano%20Para%20Assassinar%20o%20Dr.%20Nambu.MP4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ieEp9qpsTqeu7JhksQlBG1jgudz.jpg"
+      },
+      {
+       "episode": 32,
+       "title": "Na Mãos de Galático Parte01",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep32%20-%20Na%20M%C3%A3os%20de%20Gal%C3%A1tico%20Parte01.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/5Rn05WWtuTxFWl1tyRn54kTBh1S.jpg"
+      },
+      {
+       "episode": 33,
+       "title": "Na Mãos de Galático Parte02",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/G%20Force%20Ep33%20-%20Na%20M%C3%A3os%20de%20Gal%C3%A1tico%20Parte02.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/7dZEChmmjaUYexaZFwQ35hFBc7d.jpg"
+      }
+     ]
+    },
+    {
+     "season": 2,
+     "episodes": [
+      {
+       "episode": 25,
+       "title": "G-Force (Gatchaman) 41 - Música Assassina",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2041%20-%20M%C3%BAsica%20Assassina.mp4"
+      },
+      {
+       "episode": 26,
+       "title": "G-Force (Gatchaman) 42 - A Grande Operação Truque de Desastre",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2042%20-%20A%20Grande%20Opera%C3%A7%C3%A3o%20Truque%20de%20Desastre.mp4"
+      },
+      {
+       "episode": 27,
+       "title": "G-Force (Gatchaman) 47 - A Companhia Aérea do Diabo",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2047%20-%20A%20Companhia%20A%C3%A9rea%20do%20Diabo.mp4"
+      },
+      {
+       "episode": 28,
+       "title": "G-Force (Gatchaman) 64 - Um Presente de Natal da Morte",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2064%20-%20Um%20Presente%20de%20Natal%20da%20Morte%20.mp4"
+      },
+      {
+       "episode": 29,
+       "title": "G-Force (Gatchaman) 97 - Leona 3, a nave espacial sem amanhã",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2097%20-%20Leona%203%2C%20a%20nave%20espacial%20sem%20amanh%C3%A3.mp4"
+      },
+      {
+       "episode": 30,
+       "title": "G-Force (Gatchaman) 98 - Grape Bomber, a Besta de Ferro Esférica",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2098%20-%20Grape%20Bomber%2C%20a%20Besta%20de%20Ferro%20Esf%C3%A9rica.mp4"
+      },
+      {
+       "episode": 31,
+       "title": "G-Force (Gatchaman) 99 - O G-2 Ferido",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%2099%20-%20O%20G-2%20Ferido.mp4"
+      },
+      {
+       "episode": 32,
+       "title": "G-Force (Gatchaman) 100 - G-Force, 20 Anos Depois",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20100%20-%20G-Force%2C%2020%20Anos%20Depois.mp4"
+      },
+      {
+       "episode": 33,
+       "title": "G-Force (Gatchaman) 101 - A Cobra Pesada do Grupo Sniper",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20101%20-%20A%20Cobra%20Pesada%20do%20Grupo%20Sniper%20.mp4"
+      },
+      {
+       "episode": 34,
+       "title": "Operação Aurora",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep34%20-%20Opera%C3%A7%C3%A3o%20Aurora.mp4"
+      },
+      {
+       "episode": 35,
+       "title": "Com a Ajuda dos Deuses",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep35%20-%20Com%20a%20Ajuda%20dos%20Deuses.mp4"
+      },
+      {
+       "episode": 36,
+       "title": "O Monstro do Mar",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep36%20-%20O%20Monstro%20do%20Mar.mp4"
+      },
+      {
+       "episode": 37,
+       "title": "O Melhor Amigo do Homem",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep37%20-%20O%20Melhor%20Amigo%20do%20Homem.mp4"
+      },
+      {
+       "episode": 38,
+       "title": "Dinossauros Robôs",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep38%20-%20Dinossauros%20Rob%C3%B4s.mp4"
+      },
+      {
+       "episode": 39,
+       "title": "As Plantas Monstros - Parte01",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep39%20-%20As%20Plantas%20Monstros%20-%20Parte01.mp4"
+      },
+      {
+       "episode": 40,
+       "title": "As Plantas Monstros - Parte02",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep40%20-%20As%20Plantas%20Monstros%20-%20Parte02.mp4"
+      },
+      {
+       "episode": 41,
+       "title": "G-Force (Gatchaman) 102 - Uma Reversão! Xeque-mate X",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20102%20-%20Uma%20Revers%C3%A3o!%20Xeque-mate%20X.mp4"
+      },
+      {
+       "episode": 42,
+       "title": "G-Force (Gatchaman) 103 - G-2 Riscos de Morte",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20103%20-%20G-2%20Riscos%20de%20Morte.mp4"
+      },
+      {
+       "episode": 43,
+       "title": "Robôs Humanos",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep43%20-%20Rob%C3%B4s%20Humanos.mp4"
+      },
+      {
+       "episode": 44,
+       "title": "Ondas de Calor",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep44%20-%20Ondas%20de%20Calor.mp4"
+      },
+      {
+       "episode": 45,
+       "title": "Equipe Ninja do Leão Marinho",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep45%20-%20Equipe%20Ninja%20do%20Le%C3%A3o%20Marinho.mp4"
+      },
+      {
+       "episode": 46,
+       "title": "O Vale da Morte V.2",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep46%20-%20O%20Vale%20da%20Morte%20V.2.mp4"
+      },
+      {
+       "episode": 47,
+       "title": "G-Force (Gatchaman) 104 - A Maligna Operação Buraco Negro!",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20104%20-%20A%20Maligna%20Opera%C3%A7%C3%A3o%20Buraco%20Negro!.mp4"
+      },
+      {
+       "episode": 48,
+       "title": "The Camera Iron Beast, Shutterkiller",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep48%20-%20The%20Camera%20Iron%20Beast%2C%20Shutterkiller.mp4"
+      },
+      {
+       "episode": 49,
+       "title": "Salvos Por Lagosta",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep49%20-%20Salvos%20Por%20Lagosta.mp4"
+      },
+      {
+       "episode": 50,
+       "title": "O Caso das Reliquias",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep50%20-%20O%20Caso%20das%20Reliquias.mp4"
+      },
+      {
+       "episode": 51,
+       "title": "Férias em Família",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep51%20-%20F%C3%A9rias%20em%20Fam%C3%ADlia.mp4"
+      },
+      {
+       "episode": 52,
+       "title": "Recordações Parte01",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep52%20-%20Recorda%C3%A7%C3%B5es%20Parte01.mp4"
+      },
+      {
+       "episode": 53,
+       "title": "Recordações Parte02",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep53%20-%20Recorda%C3%A7%C3%B5es%20Parte02.mp4"
+      },
+      {
+       "episode": 54,
+       "title": "Vingança",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep54%20-%20Vingan%C3%A7a.mp4"
+      },
+      {
+       "episode": 55,
+       "title": "O Micro-Submarino",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep55%20-%20O%20Micro-Submarino.mp4"
+      },
+      {
+       "episode": 56,
+       "title": "Um Antigo Amor",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep56%20-%20Um%20Antigo%20Amor.mp4"
+      },
+      {
+       "episode": 57,
+       "title": "Batalha do Pólo Norte",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep57%20-%20Batalha%20do%20P%C3%B3lo%20Norte.mp4"
+      },
+      {
+       "episode": 58,
+       "title": "O Super-Lazer",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep58%20-%20O%20Super-Lazer.mp4"
+      },
+      {
+       "episode": 59,
+       "title": "Mistério da Ilha Assombrada",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep59%20-%20Mist%C3%A9rio%20da%20Ilha%20Assombrada.mp4"
+      },
+      {
+       "episode": 60,
+       "title": "O 6º Agente da G Force",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G%20Force%20Ep60%20-%20O%206%C2%BA%20Agente%20da%20G%20Force.mp4"
+      },
+      {
+       "episode": 61,
+       "title": "G-Force (Gatchaman) 105 - Destruição da Terra! 0002",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/G-Force%20(Gatchaman)%20105%20-%20Destrui%C3%A7%C3%A3o%20da%20Terra!%200002.mp4"
+      }
+     ]
+    },
+    {
+     "season": 3,
+     "episodes": [
+      {
+       "episode": 16,
+       "title": "G-Force (Gatchaman) 65 - Super Bem, a Besta",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G-Force%20(Gatchaman)%2065%20-%20Super%20Bem%2C%20a%20Besta.mp4"
+      },
+      {
+       "episode": 17,
+       "title": "G-Force (Gatchaman) 66 - Desfile de Moda do Diabo",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G-Force%20(Gatchaman)%2066%20-%20Desfile%20de%20Moda%20do%20Diabo.mp4"
+      },
+      {
+       "episode": 18,
+       "title": "G-Force (Gatchaman) 96 - Sede do Galactor da Tempestade!",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G-Force%20(Gatchaman)%2096%20-%20Sede%20do%20Galactor%20da%20Tempestade!.mp4"
+      },
+      {
+       "episode": 19,
+       "title": "Gatchaman 73",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/Gatchaman%2073.mp4"
+      },
+      {
+       "episode": 20,
+       "title": "Gatchaman 74",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/Gatchaman%2074.mp4"
+      },
+      {
+       "episode": 54,
+       "title": "Vingança",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep54%20-%20Vingan%C3%A7a.mp4"
+      },
+      {
+       "episode": 55,
+       "title": "O Micro-Submarino",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep55%20-%20O%20Micro-Submarino.mp4"
+      },
+      {
+       "episode": 56,
+       "title": "Um Antigo Amor",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep56%20-%20Um%20Antigo%20Amor.mp4"
+      },
+      {
+       "episode": 57,
+       "title": "Batalha do Pólo Norte",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep57%20-%20Batalha%20do%20P%C3%B3lo%20Norte.mp4"
+      },
+      {
+       "episode": 58,
+       "title": "O Super-Lazer",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep58%20-%20O%20Super-Lazer.mp4"
+      },
+      {
+       "episode": 59,
+       "title": "Mistério da Ilha Assombrada",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep59%20-%20Mist%C3%A9rio%20da%20Ilha%20Assombrada.mp4"
+      },
+      {
+       "episode": 60,
+       "title": "O 6º Agente da G Force",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep60%20-%20O%206%C2%BA%20Agente%20da%20G%20Force.mp4"
+      },
+      {
+       "episode": 61,
+       "title": "Sonho de Perigo",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep61%20-%20Sonho%20de%20Perigo.mp4"
+      },
+      {
+       "episode": 62,
+       "title": "Os Robôs da G-Force",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep62%20-%20Os%20Rob%C3%B4s%20da%20G-Force.mp4"
+      },
+      {
+       "episode": 63,
+       "title": "Jogo Perigoso",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep63%20-%20Jogo%20Perigoso.mp4"
+      },
+      {
+       "episode": 68,
+       "title": "Ilha Radioativa",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep68%20-%20Ilha%20Radioativa.mp4"
+      },
+      {
+       "episode": 69,
+       "title": "Amor de Mãe",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep69%20-%20Amor%20de%20M%C3%A3e.mp4"
+      },
+      {
+       "episode": 70,
+       "title": "G Force e os Maniquins",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep70%20-%20G%20Force%20e%20os%20Maniquins.mp4"
+      },
+      {
+       "episode": 71,
+       "title": "O Monstro da Neve",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep71%20-%20O%20Monstro%20da%20Neve.mp4"
+      },
+      {
+       "episode": 72,
+       "title": "Praga de Gafanhotos",
+       "url": "https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2003/G%20Force%20Ep72%20-%20Praga%20de%20Gafanhotos.mp4"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "Mazinger Edition Z: The Impact!",
    "desc": "audios dublados em portugues do brasil de Mazinger Z",
    "year": 2009,
    "genre": [
-    "Anime"
+    "Animação",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
    ],
+   "bannerlogo": "https://image.tmdb.org/t/p/w500/hNtIusWHtq2Fu2so5CqlE0VGq9m.png",
+   "logo": "https://image.tmdb.org/t/p/w500/hNtIusWHtq2Fu2so5CqlE0VGq9m.png",
    "bgImg": "banner",
    "bgPosY": 24,
    "studio": "animes/mazinger-edition-z-the-impact",
@@ -16,7 +551,14 @@
    "bannerThumb": "https://image.tmdb.org/t/p/original/kLAT3DgQWW1PfSpXvC0hhSen5JD.jpg",
    "previewThumb": "https://image.tmdb.org/t/p/original/kdEAwm4TyQhMw9gAHcXZmT6Rvhy.jpg",
    "audio": "Dublado",
+   "imdbId": "tt1411817",
+   "tmdbId": 36249,
+   "tmdbTipo": "tv",
+   "tmdbPorNome": true,
+   "rating": 8.2,
    "age": "L",
+   "popularity": 11.1,
+   "runtime": 25,
    "audios": [
     "dublado"
    ],
@@ -26,134 +568,160 @@
      "season": 1,
      "episodes": [
       {
-       "episode": 2,
+       "episode": 1,
        "title": "Mazinger Edition Z - The Impact! - 01 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2001%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2001%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/i69qMKtXKmMRo5bKskjXGKVHlI7.jpg"
+      },
+      {
+       "episode": 2,
+       "title": "Mazinger Edition Z - The Impact! - 02 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2002%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/p6GMJrJlq8EloXwGW4DEILsRPGY.jpg"
       },
       {
        "episode": 3,
-       "title": "Mazinger Edition Z - The Impact! - 02 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2002%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 03 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2003%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/rRkNyqehVVlHnCqdNfpOktoJgfe.jpg"
       },
       {
        "episode": 4,
-       "title": "Mazinger Edition Z - The Impact! - 03 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2003%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 04 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2004%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/eKgmW4Durq1y5rjGC2zfu7GU6D9.jpg"
       },
       {
        "episode": 5,
-       "title": "Mazinger Edition Z - The Impact! - 04 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2004%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 05 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2005%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/yGAmwbzI18O3wMBfpMqHdZgJxTI.jpg"
       },
       {
        "episode": 6,
-       "title": "Mazinger Edition Z - The Impact! - 05 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2005%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 06 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2006%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/fcFEVq65DBxTJnXENHJlBAPLnhf.jpg"
       },
       {
        "episode": 7,
-       "title": "Mazinger Edition Z - The Impact! - 06 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2006%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 07 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2007%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/5EtPBZOdcswJtTIMVpgQUakKrPD.jpg"
       },
       {
        "episode": 8,
-       "title": "Mazinger Edition Z - The Impact! - 07 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2007%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 08 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2008%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ogfoGCL8v5FGmFhSuPFli7uJZSW.jpg"
       },
       {
        "episode": 9,
-       "title": "Mazinger Edition Z - The Impact! - 08 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2008%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 09 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2009%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/6i6hzLb0T8J9gqLFdS80TvoQvaI.jpg"
       },
       {
        "episode": 10,
-       "title": "Mazinger Edition Z - The Impact! - 09 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2009%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 10 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2010%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/aLKPIS6LQRa7cehWd7M5xIUI86e.jpg"
       },
       {
        "episode": 11,
-       "title": "Mazinger Edition Z - The Impact! - 10 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2010%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 11 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2011%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/2dSgBQN30392PTgN0AbnXtKlIA7.jpg"
       },
       {
        "episode": 12,
-       "title": "Mazinger Edition Z - The Impact! - 11 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2011%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 12 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2012%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/haxmk3mgE8fhL1unWr6PEltMfve.jpg"
       },
       {
        "episode": 13,
-       "title": "Mazinger Edition Z - The Impact! - 12 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2012%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 13 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2013%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/504HLfzxSpQlt2amhwZ6O9mbvgc.jpg"
       },
       {
        "episode": 14,
-       "title": "Mazinger Edition Z - The Impact! - 13 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2013%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 14 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2014%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/sJtMrZExIjzTidiokSfYvIw7OS6.jpg"
       },
       {
        "episode": 15,
-       "title": "Mazinger Edition Z - The Impact! - 14 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2014%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 15 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2015%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/pHzQNGehuxqy1c3zozLBFtR8Kd9.jpg"
       },
       {
        "episode": 16,
-       "title": "Mazinger Edition Z - The Impact! - 15 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2015%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 16 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2016%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/zo9ScIuPeKiMNSqpw3JTWaPdQxg.jpg"
       },
       {
        "episode": 17,
-       "title": "Mazinger Edition Z - The Impact! - 16 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2016%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 17 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2017%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/6WNRdMPirnkD24xoWqQDAKuFh0n.jpg"
       },
       {
        "episode": 18,
-       "title": "Mazinger Edition Z - The Impact! - 17 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2017%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 18 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2018%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/r9Uwwpe8XwMs88WnmsIJt0V162C.jpg"
       },
       {
        "episode": 19,
-       "title": "Mazinger Edition Z - The Impact! - 18 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2018%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 19 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2019%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/3FuUQKO78ybTDKMx8lcJLZSrP8M.jpg"
       },
       {
        "episode": 20,
-       "title": "Mazinger Edition Z - The Impact! - 19 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2019%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 20 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2020%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/8DjgAvLl8rvemmHFSdXcXYAbB5W.jpg"
       },
       {
        "episode": 21,
-       "title": "Mazinger Edition Z - The Impact! - 20 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2020%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 21 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2021%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/iQH0qaN7YDBUZ3Cfp4trQzgZyN.jpg"
       },
       {
        "episode": 22,
-       "title": "Mazinger Edition Z - The Impact! - 21 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2021%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 22 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2022%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/rKk1QX8p9it2b9XoN90B1wxD10c.jpg"
       },
       {
        "episode": 23,
-       "title": "Mazinger Edition Z - The Impact! - 22 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2022%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 23 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2023%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/7L3fBoJE23hSk0ccnJ7mI1fugHQ.jpg"
       },
       {
        "episode": 24,
-       "title": "Mazinger Edition Z - The Impact! - 23 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2023%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 24 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2024%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/jcICV8BWIDmtOysrBRSN97YI8d8.jpg"
       },
       {
        "episode": 25,
-       "title": "Mazinger Edition Z - The Impact! - 24 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2024%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "title": "Mazinger Edition Z - The Impact! - 25 -Xpaulinho-Leonhart",
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2025%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/khbDuSoKCLREPa6dv0m0ZSTWPbn.jpg"
       },
       {
        "episode": 26,
-       "title": "Mazinger Edition Z - The Impact! - 25 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2025%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
-      },
-      {
-       "episode": 27,
        "title": "Mazinger Edition Z - The Impact! - 26 -Xpaulinho-Leonhart",
-       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2026%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4"
+       "url": "https://archive.org/download/4447_20220513/Mazinger%20Edition%20Z%20-%20The%20Impact!/Mazinger%20Edition%20Z%20-%20The%20Impact!%20-%2026%20%5BBD%201080p%20x264%20AAC%5D-Xpaulinho-Leonhart.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/g5LOHoydW2QZxgpy2j8n6IuiUFE.jpg"
       }
      ]
     }
