@@ -2515,6 +2515,26 @@
    "categoryType": "livro"
   },
   {
+   "title": "Biblia em Quadrinhos",
+   "studio": "bookzine/biblia-em-quadrinhos",
+   "url": "https://archive.org/download/biblia-em-quadrinhos/Biblia_em_Quadrinhos.pdf",
+   "thumb": "https://archive.org/download/biblia-em-quadrinhos/Biblia_em_Quadrinhos_jp2.zip/Biblia_em_Quadrinhos_jp2%2FBiblia_em_Quadrinhos_0000.jp2&ext=jpg&scale=4",
+   "format": "PDF",
+   "language": "Português",
+   "category": "Quadrinhos",
+   "categoryType": "livro"
+  },
+  {
+   "title": "Biblia em Quadrinhos kcc0",
+   "studio": "bookzine/biblia-em-quadrinhos-kcc0",
+   "url": "https://archive.org/download/biblia-em-quadrinhos/Biblia_em_Quadrinhos_kcc0.cbz",
+   "thumb": "https://archive.org/download/biblia-em-quadrinhos/Biblia_em_Quadrinhos_kcc0_jp2.zip/Biblia_em_Quadrinhos_kcc0_jp2%2FBiblia_em_Quadrinhos_kcc0_0000.jp2&ext=jpg&scale=4",
+   "format": "PDF",
+   "language": "Português",
+   "category": "Quadrinhos",
+   "categoryType": "livro"
+  },
+  {
    "title": "Bidu 50 Anos",
    "studio": "bookzine/bidu-50-anos",
    "url": "https://archive.org/download/graphic-msp-008-turma-da-monica-licoes/Bidu%2050%20Anos.pdf",
