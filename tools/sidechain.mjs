@@ -90,6 +90,7 @@ async function emLotes(itens, n, fn) {
 const enxuto = (c) => { const o = {}; for (const k of ['nome', 'nomeOriginal', 'url', 'logo', 'grupo', 'tvgId', 'pais', 'idioma', 'tipo', 'qualidade', 'formato', 'chave', 'id', 'headers', 'epgGuia', 'tvgNome', 'lista']) if (c[k] != null && c[k] !== '' && !(k === 'headers' && !Object.keys(c[k]).length)) o[k] = c[k]; return o; };
 
 const lotes = [];
+const linksAuto = {};      // partes automáticas achadas nesta rodada (por envio)
 let testados = 0;
 for (const envio of envios) {
     // cada link do envio (o principal + as outras listas) tem a SUA última versão boa
@@ -98,23 +99,44 @@ for (const envio of envios) {
     ults.forEach(l => l.forEach(c => { const k = c.chave || L.chaveDe(c); antes[envio.id][k] = { nome: c.nome, url: c.url }; }));
     let canais = [], mantido = false;
     const erros = [];
-    for (const u of L.linksDoEnvio(envio)) {
+    // links: os fixos e, depois, as PARTES que a fonte tiver hoje (animes-2.json, -3…) até a 1ª que não existe (404).
+    // A fonte junta/separa as partes sozinha: parte que sumiu não é erro (antes ficava "HTTP 404" e a versão velha
+    // dela continuava entrando, repetindo o que já veio no arquivo principal).
+    const fixos = L.linksFixosDoEnvio(envio), parteDe = L.parteAuto(envio);
+    let nParte = 1, totalAntes = 0, totalAgora = 0;
+    const proximo = () => fixos.length ? fixos.shift() : (parteDe && nParte < L.PARTES_MAX ? parteDe(++nParte) : null);
+    const ehParte = (u) => !!parteDe && !fixos.includes(u) && u !== envio.url;
+    linksAuto[envio.id] = [];
+    for (let u = proximo(); u; u = proximo()) {
+        const auto = ehParte(u);
+        if (auto && !ults.has(u)) ults.set(u, ultimoDe(u));
         const ult = ults.get(u) || [];
         let parte;
         try {
-            const { texto } = await baixarLista(u);
+            let texto;
+            try { ({ texto } = await baixarLista(u)); }
+            catch (e) { if (auto && /HTTP 404/.test(e.message)) break; throw e; }    // acabaram as partes
+            if (auto) linksAuto[envio.id].push(u);
             parte = L.lerLista(texto, envio.nome).canais;
             if (!parte.length) throw new Error('a lista veio vazia');
-            if (ult.length >= 20 && parte.length < ult.length * 0.5) throw new Error(`a lista encolheu de ${ult.length} para ${parte.length} itens de uma vez`);
+            // com partes, a fonte pode passar itens de uma parte para outra: o encolhimento é conferido no total (abaixo)
+            if (!parteDe && ult.length >= 20 && parte.length < ult.length * 0.5) throw new Error(`a lista encolheu de ${ult.length} para ${parte.length} itens de uma vez`);
+            totalAntes += ult.length; totalAgora += parte.length;
             // a última versão boa vai direto para o cache (não fica segurando centenas de milhares de itens na memória)
             if (!args.simular) fs.writeFileSync(path.join(CACHE, 'ultimo-' + hashLink(u) + '.json'), JSON.stringify(parte.map(enxuto)));
             novoUltimo[u] = true;
         } catch (e) {
-            erros.push((L.linksDoEnvio(envio).length > 1 ? u.split('/').pop() + ': ' : '') + e.message);
+            erros.push((L.linksDoEnvio(envio).length > 1 || parteDe ? u.split('/').pop() + ': ' : '') + e.message);
             parte = ult.map(c => L.completar(Object.assign({}, c)));
             mantido = true;
         }
         for (const c of parte) canais.push(c);   // sem push(...parte): lista enorme estoura a pilha
+    }
+    if (parteDe && !mantido && totalAntes >= 20 && totalAgora < totalAntes * 0.5) {
+        // todas as partes juntas encolheram demais: fica a última versão boa de tudo (as partes que vieram antes)
+        erros.push(`a lista encolheu de ${totalAntes} para ${totalAgora} itens de uma vez`);
+        canais = []; mantido = true;
+        for (const [, l] of ults) for (const c of l) canais.push(L.completar(Object.assign({}, c)));
     }
     const erro = erros.join(' · ');
     console.log(`\n🔗 ${envio.nome} (${envio.id}) → ${envio.tipoLista === 'mista' ? 'lista mista (' + (envio.rotas || []).length + ' rotas por grupo)' : envio.destino && envio.destino.colecao ? L.destinoTexto(envio.destino, cols) : 'só lista avulsa'} · ${canais.length} itens${mantido ? ` · ⚠ usando a última versão boa (${erro})` : ''}`);
@@ -300,7 +322,11 @@ for (const { envio, canais, mantido } of lotes) {
     console.log(`  ✓ ${envio.nome}: ${Object.entries(rel.porDestino).map(([k, n]) => `${n} → ${k}`).join(' · ') || 'nada enviado'}${rel.novos.length ? ` · ${rel.novos.length} novos` : ''}${rel.pendentes.length ? ` · ${rel.pendentes.length} esperando revisão` : ''}`);
 }
 // última versão boa de cada link: no cache do Actions (links que nenhum envio usa mais saem)
-const usados = new Set((dados.envios || []).flatMap(e => L.linksDoEnvio(L.envioPadrao(e))));
+const usados = new Set((dados.envios || []).flatMap(e => {
+    const en = L.envioPadrao(e), p = L.parteAuto(en), r = L.linksDoEnvio(en);
+    if (p) for (let n = 2; n <= L.PARTES_MAX; n++) r.push(p(n));      // partes que vierem a existir (ou que voltarem)
+    return r;
+}));
 const vivos = new Set([...usados].map(u => 'ultimo-' + hashLink(u) + '.json'));
 for (const f of fs.readdirSync(CACHE)) if (/^ultimo-/.test(f) && !vivos.has(f)) fs.rmSync(path.join(CACHE, f), { force: true });
 for (const [k, g] of Object.entries(estado.tmdb)) if (Date.now() - (g.em || 0) > 60 * 86400e3) delete estado.tmdb[k];

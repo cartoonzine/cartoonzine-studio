@@ -1070,7 +1070,13 @@
         if (SC.canais.has(e.id) && !forcar && SC.canais.get(e.id).url === chave) return SC.canais.get(e.id).canais;
         const canais = [];
         // sem push(...lista): com centenas de milhares de itens estoura a pilha ("Maximum call stack size exceeded")
-        for (const u of L.linksDoEnvio(e)) for (const c of L.lerLista(await baixarTexto(u), e.nome).canais) canais.push(c);
+        for (const u of L.linksFixosDoEnvio(e)) for (const c of L.lerLista(await baixarTexto(u), e.nome).canais) canais.push(c);
+        // partes que a fonte tiver hoje (animes-2.json, -3…): lê até a 1ª que não existe — parte que sumiu não é erro
+        const parteDe = L.parteAuto(e);
+        if (parteDe) for (let n = 2; n <= L.PARTES_MAX; n++) {
+            let texto; try { texto = await baixarTexto(parteDe(n)); } catch (x) { if (/404/.test(x.message)) break; throw x; }
+            for (const c of L.lerLista(texto, e.nome).canais) canais.push(c);
+        }
         canais.forEach(c => L.aplicarAjustesEnvio(c, e));
         SC.canais.set(e.id, { url: chave, canais });
         return canais;
