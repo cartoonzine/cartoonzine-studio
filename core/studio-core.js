@@ -2287,7 +2287,7 @@
             destaqueOrdem: item.destaque ? item.destaqueOrdem : undefined,
             nota: item.notaImdb,
             eps: contarEpisodios(item) || undefined,
-            pais: item.pais, console: item.console, versao: item.versao, categoria: item.categoria, tmdb: item.tmdb,
+            pais: item.pais, idioma: item.idioma, console: item.console, versao: item.versao, categoria: item.categoria, tmdb: item.tmdb,
             licenca: item.licenca,
             links: (item.links || []).length > 1 ? item.links.length : undefined,     // cópias (aba Cópias)
             lks: (item.links || []).length ? item.links.slice(0, 30) : undefined,     // 🧬 Multi Copy: o mesmo link em dois itens = o mesmo vídeo
