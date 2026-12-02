@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T04:15:21.623Z",
+  "geradoEm": "2026-12-02T04:15:47.050Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -79,7 +79,12 @@
       "total": 2088,
       "publicados": 2088,
       "erros": [],
-      "avisos": []
+      "avisos": [
+        {
+          "caminho": "conteudo/bookzine/tm-almanaque-da-monica-27.json",
+          "msg": "mesmo link de conteudo/bookzine/tm-almanaque-da-monica-19.json"
+        }
+      ]
     },
     {
       "colecao": "jogos",
