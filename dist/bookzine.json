@@ -814,8 +814,11 @@
     "Almanaque da Mônica"
    ],
    "studio": "bookzine/tm-almanaque-da-monica-27",
-   "url": "https://archive.org/download/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20027.pdf",
-   "thumb": "https://archive.org/download/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20027_jp2.zip/Almanaque%20da%20M%C3%B4nica%20027_jp2%2FAlmanaque%20da%20M%C3%B4nica%20027_0000.jp2&ext=jpg&scale=4",
+   "url": "https://archive.org/download/cebolinha-068/Casca%CC%83o%2065.pdf",
+   "mirrors": [
+    "https://archive.org/download/cebolinha-068/Casca%CC%83o%2065.epub"
+   ],
+   "thumb": "https://archive.org/services/img/cebolinha-068",
    "author": "Mauricio de Sousa",
    "publisher": "Editora Abril",
    "format": "PDF",
