@@ -713,3 +713,22 @@ test('📂 archive.org: cada arquivo de uma pasta vira um item (livros, ROMs, fi
     assert.equal(filmes.length, 2);
     assert.equal(filmes.find(f => /Popeye/.test(f.nome)).ano, 1933);
 });
+
+test('🎮 versão da ROM: tradução, hack e região viram itens próprios e aparecem no app', () => {
+    assert.equal(C.versaoDaRom('Super Metroid (USA).sfc'), '');
+    assert.equal(C.versaoDaRom('Super Metroid (Brazil) [T-Por].sfc'), 'Tradução PT-BR');
+    assert.equal(C.versaoDaRom('Chrono Trigger (Japan) [T+Eng1.0 by Fulano].sfc'), 'Tradução Inglês');
+    assert.equal(C.versaoDaRom('Chrono Trigger (Japan).sfc'), 'Japão');
+    assert.equal(C.versaoDaRom('Sonic (USA, Europe) (Rev 1) [!].md'), '');
+    assert.equal(C.versaoDaRom('Super Mario World (Hack) Kaizo.sfc'), 'Hack');
+    assert.equal(C.versaoDaRom('Star Fox 2 (Japan) (Beta).sfc'), 'Japão · Beta');
+    const cfg = config, jogos = cfg.colecoes.find(c => c.id === 'jogos');
+    const a = C.prepararJogoEmMassa({ nome: 'x', links: ['https://a/Super%20Metroid%20(USA).sfc'] }, jogos, cfg).item;
+    const b = C.prepararJogoEmMassa({ nome: 'x', links: ['https://a/Super%20Metroid%20(Brazil)%20%5BT-Por%5D.sfc'] }, jogos, cfg).item;
+    assert.equal(a.nome, b.nome);
+    assert.ok(!C.mesmoNomeEVersao(a, b));                       // não junta: a tradução é outro item
+    assert.notEqual(C.caminhoItem(jogos, C.normalizarItem(a, jogos)), C.caminhoItem(jogos, C.normalizarItem(b, jogos)));
+    const o = C.paraCloud(C.normalizarItem(b, jogos), jogos, 'j', cfg);
+    assert.equal(o.title, 'Super Metroid (Tradução PT-BR)');
+    assert.equal(o.versao, 'Tradução PT-BR');
+});
