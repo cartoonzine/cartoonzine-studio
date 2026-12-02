@@ -1,16 +1,10 @@
 {
   "nome": "Almanaque da Mônica nº 15 — Contra o Cebolinha",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20015%20-%20Contra%20o%20Cebolinha.pdf"
   ],
-  "categoria": "Almanaques",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Almanaque da Mônica",
-  "volume": 15,
-  "editora": "Editora Abril",
-  "capa": "https://archive.org/download/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20015%20-%20Contra%20o%20Cebolinha_jp2.zip/Almanaque%20da%20M%C3%B4nica%20015%20-%20Contra%20o%20Cebolinha_jp2%2FAlmanaque%20da%20M%C3%B4nica%20015%20-%20Contra%20o%20Cebolinha_0000.jp2&ext=jpg&scale=4",
+  "capa": "https://excelsiorcomics.com.br/loja/wp-content/uploads/2023/04/almanaque-monica-abril-15-768x1123.jpeg",
+  "fonte": "https://archive.org/details/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20015%20-%20Contra%20o%20Cebolinha",
   "descricao": "Almanaque da Mônica nº 15 — Contra o Cebolinha · gibi da Turma da Mônica (Almanaque da Mônica), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Almanaque Infantil",
@@ -18,5 +12,13 @@
     "Turma da Mônica",
     "Almanaque da Mônica"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20015%20-%20Contra%20o%20Cebolinha"
+  "idioma": "Português",
+  "categoria": "Almanaques",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Almanaque da Mônica",
+  "volume": 15,
+  "bannerOk": true,
+  "posFundo": 71
 }
