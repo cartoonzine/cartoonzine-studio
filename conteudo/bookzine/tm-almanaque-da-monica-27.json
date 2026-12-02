@@ -1,16 +1,11 @@
 {
   "nome": "Almanaque da Mônica nº 27",
-  "autor": "Mauricio de Sousa",
   "links": [
-    "https://archive.org/download/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20027.pdf"
+    "https://archive.org/download/cebolinha-068/Casca%CC%83o%2065.pdf",
+    "https://archive.org/download/cebolinha-068/Casca%CC%83o%2065.epub"
   ],
-  "categoria": "Almanaques",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Almanaque da Mônica",
-  "volume": 27,
-  "editora": "Editora Abril",
-  "capa": "https://archive.org/download/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20027_jp2.zip/Almanaque%20da%20M%C3%B4nica%20027_jp2%2FAlmanaque%20da%20M%C3%B4nica%20027_0000.jp2&ext=jpg&scale=4",
+  "capa": "https://archive.org/services/img/cebolinha-068",
+  "fonte": "https://archive.org/details/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20027",
   "descricao": "Almanaque da Mônica nº 27 · gibi da Turma da Mônica (Almanaque da Mônica), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Almanaque Infantil",
@@ -18,5 +13,11 @@
     "Turma da Mônica",
     "Almanaque da Mônica"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20027"
+  "idioma": "Português",
+  "categoria": "Almanaques",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Almanaque da Mônica",
+  "volume": 27
 }
