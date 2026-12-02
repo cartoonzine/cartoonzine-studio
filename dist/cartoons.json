@@ -3,6 +3,226 @@
  "nome": "Cartoons",
  "items": [
   {
+   "title": "As Aventuras do Super Mario Bros. 3",
+   "desc": "É uma Lenda Inesquecivel, todos achavam que o Rei Koopa havia saido do Reino dos Cogumelos,mas ele voltou atacar,voltou com um Bando mais Terrivel que já se Viu:Os Filhos de Koopa Utilizando seus Super Poderes,Os Irmãos Mario conseguem salvar a Princessa e Derrotar a Familia Koopa",
+   "year": 1990,
+   "genre": [
+    "Família",
+    "Animação",
+    "Kids"
+   ],
+   "bannerlogo": "https://m.media-amazon.com/images/M/MV5BMDAyOWFhZDEtYzViMS00NDE5LWFhMzYtNTVjNTRjMTZhYmNhXkEyXkFqcGc@._V1_.jpg",
+   "logo": "https://m.media-amazon.com/images/M/MV5BMDAyOWFhZDEtYzViMS00NDE5LWFhMzYtNTVjNTRjMTZhYmNhXkEyXkFqcGc@._V1_.jpg",
+   "bgImg": "banner",
+   "bgPosY": 1,
+   "studio": "cartoons/as-aventuras-do-super-mario-bros-3",
+   "thumb": "https://m.media-amazon.com/images/M/MV5BZjgyMjRlMDQtNWE3Yi00NDExLWE0MTYtZTdlNmI1MjIxM2RlXkEyXkFqcGc@._V1_.jpg",
+   "bannerThumb": "https://image.tmdb.org/t/p/w1280/5Vov6fnIzxYhGu9XBlgALlus9c2.jpg",
+   "previewThumb": "https://image.tmdb.org/t/p/original/svdb6k42D3yRXnU0G1hwdTaxSC0.jpg",
+   "audio": "Dublado",
+   "imdbId": "tt0098762",
+   "tmdbId": 14396,
+   "tmdbTipo": "tv",
+   "rating": 7.6,
+   "age": "L",
+   "popularity": 8.7,
+   "runtime": 11,
+   "audios": [
+    "dublado"
+   ],
+   "qualidadeMax": "SD",
+   "seasons": [
+    {
+     "season": 1,
+     "poster": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg",
+     "episodes": [
+      {
+       "episode": 1,
+       "title": "Ep. 01- Sneaky Lying Cheating Giant Ninja Koopas",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2001-%20Sneaky%20Lying%20Cheating%20Giant%20Ninja%20Koopas.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/bXlVtXKCsPbQhXb7CmZ9gpJUyaR.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 2,
+       "title": "Ep. 02- Répteis Ameaçam a Casa Branca",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2002-%20R%C3%A9pteis%20Amea%C3%A7am%20a%20Casa%20Branca.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/nPddyCPobi6qDO3jS9rX9LdzYhI.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 3,
+       "title": "Ep. 03- A Múmia do Mario",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2003-%20A%20M%C3%BAmia%20do%20Mario.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/qIlW8A0gUEWIorc6NO25HtQwoct.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 4,
+       "title": "Ep. 04- A Beleza de Kootie Pie",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2004-%20A%20Beleza%20de%20Kootie%20Pie.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/xXgKwjHjmgsFQ7HkVfC0BVzz87H.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 5,
+       "title": "Ep. 05- Elegendo a Princesa",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2005-%20Elegendo%20a%20Princesa.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/xkniX4ee2kHl418q4zAs61hOmS9.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 6,
+       "title": "Ep. 06- Nunca Traia o Rei Koopa",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2006-%20Nunca%20Traia%20o%20Rei%20Koopa.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/uN1KTmAy5X4oYndpIGd3RFSnM0N.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 7,
+       "title": "Ep. 07- Tempestade no Reino",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2007-%20Tempestade%20no%20Reino.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/b3ZiUCsP8RtZ2vnOA4qHaMFhHb7.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 8,
+       "title": "Ep. 08- Viagem pelo Tempo",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2008-%20Viagem%20pelo%20Tempo.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/lllhBOxlWnKQoS4ShDxXYnRz8iz.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 9,
+       "title": "Ep. 09- Dadzilla",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2009-%20Dadzilla.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/1rSFxWkvoNDcRBtlzLoMfKoeihV.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 10,
+       "title": "Ep. 10- Encrenca com a Equipe de Luta Livre",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2010-%20Encrenca%20com%20a%20Equipe%20de%20Luta%20Livre.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/7bC0FibMVUKWvv1qFekmCiKSbP0.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 11,
+       "title": "Ep. 11- Brigas de Irmãos",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2011-%20Brigas%20de%20Irm%C3%A3os.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/6RLEg4UlDBfZWgyvvrHSTyXM7MQ.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 12,
+       "title": "Ep. 12- O Super Bombeiro",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2012-%20O%20Super%20Bombeiro.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/lvNQnBBIac3SkQR4BM0R4DxNjPu.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 13,
+       "title": "Ep. 13- Uma Aventura Mágica",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2013-%20Uma%20Aventura%20M%C3%A1gica.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/oWKjAixKKmGniGn7rJJpb7SijZH.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 14,
+       "title": "Ep. 14- Aventura com Babá",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2014-%20Aventura%20com%20Bab%C3%A1.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/3RIL92jIDLQLf8Bbin18dUCC2ux.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 15,
+       "title": "Ep. 15- A Dança do Koopa",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2015-%20A%20Dan%C3%A7a%20do%20Koopa.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/4QlVa0itdz4e8hnC7KHukFixhFs.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 16,
+       "title": "Ep. 16- O Rock da Kootie Pie",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2016-%20O%20Rock%20da%20Kootie%20Pie.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/r0ldY74mXULazpibACDRlZ76erl.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 17,
+       "title": "Ep. 17- Os Boatos",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2017-%20Os%20Boatos.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ix3xa5Xg1Ai133D92XJiDSIM0z9.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 18,
+       "title": "Ep. 18- A Sereia Feia",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2018-%20A%20Sereia%20Feia.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/GEQk5gsEpYzj85GMsgfEiWVdhq.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 19,
+       "title": "Ep. 19- O Crime Somos Nós",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2019-%20O%20Crime%20Somos%20N%C3%B3s.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/lg7Af3aAYNuhZLI52O8UVitYhEe.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 20,
+       "title": "Ep. 20- Vida de Cachorro",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2020-%20Vida%20de%20Cachorro.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/mRF8uYDpKSWb1awggbDNwZ0Kt0E.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 21,
+       "title": "Ep. 21- Nem Tudo que Sobe Desce",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2021-%20Nem%20Tudo%20que%20Sobe%20Desce.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/jCvTsormJsmYwXn2j0r6zNxHWlN.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 22,
+       "title": "Ep. 22- 7 Continentes para 7 Koopas",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2022-%207%20Continentes%20para%207%20Koopas.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ieVzXD8EsshLnpzTK1naEtupeCZ.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 23,
+       "title": "Ep. 23- Verdadeiras Cores",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2023-%20Verdadeiras%20Cores.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/qHTcueV5LNAvn69zcPXJyl3DiPz.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 24,
+       "title": "Ep. 24- A Reciclagem de Koopa",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2024-%20A%20Reciclagem%20de%20Koopa.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/98TjjY7WlaxptT1hVsDr8Cwmt54.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 25,
+       "title": "Ep. 25- Ameaça em Veneza",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2025-%20Amea%C3%A7a%20em%20Veneza.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/q5tmu2MyjV8jT8uICwbKqjzpQ8P.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      },
+      {
+       "episode": 26,
+       "title": "Ep. 26- Super Koopa",
+       "url": "https://archive.org/download/supermario3herbertrichers/Ep.%2026-%20Super%20Koopa.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/2yHCQHCGavZfv1K4rUFzB16cIG5.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/v9F2hzyxKweO5wqQLbmL8fGfr2R.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "GELEIA  e os caça fantasmas",
    "desc": "Episodes feature the Ghostbusters as well as their secretary Janine. But the main star of this show is their pet ghost Slimer, who's joined by some new friends and some new enemies.",
    "year": 1988,
