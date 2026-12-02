@@ -3,6 +3,11 @@
   "links": [
     "https://archive.org/download/4447_20220513/%5BTroidex%5D%5BU2%5D%20Mazinger%20Z%20-%20Infinity%20%282017%29%20%5BBluRay_1080p_x264_Dual%5D.mp4"
   ],
+  "tmdb": "movie/452970",
+  "imdb": "tt6470762",
+  "notaTmdb": 7,
+  "popularidade": 2.3,
+  "duracao": 95,
   "classificacao": "L",
   "qualidade": "FHD",
   "capa": "https://image.tmdb.org/t/p/original/muN1Gf5SnGz8Il2ViqsIX4pkfxA.jpg",
@@ -21,5 +26,8 @@
   "bannerOk": true,
   "posFundo": 74,
   "destaque": true,
-  "destaqueOrdem": 1
+  "bannerLogo": "https://image.tmdb.org/t/p/w500/xPKslFOKifX5yWDEufAsabcVaH7.png",
+  "destaqueOrdem": 1,
+  "_tmdbPorBusca": true,
+  "_completadoEm": "2026-12-02"
 }

@@ -287,7 +287,10 @@
    ],
    "studio": "filmes-torrent/buster-keaton-s-cops",
    "thumb": "https://archive.org/services/img/Cops1922",
-   "url": "https://archive.org/download/Cops1922/Cops-v2.mp4"
+   "url": "https://archive.org/download/Cops1922/Cops-v2.mp4",
+   "mirrors": [
+    "https://archive.org/download/Cops1922/Cops1922_archive.torrent"
+   ]
   },
   {
    "title": "CC 1914 02 02 MakingALiving",

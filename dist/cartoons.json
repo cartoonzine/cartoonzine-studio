@@ -243,76 +243,90 @@
    "tmdbId": 21871,
    "tmdbTipo": "tv",
    "rating": 7,
-   "popularity": 8.7,
+   "popularity": 8.4,
    "runtime": 7,
    "seasons": [
     {
      "season": 1,
+     "poster": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg",
      "episodes": [
       {
        "episode": 1,
        "title": "Slimer and The Real Ghostbusters - 01 - Slimer for Hire - Cruisin for a Bruisin - Nothing to Sneeze At",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2001%20-%20Slimer%20for%20Hire%20-%20Cruisin%20for%20a%20Bruisin%20-%20Nothing%20to%20Sneeze%20At.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2001%20-%20Slimer%20for%20Hire%20-%20Cruisin%20for%20a%20Bruisin%20-%20Nothing%20to%20Sneeze%20At.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 2,
        "title": "Slimer and The Real Ghostbusters - 02 - A Mouse in the House - Cash or Slime - Doctor Dweeb, I Presume",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2002%20-%20A%20Mouse%20in%20the%20House%20-%20Cash%20or%20Slime%20-%20Doctor%20Dweeb%2C%20I%20Presume.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2002%20-%20A%20Mouse%20in%20the%20House%20-%20Cash%20or%20Slime%20-%20Doctor%20Dweeb%2C%20I%20Presume.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 3,
        "title": "Slimer and The Real Ghostbusters - 03 - Quickslimer Messenger Service - Pigeon-Cooped - Go-pher It",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2003%20-%20Quickslimer%20Messenger%20Service%20-%20Pigeon-Cooped%20-%20Go-pher%20It.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2003%20-%20Quickslimer%20Messenger%20Service%20-%20Pigeon-Cooped%20-%20Go-pher%20It.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 4,
        "title": "Slimer and The Real Ghostbusters - 04 - Sticky Fingers - Don't Tease the Sleaze",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2004%20-%20Sticky%20Fingers%20-%20Don't%20Tease%20the%20Sleaze.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2004%20-%20Sticky%20Fingers%20-%20Don't%20Tease%20the%20Sleaze.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 5,
        "title": "Slimer and The Real Ghostbusters - 05 - Room at the Top - Tea but not Sympathy - Special Delivery",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2005%20-%20Room%20at%20the%20Top%20-%20Tea%20but%20not%20Sympathy%20-%20Special%20Delivery.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2005%20-%20Room%20at%20the%20Top%20-%20Tea%20but%20not%20Sympathy%20-%20Special%20Delivery.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 6,
        "title": "Slimer and The Real Ghostbusters - 06 - Out with Grout - Dr. Strangedog",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2006%20-%20Out%20with%20Grout%20-%20Dr.%20Strangedog.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2006%20-%20Out%20with%20Grout%20-%20Dr.%20Strangedog.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 7,
        "title": "Slimer and The Real Ghostbusters - 07 - Slimer's Silly Symphony - Little Green Sliming Hood - Monkey See, Monkey Don't",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2007%20-%20Slimer's%20Silly%20Symphony%20-%20Little%20Green%20Sliming%20Hood%20-%20Monkey%20See%2C%20Monkey%20Don't.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2007%20-%20Slimer's%20Silly%20Symphony%20-%20Little%20Green%20Sliming%20Hood%20-%20Monkey%20See%2C%20Monkey%20Don't.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 8,
        "title": "Slimer and The Real Ghostbusters - 08 - Beach Blanket Bruiser - Class Clown - Dog Days",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2008%20-%20Beach%20Blanket%20Bruiser%20-%20Class%20Clown%20-%20Dog%20Days.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2008%20-%20Beach%20Blanket%20Bruiser%20-%20Class%20Clown%20-%20Dog%20Days.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 9,
        "title": "Slimer and The Real Ghostbusters - 09 - The Dirty Half-Dozen - Movie Madness",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2009%20-%20The%20Dirty%20Half-Dozen%20-%20Movie%20Madness.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2009%20-%20The%20Dirty%20Half-Dozen%20-%20Movie%20Madness.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 10,
        "title": "Slimer and The Real Ghostbusters - 10 - Show Dog Showdown - The Not-So-Great Outdoors - Unidentified Sliming Object",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2010%20-%20Show%20Dog%20Showdown%20-%20The%20Not-So-Great%20Outdoors%20-%20Unidentified%20Sliming%20Object.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2010%20-%20Show%20Dog%20Showdown%20-%20The%20Not-So-Great%20Outdoors%20-%20Unidentified%20Sliming%20Object.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 11,
        "title": "Slimer and The Real Ghostbusters - 11 - Up Close and Too Personal - Sweet Revenge",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2011%20-%20Up%20Close%20and%20Too%20Personal%20-%20Sweet%20Revenge.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2011%20-%20Up%20Close%20and%20Too%20Personal%20-%20Sweet%20Revenge.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 12,
        "title": "Slimer and The Real Ghostbusters - 12 - Rainy Day Slimer - Slimer & the Beanstalk - Space Case",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2012%20-%20Rainy%20Day%20Slimer%20-%20Slimer%20%26%20the%20Beanstalk%20-%20Space%20Case.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2012%20-%20Rainy%20Day%20Slimer%20-%20Slimer%20%26%20the%20Beanstalk%20-%20Space%20Case.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       },
       {
        "episode": 13,
        "title": "Slimer and The Real Ghostbusters - 13 - Scareface (inglês) - A Mouse in the House",
-       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2013%20-%20Scareface%20(ingl%C3%AAs)%20-%20A%20Mouse%20in%20the%20House.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Geleia%20(Slimer!%20and%20The%20Real%20Ghostbusters)%20(Mcbenzi)/Slimer%20and%20The%20Real%20Ghostbusters%20-%2013%20-%20Scareface%20(ingl%C3%AAs)%20-%20A%20Mouse%20in%20the%20House.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg"
       }
      ]
     }

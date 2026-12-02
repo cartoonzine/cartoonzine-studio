@@ -3,7 +3,7 @@
   "tmdb": "tv/21871",
   "imdb": "tt0124257",
   "notaTmdb": 7,
-  "popularidade": 8.7,
+  "popularidade": 8.4,
   "duracao": 7,
   "capa": "https://image.tmdb.org/t/p/w500/tz66RkWHcjwR2c3nJWaDxgC4a1G.jpg",
   "banner": "https://image.tmdb.org/t/p/w1280/napJI40XqbQ4wv5zgPbJlgboEAJ.jpg",
@@ -22,6 +22,7 @@
   "temporadas": [
     {
       "numero": 1,
+      "capa": "https://image.tmdb.org/t/p/w500/wnpd7YoovRjqrowPhbENGPnA5Zn.jpg",
       "episodios": [
         {
           "numero": 1,
@@ -116,5 +117,6 @@
         }
       ]
     }
-  ]
+  ],
+  "_completadoEm": "2026-12-02"
 }

@@ -4,6 +4,7 @@
     "https://archive.org/download/cebolinha-068/Casca%CC%83o%2065.pdf",
     "https://archive.org/download/cebolinha-068/Casca%CC%83o%2065.epub"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/capas-livros/f446ad26a2072aa4.jpg",
   "fonte": "https://archive.org/details/cebolinha-068/Almanaque%20da%20M%C3%B4nica%20019%20-%20Travessuras",
   "descricao": "Almanaque da Mônica nº 19 — Travessuras · gibi da Turma da Mônica (Almanaque da Mônica), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
@@ -18,5 +19,6 @@
   "editora": "Editora Abril",
   "formato": "PDF",
   "serie": "Turma da Mônica · Almanaque da Mônica",
-  "volume": 19
+  "volume": 19,
+  "_capaPaginaEm": "2026-12-02"
 }

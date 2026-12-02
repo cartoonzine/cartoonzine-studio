@@ -4,20 +4,6 @@
  "nome": "Inglês",
  "channels": [
   {
-   "title": "Adventure Time 24H",
-   "desc": "🔴 LIVE: FULL EPISODES | Adventure Time: Distant Lands | @AdventureTime  ⁩",
-   "genre": [
-    "Aventura"
-   ],
-   "destaque": true,
-   "destaqueOrdem": 12,
-   "logo": "https://i.ytimg.com/vi/X8rdQbshiRs/hqdefault.jpg?v=6aff5150",
-   "studio": "youtoon/ingles/adventure-time-24h",
-   "url": "https://www.youtube.com/channel/UCFuU-5B1eKAWaTeLUu3JuyA/live",
-   "idioma": "en",
-   "group": "Desenhos 24H"
-  },
-  {
    "title": "Adventure Time",
    "desc": "Canal oficial de Adventure Time no YouTube: episódios sem parar.",
    "genre": [
@@ -35,7 +21,7 @@
    "genre": [
     "Aventura"
    ],
-   "logo": "https://i.ytimg.com/vi/aXEJHAPhQEw/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/eMoiv_mUimA/hqdefault.jpg",
    "studio": "youtoon/ingles/adventure-time-adventure-time-mega-compilations",
    "url": "https://www.youtube.com/playlist?list=PLNRIpq3d76AyFKo1ne2HTWof_oGKwDGqM",
    "idioma": "en",
@@ -83,9 +69,21 @@
    "genre": [
     "Aventura"
    ],
-   "logo": "https://i.ytimg.com/vi/vOLUfqPdzgw/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/eMoiv_mUimA/hqdefault.jpg",
    "studio": "youtoon/ingles/adventure-time-new-videos-adventure-time",
    "url": "https://www.youtube.com/playlist?list=PLNRIpq3d76AzQ-kyDf34xx1nK5ZIBYxPi",
+   "idioma": "en",
+   "group": "Desenhos 24H"
+  },
+  {
+   "title": "Adventure Time 24H",
+   "desc": "🔴 LIVE: FULL EPISODES | Adventure Time: Distant Lands | @AdventureTime  ⁩",
+   "genre": [
+    "Aventura"
+   ],
+   "logo": "https://i.ytimg.com/vi/X8rdQbshiRs/hqdefault.jpg?v=6aff5150",
+   "studio": "youtoon/ingles/adventure-time-24h",
+   "url": "https://www.youtube.com/channel/UCFuU-5B1eKAWaTeLUu3JuyA/live",
    "idioma": "en",
    "group": "Desenhos 24H"
   },
@@ -186,18 +184,6 @@
    "group": "Desenhos 24H"
   },
   {
-   "title": "Angry Birds · Angry Birds Bubble Trouble - All Episodes & Compilations",
-   "desc": "Playlist de Angry Birds · 63 vídeos",
-   "genre": [
-    "Comédia"
-   ],
-   "logo": "https://i.ytimg.com/vi/nhsq3blOuNU/hqdefault.jpg",
-   "studio": "youtoon/ingles/angry-birds-angry-birds-bubble-trouble-all-episodes-e-compilations",
-   "url": "https://www.youtube.com/playlist?list=PLTR8zrKWyBqiPJ9CAXSjAHsacIJcZjZmU",
-   "idioma": "en",
-   "group": "Desenhos 24H"
-  },
-  {
    "title": "Angry Birds · Angry Birds in Real Life!",
    "desc": "Playlist de Angry Birds · 41 vídeos",
    "genre": [
@@ -230,6 +216,18 @@
    "logo": "https://i.ytimg.com/vi/-ZghzXaZ1aM/hqdefault.jpg",
    "studio": "youtoon/ingles/angry-birds-angry-birds-slingshot-stories",
    "url": "https://www.youtube.com/playlist?list=PLJCcMmIeDyLY",
+   "idioma": "en",
+   "group": "Desenhos 24H"
+  },
+  {
+   "title": "Angry Birds · SLINGSHOT STORIES SEASON 4 | ANGRY BIRDS 🐦🆕",
+   "desc": "Playlist de Angry Birds · 41 vídeos",
+   "genre": [
+    "Comédia"
+   ],
+   "logo": "https://i.ytimg.com/vi/3CE_lx4XN5M/hqdefault.jpg",
+   "studio": "youtoon/ingles/angry-birds-slingshot-stories-season-4-angry-birds",
+   "url": "https://www.youtube.com/playlist?list=PLTR8zrKWyBqgCGV0mzA5jwJ_9uslLJjrr",
    "idioma": "en",
    "group": "Desenhos 24H"
   },
@@ -552,26 +550,14 @@
    "group": "Desenhos 24H"
   },
   {
-   "title": "Bushiroad Official Channel · みるみるミルキィ",
-   "desc": "Playlist de Bushiroad Official Channel · 59 vídeos",
+   "title": "Bushiroad Official Channel · ヴァイスシュヴァルツ",
+   "desc": "Playlist de Bushiroad Official Channel · 58 vídeos",
    "genre": [
     "Anime"
    ],
-   "logo": "https://i.ytimg.com/vi/jUHDPbR-Cxk/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/UX_XJ8UvuZk/hqdefault.jpg",
    "studio": "youtoon/ingles/bushiroad-official-channel",
-   "url": "https://www.youtube.com/playlist?list=PLOwq_qVMX6uoa_xVDPRmRyTb62dyDw_sh",
-   "idioma": "en",
-   "group": "Desenhos 24H"
-  },
-  {
-   "title": "Bushiroad Official Channel · 戦姫絶唱シンフォギアXD UNLIMITED",
-   "desc": "Playlist de Bushiroad Official Channel · 61 vídeos",
-   "genre": [
-    "Anime"
-   ],
-   "logo": "https://i.ytimg.com/vi/JudMoyjkXQk/hqdefault.jpg",
-   "studio": "youtoon/ingles/bushiroad-official-channel-xd-unlimited",
-   "url": "https://www.youtube.com/playlist?list=PLOwq_qVMX6upb-T8vfcQxUTrFrIcLgssC",
+   "url": "https://www.youtube.com/playlist?list=PLOwq_qVMX6up6_LjjhaC4nB4jdOJebl5a",
    "idioma": "en",
    "group": "Desenhos 24H"
   },
@@ -749,7 +735,7 @@
    "genre": [
     "Clássicos"
    ],
-   "logo": "https://i.ytimg.com/vi/OcTfzGsZHCw/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/nEP-FAF1bW0/hqdefault.jpg",
    "studio": "youtoon/ingles/clifford-the-big-red-dog-classic-scholastic-clifford-classic-full-episodes",
    "url": "https://www.youtube.com/playlist?list=PLx0R0acGEDjLjD1v0huLSyDufw7IDACLs",
    "idioma": "en",
@@ -1044,6 +1030,18 @@
    "group": "Desenhos 24H"
   },
   {
+   "title": "Disney Channel 24H",
+   "desc": "🔴 LIVE 24/7! Good Luck Charlie, It’s Christmas! Full Movie Livestream 🎄🎁 | Disney Channel",
+   "genre": [
+    "Infantil"
+   ],
+   "logo": "https://i.ytimg.com/vi/plafD4-z-DE/hqdefault.jpg?v=6b0f115b",
+   "studio": "youtoon/ingles/disney-channel-24h",
+   "url": "https://www.youtube.com/channel/UCktaw9L-f65LzUUdjmCFkbQ/live",
+   "idioma": "en",
+   "group": "Desenhos 24H"
+  },
+  {
    "title": "Disney Channel Animation",
    "desc": "Canal oficial de Disney Channel Animation no YouTube: episódios sem parar.",
    "genre": [
@@ -1101,7 +1099,7 @@
   },
   {
    "title": "Disney Channel Animation · Phineas and Ferb 🎢  AND Hamster & Gretel 🐹",
-   "desc": "Playlist de Disney Channel Animation · 779 vídeos",
+   "desc": "Playlist de Disney Channel Animation · 780 vídeos",
    "genre": [
     "Musicais",
     "Aventura",
@@ -1124,6 +1122,20 @@
    "logo": "https://i.ytimg.com/vi/bG_DSdAh5-k/hqdefault.jpg",
    "studio": "youtoon/ingles/disney-channel-animation-throwback-disney-channel-full-episodes",
    "url": "https://www.youtube.com/playlist?list=PLiv1IUQDVSNKmSv4O0bjmTor2poU75YZG",
+   "idioma": "en",
+   "group": "Desenhos 24H"
+  },
+  {
+   "title": "Disney Channel Animation 24H",
+   "desc": "🔴 LIVE 24/7! The Owl House Season 1 Full Episodes Livestream! 🦉✨ | Disney Channel",
+   "genre": [
+    "Musicais",
+    "Aventura",
+    "Fantasia e Magia"
+   ],
+   "logo": "https://i.ytimg.com/vi/c-advGaixJ4/hqdefault.jpg?v=6b0f157e",
+   "studio": "youtoon/ingles/disney-channel-animation-24h",
+   "url": "https://www.youtube.com/channel/UCw7SNYrYei7F5ttQO3o-rpA/live",
    "idioma": "en",
    "group": "Desenhos 24H"
   },
@@ -1181,7 +1193,7 @@
    "genre": [
     "Pré-escolar"
    ],
-   "logo": "https://i.ytimg.com/vi/KP9zmqDMqSY/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/goK0TGXDfiA/hqdefault.jpg",
    "studio": "youtoon/ingles/disney-jr-iron-man-and-his-awesome-friends-disney-jr-x-marvel-hq",
    "url": "https://www.youtube.com/playlist?list=PL2m1vjiMH_hMLTuM_CBxo3nir28x5cNZc",
    "idioma": "en",
@@ -1333,11 +1345,11 @@
   },
   {
    "title": "Dora & Friends · What’s New with Dora! | Dora & Friends",
-   "desc": "Playlist de Dora & Friends · 870 vídeos",
+   "desc": "Playlist de Dora & Friends · 871 vídeos",
    "genre": [
     "Pré-escolar"
    ],
-   "logo": "https://i.ytimg.com/vi/WTng4iqpVzQ/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/rIh6aKKhzbo/hqdefault.jpg",
    "studio": "youtoon/ingles/dora-e-friends-what-s-new-with-dora-dora-e-friends",
    "url": "https://www.youtube.com/playlist?list=PLJmDk3QJqTWF-SzA-qKTlK_uqIqYzz1Rx",
    "idioma": "en",
@@ -1625,7 +1637,7 @@
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/4NiPJaihGv4/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/lgXXTVtnn8A/hqdefault.jpg",
    "studio": "youtoon/ingles/gawayn-gawayn-season-1-compilations",
    "url": "https://www.youtube.com/playlist?list=PLMDGujplXPMaiEgzGOZ2ERm2v1_sDf4ZJ",
    "idioma": "en",
@@ -2515,11 +2527,11 @@
   },
   {
    "title": "Marvel H.Q. · What's New On Marvel HQ! 💥",
-   "desc": "Playlist de Marvel H.Q. · 816 vídeos",
+   "desc": "Playlist de Marvel H.Q. · 813 vídeos",
    "genre": [
     "Heróis e Ação"
    ],
-   "logo": "https://i.ytimg.com/vi/e-6bENJx5WE/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/bbLjfisPLc8/hqdefault.jpg",
    "studio": "youtoon/ingles/marvel-h-q-what-s-new-on-marvel-hq",
    "url": "https://www.youtube.com/playlist?list=PLNw_hEO5pK1ovGllglrwKRewSetHIjmFb",
    "idioma": "en",
@@ -2527,7 +2539,7 @@
   },
   {
    "title": "Marvel H.Q. · Your Friendly Neighborhood Spider-Man 🕷️🕸️❤️",
-   "desc": "Playlist de Marvel H.Q. · 359 vídeos",
+   "desc": "Playlist de Marvel H.Q. · 349 vídeos",
    "genre": [
     "Heróis e Ação"
    ],
@@ -2555,7 +2567,7 @@
    "genre": [
     "Infantil"
    ],
-   "logo": "https://yt3.ggpht.com/HOovWxotscnUXBAdVGlmMd1UMdnLOMpbqdQIOx_Xaq5_uw6NIPOnFgZCzNvLTpMvGQ3HWTGk1Q=s800-c-k-c0x00ffffff-no-rj",
+   "logo": "https://yt3.ggpht.com/Jam8KxeTl7H1i_FG1pZe2SqVePVmGmGhXxxTQ7BoMCrZ3Re0aDfmPXThFsj3xMfg6mCN5CJmxGc=s800-c-k-c0x00ffffff-no-rj",
    "studio": "youtoon/ingles/masha-and-the-bear",
    "url": "https://www.youtube.com/channel/UCu59yAFE8fM0sVNTipR4edw",
    "idioma": "en",
@@ -2611,11 +2623,11 @@
   },
   {
    "title": "Masha and The Bear · What's New? 😃😜",
-   "desc": "Playlist de Masha and The Bear · 866 vídeos",
+   "desc": "Playlist de Masha and The Bear · 868 vídeos",
    "genre": [
     "Infantil"
    ],
-   "logo": "https://i.ytimg.com/vi/1i0uSPNwBIY/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/9Q1PIcxS3mA/hqdefault.jpg",
    "studio": "youtoon/ingles/masha-and-the-bear-what-s-new",
    "url": "https://www.youtube.com/playlist?list=PL-yqdhzdKqQQ3Ad6-v0Pb76taFKmIrz43",
    "idioma": "en",
@@ -2963,7 +2975,7 @@
    "genre": [
     "Comédia"
    ],
-   "logo": "https://yt3.ggpht.com/JpBTq7C6h3phO_n3jl4IiEJICB2caxG_fnhSwFaNezNaTyDYEP-0STaU8HZiUfJKPyqfxMx9kA=s800-c-k-c0x00ffffff-no-rj",
+   "logo": "https://yt3.ggpht.com/tpT5MZ13fVj6IX3z9tnprz83vIH7-PfKOpH4Hr--HcIDH4__AFf6irmC6dyFe5PRzNetmJ02RDY=s800-c-k-c0x00ffffff-no-rj",
    "studio": "youtoon/ingles/mr-bean",
    "url": "https://www.youtube.com/channel/UCkAGrHCLFmlK3H2kd6isipg",
    "idioma": "en",
@@ -2971,7 +2983,7 @@
   },
   {
    "title": "Mr. Bean · Best of Mr Bean Animated 😎 | Mr Bean",
-   "desc": "Playlist de Mr. Bean · 1217 vídeos",
+   "desc": "Playlist de Mr. Bean · 1218 vídeos",
    "genre": [
     "Comédia"
    ],
@@ -2983,11 +2995,11 @@
   },
   {
    "title": "Mr. Bean · Best of Mr Bean Live Action 😂 | Mr Bean",
-   "desc": "Playlist de Mr. Bean · 958 vídeos",
+   "desc": "Playlist de Mr. Bean · 959 vídeos",
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/ShV1TDMilOo/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/0mX3-cGuc14/hqdefault.jpg",
    "studio": "youtoon/ingles/mr-bean-best-of-mr-bean-live-action-mr-bean",
    "url": "https://www.youtube.com/playlist?list=PLC1EDzqtkrh9xuwtjUoZq8zja2uX7j21n",
    "idioma": "en",
@@ -2995,7 +3007,7 @@
   },
   {
    "title": "Mr. Bean · Compilations | Mr Bean",
-   "desc": "Playlist de Mr. Bean · 450 vídeos",
+   "desc": "Playlist de Mr. Bean · 451 vídeos",
    "genre": [
     "Comédia"
    ],
@@ -3019,7 +3031,7 @@
   },
   {
    "title": "Mr. Bean · Mr Bean the Animated Series: Season 1 🎨 | Mr Bean",
-   "desc": "Playlist de Mr. Bean · 456 vídeos",
+   "desc": "Playlist de Mr. Bean · 457 vídeos",
    "genre": [
     "Comédia"
    ],
@@ -3103,11 +3115,11 @@
   },
   {
    "title": "My Little Pony - Official Channel 24H",
-   "desc": "🔴 LIVE 💖🎉🦄 Year of the pony 🦄💖🎉 Fan Favorites Watch Party! 🎉 My Little Pony FIM",
+   "desc": "🔴 Cozy Sleepover with Equestria Girls LIVE ❤️🔮 ALL MOVIES MARATHON 🎥 Full Movies Children's Cartoon",
    "genre": [
     "Fantasia e Magia"
    ],
-   "logo": "https://i.ytimg.com/vi/NYzYzVaKMJE/hqdefault.jpg?v=6b0dcce1",
+   "logo": "https://i.ytimg.com/vi/sLsTfj02vIw/hqdefault.jpg?v=6b0fab06",
    "studio": "youtoon/ingles/my-little-pony-official-channel-24h",
    "url": "https://www.youtube.com/channel/UC9qgVkKRZUXcgHdf35Z-8dw/live",
    "idioma": "en",
@@ -3270,6 +3282,18 @@
    "group": "Desenhos 24H"
   },
   {
+   "title": "Nick Jr 24H",
+   "desc": "🔴 LIVE: Happy Holidays From PAW Patrol! 🎄🎁 | Nick Jr.",
+   "genre": [
+    "Pré-escolar"
+   ],
+   "logo": "https://i.ytimg.com/vi/EUngFYh2qME/hqdefault.jpg?v=6b0debf4",
+   "studio": "youtoon/ingles/nick-jr-24h",
+   "url": "https://www.youtube.com/channel/UCUe6ZpY6TJ0no8jI4l2iLxw/live",
+   "idioma": "en",
+   "group": "Desenhos 24H"
+  },
+  {
    "title": "Nicktoons",
    "desc": "Canal oficial de Nicktoons no YouTube: episódios sem parar.",
    "genre": [
@@ -3343,11 +3367,11 @@
   },
   {
    "title": "Nicktoons 24H",
-   "desc": "🔴 LIVE: Nicktoons Family Moments Marathon 🧡 | Loud House, SpongeBob & More | Nicktoons",
+   "desc": "🔴 LIVE: Happy Holidays from Nicktoons ☃️ | SpongeBob, Loud House & More | Nicktoons",
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/_GLTkoYOMn0/hqdefault.jpg?v=6afb3927",
+   "logo": "https://i.ytimg.com/vi/opeDwPQdqDg/hqdefault.jpg?v=6b0e4515",
    "studio": "youtoon/ingles/nicktoons-24h",
    "url": "https://www.youtube.com/channel/UC74bcC7aGRNz4KoRpJsJNEw/live",
    "idioma": "en",
@@ -3419,7 +3443,7 @@
    "genre": [
     "Educativos"
    ],
-   "logo": "https://i.ytimg.com/vi/ocBYO3ge0IM/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/6uPC1AxLh7Y/hqdefault.jpg",
    "studio": "youtoon/ingles/numberblocks-numberblocks-course-level-2-orange-numbers-up-to-10",
    "url": "https://www.youtube.com/playlist?list=PL9swKX1PviErNxVO7hwpbTQpc6JEOipRN",
    "idioma": "en",
@@ -3479,7 +3503,7 @@
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/RUgcLGwXy7g/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/H5NBNoDkCIc/hqdefault.jpg",
    "studio": "youtoon/ingles/oddbods-oddbods-full-episode-mix",
    "url": "https://www.youtube.com/playlist?list=PLmWU9RxLvEIldS4_atQ6gG3PWgnFNPqNv",
    "idioma": "en",
@@ -3491,7 +3515,7 @@
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/RUgcLGwXy7g/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/H5NBNoDkCIc/hqdefault.jpg",
    "studio": "youtoon/ingles/oddbods-oddbods-mega-mix-madness",
    "url": "https://www.youtube.com/playlist?list=PLmWU9RxLvEImdJnG9r4rs40e0BRf_0Ibb",
    "idioma": "en",
@@ -3647,7 +3671,7 @@
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/_sig0hTB4zY/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/qxWdoSvdato/hqdefault.jpg",
    "studio": "youtoon/ingles/oggy-and-the-cockroaches-oggy-e-the-cockroaches-top-videos",
    "url": "https://www.youtube.com/playlist?list=PL-d4D7FQaDKMKmZD-nmHpdnbO7YZRipC6",
    "idioma": "en",
@@ -3703,7 +3727,7 @@
   },
   {
    "title": "PBS Kids · Gameplay 🎮 | PBS KIDS Apps & Games",
-   "desc": "Playlist de PBS Kids · 110 vídeos",
+   "desc": "Playlist de PBS Kids · 111 vídeos",
    "genre": [
     "Infantil"
    ],
@@ -3739,7 +3763,7 @@
   },
   {
    "title": "PBS Kids · Xavier Riddle & the Secret Museum | PBS KIDS",
-   "desc": "Playlist de PBS Kids · 120 vídeos",
+   "desc": "Playlist de PBS Kids · 121 vídeos",
    "genre": [
     "Infantil"
    ],
@@ -3835,11 +3859,11 @@
   },
   {
    "title": "Peppa Pig 24H",
-   "desc": "🔴 LIVE: Peppa Pig Christmas Special! 🎅 Santa's Surprise & Food Feast in English | Kids Cartoons | 4K",
+   "desc": "🔴 LIVE: Peppa Pig & Baby Evie's Funniest Moments! 🍼 | Big Sister Fun ✨ | Kids Cartoons | 4K",
    "genre": [
     "Pré-escolar"
    ],
-   "logo": "https://i.ytimg.com/vi/eVUlXOnVriM/hqdefault.jpg?v=6b0da186",
+   "logo": "https://i.ytimg.com/vi/ZLucVanZBy8/hqdefault.jpg?v=6b0f6218",
    "studio": "youtoon/ingles/peppa-pig-24h",
    "url": "https://www.youtube.com/channel/UCAOtE1V7Ots4DjM8JLlrYgg/live",
    "idioma": "en",
@@ -3932,7 +3956,7 @@
   },
   {
    "title": "Pokemon · Pokémon",
-   "desc": "Playlist de Pokemon · 558 vídeos",
+   "desc": "Playlist de Pokemon · 563 vídeos",
    "genre": [
     "Anime",
     "Aventura"
@@ -3945,7 +3969,7 @@
   },
   {
    "title": "Pokemon · Pokémon: Diamond & Pearl - Seasons 10 -13",
-   "desc": "Playlist de Pokemon · 91 vídeos",
+   "desc": "Playlist de Pokemon · 96 vídeos",
    "genre": [
     "Anime",
     "Aventura"
@@ -3997,12 +4021,12 @@
   },
   {
    "title": "Pokemon 24H",
-   "desc": "¡EN VIVO! 🔴 El recorrido y la competencia de May en la Copa Listón 🎀 Capítulos completos de Pokémon",
+   "desc": "AO VIVO! 🔴 Episódios geladinhos com Pokémon do tipo Gelo 🥶 | 📺 Episódios completos 📺 Assista agora!",
    "genre": [
     "Anime",
     "Aventura"
    ],
-   "logo": "https://i.ytimg.com/vi/NS2yhvIbe1M/hqdefault.jpg?v=6ae921f7",
+   "logo": "https://i.ytimg.com/vi/J9RPb7x8S1g/hqdefault.jpg?v=6b0dd5df",
    "studio": "youtoon/ingles/pokemon-24h",
    "url": "https://www.youtube.com/channel/UC8wrbl5viYtQmRUgdFdf4ew/live",
    "idioma": "en",
@@ -4098,7 +4122,7 @@
    "genre": [
     "Heróis e Ação"
    ],
-   "logo": "https://i.ytimg.com/vi/lUE41suvY-E/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/mK6b546PjW0/hqdefault.jpg",
    "studio": "youtoon/ingles/power-rangers-kids-mighty-morphin-minute-s002-mighty-morphin-power-rangers-re-ig",
    "url": "https://www.youtube.com/playlist?list=PLRhk5vHcVeVY",
    "idioma": "en",
@@ -4298,19 +4322,6 @@
    "group": "Desenhos 24H"
   },
   {
-   "title": "Sesame Street · Celebrate the Holidays with Sesame Street, Pinkfong & Baby Shark!",
-   "desc": "Playlist de Sesame Street · 22 vídeos",
-   "genre": [
-    "Clássicos",
-    "Musicais"
-   ],
-   "logo": "https://i.ytimg.com/vi/OEGs4DrtFIg/hqdefault.jpg",
-   "studio": "youtoon/ingles/sesame-street-celebrate-the-holidays-with-sesame-street-pinkfong-e-baby-shark",
-   "url": "https://www.youtube.com/playlist?list=PL8TioFHubWFuYtMNL5C3Me8X-Le605F9P",
-   "idioma": "en",
-   "group": "Desenhos 24H"
-  },
-  {
    "title": "Sesame Street · Celebrating the Gift of Giggles!",
    "desc": "Playlist de Sesame Street · 27 vídeos",
    "genre": [
@@ -4320,6 +4331,19 @@
    "logo": "https://i.ytimg.com/vi/3iK4dtvdokg/hqdefault.jpg",
    "studio": "youtoon/ingles/sesame-street-celebrating-the-gift-of-giggles",
    "url": "https://www.youtube.com/playlist?list=PL8TioFHubWFvN2XpC8cPgBqLn0ArxGrmu",
+   "idioma": "en",
+   "group": "Desenhos 24H"
+  },
+  {
+   "title": "Sesame Street · Dress Up and Dance with Sesame Street and Emma Memma!",
+   "desc": "Playlist de Sesame Street · 20 vídeos",
+   "genre": [
+    "Clássicos",
+    "Musicais"
+   ],
+   "logo": "https://i.ytimg.com/vi/RFRFXA_Kqns/hqdefault.jpg",
+   "studio": "youtoon/ingles/sesame-street-dress-up-and-dance-with-sesame-street-and-emma-memma",
+   "url": "https://www.youtube.com/playlist?list=PL8TioFHubWFuwMMr5Cgr0-gyZBq5ZbZHU",
    "idioma": "en",
    "group": "Desenhos 24H"
   },
@@ -4712,11 +4736,11 @@
   },
   {
    "title": "SpongeBob SquarePants Official · New Videos Every Day!",
-   "desc": "Playlist de SpongeBob SquarePants Official · 1426 vídeos",
+   "desc": "Playlist de SpongeBob SquarePants Official · 1427 vídeos",
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/J6lqewCPH0I/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/pVUCy9GshiM/hqdefault.jpg",
    "studio": "youtoon/ingles/spongebob-squarepants-official-new-videos-every-day",
    "url": "https://www.youtube.com/playlist?list=PLM1j2JqVBQfkjSUEdAeDh_PT6gfJXkJl6",
    "idioma": "en",
@@ -4736,11 +4760,11 @@
   },
   {
    "title": "SpongeBob SquarePants Official 24H",
-   "desc": "🔴LIVE: Spongebob's FAMILY Marathon! 💞🧽 | SpongeBob",
+   "desc": "🔴 LIVE: Christmas in Bikini Bottom Marathon ❄️🎄 | SpongeBob",
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/PU4emHQmC2o/hqdefault.jpg?v=6afb6479",
+   "logo": "https://i.ytimg.com/vi/Y9QIkcXyT6k/hqdefault.jpg?v=6b0e46b1",
    "studio": "youtoon/ingles/spongebob-squarepants-official-24h",
    "url": "https://www.youtube.com/channel/UCx27Pkk8plpiosF14qXq-VA/live",
    "idioma": "en",
@@ -4772,7 +4796,7 @@
   },
   {
    "title": "Spookiz · 🪩 Spookiz Dance Playlist 🪩",
-   "desc": "Playlist de Spookiz · 65 vídeos",
+   "desc": "Playlist de Spookiz · 64 vídeos",
    "genre": [
     "Mistério e Sobrenatural"
    ],
@@ -4784,7 +4808,7 @@
   },
   {
    "title": "Spookiz · Funny Spookiz Videos | Cartoons for Children",
-   "desc": "Playlist de Spookiz · 684 vídeos",
+   "desc": "Playlist de Spookiz · 704 vídeos",
    "genre": [
     "Mistério e Sobrenatural"
    ],
@@ -4796,7 +4820,7 @@
   },
   {
    "title": "Spookiz · Spookiz and Friends | Cartoons for Children",
-   "desc": "Playlist de Spookiz · 675 vídeos",
+   "desc": "Playlist de Spookiz · 696 vídeos",
    "genre": [
     "Mistério e Sobrenatural"
    ],
@@ -4808,11 +4832,11 @@
   },
   {
    "title": "Spookiz · Spookiz for Everyone",
-   "desc": "Playlist de Spookiz · 1738 vídeos",
+   "desc": "Playlist de Spookiz · 1739 vídeos",
    "genre": [
     "Mistério e Sobrenatural"
    ],
-   "logo": "https://i.ytimg.com/vi/U6LwSRByJRs/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/f1Bse3Jh_U8/hqdefault.jpg",
    "studio": "youtoon/ingles/spookiz-spookiz-for-everyone",
    "url": "https://www.youtube.com/playlist?list=PLjFmi1u8peSqfuNF_6MNZAtEoE7iyVOwF",
    "idioma": "en",
@@ -4872,7 +4896,7 @@
    "genre": [
     "Infantil"
    ],
-   "logo": "https://i.ytimg.com/vi/abZx1ivg_iI/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/Ekt1vd6-XOM/hqdefault.jpg",
    "studio": "youtoon/ingles/star-wars-kids-star-wars-rebels",
    "url": "https://www.youtube.com/playlist?list=PLXsbMnnbPpLUI5GtdoEG8mvWzvMXQ7A3W",
    "idioma": "en",
@@ -4896,7 +4920,7 @@
    "genre": [
     "Infantil"
    ],
-   "logo": "https://i.ytimg.com/vi/z8HlmXPfpiE/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/Ekt1vd6-XOM/hqdefault.jpg",
    "studio": "youtoon/ingles/star-wars-kids-what-s-new-on-star-wars-kids",
    "url": "https://www.youtube.com/playlist?list=PLXsbMnnbPpLUHa6hfNLs0VNhURnw1Mpgt",
    "idioma": "en",
@@ -5028,7 +5052,7 @@
   },
   {
    "title": "Super Simple Songs · Super Simple Compilations",
-   "desc": "Playlist de Super Simple Songs · 85 vídeos",
+   "desc": "Playlist de Super Simple Songs · 86 vídeos",
    "genre": [
     "Musicais",
     "Pré-escolar"
@@ -5415,11 +5439,11 @@
   },
   {
    "title": "The Loud House · What's New on Loud House! 🤩",
-   "desc": "Playlist de The Loud House · 908 vídeos",
+   "desc": "Playlist de The Loud House · 909 vídeos",
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/_u5Ng38_uOE/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/gMkJ5dxs29Q/hqdefault.jpg",
    "studio": "youtoon/ingles/the-loud-house-what-s-new-on-loud-house",
    "url": "https://www.youtube.com/playlist?list=PLgrisE0MOLgQCGdsdV-zn1JNcIbBlqylo",
    "idioma": "en",
@@ -5499,11 +5523,11 @@
   },
   {
    "title": "The Smurfs 24H",
-   "desc": "🔴 The Smurfs 3D Livestream! • Non-Stop! • Watch Now!",
+   "desc": "🔴 Smurfs LIVE all day! • The Smurfs • Full Episodes • HD Remastered 1080p • Livestream",
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/nKo3OFeAWSI/hqdefault.jpg?v=6ae36b3d",
+   "logo": "https://i.ytimg.com/vi/8Ari_p26qsk/hqdefault.jpg?v=6aaa801a",
    "studio": "youtoon/ingles/the-smurfs-24h",
    "url": "https://www.youtube.com/channel/UCeY4C8Sbx8B4bIyREPSvORQ/live",
    "idioma": "en",
@@ -5864,11 +5888,11 @@
   },
   {
    "title": "WB Kids 24H",
-   "desc": "🔴 LIVE! Classic Cartoons Marathon 📺 | Tom & Jerry, Looney Tunes, Scooby-Doo! | @wbkids",
+   "desc": "🔴 LIVE! Christmas Cartoons 24/7 MARATHON 🎄📺 | Tom & Jerry, Looney Tunes, Scooby-Doo! | @wbkids",
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/PKyeQMwQUWA/hqdefault.jpg?v=6ae8ec62",
+   "logo": "https://i.ytimg.com/vi/a4osJ3eOF8k/hqdefault.jpg?v=6b0e1686",
    "studio": "youtoon/ingles/wb-kids-24h",
    "url": "https://www.youtube.com/channel/UC9trsD1jCTXXtN3xIOIU8gg/live",
    "idioma": "en",
@@ -5964,7 +5988,7 @@
    "genre": [
     "Infantil"
    ],
-   "logo": "https://yt3.ggpht.com/cYmaTqVGLtwNR_LBGdqT3qAp29kKrow92iF3_KgQwD1tGAX8g61gd5nWOKYYRnJYaa35zy7A7w=s800-c-k-c0x00ffffff-no-rj",
+   "logo": "https://yt3.ggpht.com/fBBs40FXHfuNYU6yNoH6TTaxRm7eSklLu-M-lDt1hWbjwyHiGvoarcbGQdcrLyIStSkadzhdbQ=s800-c-k-c0x00ffffff-no-rj",
    "studio": "youtoon/ingles/wildbrain-kids",
    "url": "https://www.youtube.com/channel/UCbmWOFTbZoDLWqG1rvFnJ0g",
    "idioma": "en",
@@ -6152,7 +6176,7 @@
   },
   {
    "title": "Zig & Sharko · Zig & Sharko | Compilations",
-   "desc": "Playlist de Zig & Sharko · 884 vídeos",
+   "desc": "Playlist de Zig & Sharko · 885 vídeos",
    "genre": [
     "Comédia"
    ],
@@ -6164,11 +6188,11 @@
   },
   {
    "title": "Zig & Sharko · ZIG & SHARKO | Full Episodes",
-   "desc": "Playlist de Zig & Sharko · 724 vídeos",
+   "desc": "Playlist de Zig & Sharko · 725 vídeos",
    "genre": [
     "Comédia"
    ],
-   "logo": "https://i.ytimg.com/vi/eojjiqZLYHs/hqdefault.jpg",
+   "logo": "https://i.ytimg.com/vi/BRmHLhMMZ6w/hqdefault.jpg",
    "studio": "youtoon/ingles/zig-e-sharko-zig-e-sharko-full-episodes",
    "url": "https://www.youtube.com/playlist?list=PLoHcF3gNx3yylR_-88OX512hvtgw_85v7",
    "idioma": "en",

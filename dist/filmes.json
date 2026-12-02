@@ -13,6 +13,8 @@
    ],
    "destaque": true,
    "destaqueOrdem": 1,
+   "bannerlogo": "https://image.tmdb.org/t/p/w500/xPKslFOKifX5yWDEufAsabcVaH7.png",
+   "logo": "https://image.tmdb.org/t/p/w500/xPKslFOKifX5yWDEufAsabcVaH7.png",
    "bgImg": "banner",
    "bgPosY": 74,
    "studio": "filmes/mazinger-z-infinity",
@@ -20,7 +22,14 @@
    "bannerThumb": "https://image.tmdb.org/t/p/original/oLXOyWsCZ3EOsLhn3SWCIYfu5MG.jpg",
    "previewThumb": "https://image.tmdb.org/t/p/original/7nCQjY6DXt96nTKAT63uqbSfaOA.jpg",
    "audio": "Dublado",
+   "imdbId": "tt6470762",
+   "tmdbId": 452970,
+   "tmdbTipo": "movie",
+   "tmdbPorNome": true,
+   "rating": 7,
    "age": "L",
+   "popularity": 2.3,
+   "runtime": 95,
    "audios": [
     "dublado"
    ],
