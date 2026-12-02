@@ -252,7 +252,7 @@
     // Estado
     // ==================================================================
     const estado = { repo: null, config: null, indice: [], col: null, aba: 'itens', busca: '', tela: 'colecoes',
-        filtro: 'todos', pais: '', selecionando: false, sel: new Set(), ultimoSel: -1 };
+        filtro: 'todos', pais: '', estante: '', selecionando: false, sel: new Set(), ultimoSel: -1 };
 
     const colecaoAtual = () => estado.config.colecoes.find(c => c.id === estado.col) || estado.config.colecoes[0];
     const itensDaColecao = id => estado.indice.filter(i => i.caminho.startsWith('conteudo/' + id + '/'));
@@ -353,7 +353,7 @@
         </div>`;
         $$('.colecao').forEach(b => b.addEventListener('click', () => {
             if (estado.tela === 'vitrine' && !sairDaVitrineOk()) return;
-            estado.col = b.dataset.col; estado.busca = ''; estado.filtro = 'todos'; estado.pais = ''; estado.mostrar = PASSO_LISTA; estado.selecionando = false; estado.sel.clear(); guardar.gravar('czs-col', estado.col);
+            estado.col = b.dataset.col; estado.busca = ''; estado.filtro = 'todos'; estado.pais = ''; estado.estante = ''; estado.mostrar = PASSO_LISTA; estado.selecionando = false; estado.sel.clear(); guardar.gravar('czs-col', estado.col);
             if (estado.tela !== 'colecoes') { estado.tela = 'colecoes'; history.replaceState(null, '', location.pathname + location.search); }
             desenharApp();
         }));
@@ -428,6 +428,7 @@
         return itensDaColecao(col.id)
             .filter(i => !alvo || C.normText(i.nome).includes(alvo) || C.normText(i.caminho).includes(alvo))
             .filter(i => !estado.pais || !temPaises(col) || (estado.pais === '—' ? !i.pais : i.pais === estado.pais))
+            .filter(i => !estado.estante || col.tipo !== 'livro' || (estado.estante === '—' ? !i.categoria : C.traduzirCategoria(i.categoria || '') === estado.estante || i.categoria === estado.estante))
             .filter(i => f === 'todos' || (f === 'rascunhos' ? i.rascunho : f === 'publicados' ? !i.rascunho : f === 'semlicenca' ? semLicenca(i) : f === 'sopc' ? !!i.soPC : f.startsWith('console:') ? i.console === f.slice(8) : true))
             .sort((a, b) => String(a.nome).localeCompare(String(b.nome), 'pt', { numeric: true }));
     }
@@ -475,6 +476,25 @@
           </div>`;
     }
 
+    // 📚 Bookzine: as ESTANTES (os mesmos tipos de leitura do app), separadas pelos 4 grupos do hub
+    const ICONE_GRUPO_LIVRO = { 'Leitura': '📖', 'Quadrinhos e Revistas': '💬', 'Cultura e Hobbies': '🎮', 'Conhecimento': '🎓' };
+    function barraEstantes(col) {
+        if (!col || col.tipo !== 'livro') return '';
+        const todos = itensDaColecao(col.id), conta = new Map();
+        todos.forEach(i => { const k = i.categoria ? (C.traduzirCategoria(i.categoria) || i.categoria) : '—'; conta.set(k, (conta.get(k) || 0) + 1); });
+        const grupos = estado.config.gruposLivros || { Estantes: estado.config.categoriasLivros || [] };
+        const conhecidas = new Set(Object.values(grupos).flat());
+        const soltas = [...conta.keys()].filter(k => k !== '—' && !conhecidas.has(k));
+        const chip = (k, rot) => `<button class="chip-pais chip-estante${estado.estante === k ? ' on' : ''}${k && !conta.get(k) ? ' vazio' : ''}" data-estante="${esc(k)}">${esc(rot)} <small>${k ? conta.get(k) || 0 : todos.length}</small></button>`;
+        return `<div class="barra-estantes" role="tablist" aria-label="Estantes">
+            <div class="estantes-topo">${chip('', '📚 Todas')}${conta.get('—') ? chip('—', '❔ Sem estante') : ''}${soltas.map(k => chip(k, k)).join('')}</div>
+            ${Object.entries(grupos).map(([g, ests]) => {
+                const n = ests.reduce((t, e) => t + (conta.get(e) || 0), 0);
+                return `<div class="estantes-grupo${n ? '' : ' vazio'}"><b>${ICONE_GRUPO_LIVRO[g] || '📚'} ${esc(g)} <small>${n}</small></b><div>${ests.map(e => chip(e, e)).join('')}</div></div>`;
+            }).join('')}
+          </div>`;
+    }
+
     function desenharLista() {
         const col = colecaoAtual();
         const largo = col.tipo === 'canal' || col.tipo === 'radio' || col.tipo === 'canal24h';
@@ -492,6 +512,7 @@
             .concat(consolesUsados.map(c => ['console:' + c, 'Console: ' + (consoles.get(c) || c)]));
         $('#conteudo-aba').innerHTML = `
           ${barraPaises(col)}
+          ${barraEstantes(col)}
           <div class="barra-lista">
             <input class="busca" type="search" placeholder="Buscar em ${esc(col.nome)}…" value="${esc(estado.busca)}" aria-label="Buscar">
             ${total ? `<select class="campo filtro-lista" aria-label="Filtrar">${opcoesFiltro.map(([v, r]) => `<option value="${esc(v)}" ${estado.filtro === v ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
@@ -530,6 +551,7 @@
             const nova = $('.busca'); nova.focus(); nova.setSelectionRange(pos, pos);
         });
         $$('[data-pais]').forEach(b => b.addEventListener('click', () => { estado.pais = b.dataset.pais; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
+        $$('[data-estante]').forEach(b => b.addEventListener('click', () => { estado.estante = b.dataset.estante; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
         const outroPais = $('#pais-outro');
         if (outroPais) outroPais.addEventListener('change', () => { if (outroPais.value) { estado.pais = outroPais.value; estado.mostrar = PASSO_LISTA; desenharLista(); } });
         const filtro = $('.filtro-lista');
@@ -634,6 +656,8 @@
             l.push({ k: 'controles', rotulo: 'Controle', opcoes: (C.CONTROLES_WEB || []).map(v => [v, v]).concat([['', '(apagar)']]) });
             l.push({ k: 'soPC', rotulo: 'Só PC (não aparece na TV)', opcoes: [['sim', '☑ Só PC'], ['', '☐ TV e PC']] });
         }
+        // 📚 Bookzine: pôr vários livros/gibis na estante certa de uma vez
+        if (col.tipo === 'livro') l.push({ k: 'categoria', rotulo: 'Estante', opcoes: (estado.config.categoriasLivros || []).map(v => [v, v]) });
         l.push({ k: '_situacao', rotulo: 'Situação', opcoes: [['publicar', 'Publicar (tirar do rascunho)'], ['rascunho', 'Voltar para rascunho']] });
         return l;
     }
@@ -1832,7 +1856,9 @@
         const tipo = C.TIPOS[col.tipo];
         const camposPadrao = { video: ['audio'], canal: ['pais', 'idioma', 'categoria'], radio: ['pais', 'idioma', 'cidade'], jogo: ['console'], canal24h: ['idioma'], livro: ['categoria', 'idioma', 'formato'] }[col.tipo] || [];
         const padroes = tipo.campos.filter(c => camposPadrao.includes(c.k));
-        const salvos = guardar.ler('czs-padroes-' + col.id) || {};
+        const salvos = Object.assign({}, guardar.ler('czs-padroes-' + col.id) || {});
+        // 📚 com uma estante escolhida na lista, ela já vem como a estante dos itens colados
+        if (col.tipo === 'livro' && estado.estante && estado.estante !== '—') salvos.categoria = estado.estante;
         $('#conteudo-aba').innerHTML = `
           <div class="painel rapido">
             <label class="rot" for="r-texto">Cole aqui</label>
