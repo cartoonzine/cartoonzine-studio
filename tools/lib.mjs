@@ -48,6 +48,7 @@ export function acharPorNome(colecao, item, raiz = RAIZ) {
     const sub = colecao.subpasta;
     for (const e of lerColecao(colecao, raiz).entradas) {
         if (Core.normText(e.item.nome) !== alvo) continue;
+        if (Core.normText(e.item.versao || '') !== Core.normText(item.versao || '')) continue;   // 🎮 outra versão (tradução, hack…) é outro item
         // canais/jogos: "Discovery" do BR e dos EUA são itens diferentes
         if (sub && String(Core.valorSubpasta(colecao, Core.normalizarItem(e.item, colecao))) !== String(Core.valorSubpasta(colecao, item))) continue;
         return e;

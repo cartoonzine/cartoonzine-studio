@@ -506,6 +506,56 @@
     }
     const EXT_ROM = /\.(zip|7z|nes|fds|unf|unif|sfc|smc|fig|swc|n64|z64|v64|nds|3ds|cia|gb|gbc|gba|md|gen|smd|bin|sms|gg|32x|a26|a52|a78|lnx|j64|jag|pce|ngp|ngc|ws|wsc|vb|vboy|col|d64|t64|prg|crt|adf|dsk|rom|mx1|mx2|iso|cso|pbp|chd|cue|img|ccd|mds|jsdos)$/i;
     /** "Legend of Zelda, The - A Link to the Past (USA) (Rev 1) [!].sfc" → "The Legend of Zelda - A Link to the Past" */
+    /**
+     * 🎮 O que diferencia uma ROM de outra do MESMO jogo (vira item próprio e aparece no app):
+     *   tradução ([T-Por], [T+Bra], PT-BR, Traduzido…) · hack ((Hack), [h1], Kaizo…) · região que não é a "padrão"
+     *   (Japan, Brazil, Europe, Korea…; USA/World não marcam) · Beta/Proto/Demo.
+     *   Rev 1, [!], (En,Fr,De) e afins não diferenciam (a mesma ROM corrigida/conferida: vira reserva).
+     * → "Tradução PT-BR" | "Japão" | "Hack" | "Japão · Beta" … ou '' (versão padrão)
+     */
+    const LINGUA_T = { por: 'PT-BR', bra: 'PT-BR', ptbr: 'PT-BR', 'pt-br': 'PT-BR', pt: 'PT-BR', br: 'PT-BR', spa: 'Espanhol', esp: 'Espanhol', es: 'Espanhol', eng: 'Inglês', en: 'Inglês',
+        fre: 'Francês', fra: 'Francês', fr: 'Francês', ger: 'Alemão', deu: 'Alemão', de: 'Alemão', ita: 'Italiano', it: 'Italiano', jap: 'Japonês', jpn: 'Japonês', rus: 'Russo', chi: 'Chinês', kor: 'Coreano' };
+    const REGIAO_ROM = { japan: 'Japão', brazil: 'Brasil', brasil: 'Brasil', europe: 'Europa', korea: 'Coreia', spain: 'Espanha', france: 'França', germany: 'Alemanha',
+        italy: 'Itália', china: 'China', asia: 'Ásia', taiwan: 'Taiwan', hong: 'Hong Kong', australia: 'Austrália', netherlands: 'Holanda', sweden: 'Suécia', russia: 'Rússia', portugal: 'Portugal', canada: null, usa: null, world: null };
+    function versaoDaRom(arquivo) {
+        let s = String(arquivo || '').replace(/^.*[\/]/, '');
+        try { s = decodeURIComponent(s); } catch (e) { /* */ }
+        s = s.replace(/\.(zip|7z|rar|gz)$/i, '').replace(/\.[a-z0-9]{1,5}$/i, '');
+        const tags = (s.match(/\(([^)]*)\)|\[([^\]]*)\]/g) || []).map(t => t.slice(1, -1).trim());
+        const partes = [];
+        // tradução: [T-Por], [T+Bra by Fulano], (Traducao PT-BR), "PT-BR" solto no nome
+        let trad = null;
+        for (const t of tags) {
+            const m = /^T[-+]\s*([A-Za-z-]+)/.exec(t);
+            if (m) { trad = LINGUA_T[m[1].toLowerCase()] || m[1]; break; }
+            if (/tradu[cç][aã]o|traduzido|translated|translation/i.test(t)) { const l = /(pt-?br|por|bra|spa|esp|eng|fre|ger|ita)/i.exec(t); trad = l ? LINGUA_T[l[1].toLowerCase().replace('-', '')] || LINGUA_T[l[1].toLowerCase()] || 'PT-BR' : 'PT-BR'; break; }
+            if (/^pt-?br$/i.test(t)) { trad = 'PT-BR'; break; }
+        }
+        if (!trad && /\bpt-?br\b/i.test(s.replace(/\([^)]*\)|\[[^\]]*\]/g, ''))) trad = 'PT-BR';
+        if (trad) partes.push('Tradução ' + trad);
+        // hack: (Hack), [Hack], [h], [h1], [h2C]…
+        if (tags.some(t => /^hack\b|\bhack$|^h\d*[a-z]?$/i.test(t))) partes.push('Hack');
+        // região (só quando não é tradução: a tradução já diz a língua)
+        if (!trad) {
+            const reg = tags.find(t => /^(usa|world|japan|brazil|brasil|europe|korea|spain|france|germany|italy|china|asia|taiwan|hong kong|australia|netherlands|sweden|russia|portugal|canada)(\s*,\s*[a-z ]+)*$/i.test(t));
+            if (reg) {
+                const lista = reg.split(/\s*,\s*/).map(x => x.toLowerCase().split(' ')[0]);
+                if (!lista.some(x => x === 'usa' || x === 'world')) { const nome = REGIAO_ROM[lista[0]]; if (nome) partes.push(nome); }
+            }
+        }
+        for (const t of tags) {
+            if (/^beta\b/i.test(t)) { partes.push('Beta'); break; }
+            if (/^proto/i.test(t)) { partes.push('Protótipo'); break; }
+            if (/^demo\b|^sample$/i.test(t)) { partes.push('Demo'); break; }
+        }
+        return [...new Set(partes)].join(' · ');
+    }
+
+    /** mesmo item? nome igual E a mesma versão (Super Metroid ≠ Super Metroid (Tradução PT-BR)) */
+    function mesmoNomeEVersao(a, b) {
+        return normText(a && a.nome) === normText(b && b.nome) && normText((a && a.versao) || '') === normText((b && b.versao) || '');
+    }
+
     function limparNomeRom(arquivo) {
         let s = String(arquivo || '').replace(/^.*[\\/]/, '');
         try { s = decodeURIComponent(s); } catch (e) { /* */ }
@@ -547,6 +597,8 @@
                 if (!item._nomeInformado) { it.nome = limparNomeRom(arquivo); it._nomeDoArquivo = true; }
                 // nome da lista no padrão No-Intro ("Super Metroid (USA)", "Contra [!]"): tira região, versão e marcas
                 else it.nome = String(it.nome || '').replace(/\s*\((USA|Europe|Japan|World|Brazil|Brasil|Korea|Asia|Spain|France|Germany|Italy|En|Ja|Fr|De|Es|It|Pt|Rev|Beta|Proto|Demo|Sample|Unl|v\d)[^)]*\)|\s*\[[^\]]*\]/gi, '').trim() || it.nome;
+                // 🎮 tradução, hack, região, beta… viram a VERSÃO do jogo: item próprio (não junta) e aparece no app
+                if (!it.versao) { const v = versaoDaRom(item._nomeInformado ? (item.nome + ' ' + arquivo) : arquivo); if (v) it.versao = v; }
             }
         }
         if (!it.console && /^mame_/.test(it.core || '') && ids.includes('arcade')) it.console = 'arcade';   // core do MAME = card Arcade
@@ -1652,6 +1704,7 @@
             campos: [
                 { k: 'nome', rotulo: 'Nome do jogo', tipo: 'texto', obrigatorio: true },
                 { k: 'console', rotulo: 'Console', tipo: 'escolha', opcoesDe: 'consoles', obrigatorio: true },
+                { k: 'versao', rotulo: 'Versão', tipo: 'texto', dica: 'o que diferencia esta ROM de outra do mesmo jogo: Tradução PT-BR, Japão, Hack, Beta… Aparece no app ao lado do nome. Vazio = versão padrão (o Adicionar rápido preenche pelo nome do arquivo)' },
                 { k: 'links', rotulo: 'Link da ROM', tipo: 'links', obrigatorio: true, dica: 'nos consoles Web Games: o link da página onde o jogo roda (https://…/index.html)' },
                 ...CAMPOS_COMUNS_MIDIA,
                 { k: 'jogadores', rotulo: 'Jogadores', tipo: 'numero' },
@@ -1721,7 +1774,7 @@
         if (ano) out.ano = ano;
         const gen = lista(b.generos || b.genero || b.genre || b.estilos);
         if (gen.length) out.generos = gen;
-        for (const k of ['audio', 'cidade', 'idioma', 'categoria', 'tvgId', 'epg', 'userAgent', 'referer', 'core', 'archive', 'autor', 'editora', 'formato', 'serie', 'engine', 'teclas', 'comandoDos']) {
+        for (const k of ['audio', 'cidade', 'idioma', 'categoria', 'tvgId', 'epg', 'userAgent', 'referer', 'core', 'archive', 'autor', 'editora', 'formato', 'serie', 'engine', 'teclas', 'comandoDos', 'versao']) {
             if (b[k] !== undefined && b[k] !== '') out[k] = String(b[k]).trim();
         }
         if (b.chd) { const d = discosChd(b.chd); if (d.length) out.chd = d.join(' '); }   // MAME: discos (CHD)
@@ -1826,7 +1879,7 @@
             const v = valorSubpasta(colecao, item);
             pasta += '/' + (v ? slugify(v) : 'outros');
         }
-        return pasta + '/' + (slug || slugify(item.nome)) + '.json';
+        return pasta + '/' + (slug || slugify(item.nome + (item.versao ? ' ' + item.versao : ''))) + '.json';
     }
 
     function colecaoDoCaminho(config, caminho) {
@@ -1957,6 +2010,8 @@
                     logo: item.logo, video: item.video, preview: item.bannerVideo || item.video, previewThumb: item.previa,
                     bannerlogo: item.bannerLogo || item.logo,   // o banner do app usa "bannerlogo" no lugar do nome do jogo   // logo + vídeo snap (ScreenScraper) para o banner
                     console: item.console, players: item.jogadores, core: item.core || coreDoConsole(item.console, config),
+                    // 🎮 versão (tradução, hack, região…): no título, para o app já mostrar sem mudar nada; e em campo próprio
+                    title: item.versao ? `${item.nome} (${item.versao})` : item.nome, versao: item.versao || undefined,
                     dosrun: item.comandoDos,                                                    // MS-DOS: programa do jogo dentro do zip
                     chd: discosChd(item.chd).length ? discosChd(item.chd) : undefined,          // MAME: discos do jogo (o cartucho baixa junto)
                     aparelhos: item.soPC ? ['pc'] : undefined                               // "Só PC": a TV não mostra
@@ -2232,7 +2287,7 @@
             destaqueOrdem: item.destaque ? item.destaqueOrdem : undefined,
             nota: item.notaImdb,
             eps: contarEpisodios(item) || undefined,
-            pais: item.pais, console: item.console, categoria: item.categoria, tmdb: item.tmdb,
+            pais: item.pais, console: item.console, versao: item.versao, categoria: item.categoria, tmdb: item.tmdb,
             licenca: item.licenca,
             links: (item.links || []).length > 1 ? item.links.length : undefined,     // cópias (aba Cópias)
             lks: (item.links || []).length ? item.links.slice(0, 30) : undefined,     // 🧬 Multi Copy: o mesmo link em dois itens = o mesmo vídeo
@@ -2381,6 +2436,7 @@
         linkValido, nomeDoLink, idDoArchive, ehLinkDePaginaDoBot,
         qualidadeDoTexto, audiosDo, ordenarCopias, CRITERIOS_COPIAS, CLASSIFICACOES, QUALIDADES, analisarNome, lerM3U, lerTextoColado, agruparEntradas, gerarM3U, discosChd,
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
+        versaoDaRom, mesmoNomeEVersao,
         itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
         refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, midiasScreenScraper, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,

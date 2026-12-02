@@ -1992,7 +1992,7 @@ https://archive.org/details/algum_desenho
         if (col.tipo === 'video') { const m = C.acharMesmoVideo(estado.indice, col, item); if (m) return Object.assign({ _mc: m.motivo }, m.r); }   // 🧬 mesmo TMDB/IMDb/link/nome
         const alvo = C.normText(item.nome);
         const sub = col.subpasta;
-        return estado.indice.find(i => i.caminho.startsWith('conteudo/' + col.id + '/') && C.normText(i.nome) === alvo &&
+        return estado.indice.find(i => i.caminho.startsWith('conteudo/' + col.id + '/') && C.normText(i.nome) === alvo && C.normText(i.versao || '') === C.normText(item.versao || '') &&
             (!sub || i.caminho.split('/')[2] === C.slugify(C.valorSubpasta(col, item) || 'outros'))) || null;
     }
 
@@ -2056,7 +2056,7 @@ https://archive.org/details/algum_desenho
                     porCaminho.set(existente.caminho, C.mesclarItem(atual, extra));
                     continue;
                 }
-                const novoNoLote = [...porCaminho.entries()].find(([c, it]) => !ocupados.has(c) && C.normText(it.nome) === C.normText(l.item.nome) && C.caminhoItem(col, it).split('/').slice(0, -1).join('/') === C.caminhoItem(col, l.item).split('/').slice(0, -1).join('/'));
+                const novoNoLote = [...porCaminho.entries()].find(([c, it]) => !ocupados.has(c) && C.mesmoNomeEVersao(it, l.item) && C.caminhoItem(col, it).split('/').slice(0, -1).join('/') === C.caminhoItem(col, l.item).split('/').slice(0, -1).join('/'));
                 if (novoNoLote) { porCaminho.set(novoNoLote[0], C.mesclarItem(novoNoLote[1], l.item)); continue; }
                 const base = C.caminhoItem(col, l.item);
                 const pasta = base.slice(0, base.lastIndexOf('/') + 1);
