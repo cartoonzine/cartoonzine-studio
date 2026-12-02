@@ -68,6 +68,15 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: node tools/midia-jogos.mjs --limite 300 --minutos 20
 
+      - name: Capas dos livros que faltarem — 1ª página do PDF/CBZ
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          command -v pdftoppm >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+          node tools/capas-livros.mjs --limite 60 --minutos 15
+
       - name: Artes dos jogos que faltarem — logo, capa e banner (SteamGridDB)
         if: github.event_name != 'push'
         continue-on-error: true
