@@ -248,3 +248,12 @@ test('Receita: filtra por idioma/tipo/país, tira Adulto, só vivos e confiávei
     assert.equal(L.montarReceita(cs, L.receitaPadrao({ confiancaMin: 9, tipos: ['Infantil'], paises: ['BR'] }))[0].url, 'http://s4/cn/index.m3u8', '7 de 10 fica de fora');
     assert.equal(L.confianca([true, true, false, true]), 8); assert.equal(L.idReceita('Kids Brasil!'), 'kids-brasil');
 });
+
+test('partes automáticas da lista (animes.json, animes-2.json…)', () => {
+    const base = 'https://raw.githubusercontent.com/x/y/refs/heads/main/listas/';
+    const e = { url: base + 'animes.json', listas: [base + 'animes-2.json', base + 'animes-3.json', 'https://outra.com/lista.m3u'] };
+    assert.deepEqual(L.linksFixosDoEnvio(e), [base + 'animes.json', 'https://outra.com/lista.m3u']);
+    assert.equal(L.parteAuto(e)(4), base + 'animes-4.json');
+    assert.equal(L.parteAuto({ url: base + 'series-2.json' }), null);
+    assert.equal(L.parteAuto({ url: 'https://site.com/get.php?u=1' }), null);
+});

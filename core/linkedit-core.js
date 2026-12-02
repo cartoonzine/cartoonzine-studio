@@ -927,6 +927,21 @@
     }
     /** Todos os links do envio (o principal + as outras listas que entram junto). */
     function linksDoEnvio(e) { return [...new Set([e.url].concat(e.listas || []).map(u => String(u || '').trim()).filter(u => /^https?:\/\//i.test(u)))]; }
+    /**
+     * Lista dividida em PARTES pela própria fonte (animes.json, animes-2.json, animes-3.json…): o nº de partes muda
+     * sozinho de uma rodada para outra (a fonte junta ou separa). → função n ⇒ link da parte n (2, 3…), ou null.
+     */
+    function parteAuto(e) {
+        const m = String((e && e.url) || '').trim().match(/^(https?:\/\/.*\/[^/?#]+?)\.(json|m3u8?)((?:\?[^#]*)?)$/i);
+        if (!m || /-\d+$/.test(m[1])) return null;
+        return (n) => m[1] + '-' + n + '.' + m[2] + m[3];
+    }
+    const PARTES_MAX = 40;
+    /** Links fixos do envio: o principal + as listas extras que NÃO são partes automáticas do principal. */
+    function linksFixosDoEnvio(e) {
+        const p = parteAuto(e), auto = new Set(); if (p) for (let n = 2; n <= PARTES_MAX; n++) auto.add(p(n));
+        return linksDoEnvio(e).filter(u => !auto.has(u));
+    }
     /** O item passa nos filtros do envio? (os mesmos das antigas Receitas: idioma, tipo, país, categoria, nome, confiança) */
     function passaFiltros(c, e) {
         const f = e.filtros || {};
@@ -1520,7 +1535,7 @@
         NATUREZAS, dadosDaLista, analisarVideo, naturezaDe, ehVideo, colecaoVideo, detectarVideo, ajustarVideo, videoTexto,
         CAMPOS_FICHA_SC, juntarFicha, chaveSerie, aplicarAjustesEnvio, generosDe,
         SEM_GRUPO, grupoDe, mapaGrupos, sugerirGrupo, analisarGrupos, aplicarSugestoes, moverGrupo,
-        colecoesSidechain, envioPadrao, linksDoEnvio, passaFiltros, idEnvio, chaveSC, mesmoDestino, destinoTexto, passaRegra, rotaDe, itemNoDestino, saidaDe, montarSidechain, fonteDaSaida, sugerirRegras, marcarVistos, categoriaSugerida, definirCategoria, nomeEPG, chavesEPG, dataXMLTV, canaisXMLTV, programasXMLTV, acharNoGuia, ligarGuia, guiasDaLista, lerLista, lerM3U, lerJSON, lerTexto, ehStreamHLS, ehLinkDeCanal, linkDireto, nomeDoLink, canalDoLink, completar, limparNome, qualidadeDe, paisDe, idiomaDe, tipoDe, formatoDe, chaveDe, idDe,
+        colecoesSidechain, envioPadrao, linksDoEnvio, parteAuto, linksFixosDoEnvio, PARTES_MAX, passaFiltros, idEnvio, chaveSC, mesmoDestino, destinoTexto, passaRegra, rotaDe, itemNoDestino, saidaDe, montarSidechain, fonteDaSaida, sugerirRegras, marcarVistos, categoriaSugerida, definirCategoria, nomeEPG, chavesEPG, dataXMLTV, canaisXMLTV, programasXMLTV, acharNoGuia, ligarGuia, guiasDaLista, lerLista, lerM3U, lerJSON, lerTexto, ehStreamHLS, ehLinkDeCanal, linkDireto, nomeDoLink, canalDoLink, completar, limparNome, qualidadeDe, paisDe, idiomaDe, tipoDe, formatoDe, chaveDe, idDe,
         agrupar, nota, filtrar, contar, gerarM3U, gerarJSON, objetosJSON, chaveVitrineSC, gerarTXT, canalComReservas, norm, TIPOS: TIPOS.map(t => t[0]).concat('Variados')
     };
 });
