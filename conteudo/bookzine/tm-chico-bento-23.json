@@ -1,16 +1,10 @@
 {
   "nome": "Chico Bento nº 23",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Chico%20Bento%20023%20A.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Chico Bento",
-  "volume": 23,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Chico%20Bento%20023%20A_jp2.zip/Chico%20Bento%20023%20A_jp2%2FChico%20Bento%20023%20A_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Chico%20Bento%20023%20A",
   "descricao": "Chico Bento nº 23 · gibi da Turma da Mônica (Chico Bento), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "Chico Bento"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Chico%20Bento%20023%20A"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Chico Bento",
+  "volume": 23,
+  "_capaPaginaEm": "2026-12-03"
 }

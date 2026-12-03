@@ -1,17 +1,11 @@
 {
   "nome": "Almanaque do Chico Bento nº 4",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Almanaque%20do%20Chico%20Bento%20004.pdf",
     "https://archive.org/download/cebolinha-068/Almanaque%20do%20Chico%20Bento%20004%20A.pdf"
   ],
-  "categoria": "Almanaques",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Almanaque do Chico Bento",
-  "volume": 4,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Almanaque%20do%20Chico%20Bento%20004_jp2.zip/Almanaque%20do%20Chico%20Bento%20004_jp2%2FAlmanaque%20do%20Chico%20Bento%20004_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Almanaque%20do%20Chico%20Bento%20004",
   "descricao": "Almanaque do Chico Bento nº 4 · gibi da Turma da Mônica (Almanaque do Chico Bento), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Almanaque Infantil",
@@ -19,5 +13,12 @@
     "Turma da Mônica",
     "Almanaque do Chico Bento"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Almanaque%20do%20Chico%20Bento%20004"
+  "idioma": "Português",
+  "categoria": "Almanaques",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Almanaque do Chico Bento",
+  "volume": 4,
+  "_capaPaginaEm": "2026-12-03"
 }

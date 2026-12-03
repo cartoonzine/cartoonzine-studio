@@ -1,16 +1,10 @@
 {
   "nome": "Cebolinha nº 133",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Cebolinha%20133.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Cebolinha",
-  "volume": 133,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Cebolinha%20133_jp2.zip/Cebolinha%20133_jp2%2FCebolinha%20133_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Cebolinha%20133",
   "descricao": "Cebolinha nº 133 · gibi da Turma da Mônica (Cebolinha), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "Cebolinha"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Cebolinha%20133"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Cebolinha",
+  "volume": 133,
+  "_capaPaginaEm": "2026-12-03"
 }

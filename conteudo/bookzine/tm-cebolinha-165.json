@@ -1,16 +1,10 @@
 {
   "nome": "Cebolinha nº 165",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Cebolinha%20165.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Cebolinha",
-  "volume": 165,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Cebolinha%20165_jp2.zip/Cebolinha%20165_jp2%2FCebolinha%20165_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Cebolinha%20165",
   "descricao": "Cebolinha nº 165 · gibi da Turma da Mônica (Cebolinha), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "Cebolinha"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Cebolinha%20165"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Cebolinha",
+  "volume": 165,
+  "_capaPaginaEm": "2026-12-03"
 }

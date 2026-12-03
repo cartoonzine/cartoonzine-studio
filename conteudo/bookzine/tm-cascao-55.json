@@ -1,16 +1,10 @@
 {
   "nome": "Cascão nº 55",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Casc%C3%A3o%20055.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Cascão",
-  "volume": 55,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Casc%C3%A3o%20055_jp2.zip/Casc%C3%A3o%20055_jp2%2FCasc%C3%A3o%20055_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Casc%C3%A3o%20055",
   "descricao": "Cascão nº 55 · gibi da Turma da Mônica (Cascão), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "Cascão"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Casc%C3%A3o%20055"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Cascão",
+  "volume": 55,
+  "_capaPaginaEm": "2026-12-03"
 }

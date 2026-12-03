@@ -1,16 +1,10 @@
 {
   "nome": "As Melhores Piadas do Cascão nº 10",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/As%20Melhores%20Piadas%20do%20Casc%C3%A3o%2010.pdf"
   ],
-  "categoria": "Tiras e Cartuns",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · As Melhores Piadas do Cascão",
-  "volume": 10,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/As%20Melhores%20Piadas%20do%20Casc%C3%A3o%2010_jp2.zip/As%20Melhores%20Piadas%20do%20Casc%C3%A3o%2010_jp2%2FAs%20Melhores%20Piadas%20do%20Casc%C3%A3o%2010_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/As%20Melhores%20Piadas%20do%20Casc%C3%A3o%2010",
   "descricao": "As Melhores Piadas do Cascão nº 10 · gibi da Turma da Mônica (As Melhores Piadas do Cascão), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Tiras",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "As Melhores Piadas do Cascão"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/As%20Melhores%20Piadas%20do%20Casc%C3%A3o%2010"
+  "idioma": "Português",
+  "categoria": "Tiras e Cartuns",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · As Melhores Piadas do Cascão",
+  "volume": 10,
+  "_capaPaginaEm": "2026-12-03"
 }

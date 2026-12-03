@@ -1,17 +1,11 @@
 {
   "nome": "Mônica nº 10",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/M%C3%B4nica%20010.pdf",
     "https://archive.org/download/cebolinha-068/M%C3%B4nica%20010%20A.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Mônica",
-  "volume": 10,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/M%C3%B4nica%20010_jp2.zip/M%C3%B4nica%20010_jp2%2FM%C3%B4nica%20010_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/M%C3%B4nica%20010",
   "descricao": "Mônica nº 10 · gibi da Turma da Mônica (Mônica), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -19,5 +13,12 @@
     "Turma da Mônica",
     "Mônica"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/M%C3%B4nica%20010"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Mônica",
+  "volume": 10,
+  "_capaPaginaEm": "2026-12-03"
 }

@@ -1,16 +1,10 @@
 {
   "nome": "Mônica nº 172",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/M%C3%B4nica%20172.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Mônica",
-  "volume": 172,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/M%C3%B4nica%20172_jp2.zip/M%C3%B4nica%20172_jp2%2FM%C3%B4nica%20172_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/M%C3%B4nica%20172",
   "descricao": "Mônica nº 172 · gibi da Turma da Mônica (Mônica), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "Mônica"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/M%C3%B4nica%20172"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Mônica",
+  "volume": 172,
+  "_capaPaginaEm": "2026-12-03"
 }

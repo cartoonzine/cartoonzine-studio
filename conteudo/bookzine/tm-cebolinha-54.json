@@ -1,16 +1,10 @@
 {
   "nome": "Cebolinha nº 54",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Cebolinha%20054.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Cebolinha",
-  "volume": 54,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Cebolinha%20054_jp2.zip/Cebolinha%20054_jp2%2FCebolinha%20054_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Cebolinha%20054",
   "descricao": "Cebolinha nº 54 · gibi da Turma da Mônica (Cebolinha), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "Cebolinha"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Cebolinha%20054"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Cebolinha",
+  "volume": 54,
+  "_capaPaginaEm": "2026-12-03"
 }

@@ -1,15 +1,10 @@
 {
   "nome": "Diário Escolar da Turma da Mônica",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Diario%20Escolar%20da%20Turma%20da%20Monica.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Diário Escolar da Turma da Mônica",
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Diario%20Escolar%20da%20Turma%20da%20Monica_jp2.zip/Diario%20Escolar%20da%20Turma%20da%20Monica_jp2%2FDiario%20Escolar%20da%20Turma%20da%20Monica_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Diario%20Escolar%20da%20Turma%20da%20Monica",
   "descricao": "Diário Escolar da Turma da Mônica · gibi da Turma da Mônica (Diário Escolar da Turma da Mônica), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -17,5 +12,11 @@
     "Turma da Mônica",
     "Diário Escolar da Turma da Mônica"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Diario%20Escolar%20da%20Turma%20da%20Monica"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Diário Escolar da Turma da Mônica",
+  "_capaPaginaEm": "2026-12-03"
 }

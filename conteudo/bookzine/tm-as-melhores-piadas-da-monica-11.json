@@ -1,16 +1,10 @@
 {
   "nome": "As Melhores Piadas da Mônica nº 11",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/As%20Melhores%20Piadas%20Da%20M%C3%B4nica%2011.pdf"
   ],
-  "categoria": "Tiras e Cartuns",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · As Melhores Piadas da Mônica",
-  "volume": 11,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/As%20Melhores%20Piadas%20Da%20M%C3%B4nica%2011_jp2.zip/As%20Melhores%20Piadas%20Da%20M%C3%B4nica%2011_jp2%2FAs%20Melhores%20Piadas%20Da%20M%C3%B4nica%2011_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/As%20Melhores%20Piadas%20Da%20M%C3%B4nica%2011",
   "descricao": "As Melhores Piadas da Mônica nº 11 · gibi da Turma da Mônica (As Melhores Piadas da Mônica), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Tiras",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "As Melhores Piadas da Mônica"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/As%20Melhores%20Piadas%20Da%20M%C3%B4nica%2011"
+  "idioma": "Português",
+  "categoria": "Tiras e Cartuns",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · As Melhores Piadas da Mônica",
+  "volume": 11,
+  "_capaPaginaEm": "2026-12-03"
 }
