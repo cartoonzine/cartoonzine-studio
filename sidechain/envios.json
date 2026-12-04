@@ -242211,6 +242211,24 @@
         "91 days": {
           "posFundo": 8,
           "bannerOk": true
+        },
+        "brotherhood": {
+          "capa": "https://image.tmdb.org/t/p/original/5ZFUEOULaVml7pQuXxhpR2SmVUw.jpg",
+          "banner": "https://image.tmdb.org/t/p/original/qwUfeSLA7sjPfAWnyMZEFyDHDhl.jpg",
+          "previa": "https://image.tmdb.org/t/p/original/ysWwu8SUbRR6pvRlfuPmrTExt5G.jpg",
+          "fundoImagem": "banner",
+          "posFundo": 6,
+          "bannerOk": true,
+          "descricao": "O descaso com as leis da alquimia tomou dois dos membros de Edward Elric e deixou a alma de Alphonse presa a uma armadura. Para recuperar o que perderam, os irmãos procuram a Pedra Filosofal. O exército corrupto, os homúnculos, alquimistas estrangeiros... Inimigos e aliados alterarão o curso dos irmãos Elric, mas nada conseguirá mudar seu propósito ou romper o elo entre os dois.",
+          "generos": [
+            "Animação"
+          ],
+          "tmdb": "tv/31911"
+        },
+        "fullmetal alchemist brotherhood": {
+          "fundoImagem": "banner",
+          "posFundo": 11,
+          "bannerOk": true
         }
       },
       "criadoEm": "2026-11-24T01:43:00.783Z",
