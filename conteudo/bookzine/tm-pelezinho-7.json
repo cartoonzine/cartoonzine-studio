@@ -1,16 +1,10 @@
 {
   "nome": "Pelezinho nº 7",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Pelezinho%2007.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Pelezinho",
-  "volume": 7,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Pelezinho%2007_jp2.zip/Pelezinho%2007_jp2%2FPelezinho%2007_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Pelezinho%2007",
   "descricao": "Pelezinho nº 7 · gibi da Turma da Mônica (Pelezinho), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "Pelezinho"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Pelezinho%2007"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Pelezinho",
+  "volume": 7,
+  "_capaPaginaEm": "2026-12-04"
 }

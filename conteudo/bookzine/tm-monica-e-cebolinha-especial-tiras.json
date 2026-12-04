@@ -1,15 +1,10 @@
 {
   "nome": "Mônica e Cebolinha Especial — Tiras",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Monica%20e%20Cebolinha%20Especial%20-%20Tiras.pdf"
   ],
-  "categoria": "Tiras e Cartuns",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Mônica e Cebolinha Especial",
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Monica%20e%20Cebolinha%20Especial%20-%20Tiras_jp2.zip/Monica%20e%20Cebolinha%20Especial%20-%20Tiras_jp2%2FMonica%20e%20Cebolinha%20Especial%20-%20Tiras_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Monica%20e%20Cebolinha%20Especial%20-%20Tiras",
   "descricao": "Mônica e Cebolinha Especial — Tiras · gibi da Turma da Mônica (Mônica e Cebolinha Especial), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Tiras",
@@ -17,5 +12,11 @@
     "Turma da Mônica",
     "Mônica e Cebolinha Especial"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Monica%20e%20Cebolinha%20Especial%20-%20Tiras"
+  "idioma": "Português",
+  "categoria": "Tiras e Cartuns",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Mônica e Cebolinha Especial",
+  "_capaPaginaEm": "2026-12-04"
 }

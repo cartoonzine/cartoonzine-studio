@@ -1,15 +1,10 @@
 {
   "nome": "Turma da Mônica Revista Miniatura — Horácio",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Turma%20da%20Monica%20Revista%20Miniatura%20-%20Horacio.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Especiais",
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Turma%20da%20Monica%20Revista%20Miniatura%20-%20Horacio_jp2.zip/Turma%20da%20Monica%20Revista%20Miniatura%20-%20Horacio_jp2%2FTurma%20da%20Monica%20Revista%20Miniatura%20-%20Horacio_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Turma%20da%20Monica%20Revista%20Miniatura%20-%20Horacio",
   "descricao": "Turma da Mônica Revista Miniatura — Horácio · gibi da Turma da Mônica (Turma da Mônica Revista Miniatura), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -17,5 +12,11 @@
     "Turma da Mônica",
     "Turma da Mônica Revista Miniatura"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Turma%20da%20Monica%20Revista%20Miniatura%20-%20Horacio"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Especiais",
+  "_capaPaginaEm": "2026-12-04"
 }

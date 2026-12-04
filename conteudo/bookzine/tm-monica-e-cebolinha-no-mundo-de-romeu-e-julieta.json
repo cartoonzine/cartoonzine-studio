@@ -1,15 +1,10 @@
 {
   "nome": "Mônica e Cebolinha no Mundo de Romeu e Julieta",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Monica%20e%20Cebolinha%20no%20Mundo%20de%20Romeu%20e%20Julieta.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Mônica e Cebolinha no Mundo de Romeu e Julieta",
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Monica%20e%20Cebolinha%20no%20Mundo%20de%20Romeu%20e%20Julieta_jp2.zip/Monica%20e%20Cebolinha%20no%20Mundo%20de%20Romeu%20e%20Julieta_jp2%2FMonica%20e%20Cebolinha%20no%20Mundo%20de%20Romeu%20e%20Julieta_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Monica%20e%20Cebolinha%20no%20Mundo%20de%20Romeu%20e%20Julieta",
   "descricao": "Mônica e Cebolinha no Mundo de Romeu e Julieta · gibi da Turma da Mônica (Mônica e Cebolinha no Mundo de Romeu e Julieta), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -17,5 +12,11 @@
     "Turma da Mônica",
     "Mônica e Cebolinha no Mundo de Romeu e Julieta"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Monica%20e%20Cebolinha%20no%20Mundo%20de%20Romeu%20e%20Julieta"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Mônica e Cebolinha no Mundo de Romeu e Julieta",
+  "_capaPaginaEm": "2026-12-04"
 }

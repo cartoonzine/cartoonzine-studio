@@ -1,16 +1,10 @@
 {
   "nome": "Pelezinho nº 11",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Pelezinho%2011.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Pelezinho",
-  "volume": 11,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Pelezinho%2011_jp2.zip/Pelezinho%2011_jp2%2FPelezinho%2011_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Pelezinho%2011",
   "descricao": "Pelezinho nº 11 · gibi da Turma da Mônica (Pelezinho), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "Pelezinho"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Pelezinho%2011"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Pelezinho",
+  "volume": 11,
+  "_capaPaginaEm": "2026-12-04"
 }

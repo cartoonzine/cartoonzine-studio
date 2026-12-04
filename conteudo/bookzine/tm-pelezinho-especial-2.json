@@ -1,16 +1,10 @@
 {
   "nome": "Pelezinho Especial nº 2 — Copa 86",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/Pelezinho%20Especial%2002%20-%20Copa%2086.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Pelezinho Especial",
-  "volume": 2,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/Pelezinho%20Especial%2002%20-%20Copa%2086_jp2.zip/Pelezinho%20Especial%2002%20-%20Copa%2086_jp2%2FPelezinho%20Especial%2002%20-%20Copa%2086_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/Pelezinho%20Especial%2002%20-%20Copa%2086",
   "descricao": "Pelezinho Especial nº 2 — Copa 86 · gibi da Turma da Mônica (Pelezinho Especial), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -18,5 +12,12 @@
     "Turma da Mônica",
     "Pelezinho Especial"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/Pelezinho%20Especial%2002%20-%20Copa%2086"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Pelezinho Especial",
+  "volume": 2,
+  "_capaPaginaEm": "2026-12-04"
 }

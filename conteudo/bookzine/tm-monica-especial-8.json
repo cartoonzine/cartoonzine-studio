@@ -1,17 +1,11 @@
 {
   "nome": "Mônica Especial nº 8 — Carnaval",
-  "autor": "Mauricio de Sousa",
   "links": [
     "https://archive.org/download/cebolinha-068/M%C3%B4nica%20Especial%2008%20-%20Carnaval.pdf",
     "https://archive.org/download/cebolinha-068/M%C3%B4nica%20Especial%2008%20-%20Carnaval%20A.pdf"
   ],
-  "categoria": "Quadrinhos",
-  "formato": "PDF",
-  "idioma": "Português",
-  "serie": "Turma da Mônica · Mônica Especial",
-  "volume": 8,
-  "editora": "Editora Abril",
   "capa": "https://archive.org/download/cebolinha-068/M%C3%B4nica%20Especial%2008%20-%20Carnaval_jp2.zip/M%C3%B4nica%20Especial%2008%20-%20Carnaval_jp2%2FM%C3%B4nica%20Especial%2008%20-%20Carnaval_0000.jp2&ext=jpg&scale=4",
+  "fonte": "https://archive.org/details/cebolinha-068/M%C3%B4nica%20Especial%2008%20-%20Carnaval",
   "descricao": "Mônica Especial nº 8 — Carnaval · gibi da Turma da Mônica (Mônica Especial), Editora Abril. Coleção de teste do Bookzine.",
   "generos": [
     "Infantil",
@@ -19,5 +13,12 @@
     "Turma da Mônica",
     "Mônica Especial"
   ],
-  "fonte": "https://archive.org/details/cebolinha-068/M%C3%B4nica%20Especial%2008%20-%20Carnaval"
+  "idioma": "Português",
+  "categoria": "Quadrinhos",
+  "autor": "Mauricio de Sousa",
+  "editora": "Editora Abril",
+  "formato": "PDF",
+  "serie": "Turma da Mônica · Mônica Especial",
+  "volume": 8,
+  "_capaPaginaEm": "2026-12-04"
 }
