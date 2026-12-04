@@ -1618,8 +1618,12 @@
         { k: 'posFundo', rotulo: 'Posição da imagem no fundo do topo', tipo: 'posicao', de: 'capa', dica: 'no app a imagem vira o fundo do topo da tela, cortada na horizontal: arraste a imagem (ou use a barra) até mostrar a melhor parte · vazio = centro' },
         { k: 'descricao', rotulo: 'Sinopse', tipo: 'textarea' },
         { k: 'ano', rotulo: 'Ano', tipo: 'numero' },
-        { k: 'generos', rotulo: 'Gêneros', tipo: 'lista', dica: 'separados por vírgula' }
+        { k: 'generos', rotulo: 'Gêneros', tipo: 'lista', dica: 'separados por vírgula' },
+        { k: 'marca', rotulo: 'Marca / universo', tipo: 'escolha', opcoesDe: 'marcas', livre: true, dica: 'de quem é a coleção: Turma da Mônica, DC Comics, Marvel Comics, Disney, Nintendo… vira filtro no app (a coleção completa, além dos gêneros)' }
     ];
+    // sugestões do campo "Marca / universo" (dá para digitar outra; as que já estão em uso também aparecem)
+    const MARCAS = ['Turma da Mônica', 'DC Comics', 'Marvel Comics', 'Disney', 'Pixar', 'DreamWorks', 'Warner Bros.', 'Hanna-Barbera', 'Looney Tunes', 'Cartoon Network', 'Nickelodeon',
+        'Studio Ghibli', 'Toei Animation', 'Image Comics', 'Dark Horse', 'Bonelli (Tex)', 'Asterix', 'Tintim', 'Nintendo', 'Sega', 'Capcom', 'Konami', 'SNK', 'Namco'];
 
     const TIPOS = {
         video: {
@@ -1774,7 +1778,7 @@
         if (ano) out.ano = ano;
         const gen = lista(b.generos || b.genero || b.genre || b.estilos);
         if (gen.length) out.generos = gen;
-        for (const k of ['audio', 'cidade', 'idioma', 'categoria', 'tvgId', 'epg', 'userAgent', 'referer', 'core', 'archive', 'autor', 'editora', 'formato', 'serie', 'engine', 'teclas', 'comandoDos', 'versao']) {
+        for (const k of ['marca', 'audio', 'cidade', 'idioma', 'categoria', 'tvgId', 'epg', 'userAgent', 'referer', 'core', 'archive', 'autor', 'editora', 'formato', 'serie', 'engine', 'teclas', 'comandoDos', 'versao']) {
             if (b[k] !== undefined && b[k] !== '') out[k] = String(b[k]).trim();
         }
         if (b.chd) { const d = discosChd(b.chd); if (d.length) out.chd = d.join(' '); }   // MAME: discos (CHD)
@@ -1939,6 +1943,7 @@
             desc: item.descricao,
             year: item.ano,
             genre: item.generos,
+            brand: item.marca,                             // marca / universo (Turma da Mônica, DC, Marvel…): filtro no app
             destaque: item.destaque || undefined,
             destaqueOrdem: item.destaque ? item.destaqueOrdem : undefined,
             bannerlogo: item.bannerLogo, preview: item.bannerVideo,
@@ -2233,6 +2238,7 @@
         if (nome === 'consoles') return (colecao ? consolesDaColecao(colecao, config) : todosConsoles(config)).map(c => ({ v: c.id, r: c.nome }));
         if (nome === 'categoriasCanais') return (config.categoriasCanais || []).map(v => ({ v, r: v }));
         if (nome === 'categoriasLivros') return (config.categoriasLivros || []).map(v => ({ v, r: v }));
+        if (nome === 'marcas') return [...new Set([...(config._marcasEmUso || []), ...(config.marcas || []), ...MARCAS])].sort((a, b) => a.localeCompare(b, 'pt')).map(v => ({ v, r: v }));
         return [];
     }
 
@@ -2287,7 +2293,7 @@
             destaqueOrdem: item.destaque ? item.destaqueOrdem : undefined,
             nota: item.notaImdb,
             eps: contarEpisodios(item) || undefined,
-            pais: item.pais, idioma: item.idioma, console: item.console, versao: item.versao, categoria: item.categoria, tmdb: item.tmdb,
+            marca: item.marca, pais: item.pais, idioma: item.idioma, console: item.console, versao: item.versao, categoria: item.categoria, tmdb: item.tmdb,
             licenca: item.licenca,
             links: (item.links || []).length > 1 ? item.links.length : undefined,     // cópias (aba Cópias)
             lks: (item.links || []).length ? item.links.slice(0, 30) : undefined,     // 🧬 Multi Copy: o mesmo link em dois itens = o mesmo vídeo
@@ -2431,7 +2437,7 @@
     }
 
     return {
-        VERSAO, TIPOS, PAISES, IDIOMAS, mesclarItem, gruposMultiCopy, acharMesmoVideo, aplicarReservasSC, contarEpisodios, resumoItem,
+        VERSAO, TIPOS, PAISES, IDIOMAS, MARCAS, mesclarItem, gruposMultiCopy, acharMesmoVideo, aplicarReservasSC, contarEpisodios, resumoItem,
         slugify, normText, semAcento, limparHtml, lista,
         linkValido, nomeDoLink, idDoArchive, ehLinkDePaginaDoBot,
         qualidadeDoTexto, audiosDo, ordenarCopias, CRITERIOS_COPIAS, CLASSIFICACOES, QUALIDADES, analisarNome, lerM3U, lerTextoColado, agruparEntradas, gerarM3U, discosChd,
