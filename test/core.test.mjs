@@ -732,3 +732,14 @@ test('🎮 versão da ROM: tradução, hack e região viram itens próprios e ap
     assert.equal(o.title, 'Super Metroid (Tradução PT-BR)');
     assert.equal(o.versao, 'Tradução PT-BR');
 });
+
+test('marca / universo: normaliza, entra no resumo e sai como brand para o app', () => {
+    const cfg = { colecoes: [] };
+    const col = { id: 'bookzine', tipo: 'livro' };
+    const it = C.normalizarItem({ nome: 'Magali 1', links: ['https://x/m.pdf'], marca: '  Turma da Mônica ' }, col);
+    assert.equal(it.marca, 'Turma da Mônica');
+    assert.equal(C.resumoItem('a.json', it).marca, 'Turma da Mônica');
+    assert.equal(C.paraCloud(it, col, 'k', cfg).brand, 'Turma da Mônica');
+    assert.ok(C.TIPOS.video.campos.some(c => c.k === 'marca') && C.TIPOS.jogo.campos.some(c => c.k === 'marca'));
+    assert.ok(C.opcoesDe('marcas', { _marcasEmUso: ['Bonelli'] }).some(o => o.v === 'Bonelli'));
+});

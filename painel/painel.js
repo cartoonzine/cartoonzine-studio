@@ -252,7 +252,7 @@
     // Estado
     // ==================================================================
     const estado = { repo: null, config: null, indice: [], col: null, aba: 'itens', busca: '', tela: 'colecoes',
-        filtro: 'todos', pais: '', estante: '', idiomaLivro: '', selecionando: false, sel: new Set(), ultimoSel: -1 };
+        filtro: 'todos', pais: '', estante: '', idiomaLivro: '', marca: '', selecionando: false, sel: new Set(), ultimoSel: -1 };
 
     const colecaoAtual = () => estado.config.colecoes.find(c => c.id === estado.col) || estado.config.colecoes[0];
     const itensDaColecao = id => estado.indice.filter(i => i.caminho.startsWith('conteudo/' + id + '/'));
@@ -353,7 +353,7 @@
         </div>`;
         $$('.colecao').forEach(b => b.addEventListener('click', () => {
             if (estado.tela === 'vitrine' && !sairDaVitrineOk()) return;
-            estado.col = b.dataset.col; estado.busca = ''; estado.filtro = 'todos'; estado.pais = ''; estado.estante = ''; estado.idiomaLivro = ''; estado.mostrar = PASSO_LISTA; estado.selecionando = false; estado.sel.clear(); guardar.gravar('czs-col', estado.col);
+            estado.col = b.dataset.col; estado.busca = ''; estado.filtro = 'todos'; estado.pais = ''; estado.estante = ''; estado.idiomaLivro = ''; estado.marca = ''; estado.mostrar = PASSO_LISTA; estado.selecionando = false; estado.sel.clear(); guardar.gravar('czs-col', estado.col);
             if (estado.tela !== 'colecoes') { estado.tela = 'colecoes'; history.replaceState(null, '', location.pathname + location.search); }
             desenharApp();
         }));
@@ -420,6 +420,22 @@
         else desenharLista();
     }
 
+    // 🏷️ Marca / universo (Turma da Mônica, DC Comics, Marvel…): filtro da lista + sugestões do campo
+    const temMarca = (col) => !!(C.TIPOS[col.tipo] && C.TIPOS[col.tipo].campos.some(c => c.k === 'marca'));
+    function marcasEmUso() {
+        const s = new Set((estado.indice || []).map(i => i.marca).filter(Boolean));
+        estado.config._marcasEmUso = [...s];
+        return s;
+    }
+    function filtroMarcas(col) {
+        if (!temMarca(col)) return '';
+        const todos = itensDaColecao(col.id), conta = new Map();
+        todos.forEach(i => { const k = i.marca || '—'; conta.set(k, (conta.get(k) || 0) + 1); });
+        marcasEmUso();
+        const ks = [...conta.keys()].filter(k => k !== '—').sort((a, b) => a.localeCompare(b, 'pt'));
+        if (!ks.length && !estado.marca) return `<select class="campo filtro-marca" aria-label="Marca / universo" title="Marca / universo: preencha no item (ou em ☑ Selecionar vários) para filtrar aqui"><option value="">🏷️ Marca: nenhuma ainda</option></select>`;
+        return `<select class="campo filtro-marca" aria-label="Marca / universo"><option value="">🏷️ Todas as marcas (${todos.length})</option>${ks.map(k => `<option value="${esc(k)}" ${estado.marca === k ? 'selected' : ''}>${esc(k)} (${conta.get(k)})</option>`).join('')}${conta.get('—') ? `<option value="—" ${estado.marca === '—' ? 'selected' : ''}>❔ Sem marca (${conta.get('—')})</option>` : ''}</select>`;
+    }
     // filtros da lista: todos · rascunhos · publicados · (jogos) sem licença conferida
     const semLicenca = i => !i.licenca || i.licenca === 'nao-verificada';
     function filtrarItens(col) {
@@ -429,6 +445,7 @@
             .filter(i => !alvo || C.normText(i.nome).includes(alvo) || C.normText(i.caminho).includes(alvo))
             .filter(i => !estado.pais || !temPaises(col) || (estado.pais === '—' ? !i.pais : i.pais === estado.pais))
             .filter(i => !estado.idiomaLivro || col.tipo !== 'livro' || (estado.idiomaLivro === '—' ? !i.idioma : i.idioma === estado.idiomaLivro))
+            .filter(i => !estado.marca || (estado.marca === '—' ? !i.marca : i.marca === estado.marca))
             .filter(i => !estado.estante || col.tipo !== 'livro' || (estado.estante === '—' ? !i.categoria : C.traduzirCategoria(i.categoria || '') === estado.estante || i.categoria === estado.estante))
             .filter(i => f === 'todos' || (f === 'rascunhos' ? i.rascunho : f === 'publicados' ? !i.rascunho : f === 'semlicenca' ? semLicenca(i) : f === 'sopc' ? !!i.soPC : f.startsWith('console:') ? i.console === f.slice(8) : true))
             .sort((a, b) => String(a.nome).localeCompare(String(b.nome), 'pt', { numeric: true }));
@@ -540,6 +557,7 @@
           <div class="barra-lista">
             <input class="busca" type="search" placeholder="Buscar em ${esc(col.nome)}…" value="${esc(estado.busca)}" aria-label="Buscar">
             ${total ? `<select class="campo filtro-lista" aria-label="Filtrar">${opcoesFiltro.map(([v, r]) => `<option value="${esc(v)}" ${estado.filtro === v ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
+            ${filtroMarcas(col)}
             <button class="btn ${estado.selecionando ? 'ativo-sel' : ''}" id="btn-selecionar" title="Escolha vários itens para mudar todos de uma vez (licença, console, publicar…)">☑ ${estado.selecionando ? 'Selecionando' : 'Selecionar vários'}</button>` : ''}
           </div>
           ${!total ? `<div class="vazio"><b>Nada aqui ainda</b>Use <b style="display:inline">⚡ Adicionar rápido</b> para colar vários links de uma vez, ou <b style="display:inline">+ Novo</b> para preencher um formulário.</div>` : ''}
@@ -579,6 +597,8 @@
         $$('[data-estante]').forEach(b => b.addEventListener('click', () => { estado.estante = b.dataset.estante; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
         const outroPais = $('#pais-outro');
         if (outroPais) outroPais.addEventListener('change', () => { if (outroPais.value) { estado.pais = outroPais.value; estado.mostrar = PASSO_LISTA; desenharLista(); } });
+        const fm = $('.filtro-marca');
+        if (fm) fm.addEventListener('change', () => { estado.marca = fm.value; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); });
         const filtro = $('.filtro-lista');
         if (filtro) filtro.addEventListener('change', () => { estado.filtro = filtro.value; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); });
         const bSel = $('#btn-selecionar');
@@ -684,6 +704,7 @@
         // 📚 Bookzine: pôr vários livros/gibis na estante certa de uma vez
         if (col.tipo === 'livro') l.push({ k: 'categoria', rotulo: 'Estante', opcoes: (estado.config.categoriasLivros || []).map(v => [v, v]) });
         if (col.tipo === 'livro') l.push({ k: 'idioma', rotulo: 'Idioma', opcoes: C.opcoesDe('idiomas', estado.config).map(o => [o.v, o.r]) });
+        if (temMarca(col)) { marcasEmUso(); l.push({ k: 'marca', rotulo: 'Marca / universo (ex.: Turma da Mônica, DC Comics, Marvel Comics)', livre: true, opcoes: C.opcoesDe('marcas', estado.config).map(o => [o.v, o.r]) }); }
         l.push({ k: '_situacao', rotulo: 'Situação', opcoes: [['publicar', 'Publicar (tirar do rascunho)'], ['rascunho', 'Voltar para rascunho']] });
         return l;
     }
@@ -697,7 +718,8 @@
             <h2 id="m-titulo">Mudar ${caminhos.length} ${caminhos.length === 1 ? 'item' : 'itens'} de uma vez</h2>
             <div class="caminho">${esc(col.nome)} · só o que você escolher muda; o resto de cada item fica como está</div>
             <form class="form" id="m-form" style="margin-top:16px" novalidate>
-              ${campos.map(c => `<div class="cheio"><label class="rot" for="m-${c.k}">${esc(c.rotulo)}</label>
+              ${campos.map(c => c.livre ? `<div class="cheio"><label class="rot" for="m-${c.k}">${esc(c.rotulo)}</label>
+                <input class="campo" id="m-${c.k}" data-k="${esc(c.k)}" list="m-${c.k}-l" placeholder="— não mudar — (digite ou escolha · (apagar) tira)"><datalist id="m-${c.k}-l"><option value="(apagar)">${c.opcoes.map(([v]) => `<option value="${esc(v)}">`).join('')}</datalist></div>` : `<div class="cheio"><label class="rot" for="m-${c.k}">${esc(c.rotulo)}</label>
                 <select class="campo" id="m-${c.k}" data-k="${esc(c.k)}"><option value="${NAO_MUDAR}">— não mudar —</option>${c.opcoes.map(([v, r]) => `<option value="${esc(v)}">${esc(r)}</option>`).join('')}</select></div>`).join('')}
               ${col.tipo === 'jogo' ? `<div class="cheio dica">Jogo web só é publicado com licença <b>livre</b>, <b>autorizada</b> ou <b>precisa-original</b>. Os que não puderem ficam como rascunho e aparecem no resumo.</div>` : ''}
             </form>
@@ -723,6 +745,7 @@
         $('#m-aplicar', fundo).onclick = async () => {
             const escolhas = {};
             $$('select[data-k]', fundo).forEach(s => { if (s.value !== NAO_MUDAR) escolhas[s.dataset.k] = s.value; });
+            $$('input[data-k]', fundo).forEach(s => { const v = s.value.trim(); if (v) escolhas[s.dataset.k] = v === '(apagar)' ? '' : v; });
             if (!Object.keys(escolhas).length) { $('#m-erros', fundo).innerHTML = 'Escolha pelo menos uma mudança.'; $('#m-erros', fundo).style.display = 'block'; return; }
             const btn = $('#m-aplicar', fundo);
             try {
@@ -820,6 +843,7 @@
             case 'bool':
                 return `<div><label class="check"><input type="checkbox" id="${id}" data-k="${c.k}" ${valor ? 'checked' : ''}> ${esc(c.rotulo)}</label>${dica}</div>`;
             case 'escolha': {
+                if (c.opcoesDe === 'marcas') marcasEmUso();
                 const ops = c.opcoes ? c.opcoes.map(v => ({ v, r: v || '—' })) : C.opcoesDe(c.opcoesDe, estado.config, colecaoAtual());
                 if (c.livre) {
                     return `<div>${rot}<input class="campo" id="${id}" data-k="${c.k}" list="${id}-l" value="${esc(valor || '')}">
@@ -1880,12 +1904,14 @@
     function desenharRapido() {
         const col = colecaoAtual();
         const tipo = C.TIPOS[col.tipo];
-        const camposPadrao = { video: ['audio'], canal: ['pais', 'idioma', 'categoria'], radio: ['pais', 'idioma', 'cidade'], jogo: ['console'], canal24h: ['idioma'], livro: ['categoria', 'idioma', 'formato'] }[col.tipo] || [];
+        const camposPadrao = { video: ['audio', 'marca'], canal: ['pais', 'idioma', 'categoria'], radio: ['pais', 'idioma', 'cidade'], jogo: ['console', 'marca'], canal24h: ['idioma'], livro: ['categoria', 'idioma', 'formato', 'marca'] }[col.tipo] || [];
+        marcasEmUso();
         const padroes = tipo.campos.filter(c => camposPadrao.includes(c.k));
         const salvos = Object.assign({}, guardar.ler('czs-padroes-' + col.id) || {});
         // 📚 com uma estante escolhida na lista, ela já vem como a estante dos itens colados
         if (col.tipo === 'livro' && estado.estante && estado.estante !== '—') salvos.categoria = estado.estante;
         if (col.tipo === 'livro' && estado.idiomaLivro && estado.idiomaLivro !== '—') salvos.idioma = estado.idiomaLivro;
+        if (estado.marca && estado.marca !== '—') salvos.marca = estado.marca;   // 🏷️ com uma marca no filtro, ela já vem nos itens colados
         $('#conteudo-aba').innerHTML = `
           <div class="painel rapido">
             <label class="rot" for="r-texto">Cole aqui</label>
