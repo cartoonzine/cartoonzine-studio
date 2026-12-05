@@ -714,7 +714,7 @@
         const titulo = limparHtml(primeiro(md.title)) || id;
         const anoTxt = String(primeiro(md.year) || primeiro(md.date) || '');
         const mAno = /(1[89]\d{2}|20\d{2})/.exec(anoTxt);
-        const generos = lista(md.subject).slice(0, 4);
+        const generos = generosPadrao(lista(md.subject), primeiro(md.title));   // gêneros de sempre (não as etiquetas soltas do archive)
 
         const item = limparVazios({
             nome: analisarNome(titulo).nome || titulo,
@@ -2232,6 +2232,37 @@
     }
 
     /** Opções de campos "escolha" que vêm da config. */
+    // 🎭 GÊNEROS PADRÃO DE FILME: as etiquetas soltas do archive.org ("Silent", "Charlie Chaplin", "pdmovies",
+    // "nosferatu vampire"…) viram os gêneros de sempre (Drama, Comédia, Terror, Suspense, Ação…). O que não for
+    // gênero sai. Usado ao importar do archive.org e para limpar os filmes antigos.
+    const GENEROS_FILME = [
+        ['Comédia', /\b(comed(y|ia)|slapstick|chaplin|keaton|arbuckle|laurel|hardy|harold lloyd|three stooges|tres patetas)/],
+        ['Terror', /\b(horror|terror|vampir|nosferatu|dracula|frankenstein|witch|bruxa|haxan|monster|monstro|zomb|lobisomem|werewolf|mummy|mumia)/],
+        ['Suspense', /\b(thriller|suspense|noir|hitchcock)/],
+        ['Mistério', /\b(myster|misterio|sherlock)/],
+        ['Crime', /\b(crime|criminal|policial|gangster|detective|detetive|mafia)/],
+        ['Faroeste', /\b(western|faroeste|cowboy|bang.bang|train.?robbery)/],
+        ['Guerra', /\b(war|guerra|battle|batalha)\b/],
+        ['Documentário', /\b(documentar|newsreel|cinejornal)/],
+        ['Biografia', /\b(biograph|biografia|lincoln)/],
+        ['História', /\b(history|historia|historico|historical)/],
+        ['Ficção científica', /\b(sci.?fi|science.fiction|ficcao cientifica|space|espacial|alien)/],
+        ['Fantasia', /\b(fantas(y|ia)|alice in wonderland|wizard of oz|magico de oz|fairy|conto de fadas|magic|magia)/],
+        ['Aventura', /\b(adventure|aventura|tarzan|robin hood|jungle|selva|pirat|fairbanks|swashbuckl)/],
+        ['Ação', /\b(action|acao)\b/],
+        ['Romance', /\b(romance|romantic|romantico|love story)/],
+        ['Musical', /\b(music|musical)/],
+        ['Animação', /\b(animat|animacao|cartoon|desenho)/],
+        ['Família', /\b(family|familia|christmas|natal|infantil|children)/],
+        ['Drama', /\b(drama|dickens|griffith|clansman|melodrama)/]
+    ];
+    function generosPadrao(etiquetas, titulo) {
+        const r = [];
+        const txts = lista(etiquetas).map(t => semAcento(String(t)).toLowerCase());
+        if (titulo) txts.push(semAcento(String(titulo)).toLowerCase());
+        for (const t of txts) for (const [nome, re] of GENEROS_FILME) if (re.test(t) && !r.includes(nome)) r.push(nome);
+        return r.slice(0, 3);
+    }
     function opcoesDe(nome, config, colecao) {
         if (nome === 'paises') return Object.entries(PAISES).map(([v, r]) => ({ v, r: r + ' (' + v + ')' }));
         if (nome === 'idiomas') return IDIOMAS.map(v => ({ v, r: v }));
@@ -2437,7 +2468,7 @@
     }
 
     return {
-        VERSAO, TIPOS, PAISES, IDIOMAS, MARCAS, mesclarItem, gruposMultiCopy, acharMesmoVideo, aplicarReservasSC, contarEpisodios, resumoItem,
+        VERSAO, TIPOS, PAISES, IDIOMAS, MARCAS, generosPadrao, GENEROS_FILME, mesclarItem, gruposMultiCopy, acharMesmoVideo, aplicarReservasSC, contarEpisodios, resumoItem,
         slugify, normText, semAcento, limparHtml, lista,
         linkValido, nomeDoLink, idDoArchive, ehLinkDePaginaDoBot,
         qualidadeDoTexto, audiosDo, ordenarCopias, CRITERIOS_COPIAS, CLASSIFICACOES, QUALIDADES, analisarNome, lerM3U, lerTextoColado, agruparEntradas, gerarM3U, discosChd,

@@ -743,3 +743,11 @@ test('marca / universo: normaliza, entra no resumo e sai como brand para o app',
     assert.ok(C.TIPOS.video.campos.some(c => c.k === 'marca') && C.TIPOS.jogo.campos.some(c => c.k === 'marca'));
     assert.ok(C.opcoesDe('marcas', { _marcasEmUso: ['Bonelli'] }).some(o => o.v === 'Bonelli'));
 });
+
+test('gêneros padrão de filme: etiquetas do archive.org viram os gêneros de sempre', () => {
+    assert.deepEqual(C.generosPadrao(['Charlie Chaplin', 'Silents']), ['Comédia']);
+    assert.deepEqual(C.generosPadrao(['nosferatu vampire vampires murnau']), ['Terror']);
+    assert.deepEqual(C.generosPadrao(['Silent', 'Drama', 'History', 'War']), ['Drama', 'História', 'Guerra']);
+    assert.deepEqual(C.generosPadrao(['pdmovies', '1915', 'CC']), []);
+    assert.deepEqual(C.generosPadrao(['Tarzan', 'silent', 'jungle']), ['Aventura']);
+});
