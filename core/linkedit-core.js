@@ -1468,6 +1468,7 @@
             if (c.epgShift) o.tvgShift = c.epgShift;
             if (c.pais) o.country = c.pais;
             if (c.idioma) o.language = c.idioma;
+            if (c.d) o.added = c.d;                             // 🆕 1ª vez na lista (Recém-adicionados)
             if (c.headers && Object.keys(c.headers).length) o.headers = c.headers;
             if (ehVideo(c) && c.video) {                       // vídeo: os campos que o DB do Cartoonzine lê
                 const v = c.video;

@@ -1778,7 +1778,7 @@
         if (ano) out.ano = ano;
         const gen = lista(b.generos || b.genero || b.genre || b.estilos);
         if (gen.length) out.generos = gen;
-        for (const k of ['marca', 'audio', 'cidade', 'idioma', 'categoria', 'tvgId', 'epg', 'userAgent', 'referer', 'core', 'archive', 'autor', 'editora', 'formato', 'serie', 'engine', 'teclas', 'comandoDos', 'versao']) {
+        for (const k of ['marca', 'adicionado', 'audio', 'cidade', 'idioma', 'categoria', 'tvgId', 'epg', 'userAgent', 'referer', 'core', 'archive', 'autor', 'editora', 'formato', 'serie', 'engine', 'teclas', 'comandoDos', 'versao']) {
             if (b[k] !== undefined && b[k] !== '') out[k] = String(b[k]).trim();
         }
         if (b.chd) { const d = discosChd(b.chd); if (d.length) out.chd = d.join(' '); }   // MAME: discos (CHD)
@@ -1944,6 +1944,7 @@
             year: item.ano,
             genre: item.generos,
             brand: item.marca,                             // marca / universo (Turma da Mônica, DC, Marvel…): filtro no app
+            added: item.adicionado,                        // 🆕 quando entrou no catálogo (AAAA-MM-DD): ordem "Recém-adicionados" no app
             destaque: item.destaque || undefined,
             destaqueOrdem: item.destaque ? item.destaqueOrdem : undefined,
             bannerlogo: item.bannerLogo, preview: item.bannerVideo,

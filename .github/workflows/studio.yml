@@ -30,6 +30,9 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # 🆕 o histórico dá a data em que cada item entrou (Recém-adicionados no app)
+          filter: blob:none       # só a árvore de commits, sem baixar arquivos antigos (rápido)
 
       - uses: actions/setup-node@v4
         with:

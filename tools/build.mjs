@@ -16,6 +16,21 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { Core, RAIZ, lerConfig, lerColecao, lerArgs } from './lib.mjs';
+import { execFileSync } from 'node:child_process';
+
+// caminho → AAAA-MM-DD do commit que CRIOU o arquivo (um "git log" só; sem histórico = mapa vazio e nada quebra)
+function datasDeEntrada(raiz) {
+    const mapa = new Map();
+    try {
+        const saida = execFileSync('git', ['log', '--diff-filter=A', '--format=%x01%aI', '--name-only', '--', 'conteudo'], { cwd: raiz, encoding: 'utf8', maxBuffer: 256 << 20 });
+        let data = '';
+        for (const ln of saida.split('\n')) {
+            if (ln.startsWith('\x01')) data = ln.slice(1, 11);
+            else if (ln.trim() && data) mapa.set(ln.trim(), data);     // o log vem do mais novo para o mais velho: o último visto é o 1º commit
+        }
+    } catch (e) { console.warn('⚠ sem histórico do git para as datas de entrada:', e.message.split('\n')[0]); }
+    return mapa;
+}
 
 export function build({ raiz = RAIZ, saida, log = console.log } = {}) {
     const config = lerConfig(raiz);
@@ -36,9 +51,12 @@ export function build({ raiz = RAIZ, saida, log = console.log } = {}) {
     // 🧬 reservas que o Sidechain achou para itens da Studio (listas/sc-reservas.json): entram como cópias no DB do app
     let reservasSC = {};
     try { reservasSC = JSON.parse(fs.readFileSync(path.join(raiz, 'listas', 'sc-reservas.json'), 'utf8')) || {}; } catch (e) { /* sem Sidechain */ }
+    // 🆕 data em que cada item ENTROU no catálogo: o primeiro commit que criou o arquivo (o item pode ter a sua em "adicionado")
+    const entrouEm = datasDeEntrada(raiz);
     for (const colecao of config.colecoes) {
         const { entradas, quebrados } = lerColecao(colecao, raiz);
         for (const e of entradas) {
+            if (!e.item.adicionado && entrouEm.has(e.caminho)) e.item = Object.assign({}, e.item, { adicionado: entrouEm.get(e.caminho) });
             const r = Core.resumoItem(e.caminho, e.item);           // o índice mostra o arquivo como ele é…
             if (colecao.tipo === 'video' && reservasSC[e.caminho]) {
                 e.item = JSON.parse(JSON.stringify(e.item));
