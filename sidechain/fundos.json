@@ -1,36 +1,88 @@
 {
  "versao": 1,
- "em": "2026-12-05T06:45:00.472Z",
+ "em": "2026-12-05T06:46:26.845Z",
  "itens": {
   "animes|s|3d kanojo real girl": {
    "fundoImagem": "banner",
-   "posFundo": 0
+   "posFundo": 0,
+   "bannerOk": true
   },
   "animes|s|7 seeds": {
    "fundoImagem": "banner",
-   "posFundo": 0
+   "posFundo": 0,
+   "bannerOk": true
   },
   "animes|s|blackaf": {
    "fundoImagem": "banner",
-   "posFundo": 37
+   "posFundo": 37,
+   "bannerOk": true
   },
   "animes|s|7o3x fastest finger first": {
-   "posFundo": 97
+   "posFundo": 97,
+   "bannerOk": true
   },
   "animes|s|7seeds": {
-   "posFundo": 0
+   "posFundo": 0,
+   "bannerOk": true
   },
   "animes|s|7th time loop the villainess enjoys a carefree life married to her worst enemy": {
-   "posFundo": 33
+   "posFundo": 33,
+   "bannerOk": true
   },
   "animes|s|11eyes": {
-   "posFundo": 0
+   "posFundo": 0,
+   "bannerOk": true
   },
   "animes|s|12 sai chiccha na mune no tokimeki": {
-   "posFundo": 48
+   "posFundo": 48,
+   "bannerOk": true
   },
   "animes|s|22 7": {
-   "posFundo": 57
+   "posFundo": 57,
+   "bannerOk": true
+  },
+  "animes|s|86 eighty six": {
+   "posFundo": 21,
+   "bannerOk": true
+  },
+  "animes|s|100 coisas para fazer antes de virar zumbi": {
+   "posFundo": 1,
+   "bannerOk": true
+  },
+  "animes|s|100 namoradas que te amam muuuuuito": {
+   "posFundo": 100,
+   "bannerOk": true
+  },
+  "animes|s|100 man no inochi no ue ni ore wa tatte iru": {
+   "posFundo": 77,
+   "bannerOk": true
+  },
+  "animes|s|100 man no inochi no ue ni ore wa tatteiru": {
+   "posFundo": 100,
+   "bannerOk": true
+  },
+  "animes|s|365 days to the wedding": {
+   "posFundo": 33,
+   "bannerOk": true
+  },
+  "animes|s|2020 japao submerso": {
+   "posFundo": 83,
+   "bannerOk": true
+  },
+  "animes|s|a baleia devoradora retorno ao lar": {
+   "posFundo": 10,
+   "bannerOk": true
+  },
+  "animes|s|a certain magical index": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|a certain scientific accelerator": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|a certain scientific railgun": {
+   "posFundo": 50
   }
  }
 }
