@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2026-12-05T07:08:57.525Z",
+ "em": "2026-12-05T07:10:32.232Z",
  "itens": {
   "animes|s|3d kanojo real girl": {
    "fundoImagem": "banner",
@@ -345,6 +345,39 @@
    "bannerOk": true
   },
   "animes|s|amagi brilliant park": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|ambient swim": {
+   "posFundo": 25
+  },
+  "animes|s|ame iro cocoa": {
+   "posFundo": 0
+  },
+  "animes|s|ameku m d doctor detective": {
+   "posFundo": 2,
+   "bannerOk": true
+  },
+  "animes|s|an adventurer s daily grind at age 29": {
+   "posFundo": 5,
+   "bannerOk": true
+  },
+  "animes|s|an archdemon s dilemma how to love your elf bride": {
+   "posFundo": 59,
+   "bannerOk": true
+  },
+  "animes|s|an observation log of my fiancee who calls herself a villainess": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|and you thought there is never a girl online": {
+   "posFundo": 14,
+   "bannerOk": true
+  },
+  "animes|s|angolmois genkou kassenki": {
+   "bannerOk": true
+  },
+  "animes|s|anima yell": {
    "posFundo": 0,
    "bannerOk": true
   }
