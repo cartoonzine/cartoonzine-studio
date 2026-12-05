@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2026-12-05T07:06:26.895Z",
+ "em": "2026-12-05T07:07:11.553Z",
  "itens": {
   "animes|s|3d kanojo real girl": {
    "fundoImagem": "banner",
@@ -286,7 +286,28 @@
    "bannerOk": true
   },
   "animes|s|akanesasu shoujo": {
-   "posFundo": 49
+   "posFundo": 52,
+   "bannerOk": true
+  },
+  "animes|s|akashic records of bastard magic instructor": {
+   "posFundo": 21,
+   "bannerOk": true
+  },
+  "animes|s|akb0048": {
+   "posFundo": 43,
+   "bannerOk": true
+  },
+  "animes|s|akebi s sailor uniform": {
+   "posFundo": 100,
+   "bannerOk": true
+  },
+  "animes|s|akibas trip the animation": {
+   "posFundo": 32,
+   "bannerOk": true
+  },
+  "animes|s|akikan": {
+   "posFundo": 13,
+   "bannerOk": true
   }
  }
 }
