@@ -231,6 +231,8 @@ for (const d of (lerJSON(path.join(RAIZ, 'sidechain', 'destaques.json'), {}) || 
     if (!destaquesSC.has(d.colecao)) destaquesSC.set(d.colecao, new Map());
     destaquesSC.get(d.colecao).set(d.k, d.ordem || null);
 }
+// 🖼️ Banner fixo (Studio → Vitrine → Banner fixo): imagem e altura do fundo do topo de cada obra; vale mais que a ficha
+const fundosSC = (lerJSON(path.join(RAIZ, 'sidechain', 'fundos.json'), {}) || {}).itens || {};
 const vitrineSC = new Map();            // obra → linha do índice leve que a Vitrine do Studio lê (listas/vitrine-sidechain.json)
 const TMDB_IMG = 'https://image.tmdb.org/t/p/';
 let nDestaques = 0;
@@ -255,12 +257,20 @@ for (const s of saidas) {
     const objs = L.objetosJSON(s.itens).map((o, i) => {
         const k = L.chaveVitrineSC(o);
         if (dSC && dSC.has(k)) { o.destaque = true; if (dSC.get(k)) o.destaqueOrdem = dSC.get(k); nDestaques++; }
+        const fz = fundosSC[s.colecao + '|' + k];
+        if (fz) {
+            if (fz.fundoImagem === 'banner') o.bgImg = 'banner'; else delete o.bgImg;
+            const n = fz.posFundo === '' || fz.posFundo == null ? NaN : +fz.posFundo;
+            if (Number.isFinite(n)) o.bgPosY = Math.max(0, Math.min(100, Math.round(n))); else delete o.bgPosY;
+        }
         if (naVitrine) {
             const vk = s.colecao + '|' + k, img = o.bannerThumb || o.thumb || '';
             const v = vitrineSC.get(vk);
-            if (v) { if (o.serie) v[6]++; if (!v[4] && img) { v[4] = img.replace(TMDB_IMG, '~'); v[5] = o.bannerThumb ? 1 : 0; } }
-            // [chave, coleção, nome, ano, imagem (banner ou capa; "~" = TMDB), tem banner, episódios]
-            else vitrineSC.set(vk, [k, s.colecao, o.serie || o.title || o.name, o.year || 0, img.replace(TMDB_IMG, '~'), o.bannerThumb ? 1 : 0, o.serie ? 1 : 0]);
+            const cur = (u) => String(u || '').replace(TMDB_IMG, '~');
+            if (v) { if (o.serie) v[6]++; if (!v[4] && img) { v[4] = cur(img); v[5] = o.bannerThumb ? 1 : 0; } if (!v[7] && o.thumb) v[7] = cur(o.thumb); if (!v[8] && o.bannerThumb) v[8] = cur(o.bannerThumb); }
+            // [chave, coleção, nome, ano, imagem (banner ou capa; "~" = TMDB), tem banner, episódios, capa, banner, altura do fundo, fundo = banner]
+            else vitrineSC.set(vk, [k, s.colecao, o.serie || o.title || o.name, o.year || 0, cur(img), o.bannerThumb ? 1 : 0, o.serie ? 1 : 0,
+                cur(o.thumb), cur(o.bannerThumb), Number.isFinite(+o.bgPosY) && o.bgPosY !== '' && o.bgPosY != null ? +o.bgPosY : null, o.bgImg === 'banner' ? 1 : 0]);
         }
         return { i, txt: JSON.stringify(o), grupo: o.serie ? 's|' + o.serie : 'i|' + i };     // o objeto em si não fica guardado (só o texto)
     });
