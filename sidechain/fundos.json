@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2026-12-05T06:46:26.845Z",
+ "em": "2026-12-05T06:47:51.843Z",
  "itens": {
   "animes|s|3d kanojo real girl": {
    "fundoImagem": "banner",
@@ -82,7 +82,56 @@
    "bannerOk": true
   },
   "animes|s|a certain scientific railgun": {
-   "posFundo": 50
+   "posFundo": 7,
+   "bannerOk": true
+  },
+  "animes|s|a chama de recca": {
+   "posFundo": 100,
+   "bannerOk": true
+  },
+  "animes|s|a concierge pokemon": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|a condition called love": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|a couple of cuckoos": {
+   "posFundo": 100,
+   "bannerOk": true
+  },
+  "animes|s|a cozinha de fermat": {
+   "posFundo": 16,
+   "bannerOk": true
+  },
+  "animes|s|a furia de bahamut": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|a gentle noble s vacation recommendation": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|a ilha das sombras": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|a journey through another world raising kids while adventuring": {
+   "posFundo": 49,
+   "bannerOk": true
+  },
+  "animes|s|a ladeira tingida de rubro": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|a lei de ueki": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|a lenda de korra": {
+   "posFundo": 37,
+   "bannerOk": true
   }
  }
 }
