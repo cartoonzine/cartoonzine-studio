@@ -751,3 +751,9 @@ test('gêneros padrão de filme: etiquetas do archive.org viram os gêneros de s
     assert.deepEqual(C.generosPadrao(['pdmovies', '1915', 'CC']), []);
     assert.deepEqual(C.generosPadrao(['Tarzan', 'silent', 'jungle']), ['Aventura']);
 });
+
+test('data de entrada: "adicionado" sai como added para o app', () => {
+    const col = { id: 'filmes', tipo: 'video' };
+    const it = C.normalizarItem({ nome: 'X', links: ['https://x/y.mp4'], adicionado: '2026-12-05' }, col);
+    assert.equal(C.paraCloud(it, col, 'k', { colecoes: [] }).added, '2026-12-05');
+});

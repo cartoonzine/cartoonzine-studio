@@ -87,7 +87,7 @@ async function emLotes(itens, n, fn) {
     await Promise.all(Array.from({ length: Math.min(n, itens.length) }, async () => { while (i < itens.length) { const k = i++; await fn(itens[k], k); } }));
 }
 // só o que importa do canal para guardar como "última versão boa" (o arquivo não pode crescer demais)
-const enxuto = (c) => { const o = {}; for (const k of ['nome', 'nomeOriginal', 'url', 'logo', 'grupo', 'tvgId', 'pais', 'idioma', 'tipo', 'qualidade', 'formato', 'chave', 'id', 'headers', 'epgGuia', 'tvgNome', 'lista']) if (c[k] != null && c[k] !== '' && !(k === 'headers' && !Object.keys(c[k]).length)) o[k] = c[k]; return o; };
+const enxuto = (c) => { const o = {}; for (const k of ['d', 'nome', 'nomeOriginal', 'url', 'logo', 'grupo', 'tvgId', 'pais', 'idioma', 'tipo', 'qualidade', 'formato', 'chave', 'id', 'headers', 'epgGuia', 'tvgNome', 'lista']) if (c[k] != null && c[k] !== '' && !(k === 'headers' && !Object.keys(c[k]).length)) o[k] = c[k]; return o; };
 
 const lotes = [];
 const linksAuto = {};      // partes automáticas achadas nesta rodada (por envio)
@@ -122,6 +122,10 @@ for (const envio of envios) {
             // com partes, a fonte pode passar itens de uma parte para outra: o encolhimento é conferido no total (abaixo)
             if (!parteDe && ult.length >= 20 && parte.length < ult.length * 0.5) throw new Error(`a lista encolheu de ${ult.length} para ${parte.length} itens de uma vez`);
             totalAntes += ult.length; totalAgora += parte.length;
+            // 🆕 quando o item apareceu na lista pela 1ª vez (d): herda da rodada anterior; o que é novo ganha a data de hoje.
+            // Lista vista pela 1ª vez (sem rodada anterior) não ganha data: tudo dela seria "novo" de uma vez.
+            { const antes = new Map(ult.map(x => [x.url, x.d])), hojeD = new Date().toISOString().slice(0, 10);
+              for (const c of parte) { const d = antes.has(c.url) ? antes.get(c.url) : (ult.length ? hojeD : undefined); if (d) c.d = d; } }
             // a última versão boa vai direto para o cache (não fica segurando centenas de milhares de itens na memória)
             if (!args.simular) fs.writeFileSync(path.join(CACHE, 'ultimo-' + hashLink(u) + '.json'), JSON.stringify(parte.map(enxuto)));
             novoUltimo[u] = true;
