@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - "sidechain/envios.json"
+      - "sidechain/fundos.json"      # 🖼️ Banner fixo do Studio: aplica já, sem esperar as 6 h
   workflow_dispatch:
 
 permissions:

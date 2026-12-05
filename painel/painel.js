@@ -1262,7 +1262,7 @@
         };
     }
 
-    async function gravar(mudancas, mensagem, botao) {
+    async function gravar(mudancas, mensagem, botao, op) {
         const txt = botao ? botao.textContent : '';
         if (botao) { botao.disabled = true; botao.textContent = 'Salvando…'; }
         try {
@@ -1275,8 +1275,7 @@
                     if (m.conteudo != null) estado.indice.push(C.resumoItem(m.caminho, JSON.parse(m.conteudo)));
                 }
             } else await recarregarIndice();
-            aviso(msg, 'ok');
-            desenharApp();
+            if (!(op && op.quieto)) { aviso(msg, 'ok'); desenharApp(); }
         } catch (e) {
             aviso('Não salvou: ' + e.message, 'ruim');
             throw e;
@@ -1323,9 +1322,11 @@
             ]);
             const ordem = new Map(((dest && dest.itens) || []).map(d => [caminhoSC(d.colecao, d.k), d.ordem || 1e6]));
             const img = (x) => (x && x[0] === '~' ? (ind.img || 'https://image.tmdb.org/t/p/') + x.slice(1) : x) || undefined;
-            vit.sc.itens = (ind.itens || []).map(([k, col, nome, ano, im, temBanner, eps]) => {
+            vit.sc.itens = (ind.itens || []).map(([k, col, nome, ano, im, temBanner, eps, capa, banner, pos, bgBanner]) => {
                 const caminho = caminhoSC(col, k), o = ordem.get(caminho);
-                return { caminho, nome, ano: ano || undefined, capa: img(im), banner: temBanner ? img(im) : undefined, eps: eps || undefined,
+                // capa/banner separados e o fundo do topo (🖼️ Banner fixo) só vêm no índice novo do robô
+                return { caminho, nome, ano: ano || undefined, capa: img(capa) || img(im), banner: img(banner) || (temBanner ? img(im) : undefined), eps: eps || undefined,
+                    posFundo: pos == null ? undefined : pos, fundoImagem: bgBanner ? 'banner' : undefined,
                     destaque: o ? true : undefined, destaqueOrdem: o && o < 1e6 ? o : undefined, _sc: { k, col } };
             });
             vit.sc.porCaminho = new Map(vit.sc.itens.map(i => [i.caminho, i]));
@@ -1363,6 +1364,7 @@
     }
     const limparAjustes = () => { vit.ajustes = new Map(); vit.aberto = null; };
     function sairDaVitrineOk() {
+        if (window.CZBannerFixo) window.CZBannerFixo.sair();          // 🖼️ Banner fixo: grava o que ficou na fila
         const n = mudancasVitrine().length;
         if (!n || confirm(`A Vitrine tem ${n} mudança(s) não publicada(s). Sair mesmo assim?`)) { vit.lista = null; limparAjustes(); return true; }
         return false;
@@ -1374,6 +1376,7 @@
         $('#area').innerHTML = `
           <div id="vit-raiz">
             <div class="cab" id="vit-cab"></div>
+            ${abasVitrineHtml()}
             <div class="vit-duo">
             <section class="painel vit-bloco vit-previa-bloco">
               <div class="vit-previa-topo">
@@ -1418,6 +1421,7 @@
               <div id="vit-resultados"></div>
             </section>
           </div>`;
+        ligarAbasVitrine();
         const busca = $('#vit-busca');
         busca.addEventListener('input', () => { vit.busca = busca.value; vit.mostrar = PASSO_VITRINE; desenharResultadosVitrine(); });
         $('#vit-col').onchange = e => { vit.col = e.target.value; vit.mostrar = PASSO_VITRINE; desenharResultadosVitrine(); };
@@ -1432,7 +1436,37 @@
         if (vit.prev.mostrar) criarTelaPrevia();
     }
 
+    // abas da Vitrine: 🎞️ Banner principal (a home) | 🖼️ Banner fixo (o fundo do topo das categorias)
+    vit.aba = guardar.ler('czs-vit-aba') === 'fixo' ? 'fixo' : 'principal';
+    const abasVitrineHtml = () => `<div class="vit-abas" role="tablist" aria-label="O que editar">
+        <button type="button" role="tab" class="vit-aba ${vit.aba === 'principal' ? 'on' : ''}" data-vaba="principal" aria-selected="${vit.aba === 'principal'}">🎞️ Banner principal</button>
+        <button type="button" role="tab" class="vit-aba ${vit.aba === 'fixo' ? 'on' : ''}" data-vaba="fixo" aria-selected="${vit.aba === 'fixo'}">🖼️ Banner fixo</button>
+      </div>`;
+    function ligarAbasVitrine() {
+        $$('[data-vaba]').forEach(b => b.onclick = () => {
+            const a = b.dataset.vaba; if (a === vit.aba) return;
+            if (vit.aba === 'fixo' && window.CZBannerFixo) window.CZBannerFixo.sair();
+            if (vit.aba === 'principal') removerTelaPrevia();
+            vit.aba = a; guardar.gravar('czs-vit-aba', a);
+            $('#area').innerHTML = '';
+            desenharVitrine();
+        });
+    }
+    const apiBannerFixo = () => ({
+        estado, C, esc, aviso, guardar, colDoCaminho, caminhoSC,
+        salvar: (mudancas, msg) => gravar(mudancas, msg, null, { quieto: true }),
+        lerSC: async () => { vit.sc.estado === 'nada' && await carregarVitrineSC(); return vit.sc; },
+        editarItem: (c) => { const col = colDoCaminho(c); if (col) { estado.col = col.id; abrirEditor(c); } }
+    });
     function desenharVitrine() {
+        if (vit.aba === 'fixo' && window.CZBannerFixo) {
+            if (!$('#bfx-raiz')) {
+                $('#area').innerHTML = `<div class="cab"><div><h1>🎬 Vitrine</h1><p class="dica" style="margin:4px 0 0">Banner da home e banner fixo das categorias · com a aparência real do app</p></div></div>${abasVitrineHtml()}<div id="bfx-raiz"></div>`;
+                ligarAbasVitrine();
+            }
+            window.CZBannerFixo.desenhar($('#bfx-raiz'), apiBannerFixo());
+            return;
+        }
         // sem mudanças pendentes, a lista sempre espelha o que está salvo (ex.: depois de editar um item)
         if (!vit.lista || !mudancasVitrine().length) lerVitrineDoIndice();
         if (!$('#vit-raiz')) montarVitrine();
@@ -1811,13 +1845,10 @@
           <link href="https://fonts.googleapis.com/css2?family=Saira:wght@500;700;800;900&family=Saira+Condensed:ital,wght@1,900&family=Press+Start+2P&display=swap" rel="stylesheet">
           <style>
             html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000;color:#fff}
-            .nav{position:fixed;top:0;left:0;right:0;height:80px;z-index:50;display:flex;align-items:center;gap:56px;padding:0 40px;
-                 background:rgba(0,0,0,.8);backdrop-filter:blur(24px);border-bottom:1px solid rgba(255,255,255,.1);font-family:Saira,system-ui,sans-serif}
-            .nav b{font:900 italic 26px Saira,system-ui,sans-serif;letter-spacing:-.02em;text-transform:uppercase}.nav b span{color:#00C2D1}
-            .nav i{font-style:normal;font-size:11px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#9CA3AF}
-            .nav .z{display:flex;gap:28px}
           </style></head><body>
-          <div class="nav" aria-hidden="true"><b>CARTOON<span>ZINE</span></b><div class="z"><i>Cartoons</i><i>Animes</i><i>Desenhos 24H</i><i>Filmes</i><i>Séries</i><i>Games</i><i>IPTV</i><i>Rádio</i></div></div>
+          <div id="czn-box"></div>
+          <script src="${esc(new URL('vitrine/cz-navbar-sim.js', location.href).href)}"><\/script>
+          <script>try { document.getElementById('czn-box').innerHTML = CZNavbarSim.html(); } catch (e) {}<\/script>
           <div id="app"></div>
           <script>
             window.state = {}; window.DB = { videos: [], games: [] };

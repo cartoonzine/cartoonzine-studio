@@ -2333,6 +2333,8 @@
             imdb: item.imdb,
             soPC: item.soPC ? true : undefined,
             bannerOk: item.bannerOk ? true : undefined,
+            fundoImagem: item.fundoImagem === 'banner' ? 'banner' : undefined,
+            posFundo: item.posFundo,
             rascunho: item._rascunho ? true : undefined,
             auto: item._origem ? true : undefined
         });
