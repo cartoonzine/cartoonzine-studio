@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2026-12-05T07:07:11.553Z",
+ "em": "2026-12-05T07:08:57.525Z",
  "itens": {
   "animes|s|3d kanojo real girl": {
    "fundoImagem": "banner",
@@ -307,6 +307,45 @@
   },
   "animes|s|akikan": {
    "posFundo": 13,
+   "bannerOk": true
+  },
+  "animes|s|akkun to kanojo": {
+   "posFundo": 51
+  },
+  "animes|s|akudama drive": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|akuma kun": {
+   "posFundo": 10,
+   "bannerOk": true
+  },
+  "animes|s|akuma no riddle": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|alice or alice siscon niisan to futago no imouto": {
+   "posFundo": 4,
+   "bannerOk": true
+  },
+  "animes|s|alma chan wants to be a family": {
+   "posFundo": 61,
+   "bannerOk": true
+  },
+  "animes|s|always a catch": {
+   "posFundo": 10,
+   "bannerOk": true
+  },
+  "animes|s|alya sometimes hides her feelings in russian": {
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|amagami ss": {
+   "posFundo": 37,
+   "bannerOk": true
+  },
+  "animes|s|amagi brilliant park": {
+   "posFundo": 0,
    "bannerOk": true
   }
  }
