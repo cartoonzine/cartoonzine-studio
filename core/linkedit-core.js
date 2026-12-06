@@ -874,6 +874,24 @@
     // ---------- 🔀 LISTA MISTA: rotas montadas pelos GRUPOS da lista (não item por item) ----------
     const SEM_GRUPO = '(sem grupo)';
     const grupoDe = (c) => String(c.grupo || '').trim() || SEM_GRUPO;
+    // ---------- 🏷️ SELO DA LISTA (subcategoria dentro da categoria: Doramas e Novelas ficam em Séries) ----------
+    //   envio.selo: '' / 'auto' = pelo nome do grupo · 'nenhum' = sem selo · outro texto = selo fixo da lista inteira
+    //   envio.selosGrupo: { grupo: 'Doramas' | 'nenhum' } acerta grupo por grupo (lista mista)
+    //   Sai no item como "subcat" — o motor de sinopse da Home e o Filtros+ do app leem esse campo.
+    const SELOS_AUTO = [
+        ['Doramas', /\bdoramas?\b|\b[kcjt]-?dramas?\b|\bdrama\s*(coreano|asi[aá]tico|chin[eê]s|japon[eê]s)/i],
+        ['Novelas', /\b(tele)?novelas?\b|\bsoap\b/i]
+    ];
+    const SELOS = SELOS_AUTO.map(x => x[0]);
+    function seloDoGrupo(g) { for (const [nome, re] of SELOS_AUTO) if (re.test(String(g || ''))) return nome; return ''; }
+    function seloDe(c, envio) {
+        const porGrupo = envio && envio.selosGrupo && envio.selosGrupo[grupoDe(c)];
+        if (porGrupo) return porGrupo === 'nenhum' ? '' : porGrupo;
+        const fixo = String((envio && envio.selo) || '').trim();
+        if (fixo === 'nenhum') return '';
+        if (fixo && fixo !== 'auto') return fixo;
+        return seloDoGrupo(c.grupo);
+    }
     /** grupo → rota (a rota guarda os grupos dela) */
     function mapaGrupos(e) { const m = new Map(); (e.rotas || []).forEach(r => (r.grupos || []).forEach(g => m.set(g, r))); return m; }
     /**
@@ -1036,6 +1054,7 @@
             const viver = envio.soVivos != null ? envio.soVivos : null;
             for (const c of canais) {
                 aplicarAjustesEnvio(c, envio);                  // tipo, dados de vídeo e ficha que você arrumou no Sidechain
+                const selo = seloDe(c, envio); if (selo) c.selo = selo; else delete c.selo;   // 🏷️ Doramas / Novelas…
                 if (envio.tmdb) c.tmdbPref = { modo: envio.tmdbModo || 'falta', fundo: envio.tmdbFundo !== false, campos: Array.isArray(envio.tmdbCampos) ? envio.tmdbCampos : undefined }; else delete c.tmdbPref;
                 if (!passaFiltros(c, envio)) { rel.filtrados++; continue; }
                 const r = rotaDe(c, envio);
@@ -1469,6 +1488,7 @@
             if (c.pais) o.country = c.pais;
             if (c.idioma) o.language = c.idioma;
             if (c.d) o.added = c.d;                             // 🆕 1ª vez na lista (Recém-adicionados)
+            if (c.selo) o.subcat = c.selo;                      // 🏷️ selo da lista (Doramas, Novelas…): fica em Séries com o selo
             if (c.headers && Object.keys(c.headers).length) o.headers = c.headers;
             if (ehVideo(c) && c.video) {                       // vídeo: os campos que o DB do Cartoonzine lê
                 const v = c.video;
@@ -1530,6 +1550,7 @@
     }
 
     return {
+        seloDe, seloDoGrupo, SELOS,
         IDIOMAS, definirIdioma, CATEGORIAS, DESTINOS_ESPECIAIS, usarCategorias, idiomaStudio, destinoPadrao, itemParaStudio, planejarImportacao, itemFinal, ehVOD, destinoVOD, planejarVOD, receitaPadrao, passaReceita, montarReceita, confianca, idReceita,
         arvoreSeries, mapaStudio, jaNaStudio, arrumarNome,
         chaveTMDB, pedidoTMDB, dadosDoTMDB, aplicarTMDB,

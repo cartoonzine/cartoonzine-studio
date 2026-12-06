@@ -1619,7 +1619,8 @@
         { k: 'descricao', rotulo: 'Sinopse', tipo: 'textarea' },
         { k: 'ano', rotulo: 'Ano', tipo: 'numero' },
         { k: 'generos', rotulo: 'Gêneros', tipo: 'lista', dica: 'separados por vírgula' },
-        { k: 'marca', rotulo: 'Marca / universo', tipo: 'escolha', opcoesDe: 'marcas', livre: true, dica: 'de quem é a coleção: Turma da Mônica, DC Comics, Marvel Comics, Disney, Nintendo… vira filtro no app (a coleção completa, além dos gêneros)' }
+        { k: 'marca', rotulo: 'Marca / universo', tipo: 'escolha', opcoesDe: 'marcas', livre: true, dica: 'de quem é a coleção: Turma da Mônica, DC Comics, Marvel Comics, Disney, Nintendo… vira filtro no app (a coleção completa, além dos gêneros)' },
+        { k: 'subcat', rotulo: '🏷️ Selo', tipo: 'escolha', opcoes: ['', 'Doramas', 'Novelas'], livre: true, dica: 'subcategoria: continua na coleção (ex.: Séries), mas aparece na aba Doramas/Novelas do motor de sinopse e no filtro Coleção do app' }
     ];
     // sugestões do campo "Marca / universo" (dá para digitar outra; as que já estão em uso também aparecem)
     const MARCAS = ['Turma da Mônica', 'DC Comics', 'Marvel Comics', 'Disney', 'Pixar', 'DreamWorks', 'Warner Bros.', 'Hanna-Barbera', 'Looney Tunes', 'Cartoon Network', 'Nickelodeon',
@@ -1778,7 +1779,7 @@
         if (ano) out.ano = ano;
         const gen = lista(b.generos || b.genero || b.genre || b.estilos);
         if (gen.length) out.generos = gen;
-        for (const k of ['marca', 'adicionado', 'audio', 'cidade', 'idioma', 'categoria', 'tvgId', 'epg', 'userAgent', 'referer', 'core', 'archive', 'autor', 'editora', 'formato', 'serie', 'engine', 'teclas', 'comandoDos', 'versao']) {
+        for (const k of ['marca', 'subcat', 'adicionado', 'audio', 'cidade', 'idioma', 'categoria', 'tvgId', 'epg', 'userAgent', 'referer', 'core', 'archive', 'autor', 'editora', 'formato', 'serie', 'engine', 'teclas', 'comandoDos', 'versao']) {
             if (b[k] !== undefined && b[k] !== '') out[k] = String(b[k]).trim();
         }
         if (b.chd) { const d = discosChd(b.chd); if (d.length) out.chd = d.join(' '); }   // MAME: discos (CHD)
@@ -1943,6 +1944,7 @@
             desc: item.descricao,
             year: item.ano,
             genre: item.generos,
+            subcat: item.subcat || undefined,               // 🏷️ selo (Doramas, Novelas…): fica na coleção com o selo
             brand: item.marca,                             // marca / universo (Turma da Mônica, DC, Marvel…): filtro no app
             added: item.adicionado,                        // 🆕 quando entrou no catálogo (AAAA-MM-DD): ordem "Recém-adicionados" no app
             destaque: item.destaque || undefined,

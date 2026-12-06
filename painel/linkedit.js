@@ -1636,6 +1636,11 @@
                   ${e.tipoLista === 'mista' ? '' : `<label title="Automático: o que chega de novo vai pelas regras, ou para o destino do envio. Revisar: o novo sem regra espera você decidir.">Novidades <select class="le-campo" id="le-sc-modo"><option value="auto" ${e.modo !== 'revisar' ? 'selected' : ''}>🤖 automático</option><option value="revisar" ${e.modo === 'revisar' ? 'selected' : ''}>✋ esperar eu revisar</option></select></label>`}
                   <label title="Canais, 24H e rádios são testados sempre (morto sai). Vídeos só se você pedir.">Testar links <select class="le-campo" id="le-sc-vivos"><option value="" ${e.soVivos == null ? 'selected' : ''}>automático</option><option value="1" ${e.soVivos === true ? 'selected' : ''}>sempre (morto sai)</option><option value="0" ${e.soVivos === false ? 'selected' : ''}>nunca</option></select></label>
                   <label><input type="checkbox" id="le-sc-ativo" ${e.ativo !== false ? 'checked' : ''}> ligado no robô</label>
+                  <label title="Selo dentro da categoria: o item continua em Séries (ou onde a rota mandar), mas o app sabe que é dorama/novela — aparece na aba Doramas do motor de sinopse e no filtro Coleção do Filtros+. Automático: pelo nome do grupo (DORAMA, K-DRAMA, NOVELAS…).">🏷️ Selo <select class="le-campo" id="le-sc-selo">${(() => {
+                      const v = e.selo || 'auto', ops = [['auto', '🤖 automático (pelo grupo)'], ['nenhum', 'nenhum']].concat(L.SELOS.map(x => [x, x]));
+                      if (!ops.some(o => o[0] === v)) ops.push([v, v]);
+                      return ops.map(([k, t]) => `<option value="${esc(k)}" ${k === v ? 'selected' : ''}>${esc(t)}</option>`).join('') + '<option value="__outro">outro…</option>';
+                  })()}</select></label>
                 </div>
                 <span class="le-sc-tmdbauto"><label title="Ao salvar o robô roda e busca capa, banner, logo PNG, sinopse, gênero e notas (TMDB e IMDb) dos filmes e séries — e repete para os que chegarem. Precisa do secret TMDB_TOKEN no GitHub (e OMDB_KEY para a nota do IMDb)."><input type="checkbox" id="le-sc-tmdb" ${e.tmdb ? 'checked' : ''}> 🔎 Completar pelo TMDB/IMDb ao salvar (automático)</label>
                     <select class="le-campo" id="le-sc-tmdbmodo"><option value="falta" ${e.tmdbModo !== 'tudo' ? 'selected' : ''}>🧩 só o que falta (mantém a thumb da lista)</option><option value="tudo" ${e.tmdbModo === 'tudo' ? 'selected' : ''}>🎬 tudo do TMDB</option></select>
@@ -1717,6 +1722,8 @@
             const md = j.querySelector('#le-sc-modo'); if (md) e.modo = md.value;
             const v = j.querySelector('#le-sc-vivos').value; e.soVivos = v === '' ? null : v === '1';
             e.ativo = j.querySelector('#le-sc-ativo').checked;
+            const sl = j.querySelector('#le-sc-selo');
+            if (sl) { let v = sl.value; if (v === '__outro') { v = (prompt('Nome do selo (ex.: Tokusatsu):', '') || '').trim() || 'auto'; if (v !== 'auto') { const o = document.createElement('option'); o.value = o.textContent = v; sl.insertBefore(o, sl.lastChild); } sl.value = v; } if (v === 'auto') delete e.selo; else e.selo = v; }
             SC.sujo = true;
         };
         j.addEventListener('click', async (ev) => {
