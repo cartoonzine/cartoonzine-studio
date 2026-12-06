@@ -1,9 +1,19 @@
 {
   "nome": "Kirby Right Back at Ya!",
   "tmdb": "movie/1224015",
+  "imdb": "tt0338621",
+  "notaImdb": 7,
+  "classificacao": "L",
+  "qualidade": "HD",
+  "votosImdb": 2580,
   "capa": "https://image.tmdb.org/t/p/w500/j2fsyr5UObD4LKIHiXsGCmJ5nmV.jpg",
   "banner": "https://image.tmdb.org/t/p/original/zEZkBumL75CeVpMupSZLjYG4xVK.jpg",
+  "previa": "https://m.media-amazon.com/images/M/MV5BODhlY2VjZjUtZGU5My00MTU0LTk5ZDItZWE4NjhjMzdmNTQ0XkEyXkFqcGc@._V1_.jpg",
   "descricao": "This is a very popular DVD with three episodes of the beloved Kirby character! Episodes includes \"Kirby Comes to Cappy Town\", \"A Blockbuster Battle\", and \"Kirby's Dule Role\".",
+  "ano": 2001,
+  "generos": [
+    "Animação"
+  ],
   "fundoImagem": "banner",
   "bannerOk": true,
   "posFundo": 100,
@@ -455,6 +465,5 @@
       ]
     }
   ],
-  "_tmdbPorBusca": true,
-  "_rascunho": true
+  "_tmdbPorBusca": true
 }
