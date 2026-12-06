@@ -728,6 +728,693 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Yu Yu Hakusho",
+   "desc": "Quando o delinquente Yusuke Urameshi morre ao salvar uma criança, ele ganha uma segunda chance na vida como detetive do mundo espiritual.",
+   "year": 1992,
+   "genre": [
+    "Animação",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "brand": "Studio Pierrot",
+   "added": "2026-12-06",
+   "bannerlogo": "https://image.tmdb.org/t/p/w500/csmFVVcS2KfM6e02qLBgmncpYwZ.png",
+   "logo": "https://image.tmdb.org/t/p/w500/csmFVVcS2KfM6e02qLBgmncpYwZ.png",
+   "bgImg": "banner",
+   "bgPosY": 8,
+   "studio": "animes/yu-yu-hakusho",
+   "thumb": "https://image.tmdb.org/t/p/w500/j6dzDPkrAsfJ6GUyyMPz38ZkpbF.jpg",
+   "bannerThumb": "https://image.tmdb.org/t/p/w1280/uNM5dbnPJXJJs1eggepRWjSvdIR.jpg",
+   "previewThumb": "https://image.tmdb.org/t/p/w1280/1AslNotllxScwsQ65YVH8BFaJCx.jpg",
+   "audio": "Dublado",
+   "imdbId": "tt0185133",
+   "imdbRating": 8.5,
+   "imdbVotes": 18678,
+   "tmdbId": 30669,
+   "tmdbTipo": "tv",
+   "tmdbPorNome": true,
+   "rating": 8.5,
+   "age": "L",
+   "popularity": 55.7,
+   "runtime": 24,
+   "audios": [
+    "dublado"
+   ],
+   "qualidadeMax": "4K",
+   "seasons": [
+    {
+     "season": 1,
+     "poster": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg",
+     "episodes": [
+      {
+       "episode": 1,
+       "title": "A Morte",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.01%20-%20A%20Morte.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/tEySQcsIJkpOKyfemL3KGIW2EHd.jpg",
+       "overview": "Yusuke Urameshi é um garoto rebelde que sempre se mete em brigas. Ao salvar uma criança, ele morre atropelado. Porém, devido à má fama, a morte de Yusuke não era prevista no Mundo Espiritual.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 2,
+       "title": "No mundo Espiritual; Teste da Ressurreição",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.02%20-%20No%20mundo%20Espiritual%3B%20Teste%20da%20Ressurrei%C3%A7%C3%A3o.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/gNKSVhs0aBVEqzb9B4M9S2maQvG.jpg",
+       "overview": "Botan e Yusuke retornam ao Mundo dos Humanos. O rapaz tem outra missão: não deixar que enterrem seu corpo. Deste modo, Yusuke precisará das ajudas de Keiko, sua “namoradinha”, e de Kuwabara, seu rival.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 3,
+       "title": "A Promessa de um Homem",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.03%20-%20A%20Promessa%20de%20um%20Homem.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/47eRd5ROgRkK4Yamk1HErIdMweU.jpg",
+       "overview": "Yusuke estimula seu rival, Kuwabara, a se emprenhar nos estudos para progredir na vida.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 4,
+       "title": "O Fogo Ardente",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.04%20-%20O%20Fogo%20Ardente.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/dPfwOqlcUq24madFIl8vmJjAIOY.jpg",
+       "overview": "A casa de Yusuke pega fogo com seu corpo dentro. Ele tenta avisar Keiko ou Kuwabara, mas em forma de espírito isso é em vão. Keiko pressente o perigo e vai para a casa do colega. Keiko entra no local em chamas para resgatar o corpo.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 5,
+       "title": "A Ressurreição; A Nova Missão",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.05%20-%20A%20Ressurrei%C3%A7%C3%A3o%3B%20A%20Nova%20Miss%C3%A3o.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/t9TFiGD1NwkvnDJyIFu4xUFBxYl.jpg",
+       "overview": "Presa nas chamas, Keiko é salva por Yusuke, que usa a energia do ovo para abrir caminho. Devido à nobre atitude, ele tem chance de voltar à vida. Um beijo de Keiko faz com que Yusuke possa voltar a seu corpo.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 6,
+       "title": "Os Misteriosos Ladrões; Hiei, Kurama e Gouki",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.06%20-%20Os%20Misteriosos%20Ladr%C3%B5es%3B%20Hiei%2C%20Kurama%20e%20Gouki.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/tehNHzNvHHsqFKtoS2mzsSaN4Md.jpg",
+       "overview": "Yusuke assume o cargo de Detetive Sobrenatural ganhando poderes – Leigan, o tiro espiritual. Seu dever é lutar contra os demônios que invadem o Mundo dos Humanos. Sua primeira tarefa é recuperar três artefatos do Mundo Espiritual.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 7,
+       "title": "O Segredo de Kurama",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.07%20-%20O%20Segredo%20de%20Kurama.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/y68NnR8vyP1T0caPbsohHPgqvLY.jpg",
+       "overview": "Yusuke enfrenta o primeiro dos três ladrões, Goki, e recupera a bola Gaki. Ele também salva a vida de crianças que tiveram suas almas comidas pelo monstro. Yusuke ajuda o demônio renascido como humano, Kurama, a salvar a mãe com o espelho das Trevas.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 8,
+       "title": "O Rapto de Keiko",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.08%20-%20O%20Rapto%20de%20Keiko.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/58qP9kXPd8PjuHVBgUczBIlGyx4.jpg",
+       "overview": "Yusuke tenta recuperar o último dos artefatos – a espada Kouma – do ladrão Hiei. O inimigo sequestra Keiko para obter vantagem sobre o Detetive. E, para piorar a situação, ele pretende transformar a colega de Yusuke em demônio. Com um disparo da Leigan refletido em um espelho, o herói consegue vencer Hiei.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 9,
+       "title": "O Sucessor",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.09%20-%20O%20Sucessor.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ftTV8XqEgUW5zktBJWr4NOOkkQS.jpg",
+       "overview": "Koenma manda Yusuke participar de um torneio cujo vencedor deverá o sucessor da Mestra Genkai. Um demônio ladrão está entre os competidores. A missão de Yusuke e Kuwabara é detê-lo.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 10,
+       "title": "A batalha na escuridão",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.10%20-%20A%20batalha%20na%20escurid%C3%A3o.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ry9N0eKwOSC17wwmbOZMYsJhBjA.jpg",
+       "overview": "Yusuke e Kuwabara ficam entre os oito finalistas. Enfrentando Musashi, Kuwabara desperta cria a espada de energia, Leiken, a partir do despertar de sua aura espiritual.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 11,
+       "title": "A dura batalha",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.11%20-%20%20A%20dura%20batalha.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/fmxHTaGATPTZibpnTnRSCg7LJAl.jpg",
+       "overview": "Yusuke enfrenta Kibano – um ser que usa máscara e que acertava o oponente sem precisar vê-lo. Yusuke coloca um cigarro em Kibano para conseguir vê-lo no escuro. Em seguida, o herói derrota o ninja Kazemaru. Kuwabara luta contra Shorin.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 12,
+       "title": "A Derrota de Kuwabara",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.12%20-%20%20A%20Derrota%20de%20Kuwabara.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/gnZ3t2nOinFQ2io35Q4PzTVr9Dt.jpg",
+       "overview": "Kuwabara estava para vencer Shorin, quando este se revela Landou disfarçado. Kuwabara leva uma surra violenta, tendo o braço quebrado. Por pouco não foi morto, pois Yusuke impediu. O herói enfrenta Landou na final.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 13,
+       "title": "Yusuke versus Lando",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.13%20-%20Yusuke%20versus%20Lando.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/iNGTzI3mMf36Qfm9Ga4LC3erx3J.jpg",
+       "overview": "Yusuke tem os ouvidos cheios de musgo do pântano, deste modo, o golpe fatal de Landou – uma reza – não surte efeito. Yusuke rebate o golpe para o ladrão de técnicas e vence. Ele é aclamado sucessor da doutrina Genkai.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 14,
+       "title": "Desafio ao mundo do além",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.14%20-%20Desafio%20ao%20mundo%20do%20al%C3%A9m.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/uwLX37JzFTFASM6oG9hcxl3pR6Q.jpg",
+       "overview": "Genkai treina Yusuke, que aprimora sua aura espiritual e aumenta a força do Leigan. Além disso, o herói aprende mais um golpe: Shotgun.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 15,
+       "title": "A Dança da Rosa",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.15%20-%20A%20Dan%C3%A7a%20da%20Rosa.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/wIGzR96pkmUaW7XKxmu8KJDYtLD.jpg",
+       "overview": "Genbu, uma criatura feita de pedras, é o primeiro demônio a aparecer. Kurama usa o Rose Whip para detê-lo, mas não é afetiva, pois o monstro sempre se recompunha. Kurama vence Genbu ao destruir sua pedra de regeneração.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 16,
+       "title": "A Luta do Machão Kuwabara",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.16%20-%20A%20Luta%20do%20Mach%C3%A3o%20Kuwabara.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/zJpkjg68mZC8i2dEKUlucqUsBI2.jpg",
+       "overview": "Kuwabara luta contra o segundo monstro, Byakko. A criatura devora a energia da Leiken. Toda vez que Byakko engole a energia da arma de Kuwabara, mais forte e difícil de se eliminar ele fica.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 17,
+       "title": "Byakku do Inferno",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.17%20-%20Byakku%20do%20Inferno.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/qVIEoyUZzCiuD8UckVlSg6WINDl.jpg",
+       "overview": "Kuwabara enfia a Leiken garganta a baixo de Byakko, que, por ficar muito pesado, cai da torre. O demônio só é derrotado quando o ex-inimigo de Yusuke o lança para dentro de um poço de lava.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 18,
+       "title": "A Fúria de Hiei",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.18%20-%20A%20F%C3%BAria%20de%20Hiei.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ttOpd9FeSDrdXi0VjPdOhYbexsW.jpg",
+       "overview": "Hiei enfrenta Seiryu, um demônio com o poder de disparar golpes congelantes. Ele acerta o braço do ex-ladrão, que usa sua velocidade para liqüidar com o inimigo.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 19,
+       "title": "O Ultimo Monstro Suzako",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.19%20-%20O%20Ultimo%20Monstro%20Suzako.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/iKAAlT8d1mRizNgPjtJgZqPlQns.jpg",
+       "overview": "Yusuke encara Suzaku, o líder da rebelião e último dos demônios a serem enfrentados. No momento em que a Leigan de Yusuke combate o Trovão das Trevas de Suzako, Botan e Keiko são perseguidas por humanos dominados por insetos monstros.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 20,
+       "title": "O Incrível Suzako",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.20%20-%20O%20Incr%C3%ADvel%20Suzako.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/mmaIb7jOavWn1ZO8ZCQqMcrSaJl.jpg",
+       "overview": "Yusuke encara Suzaku, o líder da rebelião e último dos demônios a serem enfrentados. No momento em que a Leigan de Yusuke combate o Trovão das Trevas de Suzako, Botan e Keiko são perseguidas por humanos dominados por insetos monstros.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 21,
+       "title": "Yusuke, A Dura Batalha",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.21%20-%20Yusuke%2C%20A%20Dura%20Batalha.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/v4oSiBVE7so2VselS1eZqCPhxiz.jpg",
+       "overview": "Por ordem de Suzako, Keiko e Botan são atacadas por zumbis – fato que enfurece Yusuke. O herói recupera suas energias e libera um poderoso Leigan e derrota Suzako – é o fim da rebelião.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 22,
+       "title": "Yukina, A Triste Garota",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.22%20-%20Yukina%2C%20A%20Triste%20Garota.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/oI8bc3TD3rA3LHgOhjWjb6p1Uqy.jpg",
+       "overview": "Koenma ordena que Yusuke salve Yukina, irmã de Hiei, de Tarukane. O comerciante, porém, é precavido e contrata a Organização Fantasma dos irmãos Toguro para impedir o resgate. Yusuke, Botan e Kuwabara vão à mansão de Tarukane.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 23,
+       "title": "Os Mensageiros da Trevas",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.23%20-%20Os%20Mensageiros%20da%20Trevas.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/5qRGXkvKKSNwrksh556obAA42Gg.jpg",
+       "overview": "Após derrotar alguns monstros, Yusuke, Kuwabara e Botan chegam à mansão de Tarukane. O comerciante faz apostas em quem vencerá, os enviados do mundo dos espíritos ou os irmãos Toguro.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 24,
+       "title": "Três Monstros Terríveis",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.24%20-%20Tr%C3%AAs%20Monstros%20Terr%C3%ADveis.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/rPQnIfmMOz7h4AGjGtr2IIGdx8T.jpg",
+       "overview": "Aparece o primeiro demônio: Miyuki. Kuwabara se recusa a lutar contra uma mulher, então Yusuke assume a missão e vence. Ele explica que o primeiro dos três demônios da Organização Fantasma é transformista.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 25,
+       "title": "Kuwabara Age por Amor",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.25%20-%20Kuwabara%20Age%20por%20Amor.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/5FzrcE9z9el2xCfMn7qOXRN5PCo.jpg",
+       "overview": "Inmaki, o segundo demônio, tem extrema velocidade, mas é vencido pelo Shotgun de Yusuke. Gokumonki, o terceiro, também é derrotado pela equipe do Mundo espiritual, fazendo sobrar apenas os irmãos Toguro.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 26,
+       "title": "Convite ao Torneio dos Monstros",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.26%20-%20Convite%20ao%20Torneio%20dos%20Monstros.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 27,
+       "title": "Partida para a Ilha das Trevas",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.27%20-%20Partida%20para%20a%20Ilha%20das%20Trevas.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 28,
+       "title": "O Pequeno e Terrível Inimigo Linko",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.28%20-%20O%20Pequeno%20e%20Terr%C3%ADvel%20Inimigo%20Linko.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 29,
+       "title": "Kurama e seu Golpe de Flor",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.29%20-%20Kurama%20e%20seu%20Golpe%20de%20Flor.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 30,
+       "title": "As Chamas Mortais",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.30%20-%20As%20Chamas%20Mortais.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 31,
+       "title": "Os Golpes do Bêbado Tiyu",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.31%20-%20Os%20Golpes%20do%20B%C3%AAbado%20Tiyu.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 32,
+       "title": "A Luta Decisiva",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.32%20-%20A%20Luta%20Decisiva.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 33,
+       "title": "Colisão - Os Oito Melhores Times",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.33%20-%20Colis%C3%A3o%20-%20Os%20Oito%20Melhores%20Times.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 34,
+       "title": "A Complicada Guerra",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.34%20-%20A%20Complicada%20Guerra.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 35,
+       "title": "A Bela Guerreira Mascarada - Mostre-me a sua força",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.35%20-%20A%20Bela%20Guerreira%20Mascarada%20-%20Mostre-me%20a%20sua%20for%C3%A7a.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 36,
+       "title": "A Purificação",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.36%20-%20A%20Purifica%C3%A7%C3%A3o.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 37,
+       "title": "Os Ninjas das Trevas",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.37%20-%20Os%20Ninjas%20das%20Trevas.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 38,
+       "title": "A Persistência de Kurama",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.38%20-%20A%20Persist%C3%AAncia%20de%20Kurama.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 39,
+       "title": "A Explosão de Yusuke",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.39%20-%20A%20Explos%C3%A3o%20de%20Yusuke.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 40,
+       "title": "Jin, O Homem-Vento",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.40%20-%20Jin%2C%20O%20Homem-Vento.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 41,
+       "title": "A Derrota Inesperada",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.41%20-%20A%20Derrota%20Inesperada.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 42,
+       "title": "A Determinação de Kuwabara",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.42%20-%20A%20Determina%C3%A7%C3%A3o%20de%20Kuwabara.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 43,
+       "title": "A Fisionomia Severa da Mascarada",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.43%20-%20A%20Fisionomia%20Severa%20da%20Mascarada.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 44,
+       "title": "A Suprema Doutrina",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.44%20-%20A%20Suprema%20Doutrina.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 45,
+       "title": "Hiei e as Chamas Negras Mortais",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.45%20-%20Hiei%20e%20as%20Chamas%20Negras%20Mortais.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 46,
+       "title": "A Transformação de Kuromomotaru",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.46%20-%20A%20Transforma%C3%A7%C3%A3o%20de%20Kuromomotaru.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 47,
+       "title": "O Ladrão Lendário Kurama Youko",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.47%20-%20O%20Ladr%C3%A3o%20Lend%C3%A1rio%20Kurama%20Youko.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 48,
+       "title": "A Manta da Morte",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.48%20-%20A%20Manta%20da%20Morte.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 49,
+       "title": "As Últimas Forças de Genkai",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.49%20-%20As%20%C3%9Altimas%20For%C3%A7as%20de%20Genkai.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 50,
+       "title": "O Desafio de Suzuku",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.50%20-%20O%20Desafio%20de%20Suzuku.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 51,
+       "title": "A Sombra de Toguro",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.51%20-%20A%20Sombra%20de%20Toguro.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 52,
+       "title": "A Partida de Genkai",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.52%20-%20A%20Partida%20de%20Genkai.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 53,
+       "title": "A Tempestade vem, Supere a tristeza",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.53%20-%20A%20Tempestade%20vem%2C%20Supere%20a%20tristeza.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 54,
+       "title": "O Início da Tumultuada Batalha",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.54%20-%20O%20In%C3%ADcio%20da%20Tumultuada%20Batalha.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 55,
+       "title": "A Ressurreição de Kurama Yoko",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.55%20-%20A%20Ressurrei%C3%A7%C3%A3o%20de%20Kurama%20Yoko.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 56,
+       "title": "A última cartada de Kurama",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.56%20-%20A%20%C3%BAltima%20cartada%20de%20Kurama.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 57,
+       "title": "A ameaça de Buí",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.57%20-%20A%20amea%C3%A7a%20de%20Bu%C3%AD.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 58,
+       "title": "O golpe mortal - As Chamas Negras",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.58%20-%20O%20golpe%20mortal%20-%20As%20Chamas%20Negras.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 59,
+       "title": "A estranha sombra de Toguro",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.59%20-%20A%20estranha%20sombra%20de%20Toguro.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 60,
+       "title": "O ódio explode; O ataque de Kuwabara",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.60%20-%20O%20%C3%B3dio%20explode%3B%20O%20ataque%20de%20Kuwabara.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 61,
+       "title": "O confronto de dois grandes lutadores",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.61%20-%20O%20confronto%20de%20dois%20grandes%20lutadores.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 62,
+       "title": "O Poder Total de Toguro",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.62%20-%20O%20Poder%20Total%20de%20Toguro.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 63,
+       "title": "Yusuke e a Doutrina Suprema",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.63%20-%20Yusuke%20e%20a%20Doutrina%20Suprema.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 64,
+       "title": "A Ultima Batalha",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.64%20-%20A%20Ultima%20Batalha.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 65,
+       "title": "A Explosão do Estadio",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.65%20-%20A%20Explos%C3%A3o%20do%20Estadio.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 66,
+       "title": "A Recompensa de Toguro",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.66%20-%20A%20Recompensa%20de%20Toguro.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 67,
+       "title": "Um Novo Prólogo",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.67%20-%20Um%20Novo%20Pr%C3%B3logo.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 68,
+       "title": "A Armadilha na Mansão Yodigen",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.68%20-%20A%20Armadilha%20na%20Mans%C3%A3o%20Yodigen.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 69,
+       "title": "A Inteligência de Kurama",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.69%20-%20A%20Intelig%C3%AAncia%20de%20Kurama.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 70,
+       "title": "Um Novo Enigma",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.70%20-%20Um%20Novo%20Enigma.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 71,
+       "title": "O Terrivel Portão das Trevas",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.71%20-%20O%20Terrivel%20Port%C3%A3o%20das%20Trevas.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 72,
+       "title": "Os 7 Inimigos",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.72%20-%20Os%207%20Inimigos.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 73,
+       "title": "Doutor, O Misterioso Inimigo",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.73%20-%20Doutor%2C%20O%20Misterioso%20Inimigo.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 74,
+       "title": "Acabe com o Territorio",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.74%20-%20Acabe%20com%20o%20Territorio.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 75,
+       "title": "Seeman e a sua Armadilha",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.75%20-%20Seeman%20e%20a%20sua%20Armadilha.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 76,
+       "title": "A Ressurreição de Kuwabara, A Volta do Poder",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.76%20-%20A%20Ressurrei%C3%A7%C3%A3o%20de%20Kuwabara%2C%20A%20Volta%20do%20Poder.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 77,
+       "title": "O Passado Negro do Detetive Sobrenatural",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.77%20-%20O%20Passado%20Negro%20do%20Detetive%20Sobrenatural.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 78,
+       "title": "o Ataque de Dark Angel",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.78%20-%20o%20Ataque%20de%20Dark%20Angel.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 79,
+       "title": "A Perseguição de Yusuke",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.79%20-%20A%20Persegui%C3%A7%C3%A3o%20de%20Yusuke.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 80,
+       "title": "Haiguri e o Alvo da Morte",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.80%20-%20Haiguri%20e%20o%20Alvo%20da%20Morte.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 81,
+       "title": "Guerra na Caverna",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.81%20-%20Guerra%20na%20Caverna.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 82,
+       "title": "A Ameaça de GameMaster",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.82%20-%20A%20Amea%C3%A7a%20de%20GameMaster.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 83,
+       "title": "A Decisão Firme de Kurama",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.83%20-%20A%20Decis%C3%A3o%20Firme%20de%20Kurama.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 84,
+       "title": "O Ódio de Kurama",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.84%20-%20O%20%C3%93dio%20de%20Kurama.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 85,
+       "title": "O Combate do Detetive Sobrenatural",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.85%20-%20O%20Combate%20do%20Detetive%20Sobrenatural.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 86,
+       "title": "A Dura Batalha de Yusuke",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.86%20-%20A%20Dura%20Batalha%20de%20Yusuke.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 100,
+       "title": "O Segredo do Olho Diabólico",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.100%20-%20O%20Segredo%20do%20Olho%20Diab%C3%B3lico.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 101,
+       "title": "O Ladrão das Trevas",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.101%20-%20O%20Ladr%C3%A3o%20das%20Trevas.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 102,
+       "title": "A Mudança de Kurama Youko",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.102%20-%20A%20Mudan%C3%A7a%20de%20Kurama%20Youko.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 103,
+       "title": "As Últimas Palavras de Papai",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.103%20-%20As%20%C3%9Altimas%20Palavras%20de%20Papai.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 104,
+       "title": "A Estranha Proposta",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.104%20-%20A%20Estranha%20Proposta.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 105,
+       "title": "O Início do Novo Torneio",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.105%20-%20O%20In%C3%ADcio%20do%20Novo%20Torneio.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 106,
+       "title": "A Luta entre Pai e Filho",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.106%20-%20A%20Luta%20entre%20Pai%20e%20Filho.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 107,
+       "title": "A Luta Violenta",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.107%20-%20A%20Luta%20Violenta.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 108,
+       "title": "Kurama e o Desligamento com o Passado",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.108%20-%20Kurama%20e%20o%20Desligamento%20com%20o%20Passado.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 109,
+       "title": "A Luta entre Hiei e Mukuro",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.109%20-%20A%20Luta%20entre%20Hiei%20e%20Mukuro.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 110,
+       "title": "A Força Total",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.110%20-%20%20A%20For%C3%A7a%20Total.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 111,
+       "title": "A Decisão Final",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.111%20-%20A%20Decis%C3%A3o%20Final.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      },
+      {
+       "episode": 112,
+       "title": "Para Sempre Yu Yu Hakusho",
+       "url": "https://archive.org/download/yu-yu-hakusho-720p/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yuyu%20Hakusho%20Completo%20Bluray%20720p%20Dublado/Yu%20Yu%20Hakusho%20EP.112%20-%20Para%20Sempre%20Yu%20Yu%20Hakusho.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/xEsqmTtfyUNervBUfPuPO65pZMV.jpg"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
