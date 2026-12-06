@@ -720,7 +720,7 @@
     "Animação",
     "Kids"
    ],
-   "added": "2026-12-06",
+   "added": "2026-12-02",
    "bannerlogo": "https://m.media-amazon.com/images/M/MV5BMDAyOWFhZDEtYzViMS00NDE5LWFhMzYtNTVjNTRjMTZhYmNhXkEyXkFqcGc@._V1_.jpg",
    "logo": "https://m.media-amazon.com/images/M/MV5BMDAyOWFhZDEtYzViMS00NDE5LWFhMzYtNTVjNTRjMTZhYmNhXkEyXkFqcGc@._V1_.jpg",
    "bgImg": "banner",
@@ -1965,7 +1965,7 @@
     "Kids",
     "Comédia"
    ],
-   "added": "2026-12-06",
+   "added": "2026-12-01",
    "bannerlogo": "https://image.tmdb.org/t/p/w500/cKmIkhx4TJ15wfJGBMh4Je7jQaC.png",
    "logo": "https://image.tmdb.org/t/p/w500/cKmIkhx4TJ15wfJGBMh4Je7jQaC.png",
    "bgImg": "banner",
@@ -3113,7 +3113,7 @@
     "Sci-Fi & Fantasy",
     "Família"
    ],
-   "added": "2026-12-06",
+   "added": "2026-12-01",
    "bannerlogo": "https://image.tmdb.org/t/p/w500/nKy5U2df7ipiwE8JmKOFZqwHwHW.png",
    "logo": "https://image.tmdb.org/t/p/w500/nKy5U2df7ipiwE8JmKOFZqwHwHW.png",
    "bgImg": "banner",
@@ -4238,6 +4238,319 @@
        "episode": 71,
        "title": "Urso Fatso - Papa Ovos",
        "url": "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Urso%20Fatso%20-%20Papa%20Ovos.mp4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Picolino",
+   "desc": "Chilly Willy, conhecido como (Picolino no Brasil), é um personagem de desenho animado, um pinguim antropomórfico, criado pelo animador Paul J. Smith nos estúdios de Walter Lantz em 1953, como parte do show do Pica-Pau. Picolino alcançou um relativo sucesso, chegando a ser o segundo personagem mais popular de Walter Lantz e da Universal Studios, perdendo apenas para o Pica-Pau. Apesar de ser anterior às 70 e 80, foi muito reprisado nesta época, aparecendo até hoje na TV. Picolino é um pequeno pinguim que mora no Polo Sul em um iglu com vista pro mar, apesar de não gostar do frio. Adora comer peixe e se manter aquecido, o que acaba por sempre metê-lo em confusão.",
+   "year": 1953,
+   "genre": [
+    "Animação"
+   ],
+   "brand": "Walter Lantz",
+   "added": "2026-12-06",
+   "bgImg": "banner",
+   "bgPosY": 100,
+   "studio": "cartoons/picolino",
+   "thumb": "https://image.tmdb.org/t/p/w500/d75rnCxuT4vKPX9UHRQgzavSQf8.jpg",
+   "bannerThumb": "https://image.tmdb.org/t/p/w1280/kSTE1fQI6lc0rRGXsqd7VtT1yP4.jpg",
+   "previewThumb": "https://m.media-amazon.com/images/M/MV5BYmJjYjcxODQtNTY0Yi00MmE3LWEzMDItMzQyN2Y4YTUxYmVkXkEyXkFqcGc@._V1_.jpg",
+   "audio": "Dublado",
+   "imdbId": "tt0140895",
+   "imdbRating": 6.7,
+   "imdbVotes": 192,
+   "tmdbId": 235829,
+   "tmdbTipo": "movie",
+   "tmdbPorNome": true,
+   "rating": 6.7,
+   "age": "L",
+   "popularity": 0.6,
+   "runtime": 6,
+   "audios": [
+    "dublado"
+   ],
+   "qualidadeMax": "SD",
+   "seasons": [
+    {
+     "season": 1,
+     "episodes": [
+      {
+       "episode": 1,
+       "title": "01 - Picolino",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/01%20-%20Picolino%20-%201953.mp4"
+      },
+      {
+       "episode": 2,
+       "title": "02 - Mas que frio",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/02%20-%20Mas%20que%20frio%20-%201954.mp4"
+      },
+      {
+       "episode": 3,
+       "title": "03 - A lenda do pico da cancao de ninar",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/03%20-%20A%20lenda%20do%20pico%20da%20cancao%20de%20ninar%20-%201954.mp4"
+      },
+      {
+       "episode": 4,
+       "title": "04 - Pinguin quente e frio",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/04%20-%20Pinguin%20quente%20e%20frio%20-%201955.mp4"
+      },
+      {
+       "episode": 5,
+       "title": "05 - Caloteiro dorminhoco",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/05%20-%20Caloteiro%20dorminhoco%20(1956).mp4"
+      },
+      {
+       "episode": 6,
+       "title": "06 - Segure estas pedras",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/06%20-%20Segure%20estas%20pedras%20-%201956.mp4"
+      },
+      {
+       "episode": 7,
+       "title": "07 - Operação Pé Frio",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/07%20-%20Opera%C3%A7%C3%A3o%20P%C3%A9%20Frio%20-%201957.mp4"
+      },
+      {
+       "episode": 8,
+       "title": "08 - O grande cochilo",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/08%20-%20O%20grande%20cochilo%20(1957).mp4"
+      },
+      {
+       "episode": 9,
+       "title": "09 - Miscelânea Suíça",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/09%20-%20Miscel%C3%A2nea%20Su%C3%AD%C3%A7a%20-%201957.mp4"
+      },
+      {
+       "episode": 10,
+       "title": "10 - Praga Polar",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/10%20-%20Praga%20Polar%20-%201958.mp4"
+      },
+      {
+       "episode": 11,
+       "title": "11 - Uma Recepção Fria - 1958 HD",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/11%20-%20Uma%20Recep%C3%A7%C3%A3o%20Fria%20-%201958%20HD.mp4"
+      },
+      {
+       "episode": 12,
+       "title": "11 - Uma Recepção Fria",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/11%20-%20Uma%20Recep%C3%A7%C3%A3o%20Fria%20-%201958.mp4"
+      },
+      {
+       "episode": 13,
+       "title": "12 - Essa vida de artista",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/12%20-%20Essa%20vida%20de%20artista%20(1958).mp4"
+      },
+      {
+       "episode": 14,
+       "title": "13 - Robinson Repulsivo - 1959 HD",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/13%20-%20Robinson%20Repulsivo%20-%201959%20HD.mp4"
+      },
+      {
+       "episode": 15,
+       "title": "13 - Robinson Repulsivo",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/13%20-%20Robinson%20Repulsivo%20-%201959.mp4"
+      },
+      {
+       "episode": 16,
+       "title": "14 - Policia Montada Em Ação",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/14%20-%20Policia%20Montada%20Em%20A%C3%A7%C3%A3o%20-%201959.mp4"
+      },
+      {
+       "episode": 17,
+       "title": "15 - Um Pingüim Pra Atrapalhar",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/15%20-%20Um%20Ping%C3%BCim%20Pra%20Atrapalhar%20-%201960.mp4"
+      },
+      {
+       "episode": 18,
+       "title": "16 - Mais peixe para o Willy",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/16%20-%20Mais%20peixe%20para%20o%20Willy%20-%201961.mp4"
+      },
+      {
+       "episode": 19,
+       "title": "17 - O rinque de patinação",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/17%20-%20O%20rinque%20de%20patina%C3%A7%C3%A3o%20(1961).mp4"
+      },
+      {
+       "episode": 20,
+       "title": "18 - Trutas Tratantes",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/18%20-%20Trutas%20Tratantes%20-%201961.mp4"
+      },
+      {
+       "episode": 21,
+       "title": "19 - O Peixe Tentador",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/19%20-%20O%20Peixe%20Tentador%20-%201962.mp4"
+      },
+      {
+       "episode": 22,
+       "title": "20 - Peripécias de Um Pelicano hd",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/20%20-%20Perip%C3%A9cias%20de%20Um%20Pelicano%20(1962)%20hd.mp4"
+      },
+      {
+       "episode": 23,
+       "title": "21 - Pesca de Salmões HD",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/21%20-%20Pesca%20de%20Salm%C3%B5es%20(1963)%20HD.mp4"
+      },
+      {
+       "episode": 24,
+       "title": "21 - Pesca de Salmões",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/21%20-%20Pesca%20de%20Salm%C3%B5es%20(1963).mp4"
+      },
+      {
+       "episode": 25,
+       "title": "22 - Pelicano Indigesto",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/22%20-%20Pelicano%20Indigesto%20-%201963.mp4"
+      },
+      {
+       "episode": 26,
+       "title": "23 - Com a barriga roncando",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/23%20-%20Com%20a%20barriga%20roncando%20-%201964.mp4"
+      },
+      {
+       "episode": 27,
+       "title": "24 - O Faroleiro",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/24%20-%20O%20Faroleiro%20-%201964.mp4"
+      },
+      {
+       "episode": 28,
+       "title": "25 - Uma Soneca Gelada - 1964 HD",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/25%20-%20Uma%20Soneca%20Gelada%20-%201964%20HD.mp4"
+      },
+      {
+       "episode": 29,
+       "title": "25 - Uma Soneca Gelada",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/25%20-%20Uma%20Soneca%20Gelada%20-%201964.mp4"
+      },
+      {
+       "episode": 30,
+       "title": "26 - Amizade interrompida",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/26%20-%20Amizade%20interrompida%20-%201965.mp4"
+      },
+      {
+       "episode": 31,
+       "title": "27 - Alaska mal passado",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/27%20-%20Alaska%20mal%20passado%20-%201965.mp4"
+      },
+      {
+       "episode": 32,
+       "title": "28 - Uma peste de hóspede HD",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/28%20-%20Uma%20peste%20de%20h%C3%B3spede%20(1965)%20HD.mp4"
+      },
+      {
+       "episode": 33,
+       "title": "29 - Lar do gelar",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/29%20-%20Lar%20do%20gelar%20(1965).mp4"
+      },
+      {
+       "episode": 34,
+       "title": "30 - Os Parceiros do Polo Sul",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/30%20-%20Os%20Parceiros%20do%20Polo%20Sul%20-%201966.mp4"
+      },
+      {
+       "episode": 35,
+       "title": "31 - Susto Polar",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/31%20-%20Susto%20Polar%20-%201966.mp4"
+      },
+      {
+       "episode": 36,
+       "title": "32 - Isto É Que É Gostar De Atum",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/32%20-%20Isto%20%C3%89%20Que%20%C3%89%20Gostar%20De%20Atum%20-%201966.mp4"
+      },
+      {
+       "episode": 37,
+       "title": "33 - Marinheiro na Marra",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/33%20-%20Marinheiro%20na%20Marra%20-%201966.mp4"
+      },
+      {
+       "episode": 38,
+       "title": "34 - O Viking Congelado",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/34%20-%20O%20Viking%20Congelado%20-%201967.mp4"
+      },
+      {
+       "episode": 39,
+       "title": "35 - Tempo Quente No Gelo",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/35%20-%20Tempo%20Quente%20No%20Gelo%20-%201967.mp4"
+      },
+      {
+       "episode": 40,
+       "title": "36 - Chilly e o lenhador",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/36%20-%20Chilly%20e%20o%20lenhador%20(1967).mp4"
+      },
+      {
+       "episode": 41,
+       "title": "37 - Chilly o chapa",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/37%20-%20Chilly%20o%20chapa%20-%201967.mp4"
+      },
+      {
+       "episode": 42,
+       "title": "38 - Os Lobos Do Mar",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/38%20-%20Os%20Lobos%20Do%20Mar%20-%201968.mp4"
+      },
+      {
+       "episode": 43,
+       "title": "39 - Carona complicada",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/39%20-%20Carona%20complicada%20(1968).mp4"
+      },
+      {
+       "episode": 44,
+       "title": "40 - Som Pauleira É Isso Aí - 1968 HD",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/40%20-%20Som%20Pauleira%20%C3%89%20Isso%20A%C3%AD%20-%201968%20HD.mp4"
+      },
+      {
+       "episode": 45,
+       "title": "40 - Som Pauleira É Isso Aí",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/40%20-%20Som%20Pauleira%20%C3%89%20Isso%20A%C3%AD%20-%201968.mp4"
+      },
+      {
+       "episode": 46,
+       "title": "41 - Projeto Mal Projetado",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/41%20-%20Projeto%20Mal%20Projetado%20-%201969.mp4"
+      },
+      {
+       "episode": 47,
+       "title": "42 - Picolino o alvo atroz",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/42%20-%20Picolino%20o%20alvo%20atroz%20(1969).mp4"
+      },
+      {
+       "episode": 48,
+       "title": "43 - Um sono de urso HD",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/43%20-%20Um%20sono%20de%20urso%20(1969)%20HD.mp4"
+      },
+      {
+       "episode": 49,
+       "title": "44 - Pouso sem repouso",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/44%20-%20Pouso%20sem%20repouso%20(1970).mp4"
+      },
+      {
+       "episode": 50,
+       "title": "45 - Folias no Gelo",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/45%20-%20Folias%20no%20Gelo%20-%201970.mp4"
+      },
+      {
+       "episode": 51,
+       "title": "46 - A Guerra Fria Do Picolino",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/46%20-%20A%20Guerra%20Fria%20Do%20Picolino%20-%201970.mp4"
+      },
+      {
+       "episode": 52,
+       "title": "47 - Albatroz um alvo atroz",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/47%20-%20%20Albatroz%20um%20alvo%20atroz%20(1971).mp4"
+      },
+      {
+       "episode": 53,
+       "title": "48 - Pronta Entrega Aérea",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/48%20-%20Pronta%20Entrega%20A%C3%A9rea%20-%201971.mp4"
+      },
+      {
+       "episode": 54,
+       "title": "49 - O Esconderijo De Picolino",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/49%20-%20O%20Esconderijo%20De%20Picolino%20-%201971.mp4"
+      },
+      {
+       "episode": 55,
+       "title": "50 - Uma fria no pólo",
+       "url": "https://archive.org/download/picapauesuaturma/Picolino/50%20-%20Uma%20fria%20no%20p%C3%B3lo%20(1972).mp4"
       }
      ]
     }
