@@ -3,6 +3,540 @@
  "nome": "Animes",
  "items": [
   {
+   "title": "Cardcaptor Sakura",
+   "desc": "Sakura Kinomoto acorda de um sonho misterioso onde estava na Torre de Tóquio. Depois de voltar para casa após um dia normal na escola, Sakura ouve um som vindo do porão e resolve investigar. Ela encontra um livro brilhante que contém 52 cartas de um baralho mágico, e ativa acidentalmente a carta \"Vento\". Após todo o baralho ter voado, Kerberos, o guardião das cartas Clow, surge do livro e nomeia Sakura como a \"Cardcaptor\". Agora a jovem terá a difícil missão de capturar todas as cartas que foram espalhadas com a ajuda de seu báculo mágico.",
+   "year": 1998,
+   "genre": [
+    "Animação",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+   ],
+   "brand": "Madhouse",
+   "added": "2026-12-06",
+   "destaque": true,
+   "bannerlogo": "https://image.tmdb.org/t/p/w500/vT6BkbZBtsBzlAV9i9Qm5lLPmgF.png",
+   "logo": "https://image.tmdb.org/t/p/w500/vT6BkbZBtsBzlAV9i9Qm5lLPmgF.png",
+   "bgImg": "banner",
+   "bgPosY": 13,
+   "studio": "animes/cardcaptor-sakura",
+   "thumb": "https://image.tmdb.org/t/p/w500/buvnPvTK1zho3vdfAsW4GpJwlFK.jpg",
+   "bannerThumb": "https://image.tmdb.org/t/p/w1280/w6a3S1E5p3UfFcP3jkieXlAY5mz.jpg",
+   "previewThumb": "https://image.tmdb.org/t/p/w1280/ybqb48Fv0Po7cIw55KGRFFdh96V.jpg",
+   "audio": "Dublado",
+   "imdbId": "tt0221735",
+   "imdbRating": 8,
+   "imdbVotes": 6591,
+   "tmdbId": 35790,
+   "tmdbTipo": "tv",
+   "tmdbPorNome": true,
+   "rating": 8,
+   "age": "10",
+   "popularity": 43.2,
+   "runtime": 25,
+   "audios": [
+    "dublado"
+   ],
+   "qualidadeMax": "FHD",
+   "seasons": [
+    {
+     "season": 1,
+     "poster": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg",
+     "episodes": [
+      {
+       "episode": 1,
+       "title": "SCC 01 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2001%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/pZ0eFsHPia5sgebM0RZTVdqLwbc.jpg",
+       "overview": "Sakura Kinomoto acorda de um sonho misterioso onde estava na Torre de Tóquio. Depois de voltar para casa após um dia normal na escola, Sakura ouve um som vindo do porão e resolve investigar.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 2,
+       "title": "SCC 02 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2002%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/rfEJLEVQQvazVXEh3yZ4Da0hkJ5.jpg",
+       "overview": "Tomoyo conhece Kerberos após descobrir o segredo de Sakura, e recebe uma explicação sobre as Cartas Clow perdidas e a missão de Sakura como Cardcaptor.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 3,
+       "title": "SCC 03 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2003%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/uDTxZcFm5S5DZYSrC2RkjK1W3Zx.jpg",
+       "overview": "Durante seu \"encontro\" com Yukito no aquário, \"Água\" quebra o vidro do aquário causando uma inundação. Pela primeira vez, Sakura tem que formular um plano para capturar uma carta, em vez de pular para a batalha e atacar com \"Vento\".",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 4,
+       "title": "SCC 04 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2004%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/5bpAUUJvdt8qCoDK4nbuPtPwx6r.jpg",
+       "overview": "Enquanto limpa a casa, Sakura encontra duas Cartas Clow adormecidas, \"Bosque\" e \"Chuva\", porém ao auxiliar seu pai em uma tarefa, as duas cartas são ativadas, criando uma selva no local.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 5,
+       "title": "SCC 05 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2005%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/jBnSOxolJTuGehVvlsQiSD9S9h3.jpg",
+       "overview": "No caminho para a escola, Sakura conhece Maki Matsumoto, que está abrindo uma loja de bonecas de pelúcia chamada Twin Bells. Maki revela que local está sendo atormentado por acontecimentos misteriosos.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 6,
+       "title": "SCC 06 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2006%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/rqS1bRSngLhuHTjeNpFsfGKMpQy.jpg",
+       "overview": "Naoko conta a todos uma história assustadora sobre uma luz brilhante que ela perseguiu no bosque. Depois da escola, Sakura e seus amigos visitam a floresta para ver a luz que Naoko viu.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 7,
+       "title": "SCC 07 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2007%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/uXBSXxZcQ8RnAM69jUEQwEG6sbY.jpg",
+       "overview": "Em uma viagem ao museu de arte, Sakura testemunha um garoto tentando mudar uma pintura. Durante a comoção, ela não conseguiu ouvir nada e Kero tem certeza de que isso ocorreu por causa de uma Carta Clow, \"Silêncio\".",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 8,
+       "title": "SCC 08 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2008%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/6h8T5vzwR1cW3mZa4LlNLVizwRX.jpg",
+       "overview": "Sakura tem um sonho recorrente, focando especificamente no garoto empunhando uma espada em roupas chinesas. No dia que este sonho se intensifica, um novo aluno transferido chega de Hong Kong em sua turma, chamado Shoran Li.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 9,
+       "title": "SCC 09 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2009%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/Abt8I24yI6kExS7b8lZZch5TwTU.jpg",
+       "overview": "Sakura, geralmente alegre, fica desolada com a confiança e habilidade obviamente superior de Shoran. Rika e Tomoyo levam Sakura a uma loja para tentar animá-la.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 10,
+       "title": "SCC 10 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2010%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/tSvIpePOf1qp68kWcGf9gG7ESOl.jpg",
+       "overview": "É dia de evento esportivo na Escola Tomoeda, então, os familiares são convidados para participarem juntos aos seus filhos e desfrutarem da companhia um do outro num belo piquenique. Pela primeira vez, Sakura conhece a mãe de Tomoyo, Sonomi Daidouji.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 11,
+       "title": "SCC 11 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2011%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/nQezFfSKPDAdydClgZ6YPBgZPDZ.jpg",
+       "overview": "Sakura é convidada para a casa de Tomoyo pela primeira vez. Ela fica chocada ao descobrir que a casa de Tomoyo é uma mansão gigantesca e ao descobrir algumas infomrações sobre o passado de sua mãe, Nadesko, com sua prima, Sonomi.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 12,
+       "title": "SCC 12 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2012%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ApA5UvA2QfrWrMPkU2UaNRCLMbd.jpg",
+       "overview": "Sakura tem um teste de flauta, mas não consegue acertar algumas notas. Ela adormece decepcionada, mas é acordada pelo sino da torre do relógio da escola primária à meia-noite. Sakura fica confusa no dia seguinte quando tudo do dia anterior acontece novamente.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 13,
+       "title": "SCC 13 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2013%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/1qxHHHxnkBLTfRmsq8JWE3RmFHU.jpg",
+       "overview": "A turma de Sakura está visitando o zoológico para uma excursão e seu grupo é designado para observar os elefantes. Perto do meio-dia, algo começa a abrir as gaiolas causando caos entre os visitantes.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 14,
+       "title": "SCC 14 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2014%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/kzFaPT2aPMmgh0Ue8sgxjW62Yjv.jpg",
+       "overview": "Sakura é convidada para o festival cultural do colegial. Ela encontra Tomoyo e Shoran, e eles assistem à peça da classe de Toya e Yukito.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 15,
+       "title": "SCC 15 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2015%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ry5P12fswruOjKTBIdH5qVBJrl8.jpg",
+       "overview": "Shoran captura sua segunda Carta Clow após derrotar a carta \"Tempestade\". A tensão se desenvolve entre Kero e Sakura sobre o problema de Shoran, que se transforma em uma briga no dia seguinte.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 16,
+       "title": "SCC 16 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2016%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/pJLO33rCyhruOkNpao2vdwwPVTG.jpg",
+       "overview": "A família de Sakura e Yukito tiram férias no campo. Sakura conhece o velho dono de uma mansão perto de sua casa alugada.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 17,
+       "title": "SCC 17 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2017%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/wvfQBt9mBnym7KyQUHBJkaGUICp.jpg",
+       "overview": "Sakura e sua turma estão em uma viagem para a praia por alguns dias. Um teste de coragem é realizado na noite seguinte, mas uma vez lá dentro, os amigos de Sakura começam a desaparecer.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 18,
+       "title": "SCC 18 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2018%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/sOZI84sVyh3q01HcmbAHYiQPZxq.jpg",
+       "overview": "Sakura visita um festival com Tomoyo, Toya e Yukito. Depois de encontrar Chiharu e Yamazaki, Sakura e Yukito se afastam do grupo onde encontram luzes brilhantes caindo.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 19,
+       "title": "SCC 19 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2019%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/g78254wJSslBzTCROqORmeMD0gB.jpg",
+       "overview": "As férias de verão estão chegando ao fim e Sakura ainda tem muito lição de casa para fazer. Fazendo um acordo com seu irmão e Kero para ajudá-la, Sakura fica com apenas um relatório de livro e se encontra com Tomoyo na biblioteca.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 20,
+       "title": "SCC 20 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2020%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/6wTTNqnReZ1OC5ssk8yoZxb0k38.jpg",
+       "overview": "Quando Shoran entra na sala, ele está visivelmente pálido e abatido em comparação com sua aparência habitual de durão e saudável. Quando Meiling chega, fica claro que a presença dela o exauriu e ele está desesperado para escapar disso. Meiling é tão competitiva quanto Shoran, e indiretamente desafia Sakura para uma competição de ginástica.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 21,
+       "title": "SCC 21 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2021%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/cH5Uli3OF05q50eavC0FoSp44D0.jpg",
+       "overview": "Enquanto treinava para uma maratona, Meiling acabou perdendo para Sakura. Furiosa, ela começou a treinar intensamente para a difícil corrida.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 22,
+       "title": "SCC 22 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2022%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/bFV5iCnItHJoBX95pf9Ix2o4Bih.jpg",
+       "overview": "Fujitaka tem que fazer uma importante palestra na faculdade, então Sakura e Toya decidem ajudá-lo cuidando de todas as tarefas da casa. No dia seguinte, Sakura decide levar um lanche para seu pai na universidade. Enquanto estavam lá, a carta \"Sono\" aparece e começa a fazer com que todos os alunos e professores adormeçam.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 23,
+       "title": "SCC 23 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2023%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/q4Q0UASxHGBDfgYEJZVtLmtbuES.jpg",
+       "overview": "Uma voz é ouvida na sala de música da escola, todos estão assumindo que é um fantasma cantando. Naquela noite, Toya chega em casa com Yukito, enquanto conversam, eles falam sobre o fantasma. Sakura decide que vai ao local para checar se é uma Carta Clow e capturá-la.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 24,
+       "title": "SCC 24 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2024%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/8S2EcEUZZTb0cZ21zbyAW6q9vE0.jpg",
+       "overview": "Tomoyo tira as medidas para uma roupa nova, e Sakura entra em contato com uma pequena carta que a encolhe.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 25,
+       "title": "SCC 25 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2025%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/l2bjKCSFeS7hXhVxBn3vHhqMwpD.jpg",
+       "overview": "Muitos veem Sakura causando problemas nas ruas, e ela nega. Mais tarde, é revelado que uma carta está se passando por Sakura e que está atrás de seu irmão. A carta \"Espelho\" leva Toya para a floresta, pedindo que ele a ajude a encontrar algo.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 26,
+       "title": "SCC 26 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2026%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/4o7mBzNIabIbn4RAxgXwmu4PO2L.jpg",
+       "overview": "No caminho para casa, Sakura esbarra em uma mulher na rua. No dia seguinte, Sakura descobre que sua professora de matemática estará de férias prolongadas e a substituta é a mulher que ela encontrou no dia anterior, a Sra. Mizuki.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 27,
+       "title": "SCC 27 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2027%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/raoHSYwwXRjxPhKP6zS5JbrA9Xz.jpg",
+       "overview": "Kero é alertado sobre uma forte presença vinda do templo e eles se encontram com Shoran que também está procurando a carta. Shoran fica tão envergonhado que foge do perigo e Sakura é engolida por uma sombra. Logo é revelado que é o trabalho da \"Retorno\" e que ela voltou no tempo.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 28,
+       "title": "SCC 28 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2028%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/5CNO3vcmawEcEFfFIhaHGuNmJ2n.jpg",
+       "overview": "Uma das amigas de Sakura passa no teste de educação física, mas as outras amigas acham que foi porque ela fez um pedido à uma misteriosa carta.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 29,
+       "title": "SCC 29 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2029%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/j0RIZpcij3d1j1i0lme0HrEUWYt.jpg",
+       "overview": "Sakura pratica seus conhecimentos culinários na cozinha com seu pai para sua próxima aula de afazeres domésticos, pois Sakura está preocupada sobre como ela se sairá. Sakura e Shoran sentem uma Carta Clow, e depois eles descobrem que é a Carta \"Doce\", que se espalha pela sala transformando tudo em doces.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 30,
+       "title": "SCC 30 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2030%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/nt8i5e7dxVGe8tg6rAjPb3myyfq.jpg",
+       "overview": "Numa tentativa de capturar a carta \"Corrida\" não vai tão bem, a veterana de Sakura, Rei, uma garota do clube de atletismo, a encontra e a leva para casa.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 31,
+       "title": "SCC 31 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2031%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/8RlE4GWJtIeQnVUxJr4KGSP1BRx.jpg",
+       "overview": "Naoko, colega de classe e amiga de Sakura, vai a uma livraria e compra um livro misterioso que não tem título e o que é escrito nele, acaba ganhando vida.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 32,
+       "title": "SCC 32 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2032%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/uJBEkSlCwQ9ApWGByt5OGh9dN0Q.jpg",
+       "overview": "Enquanto Kero e Shoran estavam segurando a carta \"Troca\" que tomou a forma de um animal, Sakura a transformou de volta em uma carta. Porém, como ambos estavam tocando a carta ao mesmo tempo, Kero e Shoran trocaram de corpo.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 33,
+       "title": "SCC 33 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2033%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/hUJb58xiHyPBtPWVcspJxRYujpp.jpg",
+       "overview": "A turma de Sakura faz uma viagem para a pista de patinação no gelo da cidade. Lá, a carta \"Congelante\" aparece e todos, exceto pessoas com poderes mágicos, congelam.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 34,
+       "title": "SCC 34 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2034%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/e5q8gX4MnPEGNgbTXOHHsMSlTql.jpg",
+       "overview": "Sakura e Yukito participam como uma dupla no torneio de perguntas e respostas e a Sra. Mizuki os avisa sobre a lua cheia esta noite. Eles vão para a floresta e, de repente, Sakura fica atordoada e começa a cair do penhasco.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 35,
+       "title": "SCC 35 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2035%20br.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/kHTWh0dYxtjtjiQCtkC69UANzjy.jpg",
+       "overview": "Tomoyo e Kero seguem Sakura para filmar o seu \"encontro\". Sakura e Yukito encontram Shoran e Meilin. Enquanto eles estão em um café, a carta Fogo aparece.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 36,
+       "title": "SCC 36 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2036%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 37,
+       "title": "SCC 37 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2037%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 38,
+       "title": "SCC 38 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2038%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 39,
+       "title": "SCC 39 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2039%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 40,
+       "title": "SCC 40 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2040%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 41,
+       "title": "SCC 41 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2041%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 42,
+       "title": "SCC 42 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2042%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 43,
+       "title": "SCC 43 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2043%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 44,
+       "title": "SCC 44 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2044%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 45,
+       "title": "SCC 45 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2045%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 46,
+       "title": "SCC 46 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2046%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 47,
+       "title": "SCC 47 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2047%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 48,
+       "title": "SCC 48 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2048%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 49,
+       "title": "SCC 49 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2049%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 50,
+       "title": "SCC 50 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2050%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 51,
+       "title": "SCC 51 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2051%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 52,
+       "title": "SCC 52 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2052%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 53,
+       "title": "SCC 53 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2053%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 54,
+       "title": "SCC 54 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2054%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 55,
+       "title": "SCC 55 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2055%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 56,
+       "title": "SCC 56 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2056%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 57,
+       "title": "SCC 57 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2057%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 58,
+       "title": "SCC 58 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2058%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 59,
+       "title": "SCC 59 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2059%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 60,
+       "title": "SCC 60 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2060%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 61,
+       "title": "SCC 61 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2061%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 62,
+       "title": "SCC 62 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2062%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 63,
+       "title": "SCC 63 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2063%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 64,
+       "title": "SCC 64 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2064%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 65,
+       "title": "SCC 65 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2065%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 66,
+       "title": "SCC 66 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2066%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 67,
+       "title": "SCC 67 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2067%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 68,
+       "title": "SCC 68 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2068%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 69,
+       "title": "SCC 69 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2069%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      },
+      {
+       "episode": 70,
+       "title": "SCC 70 br",
+       "url": "https://archive.org/download/scc-35-brcard-captor-sakura-pt-br-dublado/Card%20Captor%20Sakura%20(PT-BR)%20(Dublado)/SCC%2070%20br.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/8Sm4JyuY7cBXHbzmKBrmC6Bcf5B.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "G-Force: Defensores do Espaço",
    "desc": "cinco jovens super-heróis treinados em artes ninjas e alta tecnologia. Munidos de trajes baseados em pássaros, eles formam a elite de defesa encarregada de salvar a Terra e seus recursos naturais contra as investidas da organização terrorista alienígena Galactor.",
    "year": 1972,
