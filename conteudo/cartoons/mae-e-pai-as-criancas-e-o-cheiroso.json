@@ -1,9 +1,93 @@
 {
   "nome": "Mãe e Pai, as Crianças e o Cheiroso",
+  "capa": "https://m.media-amazon.com/images/M/MV5BMzEwMGI1NTQtNzM1ZC00MGJlLWE5NTktNzUzNjc5ZDRjODA2XkEyXkFqcGc@._V1_QL75_UY281_CR90,0,190,281_.jpg",
   "banner": "https://m.media-amazon.com/images/M/MV5BMzEwMGI1NTQtNzM1ZC00MGJlLWE5NTktNzUzNjc5ZDRjODA2XkEyXkFqcGc@._V1_.jpg",
   "previa": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwKOQ2d9u8oSBQGN57tcZarGrVgJwlrUwUGud8znT-lzVdNvGI_-lLY9j4&s=10",
   "fundoImagem": "banner",
   "bannerOk": true,
-  "posFundo": 53,
-  "_rascunho": true
+  "posFundo": 55,
+  "temporadas": [
+    {
+      "numero": 1,
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "Mae e Pai - As criancas e o cheiroso",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/Mae%20e%20Pai%20-%20As%20criancas%20e%20o%20cheiroso%20-%201953.mp4"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Mãe e Pai - Briga Pra Ninguém Bota Defeito - HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/M%C3%A3e%20e%20Pai%20-%20Briga%20Pra%20Ningu%C3%A9m%20Bota%20Defeito%20-%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Mãe e Pai - Briga pra Ninguém Botar Defeito )",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/M%C3%A3e%20e%20Pai%20-%20Briga%20pra%20Ningu%C3%A9m%20Botar%20Defeito%20(1968)).mp4"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Mae e Pai - CASA PRÉ FABRICADA",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/Mae%20e%20Pai%20-%20CASA%20PR%C3%89%20FABRICADA.mp4"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Mae e Pai - Casa Pré-fabricada",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/Mae%20e%20Pai%20-%20Casa%20Pr%C3%A9-fabricada%20(1953).mp4"
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Mãe e Pai - Ei, jeca! HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/M%C3%A3e%20e%20Pai%20-%20Ei%2C%20jeca!%20(1954)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "Mãe e Pai - Noite de farra HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/M%C3%A3e%20e%20Pai%20-%20Noite%20de%20farra%20(1955)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 8,
+          "titulo": "Mae e Pai - NOITE DE FARRA",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/Mae%20e%20Pai%20-%20NOITE%20DE%20FARRA.mp4"
+          ]
+        },
+        {
+          "numero": 9,
+          "titulo": "Mãe e Pai - O aniversário do cheiroso",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/M%C3%A3e%20e%20Pai%20-%20O%20anivers%C3%A1rio%20do%20cheiroso%20(1954)%20.mp4"
+          ]
+        },
+        {
+          "numero": 10,
+          "titulo": "Mae e Pai - UMA FABULA DE CAVALO",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/Mae%20e%20Pai%20-%20UMA%20FABULA%20DE%20CAVALO%201954.mp4"
+          ]
+        },
+        {
+          "numero": 11,
+          "titulo": "Turma do Pica Pau - 1943 - Pass the Biscuits Mirandy - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/M%C3%A3e%20e%20Pai/Turma%20do%20Pica%20Pau%20-%201943%20-%20Pass%20the%20Biscuits%20Mirandy%20-%20%C3%81udio%20Original.mp4"
+          ]
+        }
+      ]
+    }
+  ]
 }
