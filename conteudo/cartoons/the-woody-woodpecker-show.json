@@ -1,0 +1,529 @@
+{
+  "nome": "The Woody Woodpecker Show",
+  "imdb": "tt0184175",
+  "notaImdb": 7,
+  "notaTmdb": 6.8,
+  "popularidade": 28.1,
+  "duracao": 7,
+  "classificacao": "L",
+  "votosImdb": 8358,
+  "capa": "https://m.media-amazon.com/images/M/MV5BMTA4MzRhZTgtMWNmOC00OTY3LTllNDEtYTE1MzhkMjhmNWMwXkEyXkFqcGc@._V1_.jpg",
+  "banner": "https://m.media-amazon.com/images/M/MV5BMzA2YjRiYzktYmNhNC00NTE2LWIxMmYtM2IyMWJkZTM4YjFhXkEyXkFqcGc@._V1_.jpg",
+  "previa": "https://m.media-amazon.com/images/M/MV5BNjc0MDljZDQtNjFkMS00YjU4LTg5MjctNjgwMmFlYTc3ZmVkXkEyXkFqcGc@._V1_.jpg",
+  "descricao": "Acompanhe as aventuras de um pássaro muito engraçado que sempre se envolve em situações divertidas.",
+  "ano": 1999,
+  "generos": [
+    "Animação",
+    "Comédia",
+    "Kids"
+  ],
+  "bannerOk": true,
+  "posFundo": 64,
+  "bannerLogo": "https://image.tmdb.org/t/p/w500/cns7dHsouZO1p4daS6WQFIIA5a3.png",
+  "temporadas": [
+    {
+      "numero": 1,
+      "capa": "https://image.tmdb.org/t/p/w500/dQFOlAGgNQRn0rXa1sZZH1pLcYY.jpg",
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "Doc - Felino Matreiro HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Doc%20-%20Felino%20Matreiro%20(1960)%20HD.ia.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/lM7kiO20DQenpXg7xMQBrlQt38D.jpg",
+          "descricao": "Pica-Pau e Leôncio disputam pra ver quem vende mais cachorro-quente."
+        },
+        {
+          "numero": 2,
+          "titulo": "Doc - O doutor mascate HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Doc%20-%20O%20doutor%20mascate%20(1961)%20HD.ia.mp4"
+          ],
+          "descricao": "Picolino encomenda um cobertor elétrico, mas não tem um lugar em seu iglu pra ligá-lo."
+        },
+        {
+          "numero": 3,
+          "titulo": "Doc - Rato espacial HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Doc%20-%20Rato%20espacial%20(1959)%20HD.ia.mp4"
+          ],
+          "descricao": "Pica-Pau compra um cupim pra ele perfurar as árvores no lugar dele."
+        },
+        {
+          "numero": 4,
+          "titulo": "Hercules - Desastres de um jardineiro .ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Hercules%20-%20Desastres%20de%20um%20jardineiro%20(1957).ia.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/4yeqzAmbP3NZ2PTT6PyFTzNeVkI.jpg",
+          "descricao": "Zeca Urubu forja as férias do Pica-Pau, mas no final ele descobre a armação e chama a polícia."
+        },
+        {
+          "numero": 5,
+          "titulo": "Hercules - O Encanador de Sevilha.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Hercules%20-%20O%20Encanador%20de%20Sevilha.ia.mp4"
+          ],
+          "descricao": "Winnie decide seguir a carreira de Medicina, passando por um teste nada convencional."
+        },
+        {
+          "numero": 6,
+          "titulo": "Leôncio - Concerto de bichinhos .ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Le%C3%B4ncio%20-%20Concerto%20de%20bichinhos%20(1948).ia.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/cswb2t3c52IU1oTl5eJzN60W1A0.jpg",
+          "descricao": "Leôncio ganha uma TV a cabo e Pica-Pau faz várias tentativas pra assistir seu programa na TV dele."
+        },
+        {
+          "numero": 7,
+          "titulo": "Leoncio - The Overture To William Tell",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Leoncio%20-%20The%20Overture%20To%20William%20Tell%20-%201947.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/ftdkl0gm47qB2z6NG4tyWFf11b0.jpg",
+          "descricao": "Meany é aconselhada a ter um momento de calma, mas o Pica-Pau insiste em atrapalhá-la."
+        },
+        {
+          "numero": 8,
+          "titulo": "Maggie e Sam - MISTURADA LOUCA - 1954.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Maggie%20e%20Sam%20-%20MISTURADA%20LOUCA%20-%201954.ia.mp4"
+          ],
+          "descricao": "Picolino e um urso polar tentam pegar todos os peixes de um navio, competindo entre si e lutando com um cão de guarda."
+        },
+        {
+          "numero": 9,
+          "titulo": "Maggie e Sam - O ovo do avestruz e eu",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Maggie%20e%20Sam%20-%20O%20ovo%20do%20avestruz%20e%20eu%20(1956).mp4"
+          ],
+          "descricao": "Winnie vende sua TV gigante e Pica-Pau tenta convencê-la a comprá-la de volta, até se disfarçando de um instrutor de voo."
+        },
+        {
+          "numero": 10,
+          "titulo": "Oswald - 1930 - Hells Heels",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201930%20-%20Hells%20Heels.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/513orWy4226FRFYChu03zUfC7vc.jpg",
+          "descricao": "Pica-Pau é raptado por piratas fantasmas."
+        },
+        {
+          "numero": 11,
+          "titulo": "Oswald - 1930 - Spooks",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201930%20-%20Spooks.mp4"
+          ],
+          "descricao": "A loja de perucas não vai bem então Zeca Urubu tenta roubar as clientes da Winnie."
+        },
+        {
+          "numero": 12,
+          "titulo": "Oswald - 1932 - Carnival Capers",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201932%20-%20Carnival%20Capers.mp4"
+          ],
+          "descricao": "Mãe Natureza rebaixa Pica-Pau para Pombo e irá promovê-lo se ele cumprir todas as tarefas de pombo."
+        },
+        {
+          "numero": 13,
+          "titulo": "Oswald - 1932 - Grandma's Pet",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201932%20-%20Grandma's%20Pet.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/rI3QhYw98hZ2zuJviPxn22wfOf2.jpg",
+          "descricao": "Pica-Pau está sem comida e tenta pegar do Leôncio disfarçado de um agente do governo."
+        },
+        {
+          "numero": 14,
+          "titulo": "Oswald - 1933 - Confidence",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201933%20-%20Confidence.mp4"
+          ],
+          "descricao": "Picolino tenta pegar toda a carne de um Urso Polar vegetariano."
+        },
+        {
+          "numero": 15,
+          "titulo": "Oswald - 1933 - Five and Dime",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201933%20-%20Five%20and%20Dime.mp4"
+          ],
+          "descricao": "Uma barata se hospeda na casa do Pica-Pau."
+        },
+        {
+          "numero": 16,
+          "titulo": "Oswald - 1933 - The Merry Old Soul",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201933%20-%20The%20Merry%20Old%20Soul.mp4"
+          ],
+          "descricao": "O pai do Pica-Pau aparece para uma visita no Dia dos Pais."
+        },
+        {
+          "numero": 17,
+          "titulo": "Oswald - 1934 - O desfile de Natal HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201934%20-%20O%20desfile%20de%20Natal%20(1934)%20HD.ia.mp4"
+          ],
+          "descricao": "Zeca Urubu leva Knothead e Splinter a um acampamento falso."
+        },
+        {
+          "numero": 18,
+          "titulo": "Oswald - 1934 - Wax Works",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201934%20-%20Wax%20Works.mp4"
+          ],
+          "descricao": "Pica-Pau bate o bico em uma árvore e sofre um lapso de comportamento."
+        },
+        {
+          "numero": 19,
+          "titulo": "Oswald - 1935 - Springtime Serenade",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201935%20-%20Springtime%20Serenade.mp4"
+          ],
+          "descricao": "Pica-Pau tenta comer no restaurante de Leôncio."
+        },
+        {
+          "numero": 20,
+          "titulo": "Oswald - 1936 - Puppet Show",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Oswald%20-%201936%20-%20Puppet%20Show.mp4"
+          ],
+          "descricao": "Picolino tenta entrar em um cruzeiro mexicano."
+        },
+        {
+          "numero": 21,
+          "titulo": "Pooch - 1933 - King Klunk",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Pooch%20-%201933%20-%20King%20Klunk.mp4"
+          ],
+          "descricao": "Pica-Pau atrapalha Leôncio durante a noite."
+        },
+        {
+          "numero": 22,
+          "titulo": "Pooch - 1933 - She Done Him Right",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Pooch%20-%201933%20-%20She%20Done%20Him%20Right.mp4"
+          ],
+          "descricao": "Pica-Pau joga boliche para ganhar um carro novo, mas é vítima das trapaças de Zeca Urubu."
+        },
+        {
+          "numero": 23,
+          "titulo": "Turma do Pica Pau - Abou Ben Boogie - 1944 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica%20Pau%20-%20Abou%20Ben%20Boogie%20-%201944%20-%20%C3%81udio%20Original.mp4"
+          ],
+          "descricao": "Picolino invade os bastidores de um programa de TV pra pegar toda a comida de lá."
+        },
+        {
+          "numero": 24,
+          "titulo": "Turma do Pica Pau - Boogie Woogie Man - 1943 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica%20Pau%20-%20Boogie%20Woogie%20Man%20-%201943%20-%20%C3%81udio%20Original.mp4"
+          ],
+          "descricao": "Cansado de ser incomodado pelo Pica-Pau, Leôncio aprende uma técnica de dar um gelo."
+        },
+        {
+          "numero": 25,
+          "titulo": "Turma do Pica Pau - Pigeon Patrol - 1942 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica%20Pau%20-%20Pigeon%20Patrol%20-%201942%20-%20%C3%81udio%20Original.mp4"
+          ],
+          "descricao": "Pica-Pau e Leôncio apostam em um jogo de Esqui."
+        },
+        {
+          "numero": 26,
+          "titulo": "Turma do Pica Pau - The Greatest Man in Siam - 1944 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica%20Pau%20-%20The%20Greatest%20Man%20in%20Siam%20-%201944%20-%20%C3%81udio%20Original.mp4"
+          ],
+          "descricao": "Picolino pesca uma truta coberta de pelos e descobre uma tinturaria."
+        },
+        {
+          "numero": 27,
+          "titulo": "Turma do Pica-Pau - A princesa adormecida HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20A%20princesa%20adormecida%20(1939)%20HD.ia.mp4"
+          ],
+          "descricao": "Pica-Pau finge estar machucado pra ser cuidado por Leôncio."
+        },
+        {
+          "numero": 28,
+          "titulo": "Turma do Pica-Pau - A raposa e o coelho HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20A%20raposa%20e%20o%20coelho%20(1935)%20HD.ia.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/yLzKQn6q2bD2mHYUdeFJn427Yz1.jpg",
+          "descricao": "Zeca Urubu se passa por um bebê e escolhe Pica-Pau como vítima."
+        },
+        {
+          "numero": 29,
+          "titulo": "Turma do Pica-Pau - A tartaruga voadora HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20A%20tartaruga%20voadora%20(1953)%20HD.ia.mp4"
+          ],
+          "descricao": "Picolino vai pescar com suas iscas atrapalhadas."
+        },
+        {
+          "numero": 30,
+          "titulo": "Turma do Pica-Pau - Anõezinhos felizes",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20An%C3%B5ezinhos%20felizes%20(1934).mp4"
+          ],
+          "descricao": "Leôncio compra uma máquina que controla o clima."
+        },
+        {
+          "numero": 31,
+          "titulo": "Turma do Pica-Pau - As aventuras do Pequeno Polegar HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20As%20aventuras%20do%20Pequeno%20Polegar%20(1940)%20HD.ia.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/iNJsms0UOD6gZvAm2LgIb9wVz8g.jpg",
+          "descricao": "Pica-Pau se prepara para um jogo de golfe, mas é atrapalhado por Leôncio com sua tuba."
+        },
+        {
+          "numero": 32,
+          "titulo": "Turma do Pica-Pau - Boogie Woogie Bugle Boy of Company B - 1941 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Boogie%20Woogie%20Bugle%20Boy%20of%20Company%20B%20-%201941%20-%20%C3%81udio%20Original.mp4"
+          ],
+          "descricao": "Knothead e Splinter procuram extraterrestres e ajudam a capturar o Zeca Urubu."
+        },
+        {
+          "numero": 33,
+          "titulo": "Turma do Pica-Pau - Boogie Woogie na chuva HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Boogie%20Woogie%20na%20chuva%20(1942)%20HD.ia.mp4"
+          ],
+          "descricao": "Zeca Urubu leva Pica-Pau a uma mina de ouro."
+        },
+        {
+          "numero": 34,
+          "titulo": "Turma do Pica-Pau - Cão em pele de lobo HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20C%C3%A3o%20em%20pele%20de%20lobo%20(1953)%20HD.ia.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/5WD7ZQxZxRATrAyRonwn6rqcYWC.jpg",
+          "descricao": "Pica-Pau esfrega uma lâmpada mágica e encontra um gênio diferente."
+        },
+        {
+          "numero": 35,
+          "titulo": "Turma do Pica-Pau - Enterre este cão HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Enterre%20este%20c%C3%A3o%20(1954)%20HD.mp4"
+          ],
+          "descricao": "Winnie e Leôncio se aventuram dentro de uma pirâmide do bobo da corte."
+        },
+        {
+          "numero": 36,
+          "titulo": "Turma do Pica-Pau - Fair Today - 1941 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Fair%20Today%20-%201941%20-%20%C3%81udio%20Original.mp4"
+          ],
+          "descricao": "Pica-Pau decide fazer uma festa em homenagem à gaita de fole sem que a Meany, que não permite festas, descubra."
+        },
+        {
+          "numero": 37,
+          "titulo": "Turma do Pica-Pau - Hollywood Bowl",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Hollywood%20Bowl%20-%201938%20.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/5Zsi30qpEoqaZQut4RrIlSIujzL.jpg",
+          "descricao": "Pica-Pau recebe a tarefa de cuidar do cachorro da Meany e ele acaba indo pra casa do Leôncio."
+        },
+        {
+          "numero": 38,
+          "titulo": "Turma do Pica-Pau - Hysterical High Spots in American History - 1941 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Hysterical%20High%20Spots%20in%20American%20History%20-%201941%20-%20%C3%81udio%20Original%20.mp4"
+          ],
+          "descricao": "Winnie invade as gravações de um programa de TV."
+        },
+        {
+          "numero": 39,
+          "titulo": "Turma do Pica-Pau - Indiozinho Caçador.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Indiozinho%20Ca%C3%A7ador.ia.mp4"
+          ],
+          "descricao": "Pica-Pau joga golfe em um lugar onde vivem duas marmotas travessas."
+        },
+        {
+          "numero": 40,
+          "titulo": "Turma do Pica-Pau - Juke Box Jamboree",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Juke%20Box%20Jamboree%20-%201942.mp4"
+          ],
+          "descricao": "Pica-Pau recebe a missão de proteger a maleta misteriosa de um espião."
+        },
+        {
+          "numero": 41,
+          "titulo": "Turma do Pica-Pau - Mother Goose on the Loose - 1942 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Mother%20Goose%20on%20the%20Loose%20-%201942%20-%20%C3%81udio%20Original.mp4"
+          ],
+          "descricao": "Knothead e Splinter jogam com Billy e Louis em uma feira Medieval."
+        },
+        {
+          "numero": 42,
+          "titulo": "Turma do Pica-Pau - No reino dos doces",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20No%20reino%20dos%20doces%20-%201935.mp4"
+          ],
+          "descricao": "Pica-Pau participa de uma corrida de Fórmula 1 com objetivo de cumprir o desejo do seu tataravô."
+        },
+        {
+          "numero": 43,
+          "titulo": "Turma do Pica-Pau - O Campeonato Remasterizado.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20O%20Campeonato%20%20Remasterizado.ia.mp4"
+          ],
+          "descricao": "Pica-Pau vai pegar sua encomenda no correio e é interrompido pela Meany, e agora vai fazer de tudo para pegá-la."
+        },
+        {
+          "numero": 44,
+          "titulo": "Turma do Pica-Pau - O campeonato HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20O%20campeonato%20(1957)%20HD.ia.mp4"
+          ],
+          "descricao": "Winnie e um Astronauta viajam em órbita pra deter um meteoro."
+        },
+        {
+          "numero": 45,
+          "titulo": "Turma do Pica-Pau - O desfile de natal",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20O%20desfile%20de%20natal%20-%201934.mp4"
+          ],
+          "descricao": "Pica-Pau entra em um spa, onde faz várias trapalhadas com o porteiro."
+        },
+        {
+          "numero": 46,
+          "titulo": "Turma do Pica-Pau - O melhor amigo do homem HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20O%20melhor%20amigo%20do%20homem%20(1941)%20HD.ia.mp4"
+          ],
+          "descricao": "Pica-Pau coloca Knothead e Splinter em um colégio militar, onde ambos começam a gostar de ficar."
+        },
+        {
+          "numero": 47,
+          "titulo": "Turma do Pica-Pau - O rato e o leão .ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20O%20rato%20e%20o%20le%C3%A3o%20(1953).ia.mp4"
+          ],
+          "descricao": "Picolino entra nos jogos antárticos, porém Smedley tenta impedir ele de participar dos eventos."
+        },
+        {
+          "numero": 48,
+          "titulo": "Turma do Pica-Pau - O rato espacial e a arma secreta HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20O%20rato%20espacial%20e%20a%20arma%20secreta%20(1960)%20HD.ia.mp4"
+          ],
+          "descricao": "Pica-Pau e Leôncio disputam pra ver quem pega o brinquedo favorito dos seus sobrinhos primeiro."
+        },
+        {
+          "numero": 49,
+          "titulo": "Turma do Pica-Pau - O rato espacial e a arma secreta .ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20O%20rato%20espacial%20e%20a%20arma%20secreta%20(1960).ia.mp4"
+          ],
+          "descricao": "Pica-Pau entra em uma luta com o triturador."
+        },
+        {
+          "numero": 50,
+          "titulo": "Turma do Pica-Pau - O rei de polaro HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20O%20rei%20de%20polaro%20(1945)%20HD.ia.mp4"
+          ],
+          "descricao": "Zeca Urubu e Nanico são obrigados a darem aulas de esqui a Knothead e Splinter."
+        },
+        {
+          "numero": 51,
+          "titulo": "Turma do Pica-Pau - O tocador de trombone HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20O%20tocador%20de%20trombone%20(1945)%20HD.ia.mp4"
+          ],
+          "descricao": "Pica-Pau finge estar doente e apronta várias no hospital com a Meany."
+        },
+        {
+          "numero": 52,
+          "titulo": "Turma do Pica-Pau - Os artistas HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Os%20artistas%20(1954)%20HD.ia.mp4"
+          ],
+          "descricao": "Zeca Urubu e Nanico criam uma falsa máquina do tempo pro Pica-Pau."
+        },
+        {
+          "numero": 53,
+          "titulo": "Turma do Pica-Pau - Piquenique dos duendes",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Piquenique%20dos%20duendes%20-%201948.mp4"
+          ],
+          "descricao": "Winnie e o Detetive investigam o mistério do desaparecimento de todos os aspiradores de pó da cidade."
+        },
+        {
+          "numero": 54,
+          "titulo": "Turma do Pica-Pau - Presuntos que nao foram cozidos",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Presuntos%20que%20nao%20foram%20cozidos%20-%201942.mp4"
+          ],
+          "descricao": "Pica-Pau encomenda um detector de petróleo."
+        },
+        {
+          "numero": 55,
+          "titulo": "Turma do Pica-Pau - Pulga para dois HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Pulga%20para%20dois%20(1955)%20HD.ia.mp4"
+          ],
+          "descricao": "Pica-Pau se passa por um tia pra manter Meany ocupada."
+        },
+        {
+          "numero": 56,
+          "titulo": "Turma do Pica-Pau - Quem tem medo de assombracao",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Quem%20tem%20medo%20de%20assombracao%20-%201939.mp4"
+          ],
+          "descricao": "Knothead e Splinter exploram uma mansão assombrada."
+        },
+        {
+          "numero": 57,
+          "titulo": "Turma do Pica-Pau - Ratinhos preguiçosos HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Ratinhos%20pregui%C3%A7osos%20(1935)%20HD.ia.mp4"
+          ],
+          "descricao": "Zeca Urubu aplica vários golpes no Pica-Pau quando está no parque de diversões."
+        },
+        {
+          "numero": 58,
+          "titulo": "Turma do Pica-Pau - Sam e Simão - Médicos das selvas HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Sam%20e%20Sim%C3%A3o%20-%20M%C3%A9dicos%20das%20selvas%20(1960)%20HD.ia.mp4"
+          ],
+          "descricao": "Pica-Pau é recebido por um bávaro que quer brincar com ele."
+        },
+        {
+          "numero": 59,
+          "titulo": "Turma do Pica-Pau - Sh-h-h-h-h-h",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Sh-h-h-h-h-h%20-%201955.mp4"
+          ],
+          "descricao": "Winnie tenta fazer a melhor sobremesa sueca para impressionar a rainha da Suécia."
+        },
+        {
+          "numero": 60,
+          "titulo": "Turma do Pica-Pau - Sinfonia balançada HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Sinfonia%20balan%C3%A7ada%20(1943)%20HD.ia.mp4"
+          ],
+          "descricao": "Dooley rouba os ingressos do Pica-Pau e agora ele terá que recuperar seu lugar no estádio."
+        },
+        {
+          "numero": 61,
+          "titulo": "Turma do Pica-Pau - Suingue da selva HD.ia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20Turma%20do%20Pica-Pau/Turma%20do%20Pica-Pau%20-%20Suingue%20da%20selva%20(1944)%20HD.ia.mp4"
+          ],
+          "descricao": "Meany se muda de casa e Pica-Pau tenta fazer de tudo pra trazê-la de volta."
+        }
+      ]
+    }
+  ]
+}
