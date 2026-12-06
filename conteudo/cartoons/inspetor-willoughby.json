@@ -1,0 +1,134 @@
+{
+  "nome": "Inspetor Willoughby",
+  "tmdb": "tv/96542",
+  "imdb": "tt11429090",
+  "notaImdb": 6.1,
+  "notaTmdb": 6,
+  "popularidade": 0.9,
+  "duracao": 6,
+  "classificacao": "L",
+  "qualidade": "HD",
+  "votosImdb": 29,
+  "capa": "https://image.tmdb.org/t/p/w500/fTzpCPMCWvg5dqjStCaC0pyjQKj.jpg",
+  "banner": "https://image.tmdb.org/t/p/w1280/pjyZ5QgfsBh505zSnoVMNxTyFY8.jpg",
+  "descricao": "Willoughby é um agente secreto que possui como características: os olhos caídos, o bigode espesso e a fala arrastada. Tendo lutado várias vezes contra o crime, é parecido com Droopy no jeito de falar e na altura. Embora seja pequeno, o inspetor possui capacidade de conter fisicamente seus rivais. Além de ser agente secreto, ele também chegou a trabalhar em outras funções, como enfermeiro e guarda florestal. Além do desenho no qual era protagonista, Willoughby fez uma aparição no episódio Aliança Mirim, onde trabalha como juiz de uma partida de beisebol.",
+  "ano": 1960,
+  "generos": [
+    "Animação",
+    "Comédia",
+    "Crime",
+    "Kids"
+  ],
+  "marca": "Walter Lantz",
+  "audio": "Dublado",
+  "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 28,
+  "bannerLogo": "https://image.tmdb.org/t/p/w500/j7Ah9P7a3q5mEmlgK6StDhSjh4c.png",
+  "temporadas": [
+    {
+      "numero": 1,
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "Inspetor Willoughby - Apetite Violento",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20Apetite%20Violento.mp4"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Inspetor Willoughby - Esconde Esconde",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20Esconde%20Esconde%20-%201962.mp4"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Inspetor Willoughby - Festa Da Libertação",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20Festa%20Da%20Liberta%C3%A7%C3%A3o.mp4"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Inspetor Willoughby - GUERRA AO ESPIÃO",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20GUERRA%20AO%20ESPI%C3%83O.mp4"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Inspetor Willoughby - No Gancho do Capitão",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20No%20Gancho%20do%20Capit%C3%A3o.mp4"
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Inspetor Willoughby - O Agente Especials",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20O%20Agente%20Especials.mp4"
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "Inspetor Willoughby - O Caso Da Galinha Maltesa",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20O%20Caso%20Da%20Galinha%20Maltesa.mp4"
+          ]
+        },
+        {
+          "numero": 8,
+          "titulo": "Inspetor Willoughby - O Caso Do Arrombador De Cofres",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20O%20Caso%20Do%20Arrombador%20De%20Cofres.mp4"
+          ]
+        },
+        {
+          "numero": 9,
+          "titulo": "Inspetor Willoughby - O Caso Do Rubi Roubado",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20O%20Caso%20Do%20Rubi%20Roubado.mp4"
+          ]
+        },
+        {
+          "numero": 10,
+          "titulo": "Inspetor Willoughby - O Inspetor Não Falha",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20O%20Inspetor%20N%C3%A3o%20Falha.mp4"
+          ]
+        },
+        {
+          "numero": 11,
+          "titulo": "Inspetor Willoughby - Papa Ovos",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20-%20Papa%20Ovos.mp4"
+          ]
+        },
+        {
+          "numero": 12,
+          "titulo": "Inspetor Willoughby E Windy & Breezy - Estudante Cabulador",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20E%20Windy%20%26%20Breezy%20-%20Estudante%20Cabulador.mp4"
+          ]
+        },
+        {
+          "numero": 13,
+          "titulo": "Inspetor Willoughby E Windy & Breezy - ladrão de salmões",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20E%20Windy%20%26%20Breezy%20-%20ladr%C3%A3o%20de%20salm%C3%B5es%20-%201958.mp4"
+          ]
+        },
+        {
+          "numero": 14,
+          "titulo": "Inspetor Willoughby O Caso da Tromba do Elefante",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Inspetor%20Willoughby/Inspetor%20Willoughby%20O%20Caso%20da%20Tromba%20do%20Elefante.mp4"
+          ]
+        }
+      ]
+    }
+  ],
+  "_tmdbPorBusca": true
+}
