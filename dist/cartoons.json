@@ -348,6 +348,7 @@
    "genre": [
     "Animação"
    ],
+   "brand": "Walter Lantz",
    "added": "2026-12-06",
    "bgImg": "banner",
    "bgPosY": 58,
@@ -355,6 +356,7 @@
    "thumb": "https://static.wikia.nocookie.net/walterlantz/images/2/29/Four_Color_25.jpg/revision/latest?cb=20200918060910",
    "bannerThumb": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fc%2Fcb525b2a0e%2Fcfd38908bc26c914a313cdac95bc5fc0.jpg",
    "previewThumb": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fc%2Fcb525b2a0e%2Fcfd38908bc26c914a313cdac95bc5fc0.jpg",
+   "audio": "Dublado",
    "imdbId": "tt0146432",
    "imdbRating": 6.2,
    "imdbVotes": 62,
@@ -362,8 +364,12 @@
    "tmdbTipo": "movie",
    "tmdbPorNome": true,
    "rating": 6.2,
+   "age": "L",
    "popularity": 0.5,
    "runtime": 7,
+   "audios": [
+    "dublado"
+   ],
    "qualidadeMax": "HD",
    "seasons": [
     {
