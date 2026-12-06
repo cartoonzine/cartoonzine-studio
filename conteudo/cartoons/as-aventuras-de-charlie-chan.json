@@ -4,7 +4,7 @@
   "imdb": "tt0068037",
   "notaImdb": 6.3,
   "notaTmdb": 6.2,
-  "popularidade": 3.5,
+  "popularidade": 3.6,
   "duracao": 30,
   "classificacao": "L",
   "qualidade": "HD",
@@ -141,5 +141,6 @@
       ]
     }
   ],
-  "_tmdbPorBusca": true
+  "_tmdbPorBusca": true,
+  "_completadoEm": "2026-12-06"
 }

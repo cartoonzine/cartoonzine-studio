@@ -4,7 +4,7 @@
   "imdb": "tt11425668",
   "notaImdb": 6.3,
   "notaTmdb": 7.6,
-  "popularidade": 8,
+  "popularidade": 8.8,
   "duracao": 7,
   "classificacao": "L",
   "qualidade": "HD",
@@ -373,5 +373,6 @@
       ]
     }
   ],
-  "_tmdbPorBusca": true
+  "_tmdbPorBusca": true,
+  "_completadoEm": "2026-12-06"
 }
