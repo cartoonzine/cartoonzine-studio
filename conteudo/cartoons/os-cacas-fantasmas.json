@@ -2,11 +2,13 @@
   "nome": "Os Caças Fantasmas",
   "tmdb": "tv/2286",
   "imdb": "tt0090506",
+  "notaImdb": 7.6,
   "notaTmdb": 7.7,
-  "popularidade": 34.9,
+  "popularidade": 34.4,
   "duracao": 25,
   "classificacao": "L",
   "qualidade": "HD",
+  "votosImdb": 12278,
   "capa": "https://image.tmdb.org/t/p/w500/vPF74wPayuAbvt5kOJB9j7PYomz.jpg",
   "banner": "https://image.tmdb.org/t/p/w1280/vA0rSXM1gwpiefyJamQBvMbIb4B.jpg",
   "previa": "https://image.tmdb.org/t/p/w1280/fE1HSYnlUlGYBdq81oLuiOnTDC7.jpg",
@@ -28,69 +30,79 @@
   "temporadas": [
     {
       "numero": 1,
+      "capa": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg",
       "episodios": [
         {
           "numero": 1,
           "titulo": "Something's Going Around",
           "links": [
             "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x01%20-%20Something's%20Going%20Around.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/eQAqDEO9UzpWKIzyB55VuS2dIDT.jpg"
         },
         {
           "numero": 2,
           "titulo": "Three Men and an Egon",
           "links": [
             "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x02%20-%20Three%20Men%20and%20an%20Egon.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/aNNYiOJbu9rNX15uRAsR0kcEdZC.jpg"
         },
         {
           "numero": 3,
           "titulo": "The Joke's on Ray",
           "links": [
             "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%204x03%20-%20The%20Joke's%20on%20Ray.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/qSnjwkO1Y4Pixf6eUKKI4aGVH1e.jpg"
         },
         {
           "numero": 4,
           "titulo": "Elementary My Dear Winston",
           "links": [
             "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x03%20-%20Elementary%20My%20Dear%20Winston.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/i7EuP5cLpo7Jt3oA6hduPz3utAT.jpg"
         },
         {
           "numero": 5,
           "titulo": "If I Were a Witch Man",
           "links": [
             "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x04%20-%20If%20I%20Were%20a%20Witch%20Man.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/q1ScfA4bMsdqL5HAgL6urV1MXfB.jpg"
         },
         {
           "numero": 6,
           "titulo": "Partners in Slime",
           "links": [
             "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x05%20-%20Partners%20in%20Slime.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/jtF8KaEZU9qI5zEu48qcXYIihCN.jpg"
         },
         {
           "numero": 7,
           "titulo": "Future Tense",
           "links": [
             "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x06%20-%20Future%20Tense.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/40xlXcD7IU1rTvuSyWdADhCvQiU.jpg"
         },
         {
           "numero": 8,
           "titulo": "Jailbusters",
           "links": [
             "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x07%20-%20Jailbusters.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/dB4hmlKLitP94zrm4UukGg2lGTv.jpg"
         },
         {
           "numero": 9,
           "titulo": "Live! From Al Capone's Tomb",
           "links": [
             "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x08%20-%20Live!%20From%20Al%20Capone's%20Tomb.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/qmnZjnZfqdN9ah1WlZsUWK3eO9s.jpg"
         },
         {
           "numero": 16,
