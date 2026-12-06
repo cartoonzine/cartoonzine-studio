@@ -3,6 +3,345 @@
  "nome": "Cartoons",
  "items": [
   {
+   "title": "Olho vivo & faro fino",
+   "desc": "Snooper and Blabber (no Brasil: Olho Vivo e Faro Fino) é uma série de desenho animado americano produzido pela Hanna-Barbera. Originalmente parte do programa de Quick Draw McGraw (Pepe Legal), estrearam em 1959 e tiveram 3 temporadas. Snooper e Blabber são uma dupla de detetives, um gato e um rato. Olho vivo, o gato, vestido em um estilo muito parecido com Sherlock Holmes e Faro fino, o rato, vestido à la Humphrey Bogart. Quando estão em perseguição e Snooper pede para Blabber ligar a sirene, é ele próprio quem põe a cabeça para fora do carro e começa a gritar.",
+   "year": 1959,
+   "genre": [
+    "Animação",
+    "Action & Adventure",
+    "Comédia",
+    "Crime",
+    "Kids"
+   ],
+   "brand": "Hanna-Barbera",
+   "added": "2026-12-06",
+   "destaque": true,
+   "bgImg": "banner",
+   "bgPosY": 24,
+   "studio": "cartoons/olho-vivo-e-faro-fino",
+   "thumb": "https://image.tmdb.org/t/p/w500/znGHznXjanRc4PHmEKMNuMKhlli.jpg",
+   "bannerThumb": "https://image.tmdb.org/t/p/w1280/41C3inQ87l22ncENvbWXalf6ugi.jpg",
+   "audio": "Dublado",
+   "imdbId": "tt11427332",
+   "imdbRating": 6.5,
+   "imdbVotes": 117,
+   "tmdbId": 12462,
+   "tmdbTipo": "tv",
+   "tmdbPorNome": true,
+   "rating": 6.5,
+   "age": "L",
+   "popularity": 5.7,
+   "runtime": 7,
+   "audios": [
+    "dublado"
+   ],
+   "qualidadeMax": "HD",
+   "seasons": [
+    {
+     "season": 1,
+     "poster": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg",
+     "episodes": [
+      {
+       "episode": 1,
+       "title": "01 - Confusão com o Bebê ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/01%20-%20Confus%C3%A3o%20com%20o%20Beb%C3%AA%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ffItq3utQ3kyxf5LSXziL4yI1Dm.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 2,
+       "title": "02 - O Gato e o Tesouro ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/02%20-%20O%20Gato%20e%20o%20Tesouro%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/3iorovCGMWJDssLf9PKEGCRGzid.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 3,
+       "title": "03 - A Bruxa Trocada ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/03%20-%20A%20Bruxa%20Trocada%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/7u2GFb2jElHdivvcGOOI5MBdA94.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 4,
+       "title": "04 - O Gigante Atrapalhado ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/04%20-%20O%20Gigante%20Atrapalhado%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/uHDtTaJ2q458tnxyXUmZVq3mBgb.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 5,
+       "title": "05 - Desaparecidos S.A. ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/05%20-%20Desaparecidos%20S.A.%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/b63S8oVjYKlTS0iEBLA9urbN0Cs.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 6,
+       "title": "06 - Os Trapalhões do Diamante ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/06%20-%20Os%20Trapalh%C3%B5es%20do%20Diamante%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ADmJrUul2Fxet0zkLRDaqEr3gK.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 7,
+       "title": "07 - O Sapatinho de Cristal Escorregadio ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/07%20-%20O%20Sapatinho%20de%20Cristal%20Escorregadio%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/vmlNE1WfZbb9E3fuX3iQzeJiShQ.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 8,
+       "title": "08 - O Caso das Fraldas ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/08%20-%20O%20Caso%20das%20Fraldas%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/71XlbOerVt1c0klKqFXdH1S0zwC.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 9,
+       "title": "09 - O Ladrão Mascarado ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/09%20-%20O%20Ladr%C3%A3o%20Mascarado%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/6DNo7GqPynTylr1oCbMShAi1y3y.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 10,
+       "title": "10 - Fantasmas Pra Lá de Loucos ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/10%20-%20Fantasmas%20Pra%20L%C3%A1%20de%20Loucos%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/27QI4b09pCCgABdSIBmiEtgETBB.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 11,
+       "title": "11 - A Pulga e Eu ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/11%20-%20A%20Pulga%20e%20Eu%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/pZuTxeds5w7ffOlFf6FsUQ383U8.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 12,
+       "title": "12 - Nem Tão Boneco Assim ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/12%20-%20Nem%20T%C3%A3o%20Boneco%20Assim%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/sGRr7Y1OFArbq72FE9P7u3mcyCY.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 13,
+       "title": "13 - O Motor Sabe das Coisas ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/13%20-%20O%20Motor%20Sabe%20das%20Coisas%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/j5EdOvvO34HokXvscnwNILIQvBd.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 14,
+       "title": "14 - Confusão nas Nuvens ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/14%20-%20Confus%C3%A3o%20nas%20Nuvens%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/qQ8rkvbtsuywZaIAFfJdg8r5fz6.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 15,
+       "title": "15 - Aventura é Meu Passatempo ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/15%20-%20Aventura%20%C3%A9%20Meu%20Passatempo%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/2k49Fq1Po1Dhr7mp8Y2NYMQRLf7.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 16,
+       "title": "16 - Os Trapalhões da Toupeira ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/16%20-%20Os%20Trapalh%C3%B5es%20da%20Toupeira%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/at1Bpw6DFpzc1R4zDNruSkgiQaj.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 17,
+       "title": "17 - Macaco Encrenqueiro ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/17%20-%20Macaco%20Encrenqueiro%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/nMS94Zna65j197xF97qa6JBLfb5.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 18,
+       "title": "18 - Impostores Impossíveis ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/18%20-%20Impostores%20Imposs%C3%ADveis%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/aTsjlpyjs92DhGNNV0pdAGTMZG5.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 19,
+       "title": "19 - Fotógrafos Atrapalhados ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/19%20-%20Fot%C3%B3grafos%20Atrapalhados%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/xgHKB1jXSvl3ZNSl2pvjkrgeyO2.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 20,
+       "title": "20 - O Caso do Papagaio Roubado ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/20%20-%20O%20Caso%20do%20Papagaio%20Roubado%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/gHL74SHKMFvM35vSLiCHUJXd781.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 21,
+       "title": "21 - O Leão Está Ocupado ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/21%20-%20O%20Le%C3%A3o%20Est%C3%A1%20Ocupado%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/4FoRhLvCcDZ53YQHo48wNQxzv1H.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 22,
+       "title": "22 - O Cachorro Desaparecido ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/22%20-%20O%20Cachorro%20Desaparecido%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/pAEGGhushXn0IdUMMbrdo6FRihJ.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 23,
+       "title": "23 - O Mistério das Risadas (Somente Inglês) ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/23%20-%20O%20Mist%C3%A9rio%20das%20Risadas%20(Somente%20Ingl%C3%AAs)%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/zsCVxT43PPqMS1pY1XfKRS8aoUc.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 24,
+       "title": "24 - Adeus, Poodle ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/24%20-%20Adeus%2C%20Poodle%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/lcjUJqwjSL9Qz0rTDzXaKeAzF7w.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 25,
+       "title": "25 - Confusão no Havaí ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/25%20-%20Confus%C3%A3o%20no%20Hava%C3%AD%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/qXNHYxobIQXyVUV6Olpp7Gf5ytu.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 26,
+       "title": "26 - Homem Selvagem ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/26%20-%20Homem%20Selvagem%20(1080p).mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/fhMwD16bMhzn6WbFf1kTlLXLS9j.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 27,
+       "title": "27 - Ala-Kazoop! ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/27%20-%20Ala-Kazoop!%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 28,
+       "title": "28 - Mãos à Obra ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/28%20-%20M%C3%A3os%20%C3%A0%20Obra%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 29,
+       "title": "29 - Cuidado com as Pulgas ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/29%20-%20Cuidado%20com%20as%20Pulgas%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 30,
+       "title": "30 - Os Detetives do Pato ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/30%20-%20Os%20Detetives%20do%20Pato%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 31,
+       "title": "31 - Faro Fino, o Chefão ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/31%20-%20Faro%20Fino%2C%20o%20Chef%C3%A3o%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 32,
+       "title": "32 - Mordomos Observadores ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/32%20-%20Mordomos%20Observadores%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 33,
+       "title": "33 - O Furo de Olho Vivo ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/33%20-%20O%20Furo%20de%20Olho%20Vivo%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 34,
+       "title": "34 - O Caso do Grande Gato ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/34%20-%20O%20Caso%20do%20Grande%20Gato%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 35,
+       "title": "35 - Um Príncipe de Rapaz ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/35%20-%20Um%20Pr%C3%ADncipe%20de%20Rapaz%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 36,
+       "title": "36 - Quase um Urso ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/36%20-%20Quase%20um%20Urso%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 37,
+       "title": "37 - Festa Surpresa ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/37%20-%20Festa%20Surpresa%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 38,
+       "title": "38 - Pulga Para Todos ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/38%20-%20Pulga%20Para%20Todos%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 39,
+       "title": "39 - O Gênio da Lâmpada ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/39%20-%20O%20G%C3%AAnio%20da%20L%C3%A2mpada%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 40,
+       "title": "40 - Faro Fino Supersônico ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/40%20-%20Faro%20Fino%20Supers%C3%B4nico%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 41,
+       "title": "41 - Um Caso do Espaço Sideral ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/41%20-%20Um%20Caso%20do%20Espa%C3%A7o%20Sideral%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 42,
+       "title": "42 - Confusão de Joias ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/42%20-%20Confus%C3%A3o%20de%20Joias%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 43,
+       "title": "43 - Direto Para a Prisão ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/43%20-%20Direto%20Para%20a%20Pris%C3%A3o%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 44,
+       "title": "44 - Mistério Congelante ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/44%20-%20Mist%C3%A9rio%20Congelante%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      },
+      {
+       "episode": 45,
+       "title": "45 - Fúria no Rodeio ( )",
+       "url": "https://archive.org/download/olho-vivo-faro-fino_-digital-hd-_remasterizado/45%20-%20F%C3%BAria%20no%20Rodeio%20(1080p).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/j6bCJ3wWE89Hfq1cm90bA6CkvSU.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "As Aventuras de Charlie Chan",
    "desc": "As Aventuras de Charlie Chan (The Amazing Chan and the Chan Clan, no original em inglês) é um desenho com produção Hanna-Barbera. Estreou em 1972 e teve 16 episódios. Baseado nas histórias famosas do detetive chinês Charlie Chan.",
    "year": 1972,
