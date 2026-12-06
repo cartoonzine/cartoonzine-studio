@@ -9,6 +9,7 @@
     "Plataforma",
     "Tiro"
    ],
+   "added": "2026-12-06",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/121892a5b8bf3e390a83dc0af8d5b3fd.png",
    "logo": "https://cdn2.steamgriddb.com/logo/121892a5b8bf3e390a83dc0af8d5b3fd.png",
    "bgImg": "banner",
@@ -30,6 +31,7 @@
   {
    "title": "Ages of Conflict",
    "desc": "Port para navegador · wasm.rip",
+   "added": "2026-12-06",
    "bgImg": "banner",
    "bgPosY": 1,
    "studio": "jogos-web/web-indie/ages-of-conflict",
@@ -48,6 +50,7 @@
   {
    "title": "Amanda The Adventurer",
    "desc": "Port para navegador · gn-math.github.io",
+   "added": "2026-12-06",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/2e6d8d70bfa9f6e15b1ff9908216aebf.png",
    "logo": "https://cdn2.steamgriddb.com/logo/2e6d8d70bfa9f6e15b1ff9908216aebf.png",
    "studio": "jogos-web/web-indie/amanda-the-adventurer",
@@ -71,6 +74,7 @@
    "genre": [
     "Simulação"
    ],
+   "added": "2026-12-06",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--among-us--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--among-us--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--among-us--logo.png",
@@ -99,7 +103,7 @@
     "Tiro",
     "Guerra"
    ],
-   "added": "2026-11-05",
+   "added": "2026-12-06",
    "studio": "jogos-web/web-indie/bananabread",
    "url": "https://kripken.github.io/BananaBread/cube2/bb.html",
    "console": "web-indie",
@@ -118,6 +122,7 @@
    "genre": [
     "Plataforma"
    ],
+   "added": "2026-12-06",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--cave-story--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--cave-story--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--cave-story--logo.png",
@@ -145,6 +150,7 @@
   {
    "title": "Doom (joeheyming, classic and mods)",
    "desc": "Port para navegador · joeheyming.github.io",
+   "added": "2026-12-06",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/6a3b6ffa5dbf8a5abcad2135e5bc77d9.png",
    "logo": "https://cdn2.steamgriddb.com/logo/6a3b6ffa5dbf8a5abcad2135e5bc77d9.png",
    "studio": "jogos-web/web-indie/doom-joeheyming-classic-and-mods",
@@ -162,6 +168,7 @@
   },
   {
    "title": "meteor 60 seconds",
+   "added": "2026-12-06",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/d8d855c465198499868fb2b566ebee8d.png",
    "logo": "https://cdn2.steamgriddb.com/logo/d8d855c465198499868fb2b566ebee8d.png",
    "bgImg": "banner",
