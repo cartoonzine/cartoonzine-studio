@@ -2,11 +2,13 @@
   "nome": "Mazinger Edition Z: The Impact!",
   "tmdb": "tv/36249",
   "imdb": "tt1411817",
+  "notaImdb": 7.3,
   "notaTmdb": 8.2,
-  "popularidade": 11.1,
+  "popularidade": 11.2,
   "duracao": 25,
   "classificacao": "L",
   "qualidade": "FHD",
+  "votosImdb": 317,
   "capa": "https://image.tmdb.org/t/p/original/bTu1W4PoK40Z8hNbdNoV3QH9YY7.jpg",
   "banner": "https://image.tmdb.org/t/p/original/kLAT3DgQWW1PfSpXvC0hhSen5JD.jpg",
   "previa": "https://image.tmdb.org/t/p/original/kdEAwm4TyQhMw9gAHcXZmT6Rvhy.jpg",
@@ -26,6 +28,7 @@
   "temporadas": [
     {
       "numero": 1,
+      "capa": "https://image.tmdb.org/t/p/w500/mH2r63vMJQfJd4Xz3haBuoOwyHk.jpg",
       "episodios": [
         {
           "numero": 1,
