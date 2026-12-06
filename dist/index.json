@@ -1,7 +1,7 @@
 {
   "projeto": "Cartoonzine Studio",
   "versaoStudio": "1.1.0",
-  "geradoEm": "2026-12-06T05:40:02.609Z",
+  "geradoEm": "2026-12-06T05:57:17.559Z",
   "baseUrl": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/",
   "colecoes": [
     {
@@ -10,7 +10,7 @@
       "tipo": "video",
       "app": "cartoonzine",
       "publicados": 12,
-      "comErro": 0,
+      "comErro": 1,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cartoons.json"
       ]
