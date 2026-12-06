@@ -2,11 +2,13 @@
   "nome": "G-Force: Defensores do Espaço",
   "tmdb": "tv/13549",
   "imdb": "tt0068792",
+  "notaImdb": 7.8,
   "notaTmdb": 8.4,
-  "popularidade": 38.8,
+  "popularidade": 42.4,
   "duracao": 30,
   "classificacao": "L",
   "qualidade": "HD",
+  "votosImdb": 957,
   "capa": "https://image.tmdb.org/t/p/original/qWRj8MoJyDFvJQ019MIMK7nZGft.jpg",
   "banner": "https://image.tmdb.org/t/p/original/cBUFwjc7tpbLZKh4uG1IhkZUuiX.jpg",
   "previa": "https://image.tmdb.org/t/p/original/cBUFwjc7tpbLZKh4uG1IhkZUuiX.jpg",
@@ -25,6 +27,7 @@
   "temporadas": [
     {
       "numero": 1,
+      "capa": "https://image.tmdb.org/t/p/w500/oshNYObe39jUKu2Ar2aoddRNSSs.jpg",
       "episodios": [
         {
           "numero": 1,
@@ -294,6 +297,7 @@
     },
     {
       "numero": 2,
+      "capa": "https://image.tmdb.org/t/p/w500/vylGDy421GZjEqfDE7h0kASuc2H.jpg",
       "episodios": [
         {
           "numero": 25,
@@ -558,6 +562,7 @@
     },
     {
       "numero": 3,
+      "capa": "https://image.tmdb.org/t/p/w500/llyoQtCvAHJ5ShlHsHnYAix6sgF.jpg",
       "episodios": [
         {
           "numero": 16,
