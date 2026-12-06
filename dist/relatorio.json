@@ -1,16 +1,11 @@
 {
-  "geradoEm": "2026-12-06T05:57:17.559Z",
+  "geradoEm": "2026-12-06T05:58:50.549Z",
   "colecoes": [
     {
       "colecao": "cartoons",
       "total": 13,
-      "publicados": 12,
-      "erros": [
-        {
-          "caminho": "conteudo/cartoons/homem-de-ferro.json",
-          "msg": "Coloque o link do vídeo ou adicione temporadas/episódios"
-        }
-      ],
+      "publicados": 13,
+      "erros": [],
       "avisos": []
     },
     {
