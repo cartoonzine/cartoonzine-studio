@@ -1,17 +1,12 @@
 {
-  "geradoEm": "2026-12-06T04:07:30.311Z",
+  "geradoEm": "2026-12-06T04:13:10.912Z",
   "colecoes": [
     {
       "colecao": "cartoons",
       "total": 7,
       "publicados": 7,
       "erros": [],
-      "avisos": [
-        {
-          "caminho": "conteudo/cartoons/dom-pixote.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        }
-      ]
+      "avisos": []
     },
     {
       "colecao": "animes",
