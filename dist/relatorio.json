@@ -1,12 +1,17 @@
 {
-  "geradoEm": "2026-12-06T06:48:45.058Z",
+  "geradoEm": "2026-12-06T06:55:42.027Z",
   "colecoes": [
     {
       "colecao": "cartoons",
-      "total": 13,
+      "total": 14,
       "publicados": 13,
       "erros": [],
-      "avisos": []
+      "avisos": [
+        {
+          "caminho": "conteudo/cartoons/kirby-right-back-at-ya.json",
+          "msg": "rascunho (_rascunho: true) — não publicado"
+        }
+      ]
     },
     {
       "colecao": "animes",
