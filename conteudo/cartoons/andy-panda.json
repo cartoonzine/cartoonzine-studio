@@ -1,0 +1,218 @@
+{
+  "nome": "Andy Panda",
+  "tmdb": "movie/236555",
+  "imdb": "tt0146432",
+  "notaImdb": 6.2,
+  "notaTmdb": 8.5,
+  "popularidade": 0.5,
+  "duracao": 7,
+  "votosImdb": 62,
+  "capa": "https://static.wikia.nocookie.net/walterlantz/images/2/29/Four_Color_25.jpg/revision/latest?cb=20200918060910",
+  "banner": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fc%2Fcb525b2a0e%2Fcfd38908bc26c914a313cdac95bc5fc0.jpg",
+  "previa": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fc%2Fcb525b2a0e%2Fcfd38908bc26c914a313cdac95bc5fc0.jpg",
+  "descricao": "O pai de Andy se mete a reformar o telhado da casa da familia, só que ele vai ver o quanto essa missão é impossivel graças a um pelicano folgado.",
+  "ano": 1941,
+  "generos": [
+    "Animação"
+  ],
+  "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 58,
+  "temporadas": [
+    {
+      "numero": 1,
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "Andy Panda - 100 pigmeus e Andy Panda",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20100%20pigmeus%20e%20Andy%20Panda%20-%201940.mp4"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Andy Panda - A horta do Andy HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20A%20horta%20do%20Andy%20(1942)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Andy Panda - A maçã do Andy Completo",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20A%20ma%C3%A7%C3%A3%20do%20Andy%20(1946)%20Completo.mp4"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Andy Panda - A volta do ratinho",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20A%20volta%20do%20ratinho%20-%201946.mp4"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Andy Panda - Adeus, Senhor Traça HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Adeus%2C%20Senhor%20Tra%C3%A7a%20(1942)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Andy Panda - Andy cercando frangos HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Andy%20cercando%20frangos%20(1943)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "Andy Panda - Andy Panda entra numa fria",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Andy%20Panda%20entra%20numa%20fria.mp4"
+          ]
+        },
+        {
+          "numero": 8,
+          "titulo": "Andy Panda - As ratoeiras HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20As%20ratoeiras%20(1941)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 9,
+          "titulo": "Andy Panda - Cabana encrencada HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Cabana%20encrencada%20(1942)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 10,
+          "titulo": "Andy panda - Casa maluca HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20panda%20-%20Casa%20maluca%20(1940)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 11,
+          "titulo": "Andy Panda - Corvo maluco HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Corvo%20maluco%20(1945)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 12,
+          "titulo": "Andy Panda - Gato escaldado HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Gato%20escaldado%20(1941)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 13,
+          "titulo": "Andy Panda - Imposto pra cachorro",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Imposto%20pra%20cachorro%20-%201948.mp4"
+          ]
+        },
+        {
+          "numero": 14,
+          "titulo": "Andy Panda - Mamãe pelicano HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Mam%C3%A3e%20pelicano%20(1948)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 15,
+          "titulo": "Andy Panda - O aprendiz de ferreiro HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20O%20aprendiz%20de%20ferreiro%20(1942)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 16,
+          "titulo": "Andy Panda - O Maestro",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20O%20Maestro%20-%201947.mp4"
+          ]
+        },
+        {
+          "numero": 17,
+          "titulo": "Andy Panda - O poeta e o campones",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20O%20poeta%20e%20o%20campones%20-%201946.mp4"
+          ]
+        },
+        {
+          "numero": 18,
+          "titulo": "Andy Panda - Ô praga de praga! HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20%C3%94%20praga%20de%20praga!%20(1946)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 19,
+          "titulo": "Andy Panda - Peixe frito",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Peixe%20frito%20-%201944.mp4"
+          ]
+        },
+        {
+          "numero": 20,
+          "titulo": "Andy Panda - Pintor e maluco",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Pintor%20e%20maluco%20-%201944.mp4"
+          ]
+        },
+        {
+          "numero": 21,
+          "titulo": "Andy Panda - pó HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20p%C3%B3%20(1941)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 22,
+          "titulo": "Andy Panda - Presente de aniversario",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Presente%20de%20aniversario%20-%201949.mp4"
+          ]
+        },
+        {
+          "numero": 23,
+          "titulo": "Andy Panda - vai à pesca HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20vai%20%C3%A0%20pesca%20(1940)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 24,
+          "titulo": "Pica Pau e Andy Panda - O Fila Boia",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Pica%20Pau%20e%20Andy%20Panda%20-%20O%20Fila%20Boia.mp4"
+          ]
+        },
+        {
+          "numero": 25,
+          "titulo": "Pica Pau e Andy Panda - O Pica-Pau ataca novamente HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Pica%20Pau%20e%20Andy%20Panda%20-%20O%20Pica-Pau%20ataca%20novamente%20(1940)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 26,
+          "titulo": "Pica Pau e Andy Panda - Trechos Musicais de Chopin",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Pica%20Pau%20e%20Andy%20Panda%20-%20Trechos%20Musicais%20de%20Chopin.mp4"
+          ]
+        },
+        {
+          "numero": 27,
+          "titulo": "Pica-Pau - Abertura e Encerramento",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/Andy%20Panda/Pica-Pau%20-%20Abertura%20e%20Encerramento.mp4"
+          ]
+        }
+      ]
+    }
+  ],
+  "_tmdbPorBusca": true
+}
