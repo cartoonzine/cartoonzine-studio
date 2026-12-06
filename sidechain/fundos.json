@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "em": "2026-12-05T07:10:58.773Z",
+ "em": "2026-12-06T04:11:48.403Z",
  "itens": {
   "animes|s|3d kanojo real girl": {
    "fundoImagem": "banner",
@@ -134,7 +134,8 @@
    "bannerOk": true
   },
   "animes|s|a livid lady s guide to getting even how i crushed my homeland with my mighty grimoires": {
-   "posFundo": 15
+   "posFundo": 12,
+   "bannerOk": true
   },
   "animes|s|a luz do futuro": {
    "posFundo": 0,
@@ -310,7 +311,8 @@
    "bannerOk": true
   },
   "animes|s|akkun to kanojo": {
-   "posFundo": 51
+   "posFundo": 21,
+   "bannerOk": true
   },
   "animes|s|akudama drive": {
    "posFundo": 0,
@@ -349,10 +351,14 @@
    "bannerOk": true
   },
   "animes|s|ambient swim": {
-   "posFundo": 25
+   "fundoImagem": "banner",
+   "posFundo": 12,
+   "bannerOk": true
   },
   "animes|s|ame iro cocoa": {
-   "posFundo": 0
+   "fundoImagem": "banner",
+   "posFundo": 5,
+   "bannerOk": true
   },
   "animes|s|ameku m d doctor detective": {
    "posFundo": 2,
@@ -382,7 +388,52 @@
    "bannerOk": true
   },
   "animes|s|anitore ex": {
-   "posFundo": 85
+   "fundoImagem": "banner",
+   "posFundo": 95,
+   "bannerOk": true
+  },
+  "animes|s|a noiva do antigo mago o menino do oeste e o cavaleiro da tempestade azul": {
+   "posFundo": 30,
+   "bannerOk": true
+  },
+  "animes|s|akuyaku reijou nanode last boss wo kattemimashita": {
+   "posFundo": 7,
+   "bannerOk": true
+  },
+  "animes|s|anne shirley": {
+   "fundoImagem": "banner",
+   "posFundo": 5,
+   "bannerOk": true
+  },
+  "animes|s|ano natsu de matteru": {
+   "fundoImagem": "banner",
+   "posFundo": 40,
+   "bannerOk": true
+  },
+  "animes|s|anyway i m falling in love with you": {
+   "fundoImagem": "banner",
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|ao no orchestra": {
+   "fundoImagem": "banner",
+   "posFundo": 14,
+   "bannerOk": true
+  },
+  "animes|s|ao chan can t study": {
+   "fundoImagem": "banner",
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|aoashi": {
+   "fundoImagem": "banner",
+   "posFundo": 0,
+   "bannerOk": true
+  },
+  "animes|s|aoki hagane no arpeggio ars nova": {
+   "fundoImagem": "banner",
+   "posFundo": 46,
+   "bannerOk": true
   }
  }
 }
