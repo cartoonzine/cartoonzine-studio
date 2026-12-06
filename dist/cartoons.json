@@ -3,6 +3,125 @@
  "nome": "Cartoons",
  "items": [
   {
+   "title": "As Aventuras de Charlie Chan",
+   "desc": "As Aventuras de Charlie Chan (The Amazing Chan and the Chan Clan, no original em inglês) é um desenho com produção Hanna-Barbera. Estreou em 1972 e teve 16 episódios. Baseado nas histórias famosas do detetive chinês Charlie Chan.",
+   "year": 1972,
+   "genre": [
+    "Animação"
+   ],
+   "brand": "Hanna-Barbera",
+   "added": "2026-12-06",
+   "bannerlogo": "https://image.tmdb.org/t/p/w500/1caz4OkgqZQq4sDfKiVi3vr31tk.png",
+   "logo": "https://image.tmdb.org/t/p/w500/1caz4OkgqZQq4sDfKiVi3vr31tk.png",
+   "bgImg": "banner",
+   "bgPosY": 6,
+   "studio": "cartoons/as-aventuras-de-charlie-chan",
+   "thumb": "https://image.tmdb.org/t/p/w500/zfz8Utx90R1QuFIKc4mGIflh6ig.jpg",
+   "bannerThumb": "https://i.pinimg.com/originals/20/47/a6/2047a6fee22a33cf4ffb31d7153c1c05.jpg",
+   "audio": "Dublado",
+   "imdbId": "tt0068037",
+   "imdbRating": 6.3,
+   "imdbVotes": 290,
+   "tmdbId": 10347,
+   "tmdbTipo": "tv",
+   "tmdbPorNome": true,
+   "rating": 6.3,
+   "age": "L",
+   "popularity": 3.5,
+   "runtime": 30,
+   "audios": [
+    "dublado"
+   ],
+   "qualidadeMax": "HD",
+   "seasons": [
+    {
+     "season": 1,
+     "episodes": [
+      {
+       "episode": 1,
+       "title": "01 The Crown Jewel Caper (O Roubo das Jóias da Coroa)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/01%20The%20Crown%20Jewel%20Caper%20(O%20Roubo%20das%20J%C3%B3ias%20da%20Coroa).mp4"
+      },
+      {
+       "episode": 2,
+       "title": "02 To Catch a Pitcher (Apuros de um Artileiro)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/02%20To%20Catch%20a%20Pitcher%20(Apuros%20de%20um%20Artileiro).mp4"
+      },
+      {
+       "episode": 3,
+       "title": "03 Will the Real Charlie Chan Please Stand Up (O Verdadeiro Chan, queira levantar-se)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/03%20Will%20the%20Real%20Charlie%20Chan%20Please%20Stand%20Up%20(O%20Verdadeiro%20Chan%2C%20queira%20levantar-se).mp4"
+      },
+      {
+       "episode": 4,
+       "title": "04 The Phantom Sea Thief (O Ladrão do Mar dos Fantasmas)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/04%20The%20Phantom%20Sea%20Thief%20(O%20Ladr%C3%A3o%20do%20Mar%20dos%20Fantasmas).mp4"
+      },
+      {
+       "episode": 5,
+       "title": "05 Eye of the Idol (O Olho do Ídolo)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/05%20Eye%20of%20the%20Idol%20(O%20Olho%20do%20%C3%8Ddolo).mp4"
+      },
+      {
+       "episode": 6,
+       "title": "06 The Fat Lady Caper (O Roubo da Senhora Gorda)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/06%20The%20Fat%20Lady%20Caper%20(O%20Roubo%20da%20Senhora%20Gorda).mp4"
+      },
+      {
+       "episode": 7,
+       "title": "07 Captain Kidd's Doubloons (Os Dobrões do Capitão Kid)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/07%20Captain%20Kidd's%20Doubloons%20(Os%20Dobr%C3%B5es%20do%20Capit%C3%A3o%20Kid).mp4"
+      },
+      {
+       "episode": 8,
+       "title": "08 The Bronze Idol (O Ídolo de Bronze)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/08%20The%20Bronze%20Idol%20(O%20%C3%8Ddolo%20de%20Bronze).mp4"
+      },
+      {
+       "episode": 9,
+       "title": "09 Double Trouble (Encrenca Dupla)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/09%20Double%20Trouble%20(Encrenca%20Dupla).mp4"
+      },
+      {
+       "episode": 10,
+       "title": "10 The Great Illusionist Caper (A Grande Ilusão)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/10%20The%20Great%20Illusionist%20Caper%20(A%20Grande%20Ilus%C3%A3o).mp4"
+      },
+      {
+       "episode": 11,
+       "title": "11 The Mummy's Tomb (O Túmulo da Múmia)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/11%20The%20Mummy's%20Tomb%20(O%20T%C3%BAmulo%20da%20M%C3%BAmia).mp4"
+      },
+      {
+       "episode": 12,
+       "title": "12 The Mardi Gras Caper (O Roubo do Carnaval)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/12%20The%20Mardi%20Gras%20Caper%20(O%20Roubo%20do%20Carnaval).mp4"
+      },
+      {
+       "episode": 13,
+       "title": "13 The Gypsy Caper (O Roubo Cigano)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/13%20The%20Gypsy%20Caper%20(O%20Roubo%20Cigano).mp4"
+      },
+      {
+       "episode": 14,
+       "title": "14 The Greek Caper (O Ladrão Grego)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/14%20The%20Greek%20Caper%20(O%20Ladr%C3%A3o%20Grego).mp4"
+      },
+      {
+       "episode": 15,
+       "title": "15 White Elephant (O Elefante Branco)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/15%20White%20Elephant%20(O%20Elefante%20Branco).mp4"
+      },
+      {
+       "episode": 16,
+       "title": "16 Scotland Yard (O Clan Chan na Scotland Yard)",
+       "url": "https://archive.org/download/as-aventuras-de-charlie-chan_-hd-_remasterizado/16%20Scotland%20Yard%20(O%20Clan%20Chan%20na%20Scotland%20Yard).mp4"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "As Aventuras do Super Mario Bros. 3",
    "desc": "É uma Lenda Inesquecivel, todos achavam que o Rei Koopa havia saido do Reino dos Cogumelos,mas ele voltou atacar,voltou com um Bando mais Terrivel que já se Viu:Os Filhos de Koopa Utilizando seus Super Poderes,Os Irmãos Mario conseguem salvar a Princessa e Derrotar a Familia Koopa",
    "year": 1990,
