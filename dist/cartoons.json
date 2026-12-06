@@ -342,6 +342,173 @@
    ]
   },
   {
+   "title": "Andy Panda",
+   "desc": "O pai de Andy se mete a reformar o telhado da casa da familia, só que ele vai ver o quanto essa missão é impossivel graças a um pelicano folgado.",
+   "year": 1941,
+   "genre": [
+    "Animação"
+   ],
+   "added": "2026-12-06",
+   "bgImg": "banner",
+   "bgPosY": 58,
+   "studio": "cartoons/andy-panda",
+   "thumb": "https://static.wikia.nocookie.net/walterlantz/images/2/29/Four_Color_25.jpg/revision/latest?cb=20200918060910",
+   "bannerThumb": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fc%2Fcb525b2a0e%2Fcfd38908bc26c914a313cdac95bc5fc0.jpg",
+   "previewThumb": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2Fc%2Fcb525b2a0e%2Fcfd38908bc26c914a313cdac95bc5fc0.jpg",
+   "imdbId": "tt0146432",
+   "imdbRating": 6.2,
+   "imdbVotes": 62,
+   "tmdbId": 236555,
+   "tmdbTipo": "movie",
+   "tmdbPorNome": true,
+   "rating": 6.2,
+   "popularity": 0.5,
+   "runtime": 7,
+   "qualidadeMax": "HD",
+   "seasons": [
+    {
+     "season": 1,
+     "episodes": [
+      {
+       "episode": 1,
+       "title": "Andy Panda - 100 pigmeus e Andy Panda",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20100%20pigmeus%20e%20Andy%20Panda%20-%201940.mp4"
+      },
+      {
+       "episode": 2,
+       "title": "Andy Panda - A horta do Andy HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20A%20horta%20do%20Andy%20(1942)%20HD.mp4"
+      },
+      {
+       "episode": 3,
+       "title": "Andy Panda - A maçã do Andy Completo",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20A%20ma%C3%A7%C3%A3%20do%20Andy%20(1946)%20Completo.mp4"
+      },
+      {
+       "episode": 4,
+       "title": "Andy Panda - A volta do ratinho",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20A%20volta%20do%20ratinho%20-%201946.mp4"
+      },
+      {
+       "episode": 5,
+       "title": "Andy Panda - Adeus, Senhor Traça HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Adeus%2C%20Senhor%20Tra%C3%A7a%20(1942)%20HD.mp4"
+      },
+      {
+       "episode": 6,
+       "title": "Andy Panda - Andy cercando frangos HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Andy%20cercando%20frangos%20(1943)%20HD.mp4"
+      },
+      {
+       "episode": 7,
+       "title": "Andy Panda - Andy Panda entra numa fria",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Andy%20Panda%20entra%20numa%20fria.mp4"
+      },
+      {
+       "episode": 8,
+       "title": "Andy Panda - As ratoeiras HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20As%20ratoeiras%20(1941)%20HD.mp4"
+      },
+      {
+       "episode": 9,
+       "title": "Andy Panda - Cabana encrencada HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Cabana%20encrencada%20(1942)%20HD.mp4"
+      },
+      {
+       "episode": 10,
+       "title": "Andy panda - Casa maluca HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20panda%20-%20Casa%20maluca%20(1940)%20HD.mp4"
+      },
+      {
+       "episode": 11,
+       "title": "Andy Panda - Corvo maluco HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Corvo%20maluco%20(1945)%20HD.mp4"
+      },
+      {
+       "episode": 12,
+       "title": "Andy Panda - Gato escaldado HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Gato%20escaldado%20(1941)%20HD.mp4"
+      },
+      {
+       "episode": 13,
+       "title": "Andy Panda - Imposto pra cachorro",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Imposto%20pra%20cachorro%20-%201948.mp4"
+      },
+      {
+       "episode": 14,
+       "title": "Andy Panda - Mamãe pelicano HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Mam%C3%A3e%20pelicano%20(1948)%20HD.mp4"
+      },
+      {
+       "episode": 15,
+       "title": "Andy Panda - O aprendiz de ferreiro HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20O%20aprendiz%20de%20ferreiro%20(1942)%20HD.mp4"
+      },
+      {
+       "episode": 16,
+       "title": "Andy Panda - O Maestro",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20O%20Maestro%20-%201947.mp4"
+      },
+      {
+       "episode": 17,
+       "title": "Andy Panda - O poeta e o campones",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20O%20poeta%20e%20o%20campones%20-%201946.mp4"
+      },
+      {
+       "episode": 18,
+       "title": "Andy Panda - Ô praga de praga! HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20%C3%94%20praga%20de%20praga!%20(1946)%20HD.mp4"
+      },
+      {
+       "episode": 19,
+       "title": "Andy Panda - Peixe frito",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Peixe%20frito%20-%201944.mp4"
+      },
+      {
+       "episode": 20,
+       "title": "Andy Panda - Pintor e maluco",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Pintor%20e%20maluco%20-%201944.mp4"
+      },
+      {
+       "episode": 21,
+       "title": "Andy Panda - pó HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20p%C3%B3%20(1941)%20HD.mp4"
+      },
+      {
+       "episode": 22,
+       "title": "Andy Panda - Presente de aniversario",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20Presente%20de%20aniversario%20-%201949.mp4"
+      },
+      {
+       "episode": 23,
+       "title": "Andy Panda - vai à pesca HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Andy%20Panda%20-%20vai%20%C3%A0%20pesca%20(1940)%20HD.mp4"
+      },
+      {
+       "episode": 24,
+       "title": "Pica Pau e Andy Panda - O Fila Boia",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Pica%20Pau%20e%20Andy%20Panda%20-%20O%20Fila%20Boia.mp4"
+      },
+      {
+       "episode": 25,
+       "title": "Pica Pau e Andy Panda - O Pica-Pau ataca novamente HD",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Pica%20Pau%20e%20Andy%20Panda%20-%20O%20Pica-Pau%20ataca%20novamente%20(1940)%20HD.mp4"
+      },
+      {
+       "episode": 26,
+       "title": "Pica Pau e Andy Panda - Trechos Musicais de Chopin",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Pica%20Pau%20e%20Andy%20Panda%20-%20Trechos%20Musicais%20de%20Chopin.mp4"
+      },
+      {
+       "episode": 27,
+       "title": "Pica-Pau - Abertura e Encerramento",
+       "url": "https://archive.org/download/picapauesuaturma/Andy%20Panda/Pica-Pau%20-%20Abertura%20e%20Encerramento.mp4"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "As Aventuras de Charlie Chan",
    "desc": "As Aventuras de Charlie Chan (The Amazing Chan and the Chan Clan, no original em inglês) é um desenho com produção Hanna-Barbera. Estreou em 1972 e teve 16 episódios. Baseado nas histórias famosas do detetive chinês Charlie Chan.",
    "year": 1972,
