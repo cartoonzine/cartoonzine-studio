@@ -1,6 +1,5 @@
 {
   "nome": "Pica Pau e seus amigos",
-  "imdb": "tt0184175",
   "notaImdb": 7,
   "notaTmdb": 6.8,
   "popularidade": 28.1,
@@ -8,7 +7,7 @@
   "classificacao": "L",
   "qualidade": "HD",
   "votosImdb": 8358,
-  "capa": "https://m.media-amazon.com/images/M/MV5BMTA4MzRhZTgtMWNmOC00OTY3LTllNDEtYTE1MzhkMjhmNWMwXkEyXkFqcGc@._V1_.jpg",
+  "capa": "https://m.media-amazon.com/images/M/MV5BZjA2NTU5ZDQtNTNjMS00ZDgxLWE3MzUtZGViNjc2YTZhOTY5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   "banner": "https://m.media-amazon.com/images/M/MV5BMzA2YjRiYzktYmNhNC00NTE2LWIxMmYtM2IyMWJkZTM4YjFhXkEyXkFqcGc@._V1_.jpg",
   "previa": "https://m.media-amazon.com/images/M/MV5BNjc0MDljZDQtNjFkMS00YjU4LTg5MjctNjgwMmFlYTc3ZmVkXkEyXkFqcGc@._V1_.jpg",
   "descricao": "Acompanhe as aventuras de um pássaro muito engraçado e sua turma!",
@@ -20,8 +19,9 @@
   ],
   "marca": "Walter Lantz",
   "audio": "Dublado",
+  "fundoImagem": "banner",
   "bannerOk": true,
-  "posFundo": 64,
+  "posFundo": 41,
   "bannerLogo": "https://image.tmdb.org/t/p/w500/cns7dHsouZO1p4daS6WQFIIA5a3.png",
   "temporadas": [
     {
