@@ -1,12 +1,17 @@
 {
-  "geradoEm": "2026-12-06T21:07:48.636Z",
+  "geradoEm": "2026-12-06T21:09:26.628Z",
   "colecoes": [
     {
       "colecao": "cartoons",
       "total": 19,
-      "publicados": 19,
+      "publicados": 18,
       "erros": [],
-      "avisos": []
+      "avisos": [
+        {
+          "caminho": "conteudo/cartoons/mae-e-pai-as-criancas-e-o-cheiroso.json",
+          "msg": "rascunho (_rascunho: true) — não publicado"
+        }
+      ]
     },
     {
       "colecao": "animes",
