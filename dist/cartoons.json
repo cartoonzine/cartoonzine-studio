@@ -141,11 +141,13 @@
    "previewThumb": "https://image.tmdb.org/t/p/original/svdb6k42D3yRXnU0G1hwdTaxSC0.jpg",
    "audio": "Dublado",
    "imdbId": "tt0098762",
+   "imdbRating": 7,
+   "imdbVotes": 2233,
    "tmdbId": 14396,
    "tmdbTipo": "tv",
-   "rating": 7.6,
+   "rating": 7,
    "age": "L",
-   "popularity": 8.7,
+   "popularity": 9.2,
    "runtime": 11,
    "audios": [
     "dublado"
@@ -361,10 +363,12 @@
    "thumb": "https://image.tmdb.org/t/p/w500/tz66RkWHcjwR2c3nJWaDxgC4a1G.jpg",
    "bannerThumb": "https://image.tmdb.org/t/p/w1280/napJI40XqbQ4wv5zgPbJlgboEAJ.jpg",
    "imdbId": "tt0124257",
+   "imdbRating": 6,
+   "imdbVotes": 662,
    "tmdbId": 21871,
    "tmdbTipo": "tv",
-   "rating": 7,
-   "popularity": 8.4,
+   "rating": 6,
+   "popularity": 7.5,
    "runtime": 7,
    "seasons": [
     {
@@ -476,11 +480,13 @@
    "previewThumb": "https://image.tmdb.org/t/p/w1280/fE1HSYnlUlGYBdq81oLuiOnTDC7.jpg",
    "audio": "Dublado",
    "imdbId": "tt0090506",
+   "imdbRating": 7.6,
+   "imdbVotes": 12278,
    "tmdbId": 2286,
    "tmdbTipo": "tv",
-   "rating": 7.7,
+   "rating": 7.6,
    "age": "L",
-   "popularity": 34.9,
+   "popularity": 34.4,
    "runtime": 25,
    "audios": [
     "dublado"
@@ -489,86 +495,112 @@
    "seasons": [
     {
      "season": 1,
+     "poster": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg",
      "episodes": [
       {
        "episode": 1,
        "title": "Something's Going Around",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x01%20-%20Something's%20Going%20Around.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x01%20-%20Something's%20Going%20Around.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/eQAqDEO9UzpWKIzyB55VuS2dIDT.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 2,
        "title": "Three Men and an Egon",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x02%20-%20Three%20Men%20and%20an%20Egon.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x02%20-%20Three%20Men%20and%20an%20Egon.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/aNNYiOJbu9rNX15uRAsR0kcEdZC.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 3,
        "title": "The Joke's on Ray",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%204x03%20-%20The%20Joke's%20on%20Ray.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%204x03%20-%20The%20Joke's%20on%20Ray.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/qSnjwkO1Y4Pixf6eUKKI4aGVH1e.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 4,
        "title": "Elementary My Dear Winston",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x03%20-%20Elementary%20My%20Dear%20Winston.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x03%20-%20Elementary%20My%20Dear%20Winston.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/i7EuP5cLpo7Jt3oA6hduPz3utAT.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 5,
        "title": "If I Were a Witch Man",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x04%20-%20If%20I%20Were%20a%20Witch%20Man.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x04%20-%20If%20I%20Were%20a%20Witch%20Man.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/q1ScfA4bMsdqL5HAgL6urV1MXfB.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 6,
        "title": "Partners in Slime",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x05%20-%20Partners%20in%20Slime.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x05%20-%20Partners%20in%20Slime.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/jtF8KaEZU9qI5zEu48qcXYIihCN.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 7,
        "title": "Future Tense",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x06%20-%20Future%20Tense.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x06%20-%20Future%20Tense.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/40xlXcD7IU1rTvuSyWdADhCvQiU.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 8,
        "title": "Jailbusters",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x07%20-%20Jailbusters.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x07%20-%20Jailbusters.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/dB4hmlKLitP94zrm4UukGg2lGTv.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 9,
        "title": "Live! From Al Capone's Tomb",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x08%20-%20Live!%20From%20Al%20Capone's%20Tomb.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%205x08%20-%20Live!%20From%20Al%20Capone's%20Tomb.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/qmnZjnZfqdN9ah1WlZsUWK3eO9s.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 16,
        "title": "Deja Boo (30 min)",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%206x16%20-%20Deja%20Boo%20(30%20min).mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%206x16%20-%20Deja%20Boo%20(30%20min).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 17,
        "title": "Deja Boo (60 min)",
-       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%206x16%20-%20Deja%20Boo%20(60%20min).mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/Real/The%20Real%20Ghostbusters%20-%206x16%20-%20Deja%20Boo%20(60%20min).mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 18,
        "title": "Encerramento sem créditos",
-       "url": "https://archive.org/download/20230504_20230504_1356/extras/Encerramento%20sem%20cr%C3%A9ditos.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/extras/Encerramento%20sem%20cr%C3%A9ditos.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 19,
        "title": "Real Ghostbusters Promo Pilot",
-       "url": "https://archive.org/download/20230504_20230504_1356/extras/Real%20Ghostbusters%20Promo%20Pilot.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/extras/Real%20Ghostbusters%20Promo%20Pilot.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 20,
        "title": "Slimer Won't Do That - Making of The Real Ghostbusters",
-       "url": "https://archive.org/download/20230504_20230504_1356/extras/Slimer%20Won%27t%20Do%20That%20-%20Making%20of%20The%20Real%20Ghostbusters.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/extras/Slimer%20Won%27t%20Do%20That%20-%20Making%20of%20The%20Real%20Ghostbusters.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 21,
        "title": "The Real Ghostbusters Pilot Restoration Documentary.ia",
-       "url": "https://archive.org/download/20230504_20230504_1356/extras/The%20Real%20Ghostbusters%20Pilot%20Restoration%20Documentary.ia.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/extras/The%20Real%20Ghostbusters%20Pilot%20Restoration%20Documentary.ia.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       },
       {
        "episode": 22,
        "title": "The Real Ghostbusters Pilot Restoration Documentary",
-       "url": "https://archive.org/download/20230504_20230504_1356/extras/The%20Real%20Ghostbusters%20Pilot%20Restoration%20Documentary.mp4"
+       "url": "https://archive.org/download/20230504_20230504_1356/extras/The%20Real%20Ghostbusters%20Pilot%20Restoration%20Documentary.mp4",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/85ifEBbSo1Dvnkna2ep3CZvGc6C.jpg"
       }
      ]
     }
