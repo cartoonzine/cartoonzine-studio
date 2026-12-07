@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T05:20:35.920Z",
+  "geradoEm": "2026-12-07T05:24:24.860Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -94,7 +94,7 @@
     {
       "colecao": "jogos",
       "total": 1999,
-      "publicados": 96,
+      "publicados": 97,
       "erros": [],
       "avisos": [
         {
@@ -115,10 +115,6 @@
         },
         {
           "caminho": "conteudo/jogos/snes/4-nin-shougi.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/snes/46-okunen-monogatari-harukanaru-eden-e.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
@@ -7713,7 +7709,7 @@
       "porConsole": {
         "arcade": 0,
         "nes": 0,
-        "snes": 5,
+        "snes": 6,
         "n64": 0,
         "nds": 0,
         "gbc": 0,
