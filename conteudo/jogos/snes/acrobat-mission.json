@@ -7,15 +7,15 @@
   "capa": "https://cdn2.steamgriddb.com/grid/b29fe99419acc32dd62fdd12cd3cfb64.png",
   "banner": "https://cdn2.steamgriddb.com/hero/730e616453c9ed8ad0dd149bae248a41.png",
   "logo": "https://cdn2.steamgriddb.com/logo/8b1df41e4863f16ef015f9119799c65c.png",
-  "descricao": "No ano de 2100, a Terra encontra-se extremamente poluída, arrasada, tornando-se um planeta quase inabitável. Logo que a humanidade termina de concluir a sua tecnologia espacial para habitar Marte, abandonam o planeta. Mas antes de partir, os serem humanos criaram um Bio-computador para restabelecer o ecossistema da Terra, com esperança de algum dia retornarem.\r\n\r\n50 anos depois de estarem estabelecidos em Marte, surge inesperadamente uma lua artificial. Dela surgem OVNIS misteriosos e hostis que acabam atacando as colônias terrestres. Um plano é apressadamente colocado em ação para destruir a lua e sua armada espacial. Usando navios de combate de última geração identificados como Ícaro, e por ser uma tarefa quase impossível de sobreviver a um assalto direto, a missão é denominada Acrobat Mission.",
+  "descricao": "No ano de 2100, a Terra encontra-se extremamente poluída, arrasada, tornando-se um planeta quase inabitável. Logo que a humanidade termina de concluir a sua tecnologia espacial para habitar Marte, abandonam o planeta. Mas antes de partir, os serem humanos criaram um Bio-computador para restabelecer o ecossistema da Terra, com esperança de algum dia retornarem.\n\n50 anos depois de estarem estabelecidos em Marte, surge inesperadamente uma lua artificial. Dela surgem OVNIS misteriosos e hostis que acabam atacando as colônias terrestres. Um plano é apressadamente colocado em ação para destruir a lua e sua armada espacial. Usando navios de combate de última geração identificados como Ícaro, e por ser uma tarefa quase impossível de sobreviver a um assalto direto, a missão é denominada Acrobat Mission.",
   "ano": 1992,
   "generos": [
     "Shoot'em Up"
   ],
   "console": "snes",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Acrobat Mission (JP) (En).sfc",
-  "_rascunho": true,
   "_ssEm": "2026-12-07",
   "_ssRomEm": "2026-12-07",
   "_ssId": 18990,
