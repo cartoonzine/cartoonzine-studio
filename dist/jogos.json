@@ -60,6 +60,30 @@
    "core": "dos"
   },
   {
+   "title": "Albert Odyssey",
+   "desc": "Os jogadores assumem o papel de Albert, o espadachim jovem e heróico que vive em um mundo de fantasia cheio de monstros e criaturas míticas. Enquanto grande parte do mundo permanece em relativa paz após uma grande guerra muitos anos antes, uma facção militar liderada pelo mágico sombrio Globus emergiu para conquistar as nações recém-pacificadas e expandir seu império. Com a ajuda dos amigos de Albert e dos mercenários contratados, o jogador deve viajar pelo mundo e finalmente enfrentar Golbus e suas forças para evitar outro conflito em grande escala.",
+   "year": 1993,
+   "genre": [
+    "Jogos de RPG",
+    "RPG Táctico"
+   ],
+   "added": "2026-12-07",
+   "bannerlogo": "https://cdn2.steamgriddb.com/logo/21260e960c42f13c051d7d2caa49748d.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/21260e960c42f13c051d7d2caa49748d.png",
+   "bgImg": "banner",
+   "studio": "jogos/snes/albert-odyssey",
+   "url": "https://archive.org/download/CentralArquivista-SuperNintendo/Albert%20Odyssey%20(JP)%20(Rev-1).sfc",
+   "mirrors": [
+    "https://archive.org/download/CentralArquivista-SuperNintendo/Albert%20Odyssey%20(JP).sfc",
+    "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Albert%20Odyssey%20(JP)%20(US).sfc"
+   ],
+   "thumb": "https://cdn2.steamgriddb.com/grid/8019de45316c4dffbb37dd29a32e36ff.png",
+   "bannerThumb": "https://cdn2.steamgriddb.com/hero/7269066c08d020886611e61d858c7079.png",
+   "console": "snes",
+   "players": 2,
+   "core": "snes"
+  },
+  {
    "title": "Alley Cat",
    "desc": "Jogo de MS-DOS · Action, Arcade, Platform (1984), de Synapse Software Corporation. Do acervo do Internet Archive.",
    "year": 1984,

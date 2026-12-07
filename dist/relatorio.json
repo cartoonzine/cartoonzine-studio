@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T04:39:44.611Z",
+  "geradoEm": "2026-12-07T04:41:14.124Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -94,7 +94,7 @@
     {
       "colecao": "jogos",
       "total": 1999,
-      "publicados": 92,
+      "publicados": 93,
       "erros": [],
       "avisos": [
         {
@@ -259,10 +259,6 @@
         },
         {
           "caminho": "conteudo/jogos/snes/albert-odyssey-2-jashin-no-taidou.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/snes/albert-odyssey.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
@@ -7729,7 +7725,7 @@
       "porConsole": {
         "arcade": 0,
         "nes": 0,
-        "snes": 1,
+        "snes": 2,
         "n64": 0,
         "nds": 0,
         "gbc": 0,
