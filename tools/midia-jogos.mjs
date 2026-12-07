@@ -116,10 +116,19 @@ const pareceIngles = (t) => {
     const pt = (p.match(/ (de|da|do|que|e|o|um|uma|com|para|os|as|seu|sua) /g) || []).length;
     return en > pt * 1.5 && en >= 3;
 };
+// banner posto pelo robô (release midia-jogos) ou pelo SteamGridDB: o fundo do topo do app passa a usar o banner
+const bannerDoRobo = (v) => /\/releases\/download\/midia-jogos\//i.test(String(v || '')) || /^https?:\/\/([^/]*\.)?steamgriddb\.com\//i.test(String(v || ''));
+let fundoAcertado = 0;
 const fila = [];
 for (const colecao of config.colecoes) {
     if (colecao.tipo !== 'jogo' || (args.colecao && args.colecao !== colecao.id)) continue;
     for (const { caminho, item } of lerColecao(colecao).entradas) {
+        // 🎞️ jogos que já ganharam banner antes desta regra: fundo do topo = banner (sem consultar o ScreenScraper)
+        if (!simular && item.banner && !item.fundoImagem && bannerDoRobo(item.banner)) {
+            item.fundoImagem = 'banner';
+            fs.writeFileSync(path.join(RAIZ, caminho), Core.serializar(Core.normalizarItem(item, colecao)));
+            fundoAcertado++;
+        }
         if (item._travado || !item.nome) continue;
         const recente = item._ssEm && (Date.now() - Date.parse(item._ssEm)) < REFAZER_DIAS * 864e5;
         // já buscado há pouco: só volta à fila se foi encontrado e ainda não tentou a imagem da tela de prévia
@@ -128,6 +137,7 @@ for (const colecao of config.colecoes) {
     }
 }
 // nunca buscados primeiro, depois os buscados há mais tempo
+if (fundoAcertado) console.log(`🎞️ ${fundoAcertado} jogos que já tinham banner passaram a usar o banner no fundo do topo.`);
 fila.sort((a, b) => (a.item._ssEm || '').localeCompare(b.item._ssEm || ''));
 const lote = fila.slice(0, limite);
 console.log(`${fila.length} jogos na fila do ScreenScraper; vou fazer ${lote.length} agora${comVideo ? '' : ' (sem vídeo)'}.`);
@@ -183,6 +193,7 @@ for (const { caminho, colecao, item } of lote) {
         await pegar('capa', m.capa, { maxwidth: 600, maxheight: 900 }, 'capa');
         await pegar('logo', m.logo, { maxwidth: 800, maxheight: 400 }, 'logo');
         await pegar('banner', m.banner, { maxwidth: 1920, maxheight: 1080 }, 'banner');
+        if (novo.banner && novo.banner !== item.banner && !item.fundoImagem) novo.fundoImagem = 'banner';   // 🎞️ tem banner: o topo do app usa ele (não a capa)
         if (comVideo) await pegar('video', m.video, {}, 'vídeo');
         await pegar('previa', m.previa, { maxwidth: 1280, maxheight: 960 }, 'tela de prévia');
         novo._ssPreviaEm = hoje;
