@@ -716,7 +716,7 @@
   },
   {
    "title": "Alien Versus Predator",
-   "desc": "Você é um guerreiro predador no século 25. Um fabuloso monstro com um rosto feio, força bruta e grandes armas. Treinado para lutar com tudo o que a tecnologia Predator tem para oferecer. Destrua ou seja destruído! \r\n\r\nVocê veio a New Shanghai, uma cidade no planeta Vega 4, para caçar humanos, mas, em vez disso, você encontra Aliens. Poderosas bestas com duplas mandíbulas, determinadas a aniquilar qualquer um que apareça a sua frente. Você está em desvantagem, mas não quer dizer que esteja distraído. \r\n\r\nA caça é iniciada. Os drones extraterrestres, os guerreiros, os rompedores de corações e os amantes do rosto estão no seu caminho. Use seus lasers, lâminas e armas especiais de destruição para ganhar a honra pelos seus feitos. Destrua os Aliens Guardiões para avançar para o próximo nível, depois siga seu instinto primitivo para alcançar a presa final ... a Alien Rainha!",
+   "desc": "Você é um guerreiro predador no século 25. Um fabuloso monstro com um rosto feio, força bruta e grandes armas. Treinado para lutar com tudo o que a tecnologia Predator tem para oferecer. Destrua ou seja destruído! \n\nVocê veio a New Shanghai, uma cidade no planeta Vega 4, para caçar humanos, mas, em vez disso, você encontra Aliens. Poderosas bestas com duplas mandíbulas, determinadas a aniquilar qualquer um que apareça a sua frente. Você está em desvantagem, mas não quer dizer que esteja distraído. \n\nA caça é iniciada. Os drones extraterrestres, os guerreiros, os rompedores de corações e os amantes do rosto estão no seu caminho. Use seus lasers, lâminas e armas especiais de destruição para ganhar a honra pelos seus feitos. Destrua os Aliens Guardiões para avançar para o próximo nível, depois siga seu instinto primitivo para alcançar a presa final ... a Alien Rainha!",
    "year": 1993,
    "genre": [
     "Briga de rua"
@@ -724,6 +724,7 @@
    "added": "2026-12-07",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/f38869a22d6355608bd5e2897fe98574.png",
    "logo": "https://cdn2.steamgriddb.com/logo/f38869a22d6355608bd5e2897fe98574.png",
+   "bgImg": "banner",
    "studio": "jogos/snes/alien-vs-predator",
    "url": "https://archive.org/download/CentralArquivista-SuperNintendo/Alien%20vs%20Predator%20(EU).sfc",
    "mirrors": [
@@ -1276,7 +1277,7 @@
   },
   {
    "title": "Axelay",
-   "desc": "Este planeta um dia foi quieto, pacífico para viver, até que... eles chegaram...\r\n\r\nUma desconhecida raça alienígena chegou e prontamente começou a devastação. As forças defensivas remanescentes foram enviadas para tentar derrotá-la. Um sortudo ficou encarregado de pilotar a última nave já produzida: a AX-77 Axelay. Entretanto, esta espaçonave está em estágio inicial de desenvolvimento e apenas uma do seu tipo existe.\r\n\r\nEntão, saia em busca do planeta natal dos alienígenas. Com alguma sorte, você conseguirá arrancar o mal pela raiz.",
+   "desc": "Este planeta um dia foi quieto, pacífico para viver, até que... eles chegaram...\n\nUma desconhecida raça alienígena chegou e prontamente começou a devastação. As forças defensivas remanescentes foram enviadas para tentar derrotá-la. Um sortudo ficou encarregado de pilotar a última nave já produzida: a AX-77 Axelay. Entretanto, esta espaçonave está em estágio inicial de desenvolvimento e apenas uma do seu tipo existe.\n\nEntão, saia em busca do planeta natal dos alienígenas. Com alguma sorte, você conseguirá arrancar o mal pela raiz.",
    "year": 1992,
    "genre": [
     "Shoot'em Up"
@@ -1284,6 +1285,7 @@
    "added": "2026-12-07",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/07a81d45ff030b63fe2a0f375b779f09.png",
    "logo": "https://cdn2.steamgriddb.com/logo/07a81d45ff030b63fe2a0f375b779f09.png",
+   "bgImg": "banner",
    "studio": "jogos/snes/axelay",
    "url": "https://archive.org/download/CentralArquivista-SuperNintendo/Axelay%20(EU).sfc",
    "mirrors": [
