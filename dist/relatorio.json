@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T07:53:10.298Z",
+  "geradoEm": "2026-12-07T07:54:39.656Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -94,37 +94,9 @@
     {
       "colecao": "jogos",
       "total": 3872,
-      "publicados": 1999,
+      "publicados": 2038,
       "erros": [],
       "avisos": [
-        {
-          "caminho": "conteudo/jogos/nes/001-gimmick.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/001-mr-gimmick-t-eng-60hz.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/001-super-mario-bros-3.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/002-mega-man-2.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/003-mega-man-2.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/003-super-mario-bros-3.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/003-super-mario-bros.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
         {
           "caminho": "conteudo/jogos/nes/004-kirby-s-adventure.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
@@ -195,46 +167,6 @@
         },
         {
           "caminho": "conteudo/jogos/nes/009-super-mario-bros-2.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/01-battletoads.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/01-bubble-bobble.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/01-bucky-o-hare.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/01-contra.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/01-final-fantasy.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/01-gradius-ii.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/01-gyromite.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/01-metal-storm.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/01-sweet-home.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/01-teenage-mutant-ninja-turtles-ii-the-arcade-game.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
@@ -342,38 +274,6 @@
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
-          "caminho": "conteudo/jogos/nes/02-castlevania.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/02-chip-n-dale-rescue-rangers.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/02-double-dragon-ii-the-revenge.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/02-mega-man-3.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/02-recca-pure-alt-title-screen-v1-sliver-x.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/02-river-city-ransom.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/02-silver-surfer.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/02-vice-project-doom.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
           "caminho": "conteudo/jogos/nes/020-gradius-ii.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
@@ -467,38 +367,6 @@
         },
         {
           "caminho": "conteudo/jogos/nes/029-ufouria-the-saga.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/03-bubble-bobble.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/03-chip-n-dale-rescue-rangers.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/03-contra.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/03-crisis-force.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/03-ducktales.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/03-gargoyle-s-quest-ii.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/03-journey-to-silius.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/03-ninja-gaiden.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
@@ -607,18 +475,6 @@
         },
         {
           "caminho": "conteudo/jogos/nes/039-moon-crystal.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/04-bubble-bobble.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/04-chip-n-dale-rescue-rangers.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/04-ghosts-n-goblins.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
@@ -2319,18 +2175,6 @@
         },
         {
           "caminho": "conteudo/jogos/nes/1989-12-willow.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/2ddk-blaster-master.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/3-d-worldrunner.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/nes/3-in-1-supergun.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
@@ -7592,7 +7436,7 @@
       ],
       "porConsole": {
         "arcade": 0,
-        "nes": 0,
+        "nes": 39,
         "snes": 1908,
         "n64": 0,
         "nds": 0,
