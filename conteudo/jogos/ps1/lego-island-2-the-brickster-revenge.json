@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/LEGO%20Island%202%20-%20The%20Brickster%20Revenge%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "LEGO Island 2 - The Brickster Revenge (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

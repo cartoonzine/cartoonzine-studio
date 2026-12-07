@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/Marvel%20Super%20Heroes%20vs%20Street%20Fighter%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "Marvel Super Heroes vs Street Fighter (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

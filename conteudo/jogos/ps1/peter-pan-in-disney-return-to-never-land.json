@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/Peter%20Pan%20in%20Disney%20Return%20to%20Never%20Land%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "Peter Pan in Disney Return to Never Land (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

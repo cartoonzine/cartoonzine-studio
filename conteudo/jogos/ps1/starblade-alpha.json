@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/Starblade%20Alpha%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "Starblade Alpha (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

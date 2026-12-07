@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/Yu-Gi-Oh!%20Forbidden%20Memories%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "Yu-Gi-Oh! Forbidden Memories (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

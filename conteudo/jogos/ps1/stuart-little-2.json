@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/Stuart%20Little%202%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "Stuart Little 2 (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

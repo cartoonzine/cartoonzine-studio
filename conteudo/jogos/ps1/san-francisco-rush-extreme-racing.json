@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/San%20Francisco%20Rush%20-%20Extreme%20Racing%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "San Francisco Rush - Extreme Racing (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

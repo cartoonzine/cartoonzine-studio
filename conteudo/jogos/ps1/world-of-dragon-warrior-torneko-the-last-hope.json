@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/World%20of%20Dragon%20Warrior%20-%20Torneko%20-%20The%20Last%20Hope%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "World of Dragon Warrior - Torneko - The Last Hope (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

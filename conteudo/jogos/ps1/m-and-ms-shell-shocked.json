@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/M%20and%20Ms%20-%20Shell%20Shocked%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "M and Ms - Shell Shocked (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

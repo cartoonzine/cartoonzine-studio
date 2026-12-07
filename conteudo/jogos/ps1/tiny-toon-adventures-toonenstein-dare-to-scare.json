@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/Tiny%20Toon%20Adventures%20-%20Toonenstein%20-%20Dare%20to%20Scare!%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "Tiny Toon Adventures - Toonenstein - Dare to Scare! (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

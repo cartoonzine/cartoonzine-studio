@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/X-Men%20-%20Children%20of%20the%20Atom%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "X-Men - Children of the Atom (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

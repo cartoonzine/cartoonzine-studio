@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/NFL%20GameDay%202000%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "NFL GameDay 2000 (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/The%20Quaddle%20Family%20Mysteries%201%20-%20The%20Case%20of%20the%20Scarce%20Scarab%20-%20Lobby%20-%20Kitchen%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "The Quaddle Family Mysteries 1 - The Case of the Scarce Scarab - Lobby - Kitchen (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

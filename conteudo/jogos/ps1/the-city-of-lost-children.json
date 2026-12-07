@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/The%20City%20of%20Lost%20Children%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "The City of Lost Children (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

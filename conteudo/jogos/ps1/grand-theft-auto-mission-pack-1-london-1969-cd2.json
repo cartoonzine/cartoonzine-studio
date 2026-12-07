@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/Grand%20Theft%20Auto%20-%20Mission%20Pack%201%20-%20London%201969%20(US)%20-%20CD2.chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "Grand Theft Auto - Mission Pack 1 - London 1969 (US) - CD2.chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

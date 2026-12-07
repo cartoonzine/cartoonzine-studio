@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/The%20Quaddle%20Family%20Mysteries%202%20-%20The%20Case%20of%20the%20Scarce%20Scarab%20-%20Garden%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "The Quaddle Family Mysteries 2 - The Case of the Scarce Scarab - Garden (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

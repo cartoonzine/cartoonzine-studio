@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/Bratz%20-%20Dress%20Up%2C%20Get%20Down%20and%20Be%20a%20Bratz%20Superstar!%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "Bratz - Dress Up, Get Down and Be a Bratz Superstar! (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

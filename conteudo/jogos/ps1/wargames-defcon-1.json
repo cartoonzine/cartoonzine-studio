@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/WarGames%20-%20Defcon%201%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "WarGames - Defcon 1 (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

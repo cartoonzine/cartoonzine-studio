@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/No%20One%20Can%20Stop%20Mr.%20Domino%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "No One Can Stop Mr. Domino (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

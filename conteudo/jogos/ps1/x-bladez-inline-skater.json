@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/X-Bladez%20-%20Inline%20Skater%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "X-Bladez - Inline Skater (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

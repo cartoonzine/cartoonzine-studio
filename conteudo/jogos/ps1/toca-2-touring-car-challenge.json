@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/TOCA%202%20Touring%20Car%20Challenge%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "TOCA 2 Touring Car Challenge (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

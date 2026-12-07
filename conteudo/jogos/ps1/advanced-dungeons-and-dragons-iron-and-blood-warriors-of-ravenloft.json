@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/Advanced%20Dungeons%20and%20Dragons%20-%20Iron%20and%20Blood%20-%20Warriors%20of%20Ravenloft%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "Advanced Dungeons and Dragons - Iron and Blood - Warriors of Ravenloft (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

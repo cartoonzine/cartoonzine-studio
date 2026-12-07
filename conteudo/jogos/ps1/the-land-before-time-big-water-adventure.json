@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/The%20Land%20Before%20Time%20-%20Big%20Water%20Adventure%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "The Land Before Time - Big Water Adventure (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

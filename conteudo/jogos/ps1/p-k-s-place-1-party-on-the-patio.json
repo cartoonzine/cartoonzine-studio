@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/P.K.s%20Place%201%20-%20Party%20on%20the%20Patio!%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "P.K.s Place 1 - Party on the Patio! (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

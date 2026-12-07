@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/The%20Incredible%20Hulk%20-%20The%20Pantheon%20Saga%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "The Incredible Hulk - The Pantheon Saga (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

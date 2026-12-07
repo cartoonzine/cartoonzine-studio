@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/LEGO%20Racers%20(US).chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "LEGO Racers (US).chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }

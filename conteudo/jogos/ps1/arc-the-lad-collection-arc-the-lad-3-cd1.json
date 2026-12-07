@@ -4,7 +4,8 @@
     "https://archive.org/download/PS1_US_CHD_Arquivista/Arc%20the%20Lad%20Collection%20-%20Arc%20the%20Lad%203%20(US)%20-%20CD1.chd"
   ],
   "console": "ps1",
+  "licenca": "livre",
+  "controles": "gamepad",
   "_romArquivo": "Arc the Lad Collection - Arc the Lad 3 (US) - CD1.chd",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_nomeDoArquivo": true
 }
