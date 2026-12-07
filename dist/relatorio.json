@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T04:02:21.184Z",
+  "geradoEm": "2026-12-07T04:39:44.611Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -94,7 +94,7 @@
     {
       "colecao": "jogos",
       "total": 1999,
-      "publicados": 91,
+      "publicados": 92,
       "erros": [],
       "avisos": [
         {
@@ -415,10 +415,6 @@
         },
         {
           "caminho": "conteudo/jogos/snes/ashita-no-joe.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/snes/assault-suits-valken.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
@@ -7733,7 +7729,7 @@
       "porConsole": {
         "arcade": 0,
         "nes": 0,
-        "snes": 0,
+        "snes": 1,
         "n64": 0,
         "nds": 0,
         "gbc": 0,

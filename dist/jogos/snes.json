@@ -1,5 +1,29 @@
 {
  "console": "snes",
  "nome": "Super Nintendo",
- "games": []
+ "games": [
+  {
+   "title": "Cybernator",
+   "desc": "No futuro, as reservas de combustíveis fósseis estão escaças e tem início uma guerra pelo controle destas reservas e da Lua pelas duas grandes potências da Terra, a Federação e Axis, que possuem a capacidade de construir estações espaciais gigantes e armas de destruição em massa.\n\nNosso protagonista é Jake, soldado convocado como piloto de um dos mechas da Federação, e iremos &quot;acompanhar&quot; seus esforços para cumprir seus objetivos e dar um fim na guerra.",
+   "year": 1993,
+   "genre": [
+    "Shoot'em Up"
+   ],
+   "added": "2026-12-07",
+   "bannerlogo": "https://cdn2.steamgriddb.com/logo/8c87898e670d3f3a3647a118eb56e030.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/8c87898e670d3f3a3647a118eb56e030.png",
+   "bgImg": "banner",
+   "studio": "jogos/snes/assault-suits-valken",
+   "url": "https://archive.org/download/CentralArquivista-SuperNintendo/Assault%20Suits%20Valken%20(US).sfc",
+   "mirrors": [
+    "https://archive.org/download/CentralArquivista-SuperNintendo/Assault%20Suits%20Valken%20(WR)%20(En)%20(Switch).sfc",
+    "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Assault%20Suits%20Valken%20(FastRom)%20(WR)%20(En)%20(Switch).sfc"
+   ],
+   "thumb": "https://cdn2.steamgriddb.com/grid/30630b7fdf19e078d2fd67249d73328e.png",
+   "bannerThumb": "https://cdn2.steamgriddb.com/hero/109a44b224f37495f1e879070e9de39e.png",
+   "console": "snes",
+   "players": 1,
+   "core": "snes"
+  }
+ ]
 }
