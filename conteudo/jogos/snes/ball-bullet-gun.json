@@ -3,8 +3,21 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Ball%20Bullet%20Gun%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d6650a4262a5626e198f8b2f8d448d3d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/72a87624b070777d921f93d24d0075ac.png",
+  "descricao": "Ball Bullet Gun para o SNES é um jogo de guerra onde você tem que provar suas habilidades de estratégia para sobreviver a cada rodada que você impôs! Então, isso leva seu controle remoto e prepare-se!",
+  "ano": 1995,
+  "generos": [
+    "Simulação",
+    "Estratégia"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Ball Bullet Gun (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38594,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

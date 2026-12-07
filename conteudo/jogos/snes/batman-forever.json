@@ -6,8 +6,21 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Batman%20Forever%20(US)%20(Rev-1).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Batman%20Forever%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5b6ede1e3399ffda9699a70ecf9dfc3d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/141fb4ce29ac97faa9486e95765dbb92.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/23038c01c7e628d1eec505640a5a8472.png",
+  "descricao": "Batman Forever é um baseado no filme de 1995. Os bandidos desta vez são o Charada e o Duas-Caras.\n\nEste jogo é um híbrido usual de plataforma de rolagem lateral e lutador individual. Você percorre níveis que incluem alguns elementos de salto de plataforma, mas normalmente enfrenta oponentes um de cada vez, como em um jogo de luta. O seu arsenal inclui muitos acessórios e uma coleção de movimentos de luta desencadeados com combinações especiais de botões.\n\nOs gráficos foram renderizados completamente com atores e objetos digitalizados, mas nenhum dos atores do filme aparece no jogo.",
+  "ano": 1995,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Batman Forever (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2245,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

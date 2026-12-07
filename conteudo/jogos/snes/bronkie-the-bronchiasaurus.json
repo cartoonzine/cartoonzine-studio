@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bronkie%20the%20Bronchiasaurus%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e576423831e043f7928d9ac113abbe6f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4839a43dc50ce05c5ae9a62a2e6aaa56.png",
   "console": "snes",
   "_romArquivo": "Bronkie the Bronchiasaurus (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

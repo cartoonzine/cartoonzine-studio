@@ -1,10 +1,21 @@
 {
-  "nome": "Bakukyuu Renpatsu!! Super B-Daman",
+  "nome": "Bakukyuu Renpatsu!! Super B-daman",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bakukyuu%20Renpatsu!!%20Super%20B-Daman%20(JP).sfc"
   ],
+  "logo": "https://cdn2.steamgriddb.com/logo/52615a59ed54eaabc4c63d946d02a14a.png",
+  "descricao": "Quebra-cabeça onde você explora mundos diferentes usando e personalizando seu B-Daman, usando bombas com precisão para limpar cada estágio em um único tiro.",
+  "ano": 1997,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Bakukyuu Renpatsu!! Super B-Daman (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38591,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

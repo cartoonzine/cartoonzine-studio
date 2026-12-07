@@ -1,11 +1,25 @@
 {
-  "nome": "Air Management - Oozora ni Kakeru",
+  "nome": "Aerobiz",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Air%20Management%20-%20Oozora%20ni%20Kakeru%20(JP)%20(Rev-1).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Air%20Management%20-%20Oozora%20ni%20Kakeru%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/96a0c51f8cc486d9259f7f1868cef588.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/476be578f695c37d2144ab356f7c58ca.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e129a878f7b0e5aa9ac09e0282f64ea6.png",
+  "descricao": "Você é o CEO de uma companhia aérea. Seu objetivo é se tornar a companhia aérea de maior sucesso no mundo, conectando todas as 22 cidades com rotas aéreas, mantendo o lucro e atendendo a cota de passageiros exigida. Se você não conseguir obter lucro por um ano ou cumprir as condições de vitória em 32 anos, perderá. Algumas decisões estratégicas que você deve tomar incluem negociar rotas ao ar livre, comprar ou vender aeronaves, investir em filiais e hotéis, anunciar sua companhia aérea e definir orçamentos. Você também deve prestar atenção às estatísticas, como relatórios de vendas trimestrais e anuais, além de dados da cidade. Eventos mundiais também afetam sua companhia aérea, de desastres naturais a guerras e até mesmo os jogos olímpicos, que afetarão quantos passageiros você recebe. Todos os aviões do jogo são baseados em aeronaves da vida real, como o Boeing 747 e o Concorde.",
+  "ano": 1993,
+  "generos": [
+    "Simulação",
+    "Construção e Gestão"
+  ],
   "console": "snes",
+  "jogadores": 4,
   "_romArquivo": "Air Management - Oozora ni Kakeru (JP) (Rev-1).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2727,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

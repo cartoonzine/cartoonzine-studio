@@ -1,10 +1,23 @@
 {
-  "nome": "All-American Championship Football",
+  "nome": "Sports Illustrated Championship Football & Baseball",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/All-American%20Championship%20Football%20(EU).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/595c4309fc310420789d3008b048f9a8.png",
+  "descricao": "Sports Illustrated: Championship Football & Baseball (conhecido na Europa como All-American Championship Football) é um videogame de esportes multiplataforma licenciado pela principal revista de esportes, Sports Illustrated, que apresenta jogos de futebol americano e beisebol.\r\nNo modo de futebol americano, os jogadores podem jogar uma temporada completa de 16 jogos mais playoffs com 90 jogadores diferentes para ambas as equipes. \r\nO modo de beisebol oferece aos jogadores 28 times não licenciados, além de várias jogadas ofensivas e defensivas.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano",
+    "Esporte / Baseball"
+  ],
   "console": "snes",
+  "jogadores": 4,
   "_romArquivo": "All-American Championship Football (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 19195,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

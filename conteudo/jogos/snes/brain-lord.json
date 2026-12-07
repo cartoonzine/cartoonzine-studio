@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Brain%20Lord%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Brain%20Lord%20(US)%20(BR).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/890d23c597788f5709f0ae604b3f3984.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/92d96da583b3bf0ca7d61ab3b3aba04b.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/b0d548f7305cd67796e7cd37471d6ac6.png",
   "console": "snes",
   "_romArquivo": "Brain Lord (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

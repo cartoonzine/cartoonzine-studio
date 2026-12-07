@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Blackthorne%20-%20Fukushuu%20no%20Kuroki%20Toge%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7f8253ea992b9f2435365ca8a1602e82.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/38db3aed920cf82ab059bfccbd02be6a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6c530aae768250b8d9c3c908a13ee287.png",
   "console": "snes",
   "_romArquivo": "Blackthorne - Fukushuu no Kuroki Toge (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

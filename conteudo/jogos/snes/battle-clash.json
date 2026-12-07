@@ -4,8 +4,21 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battle%20Clash%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battle%20Clash%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b0240dc618195787f8670fb99d50768c.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/9959ffe4dedb8041d94c104e6e39b1cf.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/e7bfb0c040c06cc3229f9c11659ea648.png",
+  "descricao": "Battle Clash é um jogo que usa o periférico Super Scope. Neste jogo, você luta em uma versão futurista do mundo como um guerreiro chamado Michael Anderson, que participa de uma competição simplesmente conhecida como &quot;Battle Game&quot;. Os participantes no Battle Game lutam usando tanques eretos móveis (ou STs), que vêm com uma variedade de sistemas e formas de armas.\n\nPara derrotar os inimigos em cada estágio, você deve atirar em pontos fracos da armadura para causar danos a eles. O jogo rola automaticamente junto com o oponente, para que você não possa desviar de marcadores manualmente. Você terá que jogar defensivamente, derrubando-os.",
+  "ano": 1992,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Battle Clash (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 19002,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

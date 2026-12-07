@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Captain%20America%20and%20the%20Avengers%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Captain%20America%20and%20the%20Avengers%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b6c29b32ba3e1f2aaa20084072c81347.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/11401e6da31846fa116ee7c465cbfdb2.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/3d98ceed3d2937a5e819cd5b239220a3.png",
   "console": "snes",
   "_romArquivo": "Captain America and the Avengers (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

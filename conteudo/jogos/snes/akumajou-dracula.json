@@ -1,12 +1,25 @@
 {
-  "nome": "Akumajou Dracula",
+  "nome": "Super Castlevania IV",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Akumajou%20Dracula%20(JP)%20(Castlevania%20Anniversary%20Collection).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Akumajou%20Dracula%20(JP)%20(Virtual%20Console).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Akumajou%20Dracula%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e6ce24b04e4a46633d409debb0720914.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5613a52e81148d177aa26925bc3a5688.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8383f931b0cefcc631f070480ef340e1.png",
+  "descricao": "A cada 100 anos, as forças do bem misteriosamente enfraquecem. Durante este período, o poder de Dracula começa a ressurgir, tornando-se mais e mais forte. Dracula reviveu muitas vezes; No entanto, suas ações sinistras foram constantemente interrompidas pela família Belmont.\r\n\r\nFaz 100 anos desde o último confronto, e agora, a tranquilidade da Transilvânia é novamente ameaçada pelas forças das trevas.\r\n\r\nÉ o ano de 1691. Em uma noite escura, Dracula ressuscitou dentre os mortos, mergulhando a terra da Europa em um estado de escuridão total. As legiões do Conde cresceram como uma praga, infestando a Terra como uma doença onde quer que fossem. Simon Belmont, o bisneto de Christopher Belmont, foi aquele que ouviu os gritos do povo. Armado com o lendário chicote Vampire Killer, ele iniciará uma jornada para Castlevania, a casa ancestral do Príncipe das Trevas. Sua missão é bem clara. Envie o Conde de volta a sua sepultura escura, para salvar o mundo de seu tormento eterno.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Akumajou Dracula (JP) (Castlevania Anniversary Collection).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2173,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Caravan%20Shooting%20Collection%20(JP)%20(En).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ebf30260006b32f50a8423e08cc339b7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/dcba2fa3e89f266557014c55f42cb61e.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/7ea8ab0391886981ccc4e603f1424a5a.png",
   "console": "snes",
   "_romArquivo": "Caravan Shooting Collection (JP) (En).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

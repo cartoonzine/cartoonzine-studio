@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bushi%20Seiryuuden%20-%20Futari%20no%20Yuusha%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1add65d82bb617196022f33dedda387c.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/3f5a14f4295627c27eb70dbf0a87b63f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/aebf825f224710bf5838e6826297ea57.png",
   "console": "snes",
   "_romArquivo": "Bushi Seiryuuden - Futari no Yuusha (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

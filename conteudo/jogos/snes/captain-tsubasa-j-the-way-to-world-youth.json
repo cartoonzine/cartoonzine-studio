@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Captain%20Tsubasa%20J%20-%20The%20Way%20to%20World%20Youth%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bbbf3249eb39e520bb070a2bbcfa291f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ae83600a32937c166754b16330c7f2d4.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/a960ee65d36125cfe5f126bd326ff75b.png",
   "console": "snes",
   "_romArquivo": "Captain Tsubasa J - The Way to World Youth (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

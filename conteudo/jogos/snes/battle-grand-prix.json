@@ -4,8 +4,21 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battle%20Grand%20Prix%20(JP)%20(En).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battle%20Grand%20Prix%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/338492c8fad2ccf82dbd50874d2cfa2a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b3f9a0026fb6e31d468ed053f43eb6fb.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5e8ebd83aacf763a915894f81f66443c.png",
+  "descricao": "Os jogadores podem escolher entre 40 pilotos fictícios e 24 equipes para jogar. O jogo é sempre mostrado no modo de tela dividida, mesmo quando o jogador está jogando sozinho; nesse caso, o oponente diretamente atrás ou na frente do jogador é mostrado na outra janela. A configuração do carro pode ser ajustada na garagem. Pit stops podem ser usados para reparar o carro durante uma corrida. Quebrar o carro também pode forçar o jogador a sair mais cedo da corrida.",
+  "ano": 1993,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Battle Grand Prix (JP) (En).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 19003,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Blanco%20World%20Class%20Rugby%20(FR)%20(En).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/03ce9751952424ffbf8edbc774a10ea1.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fcc861ec479a79f7fb9befb13192238b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/82a006da029e3f59a2c7ac2060eb46d0.png",
   "console": "snes",
   "_romArquivo": "Blanco World Class Rugby (FR) (En).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

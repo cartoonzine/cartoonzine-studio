@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bishoujo%20Senshi%20Sailor%20Moon%20S%20-%20Jougai%20Rantou!%20Shuyaku%20Soudatsusen%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3ab9f5565ca14fa0e63ed84565817471.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/01f66a229133db894a1eea59d0e9cde4.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/84bffb5f172f1a9539bda7e7606d6d71.png",
   "console": "snes",
   "_romArquivo": "Bishoujo Senshi Sailor Moon S - Jougai Rantou! Shuyaku Soudatsusen (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Chou%20Aniki%20-%20Bakuretsu%20Rantou%20Hen%20(JP).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Chou%20Aniki%20-%20Bakuretsu%20Rantou%20Hen%20(JP)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4df4873aff436e5d70ef117def299578.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a5645f9f05d250acc9e20bb01c4e8b08.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9eeded30b547d25041d83e289ac8ae5f.png",
   "console": "snes",
   "_romArquivo": "Chou Aniki - Bakuretsu Rantou Hen (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

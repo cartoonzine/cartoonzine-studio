@@ -5,8 +5,10 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Carrier%20Aces%20(JP)%20(En).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Carrier%20Aces%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4e261a57d935a6880ed975c922f43afa.png",
   "console": "snes",
   "_romArquivo": "Carrier Aces (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

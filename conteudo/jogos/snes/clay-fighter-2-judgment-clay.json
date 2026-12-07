@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Clay%20Fighter%202%20-%20Judgment%20Clay%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Clay%20Fighter%202%20-%20Judgment%20Clay%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fcf7d444bad7eaff7dc268dc90d888c6.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fc5311f8c0190a3585a6a22707b4926b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/49a3b0b7a62dbce4304365cd6506eefe.png",
   "console": "snes",
   "_romArquivo": "Clay Fighter 2 - Judgment Clay (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

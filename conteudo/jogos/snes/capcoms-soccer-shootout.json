@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Capcoms%20Soccer%20Shootout%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cf5b658a5f264062baee9d3656b1d784.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7591a641e0757756143d21fe86b94389.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e58fc22b7ea3c5bc232d0c2229c6971c.png",
   "console": "snes",
   "_romArquivo": "Capcoms Soccer Shootout (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

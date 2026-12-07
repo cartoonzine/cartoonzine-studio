@@ -3,8 +3,18 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battle%20Submarine%20(JP).sfc"
   ],
+  "descricao": "É uma simulação subaquática, escolhemos entre um modo de campanha que segue um curso específico e um modo livre no qual podemos escolher um cenário. Uma sessão de informações descreve o objetivo da missão. Podemos aumentar ou diminuir a potência das máquinas, disparar um torpedo, usar a arma ou mergulhar na água. No fundo do mar, a visão é diferente porque nosso submarino está representado na tela (uma visão subjetiva da superfície).",
+  "ano": 1995,
+  "generos": [
+    "Simulação"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Battle Submarine (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38608,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -1,10 +1,21 @@
 {
-  "nome": "Asterix and Obelix",
+  "nome": "Astérix And Obélix",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Asterix%20and%20Obelix%20(EU).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4a8c9e335b848d1b09188094951c3879.png",
+  "descricao": "Asterix & Obelix é um jogo de plataforma onde um jogador pode escolher entre controlar o baixinho Asterix ou o gigante Obelix ou dois jogadores podem jogar simultaneamente. A missão dos dois gauleses é colecionar diferentes artefatos ao longo da Europa.\r\n\r\nO jogo, assim como os Quadrinhos, é ambientado no século 50 a.C. Ele inclui alguns estágios bônus como a coleta de Rubis e os Jogos Olímpicos na Grécia. Password são usados para guardar o progresso do jogador.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Asterix and Obelix (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2192,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

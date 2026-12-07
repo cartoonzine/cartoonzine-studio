@@ -4,8 +4,20 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Air%20Cavalry%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Air%20Cavalry%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fb004b2cd2737c1785235e39c564600f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3a181afc3a6d521273594cb4f2ea160f.png",
+  "descricao": "Um jogo de guerra de helicóptero padrão, com a divisão Air Cavalry. O jogo é jogado em uma visão de terceira pessoa usando gráficos em mode 7, com o cockpit exibido em tela dividida. Existem três áreas de campanha para voar: Oriente Médio, Indonésia e América Central. Existem também modos de tela dividida de 2 jogadores versus e co-op.",
+  "ano": 1995,
+  "generos": [
+    "Tiro"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Air Cavalry (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 18993,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

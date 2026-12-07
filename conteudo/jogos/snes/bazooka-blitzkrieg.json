@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bazooka%20Blitzkrieg%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e58c1cd9d4969336d06510b5c5c345ff.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f1c55043ee0a1462c4eabd3692db19e3.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6d96107d5ecac029f2a321e4ba34df7a.png",
   "console": "snes",
   "_romArquivo": "Bazooka Blitzkrieg (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

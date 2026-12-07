@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bubsy%202%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bubsy%202%20(WR)%20(Steam).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6ed26d1fd368936a3e4c08588db0a20e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/599294756ad436aa1c3e26b11f21b61e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a7ef1270d275a7879bf01af8385dbd91.png",
   "console": "snes",
   "_romArquivo": "Bubsy 2 (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

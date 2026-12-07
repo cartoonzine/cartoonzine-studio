@@ -1,10 +1,23 @@
 {
-  "nome": "4-nin Shougi",
+  "nome": "4 Nin Shogi",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/4-nin%20Shougi%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/20dd8cfcc164e2cdae2d1c0642336ee9.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/a17ccdb9e4e3331a8b16298b1f403114.png",
+  "descricao": "4 Nin Shogi (&quot;4 Person Shogi&quot;) é um jogo de shogi para o Super Famicom que é baseado em uma variante de quatro jogadores do jogo. Cada jogador começa em um lado do tabuleiro e tem menos peças do que no jogo padrão de dois jogadores. Cada lado tem seu rei, uma torre, dois generais de ouro, dois generais de prata e três peões. Os jogadores têm a opção de se unir temporariamente a outros jogadores para tirar os outros do jogo.",
+  "ano": 1995,
+  "generos": [
+    "Jogo de tabuleiro Asiático",
+    "Shougi"
+  ],
   "console": "snes",
+  "jogadores": 4,
   "_romArquivo": "4-nin Shougi (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38566,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

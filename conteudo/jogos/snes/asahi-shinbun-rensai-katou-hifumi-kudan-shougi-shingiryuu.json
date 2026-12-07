@@ -3,8 +3,20 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Asahi%20Shinbun%20Rensai%20-%20Katou%20Hifumi%20Kudan%20Shougi%20-%20Shingiryuu%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4d6de369a9f34e986b9d0b708fa81608.jpg",
+  "descricao": "Shogi, também conhecido como xadrez japonês ou o jogo dos generais, é um jogo de estratégia de dois jogadores na mesma família do xadrez (internacional), chaturanga, makruk, shatranj e xiangqi, e é o mais popular de uma família de xadrez. variantes nativas do Japão. Shogi significa jogo de tabuleiro geral (sho) (gi).\n\nO predecessor mais antigo do jogo, o chaturanga, originou-se na Índia no século VI, e em algum momento dos séculos X a Xiang o xiangqi (xadrez chinês) foi trazido para o Japão, onde gerou várias variantes. O Shogi, na sua forma atual, foi tocado no século XVI, enquanto um ancestral direto sem a &quot;regra da queda&quot; foi registrado em 1210 em um documento histórico Nichureki, que é uma cópia editada de Shochureki e Kaichureki do final do período Heian.",
+  "ano": 1995,
+  "generos": [
+    "Jogo de tabuleiro Asiático",
+    "Shougi"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Asahi Shinbun Rensai - Katou Hifumi Kudan Shougi - Shingiryuu (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38586,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

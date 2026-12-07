@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bishoujo%20Senshi%20Sailor%20Moon%20SuperS%20-%20Fuwafuwa%20Panic%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7a63681af03a81e4ca7a646d495d4ec0.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/976d9d33ae5bf8b3a0b14179ed4af017.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7fe059987fe6e9d0cb6a7c2e98874d4c.png",
   "console": "snes",
   "_romArquivo": "Bishoujo Senshi Sailor Moon SuperS - Fuwafuwa Panic (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

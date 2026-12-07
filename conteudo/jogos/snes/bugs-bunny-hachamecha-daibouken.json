@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bugs%20Bunny%20-%20Hachamecha%20Daibouken%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6b8bf9bf35e197f98032012c6f3781fb.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ac1fc3f18c5e61db1c8f9430b72910fc.png",
   "console": "snes",
   "_romArquivo": "Bugs Bunny - Hachamecha Daibouken (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

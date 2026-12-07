@@ -3,8 +3,19 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battle%20Cross%20(JP).sfc"
   ],
+  "logo": "https://cdn2.steamgriddb.com/logo/e5c061f2fcdd194ee3aa6e588ac9dfc4.png",
+  "descricao": "Battle Cross é um jogo de corrida competitivo com uma perspectiva de cima para baixo em tela única semelhante ao RC Pro Am. Foi lançado exclusivamente no Japão para o Super Famicom em 1994. O jogo exibe um elemento cômico, com os corredores frequentemente encontrando objetos incomuns no percurso e cenas cômicas durante as celebrações de introdução e pós-corrida. Em vez de motocicletas, os corredores usam um tipo de hoverbike que lhes permite pular e dar a volta no percurso com mais eficiência. O jogo suporta até cinco jogadores e usa um sistema de senhas para o progresso.",
+  "ano": 1994,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "snes",
+  "jogadores": 5,
   "_romArquivo": "Battle Cross (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38598,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

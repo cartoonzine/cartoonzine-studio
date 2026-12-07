@@ -1,10 +1,23 @@
 {
-  "nome": "Archer Macleans Super Dropzone",
+  "nome": "Archer Maclean's Super Dropzone",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Archer%20Macleans%20Super%20Dropzone%20(EU).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8e3bfb1616104c8ee1456b758b463adc.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2ddfcd263a0d07cf5d9612d6efc390f9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/acc4e57034aaf900ea08b8a709eca94e.png",
+  "descricao": "Ligue e entre em contato com o Drop Zone! Apertem os cintos e preparem-se para uma experiência única: o jogo de tiros mais legal e de maior sucesso do lendário programador Archer McLean, atualizado e aprimorado para que ele desapareça nos anos noventa e depois. É uma batalha dos planetas, com uma enorme quantidade de níveis cheios de ondas infinitas de inimigos e terríveis guardiões do nível final. Super Drop Zone, o jogo mais divertido da galáxia inteira, vai deixá-lo morto.",
+  "ano": 1995,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "console": "snes",
+  "jogadores": 4,
   "_romArquivo": "Archer Macleans Super Dropzone (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2523,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

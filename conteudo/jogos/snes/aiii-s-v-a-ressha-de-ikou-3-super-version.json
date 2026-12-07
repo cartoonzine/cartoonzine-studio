@@ -1,10 +1,24 @@
 {
-  "nome": "AIII S.V. - A Ressha de Ikou 3 - Super Version",
+  "nome": "A3 S.v. - A Ressha De Ikou 3 - Super Version",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/AIII%20S.V.%20-%20A%20Ressha%20de%20Ikou%203%20-%20Super%20Version%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/34121f209abd8bd4a98940ea117b49ed.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9a9c06d6a16b727ff0a1d06e9e264e50.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/aff551ddfc463b7a08fdf0f6778e4847.png",
+  "descricao": "O jogo coloca os jogadores no comando de uma empresa ferroviária. Não há empresas rivais; O jogador controla a única na cidade e, portanto, o jogo é bastante aberto. O A-Train III é o primeiro jogo da série a usar uma projeção dimétrica quase isométrica para apresentar a cidade, semelhante ao SimCity 2000 da Maxis. Existem dois tipos de transporte que a empresa do jogador pode fazer: de passageiros ou de materiais de construção. É mais provável que o primeiro seja mais lucrativo, mas os materiais de construção permitem que a cidade cresça. Onde quer que os materiais de construção sejam entregues, eles podem ser levados e usados para construir edifícios para a cidade. Estes começam com casas, mas eventualmente, à medida que a área cresce, estradas, lojas e outros edifícios são construídos.",
+  "ano": 1995,
+  "generos": [
+    "Simulação",
+    "Construção e Gestão"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "AIII S.V. - A Ressha de Ikou 3 - Super Version (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38568,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

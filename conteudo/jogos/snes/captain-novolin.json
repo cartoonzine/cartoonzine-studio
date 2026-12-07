@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Captain%20Novolin%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/162e1097dcfb252addea4740a158b29f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d3c9d74b0c3af0189a0dba010e0037d2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b1919b7d94d10a63debcb709eaa693f3.png",
   "console": "snes",
   "_romArquivo": "Captain Novolin (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

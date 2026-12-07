@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Blackhawk%20(EU).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0739689dff08e66e0268f7692e44f023.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f7bba3b570a8c4af16fc89609ea6b133.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a9dccfcf09482bee0672bf95fe757bc4.png",
   "console": "snes",
   "_romArquivo": "Blackhawk (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

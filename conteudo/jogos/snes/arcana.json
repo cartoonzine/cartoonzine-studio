@@ -4,8 +4,21 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Arcana%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Arcana%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/eccf825029482fceedeb96f3dfccb7d4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/53caf8587737a974d0e47482ce6628c9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f5a61216ddcb865018bd650e3ec19339.png",
+  "descricao": "Na antiga terra dos Elemen, graças a tirania da maléfica Imperatriz Rimsala todo o planeta encontra-se em repleto caos. Porém um grupo de poderosos magos decidem enfrenta-la e depo-la do poder, são os famosos Master of Cards.\r\nEras se passam após essa sangrenta batalha, e os poderosos heróis caem no esquecimento. Agora o reino de Elemen passa por uma terrível guerra civil, porém desta vez não podem contar com os lendários Master of Cards, pois todos foram perseguidos e caçados pelo cruel Galneon, que quer ressuscitar Rimsala e trazer novamente o caos a Elemen\r\nAgora o último dos Master of Cards, um jovem chamado Torres precisa salvar Elemen e proteger a população de Rimsala, será que ele conseguirá vencer está batalha, ou é demasiadamente tarde para uma reviravolta?\r\nSe preparem, pois este game é pra quem tem nervos de aço, devido a sua dificuldade elevada.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Arcana (US).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2566,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

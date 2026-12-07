@@ -1,10 +1,24 @@
 {
-  "nome": "ActRaiser 2 - Chinmoku e no Seisen",
+  "nome": "ActRaiser 2",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/ActRaiser%202%20-%20Chinmoku%20e%20no%20Seisen%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e36a54911d9d449c4308432f99d177fa.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/cf8f2377daa17c3aaa01547ccbf7c47f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e32cc80bf07915058ce90722ee17bb71.png",
+  "descricao": "Novamente o jogador assume o controle do deus chamado apenas de &quot;Mestre&quot;; em ActRaiser 2 o enredo inicia-se em um universo marcado pela luta do bem contra o mal, com o Mestre enfrentado o demônio Tanzra, que outrora foi servo do Mestre e liderou uma rebelião contra o mesmo; Tanzra foi derrotado e expulso do paraíso. Tanzra e seus seguidores, após serem expulsos do paraíso, caíram no submundo, lá o ódio de Tanzra pelo Mestre alimentou-o e permitiu-lhe vingar-se do Mestre lançando hordas de demônios sobre o mundo. Cabe ao Mestre livrar o mundo do flagelo imposto por Tanzra e restaurar a ordem.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "ActRaiser 2 - Chinmoku e no Seisen (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2236,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

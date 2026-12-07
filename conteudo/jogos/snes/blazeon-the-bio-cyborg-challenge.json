@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/BlaZeon%20-%20The%20Bio-Cyborg%20Challenge%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/BlaZeon%20-%20The%20Bio-Cyborg%20Challenge%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/48d7fa4591ee22b613248363faa0fed8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0879d1169d86866b3c5eb9643d2dbb9f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a034bf54848ff855abb205bd6c6fd58f.png",
   "console": "snes",
   "_romArquivo": "BlaZeon - The Bio-Cyborg Challenge (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

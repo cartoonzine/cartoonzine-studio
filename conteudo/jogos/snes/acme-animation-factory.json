@@ -4,8 +4,21 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/ACME%20Animation%20Factory%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/ACME%20Animation%20Factory%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/28ff2a7323a2593b643b804d0493c4fd.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b9f8cae21c685888582f9df0d475d492.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c27ed0b97c529cb908d4dc939d08ea54.png",
+  "descricao": "ACME Animation Factory é essencialmente Mario Paint com uma licença Looney Tunes. O jogador pode escolher entre 18 animações pré-definidas de seus personagens favoritos e superá-los em uma cena para criar seu próprio desenho animado. Muito parecido com Mario Paint, eles também podem colorir desenhos em branco, criar suas próprias músicas e até mesmo jogar jogos como Solitaire e Mix 'n' Match. Os jogadores também podem salvar suas próprias criações para visualização posterior.",
+  "ano": 1994,
+  "generos": [
+    "Educacional"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "ACME Animation Factory (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 18923,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -4,8 +4,20 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Angelique%20(JP)%20(Premium%20Box).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Angelique%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/08b76a5b62fb7f97fbbcbeaa04bd5054.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0a0cd6da3cd03cec0f961ebb259155fb.png",
+  "descricao": "O primeiro jogo de otome é geralmente reconhecido como Angelique, lançado em 1994 pela Koei no Japão para o Super Famicom, e criado por uma equipe exclusivamente feminina. Originalmente, o jogo era voltado para pré-adolescentes e jovens adolescentes, mas se tornou inesperadamente popular entre adolescentes mais velhos e mulheres entre 20 e 30 anos de idade. Angelique é creditado com &quot;estabelecer as características e convenções dos jogos femininos: um foco no romance, controles fáceis e usando outros recursos multimídia&quot;. Em 2002, a Konami lançou seu sucesso Tokimeki Memorial Girl's Side, que atraiu muitos fãs novos para o gênero ainda novo. Em 2006, as listas da Famitsu para os 20 jogos de amor mais vendidos incluíram sete jogos diferentes.",
+  "ano": 1994,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Angelique (JP) (Premium Box).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2732,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

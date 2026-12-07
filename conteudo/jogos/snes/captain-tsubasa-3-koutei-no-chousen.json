@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Captain%20Tsubasa%203%20-%20Koutei%20no%20Chousen%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/20adfad67cce44a8a08a29c302861e8c.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/cd97d1aaa597d9e472607c672036791c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f3af7f8e240b8928adaa8040cef7c762.png",
   "console": "snes",
   "_romArquivo": "Captain Tsubasa 3 - Koutei no Chousen (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Biker%20Mice%20from%20Mars%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Biker%20Mice%20from%20Mars%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/17a5aa97fda00889c67881e3bf881e92.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/29707834c561a798a44837112ffa0c25.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5768753740c0ea20eeea33250eed7b0e.png",
   "console": "snes",
   "_romArquivo": "Biker Mice from Mars (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

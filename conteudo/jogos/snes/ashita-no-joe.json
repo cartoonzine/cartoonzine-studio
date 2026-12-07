@@ -1,11 +1,23 @@
 {
-  "nome": "Ashita no Joe",
+  "nome": "Ashita No Joe",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Ashita%20no%20Joe%20(JP).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Ashita%20no%20Joe%20(FastRom)%20(JP)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1b21dd74fb0bcabc5abdbb09b118ef5a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/544eee09bdf796e2b467c49376e25fb5.png",
+  "descricao": "Ashita no Joe começou como um mangá no final dos anos 60 e desde então se tornou uma propriedade muito popular entre os fãs de todo o mundo. Joe Yabuki, o protagonista desta história, é um homem comum que ficou órfão em uma idade jovem. Sem esperança para o futuro, Joe se torna um delinquente sem direção na vida. Enquanto caminhava pelas favelas de Tóquio, Joe ajuda uma criança que está sendo intimidada por um gângster. Pelo destino, um treinador de boxe chamado Danpei Tange vê a luta entre Joe e o gangster. Danpei acredita que Joe tem tudo para ser um boxeador profissional. Com a ajuda de Danpei e outros, Joe alcançará o crescimento não só como pugilista, mas como ser humano também.",
+  "ano": 1992,
+  "generos": [
+    "Luta"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Ashita no Joe (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38588,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

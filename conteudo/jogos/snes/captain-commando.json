@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Captain%20Commando%20(JP).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Captain%20Commando%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8fc5d420033129923a3d926c38be6bce.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/84415e4311bde29674303caf3fbad82f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/02c7b9e35b5abe16eff4721993beb0fd.png",
   "console": "snes",
   "_romArquivo": "Captain Commando (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

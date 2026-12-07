@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Brandish%20(JP).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Brandish%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1e98b8abf1ee5fc9a1e44168b7e3e53e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/075b71ebbee1f5ca0675bdddbedebf37.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/50c1a8f6d7e3f4e33515a9d2c1320315.png",
   "console": "snes",
   "_romArquivo": "Brandish (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

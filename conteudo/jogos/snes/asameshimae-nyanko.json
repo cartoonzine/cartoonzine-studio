@@ -3,8 +3,18 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Asameshimae%20Nyanko%20(JP).sfc"
   ],
+  "descricao": "Asameshimae Nyanko tem semelhanças com Reversi (ou Otelo) e com lutas semelhantes a pedra-papel-tesoura para interceptar movimentos adicionais com gatinhos que têm proficiência diferente com movimentos verticais / horizontais e diagonais.\nNo jogo, os jogadores participam de um jogo do tipo Reversi e escolhem uma série de etapas para jogar e o tipo de gatinho que querem usar. Eles também podem alterar as regras e configurações até certo ponto. É vermelho contra azul, com um jogador aleatório indo primeiro. Como os jogadores fazem em Reversi ou Othello, sanduíches gatinhos na vertical, na horizontal ou na diagonal (embora o jogo seja isométrico, é difícil dizer vertical ou horizontalmente). Eles vão mudar todos os gatinhos entre a uma determinada cor, mas também podem selecionar gatos na área para lutar. Ganhar permite aos jogadores converter ainda mais os gatos à sua causa. Existem itens especiais que têm certos efeitos, como fazer com que os jogadores percam um turno, mas não há muita interrupção deles.",
+  "ano": 1994,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Asameshimae Nyanko (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38587,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

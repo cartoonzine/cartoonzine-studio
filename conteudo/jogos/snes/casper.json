@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Casper%20(JP).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Casper%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/dd8dc08e73a074b9fa36188ca1f835c8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8419b83db387680764850f9b294a1e23.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/14d085d64a7392c80f725f679d2bd35e.png",
   "console": "snes",
   "_romArquivo": "Casper (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

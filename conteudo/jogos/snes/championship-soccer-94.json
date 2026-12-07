@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Championship%20Soccer%2094%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fce005a61aaad5e15bac11d8e935ba74.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4437166da63e60a4cd184816b11caf05.png",
   "console": "snes",
   "_romArquivo": "Championship Soccer 94 (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

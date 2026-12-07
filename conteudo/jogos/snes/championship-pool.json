@@ -4,8 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Championship%20Pool%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Championship%20Pool%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e43e2f27766bd3c63e648d86b0e44218.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/404bcfc51906afb3d7cf41ab9f831ad0.png",
   "console": "snes",
   "_romArquivo": "Championship Pool (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

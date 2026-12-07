@@ -4,8 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Cacoma%20Knight%20in%20Bizyland%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Cacoma%20Knight%20in%20Bizyland%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/066aea206cd602a8c0e7cb6956a1b3fc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c8632da46291169a1c20424b8443e5c7.png",
   "console": "snes",
   "_romArquivo": "Cacoma Knight in Bizyland (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

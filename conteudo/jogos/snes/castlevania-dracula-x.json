@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Castlevania%20-%20Dracula%20X%20(US)%20(Castlevania%20Advance%20Collection).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Castlevania%20-%20Dracula%20X%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7919939e64bfe012b032a22b851612a0.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/486ab59b600e55d3ba1cd240be7483e2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/498bce62bd2bda584246701fa0166482.png",
   "console": "snes",
   "_romArquivo": "Castlevania - Dracula X (US) (Castlevania Advance Collection).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

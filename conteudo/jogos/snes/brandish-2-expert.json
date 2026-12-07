@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Brandish%202%20-%20Expert%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f9da6f01e2a315fd257be59d72393996.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/14383b4f9a2a53d6188649767859e055.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b5d9495c042fdc8ca455806700d6eff0.png",
   "console": "snes",
   "_romArquivo": "Brandish 2 - Expert (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bombuzal%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bc1bd66027e74ada7dd91439bb674a26.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4c5637327b218329fb37b0c97223fff2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9cb9c75c1489b79a085eb7f56d82f2bf.png",
   "console": "snes",
   "_romArquivo": "Bombuzal (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bram%20Stokers%20Dracula%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bram%20Stokers%20Dracula%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0ec9b53298f22c499d45a3bfab49944b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8ec5e62a44c4c962a63d3f386af9c3da.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/ce4c4d595b49a33ce5f485e5672dc2ea.png",
   "console": "snes",
   "_romArquivo": "Bram Stokers Dracula (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -1835,121 +1835,172 @@
    "seasons": [
     {
      "season": 1,
+     "poster": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg",
      "episodes": [
       {
        "episode": 1,
        "title": "Família Urso - A Sogra de Charlie",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20A%20Sogra%20de%20Charlie.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20A%20Sogra%20de%20Charlie.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/tuEMPLrwcVnEZBeSVXJEbEncWri.jpg",
+       "overview": "A família se reúne para fazer um jantar de aniversário para Ursolão",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 2,
        "title": "Família Urso - Água quente pro Ursulão HD",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20%C3%81gua%20quente%20pro%20Ursul%C3%A3o%20(1970)%20HD.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20%C3%81gua%20quente%20pro%20Ursul%C3%A3o%20(1970)%20HD.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/AbV2MbE8GyWXIMuuYqDN9OuetWM.jpg",
+       "overview": "Ursolão tenta resolver os problemas de manutenção da casa.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 3,
        "title": "Família Urso - Assim não há Carpete que Aguente",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Assim%20n%C3%A3o%20h%C3%A1%20Carpete%20que%20Aguente.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Assim%20n%C3%A3o%20h%C3%A1%20Carpete%20que%20Aguente.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/dd7ngLJmY2d3SAQPcpvqhZEjr5l.jpg",
+       "overview": "Ursolão despertou brilhante e cedo pela buzinação do carro de seu amigo para irem pescar, mas sua sogra prefere que ele cuide dos afazeres da casa.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 4,
        "title": "Família Urso - Construtor Trapalhão",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Construtor%20Trapalh%C3%A3o.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Construtor%20Trapalh%C3%A3o.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/7vfzzTR7bEhBjXjrDB3gV69PBtq.jpg",
+       "overview": "É primavera! Todos os pássaros estão aninhando - isto é, todos menos o Ganso de Ursolão. Ela apenas senta, olhando ansiosamente pela janela em pássaros felizes. Ursolão deixa suas  bolas de golfe em uma cadeira enquanto ele recebe seus amigos. O ganso os encontra e felizmente fica com eles, confundindo com ovos de ganso.",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 5,
        "title": "Família Urso - Davi Grilo",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Davi%20Grilo.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Davi%20Grilo.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/uialNtFJSiAXVj6vXK2z8VAwkJZ.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 6,
        "title": "Família Urso - Fique Frio Ursulão",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Fique%20Frio%20Ursul%C3%A3o.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Fique%20Frio%20Ursul%C3%A3o.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/unUOICNUfQqsoRvryZwtlweqj6j.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 7,
        "title": "Família Urso - Hip, hip, hurra! HD",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Hip%2C%20hip%2C%20hurra!%20(1964)%20HD.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Hip%2C%20hip%2C%20hurra!%20(1964)%20HD.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/4MuA2pL5tLsO4esFgdVwT7qinE.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 8,
        "title": "Família Urso - Janelas Limpas",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Janelas%20Limpas.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Janelas%20Limpas.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/xLs6QtawBkFLkqchWJN50uVOSk0.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 9,
        "title": "Família Urso - Jantar de Aniversário",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Jantar%20de%20Anivers%C3%A1rio.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Jantar%20de%20Anivers%C3%A1rio.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/hPQs84fQbqRjElZ5bMJjr5se7ow.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 10,
        "title": "Família Urso - Marmota á Marmota",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Marmota%20%C3%A1%20Marmota.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Marmota%20%C3%A1%20Marmota.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/rWcRpYSTdinpwj5PoMOJZ1myCSs.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 11,
        "title": "Família Urso - Mas que hospede HD",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Mas%20que%20hospede%20(1965)%20HD.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Mas%20que%20hospede%20(1965)%20HD.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/tooBaIhASX1lQD2ybTEsQdBMvOF.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 12,
        "title": "Família Urso - O Cãozinho do Patrão",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20O%20C%C3%A3ozinho%20do%20Patr%C3%A3o.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20O%20C%C3%A3ozinho%20do%20Patr%C3%A3o.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/9TBaYML4uyeXprireeB3emtyluu.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 13,
        "title": "Família Urso - O Desastrado no Telhado",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20O%20Desastrado%20no%20Telhado%20%20-%201964.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20O%20Desastrado%20no%20Telhado%20%20-%201964.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/9kewlhIpKMdo02DICAQhgx5yuEG.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 14,
        "title": "Família Urso - O Golfe Clássico de Ursulão",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20O%20Golfe%20Cl%C3%A1ssico%20de%20Ursul%C3%A3o.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20O%20Golfe%20Cl%C3%A1ssico%20de%20Ursul%C3%A3o.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/79YK59JZLhYgGws6lAhFHDlXr0I.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 15,
        "title": "Família Urso - O veterano HD",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20O%20veterano%20(1967)%20HD.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20O%20veterano%20(1967)%20HD.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/ttX8pEkfu1qMkv3qF8zneuznzg9.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 16,
        "title": "Família Urso - Os Ovos de Ouro",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Os%20Ovos%20de%20Ouro.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Os%20Ovos%20de%20Ouro.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/zyLnacSwrYP9Vr2Gu4GJ54YAwXA.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 17,
        "title": "Família Urso - Peixinhos e Ursões",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Peixinhos%20e%20Urs%C3%B5es.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Peixinhos%20e%20Urs%C3%B5es.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/7dGyysukDzVD8spWkemkm8OZ50s.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 18,
        "title": "Família Urso - Que que há com o seu peru HD",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Que%20que%20h%C3%A1%20com%20o%20seu%20peru%20(1968)%20HD.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Que%20que%20h%C3%A1%20com%20o%20seu%20peru%20(1968)%20HD.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/4GL5xVFg34YqWUlfblTOBwoFiUA.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 19,
        "title": "Família Urso - Serviço Caseiro",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Servi%C3%A7o%20Caseiro.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Servi%C3%A7o%20Caseiro.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/y6sh56mq4csu8SEMQA79tVTLTBx.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 20,
        "title": "Família Urso - Um Ganso Choco",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Um%20Ganso%20Choco.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Um%20Ganso%20Choco.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/hCExUYde7oICmQQKoHrZiVZSNwo.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 21,
        "title": "Família Urso - Ursolão, o trapalhão HD",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Ursol%C3%A3o%2C%20o%20trapalh%C3%A3o%20(1970)%20HD.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Ursol%C3%A3o%2C%20o%20trapalh%C3%A3o%20(1970)%20HD.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/aFlSiEmtXIakAdiGw4U3W6dHGcF.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 22,
        "title": "Família Urso - Ursulão O Manda Chuva",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Ursul%C3%A3o%20O%20Manda%20Chuva.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Fam%C3%ADlia%20Urso%20-%20Ursul%C3%A3o%20O%20Manda%20Chuva.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/3OgGaXyF17frJU69kQqXJ9GPeBe.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       },
       {
        "episode": 23,
        "title": "Familia Urso - Ursulão Vai Acampar",
-       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Familia%20Urso%20-%20Ursul%C3%A3o%20Vai%20Acampar%20-%201969.mp4"
+       "url": "https://archive.org/download/picapauesuaturma/Fam%C3%ADlia%20Urso/Familia%20Urso%20-%20Ursul%C3%A3o%20Vai%20Acampar%20-%201969.mp4",
+       "thumb": "https://image.tmdb.org/t/p/w300/obQUttarfcmeUKh8pnfSB37qYPY.jpg",
+       "seasonThumb": "https://image.tmdb.org/t/p/w500/pd8X31VWgf0CXQbLeZK3lnNRWam.jpg"
       }
      ]
     }

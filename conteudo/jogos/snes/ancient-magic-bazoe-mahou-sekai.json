@@ -1,10 +1,21 @@
 {
-  "nome": "Ancient Magic - Bazoe! Mahou Sekai",
+  "nome": "Ancient Magic - Bazoo! Mahou Sekai",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Ancient%20Magic%20-%20Bazoe!%20Mahou%20Sekai%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3852b47565da292ce17d1db941a088b7.png",
+  "descricao": "Ancient Magic é um pequeno RPG razoavelmente genérico para o SNES pelo tão falado Hot-B. Veja se consegue identificar o seu anúncio para outro dos seus produtos no jogo! Apesar de suas raízes bastante pedestres, o jogo leva várias reviravoltas surpreendentes no final, e geralmente vale a pena ressaltar, mesmo que o final (ou a falta dele) seja um pouco decepcionante. Como nota, há mais jogo passado? O FIM? Além disso, como nota, defina a velocidade da sua janela para &quot;rápido&quot;? nos menus de opções do jogo - irá melhorar drasticamente a sua experiência.",
+  "ano": 1993,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Ancient Magic - Bazoe! Mahou Sekai (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38609,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

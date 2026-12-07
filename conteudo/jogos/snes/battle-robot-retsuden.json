@@ -4,8 +4,20 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battle%20Robot%20Retsuden%20(JP)%20(Rev-1).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battle%20Robot%20Retsuden%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b3f6ebe680bdfd98fae3fa9223078e2b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4f71036295e627bf8dff9e06d8602d06.png",
+  "descricao": "Battle Robot Retsuden é um jogo de estratégia isométrica baseado em turnos que apresenta uma série de robôs das séries populares de mangá e anime. Embora oficialmente não faça parte da série Super Robot Taisen/Wars, foi desenvolvido pela mesma equipe da Winkysoft e Banpresto, e pode ser visto como um spin-off (jogo secundário). Dependendo do robô que está sendo controlado, o jogador recebe pontos de ação, e uma série de armas com diferentes faixas e custos de pontos de ação.",
+  "ano": 1995,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Battle Robot Retsuden (JP) (Rev-1).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38604,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

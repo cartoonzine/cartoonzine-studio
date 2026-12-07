@@ -1,10 +1,23 @@
 {
-  "nome": "Arabian Nights - Sabaku no Seirei Ou",
+  "nome": "Arabian Nights - Sabaku No Seirei-o",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Arabian%20Nights%20-%20Sabaku%20no%20Seirei%20Ou%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/edfaeb7148f957a09cdb41588b7f1025.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/df5042d2f18eae9df7a0d41857d87627.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/441d62ddb557d611c819a7d15959bff8.png",
+  "descricao": "Neste jogo de Super Famicom exclusivo do Japão, o jogador assume o papel de um órfão chamado Shukran, que é acompanhado pelo djinn Ifrit em suas aventuras para trazer a paz para sua terra natal no deserto.",
+  "ano": 1996,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Arabian Nights - Sabaku no Seirei Ou (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2511,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

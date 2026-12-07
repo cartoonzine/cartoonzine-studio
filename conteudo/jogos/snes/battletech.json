@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/BattleTech%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/407fae8977d8785405f9ef63d5d90404.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/129062814faa8bf423948596f415072b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/50fa8b7beb11549c9416ffdf6b21177c.png",
   "console": "snes",
   "_romArquivo": "BattleTech (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

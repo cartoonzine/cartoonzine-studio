@@ -1,10 +1,24 @@
 {
-  "nome": "Advanced Dungeons and Dragons - Eye of the Beholder",
+  "nome": "Eye of the Beholder",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Advanced%20Dungeons%20and%20Dragons%20-%20Eye%20of%20the%20Beholder%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/078f6d6470a41e12c979c33387bb8928.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ec26fc2eb2b75aece19c70392dc744c2.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/0de2ed0fe0325d1d3f608825cf383e2e.png",
+  "descricao": "A aventura começa quando 4 guerreiros se apresentam diante do rei, que pede para que eles busquem uma resposta para a origem do mal que assombra o reino. Eles resolvem começar investigando o subterrâneo da cidade, quando um desmoronamento acaba prendendo-os.\r\n\r\nLogo no início, você precisa montar seu grupo. Primeiro, escolhe seu gênero e raça (Exemplo: Elfo masculino), depois sua profissão (Exemplo: Lutador), depois sua afiliação (Exemplo: Caótico maligno) depois, um dos 30 rostos disponíveis para exibição, e finalmente, seu nome.\r\n\r\nApós montar a equipe, o jogo tem início onde houve o desmoronamento. A sua única saída é o caminho da descida, dentro de um calabouço cheia de monstros, armadilhas e enigmas.",
+  "ano": 1994,
+  "generos": [
+    "Jogos de RPG",
+    "RPG Medieval"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Advanced Dungeons and Dragons - Eye of the Beholder (US).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2468,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bishoujo%20Senshi%20Sailor%20Moon%20-%20Another%20Story%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/70ab82048bc39e5e4db462b12f608bfc.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/10e36ff70e75deadae36b7648dacd8ad.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8c28070c4f66b857f767329e8ce48afc.png",
   "console": "snes",
   "_romArquivo": "Bishoujo Senshi Sailor Moon - Another Story (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

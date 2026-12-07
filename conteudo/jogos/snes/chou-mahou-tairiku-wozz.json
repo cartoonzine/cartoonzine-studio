@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Chou%20Mahou%20Tairiku%20WOZZ%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/16c54be9c515452cb1d0403c8e1a4369.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/34b01f046b284891ab3bf311cb2dfafe.png",
   "console": "snes",
   "_romArquivo": "Chou Mahou Tairiku WOZZ (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

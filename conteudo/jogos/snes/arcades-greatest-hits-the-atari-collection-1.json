@@ -1,12 +1,25 @@
 {
-  "nome": "Arcades Greatest Hits - The Atari Collection 1",
+  "nome": "Arcade's Greatest Hits : The Atari Collection 1",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Arcades%20Greatest%20Hits%20-%20The%20Atari%20Collection%201%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Arcades%20Greatest%20Hits%20-%20The%20Atari%20Collection%201%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Arcades%20Greatest%20Hits%20-%20The%20Atari%20Collection%201%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/63547bf02f8e961e0ae637c7c3766718.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/d0a93b0bac7ee825633cc450fbf820cb.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/414c9626ffcaf80a72e69de63d2f7487.png",
+  "descricao": "Outro na série de compilações de arcade retrô da Midway, este é o primeiro a apresentar os primeiros títulos da Atari (além dos habituais segmentos de entrevista da FMV).\n\nOs jogos incluídos são:\n\n1. Asteroids (atirador de espaço vetorial)nn2. Battlezone (vetor 3D atirador tanque)nn3. Centipede (atirador de insetos)nn4. Comando de Mísseis (atirador de mísseis)nn5. Super Breakout (a sequencia mais variada do Breakout, e o único não-atirador nesta coleção)nn6. Tempest (atirador de vetores de cores)",
+  "ano": 1997,
+  "generos": [
+    "Compilação"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Arcades Greatest Hits - The Atari Collection 1 (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 18997,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

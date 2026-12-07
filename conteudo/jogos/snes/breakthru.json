@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/BreakThru!%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1e099ed3a4d1835e892fd50b2eb25dfa.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/cab6d7818e44341613129c1469566145.png",
   "console": "snes",
   "_romArquivo": "BreakThru! (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

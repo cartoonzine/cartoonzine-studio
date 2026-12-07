@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Chrono%20Trigger%20-%20Crimson%20Echoes%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b7e07f0f98372ed14067999e9072bfa5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4dd6f5d5e2feee1a9ad3227608e8ab6f.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/db4f7695d3dc40726311747633e3fca6.png",
   "console": "snes",
   "_romArquivo": "Chrono Trigger - Crimson Echoes (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

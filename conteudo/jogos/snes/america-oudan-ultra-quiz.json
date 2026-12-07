@@ -3,8 +3,21 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/America%20Oudan%20Ultra%20Quiz%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2545fa45958be733b633621bdda98dc5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c5ae9b97d216d7d21e9e457c4514e5d3.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9624bda6273b3a5c6aadbb922466634a.png",
+  "descricao": "America Oudan Ultra Quiz é um jogo de perguntas que segue a fórmula do programa de televisão Ultra Quiz, que se originou no Reino Unido e foi adaptado por emissoras em todo o mundo. Um grande número de competidores é reduzido a um pequeno número através de uma série de desafios de eliminação, a maioria dos quais requer respostas a perguntas de conhecimento geral, de uma maneira similar a 1 vs. 100. No America Oudan Ultra Quiz, o jogador pode selecionar o nome e gênero de seu personagem e participar do quiz com muitos NPCs.",
+  "ano": 1992,
+  "generos": [
+    "Quiz"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "America Oudan Ultra Quiz (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38579,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

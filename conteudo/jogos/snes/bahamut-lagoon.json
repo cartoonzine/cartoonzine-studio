@@ -7,8 +7,21 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Bahamut%20Lagoon%20(JP)%20(BR).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Bahamut%20Lagoon%20(nier)%20(JP)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3d81dcf3f397899ff6e3cdaa31a1275d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/70c0d4c17ed7f7e4639681d4873ad701.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/f900c61208841a8347dd4ddbea47b173.png",
+  "descricao": "O reino de Kahna está em grande perigo. O maléfico Imperador Sauzer, obcecado pela ideia de dominação mundial, está preparando para invadir o reino. O rei envia suas melhores tropas de cavaleiros e magos para enfrentar o inimigo, mas é tudo em vão - o reino é conquistado por Sauzer, o rei é assassinado, e sua amada filha é sequestrada. Você era o valente Líder do Esquadrão Dragão, mas agora você deve ser forte. Lembre-se da promessa que fez a princesa há muito tempo atrás: fique sempre ao lado dela. Com a ajuda de seus amigos e de seus fiéis dragões, você deve libertar a princesa e o reino das mãos do inimigo. Se apenas o mais poderoso dos dragões, Bahamut, pudesse ser despertado...",
+  "ano": 1996,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Bahamut Lagoon (JP) (Virtual Console).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2206,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

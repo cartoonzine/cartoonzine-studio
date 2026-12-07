@@ -5,8 +5,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Champions%20-%20World%20Class%20Soccer%20(JP).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Champions%20-%20World%20Class%20Soccer%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0fb1968aa2d21922d097315aa327d305.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1fab8a1ec6a628b10648091ff8f7d5db.png",
   "console": "snes",
   "_romArquivo": "Champions - World Class Soccer (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

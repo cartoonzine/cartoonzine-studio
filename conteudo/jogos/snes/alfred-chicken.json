@@ -1,10 +1,23 @@
 {
-  "nome": "Alfred Chicken",
+  "nome": "Super Alfred Chicken",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Alfred%20Chicken%20(EU).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/85af2f79edf60d2cb1fee0ea22accee9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/bf43d306e7dbafb627475179d4059587.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f5808c97283bb6284cd9a5c57a63dfdc.png",
+  "descricao": "O jogador assume o papel de um frango chamado Alfred, que deve encontrar seu caminho através de níveis bizarros cheios de balões, telefones, queijo e outros elementos estranhos. Enquanto está no chão, Alfred pode andar, pular e bicar balões e interruptores de solo. Enquanto ele está no ar, ele pode mergulhar, bombardear inimigos ou molas.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Alfred Chicken (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 18924,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

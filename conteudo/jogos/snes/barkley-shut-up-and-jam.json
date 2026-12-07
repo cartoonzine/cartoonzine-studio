@@ -1,11 +1,25 @@
 {
-  "nome": "Barkley Shut Up and Jam!",
+  "nome": "Barkley : Shut Up and Jam!",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Barkley%20Shut%20Up%20and%20Jam!%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Barkley%20Shut%20Up%20and%20Jam!%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0b72bd4ea0f7c7c01ae24d4efc3f5044.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e731805e44b0454c42ae0a3248b355c0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/14dc19d4ee052f1502a6183ba3fe41d2.png",
+  "descricao": "No jogo você joga basquete de rua dois-contra-dois com seus amigos no computador. Portanto, não há árbitros, faltas e nenhum relógio de tiro, mas as equipes são chamadas pelos nomes de cidades como Phoenix ou Chicago. Você pode escolher o seu jogador entre 16 jogadores disponíveis, incluindo o próprio Barkley.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
   "console": "snes",
+  "jogadores": 4,
   "_romArquivo": "Barkley Shut Up and Jam! (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2834,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

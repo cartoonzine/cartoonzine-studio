@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Chibi%20Maruko-chan%20-%20Mezase!%20Minami%20no%20Island!!%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/20a52e7d077b18334744405436713c51.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/563b90958d7e746ac90379c2dfc6f7ad.png",
   "console": "snes",
   "_romArquivo": "Chibi Maruko-chan - Mezase! Minami no Island!! (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

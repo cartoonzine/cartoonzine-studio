@@ -3,8 +3,19 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/3x3%20Eyes%20-%20Seima%20Kourinden%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/53962bf646ea480d4309ff5b0405aba8.png",
+  "descricao": "3x3 Eyes: Seima Kourinden é um RPG desenvolvido e publicado pela Yutaka para a plataforma SNES. 3x3 Eyes: Seima Kourinden foi lançado no Japão e é baseado na série 3x3 Eyes, sobre uma garota mágica de três olhos e seu imortal campeão. O jogo foi seguido com outro jogo Super Famicom 3x3 Eyes, 3x3 Eyes: Juuma Houkan.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "3x3 Eyes - Seima Kourinden (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2643,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

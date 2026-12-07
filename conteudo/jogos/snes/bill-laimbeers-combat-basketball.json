@@ -4,8 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bill%20Laimbeers%20Combat%20Basketball%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Bill%20Laimbeers%20Combat%20Basketball%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5078af285f318f3b73b6dafbd83c6052.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c5d3f7a97156c92c03a2c0ffde9b1e2c.jpg",
   "console": "snes",
   "_romArquivo": "Bill Laimbeers Combat Basketball (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

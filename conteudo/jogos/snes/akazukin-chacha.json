@@ -1,10 +1,23 @@
 {
-  "nome": "Akazukin Chacha",
+  "nome": "Akazukin ChaCha",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Akazukin%20Chacha%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3d8f21033e9274daa9afcb88ac5c37f5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b6582fed3f0ae38131d466b3f286d1a4.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/dd24a0df06a66fdfd2e90030df25aa3f.png",
+  "descricao": "Akazukin Chacha é uma série de mangá shoujo de Min Ayahana. Foi serializado por Shueisha na revista de mangá Ribon de 1991 e 2000 e coletado em 13 volumes encadernados. A série segue as aventuras de um mago estudante desajeitado chamado Chacha, que habitualmente usa um manto vermelho com capuz, enquanto busca a verdade sobre sua família e defende o reino contra seus inimigos.\nAkazukin Chacha foi adaptado para uma série de televisão de anime pela Nihon Ad Systems e Studio Gallop, transmitido pela primeira vez na TV Tokyo em 74 episódios de 7 de janeiro de 1994 a 30 de junho de 1995. Isto foi seguido por uma seqüência de três episódios lançados entre 6 de dezembro de 1995. e 6 de março de 1996. Em 1998, o Cartoon Network exibiu em inglês o anime Akazukin Chacha no sudeste da Ásia e em países de língua mandarim.",
+  "ano": 1996,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Akazukin Chacha (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38576,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

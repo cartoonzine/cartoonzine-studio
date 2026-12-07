@@ -1,10 +1,21 @@
 {
-  "nome": "Aguri Suzuki F-1 Super Driving",
+  "nome": "Redline F-1 Racer",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Aguri%20Suzuki%20F-1%20Super%20Driving%20(EU).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cfa72db6cbc513bf59e9d6fa5f120361.png",
+  "descricao": "Tudo, desde curvas traiçoeiras à direita até a gasolina, é simulado enquanto o jogador tenta ganhar o Campeonato Mundial de Pilotos e Construtores da FIA. O jogador pode jogar uma única corrida (corrida fora do campeonato de Fórmula 1) ou um modo de temporada em que o vencedor leva tudo e os perdedores podem esperar até o próximo ano. Este jogo é baseado na temporada de 1992 da Fórmula 1. O papel padrão do jogador é um piloto da equipe Footwork Racing (antiga equipe de Aguri Suzuki), embora eles possam escolher correr entre cinco outras equipes, McLaren, Ferrari, Williams, Benetton e March.",
+  "ano": 1993,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Aguri Suzuki F-1 Super Driving (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2719,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

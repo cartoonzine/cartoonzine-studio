@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bill%20Walsh%20College%20Football%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3d26c330c0597498d61a5769fb2638cd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2f3d395c85afc8dbef9679a64fba2115.png",
   "console": "snes",
   "_romArquivo": "Bill Walsh College Football (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

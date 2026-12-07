@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bishoujo%20Senshi%20Sailor%20Moon%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/55be359052ca70e45a379325b839f305.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9e3e4cf1277809df9ed84c0fff455f1b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6cb7ef7b3c015ae490e31cb5a3039d08.png",
   "console": "snes",
   "_romArquivo": "Bishoujo Senshi Sailor Moon (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

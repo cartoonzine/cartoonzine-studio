@@ -5,8 +5,21 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Aero%20the%20Acro-Bat%202%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Aero%20the%20Acro-Bat%202%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/965c97282ae44043446f29d7adb82e24.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/1e921f5116329f5833a059a5f7aede2c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8e442169207ea63ab845124efb1143e3.png",
+  "descricao": "Na sequência do Aero the Acro-Bat você tem que derrotar o industrial do mal Edgar Ektor mais uma vez. Ele está de volta e de novo com idéias ruins, então você, no papel de Aero, tem que encontrá-lo e destruí-lo antes que ele realize seu diabólico &quot;Plano B&quot;. Como na última parte, você tem que pular, escapar de obstáculos letais e progredir no tempo. Este jogo apresenta mais movimentos para o Aero, mais mecanismos para usar e mais itens para coletar.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Aero the Acro-Bat 2 (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2627,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

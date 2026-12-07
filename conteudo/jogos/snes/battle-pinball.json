@@ -3,8 +3,21 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battle%20Pinball%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c8b904be704fac296f8e8724833ac4cb.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7261f01d9ce9e785d9c904e161917a6c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e9ba531a3731bbf83df0694c6da04864.png",
+  "descricao": "Battle Pinball é um jogo de pinball. O jogo oferece quatro mundos, o primeiro ocorre em uma grande cidade em plena invasão, o segundo em sua totalidade no espaço exterior, o terceiro em uma planície árida e o último nas profundezas dos oceanos. Como em uma máquina de pinball normal, há muitos pára-choques, rampas, molas, buracos, dominós, alvos ... Tantas oportunidades para marcar muitos pontos, pois este é o objetivo do jogo.",
+  "ano": 1995,
+  "generos": [
+    "Pinball"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Battle Pinball (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38602,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

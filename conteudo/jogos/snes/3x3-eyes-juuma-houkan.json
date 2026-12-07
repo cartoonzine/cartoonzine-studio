@@ -3,8 +3,21 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/3x3%20Eyes%20-%20Juuma%20Houkan%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c3a5e0bde4f046a3cda911161a70a84b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/3125eef78fe80745d7276bd905527ddd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f298ae02f4c77b135c9e97a58290881a.png",
+  "descricao": "3x3 Eyes: Juuma Houkan (&quot;Olhos 3x3: Respeitosa Restauração da Besta Mágica&quot;) é um jogo de ação de side scroll com elementos de aventura gráfica baseados no mangá 3x3 Eyes. O jogador, como Yakumo, ajuda seu companheiro Pai, uma lendária criatura mágica que ressuscitou Yakumo como seu imortal servo morto-vivo para poupar sua vida, para se tornar um humano. Ao fazer isso, sua mortalidade também retornará.\r\n\r\nO jogo equilibra áreas de aventura e áreas de ação. Quando em uma área de aventura, Yakumo investiga o ambiente e fala com os NPCs para dicas sobre onde ir em seguida. Quando em zonas de ação, o jogador pode correr, pular ou escalar obstáculos e lutar contra demônios hostis.\r\n\r\nJuuma Houkan é o segundo jogo do Super Famicom baseado no 3x3 Eyes, após 3x3 Eyes: Seima Kourinden de 1992.",
+  "ano": 1995,
+  "generos": [
+    "Aventura"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "3x3 Eyes - Juuma Houkan (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2773,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Chavez%20(US)%20(Es).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/feac1f4ce96ea9b966119a6dc21bac13.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8bff96221223de7092f84bb36bebbb3f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/057e13dfe2311b311e45e341240da4da.png",
   "console": "snes",
   "_romArquivo": "Chavez (US) (Es).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

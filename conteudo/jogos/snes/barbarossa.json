@@ -3,8 +3,18 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Barbarossa%20(JP).sfc"
   ],
+  "descricao": "O jogador luta na frente oriental da Segunda Guerra Mundial como um oficial sênior da Wehrmacht. O objetivo é capturar Moscou e o jogador recebe uma linha do tempo entre 1941 e 1945 para fazê-lo. Cenas de corte exibidas antes do início do jogo, entre as missões, e após o final da campanha ajudam a contar a história da ascensão e queda da Alemanha nazista. Um mapa da Europa que começa em Berlim e termina a centenas de quilômetros a leste de Moscou. Há um total de 11 missões na campanha e uma missão final de duas partes que retrata a Batalha de Berlim.",
+  "ano": 1992,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Barbarossa (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38595,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

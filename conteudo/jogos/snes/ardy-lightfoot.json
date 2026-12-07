@@ -5,8 +5,21 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Ardy%20Lightfoot%20(JP).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Ardy%20Lightfoot%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ddf5c3544e8c5a4361b354bbda342e33.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d0d310aefdde0f05255ae92e32a833cd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3fe938528661ce52e81a4fc7790b5560.png",
+  "descricao": "Ardy Lightfoot coloca você na pele de um jovem aventureiro antropomórfico acompanhado por seu fiel amigo Peek, uma criatura capaz de se transformar em ferramentas e armas. A trama gira em torno da busca pelas sete peças de uma gema sagrada que pode conceder desejos, antes que o maligno Visconde Rege as utilize para dominar o mundo. A jogabilidade é um plataforma de ação clássico, onde Ardy utiliza sua cauda para saltar mais alto e arremessa Peek para derrotar inimigos ou interagir com o cenário. O título destaca-se pelos seus gráficos detalhados, chefes criativos e fases que variam de minas perigosas a florestas densas, exigindo precisão nos saltos e uso estratégico das habilidades de transformação.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Ardy Lightfoot (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2279,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

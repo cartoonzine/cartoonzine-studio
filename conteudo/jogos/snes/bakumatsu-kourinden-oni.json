@@ -1,10 +1,23 @@
 {
-  "nome": "Bakumatsu Kourinden Oni",
+  "nome": "Bakumatsu Kourinden - Oni",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bakumatsu%20Kourinden%20Oni%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/be0cafc33b69a60b0542ca7652a4800d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5c8d20b645549594e35147e548438832.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3e00a61c5a71e91292bff03321bc8255.png",
+  "descricao": "O jogo é definido no final do período Edo no Japão (1600-1868). O Japão, controlado pelos governantes feudais (shoguns) da dinastia Tokugawa, consumidos por um sono tranquilo por trezentos anos, foi despertado pela chegada dos ocidentais. Parecia que eles só queriam o fim do isolamento do Japão do resto do mundo. Mas seu verdadeiro propósito era assumir o controle de uma misteriosa fonte de energia japonesa chamada reiketsu. Para proteger essas fontes, que estavam secando durante seus trezentos anos de reinado, os Shoguns Tokugawa formaram a famosa força especial Shinsengumi. Além de sua principal missão de eliminar as forças que tentariam derrubar o xogunato, também existia um ramo especial chamado &quot;Shadow Shinsengumi&quot;. O dever da &quot;Sombra&quot; era cuidar &quot;daquelas coisas que a mão humana não pode administrar&quot; ...",
+  "ano": 1996,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Bakumatsu Kourinden Oni (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 19000,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

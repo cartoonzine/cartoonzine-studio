@@ -4,8 +4,21 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Addams%20Family%20Values%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Addams%20Family%20Values%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6ee1efffcd9b3749777779dd2c571609.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/172626f4e26e8482cb39d13c3720bd63.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/036c4138a999055ab7fc69387ba40abb.png",
+  "descricao": "A malvada Debbie Jelinksi está prejudicando a família Addams mais uma vez ... Ela seqüestrou Baby Pubert, e tio Fester é quem deve encontrá-lo e trazê-lo de volta para sua família amorosa. O jogo é baseado no filme live-action de mesmo nome.\n\nAddams Family Values é um jogo de ação e aventura com leves elementos de RPG (você ganha mais pontos de vida enquanto prossegue no jogo, pode atualizar seu equipamento e ataques especiais). Você controla Fester, movendo-o, lutando contra inimigos e chefes comuns, conversando com membros da família Addams e, ocasionalmente, resolvendo quebra-cabeças. O combate é pura ação, estilo Zelda.",
+  "ano": 1995,
+  "generos": [
+    "Aventura"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Addams Family Values (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2359,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

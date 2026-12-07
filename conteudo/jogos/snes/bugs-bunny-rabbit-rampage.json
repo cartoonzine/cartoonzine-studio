@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bugs%20Bunny%20-%20Rabbit%20Rampage%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bugs%20Bunny%20-%20Rabbit%20Rampage%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e5ded0be7bbaf0e297caa2d09642c661.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/26c853b77628776cfc7fef95d38a7bbd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/849f0723da104cb576c8c992cbd2d902.png",
   "console": "snes",
   "_romArquivo": "Bugs Bunny - Rabbit Rampage (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,19 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battle%20Soccer%202%20(JP).sfc"
   ],
+  "descricao": "Battle Soccer 2 é a continuação de Battle Soccer. Você tem a opção entre dois modos de jogo: a exibição e o torneio. &quot;A exibição&quot; é uma partida simples e amigável. &quot;O torneio&quot; é uma série de partidas classificatórias. Os 90 minutos se tornaram dez no Battle Soccer 2. O que é suficiente para fazer muitos gols. Você pode jogar sozinho ou com um amigo. Um campo diferente pode ser selecionado durante o modo de exibição (grama, terra, gelo ou espaço).",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Battle Soccer 2 (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38606,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

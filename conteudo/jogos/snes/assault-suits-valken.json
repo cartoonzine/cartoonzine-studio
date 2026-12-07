@@ -1,12 +1,25 @@
 {
-  "nome": "Assault Suits Valken",
+  "nome": "Cybernator",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Assault%20Suits%20Valken%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Assault%20Suits%20Valken%20(WR)%20(En)%20(Switch).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Assault%20Suits%20Valken%20(FastRom)%20(WR)%20(En)%20(Switch).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/30630b7fdf19e078d2fd67249d73328e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/109a44b224f37495f1e879070e9de39e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8c87898e670d3f3a3647a118eb56e030.png",
+  "descricao": "No futuro, as reservas de combustíveis fósseis estão escaças e tem início uma guerra pelo controle destas reservas e da Lua pelas duas grandes potências da Terra, a Federação e Axis, que possuem a capacidade de construir estações espaciais gigantes e armas de destruição em massa.\r\n\r\nNosso protagonista é Jake, soldado convocado como piloto de um dos mechas da Federação, e iremos &quot;acompanhar&quot; seus esforços para cumprir seus objetivos e dar um fim na guerra.",
+  "ano": 1993,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Assault Suits Valken (US).sfc",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2348,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Captain%20Tsubasa%205%20-%20Hasha%20no%20Shougou%20Campione%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3618a10cadce35a288d41a5416274165.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/d6a1a9865374876fd9bb6db34069cd24.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/8a8ecfdb41c6f74b58fdbf6e5fb5c999.png",
   "console": "snes",
   "_romArquivo": "Captain Tsubasa 5 - Hasha no Shougou Campione (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

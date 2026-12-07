@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battletoads-Double%20Dragon%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battletoads-Double%20Dragon%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ac6ca9fea2a709e9af949f6ac0f37a5e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/669ea75f1504b326e37d132fec021ee8.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/05aa634c4f32bf3fb30d0fde384831ff.png",
   "console": "snes",
   "_romArquivo": "Battletoads-Double Dragon (EU).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

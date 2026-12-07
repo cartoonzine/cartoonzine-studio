@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Breath%20of%20Fire%20(US%20-%20EU)%20(Switch%20Online).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Breath%20of%20Fire%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a59cfb75787421383fb4ca2ebab928af.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/aa7bed7356f6705718a75dda26c26614.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/42f685a62d250e19746c2190e21ccf7d.png",
   "console": "snes",
   "_romArquivo": "Breath of Fire (US - EU) (Switch Online).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

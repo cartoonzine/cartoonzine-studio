@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Bobby%20World%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6b7984e49e0525eb30d0788d65e8e5dc.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2dd7206f0d0a3c5684e4c2d20b8ac170.png",
   "console": "snes",
   "_romArquivo": "Bobby World (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

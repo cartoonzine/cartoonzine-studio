@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Big%20Ichigeki!%20Pachi-Slot%20Daikouryaku%202%20-%20Universal%20Collection%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/be874edb498ef0b4776aae4ba432dfe3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f6ae0e20c81d111571acceee4a3782ad.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/70c549b28626adf8c0d6349053a844af.png",
   "console": "snes",
   "_romArquivo": "Big Ichigeki! Pachi-Slot Daikouryaku 2 - Universal Collection (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bonkers%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Bonkers%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a51dc9e6634d9de6331435d90614a160.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d7528f9dcfa7877af9e4f86af207c469.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/d77de86dc8bd445f5227875182805a61.png",
   "console": "snes",
   "_romArquivo": "Bonkers (US).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

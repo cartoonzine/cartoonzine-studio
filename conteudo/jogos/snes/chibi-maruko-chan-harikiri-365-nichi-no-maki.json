@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Chibi%20Maruko-chan%20-%20Harikiri%20365-nichi%20no%20Maki%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e8c15f243102a9d3ff937296017b8447.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/cfd409e2946c26ded0e142743da2af58.png",
   "console": "snes",
   "_romArquivo": "Chibi Maruko-chan - Harikiri 365-nichi no Maki (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

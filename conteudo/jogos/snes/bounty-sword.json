@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bounty%20Sword%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7dacb6d45b843c16cc765d1ffa613c69.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/cff0e1263e6d9fca8cb1fbe182749dc6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6e55f26dc6eb9a0ae8abbf206b950d5a.png",
   "console": "snes",
   "_romArquivo": "Bounty Sword (JP).sfc",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }
