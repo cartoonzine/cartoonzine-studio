@@ -30,6 +30,8 @@
    "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--3d-bomber--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--3d-bomber--logo.png",
+   "bgImg": "banner",
+   "bgPosY": 57,
    "studio": "jogos/msdos/3d-bomber",
    "url": "https://archive.org/details/msdos_3D_Bomber_1998",
    "thumb": "https://archive.org/services/img/msdos_3D_Bomber_1998",
