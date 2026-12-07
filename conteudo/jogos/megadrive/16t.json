@@ -5,8 +5,21 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/16t%20(JP)%20(Game%20no%20Kanzume%20Vol-2).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/16t%20(JP)%20(SegaNet).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/165aabc65ee37cad125607e6c29bb8c0.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2e7578a7069c02837a4a975ddc377872.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/88de263ac0768d0e245029464fc62bf4.png",
+  "descricao": "16t é um jogo de ação de plataforma semelhante ao Teddy Boy lançado exclusivamente no serviço Sega Game Toshokan (e nas várias compilações que embalam esses jogos), no qual o jogador controla um jovem programador vestido de prisioneiro chamado Apple Gaikichi, que deve eliminar todos os inimigos em cada fase e assim limpar os bugs de seu programa. O único método de ataque de Apple é lançar enormes pesos de 16 toneladas (por isso o título), que pode e irá esmagar os inimigos em uma confusão sangrenta. No entanto, esses pesos vão quicar uns aos outros, então o jogador deve ter cuidado para não deixar Apple ser esmagado. Eles também não são inteiramente ilimitados, assim que o jogador só pode segurar cinco de uma vez, e eles devem recarregados quando Apple ficar sem. Os inimigos em cada fase aparecerão do topo da tela em ondas, através de um aleatório medidor de &quot;slots&quot; e uma vez que todos os slots e inimigos forem limpos, o jogador passa para a próxima fase.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "16t (JP) (Game no Kanzume Otokuyou).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1011,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

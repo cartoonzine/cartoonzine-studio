@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Darius%20(WR)%20(Genesis%20Mini).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/be091795c6243ad74450cbc227947866.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/780d9ad6fe32c7a1e833e7e33daaa49f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/77ae1a5da3b68dc65a9d1648242a29a7.png",
   "console": "megadrive",
   "_romArquivo": "Darius (WR) (Genesis Mini).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

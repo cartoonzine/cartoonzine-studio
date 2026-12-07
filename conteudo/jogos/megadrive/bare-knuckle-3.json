@@ -1,10 +1,23 @@
 {
-  "nome": "Bare Knuckle 3",
+  "nome": "Streets of Rage 3",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bare%20Knuckle%203%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/518298892995457a9eef4d6cd89f1ecb.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f3067d687ee39c3cbfa75573457e479d.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/4e9e9815a54fc4d54e960e96c843c4cb.png",
+  "descricao": "O Sindicato do Crime contra-ataca! Mr-X, o mais terrível dos vilões está de volta com um plano diabólico: trocar todos os líderes da cidade por robôs. E dominá-los com um simples controle remoto! Assim, ele terá toda a cidade em suas mãos, e poderá se vingar dos responsáveis pelo seu último fracasso... Mas as coisas não serão assim tão fáceis para o Sindicato. Blaze, Axel, Skate e um novo membro da equipe, Dr. Zan, estão mais do que dispostos a colocar as coisas em ordem. Para isso, só precisam de algum líder com coragem. Vai encarar?\n\nNovos movimentos, e golpes secretos! Ataques em conjunto e com dois jogadores e batalhas Head-to-Head! Quatro finais diferentes. Quem jogar melhor verá! Efeitos sonoros e músicas incríveis! Muitas fases e cenários inéditos!",
+  "ano": 1994,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Bare Knuckle 3 (JP).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 143230,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

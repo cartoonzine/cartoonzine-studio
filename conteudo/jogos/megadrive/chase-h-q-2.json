@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chase%20H.Q.%202%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/dc8c20d56af0dbb6d372253ebf03aa22.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/ded29ee9cbc5524fc74b5f170370c225.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/75de3c734b6b6ebac42f40629591a34a.png",
   "console": "megadrive",
   "_romArquivo": "Chase H.Q. 2 (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

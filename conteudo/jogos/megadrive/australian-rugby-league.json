@@ -3,8 +3,22 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Australian%20Rugby%20League%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8497dc9d990c1a824e30bf37c5829e3f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e03bab6c5c2e63dbecdcbd87a32b65c6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4b7f7fc48c93e7b175275c5e5ac997b2.png",
+  "descricao": "Australian Rugby League é a &quot;sequela&quot; de alguma forma de Rugby World Cup 95, mas com foco na Rugby League em vez da Union. Além da liga de 20 equipes que nomeia o jogo e o Estado de origem, uma competição entre duas seleções de jogadores de Nova Gales do Sul e Queensland, uma Liga Européia (composta por doze equipes) e mata-mata internacionais (oito) também estão disponíveis. É possível jogar amistosos, ou pular direto para os mata-mata das competições de clubes.\r\n\r\nA jogabilidade é simples e se concentra em passes rápidos e correr, ao invés de chutar para ganhar distância. O botão A chuta a bola (investida ao defender), B passa (ou troca de jogador) e C acelera e quebra as investidas. Existem alguns truques adicionais, como apertar A + B para executar um chute curto, ou A + C para remover a bola da defesa. Chutar de uma situação de bola morta usa um método de três cliques. O primeiro ajusta a barra em movimento, o segundo a força e o terceiro a precisão. Quanto mais forte for o chute, menos preciso será, e a posição inicial do chutador também afeta a direção da bola. Cada botão representa uma altura de bola diferente, de A (que é a mais baixa) para C (maior). O clima também afeta a forma como o jogo é jogado, pois as altas temperaturas com terrenos difíceis tornam os jogos mais complicados pros jogadores (diminuindo a velocidade) e o clima frio e úmido faz a passagem da bola mais difícil.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Rugby"
+  ],
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Australian Rugby League (EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1017,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

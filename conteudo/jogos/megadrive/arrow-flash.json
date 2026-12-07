@@ -4,8 +4,22 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Arrow%20Flash%20(JP%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Arrow%20Flash%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c73aa9db46e6fea1ec2f099dd70d94d9.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/89760d10b87a58f2f7f514e7da6f0516.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/22ab39342af4b8374d10cc2efb5739f6.png",
+  "descricao": "Os vikings voltaram! Desta vez não mais em barcas, mas sim em avançadas espaçonaves. Estamos no século XXX, e os atuais bárbaros estão agora aterrorizando todos os planetas da galáxia e sabemos que o próximo alvo será a Terra.\r\nO renomado Dr. Zerrek à beira da morte, em seus experimentos acabou criando um campo magnético ao redor da Terra, o que chamou a atenção dos vikings terroristas. Sentindo-se culpado, ele chamou sua neta:\r\n&quot;Zana, nós sabemos de nossas responsabilidades. Use isto para salvar a Terra!&quot;\r\n\r\nZana recebeu de seu avô o cartão de acesso ao Chamelon ERX-75, o poderoso caça espacial que se transforma em robô e também a tarefa mais importante de sua vida. Sem vacilar um só segundo, ela partiu para o seu incerto destino.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Arrow Flash (JP - EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 212,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

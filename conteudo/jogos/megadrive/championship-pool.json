@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Championship%20Pool%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e43e2f27766bd3c63e648d86b0e44218.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/404bcfc51906afb3d7cf41ab9f831ad0.png",
   "console": "megadrive",
   "_romArquivo": "Championship Pool (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

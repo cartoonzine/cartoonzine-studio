@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/California%20Games%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7b298f3b3b0b9abbdd66731a055fe26a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/531a7cd663a71126b81fb5a68f6d62dc.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/0164681a5e7cab55bfaa89e9c524c9f0.png",
   "console": "megadrive",
   "_romArquivo": "California Games (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

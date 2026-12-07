@@ -1,10 +1,23 @@
 {
-  "nome": "30 Years of Nintendont",
+  "nome": "30 Years of Nintendon't",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/30%20Years%20of%20Nintendont%20(WR)%20(Digital).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/88673e42eb9db05887c7c256ac08c1be.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/21f58f0ac4e47b818ce64114b2c987eb.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/cd51a0dfe4e8c885f68f4b1601baa810.png",
+  "descricao": "30 Years ago, in 1988, SEGA released the Megadrive home console in Japan. In 1989, the machine was released in the USA under the name Sega Genesis. To convince players that the 16-bit Megadrive / Genesis was better than the then-ageing Nintendo NES console, Sega created ads with a brilliant headline: &quot;Genesis does what Nintendon't&quot;. &quot;30 Years of Nintendon't&quot; is a tribute to the Megadrive / Genesis console and this wonderful marketing campaign.\r\n\r\nAs a Sega evangelist, you'll have to convince players to leave their NES console and avoid the SNES because &quot;Genesis does what Nintendon't&quot;. How much market share can you earn thanks to your knowledge of the Megadrive / Genesis games library?",
+  "ano": 2019,
+  "generos": [
+    "Quiz"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "30 Years of Nintendont (WR) (Digital).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 533774,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

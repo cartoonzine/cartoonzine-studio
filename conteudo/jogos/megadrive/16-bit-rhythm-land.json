@@ -1,10 +1,22 @@
 {
-  "nome": "16-Bit Rhythm Land",
+  "nome": "16BIT Rhythm Land",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/16-Bit%20Rhythm%20Land%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0b5a06068e791d234b5b1f1740f34321.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/deedcd3e709197c9ad227fbaff9c2dec.png",
+  "descricao": "São 4 tipos de minijogos, cada um com 3 tipos de música e 2 níveis de dificuldade que podemos selecionar conforme acharmos adequado. Não há nenhum modo de história exigindo que você respeite qualquer ordem, caso saia tudo perfeito você terá alguns bônus no decorrer do jogo se ficar tudo certo.",
+  "ano": 2019,
+  "generos": [
+    "Música e dança"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "16-Bit Rhythm Land (US).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 213975,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

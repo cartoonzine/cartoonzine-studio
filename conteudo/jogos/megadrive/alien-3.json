@@ -4,8 +4,21 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Alien%203%20(US%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Alien%203%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/95b05417ffc8fb50e79f1c69266d4598.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/67fa51eb80ff13b6b1aba3da6ff89072.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/db1dbea0fa65bdfe370033148e76cc3b.png",
+  "descricao": "No espaço... ninguém pode ouvir os seus gritos de horror. E com certeza você berrará muito, pois eles estão de volta... por toda parte. A espaçonave SULACO sofreu sérios danos e a cápsula de emergência foi expelida. Seu paradeiro? Planeta Fiorina 161. Sobreviventes? Só Ripley... aparentemente.\r\nFiorina foi transformada numa prisão. Aqui a visibilidade é quase nula, e é difícil de se respirar: um sonho que se torna realidade para aliens famintos. Eles são rápidos, cospem ácido e estão justamente atrás de você!!\r\nFareje o melhor caminho durante os 15 exaustivos níveis. Cada um dos complexos presidiários é um emaranhado de corredores mortais e a sua missão será libertar os prisioneiros e matar todos os alienígenas. A sobrevivência de um único Alien significa o fim do planeta Terra. E isto vale também para aquele que se encontra dentro de seu próprio corpo!!!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Alien 3 (US - EU) (Rev-A).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 130,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -1,10 +1,23 @@
 {
-  "nome": "Barneys Hide and Seek Game",
+  "nome": "Barney's Hide & Seek Game",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Barneys%20Hide%20and%20Seek%20Game%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f09d494f65b5efcc4c9e63dcbab613dc.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f2673f6c2cd3db8ee65e779b80ff9142.png",
+  "descricao": "Barney é um dinossauro amigável que gosta de brincar com as crianças. Um dia Barney e seus pequenos amigos decidem brincar de esconde-esconde. A tarefa de Barney é encontrar as crianças e os presentes que elas escondem.\r\n\r\nBarney viaja através de quatro fases diferentes. Em cada uma há cinco crianças e cinco presentes para encontrar. Você só pode saltar no jogo quando há plataformas mais altas para acessar. Apesar de ser um jogo de plataforma, este não é um jogo de ação, já que Barney não pode morrer e não é necessária nenhuma reação rápida para completar o jogo. O jogo é projetado para crianças pequenas e tem um nível de dificuldade muito baixo.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma",
+    "Educacional"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Barneys Hide and Seek Game (US).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 627,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

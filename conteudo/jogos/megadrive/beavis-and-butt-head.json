@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Beavis%20and%20Butt-Head%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Beavis%20and%20Butt-Head%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9c28a6c7e036898f62bca4f524598133.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/68043a653a7d7658480e1f4743660067.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/eeec7360285b245c44f529cfd7422f4c.png",
   "console": "megadrive",
   "_romArquivo": "Beavis and Butt-Head (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

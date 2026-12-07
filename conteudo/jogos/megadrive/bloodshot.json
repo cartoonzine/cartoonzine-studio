@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bloodshot%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c8ae09590335d8ec2c1dc1484fa0f38e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0cd62ce3dc7e5f1648f771916f6ce8eb.png",
   "console": "megadrive",
   "_romArquivo": "Bloodshot (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cyber-Cop%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f4830cbaade197ca0c21b118d4dadb93.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/63ef125493d91a6f2662805f10623675.png",
   "console": "megadrive",
   "_romArquivo": "Cyber-Cop (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

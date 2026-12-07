@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cadash%20(US%20-%20KR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d1f1d4a4101dca1bb9e91d21d1da37f3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4d9c8d2d7462eeeb8ca3c70e57285c71.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/38e68b65e943486cc689f7417af4df18.png",
   "console": "megadrive",
   "_romArquivo": "Cadash (US - KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

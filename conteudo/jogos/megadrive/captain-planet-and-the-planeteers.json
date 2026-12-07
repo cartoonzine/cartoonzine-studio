@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Captain%20Planet%20and%20the%20Planeteers%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Captain%20Planet%20and%20the%20Planeteers%20(US)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e45a88512c9eb483d727a5ee12f93dc1.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/94e9e54e1bdef3ffd9e8e2acd41201b8.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7a3901288fac541764ce0c7a06d3ed92.png",
   "console": "megadrive",
   "_romArquivo": "Captain Planet and the Planeteers (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

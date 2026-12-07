@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/CrossFire%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7a4707d4460dad07ddfa6547f3780a30.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/7dfd1025c12738f233fd839127a0dace.png",
   "console": "megadrive",
   "_romArquivo": "CrossFire (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

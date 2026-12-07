@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Crusader%20of%20Centy%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Crusader%20of%20Centy%20(US)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3089bf7a81bd130e782910595fd74cde.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5d7b0538ea08741711041a1e67526b11.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/350035841e1182bf4389c52752d8bd0d.png",
   "console": "megadrive",
   "_romArquivo": "Crusader of Centy (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cutie%20Suzuki%20no%20Ringside%20Angel%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/101f11de831e898803c8bfac80f06c09.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/18f9c702993871054248bd4d7aa6a2cc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2db82e0f698804408eafba7350d06542.png",
   "console": "megadrive",
   "_romArquivo": "Cutie Suzuki no Ringside Angel (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chakan%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Chakan%20(US%20-%20EU)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3de3f6ebe3f7554a6d7dfa7f594b7202.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9eb8fa96eba106cb46386b868b9fbdcb.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/5592ac79b01cc0548f8a58114a011955.png",
   "console": "megadrive",
   "_romArquivo": "Chakan (US - EU) (Sega Channel).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

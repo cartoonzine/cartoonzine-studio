@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Battletech%20-%20A%20Game%20of%20Armored%20Combat%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8723cab321d765a712e8aafb463336d8.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/2315bbb5fcfea3f27447cc12be090a6f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0c08c9a2d2855dbc244a177f7ba2bfaf.png",
   "console": "megadrive",
   "_romArquivo": "Battletech - A Game of Armored Combat (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

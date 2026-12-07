@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Darwin%204081%20(JP%20-%20KR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b8e73ec00c67d7b918483881aad8420f.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/cd104144865dfdc44c8eada8deefe352.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c8735cd626f650edda58c2aded2ceed4.png",
   "console": "megadrive",
   "_romArquivo": "Darwin 4081 (JP - KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

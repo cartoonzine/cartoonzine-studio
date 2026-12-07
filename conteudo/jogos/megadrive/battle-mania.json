@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Battle%20Mania%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a80cba401ff0f6ca36dbc6751ddd949d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4af0e3f08d279f5e0fa660bc86b70c78.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b369d61cbc6cec3d9fd68600c58ee431.png",
   "console": "megadrive",
   "_romArquivo": "Battle Mania (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

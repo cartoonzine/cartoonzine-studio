@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Blue%20Almanac%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c7a5de3b6e92a05697373906039a7e8c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6fbf0a5376a259dfe496b01168c6b0ab.png",
   "console": "megadrive",
   "_romArquivo": "Blue Almanac (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -4,8 +4,21 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bahamut%20Senki%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Bahamut%20Senki%20(JP)%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2dabc48a3e62c2a47e235fe653e01127.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/961eb563b08040fbc31088f44545548f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/33539131716ccea05cf7180e4efde7bb.png",
+  "descricao": "O mundo de Bahamut é dividido em oito poderosos países. Quatro deles são governados por seres humanos ou criaturas humanas, enquanto os outros quatro estão sob o controle de forças demoníacas malignas. Os países fazem guerra uns com os outros, cada um tentando dominar os outros. Sua tarefa é escolher um desses países e torná-lo o mais poderoso em Bahamut, conquistando os outros e derrotando seus senhores.\r\n\r\nBahamut Senki é um jogo de estratégia de guerra baseado em turnos. No início de cada turno, você pode fazer seu líder realizar várias ações, como recrutar soldados, declarar guerra ou estabelecer-se na região por conversas diplomáticas com outros líderes. Em batalhas, você controla várias unidades de soldados ou criaturas mágicas que você pode convocar para ajudá-lo.",
+  "ano": 1991,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Bahamut Senki (JP).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 18366,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

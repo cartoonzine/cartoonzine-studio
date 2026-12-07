@@ -4,8 +4,22 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Air%20Diver%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Air%20Diver%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3365e41dae001cdeb33564ae7a815d81.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/22adb1e2b4abff60f09d7c657276a53b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/30726029199de811d86b57d0fd8b5b1d.png",
+  "descricao": "Uma organização terrorista liderada por um fanático que opera no Oriente Médio reuniu uma força militar capaz de manter o mundo inteiro de refém com o apoio de muitos governos malignos. O jogador precisa embarcar em um furtivo F-119 e ficar sem ser detectado enquanto tira a oposição.\r\n\r\nEmbora tecnicamente a bordo de uma aeronave furtiva, nenhum elemento furtivo está envolvido. Depois de escolher um dos diferentes locais no mapa, o jogador é mostrado voando de uma perspectiva de cockpit em primeira pessoa e os inimigos não parecem ter problemas para localizar a aeronave do jogador. Em diferentes missões solo, o jogador precisa retirar toda a oposição usando balas regulares e mísseis travados. Todas as estatísticas, incluindo o tempo restante antes de ficar sem combustível e os inimigos no radar, são mostradas na interface do cockpit. O avião pode mover-se para a esquerda e direita, e usar um impulso para fazer giros laterais ou completar loops para ficar atrás dos inimigos. Alguns tiros podem ser tomados, levando a danos na carcaça, mas os mísseis recebidos geralmente são fatais e precisam ser destruídos ou desviados. Além de inimigos normais, também existem alguns aviões chefe. As missões ocorrem em todo o mundo durante diferentes horas do dia.",
+  "ano": 1990,
+  "generos": [
+    "Tiro",
+    "Tiro / Tiro em 1ª pessoa"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Air Diver (JP).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 510,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

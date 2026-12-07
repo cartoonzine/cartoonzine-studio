@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Death%20Duel%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7d09fa034cfe4a2f7d07b446e164cc49.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/972df5472899fef9bec07a4365717066.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f61072e5eaa60e775aeba5ecee040106.png",
   "console": "megadrive",
   "_romArquivo": "Death Duel (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

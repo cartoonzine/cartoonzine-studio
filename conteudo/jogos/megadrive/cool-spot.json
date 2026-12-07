@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cool%20Spot%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cool%20Spot%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/091079d1b3a9ba6ebd800051147f6010.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a754755f2a61296cf1dd3bf588312c18.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3d36c07721a0a5a96436d6c536a132ec.png",
   "console": "megadrive",
   "_romArquivo": "Cool Spot (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

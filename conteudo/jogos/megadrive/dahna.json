@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dahna%20(KR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0b66b0afb6ad27ed78c44e1361e655f8.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/de96866c673876419508918b96a6b6a0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/417804854d4ab89cb6cb77447743b5c7.png",
   "console": "megadrive",
   "_romArquivo": "Dahna (KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

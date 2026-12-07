@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Championship%20Pro-Am%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ffb0365f3bc7cb1d28f873a76b14a6a3.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/63a6bf0ddbee3f70788a888c1447ddb6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3959ba9bb78f63eadf2bc40c9c7d1e4e.png",
   "console": "megadrive",
   "_romArquivo": "Championship Pro-Am (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

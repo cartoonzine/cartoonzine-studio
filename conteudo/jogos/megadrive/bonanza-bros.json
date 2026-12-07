@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bonanza%20Bros.%20(JP%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bonanza%20Bros.%20(US%20-%20EU%20-%20KR)%20(Rev-B).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/90e485ed7b5ac1522067719226b7d465.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b359c06abd8c84e1a224a96ca47af8b9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9ae26ff44c264acff8eab84ba2950d57.png",
   "console": "megadrive",
   "_romArquivo": "Bonanza Bros. (JP - EU) (Rev-A).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

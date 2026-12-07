@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Captain%20Lang%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1ca15c4a61d645e489c7fb09e773fb6f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/bd97d45d577a3870b66233f261c60ba2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c9ce1073ab925d72782e22228ac4e2b7.png",
   "console": "megadrive",
   "_romArquivo": "Captain Lang (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

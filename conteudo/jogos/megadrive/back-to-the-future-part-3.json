@@ -1,12 +1,25 @@
 {
-  "nome": "Back to the Future Part 3",
+  "nome": "Back to the Future Part III",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Back%20to%20the%20Future%20Part%203%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Back%20to%20the%20Future%20Part%203%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Back%20to%20the%20Future%20Part%203%20(US)%20(Color%20Fix).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b424ebd244a794d1eee5f3b5eea01b58.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/76103540cefd1d046c7c9ea56e225ca4.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/99c93540b23b44e6b1ef8c956c559b84.png",
+  "descricao": "&quot;Back to the Future III&quot; é uma coleção de quatro jogos arcade. Marty McFly e Doc Brown viajaram de volta ao longo do ano de 1885 - e logo estão em dificuldades quando enfrentam a quadrilha do &quot;Cachorro Louco&quot; Tannen e precisam encontrar uma maneira de retornar ao presente. Este jogo pega quatro cenas do filme de Hollywood De Volta para o Futuro III e as transforma em sequências arcade:\r\n\r\nBuckboard Chase: Doc Brown vai a cavalo em uma tentativa de salvar a amável professora de Hill Valley, Clara. Este é um jogo de esquivar, pular e atirar rapidamente alternando entre um side-scrolling e uma perspectiva top-down.\r\n\r\nShooting Gallery: O nome diz tudo. Um jogo clássico de apontar e atirar, temperado por extras escondidos e alvos bônus.\r\n\r\nPie Throwing: Conheça a gangue Cachorro Louco. Eles têm armas e você tortas de creme. É uma versão isométrica da Shooting Gallery, apenas com munição. E os alvos disparam de volta.\r\n\r\nThe Train: Basicamente, um side-scrolling beat-em-up nos vagões do trem com algumas esquivas e pulos. Se livre dos mecânicos e colete &quot;speed logs&quot; para empurrar o motor até 88 mph.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Back to the Future Part 3 (EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 269,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

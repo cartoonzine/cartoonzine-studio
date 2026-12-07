@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chester%20Cheetah%20-%20Too%20Cool%20to%20Fool%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/710a5cc13aa9b7d786914df166c7a0b7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/60e11e719d0e6c00bdf984132bf13270.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9470d56d6789ad43c2ad7d97d4707e2e.png",
   "console": "megadrive",
   "_romArquivo": "Chester Cheetah - Too Cool to Fool (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

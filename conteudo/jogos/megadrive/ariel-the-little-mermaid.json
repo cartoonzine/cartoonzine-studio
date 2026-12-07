@@ -1,11 +1,24 @@
 {
-  "nome": "Ariel - The Little Mermaid",
+  "nome": "Ariel the Little Mermaid",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ariel%20-%20The%20Little%20Mermaid%20(US%20-%20EU%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ariel%20-%20The%20Little%20Mermaid%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f34c66d728722683ff660b7140674f66.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/306143c5c100e0c89b8ec0633eb24e05.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e7027c80c7a15a53ec588c12c06470d7.png",
+  "descricao": "Mergulhe numa encantada aventura através dos sete mares! Úrsula, a amedrontadora bruxa do oceano, está enfeitiçando todas as inofensivas criaturas marinhas! A vida nas profundezas das águas está por um fio...\r\nMas se Úrsula achava que tudo seria um mar de rosas para ela estava muito enganada! Surge Tritão, o rei dos mares e sua filha Ariel, a pequena sereia. Contanto, estes bravos heróis nada podem fazer sem a sua ajuda! Escolha Ariel, se quiser hipnotizar os inimigos com seu canto mágico. Ou então Tritão, se preferir salvar o Reino com bolas de fogo ou raios poderosos!\r\nSeja qual for sua escolha, você se verá navegando no meio do oceano enfrentando ferozes tubarões, horripilantes esqueletos e a tenebrosa Medusa! Para tomar coragem, que tal pensar no canto místico das sereias e nos tesouros escondidos? O fundo do mar está sendo ameaçado e somente você pode trazer de volta a vida contida neste mundo mágico!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Ariel - The Little Mermaid (US - EU (Sega Channel).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 137,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Caesars%20Palace%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9f3b316db13a568bff3845441060c0ef.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/da8f0c92967b51ae90c8af272de5d6db.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2e0437fa4fa56f10df82c38cd8dfc8b7.png",
   "console": "megadrive",
   "_romArquivo": "Caesars Palace (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

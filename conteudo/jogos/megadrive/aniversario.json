@@ -1,10 +1,21 @@
 {
-  "nome": "Aniversario",
+  "nome": "Aniversário",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Aniversario%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "descricao": "Jogo de tiro. Controlando uma mira, o jogador deve atirar nas aranhas, impedindo que elas desçam a mesa e comam o bolo. O game não foi vendido em mídia física, mas lançado apenas na memória de alguns modelos do console Mega Drive vendidos no Brasil, como o Sega Tec Toy Super Mega Drive 3 com 71 jogos na memória. Depois o jogo começou aparecer também em modelos da AtGames lançados pelo mundo. Jogo lançado exclusivamente no Mega Drive.",
+  "ano": 2005,
+  "generos": [
+    "Aventura",
+    "Aventura / Point and Click"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Aniversario (BR) (Mega Drive 4).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 189109,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

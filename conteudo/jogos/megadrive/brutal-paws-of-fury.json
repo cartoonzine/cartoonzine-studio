@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Brutal%20-%20Paws%20of%20Fury%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Brutal%20-%20Paws%20of%20Fury%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/dd62a57eeb3ae5f2b3d6263ad348c8e4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/dc08bf21c327133ec455681ed7644116.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/683c46992e4642f7cf7ea1dc7db4f93a.png",
   "console": "megadrive",
   "_romArquivo": "Brutal - Paws of Fury (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

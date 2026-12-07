@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bio%20Hazard%20Battle%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f87e273817712dac06394f0c9c4883a0.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/ca7a0705c064681211516393a0feb40f.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/cec0a5642ade5e8570f892aa0cf7c41d.png",
   "console": "megadrive",
   "_romArquivo": "Bio Hazard Battle (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

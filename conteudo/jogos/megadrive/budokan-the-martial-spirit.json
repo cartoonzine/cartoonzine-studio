@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Budokan%20-%20The%20Martial%20Spirit%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/28d6f49c82523560541b4a828a2bb5fc.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/1e3cad5329ca7d6266f2c620d37e9685.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a5419b34e791ffdd85f5cc39993faf90.png",
   "console": "megadrive",
   "_romArquivo": "Budokan - The Martial Spirit (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,21 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Barkley%20Shut%20Up%20and%20Jam%202%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f955086e4e0deec5ef771ee127a4e346.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7cc7188fff73c0f9621f03412cf49003.png",
+  "descricao": "Este jogo é uma sequela de Barkley: Shut Up and Jam!. É um jogo de basquete de rua, o que significa que não há árbitros para cometer faltas e nenhum relógio arremesso para forçar o jogador a lançar. O jogo apresenta um modo de exibição e de torneio.\r\n\r\nNo modo de exibição, o jogador escolhe 2 jogadores de 10 para jogar em um jogo 2 contra 2. O jogo pode ser jogado por 3 minutos, 5 minutos, ou até que a primeira equipe chegue a 21 ou 50 pontos, dependendo da opção escolhida.\r\n\r\nO modo de torneio também é um jogo de 2 contra 2 entre várias equipes que representam cidades dos Estados Unidos.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Barkley Shut Up and Jam 2 (US).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 557,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

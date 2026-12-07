@@ -1,10 +1,23 @@
 {
-  "nome": "Art Alive",
+  "nome": "Art Alive!",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Art%20Alive%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/31fe0ab96f2c2346f33d59e0af72c594.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/184bcfc5f05f04bc878e2a99aa2b0e40.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/18b676c4948284ec6f85590b29a86b61.png",
+  "descricao": "Mãos à obra! Ponha para fora o artista que sempre existiu em você com ART-ALIVE!\n\nEscolha um entre os mais de 50 cenários e gráficos prontos, pinte-o e coloque nele seus personagens preferidos, como SONIC e TOEJAM & EARL. Ou se você preferir, faça seu próprio desenho e grave-o no vídeo-cassete para mostrar a seus amigos todo o seu talento! É só escolher um fundo, pegar uma cor, selecionar a sua ferramenta e soltar a criatividade! Mas não se preocupe se você errar, pois com uma borracha você pode apagar e modificar a sua obra de arte. Este cartucho possui uma quantidade incrível de opções de cores, telas, fundos, desenhos e personagens que se movimentarão de acordo com o seu comando. Para desenhar você poderá escolher um pincel, para pichar, um spray, e para pintar um grande espaço, o balde de tinta é o mais aconselhável. É você quem decide!\n\nNão existe nada igual a ART ALIVE: você vai querer pendurar a sua TV na parede!\n\nArt Alive permite que o jogador crie desenhos. Art Alive vem com mais de 50 gráficos e animações prontas para serem usadas nos desenhos do jogador. Use ferramentas de desenho como o lápis, borracha, balde de tinta, lata de tinta, ferramenta de linha, ferramenta de retângulo e ferramenta de círculo para criar trabalhos artísticos originais. O jogo também inclui cenários pré-desenhados que podem ser coloridos com o balde de tinta.",
+  "ano": 1991,
+  "generos": [
+    "Educacional"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Art Alive (WR).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 503,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

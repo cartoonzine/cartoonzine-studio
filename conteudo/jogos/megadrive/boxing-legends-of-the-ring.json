@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Boxing%20Legends%20of%20the%20Ring%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4c09eb40e1bee440039e38fd73e128ce.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/08a945fc5e35ae662b681eeedbfaa1da.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/47d980252dd7c0054cbf6ee1b1e6c8b4.png",
   "console": "megadrive",
   "_romArquivo": "Boxing Legends of the Ring (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

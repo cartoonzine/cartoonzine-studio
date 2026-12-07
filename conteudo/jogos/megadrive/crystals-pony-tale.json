@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Crystals%20Pony%20Tale%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/56e5b62fb831c277b038b4e67c193e5f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4bc4ebb6865c4171a10ed52238f40f6c.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/89cd49a1ca48ba8cbf78592fb44ba9ff.png",
   "console": "megadrive",
   "_romArquivo": "Crystals Pony Tale (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

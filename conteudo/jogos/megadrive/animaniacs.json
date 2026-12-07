@@ -4,8 +4,21 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Animaniacs%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Animaniacs%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3860fd984bfb595af0b498af6ba01e1f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/13f161576e1f4325f8b5cf520ebb4b1e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/07dc67551a4077f54d352c167bfb1b6d.png",
+  "descricao": "Uma tremenda encrenca está vindo dos estúdios da Warner Bros. direto para o seu Mega Drive!\r\nAlguns dos sets de filmagens da Warner Bros. estão de cabeça pra baixo! Leve os personagens mais birutas dos desenhos animados através de seis níveis repletos de armadilhas em busca de vários objetos desaparecidos.\r\nNão deixe que nada os impeça de recolher todos os objetos. Você vai encontrar todos os seus personagens favoritos de Animaniacs neste incrível jogo: Dr. Scratchansniff, Mindy, os Hip Hippos, Pink e Cérebro.\r\nYakko, Wakko e Dot andam sempre juntos. Você terá que escolher um Animaniac para cada situação, já que eles possuem habilidades diferentes: Yakoo move grandes obstáculos e joga paddle, Wakko é um estouro com sua maleta e Dot...tem seu charme irresistível!\r\nCriados por Steven Spielberg, você vai morrer de rir com os Animaniacs. Se divirta neste jogo completamente maluco com os personagens mais pirados da televisão.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Animaniacs (EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 156,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

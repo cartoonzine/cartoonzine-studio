@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Boogie%20Woogie%20Bowling%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0e9f87692d1cefd8ab07bf51043f4673.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/048e10430ea943cb5ca15d5d522e3b64.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/57caecc41d16f82e2309eb7abae3886a.png",
   "console": "megadrive",
   "_romArquivo": "Boogie Woogie Bowling (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Blockout%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/612ad34f88e19cc7e8f1391b409d5be9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7dc5541ac8b4184135758af965b0be00.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/fc14f949c1baf821079b6e2b9b22f553.png",
   "console": "megadrive",
   "_romArquivo": "Blockout (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

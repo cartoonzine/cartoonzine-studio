@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bimini%20Run%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/32e0a18fb35892a696a8c8f8fb791c77.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3d785623be45a644c66a1632ed688914.png",
   "console": "megadrive",
   "_romArquivo": "Bimini Run (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

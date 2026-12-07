@@ -3,8 +3,20 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Batalha%20Naval%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/055069e495d8669bdc9fd345776a2fa7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0a7ebed275b5850195f3c9c497bf94c9.png",
+  "descricao": "Lidere uma esquadra em uma batalha de vida ou morte!\r\nUse as setas direcionais para selecionar o seu alvo e aperte A, B ou C para disparar.\r\nJogo de tabuleiro (batalha naval). Lançado exclusivamente no Mega Drive. O game não foi lançado em mídia física no Brasil, sendo vendido apenas na memória de alguns modelos de Mega Drive da TecToy.",
+  "ano": 2005,
+  "generos": [
+    "Jogo de tabuleiro"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Batalha Naval (BR) (Mega Drive 4).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 189117,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

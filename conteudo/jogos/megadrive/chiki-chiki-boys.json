@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chiki%20Chiki%20Boys%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chiki%20Chiki%20Boys%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7f91c6ccb8219e71017cb71ea8d48963.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/60e02fd9633a6c2500d5d0fc371f21e0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0189eee3401cf07ec0bb15b54859d25e.png",
   "console": "megadrive",
   "_romArquivo": "Chiki Chiki Boys (JP - KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

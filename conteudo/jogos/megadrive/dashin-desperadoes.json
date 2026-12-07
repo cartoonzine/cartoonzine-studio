@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dashin%20Desperadoes%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/003d6db8c846e5fab9f8540177fd3a56.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/425270e00852920c79f9ca922dd8b414.png",
   "console": "megadrive",
   "_romArquivo": "Dashin Desperadoes (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Crack%20Down%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Crack%20Down%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b9d5bc78f84e070f6c88f1ab4b967c54.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/956685427c5cd9dcb04f784272727336.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/9eeb3f3e5c71e45bdb37dcf1af09c76d.png",
   "console": "megadrive",
   "_romArquivo": "Crack Down (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

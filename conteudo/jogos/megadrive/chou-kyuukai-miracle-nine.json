@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chou%20Kyuukai%20Miracle%20Nine%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a9e550d572eed95b02a74fb64abea42b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6f325c0757f8c981d95f4392dad1101f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3b5d4919c43697e04ae8f965bc07acd1.png",
   "console": "megadrive",
   "_romArquivo": "Chou Kyuukai Miracle Nine (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

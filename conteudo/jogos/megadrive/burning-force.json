@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Burning%20Force%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Burning%20Force%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3aadde0c98d1031a4ae4b3662efc3da8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/bc770297ca3e0e226277659542b9b3bd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a735af4971cfc7c1e31bc3cbe493485d.png",
   "console": "megadrive",
   "_romArquivo": "Burning Force (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

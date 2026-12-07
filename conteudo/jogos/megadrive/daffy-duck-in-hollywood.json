@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Daffy%20Duck%20in%20Hollywood%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b253fc96ffb1591e2e428648851ad8c0.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7d44b04f88ac48f99b4eb6a1f02274f9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d600c8056abee0014b4b1a8ad1b57750.png",
   "console": "megadrive",
   "_romArquivo": "Daffy Duck in Hollywood (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

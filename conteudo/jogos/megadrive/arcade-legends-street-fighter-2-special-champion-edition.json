@@ -1,10 +1,23 @@
 {
-  "nome": "Arcade Legends Street Fighter 2 - Special Champion Edition",
+  "nome": "Arcade Legends Street Fighter II': Special Champion Edition",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Arcade%20Legends%20Street%20Fighter%202%20-%20Special%20Champion%20Edition%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0b8183f359fb60b56df2c8859b4daddf.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/08b1366504a4a5a1e679e2eaad38b595.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a598e7d200bf02558d5534839884b7a3.png",
+  "descricao": "The Arcade Legends Street Fighter II': Special Champion Edition, conhecido como Mega Drive Play TV 3 no Japão, é um Sega Mega Drive &quot;console em um chip&quot; projetado e fabricado pela Sega Toys. No Ocidente foi distribuído pela Radica.\nO sistema contém Street Fighter II': Special Champion Edition e a versão de Mega Drive de Ghouls'n Ghosts na memória.",
+  "ano": 2005,
+  "generos": [
+    "Compilação"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Arcade Legends Street Fighter 2 - Special Champion Edition (WR).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 155443,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

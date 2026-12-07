@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bubble%20and%20Squeak%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bubble%20and%20Squeak%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/72e5a87e730cf057aa412851cab1a507.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/65c1700fde3e9a94cc060a7e3777287c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/652ea064e0352bd940d881f815c03175.png",
   "console": "megadrive",
   "_romArquivo": "Bubble and Squeak (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

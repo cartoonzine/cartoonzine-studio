@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Beast%20Wrestler%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/18d242eb8f9301199eb96efa4ec5db57.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/3101b2c8f38363a1ce326fc6912fe903.png",
   "console": "megadrive",
   "_romArquivo": "Beast Wrestler (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

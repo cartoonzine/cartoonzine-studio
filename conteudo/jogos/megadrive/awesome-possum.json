@@ -1,10 +1,23 @@
 {
-  "nome": "Awesome Possum",
+  "nome": "Awesome Possum... ...Kicks Dr. Machino's Butt",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Awesome%20Possum%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f09d51900671d5548a2023244c009fdf.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/94155bf29be8a357cdcebb8843b340ed.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e12b41dc3b242bc01bbce0c7121fb735.png",
+  "descricao": "Em apenas alguns anos, a humanidade conseguiu destruir o meio ambiente e pôr em perigo todas as espécies vivas. Sob a orientação do malvado Dr. Machino, máquinas robotizadas foram construídas para transformar a Terra em um lugar sem alma sem natureza viva. Há apenas um herói que pode salvar os seres vivos do planeta - você, um pequeno gambá. Lute contra os robôs do Dr. Machino e liberte a Terra!\r\n\r\nEste é um jogo de plataforma de ação muito semelhante em jogabilidade aos jogos do Sonic. O gambá pode pular e correr muito rápido, bem como girar para machucar os inimigos e passar pelas fases. Várias criaturas robóticas tentarão matá-lo durante sua jornada para o covil do Dr. Machino. Você pode evitá-los ou tentar derrotá-los no seu caminho.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Awesome Possum (JP).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 528,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

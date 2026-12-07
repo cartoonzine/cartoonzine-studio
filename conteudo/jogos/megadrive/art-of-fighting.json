@@ -4,8 +4,22 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Art%20of%20Fighting%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Art%20of%20Fighting%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f07b8754fc0f2e4e72e33df0bb0671d8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d4d0144bbd63942f6b936d4e9eff1676.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/58fbab9a84c7c9ef0b226ec58881e66a.png",
+  "descricao": "Yuri Sakazaki foi sequestrada! Seu irmão mais velho, Ryo Sakazaki e Robert Garcia, seu melhor amigo, vão buscá-la nas ruas de South Town. À medida que vão mais e mais fundo, encontrarão pistas sobre quem ordenou o seqüestro, a relação da família Sakazaki com a máfia e uma pessoa de seu passado.\r\n\r\nA jogabilidade difere da maioria dos jogos de luta. Neste jogo, você tem um medidor Spirit. O medidor Spirit está no jogo e diminuirá conforme você executa golpes especiais. Pode ser recarregado, mas fazer isso o deixa aberto a ataques. Quando sua saúde está quase no fim, você pode executar um golpe secreto que irá desencadear um ataque mortal sobre o seu adversário - desde que você tenha um medidor Spirit cheio.",
+  "ano": 1994,
+  "generos": [
+    "Luta",
+    "Luta / Versus"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Art of Fighting (EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 456,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

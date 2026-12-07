@@ -3,8 +3,18 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Aquaduto%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "descricao": "Jogo de quebra-cabeça inspirado em Pipe Mania. O objetivo do jogador é montar um encanamento entre o hidrante e o conector do reservatório. Se houver algum registro no caminho, o encanamento deve passar por ele.\r\nAlém do Mega Drive (lançado na memória de alguns consoles produzidos pela Tectoy), o game também foi lançado para Master System (também na memória de alguns modelos do console produzidos pela Tectoy). Jamais foi lançado em mídia física.",
+  "ano": 2007,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Aquaduto (BR) (Mega Drive 4).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 189108,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

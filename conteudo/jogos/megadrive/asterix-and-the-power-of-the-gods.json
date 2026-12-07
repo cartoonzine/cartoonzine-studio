@@ -1,10 +1,23 @@
 {
-  "nome": "Asterix and the Power of the Gods",
+  "nome": "Asterix And The Power Of The Gods",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Asterix%20and%20the%20Power%20of%20the%20Gods%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/986f21e4092f6ebf904bdfddd663a7fe.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/61f8989d339e87307148fc3720a24f50.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/bce937a80e9972f6bac2c0f6baf94bc9.png",
+  "descricao": "Com base na série de quadrinhos francesa Asterix. Asterix e Obelix são grandes guerreiros da Gália (atual França), que foi conquistada pelo Império Romano 50 aC Vercingetórix, o grande líder dos gauleses, foi derrotado por Júlio César, e perdeu seu escudo pra ele. Agora cabe a Asterix recuperar este escudo dos romanos!\r\n\r\nNeste jogo de plataforma, você guia Asterix através de várias fases. Você pode se mover em um mapa de visão geral isométrica para acessar diferentes locais. Você pode pular, correr e derrotar seus inimigos girando e batendo neles. Há uma variedade de itens a serem coletados e obstáculos a superar.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Asterix and the Power of the Gods (EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 100,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

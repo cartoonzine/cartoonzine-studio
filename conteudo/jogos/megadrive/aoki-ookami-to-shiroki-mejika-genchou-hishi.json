@@ -1,10 +1,23 @@
 {
-  "nome": "Aoki Ookami to Shiroki Mejika - Genchou Hishi",
+  "nome": "Genghis Khan II : Clan of the Gray Wolf",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Aoki%20Ookami%20to%20Shiroki%20Mejika%20-%20Genchou%20Hishi%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a76949a85f9f239589d2e83050388494.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7cc273e8acc02886b2c4c65da1a74663.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/047d92929da85bfba2a1e6dbf07b7098.png",
+  "descricao": "Genghis Khan II: Clan of the Gray Wolf é um grande jogo 2D de estratégia em turnos, baseado na vida do histórico líder mongol Temudjin, mais conhecido como Genghis Khan. A jogabilidade é semelhante a outros grandes jogos de estratégia da Koei, como Romance of the Three Kingdoms ou Nobunaga's Ambition. O jogo tem vários cenários desde a Conquista da Mongólia (a unificação das tribos mongóis) até a Conquista Mundial (com até seis facções jogáveis). No mapa mundo/país (dividido em províncias menores) o jogador desenvolve suas próprias províncias, dá ordens a seus subordinados, estabelece alianças e recruta exércitos. As batalhas são apresentadas em um modo separado, onde o jogador direciona tropas usando comandos.",
+  "ano": 1993,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Aoki Ookami to Shiroki Mejika - Genchou Hishi (JP).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 640,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

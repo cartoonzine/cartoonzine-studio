@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bubsy%20in%20-%20Claws%20Encounters%20of%20the%20Furred%20Kind%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/021f3f147bb763073c430964d62ffa0f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/884a06e5988eb41cfbd466142929bffe.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d460714d921ae13103d1231664e4df28.png",
   "console": "megadrive",
   "_romArquivo": "Bubsy in - Claws Encounters of the Furred Kind (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -1,10 +1,23 @@
 {
-  "nome": "Aureole Wings of Hope",
+  "nome": "Aureole : Wings Of Hope",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Aureole%20Wings%20of%20Hope%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0c91cbd21c35d1b2a3604d7af061775b.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/f03328b8a6471b5a6aa656e511a6f69e.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/af9c153918b88ff35ccc4a81c4733f1c.png",
+  "descricao": "Aureole – Wings of Hope for the Mega Drive is a demake-style micro-puzzle created as a promotional companion to the main modern game. Released in an extremely limited run of just 40 physical cartridges, it served as a press kit bonus rather than a standalone commercial title. Despite its small scale, the presentation is clean and visually pleasant for 16-bit hardware.\r\n\r\nGameplay revolves around a simple physics-based puzzle that can be solved in just a few minutes once the core mechanic. There's no music, very limited content and almost no replay value — this is more of a collectible curiosity than a full game.",
+  "ano": 2025,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Aureole Wings of Hope (WR).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 557414,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

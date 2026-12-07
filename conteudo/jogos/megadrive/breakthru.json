@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Breakthru%20(WR)%20(Sega%20Channel).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e91207c4194ca9a289445233655c008a.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/7586a9ad27d2203fd21d05e2666d3aa7.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/9428f7ffa8e2c190a948de5d4b8ce1cd.png",
   "console": "megadrive",
   "_romArquivo": "Breakthru (WR) (Sega Channel).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

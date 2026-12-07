@@ -3,8 +3,20 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Academia%20do%20Saber%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "logo": "https://cdn2.steamgriddb.com/logo/15637ed71e3e1c7523d8f4f2160a71d6.png",
+  "descricao": "Jogo de quebra-cabeça. Lançado exclusivamente para Mega Drive, na memória de alguns consoles produzidos pela Tectoy. Jamais foi lançado em mídia física.",
+  "ano": 2007,
+  "generos": [
+    "Educacional",
+    "Quebra-cabeças"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Academia do Saber (BR) (Mega Drive 4).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 189105,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

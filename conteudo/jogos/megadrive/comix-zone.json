@@ -8,8 +8,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Comix%20Zone%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Comix%20Zone%20(US)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/dc90a9a71f42067621464d05693dcf1b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6bd1d12cb7b4668d39bd7b9d01a98bad.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3d2d0418e6f72774f366f5d741b8a6ad.png",
   "console": "megadrive",
   "_romArquivo": "Comix Zone (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

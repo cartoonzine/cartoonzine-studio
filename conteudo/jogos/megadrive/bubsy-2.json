@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bubsy%202%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6ed26d1fd368936a3e4c08588db0a20e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/599294756ad436aa1c3e26b11f21b61e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a7ef1270d275a7879bf01af8385dbd91.png",
   "console": "megadrive",
   "_romArquivo": "Bubsy 2 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

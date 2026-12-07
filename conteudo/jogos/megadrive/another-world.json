@@ -1,10 +1,23 @@
 {
-  "nome": "Another World",
+  "nome": "Out of this World",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Another%20World%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/99cc2b667f14043d5de90d402a353e85.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6397bb2d04a32b954909e4356bd68793.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e478e32db06016263b67cc03b751558e.png",
+  "descricao": "Na bela abertura do game somos apresentados ao protagonista, o cientista Lester Knight Chaykin, que chega em seu laboratório subterrâneo em uma Ferrari. Ele está trabalhando em um experimento usando um acelerador de partículas. Ao iniciar os testes, uma estranha tempestade começa e então um raio atinge o laboratório, interferindo o ensaio e teleportando Lester para um mundo desconhecido. E assim começa o game, cheio de mistério sem o jogador saber exatamente o que está acontecendo. Neste mundo estranho, habitado por criaturas bizarras selvagens e aliens humanoides, Lester é capturado e preso para trabalhar como escravo. Com a ajuda de outro alien prisioneiro eles escapam da prisão e assim tem início uma aventura épica que fez milhares de jogadores ficarem grudados na tela da TV, na esperança de ajudar Lester a voltar para o seu mundo.",
+  "ano": 1993,
+  "generos": [
+    "Aventura"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Another World (EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 10,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

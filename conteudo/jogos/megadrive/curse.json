@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Curse%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fa3ba3bea70d9299375a387b376856b6.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/29b97ecc5839e61efb7bdc25e979d8c6.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/523b756b3f9ac7193d32cc5ce3b6d4a7.png",
   "console": "megadrive",
   "_romArquivo": "Curse (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

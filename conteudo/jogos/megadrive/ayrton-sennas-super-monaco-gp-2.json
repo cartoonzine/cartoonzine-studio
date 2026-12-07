@@ -1,11 +1,24 @@
 {
-  "nome": "Ayrton Sennas Super Monaco GP 2",
+  "nome": "Ayrton Senna's Super Monaco GP II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ayrton%20Sennas%20Super%20Monaco%20GP%202%20(JP%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ayrton%20Sennas%20Super%20Monaco%20GP%202%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a7a38a3a35418416b8c3a3d9bd5b5e62.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/3f0f51954aaf9e72904483e4f2e061b8.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/cf476046d346e8091393001a40a523dc.png",
+  "descricao": "Ayrton Senna ganhou o Grande Prêmio de Mônaco seis vezes, assim como 3 campeonatos mundiais de Fórmula 1, então ele foi o homem perfeito para licenciar uma sequência do clássico jogo de corridas de arcade. Como antes, a ação é vista de dentro do cockpit, mas retratada usando sprites em vez de polígonos.\r\n\r\nExistem três modos principais:\r\nSenna GP: Caracteriza três circuitos fora do campeonato com uma corrida preliminar seguida por três voltas.\r\n\r\nWorld Championship: O completo campeonato de 16 corridas. Existem dois modos no modo de campeonato que afetam como o jogo é jogado. Beginner é uma temporada regular, com o mesmo nível de dificuldade que os modos restantes, e os carros têm aproximadamente a mesma potência. Cada corrida tem três voltas. No Master, as coisas mudam. Há cinco grupos de carros, e o jogador começa na pouco competitiva equipe SERGA. Para subir no rank e ter uma chance de reivindicar o título, o jogador deve desafiar um piloto de outra equipe e vencê-lo com o primeiro lugar. O vencedor desta corrida particular começa (ou segura) o carro mais rápido. As corridas também são mais longas neste modo, e os pit-stops são ativados, necessários se o jogador bater em muitos objetos ou outros carros com freqüência.\r\n\r\nFree Practice: Isso permite que o jogador conduza em qualquer corrida sem se preocupar com as classificações do campeonato. Há duas opções em Free Practice: Free Run é apenas o jogador contra o relógio e Image Training é uma corrida, mas em vez de ter que se qualificar e, em seguida, executar as três voltas, o jogador pode definir o número de voltas (entre um a seis), Posição de partida e condição da pista (seca ou molhada, apenas em alguns circuitos).\r\nEnquanto cada modo apresenta suas próprias variações, o núcleo de cada corrida é o mesmo: ao longo das opções de configuração do controle, o jogador pode escolher entre um câmbio automático ou manual com 4 ou 7 velocidades e corridas contra 16 pilotos. O carro pode ser destruído imediatamente se ele for na velocidade máxima contra um objeto fora da pista.",
+  "ano": 1992,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Ayrton Sennas Super Monaco GP 2 (JP - EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 296,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

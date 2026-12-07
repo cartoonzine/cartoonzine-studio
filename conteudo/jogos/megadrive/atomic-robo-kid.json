@@ -4,8 +4,22 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Atomic%20Robo-Kid%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Atomic%20Robo-Kid%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7176e1f950de6aa93e9d9d7cd5156c95.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b440369bceb6aecbd0ffa5b66301ca66.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6d68b90ff6dc9b9643087f852113bfd2.png",
+  "descricao": "Como a máquina voadora meio-cyborg meio-humana do título, você encara 28 fases para eliminar os inimigos. A jogabilidade é rolagem horizontal. Sua unidade é capaz de voar. Os inimigos derrotados geralmente liberam gemas, que podem ser coletadas para ganhar power-ups. Estes incluem disparos mais poderosos ou multidirecionais.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Atomic Robo-Kid (JP).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 363,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

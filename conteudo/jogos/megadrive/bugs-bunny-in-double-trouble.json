@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bugs%20Bunny%20in%20Double%20Trouble%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bugs%20Bunny%20in%20Double%20Trouble%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bec2155da532493ca1ea68e3ee698855.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/e780f27306d79f9a040f90a9f042b046.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/574b941e030aaeda6b9823cd69f24d9d.png",
   "console": "megadrive",
   "_romArquivo": "Bugs Bunny in Double Trouble (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

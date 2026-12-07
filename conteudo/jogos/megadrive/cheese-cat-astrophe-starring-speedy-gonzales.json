@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cheese%20Cat-Astrophe%20Starring%20Speedy%20Gonzales%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3166e3866f7d1d56b2646d6ffc2ce902.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/cbb25e2014ed0db4ae7a90c271cc8c21.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/32c0e8e0a9fb894b62bada120c0496b8.png",
   "console": "megadrive",
   "_romArquivo": "Cheese Cat-Astrophe Starring Speedy Gonzales (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

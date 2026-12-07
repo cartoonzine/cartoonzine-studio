@@ -1,10 +1,23 @@
 {
-  "nome": "Alex Kidd - Tenkuu Majou",
+  "nome": "Alex Kidd in the Enchanted Castle",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Alex%20Kidd%20-%20Tenkuu%20Majou%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/236b63a55c2b4cf6bffae9f3ea0f7032.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/87bc8d15cd5f56a49a99687221cd20ad.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/eabeed77c370a6a4258a6373af2d137d.png",
+  "descricao": "Alex Kidd está dando socos, chutes e saltos pelo Planeta Paperock, em busca de seu pai, que está desaparecido. Será uma missão difícil, pois ele terá de enfrentar escorpiões, peixes venenosos, macacos e múmias, que farão tudo para bloquear sua passagem.\r\nAlex soca uma pilha de pedras e encontra ouro. Toda vez que isto acontecer serão aumentadas as chances de vencer. Alex voa alto no céu e mergulha fundo no oceano, onde encontra ainda mais armadilhas.\r\nPapel. Tesoura. Pedra. Este é o jogo de Janken, e Alex terá que escolher o símbolo certo para vencer o oponente e escapar com todo seu dinheiro.\r\nAlex não tem medo de velocidade e parte em seu Pedicóptero em direção ao Castelo Encantado. Lá ele poderá salvar seu pai, vencendo Ashra, o ditador de Paperock, mas também poderá ter uma grande surpresa!",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Alex Kidd - Tenkuu Majou (JP).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 34,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Beauty%20and%20the%20Beast%20-%20Roar%20of%20the%20Beast%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Beauty%20and%20the%20Beast%20-%20Roar%20of%20the%20Beast%20(US)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/34ee075262a8c19f2163b90b6a3ec18c.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6b556841e216842950dc73da44463db9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/514c5158b04241c3ce15238dcb66161a.png",
   "console": "megadrive",
   "_romArquivo": "Beauty and the Beast - Roar of the Beast (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

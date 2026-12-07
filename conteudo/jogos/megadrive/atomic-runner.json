@@ -4,8 +4,21 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Atomic%20Runner%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Atomic%20Runner%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/777dd3ef95ce3ffbf54c4fa75dbca4b0.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/86e83c8aff60c6628c78b708a045e184.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/73551d91f9caef395e7878a758b3b040.png",
+  "descricao": "O protagonista é o Atomic Runner, filho de um cientista, que usa um traje cibernético muito parecido ao de Samus Aran, do jogo Metroid.\r\n\r\nNa concepção original, como Chelnov, ele era um minerador que sofreu envenenamento radioativo e ganhou diversos poderes especiais. Interessante é que a palavra Chelnov é muito semelhante a Chernobyl, e o símbolo da foice e martelo chegam a aparecer no jogo. O presidente da Data East porém desmentiu qualquer referência, afirmando que Chelnov era primo de Karnov",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Atomic Runner (EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 272,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

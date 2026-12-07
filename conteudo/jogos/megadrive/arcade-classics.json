@@ -3,8 +3,21 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Arcade%20Classics%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/123a7a5c53dd473a836c6f4a5f05179b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/31dee6c36bfb8c1ef1cad155a0bc001a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/288da4070b563521170fcaa92e24bbfb.png",
+  "descricao": "Arcade Classics oferece três títulos clássicos da Atari lançados durante a década de 70 e início da década de 80. Inclui os seguintes jogos:\r\n\r\nMissile Command\r\nCentipede\r\nPong (Ultrapong: tanto Pong e Hockey)\r\n\r\nTodos os jogos têm opções de dificuldade selecionáveis. Eles contêm um modo clássico, como também um modo Mega Drive, que melhora os gráficos e adiciona novos efeitos sonoros.",
+  "ano": 1996,
+  "generos": [
+    "Compilação"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Arcade Classics (US - EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 289,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

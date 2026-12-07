@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bubba%20N%20Stix%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bubba%20N%20Stix%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/befbe1ccbb7e39ce2434c497731172a6.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/65684369725be7c63a49221213a928e6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4c32296316cec19d27f62e4e8db15430.png",
   "console": "megadrive",
   "_romArquivo": "Bubba N Stix (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -1,11 +1,24 @@
 {
-  "nome": "Batman - Revenge of the Joker",
+  "nome": "Batman : Revenge of the Joker",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Batman%20-%20Revenge%20of%20the%20Joker%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Batman%20Revenge%20of%20the%20Joker%20(US)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/05b2162564acf208af8e1d88aa653a49.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2e7b7e80b37c248443340cc8aa39b156.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/f9d0c3ff6279d9aabcf063d515ff7441.png",
+  "descricao": "O Coringa vive novamente na sequência da SunSoft para o jogo original de NES. O Coringa de alguma forma conseguiu escapar do Asilo Arkham mais uma vez, e o Batman deve lutar contra ele em sete fases para restaurar a paz em Gotham City.\r\n\r\nBatman carrega uma luva de tiros básicas por padrão. Isso pode ser aprimorado com powerups de armas localizadas em caixas por toda a fases, dando acesso a armas teleguiadas e de energia. Todo aprimoramento de arma pode ser carregado para um ataque secundário, diferente para cada arma. Batman também tem um deslizamento útil contra a maioria dos inimigos e alguns chefões.\r\n\r\nBatalhas contra os chefões apresentam um sistema onde a vida é medida por pontos em vez de marcas ou barras. Nessas seções, Batman tem significativamente mais saúde, e pode levar muitos outros ataques quando enfrenta esses inimigos mais fortes.\r\n\r\nAs fases incluem uma paisagem nevada, um trem em movimento, base militar e os esgotos. Duas fases exigem que você corra e evite explosões, enquanto os veículos continuam a mover em segundo plano. Algumas fases tem também o Batman ativando um jetpack e jogando através de um pequeno shooter de rolagem lateral.\r\n\r\nEste jogo é um dos poucos jogos do Batman que não foi baseado diretamente em um filme ou série de televisão.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Batman - Revenge of the Joker (US).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 199,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

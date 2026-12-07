@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chelnov%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6ff8a25b0b39eaa129cfab5739d3eff0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/092cb2cdeefc8741fd846537bcf23044.png",
   "console": "megadrive",
   "_romArquivo": "Chelnov (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }

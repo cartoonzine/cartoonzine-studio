@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Clue%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/77018e74ee931fad4eeaa4de72c26b74.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e1d4b23fb807f2a1de063bfb84a468d4.png",
   "console": "megadrive",
   "_romArquivo": "Clue (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07"
 }
