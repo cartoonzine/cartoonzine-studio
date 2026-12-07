@@ -880,6 +880,55 @@
         }
         return [];
     }
+    /**
+     * 🔒 Coleção restrita? Itens/arquivos com cadeado no archive.org só baixam com login: no app dá 401 e o jogo
+     * não abre. Olha o item (access-restricted-item / is_dark) e cada arquivo (private).
+     *   → { restrito: true se TUDO está fechado, privados: nº de arquivos com cadeado, total, privadosNomes: Set }
+     */
+    function restricaoArchive(meta, pasta) {
+        const md = (meta && meta.metadata) || {};
+        const p = pasta ? String(pasta).replace(/^\/+|\/+$/g, '') + '/' : '';
+        const files = ((meta && meta.files) || []).filter(f => f && f.name && (!p || f.name.startsWith(p)) && (!f.source || f.source === 'original'));
+        const fechado = (v) => v === true || String(v).toLowerCase() === 'true';
+        const itemFechado = fechado(md['access-restricted-item']) || fechado(meta && meta.is_dark);
+        const privadosNomes = new Set(files.filter(f => itemFechado || fechado(f.private)).map(f => f.name));
+        return { restrito: itemFechado || (files.length > 0 && privadosNomes.size === files.length), privados: privadosNomes.size, total: files.length, privadosNomes };
+    }
+    // chave para achar o MESMO arquivo em outra coleção: sem extensão, sem acento, só letras e números
+    function chaveArquivoRom(n, semRegiao) {
+        let t = String(n || '').split(/[?#]/)[0].replace(/^.*\//, '');
+        try { t = decodeURIComponent(t); } catch (e) { /* */ }
+        t = t.replace(/\.(zip|7z|rar|gz)$/i, '').replace(/\.[a-z0-9]{1,5}$/i, '');
+        if (semRegiao) t = t.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ');
+        return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+    }
+    /**
+     * 🔗 Trocar a fonte: para cada item (links / _romArquivo), acha o arquivo de mesmo nome na outra coleção.
+     * Primeiro o nome inteiro (com região); se não achar, o nome sem região quando só existe UM arquivo assim.
+     *   → lista do mesmo tamanho: { link, arquivo, jeito: 'exato' | 'sem região' } ou null
+     */
+    function parearArquivosArchive(itens, meta, id, opts = {}) {
+        const pasta = opts.pasta ? String(opts.pasta).replace(/^\/+|\/+$/g, '') + '/' : '';
+        const rest = restricaoArchive(meta, opts.pasta);
+        const files = ((meta && meta.files) || []).filter(f => f && f.name && (!pasta || f.name.startsWith(pasta)) && (!f.source || f.source === 'original')
+            && !rest.privadosNomes.has(f.name) && (EXT_ROM.test(f.name) || /\.(zip|7z|rar|gz)$/i.test(f.name)));
+        const exato = new Map(), solto = new Map();
+        for (const f of files) {
+            const k = chaveArquivoRom(f.name); if (k && !exato.has(k)) exato.set(k, f.name);
+            const k2 = chaveArquivoRom(f.name, true); if (k2) solto.set(k2, solto.has(k2) ? null : f.name);   // null = ambíguo
+        }
+        const link = n => 'https://archive.org/download/' + encodeURIComponent(id) + '/' + n.split('/').map(encodeURIComponent).join('/');
+        return itens.map(it => {
+            const arq = (it && (it._romArquivo || nomeDoLink((it.links || [])[0] || ''))) || '';
+            if (!arq) return null;
+            const a = exato.get(chaveArquivoRom(arq));
+            if (a) return { link: link(a), arquivo: a, jeito: 'exato' };
+            const b = solto.get(chaveArquivoRom(arq, true));
+            if (b) return { link: link(b), arquivo: b, jeito: 'sem região' };
+            return null;
+        });
+    }
+
     async function importarItensArchive(link, fetchFn, opts = {}) {
         const id = idDoArchive(link) || String(link).trim();
         const f = fetchFn || (typeof fetch === 'function' ? fetch : null);
@@ -887,7 +936,18 @@
         if (!r.ok) throw new Error('Internet Archive respondeu ' + r.status + ' para ' + id);
         const meta = await r.json();
         if (!meta || !meta.metadata) throw new Error('Item "' + id + '" não existe no Internet Archive');
-        return itensDaPastaArchive(meta, id, Object.assign({ pasta: pastaDoArchive(link) }, opts));
+        const pasta = pastaDoArchive(link);
+        const rest = restricaoArchive(meta, pasta);
+        let itens = itensDaPastaArchive(meta, id, Object.assign({ pasta }, opts));
+        // 🔒 arquivos com cadeado ficam de fora (no app dão 401); se TUDO estiver fechado, a lista vem vazia e avisa
+        if (rest.privados) {
+            const fora = new Set([...rest.privadosNomes].map(n => 'https://archive.org/download/' + encodeURIComponent(id) + '/' + n.split('/').map(encodeURIComponent).join('/')));
+            const antes = itens.length;
+            itens = itens.filter(it => !(it.links || []).some(l => fora.has(l)));
+            rest.removidos = antes - itens.length;
+        }
+        itens.restricao = rest;
+        return itens;
     }
 
     async function importarArchive(idOuLink, fetchFn, opts) {
@@ -2479,7 +2539,7 @@
         qualidadeDoTexto, audiosDo, ordenarCopias, CRITERIOS_COPIAS, CLASSIFICACOES, QUALIDADES, analisarNome, lerM3U, lerTextoColado, agruparEntradas, gerarM3U, discosChd,
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
         versaoDaRom, mesmoNomeEVersao,
-        itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
+        itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, restricaoArchive, parearArquivosArchive, chaveArquivoRom, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
         refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, midiasScreenScraper, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,

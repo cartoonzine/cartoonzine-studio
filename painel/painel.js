@@ -726,6 +726,11 @@
                 <select class="campo" id="m-${c.k}" data-k="${esc(c.k)}"><option value="${NAO_MUDAR}">— não mudar —</option>${c.opcoes.map(([v, r]) => `<option value="${esc(v)}">${esc(r)}</option>`).join('')}</select></div>`).join('')}
               ${col.tipo === 'jogo' ? `<div class="cheio dica">Jogo web só é publicado com licença <b>livre</b>, <b>autorizada</b> ou <b>precisa-original</b>. Os que não puderem ficam como rascunho e aparecem no resumo.</div>` : ''}
             </form>
+            ${col.tipo === 'jogo' ? `<details class="m-fonte" style="margin-top:14px"><summary class="rot" style="cursor:pointer">🔗 Trocar a fonte dos links (outra coleção do archive.org)</summary>
+              <div class="dica" style="margin:6px 0 8px">Cole o link ou o nome da coleção nova. Cada jogo procura o arquivo de mesmo nome lá (com ou sem a região: USA/US, Europe/EU…). Capa, nome e dados ficam; só o link muda. Coleção com cadeado 🔒 é recusada.</div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap"><input class="campo" id="m-fonte" placeholder="https://archive.org/details/nova-colecao  ou  nova-colecao" style="flex:1;min-width:240px">
+              <button type="button" class="btn" id="m-fonte-ir">Procurar e trocar</button></div>
+              <div class="dica" id="m-fonte-res" style="margin-top:8px"></div></details>` : ''}
             <div class="caixa-erros" id="m-erros"></div>
             <div class="linha-acoes">
               <button class="btn principal" id="m-aplicar">Aplicar em ${caminhos.length}</button>
@@ -745,6 +750,8 @@
         const selLic = $('#m-licenca', fundo), selSit = $('#m-_situacao', fundo);
         if (selLic) selLic.addEventListener('change', () => { if (['livre', 'autorizada', 'precisa-original'].includes(selLic.value) && selSit.value === NAO_MUDAR) selSit.value = 'publicar'; });
         $('select', fundo)?.focus();
+        const btFonte = $('#m-fonte-ir', fundo);
+        if (btFonte) btFonte.onclick = () => trocarFonteArchive(col, caminhos, fundo, fechar);
         $('#m-aplicar', fundo).onclick = async () => {
             const escolhas = {};
             $$('select[data-k]', fundo).forEach(s => { if (s.value !== NAO_MUDAR) escolhas[s.dataset.k] = s.value; });
@@ -775,6 +782,43 @@
     }
 
     /** Aplica as escolhas e devolve as mudanças (sem gravar). Exposto para os testes. */
+    // 🔗 troca o link dos jogos selecionados pelo arquivo de mesmo nome em outra coleção do archive.org
+    async function trocarFonteArchive(col, caminhos, fundo, fechar) {
+        const ent = $('#m-fonte', fundo).value.trim(), res = $('#m-fonte-res', fundo), btn = $('#m-fonte-ir', fundo);
+        const id = C.idDoArchive(ent) || (/^[\w.-]+$/.test(ent) ? ent : '');
+        if (!id) { res.textContent = 'Cole o link ou o nome (identificador) da coleção do archive.org.'; return; }
+        btn.disabled = true; btn.textContent = 'Abrindo a coleção…';
+        try {
+            const r = await fetchExterno('https://archive.org/metadata/' + encodeURIComponent(id));
+            if (!r.ok) throw new Error('o archive.org respondeu ' + r.status);
+            const meta = await r.json();
+            if (!meta || !meta.metadata) throw new Error('"' + id + '" não existe no archive.org');
+            const pasta = C.pastaDoArchive(ent);
+            const rs = C.restricaoArchive(meta, pasta);
+            if (rs.restrito) throw new Error('🔒 essa coleção também é RESTRITA (pede login) — os jogos não abririam no app');
+            const brutos = [];
+            for (let i = 0; i < caminhos.length; i++) { btn.textContent = `Lendo ${i + 1}/${caminhos.length}…`; brutos.push(await estado.repo.ler(caminhos[i])); }
+            const pares = C.parearArquivosArchive(brutos, meta, id, { pasta });
+            const mudancas = [], sem = [];
+            let exatos = 0;
+            pares.forEach((p, i) => {
+                const b = brutos[i];
+                if (!p) { sem.push(b.nome || caminhos[i]); return; }
+                if ((b.links || [])[0] === p.link) return;
+                if (p.jeito === 'exato') exatos++;
+                const novo = Object.assign({}, b, { links: [p.link], _romArquivo: p.arquivo.split('/').pop() });
+                mudancas.push({ caminho: caminhos[i], conteudo: C.serializar(novo) });
+            });
+            if (!mudancas.length) { res.innerHTML = esc(`Nenhum jogo achou o arquivo nessa coleção (${sem.length} sem par).`); return; }
+            if (!confirm(`Achei ${mudancas.length} de ${caminhos.length} jogos na coleção "${id}" (${exatos} com o nome idêntico, ${mudancas.length - exatos} pelo nome sem a região).\n${sem.length ? sem.length + ' ficam com o link antigo.\n' : ''}\nTrocar os links agora?`)) { res.textContent = 'Cancelado.'; return; }
+            btn.textContent = 'Salvando…';
+            await gravar(mudancas, `Studio: ${mudancas.length} jogos em ${col.nome} trocaram de fonte (archive.org/${id})`, btn);
+            fechar(); estado.sel.clear(); estado.selecionando = false; desenharArea();
+            aviso(`🔗 ${mudancas.length} jogos com link novo${sem.length ? ` · ${sem.length} sem par na coleção nova (continuam com o link antigo)` : ''}.`, sem.length ? '' : 'ok');
+        } catch (e) { res.innerHTML = esc('Não deu: ' + e.message); }
+        finally { if (btn.isConnected) { btn.disabled = false; btn.textContent = 'Procurar e trocar'; } }
+    }
+
     async function aplicarMassa(col, caminhos, escolhas, progresso) {
         const lidos = new Array(caminhos.length);
         let feitos = 0, prox = 0;
@@ -2037,6 +2081,24 @@ https://archive.org/details/algum_desenho
                 btn.textContent = 'Abrindo a pasta do archive.org…';
                 try {
                     const its = await C.importarItensArchive(u, fetchExterno, { tipo: tipoArq });
+                    // 🔒 coleção com cadeado: no app os arquivos dão 401 (pedem login) e não abrem
+                    const rs = its.restricao || {};
+                    let fechada = rs.restrito;
+                    if (!fechada && its.length && tipoArq === 'jogo') {                // o archive.org nem sempre marca: testa 1 arquivo de verdade
+                        try {
+                            const l0 = (its[0].links || [])[0];
+                            const st = estado.repo && estado.repo.usaProxy
+                                ? ((await (await fetch('/api/checar-link?url=' + encodeURIComponent(l0))).json()).status)   // painel local: o servidor testa (só 1 byte)
+                                : (await fetch(l0, { headers: { Range: 'bytes=0-0' } })).status;
+                            if (st === 401 || st === 403) fechada = true;
+                        } catch (er) { /* sem teste: segue */ }
+                    }
+                    if (fechada) {
+                        entradas.splice(i, 1);
+                        aviso(`🔒 ${C.pastaDoArchive(u) || e.archive}: coleção RESTRITA no archive.org (os arquivos pedem login). No app os jogos não abririam (erro 401), então nada dela foi importado.`, 'ruim');
+                        continue;
+                    }
+                    if (rs.removidos) aviso(`🔒 ${rs.removidos} arquivo(s) com cadeado ficaram de fora (no app não abririam).`, '');
                     if (!its.length) continue;                                     // nada do tipo: segue como antes (o item inteiro)
                     entradas.splice(i, 1, ...its.slice(0, 3000));
                     abertas.push(`${C.pastaDoArchive(u) || e.archive}: ${its.length} arquivo(s)${its.length > 3000 ? ' (os 3.000 primeiros)' : ''}`);
