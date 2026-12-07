@@ -79,7 +79,7 @@
   },
   {
    "title": "3x3 Eyes - Juuma Houkan",
-   "desc": "3x3 Eyes: Juuma Houkan (&quot;Olhos 3x3: Respeitosa Restauração da Besta Mágica&quot;) é um jogo de ação de side scroll com elementos de aventura gráfica baseados no mangá 3x3 Eyes. O jogador, como Yakumo, ajuda seu companheiro Pai, uma lendária criatura mágica que ressuscitou Yakumo como seu imortal servo morto-vivo para poupar sua vida, para se tornar um humano. Ao fazer isso, sua mortalidade também retornará.\r\n\r\nO jogo equilibra áreas de aventura e áreas de ação. Quando em uma área de aventura, Yakumo investiga o ambiente e fala com os NPCs para dicas sobre onde ir em seguida. Quando em zonas de ação, o jogador pode correr, pular ou escalar obstáculos e lutar contra demônios hostis.\r\n\r\nJuuma Houkan é o segundo jogo do Super Famicom baseado no 3x3 Eyes, após 3x3 Eyes: Seima Kourinden de 1992.",
+   "desc": "3x3 Eyes: Juuma Houkan (&quot;Olhos 3x3: Respeitosa Restauração da Besta Mágica&quot;) é um jogo de ação de side scroll com elementos de aventura gráfica baseados no mangá 3x3 Eyes. O jogador, como Yakumo, ajuda seu companheiro Pai, uma lendária criatura mágica que ressuscitou Yakumo como seu imortal servo morto-vivo para poupar sua vida, para se tornar um humano. Ao fazer isso, sua mortalidade também retornará.\n\nO jogo equilibra áreas de aventura e áreas de ação. Quando em uma área de aventura, Yakumo investiga o ambiente e fala com os NPCs para dicas sobre onde ir em seguida. Quando em zonas de ação, o jogador pode correr, pular ou escalar obstáculos e lutar contra demônios hostis.\n\nJuuma Houkan é o segundo jogo do Super Famicom baseado no 3x3 Eyes, após 3x3 Eyes: Seima Kourinden de 1992.",
    "year": 1995,
    "genre": [
     "Aventura"
@@ -87,6 +87,7 @@
    "added": "2026-12-07",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/f298ae02f4c77b135c9e97a58290881a.png",
    "logo": "https://cdn2.steamgriddb.com/logo/f298ae02f4c77b135c9e97a58290881a.png",
+   "bgImg": "banner",
    "studio": "jogos/snes/3x3-eyes-juuma-houkan",
    "url": "https://archive.org/download/CentralArquivista-SuperNintendo/3x3%20Eyes%20-%20Juuma%20Houkan%20(JP).sfc",
    "thumb": "https://cdn2.steamgriddb.com/grid/c3a5e0bde4f046a3cda911161a70a84b.png",
@@ -170,7 +171,7 @@
   },
   {
    "title": "A.S.P. : Air Strike Patrol",
-   "desc": "Jogando como piloto de jato da força &quot;Coalition&quot;, os jogadores assumem o controle de um jato F-15 Eagle ou A-10 Tankbuster. A missão é neutralizar as forças ofensivas do exército de Zarak, que invadiram recentemente um país vizinho menor. O exército de Zarak possui muitas unidades terrestres, incluindo tanques, lançadores de mísseis, mísseis SCUD e veículos blindados.\r\n\r\nPara atingir o objetivo final de derrotar o exército de Zarak, os jogadores se aventuram em várias missões (chamadas &quot;sorties&quot;) que têm objetivos variados e específicos. Normalmente, várias instalações, como locais de radar, bases aéreas ou unidades terrestres, são o alvo. Outras missões incluem desativar um oleoduto e destruir os lançadores de SCUD antes de dispararem.",
+   "desc": "Jogando como piloto de jato da força &quot;Coalition&quot;, os jogadores assumem o controle de um jato F-15 Eagle ou A-10 Tankbuster. A missão é neutralizar as forças ofensivas do exército de Zarak, que invadiram recentemente um país vizinho menor. O exército de Zarak possui muitas unidades terrestres, incluindo tanques, lançadores de mísseis, mísseis SCUD e veículos blindados.\n\nPara atingir o objetivo final de derrotar o exército de Zarak, os jogadores se aventuram em várias missões (chamadas &quot;sorties&quot;) que têm objetivos variados e específicos. Normalmente, várias instalações, como locais de radar, bases aéreas ou unidades terrestres, são o alvo. Outras missões incluem desativar um oleoduto e destruir os lançadores de SCUD antes de dispararem.",
    "year": 1995,
    "genre": [
     "Tiro"
@@ -178,6 +179,7 @@
    "added": "2026-12-07",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/c42ef0031138eb2783ae540a325fa7f0.png",
    "logo": "https://cdn2.steamgriddb.com/logo/c42ef0031138eb2783ae540a325fa7f0.png",
+   "bgPosY": 51,
    "studio": "jogos/snes/a-s-p-air-strike-patrol",
    "url": "https://archive.org/download/CentralArquivista-SuperNintendo/A.S.P.%20-%20Air%20Strike%20Patrol%20(US).sfc",
    "thumb": "https://cdn2.steamgriddb.com/grid/5a0dcc2939235d63db3fa3908737c07c.jpg",
