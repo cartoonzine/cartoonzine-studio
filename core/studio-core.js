@@ -1315,7 +1315,10 @@
     }
 
     /** Escolhe as mídias de uma ficha do ScreenScraper (URLs COM credenciais — só para baixar). */
-    function midiasScreenScraper(jeu) {
+    // 📦 consoles cuja caixa americana/europeia é HORIZONTAL: a capa (formato DVD) vem da caixa japonesa, que é vertical.
+    //   Sem a japonesa, o robô não põe capa do ScreenScraper (fica a do SteamGridDB).
+    const CAPA_SO_JAPONESA = ['snes'];
+    function midiasScreenScraper(jeu, consoleId) {
         const medias = (jeu && jeu.medias) || [];
         const ordemRegiao = ['br', 'wor', 'us', 'eu', 'ss', 'jp'];
         const achar = (tipos) => {
@@ -1331,7 +1334,9 @@
             return null;
         };
         return {
-            capa: achar(['box-2D', 'box-3D']),
+            capa: CAPA_SO_JAPONESA.includes(consoleId)
+                ? (medias.find(m => m.type === 'box-2D' && m.region === 'jp' && m.url) || null)
+                : achar(['box-2D', 'box-3D']),
             logo: achar(['wheel-hd', 'wheel', 'wheel-carbon', 'wheel-steel']),
             banner: achar(['fanart', 'screenmarquee']),
             video: achar(['video-normalized', 'video']),

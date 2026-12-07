@@ -185,7 +185,7 @@ for (const { caminho, colecao, item } of lote) {
             const bate = oficial && (porRom || limpo(oficial) === limpo(item.nome) || limpo(oficial).startsWith(limpo(item.nome)) || limpo(item.nome).startsWith(limpo(oficial)));
             if (bate) { if (oficial !== item.nome) feito.push('nome oficial: ' + oficial); novo.nome = oficial; delete novo._nomeDoArquivo; }
         }
-        const m = Core.midiasScreenScraper(jeu);
+        const m = Core.midiasScreenScraper(jeu, item.console);   // Super Nintendo: só a caixa japonesa (vertical)
         const base = `${colecao.id}--${Core.slugify(item.console || 'jogo')}--${Core.slugify(novo.nome)}`.slice(0, 120);
         const pegar = async (campo, media, extra, rotulo) => {
             if (!media || !trocavel(item[campo])) return;
