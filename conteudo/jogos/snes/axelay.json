@@ -9,13 +9,14 @@
   "capa": "https://cdn2.steamgriddb.com/grid/f688341c699b6ced8ce982f7b63aea9b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e7e4a06cffd978919b99f0b17b10ad76.png",
   "logo": "https://cdn2.steamgriddb.com/logo/07a81d45ff030b63fe2a0f375b779f09.png",
-  "descricao": "Este planeta um dia foi quieto, pacífico para viver, até que... eles chegaram...\r\n\r\nUma desconhecida raça alienígena chegou e prontamente começou a devastação. As forças defensivas remanescentes foram enviadas para tentar derrotá-la. Um sortudo ficou encarregado de pilotar a última nave já produzida: a AX-77 Axelay. Entretanto, esta espaçonave está em estágio inicial de desenvolvimento e apenas uma do seu tipo existe.\r\n\r\nEntão, saia em busca do planeta natal dos alienígenas. Com alguma sorte, você conseguirá arrancar o mal pela raiz.",
+  "descricao": "Este planeta um dia foi quieto, pacífico para viver, até que... eles chegaram...\n\nUma desconhecida raça alienígena chegou e prontamente começou a devastação. As forças defensivas remanescentes foram enviadas para tentar derrotá-la. Um sortudo ficou encarregado de pilotar a última nave já produzida: a AX-77 Axelay. Entretanto, esta espaçonave está em estágio inicial de desenvolvimento e apenas uma do seu tipo existe.\n\nEntão, saia em busca do planeta natal dos alienígenas. Com alguma sorte, você conseguirá arrancar o mal pela raiz.",
   "ano": 1992,
   "generos": [
     "Shoot'em Up"
   ],
   "console": "snes",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Axelay (EU).sfc",
   "_ssEm": "2026-12-07",
   "_ssRomEm": "2026-12-07",
