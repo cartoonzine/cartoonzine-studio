@@ -12,6 +12,8 @@
   ],
   "console": "snes",
   "jogadores": 2,
+  "bannerOk": true,
+  "posFundo": 0,
   "_romArquivo": "96 Zenkoku Koukou Soccer Senshuken (JP).sfc",
   "_ssEm": "2026-12-07",
   "_ssRomEm": "2026-12-07",
