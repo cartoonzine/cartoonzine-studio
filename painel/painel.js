@@ -585,6 +585,7 @@
             <span class="dica">Dica: Shift + clique escolhe um intervalo</span>
             <div class="espaco"></div>
             <button class="btn principal" id="sel-aplicar" ${sel.size ? '' : 'disabled'}>Mudar ${sel.size || ''} de uma vez…</button>
+            <button class="btn perigo mini" id="sel-excluir" ${sel.size ? '' : 'disabled'} title="Apaga os itens selecionados (pede confirmação)">🗑 Excluir…</button>
             <button class="btn fantasma mini" id="sel-sair">Sair da seleção</button>
           </div>` : ''}`;
         rolarParaMais($('#lista-mais'), () => { estado.mostrar = MAX + PASSO_LISTA; desenharLista(); });
@@ -625,6 +626,7 @@
             $('#sel-limpar').onclick = () => { sel.clear(); estado.ultimoSel = -1; desenharLista(); };
             $('#sel-sair').onclick = () => { estado.selecionando = false; sel.clear(); desenharLista(); };
             $('#sel-aplicar').onclick = () => abrirMassa(col, [...sel]);
+            $('#sel-excluir').onclick = () => excluirMassa(col, [...sel], $('#sel-excluir'));
         }
     }
 
@@ -689,6 +691,23 @@
     }
 
     // ==================================================================
+    // 🗑 Excluir vários de uma vez — 2 confirmações: o aviso e digitar a quantidade (evita apagar sem querer)
+    async function excluirMassa(col, caminhos, btn) {
+        const n = caminhos.length;
+        if (!n) return;
+        const nomes = caminhos.slice(0, 5).map(c => '• ' + ((estado.indice.find(i => i.caminho === c) || {}).nome || c)).join('\n');
+        if (!confirm(`⚠ EXCLUIR ${n} ${n === 1 ? 'item' : 'itens'} de "${col.nome}"?\n\n${nomes}${n > 5 ? `\n… e mais ${n - 5}` : ''}\n\nEles somem do Studio e do app no próximo build. (Dá para recuperar pelo histórico do GitHub, mas dá trabalho.)`)) return;
+        const r = prompt(`Para confirmar, digite a quantidade de itens que serão excluídos: ${n}`);
+        if (r === null) return;
+        if (String(r).trim() !== String(n)) { aviso('Número diferente — nada foi excluído.', 'ruim'); return; }
+        try {
+            await gravar(caminhos.map(caminho => ({ caminho, conteudo: null })), `Studio: exclui ${n} ${n === 1 ? 'item' : 'itens'} de ${col.nome}`, btn, { quieto: true });
+            estado.sel.clear(); estado.selecionando = false; estado.ultimoSel = -1;
+            aviso(`🗑 ${n} ${n === 1 ? 'item excluído' : 'itens excluídos'} de ${col.nome}.`, 'ok');
+            desenharApp();
+        } catch (e) { /* gravar já avisou */ }
+    }
+
     // ☑ Mudar vários de uma vez (licença, console, peso, controle, publicar/rascunho)
     //   Lê cada item, aplica só o que foi escolhido, confere (jogo web sem licença não publica)
     //   e grava TUDO num commit só. Trocar o console move o arquivo para a pasta do console novo.
