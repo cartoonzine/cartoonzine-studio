@@ -1,12 +1,17 @@
 {
-  "geradoEm": "2026-12-06T23:17:41.412Z",
+  "geradoEm": "2026-12-07T00:33:27.140Z",
   "colecoes": [
     {
       "colecao": "cartoons",
-      "total": 22,
+      "total": 23,
       "publicados": 22,
       "erros": [],
-      "avisos": []
+      "avisos": [
+        {
+          "caminho": "conteudo/cartoons/pica-pau-e-seus-amigos-2.json",
+          "msg": "rascunho (_rascunho: true) — não publicado"
+        }
+      ]
     },
     {
       "colecao": "animes",
