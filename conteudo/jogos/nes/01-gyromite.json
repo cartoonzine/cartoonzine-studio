@@ -1,10 +1,23 @@
 {
-  "nome": "01 Gyromite",
+  "nome": "Gyromite",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20DKOldies.com/01%20Gyromite%20(World).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20DKOldies.com/01%20Gyromite%20(World).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a2aa076ce6614bcf2b701067c41d6ec7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5c14593321a9d60ddeb155bc2a458694.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3bc31a430954d8326605fc690ed22f4d.png",
+  "descricao": "Em Gyromite, você precisa ajudar um cientista louco a desativar toda a dinamite em seu laboratório antes que o tempo acabe! ROB, o robô o ajudará neste jogo movendo os pilares vermelho e azul, bloqueando o caminho. Apenas para o caso de não ter chegado ao laboratório, não deixe de prestar atenção nos Smicks mortais que andam tentando impedir o sucesso de sua missão. Se você encontrar um rabanete, pegue-o e alimente-o com os Smicks para poder passar por eles com segurança. Há também uma segunda variação de jogo, na qual você precisa abrir caminho para um cientista louco sonâmbulo, para que ele possa chegar em casa com segurança.",
+  "ano": 1985,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "01 Gyromite (World).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1450,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -1,10 +1,24 @@
 {
-  "nome": "010 Crisis Force",
+  "nome": "Crisis Force",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/010%20Crisis%20Force%20%5BT%2BEng_S.Crusaders%5D.nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7476834901c2e8eb59a198079955b177.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/e0016afc42709b4c3ce12d8d8593fc42.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/fda634a65d6ea993f27e5b4623ab9eee.png",
+  "descricao": "O ano é 199x e um exército de robôs invadiu a cidade de Tóquio. Um menino e uma menina (que permanecem sem nome) embarcam em seus navios para combater a ameaça.\r\n\r\nEste é um jogo de tiro em rolagem vertical, visto de cima, onde o jogador pilota um navio de combate através de sete níveis de ação intensa de tiro. Cada nível atira inimigos e balas no navio do jogador, terminando com uma luta contra o chefe, exceto por um que, em vez disso, é um nível de ataque do chefe. O jogo permite que dois jogadores joguem ao mesmo tempo.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "010 Crisis Force [T+Eng_S.Crusaders].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1834,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

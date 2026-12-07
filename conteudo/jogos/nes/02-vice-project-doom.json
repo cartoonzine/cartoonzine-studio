@@ -1,9 +1,22 @@
 {
-  "nome": "02. Vice - Project Doom",
+  "nome": "Vice : Project Doom",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Underrated%20Action%20Platformers%20-%208bitcity/02.%20Vice%20-%20Project%20Doom%20(USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cd40af81ce3f9704ba2c4d48b25b4b45.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e4adac0568300c628703a99f195f6a5e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3eb5238106ffa4378988e8191304a914.png",
+  "descricao": "Quinn Hart e seu parceiro, o detetive Reese, da equipe VICE, trabalham para impedir o tráfico de substâncias ilegais. Mas algo novo apareceu em cena, um gel de neon com grandes propriedades viciantes. Durante as investigações sobre a origem do gel, Reese desaparece misteriosamente e deixa Hart sem liderança. O tempo passa e Hart se envolve romanticamente com seu novo parceiro, Christy, enquanto ele continua tentando rastrear o gel. Mas Hart está prestes a obter uma nova liderança ...",
+  "ano": 1991,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "02. Vice - Project Doom (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1630,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

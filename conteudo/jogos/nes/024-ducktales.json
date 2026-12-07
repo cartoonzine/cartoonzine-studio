@@ -1,9 +1,20 @@
 {
-  "nome": "024 DuckTales",
+  "nome": "Disney's DuckTales",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/024%20DuckTales%20(USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/78f94ff9fb8af8148b24c68f845286d2.png",
+  "descricao": "Duck Tales é um jogo de plataforma tradicional em que o jogador assume o papel de ganancioso Tio Patinhas em busca de tesouros em todo o mundo. Ele conta com seus três sobrinhos e outros personagens de Duck Tales para ajudá-lo em sua busca por lugares inóspitos como a Floresta Amazônica, as Minas Africanas, o Himalaia, a Transilvânia (onde ele conhece o Pato Drácula) e até a Lua.\r\n\r\nCada um deles reserva o velho pato muitas aventuras, diferentes inimigos e quartos escondidos.\r\n\r\nO jogo apresenta uma jogabilidade de plataforma de rolagem lateral 2D muito semelhante ao Mega Man. Os gráficos são coloridos e caricaturais, a música lembra os jogadores da série de TV e os controles são muito simples.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "024 DuckTales (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1263,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

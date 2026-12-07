@@ -1,10 +1,24 @@
 {
-  "nome": "007 Tetris Tengen",
+  "nome": "Tetris : The Soviet Mind Game",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/007%20Tetris%20(USA)%20Tengen%20(Unl).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/007%20Tetris%20(USA)%20Tengen%20(Unl).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5ccb7389cb4410b32053f241def4a9af.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7f5a17b792b687fc4c227a5c5e569dd8.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f0a94cc746c82ccf258040d541a2e15e.png",
+  "descricao": "O drama em torno de Tetris é uma das sagas mais lendárias da história do NES. A Tengen, uma desenvolvedora de jogos associada à Atari, começou a publicar jogos oficiais do NES em 1988. Durante esse período, a empresa trabalhou rapidamente nos bastidores para contornar o infame dispositivo de bloqueio da Nintendo que impedia que cartuchos não oficiais fossem lançados em seu console. Quando a Tengen lançou seus primeiros jogos não oficiais usando sua nova tecnologia, a Nintendo rapidamente a seguiu. Este foi apenas o começo da rivalidade Tengen/Nintendo. Ignorando a reivindicação da Nintendo ao nome Tetris nos Estados Unidos um ano depois, a Tengen lançou sua própria versão do jogo de quebra-cabeça mais famoso do mundo em um cartucho não oficial e desbloqueado. Tengen Tetris foi retirado das prateleiras quase imediatamente quando foi revelado que o domínio da Nintendo sobre o nome Tetris nos Estados Unidos era legítimo. Infelizmente, quase todos concordam que a versão do jogo da Tengen era muito superior à da Nintendo, incluindo até mesmo um modo para dois jogadores que faltava na versão. Hoje, o jogo conhecido como Tengen Tetris é um título raro de se ter na coleção, mas é um jogo que vale a pena ter. Afinal, Tetris é um dos jogos mais clássicos não só do NES, mas de todos os tempos.",
+  "ano": 1989,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Queda"
+  ],
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "007 Tetris (USA) Tengen (Unl).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 102109,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

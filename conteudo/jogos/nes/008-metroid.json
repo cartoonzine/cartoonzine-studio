@@ -1,9 +1,23 @@
 {
-  "nome": "008 Metroid",
+  "nome": "Metroid",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/008%20Metroid%20(USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3f1f477b13ae93243c16cc90e518ee09.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c27fd893ee6d8a013d57f9c6ed6c3163.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/440924c5948e05070663f88e69e8242b.png",
+  "descricao": "No futuro, a Federação Galáctica e os piratas do planeta Zebes estão em guerra. Piratas roubaram uma forma de vida desconhecida, recentemente descoberta no planeta SR388. A forma de vida, designada &quot;Metroid&quot;, está em estado de animação suspensa e, segundo a análise, foi a causa da destruição completa do SR388. Se o Metroid se soltasse, o alienígena poderia destruir inúmeros outros sistemas. Cabe à caçadora de recompensas espacial Samus Aran pousar em Zebes e encontrar seu caminho através dos perigosos terrenos de Brinstar e Norfair, destruir os Piratas, assim como seus agentes alienígenas, Ridley e Kraid, e livrar o planeta da vida alienígena. antes que os piratas completem seus planos de destruição mundial.\n\nUsando os aprimoramentos cibernéticos de seu traje de poder, Samus pode usar uma variedade de armas e defesas para destruir o inimigo. Ela também pode absorver poderes de inimigos em seu traje de poder para aumentar sua defesa e chances de sobrevivência. Usando suas armas e habilidades especiais, ela precisa encontrar o caminho para a câmara central de Tourian e destruir a Mother Brain, a misteriosa líder por trás dos Piratas Espaciais.",
+  "ano": 1986,
+  "generos": [
+    "Aventura",
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "008 Metroid (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1256,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

@@ -1,10 +1,23 @@
 {
-  "nome": "01 Bubble Bobble",
+  "nome": "Bubble Bobble",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20GameFAQs.com/01%20Bubble%20Bobble%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20GameFAQs.com/01%20Bubble%20Bobble%20(USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9398f589012c416aefc7eeb6384bfef1.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4d8bb121c305148c417a383070377063.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0f3b266202a9e5e84c6b1229e21e1fa9.png",
+  "descricao": "Bubble Bobble é a história de dois humanos, Bub e Bob, que vagam pela misteriosa caverna de monstros e que se transformam magicamente em dinossauros. A única maneira de se transformar de volta é chegar ao final da caverna...\r\n\r\nBubble Bobble é um jogo de plataforma, com cada nível sendo uma única tela. Os inimigos devem ser eliminados de um nível para ir para o próximo. Com um jogador controlando Bub e o outro controlando Bob, o jogador pode pular e coletar itens para ganhar pontos. O verdadeiro poder que Bub e Bob têm, no entanto, é a capacidade de soprar bolhas. Essas bolhas podem ser plataformas para pular ou para prender inimigos. Inimigos presos em uma bolha devem ser estourados pulando neles, onde eles se transformarão em frutas. Além disso, os power-ups às vezes flutuam em bolhas. Eles incluem relâmpagos, que voam horizontalmente para os inimigos, e água, que arrasta o jogador e os inimigos para baixo, fluindo sobre as plataformas.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "01 Bubble Bobble (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1304,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

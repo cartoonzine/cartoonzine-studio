@@ -1,12 +1,25 @@
 {
-  "nome": "02 River City Ransom",
+  "nome": "River City Ransom",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20CousinGaming.com/02%20River%20City%20Ransom%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20DKOldies.com/02%20River%20City%20Ransom%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20CousinGaming.com/02%20River%20City%20Ransom%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20DKOldies.com/02%20River%20City%20Ransom%20(USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/130ea99d1ce3a9a86249ea6ca19b98e7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6937a522264a52ef9e2ac283812fd4db.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/e80d4e20bea58e20d925e45e6fb7aab8.png",
+  "descricao": "O malvado Slick sequestrou a namorada de Ryan e assumiu o ensino médio. O jogador é escalado como Ryan ou Alex (segundo jogador) e tem que lutar contra as gangues impiedosas de River City antes de confrontar Slick e libertar sua garota.\r\nRiver City Ransom é um beat-em-up similar ao Double Dragon. O jogador, ou jogadores, viajam pelos locais de River City, encontrando várias gangues ao longo do caminho. Os membros de gangues podem ser derrotados com socos e pontapés ou espancados com objetos espalhados. Após a sua derrota, os membros de gangues perdem dinheiro que Alex e Ryan podem gastar em shoppings para comprar itens que restauram a saúde e melhoram suas habilidades de combate. Os personagens principais têm estatísticas numéricas semelhantes a RPG que podem ser melhoradas dessa maneira, e também podem comprar livros para aprender manobras de combate. Para terminar o jogo, o (s) jogador (es) tem que encontrar e derrotar todos os chefes.",
+  "ano": 1990,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "02 River City Ransom (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1329,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

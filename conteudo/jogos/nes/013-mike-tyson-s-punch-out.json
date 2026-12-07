@@ -1,9 +1,23 @@
 {
-  "nome": "013 Mike Tyson's Punch-Out!!",
+  "nome": "Mike Tyson's Punch-Out!!",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/013%20Mike%20Tyson's%20Punch-Out!!%20(Japan%2C%20USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6f7af63ea969ccab261c71543c9d3a79.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b34b82f8014b6e1c1f3274bb1d6fe0dd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ae5e5d97ec37b67fcd007bb1657f879b.png",
+  "descricao": "&quot;Punch-Out de Mike Tyson !!&quot; permite colocar as luvas de um jovem boxeador, Little Mac, que deve mostrar do que é capaz ao entrar no ringue para enfrentar uma série de oponentes carismáticos de todo o mundo nos 3 circuitos oferecidos. Na luta final você enfrentará o peso pesado Mike Tyson!\nEste jogo é baseado no jogo de arcade Punch-Out !! lançado em 1983. O jogo será retirado e relançado em 1990 nos EUA e 1991 na Europa com a substituição de Myke Tyson por um boxeador semelhante (assim como Piston Honda) e que luta de forma idêntica, com apenas algumas mudanças no rosto .e a cor de sua pele. Reza a lenda que a modificação deste personagem se deve à notícia criminal do verdadeiro Mike Tyson, a quem a Nintendo já não queria associar a sua imagem. A Nintendo nega argumentar que o caso de estupro no qual Mike Tyson estava envolvido (1991) ocorreu após a decisão da Nintendo de não renovar seu contrato com Tyson (1990), este último tendo acabado de perder o título de campeão mundial dos pesos pesados ​​contra Buster Douglas. Dito isso, Mike Tyson já estava com problemas em outros casos com o sistema de justiça.",
+  "ano": 1987,
+  "generos": [
+    "Esporte",
+    "Esporte / Boxe"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "013 Mike Tyson's Punch-Out!! (Japan, USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 134960,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

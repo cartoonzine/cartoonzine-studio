@@ -1,9 +1,23 @@
 {
-  "nome": "003 Mega Man 2",
+  "nome": "Mega Man 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/003%20Mega%20Man%202%20(USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/16266c6156a9fda5bbd9ea9a566042bd.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4eb82f891b344474e99cab5955f075d7.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1d47a22cf09ca6de619b7623f90b40b5.png",
+  "descricao": "Depois de derrotar os seis robôs do Dr. Light que foram reprogramados pelo vilão Dr. Wily em Mega Man, parecia que o mundo estava seguro. Mas não por muito tempo. O Dr. Wily escapou da prisão e está mais furioso do que nunca, desta vez criando oito novos Robots Masters para dominar o mundo e esmagar Mega Man! O mundo está condenado?\r\n\r\nMega Man 2 é a sequencia do jogo Mega Man do NES. Novas adições ao jogo incluem o 'E-Tank' - um item que pode ser usado a qualquer momento para recarregar completamente a energia do herói, e um sistema de senha, que permite aos jogadores continuarem seus jogos de onde pararam. Mega Man 2 também remove o sistema de pontuação do jogo original.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "003 Mega Man 2 (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1255,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

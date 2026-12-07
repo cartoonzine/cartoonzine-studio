@@ -1,9 +1,22 @@
 {
-  "nome": "016 Ninja Gaiden",
+  "nome": "Ninja Gaiden",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/016%20Ninja%20Gaiden%20(USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0c914362569f7e30c819eff2d8582004.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9a2a0be4fddadf36f356adf3a549e38d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7da18d0326a9f46a4817e19c805819ae.png",
+  "descricao": "Ninja Gaiden começa com uma animação cinematográfica em que 2 ninjas duelam até a morte; um desce. É revelado que o ninja condenado é o pai de Ryu Hayabusa. Quando Ryu fica sabendo disso, ele embarca em uma missão para descobrir quem matou seu pai e por quê. Esta busca o leva para a América para encontrar um arqueólogo com quem o pai de Ryu estava trabalhando. A partir daí, Ryu se envolve em uma conspiração maléfica e sobrenatural envolvendo um vilão chamado Jaquio, que tem planos de usar um antigo castelo e algumas relíquias para desencadear um terrível mal sobre o mundo.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "016 Ninja Gaiden (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 18922,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

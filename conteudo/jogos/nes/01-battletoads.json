@@ -1,9 +1,22 @@
 {
-  "nome": "01 Battletoads",
+  "nome": "Battletoads",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Hardest%20Games%20-%20WatchMojo.com/01%20Battletoads%20(USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d2adc3dfcae845b31b0b9fd80cc4469b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0224cd598e48c5041c7947fd5cb20d53.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/94cd1a66360c6dd0f1328bd989f26a99.png",
+  "descricao": "Battletoads é um jogo do tipo Beat'em Up. A Rainha das trevas sequestrou a princesa Angelica e sua melhor amiga, Pimple. O Professor Bird enviará você para Ragnarok, mas, a partir desse momento, tudo dependerá de você!\r\nVocê controlará um grupo de sapos lutadores (Os Battletoads) através de vários níveis. Alguns são deslocamentos laterais, outros são verticais e outros ainda mudam de eixo de rotação a medida que o nível é jogado.\r\nVocê precisará lutar enquanto avança, as vezes usando pranchas e foguetes, disparando contra os inimigos e evitando-os em algumas situações. Ao final de cada nível haverá um chefe, enquanto em algumas áreas haverão mini-chefes no meio do caminho.\r\nAo final você encontrará a Torre da Sombras, onde lhe espera a rainha de escuridão. E aí? Vai encarar Sapo? Vamos ver se você se atreve e tem coragem!",
+  "ano": 1991,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "01 Battletoads (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1247,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

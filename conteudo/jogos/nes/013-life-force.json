@@ -1,9 +1,23 @@
 {
-  "nome": "013 Life Force",
+  "nome": "Life Force",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/013%20Life%20Force%20(USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c5bec507e7ae58cddc9de1666efd6a75.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a88fd022dcf42b0d75b10eb57886ab04.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1bbc1eb46ce8d3a516cc1220536fd234.png",
+  "descricao": "Em uma parte distante do universo, uma criatura alienígena chamada Zelos nasceu. À medida que crescia, seu apetite aumentava e logo ele começou a devorar galáxias, planetas e estrelas às centenas. Agora seu planeta apareceu no caminho de Zelos, e cabe a você e a um parceiro voar para a batalha para salvar seu mundo. Life Force é um shooter repleto de ação baseado no jogo de arcade. Existem seis níveis que alternam entre rolagem lateral e vertical, cada um deles terminando com um poderoso guardião. Ao longo do jogo, destruir certos inimigos liberará power-ups que podem ser usados ​​para equipar sua nave com armas mais poderosas, velocidade extra e escudos. A jogabilidade é para um jogador ou dois jogadores simultaneamente.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "013 Life Force (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1446,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

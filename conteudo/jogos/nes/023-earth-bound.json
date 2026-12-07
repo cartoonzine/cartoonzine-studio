@@ -1,10 +1,23 @@
 {
-  "nome": "023 Earth Bound",
+  "nome": "Mother",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/023%20Earth%20Bound%20(USA)%20(Proto).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/21ffa8e349730e33009ddf85ce35c2a5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7501e5d4da87ac39d782741cd794002d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e468ce3373e0f3357a2a032e536d53c2.png",
+  "descricao": "No início dos anos 90, uma misteriosa sombra escura cobriu uma pequena cidade do interior da América rural. Um jovem casal desapareceu de casa sem deixar vestígios. O nome do homem era George, o nome da mulher era Maria. Dois anos se passaram e George voltou de repente. Ele nunca falou com ninguém sobre o que havia experimentado. Em vez disso, ele levou uma vida solitária e começou um estudo estranho, sozinho. Sua esposa nunca voltou.\r\n\r\nOitenta anos se passaram desde então. Você interpreta o papel de um garoto que mora em uma cidade pequena junto com seus pais e suas duas irmãs. Um dia, algo estranho acontece: a casa parece estar possuída por um poltergeist. As coisas começam a atacar os habitantes da casa. O pai do garoto o aconselha a conversar com o avô e aprender a usar poderes psíquicos para descobrir a razão por trás do estranho poltergeist. Em sua jornada, o garoto conhece três outras crianças: uma garota quieta que vive junto com sua mãe, um jovem gênio que não é aceito por seus colegas de classe e um garoto que ingressou em uma gangue, esperando vingança. Os quatro heróis explorarão o mundo e descobrirão a conexão entre os estranhos eventos de hoje e o mistério do passado.",
+  "ano": 1989,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Protótipo",
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "023 Earth Bound (USA) (Proto).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1267,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }

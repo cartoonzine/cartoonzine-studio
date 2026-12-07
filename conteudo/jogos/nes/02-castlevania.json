@@ -1,9 +1,24 @@
 {
-  "nome": "02. Castlevania",
+  "nome": "Castlevania",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Halloween%20Games%20-%20blankmaninc.com/02.%20Castlevania%20(USA)%20(Rev%20A).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/af3f3aefaf93ea8364b3e2cb27b9594c.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8497c3b1d034ce7aaf059804b5c88db6.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/770c0e7e2af0db73409aa2431aa8f33e.png",
+  "descricao": "A cada cem anos, o vampiro sombrio conhecido como Drácula ressuscita e aterroriza a terra. Um caçador de vampiros chamado Simon Belmont bravamente se aventura na mansão do Conde para derrotá-lo. Ao longo do caminho ele terá que derrotar esqueletos, morcegos, homens-peixe, cabeças de medusa e outras criaturas do mal.\r\n\r\nCastlevania é um jogo de ação de plataforma de rolagem lateral. O jogador que assume o papel de Simon Belmont é capaz de pular e chicotear. Poderes podem ser obtidos derrotando inimigos ou destruindo velas que aparecem no castelo. Um desses power-ups aumenta o poder e o comprimento do chicote de Simon. Diferentes armas podem ser coletadas, que consomem corações quando usadas, esses corações também podem ser coletados de monstros e velas. Além disso, algumas paredes esconderão segredos como o peru restaurador de saúde ou as habilidades de tiro duplo e triplo para as armas que Simon coletou. No final de cada seção do castelo existe um chefe, que deve ser derrotado. A progressão através do castelo eventualmente leva a um confronto com o próprio Conde Drácula.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Aventura",
+    "Plataforma / Corre e Pula com rolagem"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "02. Castlevania (USA) (Rev A).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 1268,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07"
 }
