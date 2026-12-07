@@ -10,6 +10,7 @@
     "Esporte / Futebol"
    ],
    "added": "2026-12-07",
+   "bgPosY": 0,
    "studio": "jogos/snes/96-zenkoku-koukou-soccer-senshuken",
    "url": "https://archive.org/download/CentralArquivista-SuperNintendo/96%20Zenkoku%20Koukou%20Soccer%20Senshuken%20(JP).sfc",
    "thumb": "https://cdn2.steamgriddb.com/grid/3ef79b021d2eba383d36e54c2d6ae26f.jpg",
@@ -638,6 +639,7 @@
    "added": "2026-12-07",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/dd24a0df06a66fdfd2e90030df25aa3f.png",
    "logo": "https://cdn2.steamgriddb.com/logo/dd24a0df06a66fdfd2e90030df25aa3f.png",
+   "bgImg": "banner",
    "studio": "jogos/snes/akazukin-chacha",
    "url": "https://archive.org/download/CentralArquivista-SuperNintendo/Akazukin%20Chacha%20(JP).sfc",
    "thumb": "https://cdn2.steamgriddb.com/grid/3d8f21033e9274daa9afcb88ac5c37f5.png",
@@ -753,6 +755,7 @@
    "added": "2026-12-07",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/db1dbea0fa65bdfe370033148e76cc3b.png",
    "logo": "https://cdn2.steamgriddb.com/logo/db1dbea0fa65bdfe370033148e76cc3b.png",
+   "bgImg": "banner",
    "studio": "jogos/snes/alien-3",
    "url": "https://archive.org/download/CentralArquivista-SuperNintendo/Alien%203%20(EU).sfc",
    "mirrors": [
