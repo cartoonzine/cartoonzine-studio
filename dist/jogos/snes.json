@@ -3,6 +3,28 @@
  "nome": "Super Nintendo",
  "games": [
   {
+   "title": "3 Ninjas Kick Back",
+   "desc": "Você deve ajudar um velho samurai a recuperar uma adaga que ele obteve como prêmio por suas conquistas nas artes marciais. A adaga foi roubada por alguém que invejava o velho guerreiro - agora ele não pode dar esse prêmio aos guerreiros da próxima geração. Escolha um dos três jovens ninjas para ajudar o velho!\n\nEste é um jogo de plataforma tradicional baseado no filme 3 Ninjas Contra-Atacam. Cada um dos três ninjas possui armas e habilidades únicas. Todos os três podem correr, agachar, rastejar, escalar, pular e se pendurar em árvores, cordas e etc. Você vai encontrar muitos obstáculos e inimigos, como inimigos normais e chefes, que você terá que superar e derrotar.",
+   "year": 1994,
+   "genre": [
+    "Plataforma"
+   ],
+   "added": "2026-12-07",
+   "bannerlogo": "https://cdn2.steamgriddb.com/logo/6f65e4cbf05926cab0d6af2fa722a1ff.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/6f65e4cbf05926cab0d6af2fa722a1ff.png",
+   "bgImg": "banner",
+   "studio": "jogos/snes/3-ninjas-kick-back",
+   "url": "https://archive.org/download/CentralArquivista-SuperNintendo/3%20Ninjas%20Kick%20Back%20(US).sfc",
+   "mirrors": [
+    "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/3%20Ninjas%20Kick%20Back%20(US)%20(BR).sfc"
+   ],
+   "thumb": "https://cdn2.steamgriddb.com/grid/eb8567a7bea134caf1e6c3555ba2c0b7.png",
+   "bannerThumb": "https://cdn2.steamgriddb.com/hero/d9eb8ff0d5c6282ce19937572762ac60.jpg",
+   "console": "snes",
+   "players": 2,
+   "core": "snes"
+  },
+  {
    "title": "Acrobat Mission",
    "desc": "No ano de 2100, a Terra encontra-se extremamente poluída, arrasada, tornando-se um planeta quase inabitável. Logo que a humanidade termina de concluir a sua tecnologia espacial para habitar Marte, abandonam o planeta. Mas antes de partir, os serem humanos criaram um Bio-computador para restabelecer o ecossistema da Terra, com esperança de algum dia retornarem.\n\n50 anos depois de estarem estabelecidos em Marte, surge inesperadamente uma lua artificial. Dela surgem OVNIS misteriosos e hostis que acabam atacando as colônias terrestres. Um plano é apressadamente colocado em ação para destruir a lua e sua armada espacial. Usando navios de combate de última geração identificados como Ícaro, e por ser uma tarefa quase impossível de sobreviver a um assalto direto, a missão é denominada Acrobat Mission.",
    "year": 1992,
