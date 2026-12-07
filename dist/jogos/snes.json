@@ -3,6 +3,57 @@
  "nome": "Super Nintendo",
  "games": [
   {
+   "title": "Acrobat Mission",
+   "desc": "No ano de 2100, a Terra encontra-se extremamente poluída, arrasada, tornando-se um planeta quase inabitável. Logo que a humanidade termina de concluir a sua tecnologia espacial para habitar Marte, abandonam o planeta. Mas antes de partir, os serem humanos criaram um Bio-computador para restabelecer o ecossistema da Terra, com esperança de algum dia retornarem.\n\n50 anos depois de estarem estabelecidos em Marte, surge inesperadamente uma lua artificial. Dela surgem OVNIS misteriosos e hostis que acabam atacando as colônias terrestres. Um plano é apressadamente colocado em ação para destruir a lua e sua armada espacial. Usando navios de combate de última geração identificados como Ícaro, e por ser uma tarefa quase impossível de sobreviver a um assalto direto, a missão é denominada Acrobat Mission.",
+   "year": 1992,
+   "genre": [
+    "Shoot'em Up"
+   ],
+   "added": "2026-12-07",
+   "bannerlogo": "https://cdn2.steamgriddb.com/logo/8b1df41e4863f16ef015f9119799c65c.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/8b1df41e4863f16ef015f9119799c65c.png",
+   "bgImg": "banner",
+   "studio": "jogos/snes/acrobat-mission",
+   "url": "https://archive.org/download/CentralArquivista-SuperNintendo/Acrobat%20Mission%20(JP)%20(En).sfc",
+   "mirrors": [
+    "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Acrobat%20Mission%20(FastRom)%20(JP)%20(En).sfc"
+   ],
+   "thumb": "https://cdn2.steamgriddb.com/grid/b29fe99419acc32dd62fdd12cd3cfb64.png",
+   "bannerThumb": "https://cdn2.steamgriddb.com/hero/730e616453c9ed8ad0dd149bae248a41.png",
+   "console": "snes",
+   "players": 2,
+   "core": "snes"
+  },
+  {
+   "title": "ActRaiser",
+   "desc": "Este jogo sensacional combina sequências de ação e simulação, permitindo ao jogador criar uma nova civilização. Finalmente ... experimente um jogo que utilize as capacidades avançadas do Super NES.\n\nO jogo tem seu início quando o jogador, um deus, acorda de um sono profundo. Um dos anjos que serve a este deus, explica tudo o que aconteceu ao longo dos anos, depois que ele foi ferido gravemente pelo terrível demônio denominado Tanzra. Sua terra e seu povo, uma vez tranquila, tornou-se assolada por monstros e criaturas malignas. Tanzra e seus guardiões, praticamente destruíram a raça humana. O seu objetivo é livrar o mundo da presença do mal e povoá-lo novamente ou... perder a fé para sempre.\n\nModo Ação\nDe a vida à estátua modelada segundo a sua imagem e semelhança e limpe a terra dos monstros que a conquistaram.\n\nModo Simulação\nAjude seu povo a desenvolver uma nova terra a partir daquilo que foi purificado e construa cidades com seus poderes.",
+   "year": 1991,
+   "genre": [
+    "Plataforma"
+   ],
+   "added": "2026-12-07",
+   "bannerlogo": "https://cdn2.steamgriddb.com/logo/800de15c79c8d840f4e78d3af937d4d4.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/800de15c79c8d840f4e78d3af937d4d4.png",
+   "bgImg": "banner",
+   "bgPosY": 22,
+   "studio": "jogos/snes/actraiser",
+   "url": "https://archive.org/download/CentralArquivista-SuperNintendo/ActRaiser%20(DE).sfc",
+   "mirrors": [
+    "https://archive.org/download/CentralArquivista-SuperNintendo/ActRaiser%20(EU).sfc",
+    "https://archive.org/download/CentralArquivista-SuperNintendo/ActRaiser%20(FR).sfc",
+    "https://archive.org/download/CentralArquivista-SuperNintendo/ActRaiser%20(JP)%20(Virtual%20Console).sfc",
+    "https://archive.org/download/CentralArquivista-SuperNintendo/Actraiser%20(JP).sfc",
+    "https://archive.org/download/CentralArquivista-SuperNintendo/ActRaiser%20(US)%20(Arcade).sfc",
+    "https://archive.org/download/CentralArquivista-SuperNintendo/ActRaiser%20(US).sfc",
+    "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/ActRaiser%20(FastRom)%20(US).sfc"
+   ],
+   "thumb": "https://cdn2.steamgriddb.com/grid/29d7523e00e3a0f4c65505b8a9ab01e2.png",
+   "bannerThumb": "https://cdn2.steamgriddb.com/hero/b3746c4a274181d2bcc315ab1f7aa87d.jpg",
+   "console": "snes",
+   "players": 1,
+   "core": "snes"
+  },
+  {
    "title": "Albert Odyssey",
    "desc": "Os jogadores assumem o papel de Albert, o espadachim jovem e heróico que vive em um mundo de fantasia cheio de monstros e criaturas míticas. Enquanto grande parte do mundo permanece em relativa paz após uma grande guerra muitos anos antes, uma facção militar liderada pelo mágico sombrio Globus emergiu para conquistar as nações recém-pacificadas e expandir seu império. Com a ajuda dos amigos de Albert e dos mercenários contratados, o jogador deve viajar pelo mundo e finalmente enfrentar Golbus e suas forças para evitar outro conflito em grande escala.",
    "year": 1993,

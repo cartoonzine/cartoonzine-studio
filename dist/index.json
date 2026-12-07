@@ -1,7 +1,7 @@
 {
   "projeto": "Cartoonzine Studio",
   "versaoStudio": "1.1.0",
-  "geradoEm": "2026-12-07T04:41:14.124Z",
+  "geradoEm": "2026-12-07T04:42:24.135Z",
   "baseUrl": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/",
   "colecoes": [
     {
@@ -136,7 +136,7 @@
       "nome": "Jogos Retrô",
       "tipo": "jogo",
       "app": "cartoonzine/emulator",
-      "publicados": 93,
+      "publicados": 95,
       "comErro": 0,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/arcade.json",
@@ -187,7 +187,7 @@
       "porConsole": {
         "arcade": 0,
         "nes": 0,
-        "snes": 2,
+        "snes": 4,
         "n64": 0,
         "nds": 0,
         "gbc": 0,
