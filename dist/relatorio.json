@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T03:09:26.073Z",
+  "geradoEm": "2026-12-07T03:11:50.758Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -93,8 +93,8 @@
     },
     {
       "colecao": "jogos",
-      "total": 1581,
-      "publicados": 1581,
+      "total": 91,
+      "publicados": 91,
       "erros": [],
       "avisos": [],
       "porConsole": {
@@ -124,7 +124,7 @@
         "msdos": 91,
         "pcclassics": 0,
         "flash": 0,
-        "ps1": 1490,
+        "ps1": 0,
         "3do": 0,
         "gb": 0,
         "vb": 0,
