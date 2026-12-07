@@ -1,13 +1,24 @@
 {
-  "nome": "Bill Laimbeers Combat Basketball",
+  "nome": "Bill Laimbeer's Combat Basketball",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bill%20Laimbeers%20Combat%20Basketball%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Bill%20Laimbeers%20Combat%20Basketball%20(FastRom)%20(US).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/5078af285f318f3b73b6dafbd83c6052.png",
   "banner": "https://cdn2.steamgriddb.com/hero/c5d3f7a97156c92c03a2c0ffde9b1e2c.jpg",
+  "descricao": "O jogo se baseia em uma ficção científica do ano de 2030, na qual existem apenas jogadores de basquete robôs (exceto Bill Laimbeer). As equipes de basquete disputam jogos árduos da liga, onde novos jogadores são comprados e vendidos. Neste futuro, no basquete é usado um árbitro robô para dar início a cada jogo, quando Bill Laimbeer atirou nos árbitros antes de 2030. Como resultado disso, os jogadores agora usam armaduras e usam armas jogadas pela platéia.",
+  "ano": 1991,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Bill Laimbeers Combat Basketball (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 19006,
+  "_ssPreviaEm": "2026-12-07"
 }

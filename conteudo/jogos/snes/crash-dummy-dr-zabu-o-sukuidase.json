@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Crash%20Dummy%20-%20Dr.%20Zabu%20o%20Sukuidase%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8fd7cc58a4436ce5cfdb1855aab6d322.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/e20e6fa95ce2c8f1b35e076dfe1fe4ba.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/9ee0a1fb4564cf1216ed7c41b649e26e.png",
   "console": "snes",
   "_romArquivo": "Crash Dummy - Dr. Zabu o Sukuidase (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

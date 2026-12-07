@@ -1,5 +1,5 @@
 {
-  "nome": "Boogerman - A Pick and Flick Adventure",
+  "nome": "Boogerman : A Pick and Flick Adventure",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Boogerman%20-%20A%20Pick%20and%20Flick%20Adventure%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Boogerman%20-%20A%20Pick%20and%20Flick%20Adventure%20(US).sfc"
@@ -7,8 +7,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/96a249bbbd36bc6284edcce954c719f8.png",
   "banner": "https://cdn2.steamgriddb.com/hero/664c3a401e9193716088d399e5452134.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/8a8e04cd95933b42915d5f7897d0f96f.png",
+  "descricao": "Era uma noite sombria e tempestuosa no laboratório do Professor Stinkbaum, onde ele estava construindo secretamente uma máquina que iria salvar o mundo da poluição, enviando-a para a Dimensão X Crement (um trocadilho com a palavra &quot;excremento&quot;, visto que a fonética da letra X na língua inglesa é &quot;ex&quot;). O milionário excêntrico Snotty Ragsdale arrumou um emprego no laboratório como faxineiro para investigar sobre aonde a poluição estava indo. Ele estava com um mau pressentimento sobre a máquina.\r\nEnquanto Ragsdale limpava perto da máquina, uma nuvem de poeira entrou em seu nariz, fazendo-o disparar um espirro potente. Isso fez a máquina quebrar, e durante o desligamento da máquina, um longo braço capturou a fonte de energia da máquina. Ragsdale então se vestiu de Boogerman, saltou para dentro do portal da máquina e perseguiu o dono do braço.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Boogerman - A Pick and Flick Adventure (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2459,
+  "_ssPreviaEm": "2026-12-07"
 }

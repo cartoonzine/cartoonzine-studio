@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Cyber%20Spin%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f4ebf8f1f8d26e1a6b4750a9b0b720b9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c058b72993a873d33356e2a465048c03.png",
   "console": "snes",
   "_romArquivo": "Cyber Spin (US).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

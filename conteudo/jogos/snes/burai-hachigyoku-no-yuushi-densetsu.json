@@ -1,13 +1,24 @@
 {
-  "nome": "Burai - Hachigyoku no Yuushi Densetsu",
+  "nome": "Burai - Hachigyoku No Yshi Densetsu",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Burai%20-%20Hachigyoku%20no%20Yuushi%20Densetsu%20(JP).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/386e323e289c2be5b9a0779a5ffce7e8.png",
   "banner": "https://cdn2.steamgriddb.com/hero/7a929f4daff7b2f6571944c250232a18.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3312ec139c1cc252588c2c233ba2312a.png",
+  "descricao": "Burai: Hachigyoku no Yuushi Densetsu é um RPG, onde você interpreta o jovem herói Zan Hayate. Você viaja no mapa do mundo, visita cidades e masmorras no caminho. As lutas são baseadas em turnos. Os inimigos aparecem aleatoriamente.",
+  "ano": 1993,
+  "generos": [
+    "Jogos de RPG",
+    "RPG Japonês"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Burai - Hachigyoku no Yuushi Densetsu (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 19008,
+  "_ssPreviaEm": "2026-12-07"
 }

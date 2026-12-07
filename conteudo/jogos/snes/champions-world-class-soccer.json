@@ -1,5 +1,5 @@
 {
-  "nome": "Champions - World Class Soccer",
+  "nome": "Champions : World Class Soccer",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Champions%20-%20World%20Class%20Soccer%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Champions%20-%20World%20Class%20Soccer%20(JP).sfc",
@@ -7,8 +7,18 @@
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/0fb1968aa2d21922d097315aa327d305.png",
   "logo": "https://cdn2.steamgriddb.com/logo/1fab8a1ec6a628b10648091ff8f7d5db.png",
+  "descricao": "Este jogo de futebol oferece 32 equipes nacionais para jogar, sem nenhum nome dos jogadores. Mostrados de uma perspectiva lateral de terceira pessoa levemente inclinada, os jogadores podem fazer uma partida de exibição, torneio completo ou jogar contra outro jogador no modo de exibição de 2 jogadores. As diferentes equipes são classificadas por velocidade, ataque e defesa, e diferentes formações de equipes podem ser selecionadas.\n\nA jogabilidade é muito básica: os jogadores podem passar, chutar, atacar com um terceiro botão usado para alternar entre jogadores. No menu de opções, faltas e impedimentos podem ser desabilitados, a quantidade de tempo pela metade pode ser determinada e há um radar e um mini-mapa para rastrear os outros jogadores. A edição européia é endossada por Ryan Giggs e o jogo usa um sistema de senhas para continuar os torneios.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Champions - World Class Soccer (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2757,
+  "_ssPreviaEm": "2026-12-07"
 }

@@ -6,7 +6,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dai-3-ji%20Super%20Robot%20Taisen%20(JP)%20(Rev-3).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dai-3-ji%20Super%20Robot%20Taisen%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/189f1d646f94e491122e478b5f107806.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/18e233117ba67a6de0c59482680cf82a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/80be8982769bb2cfe4cbd6d6035379b6.png",
   "console": "snes",
   "_romArquivo": "Dai-3-ji Super Robot Taisen (JP) (Rev-1).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

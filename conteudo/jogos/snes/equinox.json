@@ -4,7 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Equinox%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Equinox%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5a88079cae10845c8e59b8b8f3bd98a6.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/22c953ad834a468ab29e005f28db733c.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/811e05e694d7c8fa0d584db91ca5fba9.png",
   "console": "snes",
   "_romArquivo": "Equinox (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

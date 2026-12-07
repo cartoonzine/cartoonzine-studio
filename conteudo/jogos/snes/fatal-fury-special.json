@@ -4,7 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Fatal%20Fury%20Special%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Fatal%20Fury%20Special%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2ef610424f612b411a3e43f0917fb3a6.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6384bb05c3c9130d02dbcc7f1a1de9a4.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ae72e011c9314e653ee4bef551c8be3a.png",
   "console": "snes",
   "_romArquivo": "Fatal Fury Special (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

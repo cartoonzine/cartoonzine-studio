@@ -8,7 +8,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/F-Zero%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/F-Zero%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7f15033d73520667f4539ac0eaf8dc2c.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/1074cf6dee6fd3a453ea3fa9d190a430.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/82fc94b4228c5d23f3c679d67f15cf2c.png",
   "console": "snes",
   "_romArquivo": "F-Zero (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

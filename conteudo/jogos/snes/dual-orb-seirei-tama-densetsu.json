@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dual%20Orb%20-%20Seirei%20Tama%20Densetsu%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1db310bb0d69a0e1ff0aaa89ff5c6d46.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/4b8e7d883cab11f330259c93a813a960.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/14ee22eaba297944c96afdbe5b16c65b.png",
   "console": "snes",
   "_romArquivo": "Dual Orb - Seirei Tama Densetsu (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

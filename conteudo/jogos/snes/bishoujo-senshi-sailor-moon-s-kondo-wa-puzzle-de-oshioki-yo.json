@@ -1,13 +1,23 @@
 {
-  "nome": "Bishoujo Senshi Sailor Moon S - Kondo wa Puzzle de Oshioki yo!",
+  "nome": "Bishoujo Senshi Sailor Moon S - Kondo Wa Puzzle De Oshioki Yo!",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bishoujo%20Senshi%20Sailor%20Moon%20S%20-%20Kondo%20wa%20Puzzle%20de%20Oshioki%20yo!%20(JP).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/fd934b2098ef89358e4166f34faa46a6.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2effe738aabc3389732d52be1e184420.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e909f4555009667712db532a9b58f118.png",
+  "descricao": "Sailor Moon S: Kondo wa Puzzle de Oshioki yo para SNES é um jogo em que você brinca com seus personagens favoritos da série animada Sailor Moon. Você pode escolher entre onze personagens extraídos da série. O objetivo do jogo é limpar o tabuleiro de todos os blocos coloridos. Depois que os blocos da mesma cor forem unidos, selecione um deles para fazê-los desaparecer e assim por diante.",
+  "ano": 1994,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Bishoujo Senshi Sailor Moon S - Kondo wa Puzzle de Oshioki yo! (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2708,
+  "_ssPreviaEm": "2026-12-07"
 }

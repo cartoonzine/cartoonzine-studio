@@ -7,8 +7,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/a51dc9e6634d9de6331435d90614a160.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d7528f9dcfa7877af9e4f86af207c469.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/d77de86dc8bd445f5227875182805a61.png",
+  "descricao": "Bonkers é uma espécie de ajudante de policial ele é bem brincalhão e atrapalhado e adora ?trollar? seu parceiro ?Lucky? que é um humano. Certo dia um ladrão meio fantasma roubou os maiores tesouros de Hollywood, que é a cidade onde tudo se passa nesse jogo.\r\nO ladrão surrupiou o Chapéu de Feiticeiro, a voz da Sereia e a Lâmpada mágica de Aladdin. Após o roubo destas relíquias Bonkers e seu parceiro Lucky ficam sabendo da noticia lendo um jornal dentro do carro de polícia quando faziam uma ronda, mas acabam sofrendo um acidente de carro onde Lucky se machuca e acaba deixando o caso para Bonkers, que decide recuperar as relíquias sozinho.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Bonkers (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2662,
+  "_ssPreviaEm": "2026-12-07"
 }

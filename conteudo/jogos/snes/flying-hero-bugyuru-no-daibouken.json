@@ -4,7 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Flying%20Hero%20-%20Bugyuru%20no%20Daibouken%20(JP).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Flying%20Hero%20-%20Bugyuru%20no%20Daibouken%20(FastRom)%20(JP)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/baef27af1e668024307000715e7b23d5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/98a2ff2fd482a6ed90c834ead71bfef0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c379acb26514548c49f84d5e6b479014.png",
   "console": "snes",
   "_romArquivo": "Flying Hero - Bugyuru no Daibouken (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

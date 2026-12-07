@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Final%20Fantasy%20USA%20-%20Mystic%20Quest%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4c112afc9b1ebde9d311cca23e8eb2b8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b55fe9b773878cf206d068481cdd4413.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/75814c64e85b3353a7a71fcf0d3c4a2f.png",
   "console": "snes",
   "_romArquivo": "Final Fantasy USA - Mystic Quest (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

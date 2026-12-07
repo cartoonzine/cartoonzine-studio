@@ -1,13 +1,23 @@
 {
-  "nome": "Blazing Skies",
+  "nome": "Wings 2 : Aces High",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Blazing%20Skies%20(EU).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/ca923c97a1ca2616a429d2e548f794c3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/3f73c265c3fda8f14254bd1765916d05.png",
   "logo": "https://cdn2.steamgriddb.com/logo/8f7f2375ba3e2ee3adf67d0e32c683d5.png",
+  "descricao": "O jogo se passa durante a Primeira Guerra Mundial. Escolha um dos cinco pilotos de caça aliados para lutar contra os Poderes Centrais. O jogo consiste em 20 missões com a final culminando com uma batalha entre o jogador e &quot;O Barão Vermelho&quot;.\r\n\r\nAs missões são basicamente as mesmas de seu antecessor Wings. Existem missões de bombardeio em que você tem que eliminar alvos que foram circulados em uma fotografia aérea, bombardeios onde você pode explodir qualquer coisa que você queira explodir com um suprimento ilimitado de munição e, claro, a parte principal: combates no céu.\r\n\r\nSe uma missão for concluída com sucesso, o jogador pode aumentar o poder do piloto de sucesso em quatro categorias de habilidade: vôo, tiro, mecânica e resistência. Uma missão fracassada pode levar a uma dispensa desonrosa ou à morte do piloto.",
+  "ano": 1992,
+  "generos": [
+    "Simulação"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Blazing Skies (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2580,
+  "_ssPreviaEm": "2026-12-07"
 }

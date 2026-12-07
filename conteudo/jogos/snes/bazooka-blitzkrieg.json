@@ -6,8 +6,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/e58c1cd9d4969336d06510b5c5c345ff.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f1c55043ee0a1462c4eabd3692db19e3.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6d96107d5ecac029f2a321e4ba34df7a.png",
+  "descricao": "Um jogo de tiro que necessita da Super Scope.\n\nAlém do fogo normal, você pode lançar foguetes com o segundo botão (este último em quantidade limitada). Muitos elementos do cenário são destrutíveis (janelas, latas de lixo, postes de luz...) e revelam bônus que se ativa puxando-os (vida, mega-bomba). Cada nível termina com um chefe.",
+  "ano": 1992,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Bazooka Blitzkrieg (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 18928,
+  "_ssPreviaEm": "2026-12-07"
 }

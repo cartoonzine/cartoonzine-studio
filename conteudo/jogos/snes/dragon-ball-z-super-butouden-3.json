@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dragon%20Ball%20Z%20-%20Super%20Butouden%203%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/73e846da876224983a71b79d6c81ac98.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/987abbb509e98a9b8cc08f57363e8733.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/36686212b9b05b73736f0d77f98377bb.png",
   "console": "snes",
   "_romArquivo": "Dragon Ball Z - Super Butouden 3 (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

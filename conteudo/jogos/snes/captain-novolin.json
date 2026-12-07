@@ -6,8 +6,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/162e1097dcfb252addea4740a158b29f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d3c9d74b0c3af0189a0dba010e0037d2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b1919b7d94d10a63debcb709eaa693f3.png",
+  "descricao": "Alguns super-heróis possuem uma força incrível, outros podem voar ou se tornar invisíveis; O capitão Novolin tem o poder de... diabetes! E ele precisará desse poder quando alienígenas (apropriadamente disfarçados de junk food açucarado) vierem dominar a terra sob o comando de seu líder Blubberman.\nA primeira ação que os alienígenas tomam para perseguir seu plano maligno é sequestrar o prefeito de Pineville, que só tem suprimentos suficientes de diabetes por 48 horas!\n\nEm sua missão de salvar o prefeito e derrotar os alienígenas, o capitão Novolin tem que completar vários níveis de Jump 'n Run enquanto se esquiva de atacar alienígenas e administra seu diabetes. Antes de cada nível, ele precisa tomar a dose certa de insulina e não deve pegar mais itens alimentares do que é recomendado.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Captain Novolin (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2620,
+  "_ssPreviaEm": "2026-12-07"
 }

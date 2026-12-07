@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Daikoukai%20Jidai%202%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/da74ac516fa6dea9f6a0fd6eba2fd54d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d6137197f40a5b7916e5e9cbbbab739e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f864749bcc30eb76d8b8a043bc0ee97d.png",
   "console": "snes",
   "_romArquivo": "Daikoukai Jidai 2 (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

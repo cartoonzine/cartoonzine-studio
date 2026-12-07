@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Eien%20no%20Filerna%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4a74968ab507ed9daf2a243821ea5c43.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/44e378998f80cfb3d796947915288d47.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f04845afe7039f4c6da12a5721463762.png",
   "console": "snes",
   "_romArquivo": "Eien no Filerna (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

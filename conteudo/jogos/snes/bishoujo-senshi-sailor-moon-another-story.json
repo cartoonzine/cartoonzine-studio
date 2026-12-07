@@ -6,8 +6,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/70ab82048bc39e5e4db462b12f608bfc.png",
   "banner": "https://cdn2.steamgriddb.com/hero/10e36ff70e75deadae36b7648dacd8ad.png",
   "logo": "https://cdn2.steamgriddb.com/logo/8c28070c4f66b857f767329e8ce48afc.png",
+  "descricao": "O jogo é baseado na série de mangá e anime japonês Sailor Moon. Ele conta a história de Usagi Tsukino, uma garota normal e inocente de 14 anos - pelo menos, é isso que ela pensa - que um dia encontra Luna, uma gata falante que revela a identidade de Usagi como &quot;Sailor Moon&quot;, uma guerreira mágica destinada a salvar a Terra das forças do mal. Os eventos desse jogo se passam depois de Sailor Moon S, o quarto volume da série. Uma paz geral foi estabelecida no universo, mas ultimamente coisas estranhas estão acontecendo. Um estranho meteorito é avistado se aproximando da Terra. Gangues de rua e espiões que trabalham para uma figura misteriosa chamada Apsu são avistados na cidade. O Cristal de Prata, que protege a cidade, está tremendo! Usagi e suas amigas devem investigar estes estranhos eventos e enfrentar as forças do mal mais uma vez.",
+  "ano": 1995,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Bishoujo Senshi Sailor Moon - Another Story (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2404,
+  "_ssPreviaEm": "2026-12-07"
 }

@@ -1,5 +1,5 @@
 {
-  "nome": "Bubsy in - Claws Encounters of the Furred Kind",
+  "nome": "Bubsy in : Claws Encounters of the Furred Kind",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bubsy%20in%20-%20Claws%20Encounters%20of%20the%20Furred%20Kind%20(DE)%20(En).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bubsy%20in%20-%20Claws%20Encounters%20of%20the%20Furred%20Kind%20(EU).sfc",
@@ -9,8 +9,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/021f3f147bb763073c430964d62ffa0f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/884a06e5988eb41cfbd466142929bffe.png",
   "logo": "https://cdn2.steamgriddb.com/logo/d460714d921ae13103d1231664e4df28.png",
+  "descricao": "Neste jogo de ação de 15 níveis, o jogador é Bubsy, o lince, que tem que derrotar os Woolies, os alienígenas, que roubam bolas de lã. Existem cinco locais diferentes, como selva, oeste selvagem, etc., onde o jogador tem que pular e pousar em seus inimigos para matá-los. Cada vez que termina o nível, o jogador tem que derrotar o chefe, que está sentado em uma nave alienígena.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Bubsy in - Claws Encounters of the Furred Kind (DE) (En).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2411,
+  "_ssPreviaEm": "2026-12-07"
 }

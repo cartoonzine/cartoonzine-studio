@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Donald%20Duck%20no%20Maui%20Mallard%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/34c405fcd9176841a3e9edbb8516c624.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e4dc89291eccb511cb39bd3099d44b58.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ccf6f28dba8ed210d8f9347c3fe7a429.png",
   "console": "snes",
   "_romArquivo": "Donald Duck no Maui Mallard (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -5,7 +5,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dragons%20Lair%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Dragons%20Lair%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/88366c973de3d342644473cafb68d46d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/857bdf528d4ad868c1d1801a6da01660.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/530bed81e8e846e910fd06b1443f083d.png",
   "console": "snes",
   "_romArquivo": "Dragons Lair (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

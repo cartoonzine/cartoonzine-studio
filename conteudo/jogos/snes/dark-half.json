@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dark%20Half%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/33a12925474f0a2d45f4f2e7241e809d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/82a5ff74e412fcfbc61d13d3f45e8653.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/78de4ae0ffae610a19ebfa511983cbd3.png",
   "console": "snes",
   "_romArquivo": "Dark Half (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -1,5 +1,5 @@
 {
-  "nome": "California Games 2",
+  "nome": "California Games II",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/California%20Games%202%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/California%20Games%202%20(JP).sfc",
@@ -8,8 +8,19 @@
   "capa": "https://cdn2.steamgriddb.com/grid/b47b84be1e32ada197b34168a7c88052.png",
   "banner": "https://cdn2.steamgriddb.com/hero/acb3a881c7ce9abcae0ce8c99c86a906.png",
   "logo": "https://cdn2.steamgriddb.com/logo/8ad124e01f97c4cf812b49a875fc0965.png",
+  "descricao": "Califórnia Games 2 é a sequencia do bem sucedido jogo esportivo de 1988.\r\nDesta vez pode-se competir no parapente, jet ski, skate, bodyboard e snowboard, pode escolher entre uma das modalidades ou todas elas.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Poliesportivo"
+  ],
   "console": "snes",
+  "jogadores": 8,
+  "fundoImagem": "banner",
   "_romArquivo": "California Games 2 (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2571,
+  "_ssPreviaEm": "2026-12-07"
 }

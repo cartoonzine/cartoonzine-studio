@@ -1,5 +1,5 @@
 {
-  "nome": "Castlevania - Dracula X",
+  "nome": "Castlevania : Dracula X",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Castlevania%20-%20Dracula%20X%20(US)%20(Castlevania%20Advance%20Collection).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Castlevania%20-%20Dracula%20X%20(US).sfc"
@@ -7,8 +7,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/7919939e64bfe012b032a22b851612a0.png",
   "banner": "https://cdn2.steamgriddb.com/hero/486ab59b600e55d3ba1cd240be7483e2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/498bce62bd2bda584246701fa0166482.png",
+  "descricao": "O jogo se passa na época medieval da Transilvânia. Cem anos passaram-se desde que o herói lendário Simon Belmont derrotou o maléfico Conde Dracula e o aprisionou para, o que era pra ser, a eternidade. As pessoas já tinham esquecido dos acontecimentos sobre o horror dos imortais, o que permitiu a alguns indivíduos depravados a restaurar o Príncipe das Trevas à sua forma antiga; dormindo em seu caixão ao dia e transformando infelizes vítimas em presas à noite.\r\n\r\nDracula agora tem o plano de vingar-se de seu velho inimigo através de seus descendentes ao aprisionar Annette, a namorada do bisneto do grande herói Belmont, Ricther, e sua irmã, Maria, no seu obscuro castelo.\r\n\r\nAssim que tomado conhecimento disto, Richter pega o chicote sagrado de seu ancestral, passado por anos de pai a filho, e parte viagem ao castelo do Dracula para resgatar Annette e Maria e selá-lo novamente para sempre.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Castlevania - Dracula X (US) (Castlevania Advance Collection).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2182,
+  "_ssPreviaEm": "2026-12-07"
 }

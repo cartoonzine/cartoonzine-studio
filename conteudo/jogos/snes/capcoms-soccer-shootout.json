@@ -1,13 +1,24 @@
 {
-  "nome": "Capcoms Soccer Shootout",
+  "nome": "Capcom's Soccer Shootout",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Capcoms%20Soccer%20Shootout%20(US).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/cf5b658a5f264062baee9d3656b1d784.png",
   "banner": "https://cdn2.steamgriddb.com/hero/7591a641e0757756143d21fe86b94389.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e58fc22b7ea3c5bc232d0c2229c6971c.png",
+  "descricao": "Capcom's Soccer Shootout permite que até quatro jogadores assumam o comando de 12 times de futebol internacionais diferentes em uma série de jogos que incluem os modos Exibição, Temporada Completa e Jogo All-Star. Existem também os modos de Pênalti, Futebol de Salão e Treinamento. O modo temporada permite que o jogador escolha entre uma temporada de 22 ou 44 jogos na tentativa de se tornar campeão mundial e o jogo apresenta um estilo realista, incluindo chutes de bicicleta, laterais, defesas em mergulho e vários outros movimentos.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "console": "snes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Capcoms Soccer Shootout (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2334,
+  "_ssPreviaEm": "2026-12-07"
 }

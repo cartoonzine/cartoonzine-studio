@@ -7,8 +7,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/ee2f8d73af1f0ec8718af651e8245280.png",
   "banner": "https://cdn2.steamgriddb.com/hero/0b954dd9dc1ac520cf30380e5641a8b4.png",
   "logo": "https://cdn2.steamgriddb.com/logo/92ee7edf58586eb14c889e8547808963.png",
+  "descricao": "Um dia, uma raça alienígena de lesmas sai patrulhando o espaço, quando de repente encontram o logotipo da Lucasarts. O logotipo, como todos sabemos, é a estátua de uma pessoa com as mãos estendidas para o céu. Vendo esse logotipo, as lesmas determinam que a vida humana é composta de ossos e publicidade, duas coisas que eles simplesmente odeiam. Então eles decidem atacar a humanidade. Com a invasão de lesmas em pleno andamento, a terra é superada em número por esses seres viscosos. Comece sua missão aqui recrutando super soldados, Big Sky Troopers, armados com armaduras pesadas para combater esta ameaça. É tão urgente a necessidade desses soldados, que o recrutamento e o treinamento sejam deixados em segundo plano.",
+  "ano": 1995,
+  "generos": [
+    "Tiro"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Big Sky Trooper (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2590,
+  "_ssPreviaEm": "2026-12-07"
 }

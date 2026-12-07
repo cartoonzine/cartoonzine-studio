@@ -1,11 +1,20 @@
 {
-  "nome": "Benkei Gaiden - Suna no Shou",
+  "nome": "Benkei Gaiden - Suna No Shou",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Benkei%20Gaiden%20-%20Suna%20no%20Shou%20(JP).sfc"
   ],
   "logo": "https://cdn2.steamgriddb.com/logo/3a640afc5c994c79f26843df8c65007f.png",
+  "descricao": "Benkei Gaiden: Suna no Shou é um RPG japonês ambientado em uma versão do Japão antigo, cheio de monstros. O jogo é uma continuação do jogo para PC Engine, Benkei Gaiden. O jogo é um tradicional RPG de cima para baixo na linha Dragon Quest. O jogador pode escolher entre um avatar masculino ou feminino e nomeá-lo, recrutando outros personagens à medida que o jogo avança.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Benkei Gaiden - Suna no Shou (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38610,
+  "_ssPreviaEm": "2026-12-07"
 }

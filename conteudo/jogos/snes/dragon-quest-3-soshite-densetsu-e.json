@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dragon%20Quest%203%20-%20Soshite%20Densetsu%20e...%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/583bdb2ca3ca0f7f71f07c494f94de94.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5dd8cfd9fa826a5fc03c308964f280cb.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/3861d095dfaeba7ff1bbac98d5f4232e.png",
   "console": "snes",
   "_romArquivo": "Dragon Quest 3 - Soshite Densetsu e... (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

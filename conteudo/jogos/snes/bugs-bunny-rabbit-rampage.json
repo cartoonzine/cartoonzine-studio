@@ -1,5 +1,5 @@
 {
-  "nome": "Bugs Bunny - Rabbit Rampage",
+  "nome": "Bugs Bunny : Rabbit Rampage",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bugs%20Bunny%20-%20Rabbit%20Rampage%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bugs%20Bunny%20-%20Rabbit%20Rampage%20(US).sfc"
@@ -7,8 +7,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/e5ded0be7bbaf0e297caa2d09642c661.png",
   "banner": "https://cdn2.steamgriddb.com/hero/26c853b77628776cfc7fef95d38a7bbd.png",
   "logo": "https://cdn2.steamgriddb.com/logo/849f0723da104cb576c8c992cbd2d902.png",
+  "descricao": "Um animador ficou maluco e começou a desenhar o Pernalonga em todo tipo de bagunça através de antigas paisagens cartoonescas. Pernalonga se mete em todo tipo de confusão com personagens famosos como Hortelino Troca-Letras, Marvin o Marciano, Eufrazino Puxa-Briga, o Triturador, e os três porquinhos. Pernalonga vai precisar usar sua experiência, astúcia, e um arsenal de equipamentos ACME para vencer cada desafio.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Bugs Bunny - Rabbit Rampage (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2521,
+  "_ssPreviaEm": "2026-12-07"
 }

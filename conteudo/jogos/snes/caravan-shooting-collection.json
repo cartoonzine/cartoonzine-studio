@@ -6,8 +6,19 @@
   "capa": "https://cdn2.steamgriddb.com/grid/ebf30260006b32f50a8423e08cc339b7.png",
   "banner": "https://cdn2.steamgriddb.com/hero/dcba2fa3e89f266557014c55f42cb61e.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/7ea8ab0391886981ccc4e603f1424a5a.png",
+  "descricao": "ACaravan Shooting Collection inclui os três primeiros jogos de tiro da Hudson, como Star Force, Star Soldier e Hector '87. Os jogos são exatamente iguais às versões anteriormente lançadas para o NES.",
+  "ano": 1995,
+  "generos": [
+    "Compilação",
+    "Shoot'em Up"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Caravan Shooting Collection (JP) (En).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38669,
+  "_ssPreviaEm": "2026-12-07"
 }

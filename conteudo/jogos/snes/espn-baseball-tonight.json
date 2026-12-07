@@ -4,7 +4,10 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/ESPN%20Baseball%20Tonight%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/ESPN%20Baseball%20Tonight%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9803c80e82445d250613c68d2af61d9d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5887f8760164b5479d3ee9286057183d.png",
   "console": "snes",
   "_romArquivo": "ESPN Baseball Tonight (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

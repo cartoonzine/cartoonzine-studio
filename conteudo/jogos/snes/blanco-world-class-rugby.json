@@ -1,13 +1,24 @@
 {
-  "nome": "Blanco World Class Rugby",
+  "nome": "World Class Rugby",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Blanco%20World%20Class%20Rugby%20(FR)%20(En).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/03ce9751952424ffbf8edbc774a10ea1.png",
   "banner": "https://cdn2.steamgriddb.com/hero/fcc861ec479a79f7fb9befb13192238b.png",
   "logo": "https://cdn2.steamgriddb.com/logo/82a006da029e3f59a2c7ac2060eb46d0.png",
+  "descricao": "As dezesseis melhores equipes de Rugby competem pela Copa do Mundo, um teste definitivo de suas habilidades. A perspectiva 3D, os efeitos sonoros e a atmosfera levam você ao centro da ação. Você está no campo de batalha pulando pela bola na linha de partida e experimentando a sensação triunfante de marcar um ponto. Jogo único, ou copa do mundo e liga de 3 a 8 times. Opção de um ou dois jogadores. Opção para alterar nomes de equipes, nomes de jogadores, habilidades e atributos físicos.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Rugby"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Blanco World Class Rugby (FR) (En).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 64767,
+  "_ssPreviaEm": "2026-12-07"
 }

@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dokapon%20Gaiden%20-%20Honoo%20no%20Audition%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ec8c4f573037151d0185ef2dfaad82ed.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/8637e36c10fa5676da26f27977d4836e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0641427e9032aa2968f6d2b0b4fc02a7.png",
   "console": "snes",
   "_romArquivo": "Dokapon Gaiden - Honoo no Audition (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

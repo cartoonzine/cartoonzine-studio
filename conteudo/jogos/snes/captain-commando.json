@@ -8,8 +8,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/8fc5d420033129923a3d926c38be6bce.png",
   "banner": "https://cdn2.steamgriddb.com/hero/84415e4311bde29674303caf3fbad82f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/02c7b9e35b5abe16eff4721993beb0fd.png",
+  "descricao": "O jogo conta a história de um grupo de heróis que lutam para proteger a Terra de bandidos no ano de 2026. Os marginais estão sendo apoiados por uma força malígna conhecida como Scumocide e para resolver o problema, Captain Commando, Mack the Knife (Jennety), Ginzu the Ninja (Sho) e Baby Head (Hoover) deverão descer a pancada em tudo o que aparecer pela frente. Curiosamente, tudo isso acontece em Metro City, a mesma cidade do jogo Final Fight.",
+  "ano": 1995,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Captain Commando (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2449,
+  "_ssPreviaEm": "2026-12-07"
 }

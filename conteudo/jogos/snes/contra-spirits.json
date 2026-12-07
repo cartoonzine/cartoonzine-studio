@@ -4,7 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Contra%20Spirits%20(JP)%20(En).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Contra%20Spirits%20(WR)%20(Contra%20Anniversary%20Collection).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a1e7e2ca6b2b02c193abced4bc94d60c.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/6d8111343057a64286a1f0274e7091bb.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/edaf558ae65d6df44d02b30dd7281f59.png",
   "console": "snes",
   "_romArquivo": "Contra Spirits (JP) (En).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

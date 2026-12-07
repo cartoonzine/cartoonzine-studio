@@ -4,7 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Demolition%20Man%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Demolition%20Man%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3eb40f9f2618ae1d75dfef20df35002e.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/d5873360bcb11868e074da394e7e1fd8.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/02567caa1db3675f90a53fd5b2740a32.png",
   "console": "snes",
   "_romArquivo": "Demolition Man (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

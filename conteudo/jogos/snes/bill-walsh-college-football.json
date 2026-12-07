@@ -5,8 +5,18 @@
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/3d26c330c0597498d61a5769fb2638cd.png",
   "logo": "https://cdn2.steamgriddb.com/logo/2f3d395c85afc8dbef9679a64fba2115.png",
+  "descricao": "Bill Walsh College Football é um jogo de futebol americano para SNES. Este jogo está particularmente ligado à popular liga estudantil dos Estados Unidos. Escolha entre as equipes de maior prestígio e honre sua universidade. O título apresenta as 25 equipes da temporada 92, além de uma seleção de 25 lendas (Pitt '80, Auburn '83, Florida '84, Brigham Young University Provo '84, Texas '81, Notre Dame '88).",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "console": "snes",
+  "jogadores": 5,
   "_romArquivo": "Bill Walsh College Football (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2930,
+  "_ssPreviaEm": "2026-12-07"
 }

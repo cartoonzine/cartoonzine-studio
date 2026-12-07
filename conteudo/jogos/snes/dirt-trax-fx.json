@@ -4,7 +4,10 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dirt%20Trax%20FX%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dirt%20Trax%20FX%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/58a25382fedabad630b3f496ad060aa7.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/903e3c1f60a4bbc1692eb0b3ae249eae.png",
   "console": "snes",
   "_romArquivo": "Dirt Trax FX (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

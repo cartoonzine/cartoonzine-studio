@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Fighters%20History%20-%20Mizoguchi%20Kikiippatsu!!%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1185ed6f4bbf8ed71c9a29e941cd3400.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d3b15e7ea19c116f8877207ee28843ef.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/15bae4db37de1a26a3fa3523980c2546.png",
   "console": "snes",
   "_romArquivo": "Fighters History - Mizoguchi Kikiippatsu!! (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

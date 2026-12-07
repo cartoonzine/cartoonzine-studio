@@ -9,8 +9,19 @@
   "capa": "https://cdn2.steamgriddb.com/grid/3fd974d0333888d7f1b76926d7c15835.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1334fd4f30cfed573694544a977cfa73.png",
   "logo": "https://cdn2.steamgriddb.com/logo/30926d802633ecde87f2ac188dadc154.png",
+  "descricao": "Bulls vs Blazers And The NBA Playoffs prestam homenagem aos playoffs míticos da temporada de 1991-1992. A licença oficial garante que você possa jogar com os nomes reais dos jogadores, como Michael Jordan, o melhor jogador da temporada, bem como com as duas seleções do All Star.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Bulls vs Blazers and the NBA Playoffs (EU) (Rev-1).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2618,
+  "_ssPreviaEm": "2026-12-07"
 }

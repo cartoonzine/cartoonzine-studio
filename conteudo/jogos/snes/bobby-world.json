@@ -1,12 +1,22 @@
 {
-  "nome": "Bobby World",
+  "nome": "Bobby's World",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Bobby%20World%20(US).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/6b7984e49e0525eb30d0788d65e8e5dc.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2dd7206f0d0a3c5684e4c2d20b8ac170.png",
+  "descricao": "Quem se lembra do desenho animado &quot;O Fantástico Mundo de Bobby&quot; que passava no SBT e também na FOX? É um desenho que fez muito sucesso no inicio dos anos 90 e ficou durante anos passando na Televisão.\r\n\r\nE foi com esse sucesso na TV que surgiu o jogo Bobby's World em 1994 para o Super Nintendo. É um jogo de aventura no estilo plataforma, aonde o nosso protagonista Bobby enfrentará inúmeros inimigos que são na verdade frutos de sua imaginação.\r\n\r\nO jogo é composto por cinco mundos diferentes, cada mundo possuí um número de fases com um chefão no final.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Bobby World (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38621,
+  "_ssPreviaEm": "2026-12-07"
 }

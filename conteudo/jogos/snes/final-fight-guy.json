@@ -5,7 +5,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Final%20Fight%20Guy%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Final%20Fight%20Guy%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/588c93598107e0f29a16eb3ca3db64e9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b58d60916e2916392e997a6a1d78225e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e49774d191d2589093dfa6dc07095670.png",
   "console": "snes",
   "_romArquivo": "Final Fight Guy (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

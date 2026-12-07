@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Euro%20Football%20Champ%20(EU).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4ba6c472f1057449e226bfc754ff0ddf.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/309f9c1587ee1d24ef7a40ed71003aad.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/69119d4f2670e411071c9cb8d7d01b27.png",
   "console": "snes",
   "_romArquivo": "Euro Football Champ (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

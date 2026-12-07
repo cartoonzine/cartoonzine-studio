@@ -5,7 +5,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Double%20Dragon%205%20-%20The%20Shadow%20Falls%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Double%20Dragon%205%20-%20The%20Shadow%20Falls%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/aeb3c9ae699f8dae1e9d9a6378f85b6f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9077ce55ba293bab4278d5e5e47a9106.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/b98e2557db8a08dcece0938f7a249e38.png",
   "console": "snes",
   "_romArquivo": "Double Dragon 5 - The Shadow Falls (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

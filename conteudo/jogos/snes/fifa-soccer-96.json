@@ -4,7 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/FIFA%20Soccer%2096%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/FIFA%20Soccer%2096%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/083cb0ea4f661584a7f761123e96638b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f39727627f00fce9ce6f7b021532372e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9e52879c2eb8bd9399aa646abfc98dd7.png",
   "console": "snes",
   "_romArquivo": "FIFA Soccer 96 (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

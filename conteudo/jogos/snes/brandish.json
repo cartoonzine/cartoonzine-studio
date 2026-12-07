@@ -7,8 +7,19 @@
   "capa": "https://cdn2.steamgriddb.com/grid/1e98b8abf1ee5fc9a1e44168b7e3e53e.png",
   "banner": "https://cdn2.steamgriddb.com/hero/075b71ebbee1f5ca0675bdddbedebf37.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/50c1a8f6d7e3f4e33515a9d2c1320315.png",
+  "descricao": "Brandish coloca você na pele de Varik, um guerreiro que, após ser perseguido pela caçadora de recompensas Alexis, cai em uma fenda que o leva às ruínas do reino subterrâneo de Vittoria. O objetivo é escapar de um labirinto de cinco níveis repletos de armadilhas, monstros e quebra-cabeças. O jogo utiliza uma perspectiva aérea única, onde o cenário gira em torno do personagem conforme ele muda de direção. A jogabilidade foca na exploração de masmorras, gerenciamento de equipamentos e combate em tempo real, exigindo reflexos para bloquear ataques e usar magias. O progresso depende da evolução de atributos através do uso constante de habilidades e da descoberta de saídas secretas.",
+  "ano": 1995,
+  "generos": [
+    "Jogos de RPG",
+    "RPG de Ação"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Brandish (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2495,
+  "_ssPreviaEm": "2026-12-07"
 }

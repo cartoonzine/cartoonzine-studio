@@ -1,5 +1,5 @@
 {
-  "nome": "Brutal - Paws of Fury",
+  "nome": "Brutal : Paws of Fury",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Brutal%20-%20Paws%20of%20Fury%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Brutal%20-%20Paws%20of%20Fury%20(US).sfc"
@@ -7,8 +7,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/dd62a57eeb3ae5f2b3d6263ad348c8e4.png",
   "banner": "https://cdn2.steamgriddb.com/hero/dc08bf21c327133ec455681ed7644116.png",
   "logo": "https://cdn2.steamgriddb.com/logo/683c46992e4642f7cf7ea1dc7db4f93a.png",
+  "descricao": "Brutal: Paws of Fury é um jogo de luta. Dalai Lama, o maior guerreiro do mundo, convidou todos os animais mestres para sua disciplina. Um rato boxeador, um macaco mestre em kung fu e um crocodilo karateka, esses são os lutadores que querem ter a honra de enfrentar o Dalai Lama. O estilo maluco dos personagens e das animações não deixará de acrescentar uma boa dose de riso em toda essa violência.",
+  "ano": 1994,
+  "generos": [
+    "Luta"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Brutal - Paws of Fury (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2684,
+  "_ssPreviaEm": "2026-12-07"
 }

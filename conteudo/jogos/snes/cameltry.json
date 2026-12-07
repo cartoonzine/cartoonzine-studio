@@ -1,11 +1,20 @@
 {
-  "nome": "Cameltry",
+  "nome": "On the Ball",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Cameltry%20(JP).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/dea16cdcf1392d6296533d12bf2f5f96.png",
+  "descricao": "On the Ball é um jogo de habilidade para o Super Nintendo. Uma bola está no centro da tela e cai, seguindo as leis da gravidade. Para chegar à saída, você deve mover o cenário girando-o da direita para a esquerda com as duas setas. Obstáculos devem ser evitados e é essencial completar o percurso dentro do tempo estipulado. Três modos de dificuldade mais um de treinamento farão você passar horas na companhia da pequena bolinha.",
+  "ano": 1992,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Cameltry (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2710,
+  "_ssPreviaEm": "2026-12-07"
 }

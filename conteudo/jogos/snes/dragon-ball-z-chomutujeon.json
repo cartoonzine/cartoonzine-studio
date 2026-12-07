@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dragon%20Ball%20Z%20-%20Chomutujeon%20(KR).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1975072956057c9fa1f4f44dc9d85237.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/338791ea8c95e151dda9101c69a8a0d5.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7f57bce28faaaea3f907428563a4437c.png",
   "console": "snes",
   "_romArquivo": "Dragon Ball Z - Chomutujeon (KR).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

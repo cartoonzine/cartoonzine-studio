@@ -1,13 +1,24 @@
 {
-  "nome": "Bishoujo Senshi Sailor Moon SuperS - Fuwafuwa Panic",
+  "nome": "Bishoujo Senshi Sailor Moon SuperS - Fuwa Fuwa Panic",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bishoujo%20Senshi%20Sailor%20Moon%20SuperS%20-%20Fuwafuwa%20Panic%20(JP).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/7a63681af03a81e4ca7a646d495d4ec0.png",
   "banner": "https://cdn2.steamgriddb.com/hero/976d9d33ae5bf8b3a0b14179ed4af017.png",
   "logo": "https://cdn2.steamgriddb.com/logo/7fe059987fe6e9d0cb6a7c2e98874d4c.png",
+  "descricao": "Super Sailor Moon S: Fuwa Fuwa Panic para SNES é o segundo jogo de quebra-cabeça que domina o mundo da série animada Sailor Moon depois de Sailor Moon S: Kurukkurin. Balões de quatro cores diferentes estão dispostos em uma placa. Com o seu personagem, você precisa atirar nos balões para que os da mesma cor acabem lado a lado, o que os faz desaparecer e dar pontos. Cada personagem tem um tiro especial para explodir mais balões.",
+  "ano": 1995,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Lançar"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Bishoujo Senshi Sailor Moon SuperS - Fuwafuwa Panic (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2703,
+  "_ssPreviaEm": "2026-12-07"
 }

@@ -11,7 +11,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Donkey%20Kong%20Country%202%20-%20Diddys%20Kong%20Quest%20(US)%20(Rev-1).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Donkey%20Kong%20Country%202%20-%20Diddys%20Kong%20Quest%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5815383dbef0d664c7420eecc4303ae9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/bf6266559493ea4941c9e4c826f5bf78.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/aea94dc1e6d1dd330cbc2c4a480934d6.png",
   "console": "snes",
   "_romArquivo": "Donkey Kong Country 2 - Diddys Kong Quest (DE) (En,De) (Rev-1) (Virtual Console).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

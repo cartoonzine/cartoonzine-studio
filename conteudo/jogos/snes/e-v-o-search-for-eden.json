@@ -4,7 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/E.V.O.%20-%20Search%20for%20Eden%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/E.V.O.%20-%20Search%20for%20Eden%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d5f76662d6571b8eaceaf19c781fa514.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/74428c0a6c8f499e67f96908f425fdd3.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ad67d6f3de86f188a28d8fa407aed5fb.png",
   "console": "snes",
   "_romArquivo": "E.V.O. - Search for Eden (US).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

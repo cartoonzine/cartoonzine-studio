@@ -5,8 +5,17 @@
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/e576423831e043f7928d9ac113abbe6f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/4839a43dc50ce05c5ae9a62a2e6aaa56.png",
+  "descricao": "Você deve ajudar Bronkie e Rexo a encontrar as peças perdidas da máquina soprando a poeira com seus pulmões e acertando os inimigos com seus espanadores, antes que a poeira retorne e todos se engasguem com ela! Mas não esbarre na fumaça das cigarras ou tempestades de poeira, caso contrário, sua visão escurecerá e você terá dificuldade em descobrir para onde ir, encontrando inimigos em todos os lugares!",
+  "ano": 1995,
+  "generos": [
+    "Aventura"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Bronkie the Bronchiasaurus (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 18932,
+  "_ssPreviaEm": "2026-12-07"
 }

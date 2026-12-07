@@ -1,12 +1,22 @@
 {
-  "nome": "Championship Soccer 94",
+  "nome": "Championship Soccer '94",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Championship%20Soccer%2094%20(US).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/fce005a61aaad5e15bac11d8e935ba74.png",
   "logo": "https://cdn2.steamgriddb.com/logo/4437166da63e60a4cd184816b11caf05.png",
+  "descricao": "É viciante! Não há outro jogo de futebol que se compare. Criado para fãs hardcore de futebol, Championship Soccer '94 oferece o que há de melhor em velocidade, jogabilidade e gameplay ultra realista. É o jogo de futebol perfeito para jogadores que exigem uma matadora combinação de estratégia e ação. Controle um dos 100 times europeus ou seleções nacionais do mundo todo. Gameplay excelente com exclusivo controle da altura e curva da bola.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Championship Soccer 94 (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2663,
+  "_ssPreviaEm": "2026-12-07"
 }

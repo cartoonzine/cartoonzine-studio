@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Fire%20Fighting%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4baad07682cff80ce5092bbef420a447.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a1556de466ecd65a7961698fcf6c9823.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/98fc7d5149426e18356333cf47923e09.png",
   "console": "snes",
   "_romArquivo": "Fire Fighting (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

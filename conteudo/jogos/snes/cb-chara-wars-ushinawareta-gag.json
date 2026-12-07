@@ -1,10 +1,19 @@
 {
-  "nome": "CB Chara Wars - Ushinawareta Gag",
+  "nome": "Cb Chara Wars - Ushinawareta Gag",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/CB%20Chara%20Wars%20-%20Ushinawareta%20Gag%20(JP).sfc"
   ],
+  "descricao": "CB Chara Wars, às vezes escrito com o subtítulo Ushinawareta Gag, é um RPG que apresenta um cruzamento de várias franquias de mangá de Go Nagai. Estes incluem Devilman e Mazinger Z, entre outros. O &quot;CB&quot; no título refere-se ao termo &quot;chibi&quot;, que descreve os personagens como menores e mais bonitos do que o habitual. Nesse sentido, é semelhante ao termo SD (super deformation) encontrado em vários títulos de jogos do Super Famicom. CB Chara Wars começou como uma animação em vídeo original que foi ao ar em 1991. Uma adaptação do mangá se seguiu no ano seguinte, assim como este jogos. A Banpresto publicou o jogo no Japão, uma empresa conhecida por criar jogos com crossovers de anime, como a série Super Robot Taisen/Wars.",
+  "ano": 1992,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "CB Chara Wars - Ushinawareta Gag (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38670,
+  "_ssPreviaEm": "2026-12-07"
 }

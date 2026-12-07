@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Fishing%20Koushien%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/63773ad7392fbd21919e63e555b62c61.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/23270334cb68c628783066181ece864b.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/8b33825b476f4e4cae1c8392715e0912.png",
   "console": "snes",
   "_romArquivo": "Fishing Koushien (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

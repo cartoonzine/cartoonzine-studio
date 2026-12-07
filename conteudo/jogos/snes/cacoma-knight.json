@@ -1,12 +1,21 @@
 {
-  "nome": "Cacoma Knight",
+  "nome": "Cacoma Knight in Bizyland",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Cacoma%20Knight%20(JP).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/066aea206cd602a8c0e7cb6956a1b3fc.png",
   "logo": "https://cdn2.steamgriddb.com/logo/c8632da46291169a1c20424b8443e5c7.png",
+  "descricao": "O povo de Bizyland era trabalhadora e próspera. No entanto, Wagamama, a rainha de Lasyland era ciumenta e usou o poder de seu espelho mágico. O feitiço que foi lançado trocaria de lugar os reinos de Bizyland e Lasyland. Os únicos que não foram afetados pelo feitiço eram aqueles que não trabalhavam duro: notavelmente o rei de Bizyland, seus dois filhos e um robô que estavam brincando naquele dia. Usando o giz mágico do rei, eles devem viajar pela Lasyland e restaurar cada área para quebrar o feitiço de cada região.",
+  "ano": 1993,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Cacoma Knight (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2759,
+  "_ssPreviaEm": "2026-12-07"
 }

@@ -1,13 +1,23 @@
 {
-  "nome": "Bomberman B-Daman",
+  "nome": "Bomber Man B-daman",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bomberman%20B-Daman%20(JP).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/c5b781ce025e8217c23f95f9569a0b96.png",
   "banner": "https://cdn2.steamgriddb.com/hero/3a06105cf87a4a0d2b22ca218aca4783.png",
   "logo": "https://cdn2.steamgriddb.com/logo/afb79a9be5cd9762572a008088d3153e.png",
+  "descricao": "Este jogo apresenta quebra-cabeças que devem ser resolvidos disparando bolas de gude. Bomberman pode segurar uma bola de gude no estômago e só pode disparar um tiro durante a rodada. O jogador deve angular e cronometrar corretamente para detonar todas as bombas na tela. Existem 10 níveis e cada um tem 10 estágios. Antes de cada rodada, uma prévia exibirá o palco para mostrar ao jogador o que esperar. Se o jogador falhar duas vezes no estágio, ele avançará para o próximo estágio. Existem também modos para deixar o jogador editar as cores dos personagens do Bomber e até criar seu próprio palco ...",
+  "ano": 1996,
+  "generos": [
+    "Tiro"
+  ],
   "console": "snes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Bomberman B-Daman (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38623,
+  "_ssPreviaEm": "2026-12-07"
 }

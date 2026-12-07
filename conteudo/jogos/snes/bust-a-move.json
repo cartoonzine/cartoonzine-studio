@@ -6,8 +6,19 @@
   "capa": "https://cdn2.steamgriddb.com/grid/4561be066715357cc29ef8dfed0b34af.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1ecc6d0a3d0fd5a0f59932d1b60e1c99.png",
   "logo": "https://cdn2.steamgriddb.com/logo/97be5a231dbe5d419bd219ad5b08b499.png",
+  "descricao": "Bust-A-Move (também conhecido como Puzzle Bobble) é um jogo de quebra-cabeças em tempo real em que o jogador controla um dispositivo chamado &quot;ponteiro&quot; na parte inferior da tela, mirando e atirando bolhas coloridas para cima. Dependendo da mira, as bolhas podem flutuar diretamente ou rebater nas paredes alterando sua trajetória. O objetivo é atirar as bolhas de forma que elas toquem em cores iguais. Quando estas bolhas formam um grupo de três ou mais, elas estouram e desaparecem da tela. Se o teto da área é coberto por muitas bolhas, ele irá gradualmente descer; e o jogo acaba quando ele alcançar o ponteiro controlado pelo jogador. Um modo de dois jogadores também está incluso. Cada jogador compete em uma área ocupada pela metade da tela, com bolhas idênticas geradas automaticamente. Quando um jogador estoura um grupo de bolhas, uma parte delas é transferida para a tela do oponente. O jogo tem a participação de dois dinossauros protagonistas (Bob e Bub), também conta com outros personagens de Bubble Bobble, mesmo que ambos os jogos possuam jogabilidade distinta.",
+  "ano": 1995,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Lançar"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Bust-A-Move (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2530,
+  "_ssPreviaEm": "2026-12-07"
 }

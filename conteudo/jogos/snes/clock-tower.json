@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Clock%20Tower%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d545aec70bf269122a71259e31c26a22.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/36a16a2505369e0c922b6ea7a23a56d2.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/f8580959e35cb0934479bb007fb241c2.png",
   "console": "snes",
   "_romArquivo": "Clock Tower (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

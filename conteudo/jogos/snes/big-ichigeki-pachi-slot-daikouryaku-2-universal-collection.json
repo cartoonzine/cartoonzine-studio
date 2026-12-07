@@ -1,14 +1,23 @@
 {
-  "nome": "Big Ichigeki! Pachi-Slot Daikouryaku 2 - Universal Collection",
+  "nome": "Big Ichigeki! Pachi-slot Daikouryaku 2 - Universal Collection",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Big%20Ichigeki!%20Pachi-Slot%20Daikouryaku%202%20-%20Universal%20Collection%20(JP).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/be874edb498ef0b4776aae4ba432dfe3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f6ae0e20c81d111571acceee4a3782ad.png",
   "logo": "https://cdn2.steamgriddb.com/logo/70c549b28626adf8c0d6349053a844af.png",
+  "descricao": "Grande Ichigeki! Pachi-Slot Daikouryaku 2: Coleção Universal (&quot;Big Blow! Grande Pachi-Slot Dicas 2: Universal Collection&quot;) é um jogo de pachi-slots para o Super Famicom eo seguimento de Big Ichigeki de 1994! Pachi-Slot Daikouryaku. Foi desenvolvido pelo desenvolvedor de jogos pachi-slot freqüente Syscom e o gigante da publicação Ask Kodansha. Como seu antecessor, oferece aos jogadores a opção de jogar em uma lista de máquinas caça-níqueis virtuais que correspondem a equivalentes da vida real, a idéia é que o jogador pode praticar a máquina em um ambiente livre de riscos e aprender suas peculiaridades antes de assumir o negócio real. Como o título sugere, Big Ichigeki! 2 apresenta exclusivamente treze máquinas do fabricante universal pachi-slots.",
+  "ano": 1995,
+  "generos": [
+    "Cassino"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Big Ichigeki! Pachi-Slot Daikouryaku 2 - Universal Collection (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38613,
+  "_ssPreviaEm": "2026-12-07"
 }

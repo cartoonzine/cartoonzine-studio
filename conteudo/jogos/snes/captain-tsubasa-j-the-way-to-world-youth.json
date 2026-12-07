@@ -6,8 +6,19 @@
   "capa": "https://cdn2.steamgriddb.com/grid/bbbf3249eb39e520bb070a2bbcfa291f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ae83600a32937c166754b16330c7f2d4.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/a960ee65d36125cfe5f126bd326ff75b.png",
+  "descricao": "Captain Tsubasa, um jogo exclusivo para o Japão de 1995, desenvolvido e publicado pela Bandai, e foi o último jogo da série para o Super Famicom. Este jogo sofreu muitas alterações em relação aos jogos anteriores feitos pela Tecmo, desta vez você estará jogando em um campo de futebol real e em tempo real, o que significa que você precisa pressionar certas teclas mesmo sem ter a chance de parar o tempo (como em jogos anteriores), quando um determinado jogador é confrontado com um que ele considera seu rival (como Misugi e Schneider ou Tsubasa e &quot;qualquer outro jogador&quot;, por exemplo), eles brigam, que é principalmente uma sequência de esmagamento de botões. O mesmo vale para a sequência em que um goleiro tenta parar qualquer um dos chutes especiais. Este jogo tem quase a mesma história do anime Captain Tsubasa J, exceto que este terminará com uma partida especial contra um time extra. Então, você jogará em vários capítulos, jogando com Aoi Shingo na Itália ou controlando o mítico Ozora Tsubasa em sua partida contra o prodígio brasileiro Carlos Santana (não, ele não é o cantor). Você também jogará com a seleção do Japão contra os mesmos adversários da versão anime.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Captain Tsubasa J - The Way to World Youth (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2311,
+  "_ssPreviaEm": "2026-12-07"
 }

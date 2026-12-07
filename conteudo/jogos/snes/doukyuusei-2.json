@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Doukyuusei%202%20(JP)%20(NP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fd0428528b35b0df0785d2be1742f7d1.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/01f6b8e7b4e803f8d95f00a4be3a7239.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/614267ca6266f98637fbc05e294cac27.png",
   "console": "snes",
   "_romArquivo": "Doukyuusei 2 (JP) (NP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

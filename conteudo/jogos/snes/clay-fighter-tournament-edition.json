@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Clay%20Fighter%20-%20Tournament%20Edition%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/13f11a723fdead91d74dac8e2cfaf819.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/237fd09511472eb97261ff23fd047ee8.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/995229cc327049617f7b82e48535cadc.png",
   "console": "snes",
   "_romArquivo": "Clay Fighter - Tournament Edition (US).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

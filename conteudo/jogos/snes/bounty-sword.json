@@ -6,8 +6,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/7dacb6d45b843c16cc765d1ffa613c69.png",
   "banner": "https://cdn2.steamgriddb.com/hero/cff0e1263e6d9fca8cb1fbe182749dc6.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6e55f26dc6eb9a0ae8abbf206b950d5a.png",
+  "descricao": "Bounty Sword é um jogo de estratégia para o Super Famicom e adota uma mistura incomum de tempo real baseado em turnos para suas unidades. O jogador pode interromper a ação a qualquer momento para ordenar que suas unidades usem movimentos especiais, caso contrário, as unidades marcharão em direção aos inimigos e tentarão derrubá-los com ataques regulares. Os jogadores também podem personalizar seu grupo na tela do acampamento entre as lutas, organizando seus equipamentos e configurando sua IA para se curarem uma vez que atingem um limite de porcentagem de saúde. O jogo foi seguido por duas sequências para o PlayStation da Sony: Bounty Sword First de 1997 e Bounty Sword: Double Edge de 1998.",
+  "ano": 1995,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Bounty Sword (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2741,
+  "_ssPreviaEm": "2026-12-07"
 }

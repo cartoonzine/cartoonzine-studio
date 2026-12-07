@@ -6,8 +6,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/322a818e1eb32a854271b8d949492377.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/6b671804c2c646575eb7eac41d3e2a9e.png",
   "logo": "https://cdn2.steamgriddb.com/logo/44ae09ba600b20ac224920406ff95e97.png",
+  "descricao": "The Brawl Brothers são dois caras, que não são irmãos de verdade, chamados de Rick e Doug (ou Hack e Slash respectivamente), que dirigem uma escola de auto-defesa na Cidade de Bayside. Três dos melhores lutadores da escola também são personagens neste jogo: Lord J., um carateca e mestre do judô; Kazan, um ninja; e Wendy, uma lutadora de luta livre profissional. Você escolhe dois personagens para controlar, e Dieter, o psicótico malvado que possui um base aérea secreta fora da cidade, sequestra os outros três. Dieter deseja estes lutadores para que ele possa cloná-los e desenvolver seu próprio exército, e cabe a quaisquer que foram os dois personagens que você escolheu, lutar contra estes clones para alcançar e deter Dieter.",
+  "ano": 1993,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Brawl Brothers (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2483,
+  "_ssPreviaEm": "2026-12-07"
 }

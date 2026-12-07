@@ -1,5 +1,5 @@
 {
-  "nome": "Beethoven - The Ultimate Canine Caper!",
+  "nome": "Beethoven : The Ultimate Canine Caper!",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Beethoven%20-%20The%20Ultimate%20Canine%20Caper!%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Beethoven%20-%20The%20Ultimate%20Canine%20Caper!%20(US).sfc"
@@ -7,8 +7,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/0ca1d338d647ac4095bc2cf63f87dfd0.png",
   "banner": "https://cdn2.steamgriddb.com/hero/b566a6b937129e7b5cb25a3524547c0b.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/e7a639933cc976873c30870bb3409f34.png",
+  "descricao": "Beethoven no Super Nintendo é um jogo de plataforma baseado no filme Beethoven. Você joga com Beethoven, um adorável cachorro grande. Ao seu lado, você deve fazê-lo executar certas tarefas, como pular obstáculos, apagar incêndios e muitas outras coisas.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Beethoven - The Ultimate Canine Caper! (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2744,
+  "_ssPreviaEm": "2026-12-07"
 }

@@ -1,13 +1,23 @@
 {
-  "nome": "Big Ichigeki! Pachi-Slot Daikouryaku",
+  "nome": "Big Ichigeki! Pachi-slot Daikouryaku",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Big%20Ichigeki!%20Pachi-Slot%20Daikouryaku%20(JP).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/be874edb498ef0b4776aae4ba432dfe3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f6ae0e20c81d111571acceee4a3782ad.png",
   "logo": "https://cdn2.steamgriddb.com/logo/70c549b28626adf8c0d6349053a844af.png",
+  "descricao": "Big Ichigeki! Pachi-Slot Daikouryaku (&quot;Big Blow! Great Pachi Slot Tips&quot;) é um jogo de slot pachi para o Super Famicom. O jogador tem uma seleção de máquinas caça-níqueis para escolher e depois tenta ganhar o jackpot. A idéia é jogar nas máquinas o tempo suficiente para ter uma noção de como os pagamentos funcionam e levar esse conhecimento para as salas de jogo de pachi-slot da vida real. O jogo foi desenvolvido pela Syscom, que já havia desenvolvido e desenvolveria vários mahjong e pachi-slot games, e publicados pela empresa de mídia Ask Kodansha. Foi seguido por Big Ichigeki! Pachi-Slot Daikouryaku 2: Universal Collection em 1995.",
+  "ano": 1994,
+  "generos": [
+    "Cassino"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Big Ichigeki! Pachi-Slot Daikouryaku (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38612,
+  "_ssPreviaEm": "2026-12-07"
 }

@@ -4,7 +4,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/CutThroat%20Island%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/CutThroat%20Island%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/27a730250db46d35bdc67b476e8b509f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/75813684cbaddcd436339b6b8d787255.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/51411e1f4278efb307313bcc54a04253.png",
   "console": "snes",
   "_romArquivo": "CutThroat Island (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -3,8 +3,17 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bishin%20Densetsu%20Zoku%20(JP).sfc"
   ],
+  "descricao": "Zoku: The Legend of Bishin é um jogo de ação beat'em up com elementos de jogos de corrida. O jogo se passa dentro e nos arredores de Tóquio após o Monte Fuji entrar em erupção catastroficamente em 2020. Enquanto Tóquio sobrevive e o povo repara com sucesso áreas onde o vulcão destruiu suas propriedades, ele se torna marginalizado e infestado por gangues de rua.",
+  "ano": 1993,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "snes",
+  "jogadores": 2,
   "_romArquivo": "Bishin Densetsu Zoku (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 38616,
+  "_ssPreviaEm": "2026-12-07"
 }

@@ -5,7 +5,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Congos%20Caper%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Congos%20Caper%20(US)%20(BR).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fc98624e1ea355fc40cb76613f948872.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/3222698060b74229ab01f4b3d33f9b59.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/039b28c0e2a52524890797e9e0f29899.png",
   "console": "snes",
   "_romArquivo": "Congos Caper (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

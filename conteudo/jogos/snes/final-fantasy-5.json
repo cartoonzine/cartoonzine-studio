@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Final%20Fantasy%205%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/577ec2ef9f9451f9fbace1d089f8d09f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/88fce63f42b8b78770aae2e70ccb67bc.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/56dc0eb744fd3041402924098db64394.png",
   "console": "snes",
   "_romArquivo": "Final Fantasy 5 (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

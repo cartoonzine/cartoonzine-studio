@@ -7,8 +7,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/17a5aa97fda00889c67881e3bf881e92.png",
   "banner": "https://cdn2.steamgriddb.com/hero/29707834c561a798a44837112ffa0c25.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5768753740c0ea20eeea33250eed7b0e.png",
+  "descricao": "Produzido pela Konami, o jogo Biker Mice From Mars é baseado no desenho Esquadrão Marte, que conta a história de 3 ratos motoqueiros vindos de Marte.\r\nBasicamente é um jogo que mistura corrida e ação com veículos recheados de armas que podem ser usadas para derrubar os seus oponentes, uma baita inovação para a época.\r\n\r\nOs veículos são inspirados nos personagens do desenho, com características e habilidades próprias. Durante a corrida você consegue dinheiro que pode ser usado na oficina mecânica para fazer melhorias no seu veículo, como motor, rodas, proteção e armamento.\r\nAlém disso o jogo esconde alguns truques como apertar o &quot;B&quot; várias vezes para você sair na frente como se tivesse soltado um Nitro.",
+  "ano": 1994,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Biker Mice from Mars (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2385,
+  "_ssPreviaEm": "2026-12-07"
 }

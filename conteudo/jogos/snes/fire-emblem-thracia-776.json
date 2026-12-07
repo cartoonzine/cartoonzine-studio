@@ -5,7 +5,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Fire%20Emblem%20-%20Thracia%20776%20(JP)%20(Rev-1)%20(NP).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Fire%20Emblem%20-%20Thracia%20776%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a6431bd42c9027d57e5d81bc70b0f710.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ff4badcd0242318a31ba1c02a0c2beec.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/14a31775d302b5e0e25caa93b6d95ff5.png",
   "console": "snes",
   "_romArquivo": "Fire Emblem - Thracia 776 (JP) (NP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

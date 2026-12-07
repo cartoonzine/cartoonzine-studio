@@ -5,7 +5,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Cybernator%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Cybernator%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/30630b7fdf19e078d2fd67249d73328e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/109a44b224f37495f1e879070e9de39e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8c87898e670d3f3a3647a118eb56e030.png",
   "console": "snes",
   "_romArquivo": "Cybernator (EU).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

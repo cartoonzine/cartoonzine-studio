@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Dark%20Law%20-%20Meaning%20of%20Death%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/326d5ed4627d35f6f1963409c049bd3f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/930426ea7595abffc77729b2f8849d40.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1883c266694b5ae60fa7d42a1b08c310.png",
   "console": "snes",
   "_romArquivo": "Dark Law - Meaning of Death (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

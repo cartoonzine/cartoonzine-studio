@@ -1,5 +1,5 @@
 {
-  "nome": "Breath of Fire 2 - Shimei no Ko",
+  "nome": "Breath of Fire II",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Breath%20of%20Fire%202%20-%20Shimei%20no%20Ko%20(JP)%20(Rev-1)%20(Switch%20Online%20-%20VC).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Breath%20of%20Fire%202%20-%20Shimei%20no%20Ko%20(JP)%20(Rev-1).sfc",
@@ -8,8 +8,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/f817154f97e447b8b003591c9bd5537a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/16ff2a6adf8f3b8d2ec7bb6777eac8a0.png",
   "logo": "https://cdn2.steamgriddb.com/logo/292795f5daad46256799bba38938423e.png",
+  "descricao": "A história é tomada em um mundo fictício sem um nome em particular, habitado por, além de seres humanos, criaturas de raças antropomórficas que convivem entre si. Neste mundo, a maioria de pessoas praticam uma religião nova parecida ao catolicismo chamada Evanismo, esquecendo à crença prévia no Deus Dragão.\r\n\r\nO jogo nos narra a história de um menino chamado Ryu Bateson, e começa quando este tem seis anos. Ryu é desperto pelo seu pai, um pastor Evanista chamado Garner, o qual lhe pede ir buscar a sua irmã, Yua. O menino a encontra frente a um enorme dragão dormente nos arredores de seu povo, Gate. Quando volta ao povo poucos minutos depois que separar-se de sua irmã e pai, ninguém em Gate parece lembrar-se dele ou de sua família.\r\n\r\nDepois destes eventos, Ryu conhece Bow Doggy, que lhe incita a escapar de Gate. Buscando proteção de uma tempestade fora do povo, terminam em uma caverna, onde um demônio ataca a Ryu e o nocauteia.",
+  "ano": 1995,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Breath of Fire 2 - Shimei no Ko (JP) (Rev-1) (Switch Online - VC).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2188,
+  "_ssPreviaEm": "2026-12-07"
 }

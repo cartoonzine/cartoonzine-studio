@@ -7,7 +7,11 @@
   "banner": "https://cdn2.steamgriddb.com/hero/8ec5e62a44c4c962a63d3f386af9c3da.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/ce4c4d595b49a33ce5f485e5672dc2ea.png",
   "console": "snes",
+  "fundoImagem": "banner",
   "_romArquivo": "Bram Stoker Dracula (FastRom) (US).sfc",
   "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 0
 }

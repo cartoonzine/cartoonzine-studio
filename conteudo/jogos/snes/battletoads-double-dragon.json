@@ -1,5 +1,5 @@
 {
-  "nome": "Battletoads-Double Dragon",
+  "nome": "Battletoads & Double Dragon",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battletoads-Double%20Dragon%20(EU).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Battletoads-Double%20Dragon%20(US).sfc"
@@ -7,8 +7,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/ac6ca9fea2a709e9af949f6ac0f37a5e.png",
   "banner": "https://cdn2.steamgriddb.com/hero/669ea75f1504b326e37d132fec021ee8.png",
   "logo": "https://cdn2.steamgriddb.com/logo/05aa634c4f32bf3fb30d0fde384831ff.png",
+  "descricao": "Depois de ser derrotada pelos Battletoads, a malvada Dark Queen foge para lugares distantes do universo e os sapos e seu mentor continuam a viver suas vidas. Entretanto, um dia os militares da Terra são neutralizados por uma grande nave espacial chamada Colossus que apareceu na lua.\r\n\r\nAparentemente, a Dark Queen retornou com outro plano para dominar a galáxia e ela se aliou com os Shadow Warriors (da série Double Dragon) para suplementar as suas forças. Para igualar as forças, os Battletoads entram em contato com Billy e Jimmy Lee e pedem por sua ajuda. Os irmãos aceitam e os 5 imediatamente saem para o Colossus em uma missão para impedir essa dupla ameaça.",
+  "ano": 1993,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "snes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Battletoads-Double Dragon (EU).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 2139,
+  "_ssPreviaEm": "2026-12-07"
 }

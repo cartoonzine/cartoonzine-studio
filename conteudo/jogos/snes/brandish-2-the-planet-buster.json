@@ -6,8 +6,18 @@
   "capa": "https://cdn2.steamgriddb.com/grid/f9da6f01e2a315fd257be59d72393996.png",
   "banner": "https://cdn2.steamgriddb.com/hero/14383b4f9a2a53d6188649767859e055.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b5d9495c042fdc8ca455806700d6eff0.png",
+  "descricao": "The Planet Buster continua a história que foi contada no primeiro jogo Brandish, e descreve os eventos que aconteceram três anos após o malvado rei demoníaco ser derrotado em seu reino perdido, afundado no subsolo. Você assume o controle de um jovem guerreiro chamado Ares, que empunha uma arma mágica, uma poderosa espada chamada Planet Buster. Um dia, enquanto viajava por um deserto, Ares é capturado por um feiticeiro chamado Karl, que está atrás dos poderes escondidos na espada mágica. Suspeitando que Ares pode ter algumas informações valiosas, Karl não o executa, mas leva embora o Planeta Buster e joga Ares em sua prisão subterrânea. Agora, seu objetivo principal é guiar Ares para fora da enorme prisão cheia de vários perigos e recuperar sua poderosa arma.",
+  "ano": 1995,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "snes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Brandish 2 - The Planet Buster (JP).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 192453,
+  "_ssPreviaEm": "2026-12-07"
 }

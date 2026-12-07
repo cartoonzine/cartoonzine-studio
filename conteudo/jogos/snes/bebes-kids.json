@@ -1,11 +1,20 @@
 {
-  "nome": "Bebes Kids",
+  "nome": "Bebe's Kids",
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Bebes%20Kids%20(US).sfc"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/829329992a5e40918576fa29b0bdc24d.png",
+  "descricao": "Bebe's Kids é um sucesso. O jogo consiste em cinco níveis mais ou menos bem definidos e você tem a opção entre dois personagens, que o levarão primeiro pelos becos do parque, depois pela casa mal assombrada, depois pelo navio pirata e depois pelos subterrâneos e, finalmente, no covil do chefe final. Cada estágio consiste em diferentes seções durante as quais será necessário vencer tudo o que se apresenta a você (palhaços, robôs, guardas) ou destruir tudo o que está por aí.",
+  "ano": 1994,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "snes",
+  "jogadores": 1,
   "_romArquivo": "Bebes Kids (US).sfc",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 18929,
+  "_ssPreviaEm": "2026-12-07"
 }

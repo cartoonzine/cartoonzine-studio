@@ -3,7 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-SuperNintendo/Emerald%20Dragon%20(JP).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/aae355ecc86ac911b17c5079b0cb0e2b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/55a64961c9aa4134016786ae7202682e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/afb7e771953fa698ca401ba5b965ab71.png",
   "console": "snes",
   "_romArquivo": "Emerald Dragon (JP).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }

@@ -5,7 +5,11 @@
     "https://archive.org/download/CentralArquivista-SuperNintendo/Cool%20World%20(US).sfc",
     "https://archive.org/download/CentralArquivista-SuperNintendo/Nao%20Oficiais/Cool%20World%20(FastRom)%20(US).sfc"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/34200746591339726df9791b17bc885c.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a1395df0a1abc218eb63b3addbdd1693.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7552663f68b5eba5b1e88899419a4a01.png",
   "console": "snes",
   "_romArquivo": "Cool World (ES) (En).sfc",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-07"
 }
