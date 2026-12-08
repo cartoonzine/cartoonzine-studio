@@ -1367,6 +1367,17 @@
         const jeu = j && j.response && j.response.jeu;
         return jeu && jeu.id ? jeu : null;
     }
+    /** Ficha completa pelo id do jogo no ScreenScraper (para a prévia do estilo das artes). */
+    async function jeuPorIdScreenScraper(id, ss, fetchFn) {
+        if (!id || !ss || !ss.dev) return null;
+        const f = fetchFn || ((...a) => fetch(...a));
+        const p = new URLSearchParams({ devid: ss.dev, devpassword: ss.devSenha || '', softname: ss.softname || 'cartoonzine', output: 'json', ssid: ss.user || '', sspassword: ss.senha || '', gameid: String(id) });
+        const r = await f('https://www.screenscraper.fr/api2/jeuInfos.php?' + p.toString());
+        if (!r.ok) { if (r.status === 404) return null; throw await erroScreenScraper(r); }
+        let j; try { j = await r.json(); } catch (e) { return null; }
+        const jeu = j && j.response && j.response.jeu;
+        return jeu && jeu.id ? jeu : null;
+    }
     /** O nome oficial na ficha do ScreenScraper (Brasil → mundo → EUA → resto) */
     function nomeScreenScraper(jeu) {
         const ns = (jeu && jeu.noms) || [];
@@ -2563,7 +2574,7 @@
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
         versaoDaRom, mesmoNomeEVersao,
         itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, restricaoArchive, parearArquivosArchive, chaveArquivoRom, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
-        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, dadosScreenScraper, aplicarDadosExternos, completarItem,
+        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,
