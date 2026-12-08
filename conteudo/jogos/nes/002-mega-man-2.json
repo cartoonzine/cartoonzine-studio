@@ -20,5 +20,28 @@
   "_ssRomEm": "2026-12-07",
   "_ssId": 1255,
   "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_artesFixas": {
+    "capa": {
+      "tipo": "box-2D",
+      "regiao": "us",
+      "md5": "6a3e648189a0c979391368a66fb97172"
+    },
+    "logo": {
+      "tipo": "wheel",
+      "regiao": "wor",
+      "md5": "bf056c2f6c673f60e17bf0a58c615506"
+    },
+    "video": {
+      "tipo": "video",
+      "regiao": "wor",
+      "md5": "f5d0eefa6f7455f79dc4f43508f659f3"
+    },
+    "previa": {
+      "tipo": "mixrbv2",
+      "regiao": "us",
+      "md5": "659d1484697543b9ab3a5205b8842e15"
+    }
+  },
+  "_estiloArtesEm": "2026-12-08T06:34:10.487Z"
 }
