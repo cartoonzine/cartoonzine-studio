@@ -1375,33 +1375,51 @@
     }
 
     /** Escolhe as mídias de uma ficha do ScreenScraper (URLs COM credenciais — só para baixar). */
-    // 📦 consoles cuja caixa americana/europeia é HORIZONTAL: a capa (formato DVD) vem da caixa japonesa, que é vertical.
-    //   Sem a japonesa, o robô não põe capa do ScreenScraper (fica a do SteamGridDB).
-    const CAPA_SO_JAPONESA = ['snes'];
-    function midiasScreenScraper(jeu, consoleId) {
+    /**
+     * 🎨 ESTILO DAS ARTES por console (estilos-artes.json, editado no Studio → "🎨 Estilo das artes").
+     *   { "snes": { "versao": "2026-12-08T…", "capa": ["box-2D:jp", "box-3D:jp"], "logo": ["wheel-hd"], "banner": ["-"] } }
+     *   Cada campo é uma lista de preferências em ordem: "tipo:região" (região exata), "tipo" (qualquer região, na
+     *   ordem br, wor, us, eu, ss, jp) ou "-" (nunca pôr). Se nenhuma preferência existir no jogo, o robô NÃO põe
+     *   esse campo pelo ScreenScraper (fica o que já tem, ex.: a capa do SteamGridDB). Campo ausente = regra padrão.
+     */
+    const ARTES_SS = {
+        capa:   { rotulo: '📦 Capa', tipos: { 'box-2D': 'caixa 2D', 'box-3D': 'caixa 3D', 'support-2D': 'cartucho / disco' }, padrao: ['box-2D', 'box-3D'] },
+        logo:   { rotulo: '🔤 Logo', tipos: { 'wheel-hd': 'logo HD', 'wheel': 'logo', 'wheel-carbon': 'logo carbono', 'wheel-steel': 'logo metal' }, padrao: ['wheel-hd', 'wheel', 'wheel-carbon', 'wheel-steel'] },
+        banner: { rotulo: '🎞️ Banner / fundo', tipos: { 'fanart': 'fanart', 'screenmarquee': 'marquee', 'sstitle': 'tela de título', 'ss': 'tela do jogo' }, padrao: ['fanart', 'screenmarquee'] },
+        video:  { rotulo: '🎬 Vídeo', tipos: { 'video-normalized': 'vídeo normalizado', 'video': 'vídeo completo' }, padrao: ['video-normalized', 'video'] },
+        previa: { rotulo: '🖼️ Tela da prévia', tipos: { 'sstitle': 'tela de título', 'ss': 'tela do jogo' }, padrao: ['sstitle', 'ss'] }
+    };
+    const REGIOES_SS = { wor: 'Mundial', us: 'EUA', eu: 'Europa', jp: 'Japão', br: 'Brasil', ss: 'ScreenScraper' };
+    // padrão de fábrica: Super Nintendo usa a caixa japonesa (vertical, cabe no formato DVD); sem ela, fica a do SteamGridDB
+    const ESTILOS_PADRAO = { snes: { capa: ['box-2D:jp', 'box-3D:jp'] } };
+    function estiloDoConsole(estilos, consoleId) {
+        const e = Object.assign({}, ESTILOS_PADRAO[consoleId] || {}, (estilos && estilos[consoleId]) || {});
+        return e;
+    }
+    function midiasScreenScraper(jeu, estilo) {
+        if (typeof estilo === 'string') estilo = estiloDoConsole(null, estilo);
+        estilo = estilo || {};
         const medias = (jeu && jeu.medias) || [];
         const ordemRegiao = ['br', 'wor', 'us', 'eu', 'ss', 'jp'];
-        const achar = (tipos) => {
-            for (const t of tipos) {
-                const ms = medias.filter(m => (m.type || '') === t && m.url);
-                if (!ms.length) continue;
-                ms.sort((a, b) => {
-                    const ra = ordemRegiao.indexOf(a.region || 'wor'), rb = ordemRegiao.indexOf(b.region || 'wor');
-                    return (ra < 0 ? 99 : ra) - (rb < 0 ? 99 : rb);
-                });
-                return ms[0];
+        const umTipo = (t, reg) => {
+            const ms = medias.filter(m => (m.type || '') === t && m.url && (!reg || (m.region || 'wor') === reg));
+            ms.sort((a, b) => {
+                const ra = ordemRegiao.indexOf(a.region || 'wor'), rb = ordemRegiao.indexOf(b.region || 'wor');
+                return (ra < 0 ? 99 : ra) - (rb < 0 ? 99 : rb);
+            });
+            return ms[0] || null;
+        };
+        const achar = (campo) => {
+            const prefs = Array.isArray(estilo[campo]) && estilo[campo].length ? estilo[campo] : ARTES_SS[campo].padrao;
+            for (const p of prefs) {
+                if (p === '-') return null;
+                const [t, reg] = String(p).split(':');
+                const m = umTipo(t, reg);
+                if (m) return m;
             }
             return null;
         };
-        return {
-            capa: CAPA_SO_JAPONESA.includes(consoleId)
-                ? (medias.find(m => m.type === 'box-2D' && m.region === 'jp' && m.url) || null)
-                : achar(['box-2D', 'box-3D']),
-            logo: achar(['wheel-hd', 'wheel', 'wheel-carbon', 'wheel-steel']),
-            banner: achar(['fanart', 'screenmarquee']),
-            video: achar(['video-normalized', 'video']),
-            previa: achar(['sstitle', 'ss'])          // tela de título (ou uma tela do jogo) para antes do vídeo
-        };
+        return { capa: achar('capa'), logo: achar('logo'), banner: achar('banner'), video: achar('video'), previa: achar('previa') };
     }
 
     /** Dados de texto de uma ficha do ScreenScraper (sem URLs): sinopse, ano, gêneros, jogadores. */
@@ -2545,7 +2563,7 @@
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
         versaoDaRom, mesmoNomeEVersao,
         itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, restricaoArchive, parearArquivosArchive, chaveArquivoRom, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
-        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, midiasScreenScraper, dadosScreenScraper, aplicarDadosExternos, completarItem,
+        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,

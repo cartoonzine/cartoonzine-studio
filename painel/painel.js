@@ -561,6 +561,7 @@
             <input class="busca" type="search" placeholder="Buscar em ${esc(col.nome)}…" value="${esc(estado.busca)}" aria-label="Buscar">
             ${total ? `<select class="campo filtro-lista" aria-label="Filtrar">${opcoesFiltro.map(([v, r]) => `<option value="${esc(v)}" ${estado.filtro === v ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
             ${filtroMarcas(col)}
+            ${col.tipo === 'jogo' && total ? `<button class="btn" id="btn-estilo" title="Escolha o estilo das artes do ScreenScraper para cada console (capa japonesa, logo HD…). O robô segue nas próximas rodadas.">🎨 Estilo das artes</button>` : ''}
             <button class="btn ${estado.selecionando ? 'ativo-sel' : ''}" id="btn-selecionar" title="Escolha vários itens para mudar todos de uma vez (licença, console, publicar…)">☑ ${estado.selecionando ? 'Selecionando' : 'Selecionar vários'}</button>` : ''}
           </div>
           ${!total ? `<div class="vazio"><b>Nada aqui ainda</b>Use <b style="display:inline">⚡ Adicionar rápido</b> para colar vários links de uma vez, ou <b style="display:inline">+ Novo</b> para preencher um formulário.</div>` : ''}
@@ -605,6 +606,8 @@
         if (fm) fm.addEventListener('change', () => { estado.marca = fm.value; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); });
         const filtro = $('.filtro-lista');
         if (filtro) filtro.addEventListener('change', () => { estado.filtro = filtro.value; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); });
+        const bEst = $('#btn-estilo');
+        if (bEst) bEst.addEventListener('click', () => abrirEstiloArtes(col));
         const bSel = $('#btn-selecionar');
         if (bSel) bSel.addEventListener('click', () => { estado.selecionando = !estado.selecionando; if (!estado.selecionando) estado.sel.clear(); estado.ultimoSel = -1; desenharLista(); });
         $$('.card').forEach(c => c.addEventListener('click', ev => {
@@ -730,6 +733,83 @@
         l.push({ k: '_situacao', rotulo: 'Situação', opcoes: [['publicar', 'Publicar (tirar do rascunho)'], ['rascunho', 'Voltar para rascunho']] });
         return l;
     }
+    // 🎨 Estilo das artes por console → estilos-artes.json (o robô midia-jogos lê e refaz as artes que ele mesmo pôs)
+    const ARQ_ESTILOS = 'estilos-artes.json';
+    async function abrirEstiloArtes(col) {
+        let estilos = {};
+        try { estilos = await estado.repo.ler(ARQ_ESTILOS) || {}; } catch (e) { /* ainda não existe */ }
+        const consoles = (estado.config.consoles || []).filter(c => c && c.id);
+        const daCol = estado.indice.filter(i => i.caminho.startsWith('conteudo/' + col.id + '/'));
+        const conta = id => daCol.filter(i => i.console === id).length;
+        const usados = consoles.filter(c => conta(c.id)).sort((a, b) => conta(b.id) - conta(a.id));
+        const filtroAtual = String(estado.filtro || '').startsWith('console:') ? estado.filtro.slice(8) : '';
+        let atual = (usados.find(c => c.id === filtroAtual) || usados[0] || {}).id;
+        if (!atual) { aviso('Nenhum jogo com console definido nesta coleção.', 'ruim'); return; }
+        const opcoesDe = (campo) => {
+            const a = C.ARTES_SS[campo], out = [['', '(regra padrão)'], ['-', '🚫 nunca pôr']];
+            for (const [t, r] of Object.entries(a.tipos)) {
+                out.push([t, r + ' · qualquer região']);
+                for (const [rg, rr] of Object.entries(C.REGIOES_SS)) out.push([t + ':' + rg, r + ' · ' + rr]);
+            }
+            return out;
+        };
+        const fundo = document.createElement('div');
+        fundo.className = 'fundo-modal';
+        const desenhar = () => {
+            const e = C.estiloDoConsole(estilos, atual);
+            fundo.innerHTML = `
+          <div class="gaveta" role="dialog" aria-modal="true" aria-labelledby="e-titulo">
+            <h2 id="e-titulo">🎨 Estilo das artes</h2>
+            <div class="caminho">Para cada tipo de arte, escolha até 3 opções em ordem. O robô do ScreenScraper usa a 1ª que o jogo tiver; se o jogo não tiver nenhuma, ele não põe essa arte (fica a que já tem, como a do SteamGridDB).</div>
+            <div class="form" style="margin-top:14px">
+              <div class="cheio"><label class="rot" for="e-console">Console</label>
+                <select class="campo" id="e-console">${usados.map(c => `<option value="${esc(c.id)}" ${c.id === atual ? 'selected' : ''}>${esc(c.nome)} (${conta(c.id)} jogos)${estilos[c.id] ? ' · 🎨' : ''}</option>`).join('')}</select></div>
+              ${Object.entries(C.ARTES_SS).map(([campo, a]) => `<div class="cheio"><label class="rot">${esc(a.rotulo)}</label>
+                <div style="display:flex;gap:6px;flex-wrap:wrap">${[0, 1, 2].map(n => `<select class="campo" data-campo="${campo}" data-n="${n}" style="flex:1;min-width:170px" aria-label="${esc(a.rotulo)} opção ${n + 1}">
+                  ${opcoesDe(campo).map(([v, r]) => `<option value="${esc(v)}" ${((e[campo] || [])[n] || '') === v ? 'selected' : ''}>${n + 1}ª: ${esc(r)}</option>`).join('')}</select>`).join('')}</div></div>`).join('')}
+            </div>
+            <div class="dica" style="margin-top:10px">Ao salvar, os ${conta(atual)} jogos de ${esc((consoles.find(c => c.id === atual) || {}).nome || atual)} voltam para a fila do robô (até 300 por rodada). Artes que você pôs à mão nunca são trocadas.</div>
+            <div class="caixa-erros" id="e-erros"></div>
+            <div class="linha-acoes">
+              <button class="btn principal" id="e-salvar">Salvar estilo</button>
+              <button class="btn fantasma" id="e-padrao" title="Apaga o estilo deste console (volta à regra padrão)">Voltar ao padrão</button>
+              <div class="espaco"></div>
+              <button class="btn fantasma" id="e-fechar">Fechar</button>
+            </div>
+          </div>`;
+            $('#e-console', fundo).onchange = ev => { atual = ev.target.value; desenhar(); };
+            $('#e-fechar', fundo).onclick = fechar;
+            const gravarEstilos = async (btn, msg) => {
+                btn.disabled = true;
+                try {
+                    await gravar([{ caminho: ARQ_ESTILOS, conteudo: JSON.stringify(estilos, null, 2) + '\n' }], msg, btn, { quieto: true });
+                    aviso('🎨 Estilo salvo. Rode o workflow (ou espere a rodada das 05:17) para o robô aplicar.', 'ok');
+                    desenhar();
+                } catch (er) { btn.disabled = false; }
+            };
+            $('#e-salvar', fundo).onclick = () => {
+                const novo = { versao: new Date().toISOString() };
+                for (const campo of Object.keys(C.ARTES_SS)) {
+                    const v = $$(`select[data-campo="${campo}"]`, fundo).map(x => x.value).filter(Boolean);
+                    if (v.length) novo[campo] = v.slice(0, v.indexOf('-') >= 0 ? v.indexOf('-') + 1 : 3);
+                }
+                estilos[atual] = novo;
+                gravarEstilos($('#e-salvar', fundo), `Studio: estilo das artes de ${atual}`);
+            };
+            $('#e-padrao', fundo).onclick = () => {
+                if (!estilos[atual]) { aviso('Este console já está no padrão.', ''); return; }
+                delete estilos[atual];
+                gravarEstilos($('#e-padrao', fundo), `Studio: estilo das artes de ${atual} volta ao padrão`);
+            };
+        };
+        const fechar = () => { fundo.remove(); document.removeEventListener('keydown', teclas); };
+        const teclas = ev => { if (ev.key === 'Escape') fechar(); };
+        document.addEventListener('keydown', teclas);
+        fundo.addEventListener('mousedown', ev => { if (ev.target === fundo) fechar(); });
+        desenhar();
+        document.body.appendChild(fundo);
+    }
+
     function abrirMassa(col, caminhos) {
         if (!caminhos.length) return;
         const campos = camposMassa(col);

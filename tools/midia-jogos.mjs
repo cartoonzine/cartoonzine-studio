@@ -113,6 +113,11 @@ async function impressaoDaRom(link) {
 // ---------- fila ----------
 // trocável: vazio, veio do SteamGridDB ou é a miniatura automática do Internet Archive (quase sempre
 //   uma tela do jogo, não a caixa)
+// 🎨 estilo das artes por console (Studio → "🎨 Estilo das artes")
+let ESTILOS = {};
+try { ESTILOS = JSON.parse(fs.readFileSync(path.join(RAIZ, 'estilos-artes.json'), 'utf8')); } catch (e) { /* sem arquivo: padrão */ }
+const versaoEstilo = (consoleId) => (ESTILOS[consoleId] && ESTILOS[consoleId].versao) || '';
+const doRobo = (v) => /\/releases\/download\/midia-jogos\//i.test(String(v || ''));
 const trocavel = (v) => !v || /^https?:\/\/([^/]*\.)?steamgriddb\.com\//i.test(String(v)) || /^https?:\/\/archive\.org\/services\/img\//i.test(String(v));
 // sinopse "de enchimento" das importações automáticas (ex.: "Jogo de MS-DOS (1998). Do acervo do Internet Archive.")
 const sinopseFraca = (t) => !t || String(t).trim().length < 90 || /^jogo de .{0,40}\(\d{4}\)\.?\s*do acervo/i.test(String(t).trim());
@@ -139,13 +144,14 @@ for (const colecao of config.colecoes) {
         const recente = item._ssEm && (Date.now() - Date.parse(item._ssEm)) < REFAZER_DIAS * 864e5;
         // já buscado há pouco: só volta à fila se foi encontrado e ainda não tentou a imagem da tela de prévia
         // (ou o vídeo, que antes podia falhar calado)
-        if (!args.refazer && recente && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
+        const estiloMudou = !!(item._ssId && versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console));   // 🎨 estilo novo: refaz as artes
+        if (!args.refazer && recente && !estiloMudou && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
         fila.push({ caminho, colecao, item });
     }
 }
 // nunca buscados primeiro, depois os buscados há mais tempo
 if (fundoAcertado) console.log(`🎞️ ${fundoAcertado} jogos que já tinham banner passaram a usar o banner no fundo do topo.`);
-fila.sort((a, b) => (a.item._ssEm || '').localeCompare(b.item._ssEm || ''));
+fila.sort((a, b) => (!!a.item._ssEm - !!b.item._ssEm) || ((a.item._ssEstilo === versaoEstilo(a.item.console)) - (b.item._ssEstilo === versaoEstilo(b.item.console))) || (a.item._ssEm || '').localeCompare(b.item._ssEm || ''));
 const lote = fila.slice(0, limite);
 console.log(`${fila.length} jogos na fila do ScreenScraper; vou fazer ${lote.length} agora${comVideo ? '' : ' (sem vídeo)'}.`);
 
@@ -185,10 +191,14 @@ for (const { caminho, colecao, item } of lote) {
             const bate = oficial && (porRom || limpo(oficial) === limpo(item.nome) || limpo(oficial).startsWith(limpo(item.nome)) || limpo(item.nome).startsWith(limpo(oficial)));
             if (bate) { if (oficial !== item.nome) feito.push('nome oficial: ' + oficial); novo.nome = oficial; delete novo._nomeDoArquivo; }
         }
-        const m = Core.midiasScreenScraper(jeu, item.console);   // Super Nintendo: só a caixa japonesa (vertical)
+        const estilo = Core.estiloDoConsole(ESTILOS, item.console);
+        const m = Core.midiasScreenScraper(jeu, estilo);   // 🎨 artes no estilo escolhido para o console
+        const refazEstilo = !!(versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console));
+        if (versaoEstilo(item.console)) novo._ssEstilo = versaoEstilo(item.console);
         const base = `${colecao.id}--${Core.slugify(item.console || 'jogo')}--${Core.slugify(novo.nome)}`.slice(0, 120);
         const pegar = async (campo, media, extra, rotulo) => {
-            if (!media || !trocavel(item[campo])) return;
+            // estilo novo: as artes que o PRÓPRIO robô pôs antes podem ser trocadas (as que você pôs à mão, nunca)
+            if (!media || !(trocavel(item[campo]) || (refazEstilo && Array.isArray(estilo[campo]) && doRobo(item[campo])))) return;
             if (simular) { feito.push(rotulo + ' (simulação)'); return; }
             try {
                 const arq = await baixar(media, extra);
