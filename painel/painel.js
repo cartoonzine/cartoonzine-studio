@@ -757,14 +757,17 @@
         // alvo: 'console' (todos) | 'grupo' (selecionados) | 'jogo' (um só)
         const selDoConsole = () => [...estado.sel].filter(c => (daCol.find(i => i.caminho === c) || {}).console === atual);
         let alvo = selDoConsole().length ? 'grupo' : 'console';
-        let jogo = '', itemJogo = null, jeuPrevia = null;
+        let jogo = '', itemJogo = null, jeuPrevia = null, itemGrupo = null, salvoMsg = '';
         const fundo = document.createElement('div');
         fundo.className = 'fundo-modal';
         const jogosDoConsole = () => daCol.filter(i => i.console === atual);
-        const estiloAtual = () => alvo === 'console' ? C.estiloDoConsole(estilos, atual) : alvo === 'jogo' && itemJogo ? (itemJogo._estiloArtes || {}) : {};
+        const estiloAtual = () => alvo === 'console' ? C.estiloDoConsole(estilos, atual) : alvo === 'jogo' && itemJogo ? (itemJogo._estiloArtes || {}) : alvo === 'grupo' && itemGrupo ? (itemGrupo._estiloArtes || {}) : {};
+        // grupo: mostra o estilo que os selecionados já têm (o do 1º) e deixa ver as artes de um deles
+        const carregarGrupo = async () => { const c = selDoConsole()[0]; itemGrupo = c ? await estado.repo.ler(c).catch(() => null) : null; };
+        const listaJogos = () => alvo === 'grupo' ? jogosDoConsole().filter(i => selDoConsole().includes(i.caminho)) : jogosDoConsole();
         const desenhar = () => {
             const e = estiloAtual(), nSel = selDoConsole().length;
-            if (!jogo) jogo = (jogosDoConsole()[0] || {}).caminho || '';
+            if (!jogo || !listaJogos().some(i => i.caminho === jogo)) jogo = (listaJogos()[0] || {}).caminho || '';
             fundo.innerHTML = `
           <div class="gaveta" role="dialog" aria-modal="true" aria-labelledby="e-titulo">
             <h2 id="e-titulo">🎨 Estilo das artes</h2>
@@ -780,8 +783,8 @@
                 <div class="dica" style="margin-top:4px">${alvo === 'console' ? 'O estilo vale para todos os jogos deste console (menos os que têm estilo próprio).'
                     : alvo === 'grupo' ? (nSel ? `Os ${nSel} jogos selecionados ganham este estilo próprio (passa por cima do estilo do console).` : 'Nenhum jogo deste console selecionado: feche, use ☑ Selecionar vários, marque os jogos e abra 🎨 de novo.')
                     : 'Só o jogo escolhido abaixo. Clique nas miniaturas para fixar a arte exata.'}</div></div>
-              ${alvo === 'jogo' || alvo === 'console' ? `<div class="cheio"><label class="rot" for="e-jogo">${alvo === 'jogo' ? '3. Jogo' : '👁 Jogo de exemplo (para ver as artes)'}</label>
-                <div style="display:flex;gap:8px;flex-wrap:wrap"><select class="campo" id="e-jogo" style="flex:1;min-width:200px">${jogosDoConsole().slice(0, 600).map(i => `<option value="${esc(i.caminho)}" ${i.caminho === jogo ? 'selected' : ''}>${esc(i.nome || i.caminho)}</option>`).join('')}</select>
+              ${listaJogos().length ? `<div class="cheio"><label class="rot" for="e-jogo">${alvo === 'jogo' ? '3. Jogo' : alvo === 'grupo' ? '👁 Ver as artes de um dos selecionados' : '👁 Jogo de exemplo (para ver as artes)'}</label>
+                <div style="display:flex;gap:8px;flex-wrap:wrap"><select class="campo" id="e-jogo" style="flex:1;min-width:200px">${listaJogos().slice(0, 600).map(i => `<option value="${esc(i.caminho)}" ${i.caminho === jogo ? 'selected' : ''}>${esc(i.nome || i.caminho)}</option>`).join('')}</select>
                 <button type="button" class="btn" id="e-ver">👁 Ver artes</button></div></div>` : ''}
               ${Object.entries(C.ARTES_SS).map(([campo, a]) => {
                   const fx = alvo === 'jogo' && itemJogo && itemJogo._artesFixas && itemJogo._artesFixas[campo];
@@ -792,6 +795,7 @@
             </div>
             <div class="dica" style="margin-top:6px">Até 3 opções em ordem: o robô usa a 1ª que o jogo tiver; sem nenhuma, não põe essa arte (fica a que já tem, como a do SteamGridDB). ${alvo === 'jogo' ? 'Clicar numa miniatura <b>fixa</b> aquela arte neste jogo.' : 'Clicar numa miniatura a coloca como 1ª opção.'} Borda verde = o que o robô pegaria. Artes que você pôs à mão nunca são trocadas.</div>
             <div id="e-artes" style="margin-top:8px"></div>
+            ${salvoMsg ? `<div class="aviso-inline" style="margin-top:10px;padding:10px 12px;border-radius:10px;border:1px solid rgba(46,230,166,.45);background:rgba(46,230,166,.08)">${esc(salvoMsg)}</div>` : ''}
             <div class="caixa-erros" id="e-erros"></div>
             <div class="linha-acoes">
               <button class="btn principal" id="e-salvar">${alvo === 'console' ? `Salvar para todos de ${esc(nomeConsole(atual))}` : alvo === 'grupo' ? `Salvar nos ${nSel} selecionados` : 'Salvar neste jogo'}</button>
@@ -819,7 +823,7 @@
         const estilosDaTela = () => alvo === 'console' ? Object.assign({}, estilos, { [atual]: {} }) : estilos;
         const desenharArtes = () => {
             const box = $('#e-artes', fundo);
-            if (!box || !jeuPrevia || alvo === 'grupo') { if (box) box.innerHTML = ''; return; }
+            if (!box || !jeuPrevia) { if (box) box.innerHTML = ''; return; }
             const escolha = C.midiasDoJogo(jeuPrevia, estilosDaTela(), itemDaTela());
             const fixas = (alvo === 'jogo' && itemJogo && itemJogo._artesFixas) || {};
             const mini = (u, w, h) => { try { const x = new URL(u); x.searchParams.set('maxwidth', w); x.searchParams.set('maxheight', h); return x.toString(); } catch (er) { return u; } };
@@ -870,8 +874,8 @@
             await gravar(mud, msg, btn, { quieto: true });
         };
         const ligar = () => {
-            $('#e-console', fundo).onchange = ev => { atual = ev.target.value; jogo = ''; itemJogo = null; jeuPrevia = null; if (alvo === 'grupo' && !selDoConsole().length) alvo = 'console'; desenhar(); };
-            $$('[data-alvo]', fundo).forEach(b => b.onclick = async () => { alvo = b.dataset.alvo; if (alvo === 'jogo' && !itemJogo) await carregarJogo(false); desenhar(); });
+            $('#e-console', fundo).onchange = async ev => { atual = ev.target.value; jogo = ''; itemJogo = null; jeuPrevia = null; salvoMsg = ''; if (alvo === 'grupo' && !selDoConsole().length) alvo = 'console'; if (alvo === 'grupo') await carregarGrupo(); desenhar(); };
+            $$('[data-alvo]', fundo).forEach(b => b.onclick = async () => { alvo = b.dataset.alvo; salvoMsg = ''; jeuPrevia = null; if (alvo === 'grupo') await carregarGrupo(); if (alvo === 'jogo' && !itemJogo) await carregarJogo(false); desenhar(); });
             const sj = $('#e-jogo', fundo);
             if (sj) sj.onchange = async ev => { jogo = ev.target.value; jeuPrevia = null; await carregarJogo(false); desenhar(); };
             const bv = $('#e-ver', fundo);
@@ -886,12 +890,13 @@
                     if (alvo === 'console') {
                         estilos[atual] = Object.assign({ versao: agora }, e);
                         await salvarEstilos(`Studio: estilo das artes de ${atual}`, btn);
-                        aviso(`🎨 Estilo de ${nomeConsole(atual)} salvo. O robô aplica na próxima rodada (workflow ou 05:17).`, 'ok');
+                        salvoMsg = `✅ Estilo de ${nomeConsole(atual)} salvo (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada (workflow ou 05:17).`;
                     } else if (alvo === 'grupo') {
                         const cs = selDoConsole();
                         if (!cs.length) { aviso('Nenhum jogo deste console selecionado.', 'ruim'); return; }
                         await salvarItens(cs, it => { if (Object.keys(e).length) it._estiloArtes = e; else delete it._estiloArtes; it._estiloArtesEm = agora; }, `Studio: estilo das artes em ${cs.length} jogos de ${atual}`, btn);
-                        aviso(`🎨 Estilo salvo em ${cs.length} jogos. O robô aplica na próxima rodada.`, 'ok');
+                        itemGrupo = Object.assign({}, itemGrupo || {}, { _estiloArtes: e });
+                        salvoMsg = `✅ Estilo salvo nos ${cs.length} jogos selecionados (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada.`;
                     } else {
                         if (!jogo) return;
                         const fixas = (itemJogo && itemJogo._artesFixas) || {};
@@ -901,7 +906,7 @@
                             it._estiloArtesEm = agora;
                         }, `Studio: artes escolhidas para ${(itemJogo && itemJogo.nome) || jogo}`, btn);
                         itemJogo = await estado.repo.ler(jogo).catch(() => itemJogo);
-                        aviso('🎯 Artes deste jogo salvas. O robô aplica na próxima rodada.', 'ok');
+                        salvoMsg = `✅ Artes de ${(itemJogo && itemJogo.nome) || 'este jogo'} salvas (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada.`;
                     }
                     desenhar();
                 } catch (er) { /* gravar já avisou */ }
@@ -918,8 +923,9 @@
                         if (!cs.length) return;
                         await salvarItens(cs, it => { delete it._estiloArtes; delete it._artesFixas; it._estiloArtesEm = agora2; }, `Studio: ${cs.length} jogos voltam a seguir o estilo do console`, btn);
                         if (alvo === 'jogo') itemJogo = await estado.repo.ler(jogo).catch(() => null);
+                        if (alvo === 'grupo') itemGrupo = null;
                     }
-                    aviso('Pronto: voltou ao padrão.', 'ok');
+                    salvoMsg = '✅ Pronto: voltou a seguir o ' + (alvo === 'console' ? 'padrão.' : 'estilo do console.');
                     desenhar();
                 } catch (er) { /* gravar já avisou */ }
             };
@@ -928,6 +934,7 @@
         const teclas = ev => { if (ev.key === 'Escape') fechar(); };
         document.addEventListener('keydown', teclas);
         fundo.addEventListener('mousedown', ev => { if (ev.target === fundo) fechar(); });
+        if (alvo === 'grupo') await carregarGrupo();
         desenhar();
         document.body.appendChild(fundo);
     }
