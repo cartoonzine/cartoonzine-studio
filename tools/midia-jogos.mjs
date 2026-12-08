@@ -47,31 +47,60 @@ const gh = async (metodo, url, corpo, cab = {}) => {
 };
 let release = null;
 const assets = new Map();
+// o GitHub aceita no máximo 1000 arquivos por release: quando enche, abre "midia-jogos-2", "-3"…
+const MAX_ASSETS = 990;
+const releases = [];          // [{ rel, n }] — todos os midia-jogos*
+async function criarRelease(tag, n) {
+    const r = await gh('POST', `/repos/${repo}/releases`, JSON.stringify({
+        tag_name: tag, name: 'Mídia dos jogos (ScreenScraper)' + (n > 1 ? ' ' + n : ''), make_latest: 'false',
+        body: 'Capas, logos, banners e vídeos dos jogos baixados pelo robô do Studio (tools/midia-jogos.mjs). Não apague: o catálogo aponta para estes arquivos.'
+    }), { 'Content-Type': 'application/json' });
+    if (!r.ok) throw new Error('release ' + tag + ': HTTP ' + r.status + ' ' + (await r.text()).slice(0, 200));
+    return r.json();
+}
 async function prepararRelease() {
-    let r = await gh('GET', `/repos/${repo}/releases/tags/${TAG}`);
-    if (r.status === 404) {
-        r = await gh('POST', `/repos/${repo}/releases`, JSON.stringify({
-            tag_name: TAG, name: 'Mídia dos jogos (ScreenScraper)', make_latest: 'false',
-            body: 'Capas, logos, banners e vídeos dos jogos baixados pelo robô do Studio (tools/midia-jogos.mjs). Não apague: o catálogo aponta para estes arquivos.'
-        }), { 'Content-Type': 'application/json' });
-    }
-    if (!r.ok) throw new Error('release ' + TAG + ': HTTP ' + r.status + ' ' + (await r.text()).slice(0, 200));
-    release = await r.json();
     for (let pag = 1; ; pag++) {
-        const ra = await gh('GET', `/repos/${repo}/releases/${release.id}/assets?per_page=100&page=${pag}`);
-        if (!ra.ok) break;
-        const lista = await ra.json();
-        lista.forEach(a => assets.set(a.name, a));
+        const r = await gh('GET', `/repos/${repo}/releases?per_page=100&page=${pag}`);
+        if (!r.ok) break;
+        const lista = await r.json();
+        for (const rel of lista) if (rel.tag_name === TAG || new RegExp('^' + TAG + '-\\d+$').test(rel.tag_name)) releases.push({ rel, n: 0 });
         if (lista.length < 100) break;
     }
+    if (!releases.length) releases.push({ rel: await criarRelease(TAG, 1), n: 0 });
+    for (const r of releases) {
+        for (let pag = 1; ; pag++) {
+            const ra = await gh('GET', `/repos/${repo}/releases/${r.rel.id}/assets?per_page=100&page=${pag}`);
+            if (!ra.ok) break;
+            const lista = await ra.json();
+            lista.forEach(a => { assets.set(a.name, a); r.n++; });
+            if (lista.length < 100) break;
+        }
+    }
+    console.log('Releases de mídia: ' + releases.map(r => `${r.rel.tag_name} (${r.n})`).join(' · '));
+}
+async function releaseComEspaco() {
+    let r = releases.find(x => x.n < MAX_ASSETS);
+    if (!r) {
+        const n = releases.length + 1;
+        r = { rel: await criarRelease(TAG + '-' + n, n), n: 0 };
+        releases.push(r);
+        console.log('📦 release ' + TAG + '-' + n + ' criado (o anterior encheu).');
+    }
+    return r;
 }
 async function enviar(nome, buf, tipo) {
     const velho = assets.get(nome);
-    if (velho) await gh('DELETE', `/repos/${repo}/releases/assets/${velho.id}`);
-    const r = await gh('POST', `https://uploads.github.com/repos/${repo}/releases/${release.id}/assets?name=${encodeURIComponent(nome)}`, buf, { 'Content-Type': tipo });
-    if (!r.ok) throw new Error('envio de ' + nome + ': HTTP ' + r.status);
+    if (velho) {
+        await gh('DELETE', `/repos/${repo}/releases/assets/${velho.id}`);
+        assets.delete(nome);
+        for (const x of releases) if (String(velho.browser_download_url || '').includes('/download/' + x.rel.tag_name + '/')) x.n--;
+    }
+    const alvo = await releaseComEspaco();
+    const r = await gh('POST', `https://uploads.github.com/repos/${repo}/releases/${alvo.rel.id}/assets?name=${encodeURIComponent(nome)}`, buf, { 'Content-Type': tipo });
+    if (!r.ok) throw new Error('envio de ' + nome + ': HTTP ' + r.status + (r.status === 422 ? ' (nome repetido ou release cheio)' : ''));
     const a = await r.json();
     assets.set(nome, a);
+    alvo.n++;
     return a.browser_download_url;
 }
 
@@ -117,7 +146,7 @@ async function impressaoDaRom(link) {
 let ESTILOS = {};
 try { ESTILOS = JSON.parse(fs.readFileSync(path.join(RAIZ, 'estilos-artes.json'), 'utf8')); } catch (e) { /* sem arquivo: padrão */ }
 const versaoEstilo = (consoleId) => (ESTILOS[consoleId] && ESTILOS[consoleId].versao) || '';
-const doRobo = (v) => /\/releases\/download\/midia-jogos\//i.test(String(v || ''));
+const doRobo = (v) => /\/releases\/download\/midia-jogos(-\d+)?\//i.test(String(v || ''));
 const trocavel = (v) => !v || /^https?:\/\/([^/]*\.)?steamgriddb\.com\//i.test(String(v)) || /^https?:\/\/archive\.org\/services\/img\//i.test(String(v));
 // sinopse "de enchimento" das importações automáticas (ex.: "Jogo de MS-DOS (1998). Do acervo do Internet Archive.")
 const sinopseFraca = (t) => !t || String(t).trim().length < 90 || /^jogo de .{0,40}\(\d{4}\)\.?\s*do acervo/i.test(String(t).trim());
@@ -128,7 +157,7 @@ const pareceIngles = (t) => {
     return en > pt * 1.5 && en >= 3;
 };
 // banner posto pelo robô (release midia-jogos) ou pelo SteamGridDB: o fundo do topo do app passa a usar o banner
-const bannerDoRobo = (v) => /\/releases\/download\/midia-jogos\//i.test(String(v || '')) || /^https?:\/\/([^/]*\.)?steamgriddb\.com\//i.test(String(v || ''));
+const bannerDoRobo = (v) => /\/releases\/download\/midia-jogos(-\d+)?\//i.test(String(v || '')) || /^https?:\/\/([^/]*\.)?steamgriddb\.com\//i.test(String(v || ''));
 let fundoAcertado = 0;
 const fila = [];
 for (const colecao of config.colecoes) {
@@ -146,7 +175,9 @@ for (const colecao of config.colecoes) {
         // (ou o vídeo, que antes podia falhar calado)
         const estiloMudou = !!(item._ssId && ((versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console))
             || (item._estiloArtesEm && item._ssEstiloJogo !== item._estiloArtesEm)));   // 🎨 estilo novo (do console ou do jogo): refaz as artes
-        if (!args.refazer && recente && !estiloMudou && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
+        // envio falhou (ex.: release cheio) ou é de antes dessa marca: tenta as artes de novo
+        const faltouEnvio = !!(item._ssId > 0 && !item._ssMidiaOk);
+        if (!args.refazer && recente && !estiloMudou && !faltouEnvio && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
         fila.push({ caminho, colecao, item });
     }
 }
@@ -200,6 +231,7 @@ for (const { caminho, colecao, item } of lote) {
         if (item._estiloArtesEm) novo._ssEstiloJogo = item._estiloArtesEm;
         const escolhido = (campo) => Array.isArray(estilo[campo]) || !!(item._artesFixas && item._artesFixas[campo]);
         const base = `${colecao.id}--${Core.slugify(item.console || 'jogo')}--${Core.slugify(novo.nome)}`.slice(0, 120);
+        let falhouEnvio = false;
         const pegar = async (campo, media, extra, rotulo) => {
             // estilo novo: as artes que o PRÓPRIO robô pôs antes podem ser trocadas (as que você pôs à mão, nunca)
             if (!media || !(trocavel(item[campo]) || (refazEstilo && escolhido(campo) && doRobo(item[campo])))) return;
@@ -212,11 +244,11 @@ for (const { caminho, colecao, item } of lote) {
                 const antes = item[campo];
                 novo[campo] = await enviar(`${base}--${campo}${media.md5 ? '-' + String(media.md5).slice(0, 6) : ''}.${arq.ext}`, arq.buf, arq.tipo);
                 if (antes && antes !== novo[campo] && doRobo(antes)) {        // apaga a arte velha do robô (não deixa lixo no release)
-                    for (const [n, a] of assets) if (a.browser_download_url === antes) { try { await gh('DELETE', `/repos/${repo}/releases/assets/${a.id}`); assets.delete(n); } catch (e) { /* fica */ } }
+                    for (const [n, a] of assets) if (a.browser_download_url === antes) { try { await gh('DELETE', `/repos/${repo}/releases/assets/${a.id}`); assets.delete(n); for (const x of releases) if (String(a.browser_download_url).includes('/download/' + x.rel.tag_name + '/')) x.n--; } catch (e) { /* fica */ } }
                 }
                 if (media.md5) novo['_ssMd5_' + campo] = media.md5; else delete novo['_ssMd5_' + campo];
                 feito.push(rotulo);
-            } catch (e) { console.log(`  ⚠ ${rotulo}: ${e.message}`); }
+            } catch (e) { falhouEnvio = true; console.log(`  ⚠ ${rotulo}: ${e.message}`); }
         };
         await pegar('capa', m.capa, { maxwidth: 600, maxheight: 900 }, 'capa');
         await pegar('logo', m.logo, { maxwidth: 800, maxheight: 400 }, 'logo');
@@ -229,6 +261,7 @@ for (const { caminho, colecao, item } of lote) {
         if (comVideo) novo._ssVideoEm = hoje;
         await pegar('previa', m.previa, { maxwidth: 1280, maxheight: 960 }, 'tela de prévia');
         novo._ssPreviaEm = hoje;
+        if (!simular) { if (falhouEnvio) delete novo._ssMidiaOk; else novo._ssMidiaOk = hoje; }
         // textos (sem URL, sem senha)
         const d = Core.dadosScreenScraper(jeu);
         if (d.sinopse && (sinopseFraca(item.descricao) || (d.sinopseLingua === 'pt' && pareceIngles(item.descricao)))) { novo.descricao = d.sinopse; feito.push('sinopse' + (d.sinopseLingua === 'pt' ? ' (pt)' : '')); }
