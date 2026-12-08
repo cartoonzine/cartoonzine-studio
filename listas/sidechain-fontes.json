@@ -1,6 +1,6 @@
 [
   {
-    "nome": "Animes · Sidechain · parte 1/2",
+    "nome": "Animes · Sidechain · parte 1/3",
     "tipo": "vod_json",
     "prefixoId": "LIV_ANI_SC",
     "targetCategory": "Animes",
@@ -8,12 +8,20 @@
     "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-animes.json"
   },
   {
-    "nome": "Animes · Sidechain · parte 2/2",
+    "nome": "Animes · Sidechain · parte 2/3",
     "tipo": "vod_json",
     "prefixoId": "LIV_ANI_SC",
     "targetCategory": "Animes",
     "_colecao": "sidechain",
     "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-animes-2.json"
+  },
+  {
+    "nome": "Animes · Sidechain · parte 3/3",
+    "tipo": "vod_json",
+    "prefixoId": "LIV_ANI_SC",
+    "targetCategory": "Animes",
+    "_colecao": "sidechain",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-animes-3.json"
   },
   {
     "nome": "Cartoons VOD · Sidechain · parte 1/2",
