@@ -1433,6 +1433,26 @@
         return { capa: achar('capa'), logo: achar('logo'), banner: achar('banner'), video: achar('video'), previa: achar('previa') };
     }
 
+    /**
+     * 🎨 Artes de UM jogo: estilo do console + estilo do jogo/grupo (item._estiloArtes) + artes fixadas no jogo
+     * (item._artesFixas = { capa: { tipo, regiao, md5 } } — escolhida pela miniatura; sem URL nenhuma).
+     */
+    function estiloDoJogo(estilos, item) {
+        return Object.assign({}, estiloDoConsole(estilos, item && item.console), (item && item._estiloArtes) || {});
+    }
+    function midiasDoJogo(jeu, estilos, item) {
+        const m = midiasScreenScraper(jeu, estiloDoJogo(estilos, item));
+        const fixas = (item && item._artesFixas) || {};
+        const medias = (jeu && jeu.medias) || [];
+        for (const [campo, fx] of Object.entries(fixas)) {
+            if (!fx || !(campo in m)) continue;
+            const achada = (fx.md5 && medias.find(x => x.url && x.md5 && x.md5 === fx.md5))
+                || medias.find(x => x.url && x.type === fx.tipo && (x.region || 'wor') === (fx.regiao || 'wor'));
+            if (achada) m[campo] = achada;
+        }
+        return m;
+    }
+
     /** Dados de texto de uma ficha do ScreenScraper (sem URLs): sinopse, ano, gêneros, jogadores. */
     function dadosScreenScraper(jeu) {
         if (!jeu) return {};
@@ -2574,7 +2594,7 @@
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
         versaoDaRom, mesmoNomeEVersao,
         itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, restricaoArchive, parearArquivosArchive, chaveArquivoRom, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
-        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, dadosScreenScraper, aplicarDadosExternos, completarItem,
+        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,
