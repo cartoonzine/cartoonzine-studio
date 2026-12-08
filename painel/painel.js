@@ -753,6 +753,7 @@
             }
             return out;
         };
+        let jogoPrevia = '', jeuPrevia = null;
         const fundo = document.createElement('div');
         fundo.className = 'fundo-modal';
         const desenhar = () => {
@@ -768,6 +769,15 @@
                 <div style="display:flex;gap:6px;flex-wrap:wrap">${[0, 1, 2].map(n => `<select class="campo" data-campo="${campo}" data-n="${n}" style="flex:1;min-width:170px" aria-label="${esc(a.rotulo)} opção ${n + 1}">
                   ${opcoesDe(campo).map(([v, r]) => `<option value="${esc(v)}" ${((e[campo] || [])[n] || '') === v ? 'selected' : ''}>${n + 1}ª: ${esc(r)}</option>`).join('')}</select>`).join('')}</div></div>`).join('')}
             </div>
+            <div class="painel" style="margin-top:14px">
+              <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+                <label class="rot" for="e-jogo" style="margin:0">👁 Ver as artes de um jogo</label>
+                <select class="campo" id="e-jogo" style="flex:1;min-width:200px">${daCol.filter(i => i.console === atual).slice(0, 400).map(i => `<option value="${esc(i.caminho)}" ${i.caminho === jogoPrevia ? 'selected' : ''}>${esc(i.nome || i.caminho)}</option>`).join('')}</select>
+                <button type="button" class="btn" id="e-ver">Ver artes</button>
+              </div>
+              <div class="dica" style="margin-top:6px">Clique numa arte para ela virar a 1ª opção. A borda verde mostra o que o robô pegaria com as opções de cima. (Usa sua conta do ScreenScraper em 🔑 Chaves; os links das imagens não são salvos.)</div>
+              <div id="e-artes" style="margin-top:8px"></div>
+            </div>
             <div class="dica" style="margin-top:10px">Ao salvar, os ${conta(atual)} jogos de ${esc((consoles.find(c => c.id === atual) || {}).nome || atual)} voltam para a fila do robô (até 300 por rodada). Artes que você pôs à mão nunca são trocadas.</div>
             <div class="caixa-erros" id="e-erros"></div>
             <div class="linha-acoes">
@@ -777,7 +787,53 @@
               <button class="btn fantasma" id="e-fechar">Fechar</button>
             </div>
           </div>`;
-            $('#e-console', fundo).onchange = ev => { atual = ev.target.value; desenhar(); };
+            $('#e-console', fundo).onchange = ev => { atual = ev.target.value; jogoPrevia = ''; jeuPrevia = null; desenhar(); };
+            const estiloDaTela = () => {
+                const e = {};
+                for (const campo of Object.keys(C.ARTES_SS)) {
+                    const v = $$(`select[data-campo="${campo}"]`, fundo).map(x => x.value).filter(Boolean);
+                    if (v.length) e[campo] = v;
+                }
+                return Object.assign({}, C.ESTILOS_PADRAO[atual] || {}, e);
+            };
+            const desenharArtes = () => {
+                const box = $('#e-artes', fundo);
+                if (!box || !jeuPrevia) return;
+                const escolha = C.midiasScreenScraper(jeuPrevia, estiloDaTela());
+                const mini = (u, w, h) => { try { const x = new URL(u); x.searchParams.set('maxwidth', w); x.searchParams.set('maxheight', h); return x.toString(); } catch (er) { return u; } };
+                box.innerHTML = Object.entries(C.ARTES_SS).map(([campo, a]) => {
+                    const ms = (jeuPrevia.medias || []).filter(m => a.tipos[m.type] && m.url);
+                    if (!ms.length) return `<div class="rot" style="margin-top:10px">${esc(a.rotulo)}</div><div class="dica">nenhuma no ScreenScraper</div>`;
+                    const alto = campo === 'capa' ? 120 : 70;
+                    return `<div class="rot" style="margin-top:10px">${esc(a.rotulo)}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${ms.map(m => {
+                        const ok = escolha[campo] && escolha[campo].url === m.url, val = m.type + ':' + (m.region || 'wor');
+                        const img = /^video/.test(m.type) ? `<div style="height:${alto}px;width:100px;display:flex;align-items:center;justify-content:center;font-size:28px">▶</div>`
+                            : `<img src="${esc(mini(m.url, 300, 300))}" alt="" loading="lazy" referrerpolicy="no-referrer" style="height:${alto}px;max-width:220px;object-fit:contain;display:block">`;
+                        return `<button type="button" class="btn" data-arte="${esc(campo)}" data-val="${esc(val)}" title="${esc(a.tipos[m.type] + ' · ' + (C.REGIOES_SS[m.region || 'wor'] || m.region))}" style="padding:4px;flex-direction:column;height:auto;${ok ? 'outline:3px solid #22c55e;' : ''}">${img}<span style="font-size:11px">${esc(a.tipos[m.type])} · ${esc(C.REGIOES_SS[m.region || 'wor'] || m.region || '')}</span></button>`;
+                    }).join('')}</div>`;
+                }).join('');
+                $$('[data-arte]', box).forEach(b => b.onclick = () => {
+                    const sel = $(`select[data-campo="${b.dataset.arte}"][data-n="0"]`, fundo);
+                    if (sel) { sel.value = b.dataset.val; desenharArtes(); }
+                });
+            };
+            $$('select[data-campo]', fundo).forEach(x => x.addEventListener('change', desenharArtes));
+            $('#e-jogo', fundo).onchange = ev => { jogoPrevia = ev.target.value; };
+            $('#e-ver', fundo).onclick = async () => {
+                const box = $('#e-artes', fundo), bt = $('#e-ver', fundo);
+                const ss = chaves().screenscraper;
+                if (!ss || !ss.dev) { box.innerHTML = '<div class="dica">Preencha o ScreenScraper em 🔑 Chaves (Dev ID, Dev password, usuário e senha) para ver as artes aqui.</div>'; return; }
+                jogoPrevia = $('#e-jogo', fundo).value;
+                bt.disabled = true; bt.textContent = 'Buscando…';
+                try {
+                    const it = await estado.repo.ler(jogoPrevia);
+                    jeuPrevia = it._ssId > 0 ? await C.jeuPorIdScreenScraper(it._ssId, ss, fetchExterno) : await C.buscarJogoScreenScraper(it.nome, ss, fetchExterno, it.console);
+                    if (!jeuPrevia) box.innerHTML = '<div class="dica">Esse jogo não foi encontrado no ScreenScraper. Tente outro.</div>';
+                    else desenharArtes();
+                } catch (er) { box.innerHTML = `<div class="dica">Não deu: ${esc(er.message)}</div>`; }
+                finally { bt.disabled = false; bt.textContent = 'Ver artes'; }
+            };
+            desenharArtes();
             $('#e-fechar', fundo).onclick = fechar;
             const gravarEstilos = async (btn, msg) => {
                 btn.disabled = true;
