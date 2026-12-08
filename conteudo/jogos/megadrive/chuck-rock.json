@@ -23,5 +23,24 @@
   "_ssId": 165,
   "_ssEstilo": "2026-12-08T04:58:56.465Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-08",
+  "_artesFixas": {
+    "previa": {
+      "tipo": "ss",
+      "regiao": "wor",
+      "md5": "dc8fa1bfd68a47407bd9b9799177f0b9"
+    }
+  },
+  "_estiloArtes": {
+    "banner": [
+      "fanart:wor"
+    ],
+    "video": [
+      "video:wor"
+    ],
+    "previa": [
+      "ss:wor"
+    ]
+  },
+  "_estiloArtesEm": "2026-12-08T06:26:12.162Z"
 }
