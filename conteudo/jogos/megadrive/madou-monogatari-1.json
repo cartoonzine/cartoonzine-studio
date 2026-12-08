@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Madou%20Monogatari%201%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1a3c11b1e33b52fca1ca0a2f1029ae9f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/04126a47ac3ffb55c31045fd1523f70b.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/fed62472cc8053345eaf05d42d179023.png",
   "console": "megadrive",
   "_romArquivo": "Madou Monogatari 1 (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

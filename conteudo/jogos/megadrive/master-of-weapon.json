@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Master%20of%20Weapon%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/313cc187555fd2590da7efa0f55d3e81.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a7dc698bf81511a0fc9bc5ad1f3f4a88.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b8d74bcb6c451d4e3efaccbe12a27127.png",
   "console": "megadrive",
   "_romArquivo": "Master of Weapon (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Turrican%20(US%20-%20EU)%20(Virtual%20Console).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Turrican%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3fe52c4c7440f4cbed803ac27b3f8fb3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c36214df5bdf67eaf55e6620f468b0ec.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/5458ddfd38e3d8bd01d4db5519a004ec.png",
   "console": "megadrive",
   "_romArquivo": "Mega Turrican (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

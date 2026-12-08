@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Metal%20Gear%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/300e886725c1be52bfffc0692c6a656d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d0761d981bce5c8706808bb62e20f3b9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4ee8fc10f6bc212f5729276168ba9d12.png",
   "console": "megadrive",
   "_romArquivo": "Metal Gear (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

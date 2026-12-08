@@ -4,12 +4,29 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dynamite%20Headdy%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dynamite%20Headdy%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/776934778e8c51f10f15da6e9b30e0dd.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--dynamite-headdy--capa-865ab4.png",
   "banner": "https://cdn2.steamgriddb.com/hero/64eec0c3fb6b12c43f51ec9e9c773fed.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/b49732e7c77fbc9badd37b4f49960698.png",
+  "descricao": "VOCÊ PRECISA USAR A CABEÇA!\nDynamite Headdy está em apuros! Dark Demon está disposto a tornar todos os habitantes do mundo seus servos demoníacos. Se você der uma mãozinha pode não adiantar muito, mas se você usar a cabeça...\nNada de trocar de armas. Que tal trocar a cabeça? São mais de 15 modelos disponíveis, entre eles a Cabeça de Vácuo, capaz de sugar os inimigos, e a Cabeça Foguete, capaz de fazer Dynamite voar e disparar raios laser!\nPasse por locais perigosos, ataque inimigos e dê um show de basquete na fase bônus. Como? O que é mesmo que você tem sobre o pescoço, hein? Então USE!\nDivirta-se com fases incríveis e cenários radicais. Ação e estratégia levarão você a finais surpreendentes!\nMergulhe de... bom, você já sabe, não é?nnBoa Sorte!",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dynamite Headdy (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 157,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "865ab4d1a45eca94878d86ce44d22d35",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "8e2e53a9360076ecdbf344399cd61bb8",
+  "_ssMd5_caixa3d": "28009a56f36631f359c5c25bb0a8cd7c",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

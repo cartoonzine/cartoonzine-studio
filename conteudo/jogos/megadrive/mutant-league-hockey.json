@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mutant%20League%20Hockey%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5038c66b402cc6c1169cdb98d3ff16ae.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b9711d6a75b182d66815341df1da3f72.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5c651f725ebbdc7ade68e7a6a0482cad.png",
   "console": "megadrive",
   "_romArquivo": "Mutant League Hockey (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

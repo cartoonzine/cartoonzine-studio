@@ -4,8 +4,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/LHX%20Attack%20Chopper%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/LHX%20Attack%20Chopper%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cd2515b359f9df8e9a74f1096ff50d55.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/e61f254a56c39ba82b6eaef975ae7d67.png",
   "console": "megadrive",
   "_romArquivo": "LHX Attack Chopper (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

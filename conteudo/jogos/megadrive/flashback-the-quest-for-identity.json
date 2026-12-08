@@ -1,12 +1,29 @@
 {
-  "nome": "Flashback - The Quest for Identity",
+  "nome": "Flashback : The Quest for Identity",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Flashback%20-%20The%20Quest%20for%20Identity%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Flashback%20-%20The%20Quest%20for%20Identity%20(US)%20(BR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--flashback-the-quest-for-identity--capa-18766b.png",
+  "descricao": "Agora você é Conrad, um agente em treinamento e o inventor de óculos especiais capazes de revelar a densidade das moléculas dos seres vivos. Com isto você pode diferenciar os humanos dos alienígenas. Mas os aliens não gostaram desta invenção. Você é sequestrado, passa por maus momentos e...\r\n&quot;Quem sou eu? Que lugar é este?&quot; Isso mesmo, sua memória foi apagada, e você está em um local completamente desconhecido com certeza apenas de que algo terrível está acontecendo. Mas antes do sequestro você havia gravado uma mensagem em um holocubo, que ligado a um aparelho reproduz uma imagem holográfica sua, explicando toda a situação. Agora você precisa enfrentar muitos perigos até descobrir tudo sobre o seu passado.\r\n\r\nCom identidades falsas, carros que voam, sistemas anti-gravidade e em busca de sua memória, começaram as emoções de Flashback! E pela primeira vez no Mega Drive são utilizados gráficos vetoriais, uma nova tecnologia aplicada nos vídeo games, que torna as animações e os movimentos ainda mais perfeitos!",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Flashback - The Quest for Identity (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 32,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "18766bc3e36b7bb08ba729416127083b",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "248d4888627168ae5308ff5839934170",
+  "_ssMd5_caixa3d": "5daf5f67de81cdb6d2e26348a001d3d8",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

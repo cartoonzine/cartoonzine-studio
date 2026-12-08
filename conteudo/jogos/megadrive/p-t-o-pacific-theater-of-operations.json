@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/P.T.O.%20-%20Pacific%20Theater%20of%20Operations%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5dc1c79b1ef9a02119ac617e211f7f05.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0db2736e7fa3e143fe7cfb07ac5a34dd.png",
   "console": "megadrive",
   "_romArquivo": "P.T.O. - Pacific Theater of Operations (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

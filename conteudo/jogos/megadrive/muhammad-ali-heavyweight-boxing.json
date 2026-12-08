@@ -4,8 +4,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Muhammad%20Ali%20Heavyweight%20Boxing%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Muhammad%20Ali%20Heavyweight%20Boxing%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6f421ff57787811119db2305f1d504b8.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5401533c36e904fd39a935d6ce6c3561.png",
   "console": "megadrive",
   "_romArquivo": "Muhammad Ali Heavyweight Boxing (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

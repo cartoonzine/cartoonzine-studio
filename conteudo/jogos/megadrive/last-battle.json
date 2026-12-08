@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Last%20Battle%20(US%20-%20EU%20-%20KR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a5fc2d6a1581ffac501ac1334ed6cdc7.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/819ac58456aa2c0504df2db28a23999f.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/3529b20321508d579b96482376e24d54.png",
   "console": "megadrive",
   "_romArquivo": "Last Battle (US - EU - KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

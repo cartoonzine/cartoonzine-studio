@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Operation%20Europe%20-%20Path%20to%20Victory%201939-45%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4d34df9f0f99adb8ae8dfebfec96901d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5fe7956de31ad5a6744805e4e6764519.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/db9fb17d9698f121d6cd35a0e8630841.png",
   "console": "megadrive",
   "_romArquivo": "Operation Europe - Path to Victory 1939-45 (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

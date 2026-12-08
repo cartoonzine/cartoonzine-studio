@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/King%20of%20the%20Monsters%202%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/33d8147b85d2b162974f6f99613b37a1.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9873823e818e05c8b552c93bb51c3c11.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/9eb506617135b95f8cc66ee86afb174d.png",
   "console": "megadrive",
   "_romArquivo": "King of the Monsters 2 (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

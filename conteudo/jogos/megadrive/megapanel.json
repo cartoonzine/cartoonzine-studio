@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/MegaPanel%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/28e39ec6aaa7bd05f3dded387eb43ca2.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/3135c2090e734b49e37cc2df4779d485.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d23fdb285d1c8399f55940d0a98f8fdc.png",
   "console": "megadrive",
   "_romArquivo": "MegaPanel (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -1,15 +1,33 @@
 {
-  "nome": "F-15 Strike Eagle 2",
+  "nome": "F-15 Strike Eagle II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/F-15%20Strike%20Eagle%202%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/F-15%20Strike%20Eagle%202%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9d89e2b26bc39ca39f64e5a568fa2c45.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--f-15-strike-eagle-ii--capa-7e387d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f1f615a7a67a325c8804b57e00393358.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/c030040cb2a42966f81621f9d5de336f.png",
+  "descricao": "O segundo da série apresenta campanhas na Líbia, no Golfo Pérsico, no Oriente Médio e no Vietnã, perfazendo um total de 250.000 milhas de potencial ação e perigo. Alvos aéreos e aéreos primários e secundários devem ser destruídos em cada um deles. Você está armado com um canhão, míssil ar-ar AMRAAM de longo alcance, mísseis ar-ar de curto alcance Sidewinder e o míssil ar-terra Maverick.",
+  "ano": 1993,
+  "generos": [
+    "Tiro",
+    "Tiro / Avião"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "F-15 Strike Eagle 2 (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 578,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "7e387d74b85e49768e0f3fdeeec9a464",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "a90aeec4c16e29264202f571fd4fa1bd",
+  "_ssMd5_caixa3d": "27c66aa3c22e4d02155d4215e2a8ac5c",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

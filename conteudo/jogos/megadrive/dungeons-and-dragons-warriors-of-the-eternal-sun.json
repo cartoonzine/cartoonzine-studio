@@ -1,14 +1,31 @@
 {
-  "nome": "Dungeons and Dragons - Warriors of the Eternal Sun",
+  "nome": "Dungeons & Dragons : Warriors of the Eternal Sun",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dungeons%20and%20Dragons%20-%20Warriors%20of%20the%20Eternal%20Sun%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2386281d24e31a31e2ecfa99f3c06b88.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--dungeons-e-dragons-warriors-of-the-eternal-sun--capa-b6bfac.png",
   "banner": "https://cdn2.steamgriddb.com/hero/46ef2239cda0197a1986b72134a4de51.png",
   "logo": "https://cdn2.steamgriddb.com/logo/252cab665f5afdc3ceb0798582b485da.png",
+  "descricao": "Dungeon & Dragons: Warriors of the Eternal Sun é ambientado no mundo de Mystara, um cenário do jogo Dungeons & Dragons. Os personagens encontram-se em um mundo estranho, em tons de vermelho, no qual o horizonte se inclina para cima em todas as direções, eventualmente desaparecendo em uma névoa carmesim nos limites da visão. Sua missão é encontrar e fazer aliados neste novo mundo ou então o reino e sua cultura perecerão.\n\nO jogador lidera um grupo de quatro personagens (tanto o grupo padrão ou um que o jogador tenha criado). Personagens e raças podem ser escolhidos entre as opções normais de D&D. O mundo do jogo é visto de uma perspectiva isométrica e os personagens podem se movimentar em tempo real. As batalhas são baseadas em turnos. Como a maioria dos RPGs, a experiência de jogo se concentra na exploração, gerenciamento de inventário e desenvolvimento de personagens.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dungeons and Dragons - Warriors of the Eternal Sun (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 135,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "b6bfac074da842c2a875a5c37a95ce35",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "8b25cdbba6db6c5f792ba9b621db1fce",
+  "_ssMd5_caixa3d": "a936a194a4306efc591a3e4993d48050",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

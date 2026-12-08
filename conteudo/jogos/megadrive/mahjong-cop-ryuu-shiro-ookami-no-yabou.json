@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mahjong%20Cop%20Ryuu%20-%20Shiro%20Ookami%20no%20Yabou%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8399caac6d7e6240600ace476e2c83e7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fa935f3d0d39a0f47fa6c2b35a1a9683.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/96dae50e60828c9bcccb990df4f52135.png",
   "console": "megadrive",
   "_romArquivo": "Mahjong Cop Ryuu - Shiro Ookami no Yabou (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

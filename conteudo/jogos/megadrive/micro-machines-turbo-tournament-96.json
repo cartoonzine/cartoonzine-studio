@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Micro%20Machines%20-%20Turbo%20Tournament%2096%20(EU)%20(J-Cart).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Micro%20Machines%20-%20Turbo%20Tournament%2096%20(EU)%20(Rev-1)%20(J-Cart).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/953a8b4ab24e8bc7520bbc928a9a66cf.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/550376d6affd1b0e4d79416885cfaa9c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/aa2d7a1ea43c395f37a4e61d5cc10e9b.png",
   "console": "megadrive",
   "_romArquivo": "Micro Machines - Turbo Tournament 96 (EU) (J-Cart).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Menacer%20-%206-Game%20Cartridge%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ec4fd9d4efac0848b7f0df6760a72ea3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7d95de8348a86db9e09fb991a7163ec4.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/26ad170c68ecdd5c60a02aa15c6c6a6b.png",
   "console": "megadrive",
   "_romArquivo": "Menacer - 6-Game Cartridge (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

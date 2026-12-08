@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mary%20Shelleys%20Frankenstein%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4d8144f00996918f9f039fe9abb9dd39.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/039a9aca6dfaaf5c9aa1be947bce8cab.png",
   "console": "megadrive",
   "_romArquivo": "Mary Shelleys Frankenstein (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

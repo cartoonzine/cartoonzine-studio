@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mortal%20Kombat%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8b4ac86682a6a1c8e255e72c769c96df.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/27ffcc21c5948f9b8595a1c79c4045ed.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ced92d38d8fec10f1da779dfa44f8bbe.png",
   "console": "megadrive",
   "_romArquivo": "Mortal Kombat (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

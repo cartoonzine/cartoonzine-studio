@@ -4,11 +4,27 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fighting%20Masters%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fighting%20Masters%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d1279a7d73761fe10959415f2b346de9.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fighting-masters--capa-0beaee.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e71724f2e5114f51bb81c1403e09a142.png",
+  "descricao": "Para tentarem escapar de uma supernova, 12 sistemas estelares mandam seus representantes para um torneio de luta organizado por uma raça de seres superiores, cujo prêmio para o vencedor será a proteção de seu planeta natal. Fighting Masters é um jogo de luta onde 12 alienígenas se enfrentam em batalhas em modo torneio ou em modo versus para 2 jogadores.",
+  "ano": 1992,
+  "generos": [
+    "Luta"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Fighting Masters (JP - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 396,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "0beaeeb48f87dfc9fe3dbc1be8d1d276",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "d702084643c30f93e4e73a21fe9c07ec",
+  "_ssMd5_caixa3d": "134dd8fa6b1873efb9ed53914d311126",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

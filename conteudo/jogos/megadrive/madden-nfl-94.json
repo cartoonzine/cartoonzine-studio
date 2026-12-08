@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Madden%20NFL%2094%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3571df0c836505476274db15185c4559.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9d69afc02f54955cd7619cad02e00806.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/b362ca851d0e346876081a05c2211a91.png",
   "console": "megadrive",
   "_romArquivo": "Madden NFL 94 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

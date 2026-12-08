@@ -3,12 +3,29 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20Jr.%20(US%20-%20AU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/889de6f724bec5525b1c9d60b94f3984.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ecco-jr--capa-db7b6f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/b576ea3ec4cf399963b7278bcbe8a3cc.png",
   "logo": "https://cdn2.steamgriddb.com/logo/296dbdbbfda1cb172a55d481607e44dd.png",
+  "descricao": "Ecco Jr. é um prequela de Ecco the Dolphin, ambientado durante sua infância. Juntamente com seus amigos Tara, a Baleia e Kitney, o Golfinho, Ecco procura a lendária baleia azul. Lançado após os dois principais jogos Ecco, este título é voltado para crianças mais novas com jogabilidade simplificada, sem a dificuldade dos outros jogos Ecco. O jogo também contém uma série de fatos educacionais sobre os golfinhos.\r\n\r\nSituado no mesmo mundo subaquático, os jogadores escolhem um dos três personagens para resolver uma série de desafios. Todos envolvem exploração inofensiva e resolução de pequenos quebra-cabeças sem inimigos ou jogabilidade violenta. Os personagens precisam usar suas habilidades para localizar animais, rebanhos de cavalos-marinhos, recuperar a bola perdida de um leão-marinho, nadar através dos anéis e localizar os glifos. Depois de concluir as principais tarefas, um glifo grande precisa ser localizado para terminar a fase. Os personagens podem ser trocados a qualquer momento durante o jogo, mas todos eles têm as mesmas habilidades. Um botão é usado para enviar um pulso de sonar para localizar itens enquanto outro estimula o animal. A maioria das fases leva menos de um minuto para ser concluída e há dezoito fases no total.",
+  "ano": 1995,
+  "generos": [
+    "Aventura"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ecco Jr. (US - AU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 339,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "db7b6f73d1dc555db7c31efa218148f4",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "b4644a9922970f8df1bf517146a562b1",
+  "_ssMd5_caixa3d": "86e65118474e3269c9e98be917d88d9f",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

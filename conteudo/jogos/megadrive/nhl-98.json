@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NHL%2098%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7d148feb64eef8538fa531cc1e94e767.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/78d66e7514954eb0c2a6a7067a792d66.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/99cd3843754d20ec3c5885d805db8a32.png",
   "console": "megadrive",
   "_romArquivo": "NHL 98 (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

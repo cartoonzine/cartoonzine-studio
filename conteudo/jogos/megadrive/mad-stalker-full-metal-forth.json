@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Mad%20Stalker%20-%20Full%20Metal%20Forth%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0eecd470a1629be722eb0e2e486700cc.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/902c296e891d8e76557eb09453b58741.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/dcd688a2201680e19cf948b319505882.png",
   "console": "megadrive",
   "_romArquivo": "Mad Stalker - Full Metal Forth (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

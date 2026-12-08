@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Langrisser%202%20(JP)%20(Rev-B).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Langrisser%202%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/30c278f292442a7694020fd0a7360c1e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f9c8456cea28b26ecfa01b951351fc76.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1a027dd7df9ef92646d4b8b922e30e36.png",
   "console": "megadrive",
   "_romArquivo": "Langrisser 2 (JP) (Rev-A).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

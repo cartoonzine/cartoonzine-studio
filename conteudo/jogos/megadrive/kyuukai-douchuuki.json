@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Kyuukai%20Douchuuki%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bc4ba159c39d419540d110026000211f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f6582dbf5bb1c1b04ff1a32d4f505aff.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2c462c00a018b239483ac0185df9012f.png",
   "console": "megadrive",
   "_romArquivo": "Kyuukai Douchuuki (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Monopoly%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/041075b44c8eb30a5276b77ce0cda0a1.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fd4eeaf6abdc74d8c3a37fbfbb055cd9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b8321cc2ef02a2823b92d06f2ea3e298.png",
   "console": "megadrive",
   "_romArquivo": "Monopoly (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -6,9 +6,26 @@
   "capa": "https://cdn2.steamgriddb.com/grid/4fcf86be9106bf001cd5c131c72c5aae.png",
   "banner": "https://cdn2.steamgriddb.com/hero/95b428e98d2b66a8ab324313cfc45300.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5f5c19fa671886b5f7f205d541157c1f.png",
+  "descricao": "CHEGOU A HORA DE CHUTAR UNS TRASEIROS!\r\nAlienígenas assassinos estão prestes a invadir Los Angeles. De uma hora pra outra, a raça humana passou a ser ameaçada de extinção. Agora somente Duke Nukem pode impedir o massacre no planeta Terra, fazendo o que ele sabe fazer melhor: EXPLODIR, DETONAR, MASSACRAR, ESFOLAR e ANIQUILAR ALIENÍGENAS!\r\n\r\nDuke Nukem 3D é um port do jogo de PC Duke Nukem 3D para o Mega Drive, criado pela distribuidora brasileira oficial da SEGA Tec Toy e lançado exclusivamente no Brasil.\r\n\r\nA jogabilidade é fundamentalmente a mesma e tem o jogador explodindo alienígenas do ponto de vista de Duke. Esta versão tem nove fases baseadas no episódio Lunar Apocalypse do PC, e uma série de inimigos e armas do jogo original. A dificuldade foi aumentada significativamente, e o framerate foi visivelmente reduzido. O port também faz uso pesado de scanlines e de um tamanho de janela menor para reduzir o carregamento de renderização geral.",
+  "ano": 1998,
+  "generos": [
+    "Tiro",
+    "Tiro / Tiro em 1ª pessoa"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Duke Nukem 3D (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 23,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "f82ada540751b1925cc5cbe2c2c1a160",
+  "_ssMd5_caixa3d": "9536d8b371a308077b40551f1ca7413b",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

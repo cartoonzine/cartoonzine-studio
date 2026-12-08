@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Action%2095%20Starring%20David%20Robinson%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4681ed424038c451a47d51a437cb0079.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b5fa039bee77180d2c80ce83412c4ae3.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0336eb6e29e300cf625266a4a4934b47.png",
   "console": "megadrive",
   "_romArquivo": "NBA Action 95 Starring David Robinson (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

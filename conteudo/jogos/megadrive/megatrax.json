@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/MegaTrax%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e549e0585e042cfe64fd0136394ce467.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b9af3c111cee6830bb77187c69df2d7f.png",
   "console": "megadrive",
   "_romArquivo": "MegaTrax (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marble%20Madness%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marble%20Madness%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2b5fed4bf0f918f2439f38b012d33111.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/af014918c07f6d322fd757f24de6858a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/71a58e8cb75904f24cde464161c3e766.png",
   "console": "megadrive",
   "_romArquivo": "Marble Madness (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/OutRun%202019%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/OutRun%202019%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/563644bed9ef08c4f762b192b99cb11e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9ebd41e6cbc1e14780805f6fc0d65867.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/54eaab91a094a64b34a6a5ef6b804073.png",
   "console": "megadrive",
   "_romArquivo": "OutRun 2019 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

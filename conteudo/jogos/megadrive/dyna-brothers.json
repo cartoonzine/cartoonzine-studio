@@ -6,9 +6,25 @@
   "capa": "https://cdn2.steamgriddb.com/grid/97508bc27879d2afa995fc79d555ac6d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/0d027acefa6f870bd312eed9df6d48ff.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0a9f1e65f58217963050ce14588e84f8.png",
+  "descricao": "Os dinossauros habitantes do Planeta Jura viviam pacificamente sob o olhar atento de seu criador, O Ovo. Um dia, porém, estranhos objetos apareceram do céu, e até criaturas estranhas saíram deles. Esses invasores atacaram os dinossauros pacíficos, que não tinham escolha senão fugir! Um raio de luz irrompeu do Ovo e os dinossauros chegaram a uma conclusão: eles devem trabalhar juntos para proteger seu planeta e expulsar os invasores alienígenas!\n\nDyna Brothers é um jogo de estratégia em tempo real semelhante ao Populous, no qual o jogador controla um pequeno exército de dinossauros lutando contra um exército alienígena invasor. Ao contrário de sua sequela, esta versão contém apenas um modo de cenário singleplayer. Cada lado tem cinco tipos de unidades, cada uma com uma aparência distinta e pontos fortes e fracos específicos. O jogador pode direcionar unidades individuais, ordenando que elas se movam ou ataquem. Há também uma pequena seleção de poderes ambientais, como terremotos e inundações.\n\nO Ovo funciona como a base do jogador, que armazena energia e permite ao jogador chocar mais dinossauros, e deve ser protegido a todo custo. O exército alienígena também tem uma nave base, que deve ser destruída em cada mapa para ganhar.",
+  "ano": 1992,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dyna Brothers (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 38958,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "14d13b29f73728ee4e6e00cb664a762f",
+  "_ssMd5_caixa3d": "6dfffd69e7514659629415b8ae14b769",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Justice%20League%20Task%20Force%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a77693e94803105139e545d11bd0043c.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/581c2ccb2333cbefb5909c5b06953f60.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/85984b9d2eb57c8dcf9cddb02def51b8.png",
   "console": "megadrive",
   "_romArquivo": "Justice League Task Force (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pele!%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6731d5def03d37cee01c320fd706bbd7.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0854f0fc5a3ea8b81aa5e6ff8ebae093.png",
   "console": "megadrive",
   "_romArquivo": "Pele! (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Midnight%20Resistance%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Midnight%20Resistance%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cc8f693270fe59b65f51062f681a946e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a1a2d4c37bcf89723258332b069889b0.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/b7b34c1bfcc124c7188e5829be6a966e.png",
   "console": "megadrive",
   "_romArquivo": "Midnight Resistance (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

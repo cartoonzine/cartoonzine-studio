@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nobunagas%20Ambition%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1aa0d70a554b3e175a7c2d3732903ffd.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/ed1674aa2079cfcac644f0c79f7e92d6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/00dc5000951c268cc8655294daf67b1b.png",
   "console": "megadrive",
   "_romArquivo": "Nobunagas Ambition (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Landstalker%20-%20The%20Treasures%20of%20King%20Nole%20(EU)%20(SEGA%20Classic%20Collection).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Landstalker%20-%20The%20Treasures%20of%20King%20Nole%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/aadda33446a0633e97539c0c7f0b177b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4a5a062217abffbdda8a550968a24c7a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5b89b8eb60c6bf4c4a7a8db3ddd26152.png",
   "console": "megadrive",
   "_romArquivo": "Landstalker - The Treasures of King Nole (EU) (Mega Drive Mini).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

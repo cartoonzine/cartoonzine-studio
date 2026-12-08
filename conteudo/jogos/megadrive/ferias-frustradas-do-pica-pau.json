@@ -1,13 +1,28 @@
 {
-  "nome": "Ferias Frustradas do Pica Pau",
+  "nome": "Férias Frustradas do Pica-Pau",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ferias%20Frustradas%20do%20Pica%20Pau%20(BR).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/dc9a324c1975c7f03f65e6ccd6fb9e3f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/60df09fbc0e95a8d56ddbe5da179f829.png",
+  "descricao": "Final de ano, as provas acabaram, as aulas também. O clima era perfeito para uma grande e divertida viagem de férias. As coisas já estavam todas nas malas: a TV, o som, as comidas...\nToda a turma estava pronta para o que parecia ser uma longa, porém, prazerosa viagem às montanhas. No meio do percurso, uma parada para uma fotografia de recordação: que péssima ideia!!!\nDepois do &quot;click&quot; e do &quot;flash&quot; da câmera, todos haviam sumido, deixando o Pica Pau desesperado com o desaparecimento de seus colegas. Isto só poderia ser mais um truque sujo do Zeca Urubu.\nAjude o personagem mais travesso e irônico dos desenhos animados da TV. Com uma diferença, agora é você quem dará as bicadas.\n\nPica-Pau pode pular, correr apertando duas vezes pra frente e bicar (pra cima, pra baixo, pra esquerda ou pra direita dependendo de onde você está e que direção é apertada) para derrotar inimigos que podem ser combinados com o botão de pulo se o jogador estiver fora de alcance. Há itens para ajudar durante a aventura, como um foguete para guiá-lo, um chifre para acordar Leôncio e um pincel.",
+  "ano": 1996,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Ferias Frustradas do Pica Pau (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1061,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "30a08ccd89f50fabbe5fc8edb76b7e9f",
+  "_ssMd5_caixa3d": "c066e52e939d5032a5e3a664c0ad12a8",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

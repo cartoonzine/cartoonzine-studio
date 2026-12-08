@@ -5,8 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mig-29%20Fighter%20Pilot%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mig-29%20Fighter%20Pilot%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a6aa39dafec8e01187991daf434ea5f3.png",
   "console": "megadrive",
   "_romArquivo": "Mig-29 Fighter Pilot (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

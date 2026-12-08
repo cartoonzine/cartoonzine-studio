@@ -4,8 +4,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Olympic%20Summer%20Games%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Olympic%20Summer%20Games%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ddd40a2f87b8c3c748db7834ddc3d62a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/78d705691857b9f9f4c20ebe20e40d7d.png",
   "console": "megadrive",
   "_romArquivo": "Olympic Summer Games (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

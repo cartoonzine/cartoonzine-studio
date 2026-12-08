@@ -1,15 +1,32 @@
 {
-  "nome": "Ecco - The Tides of Time",
+  "nome": "Ecco : The Tides of Time",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20-%20The%20Tides%20of%20Time%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20-%20The%20Tides%20of%20Time%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/bbbe0af373b4e15ef675e44180b3a321.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ecco-the-tides-of-time--capa-4c98c9.png",
   "banner": "https://cdn2.steamgriddb.com/hero/33c0802ccd55c286e13ce5ea9598d710.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e724e5ad0d0df625744239ef1c60e5e8.png",
+  "descricao": "Ecco conseguiu derrotar o maligno Vortex e o melhor de tudo: tem agora a sua família novamente ao seu lado. Tudo o que é bom dura pouco? Às vezes sim... A rainha Vortex, apesar de debilitada, não foi destruída. Ela seguiu Ecco e agora ameaça a vida da Terra novamente. Ela não desiste facilmente... E você? \r\nEcco pode se transformar! Em um tubarão para desfrutar de imenso poder, em uma medusa para nadar tranquilamente e até em uma gaivota - aproveite para voar! \r\nMais de 40 fases de uma fantástica aventura aquática, com senhas para você poder retornar a jogar de onde parou. \r\nCinco desafiantes fases em 3D - desvende os segredos do fundo do mar. \r\nMuitas descobertas o esperam...",
+  "ano": 1994,
+  "generos": [
+    "Aventura"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ecco - The Tides of Time (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 95,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "4c98c92141e6962c966ae014c1b9124e",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "959307bb632df4a961054d1ebf29ce91",
+  "_ssMd5_caixa3d": "04b0554eccf8f311e5e4abe7711ec204",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

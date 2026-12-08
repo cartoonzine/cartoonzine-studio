@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Live%2096%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e86abd6a12cf69dcb716660dcadaffc6.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/77cbbfdd8009c0c0d1de2aa4b04a1062.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/1505ce9828358479f879f831aa5fa781.png",
   "console": "megadrive",
   "_romArquivo": "NBA Live 96 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

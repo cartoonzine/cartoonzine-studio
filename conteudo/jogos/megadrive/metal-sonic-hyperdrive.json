@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Metal%20Sonic%20-%20Hyperdrive%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/14dece81fc72843212ea6cc81558dd1a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/af1fe82173715488900ae3f31567b4ab.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3cdacdba0a3e4bf931fbe577ee4f94f7.png",
   "console": "megadrive",
   "_romArquivo": "Metal Sonic - Hyperdrive (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

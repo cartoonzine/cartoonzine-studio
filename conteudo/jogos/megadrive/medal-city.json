@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Medal%20City%20(JP)%20(SegaNet).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/65882ceeb151dbf75aee38dbb481b2b3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/3a8794e291d4a6e906041d31c82fb8af.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7afe305244da2cd6e8bc208cd8a7635d.png",
   "console": "megadrive",
   "_romArquivo": "Medal City (JP) (SegaNet).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Live%2098%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4f3b2c667023a2b0cf97fa6b54d3dc18.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f41f44caa960c51d28fa218af3f05e30.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/6b6bcd09a82ff1f9158681c4f9161c6b.png",
   "console": "megadrive",
   "_romArquivo": "NBA Live 98 (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

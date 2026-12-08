@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/M-1%20Abrams%20Battle%20Tank%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/aa5cf03120907465270f64e497de4c56.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c71150d3572301a128efebf955570c57.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7ca59c3cd9b054d22e478d618cc21e31.png",
   "console": "megadrive",
   "_romArquivo": "M-1 Abrams Battle Tank (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -3,11 +3,27 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Final%20Zone%20(JP%20-%20US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/63136a7f55dbac504e058242def28cba.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--final-zone--capa-2d10bc.png",
   "logo": "https://cdn2.steamgriddb.com/logo/2f1d2da9cdd34e8a6de9d327154666ee.png",
+  "descricao": "Você está prestes a ser transportado para daqui a 100 anos, quando as guerras não mais serão definidas por bombas e mísseis. A novidade em combate será o New Age Power-Suit, o NAP, que transforma o guerreiro em um imenso robô, concedendo força e possibilidades de vitória até então inimagináveis. São 14 armas incluindo lança-chamas e minas.\r\n\r\nVocê faz o papel de Howie Bowie, o primeiro soldado do esquadrão militar de El Shiria. Ele é o líder da legião dos &quot;invencíveis&quot;. E ele promete mostrar o porquê deste nome!\r\n\r\nAlgumas pessoas podem acreditar ser esta missão impossível. Mas certamente estas pessoas não conhecem sua habilidade e a força do NAP!",
+  "ano": 1990,
+  "generos": [
+    "Tiro"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Final Zone (JP - US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1062,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "2d10bcd0f7b7919258b1b05d87285bd3",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "77fe94d0d650a342a489ead27c0e1b3d",
+  "_ssMd5_caixa3d": "9c4e88c2d481004915f364ada6e7e62c",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

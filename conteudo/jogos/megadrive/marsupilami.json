@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marsupilami%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marsupilami%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5f59727a03c53fc95d359d60e676c702.png",
   "console": "megadrive",
   "_romArquivo": "Marsupilami (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

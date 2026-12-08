@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/P-47-2%20-%20The%20Freedom%20Star%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cd3e7aa0803c80c57609dd7b3979ecf8.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f9cceea1c41c8b42117b4b5cab9d12db.png",
   "console": "megadrive",
   "_romArquivo": "P-47-2 - The Freedom Star (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

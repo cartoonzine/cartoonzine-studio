@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Kid%20Chameleon%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Kid%20Chameleon%20(US%20-%20EU)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a0c3cc6e673041ffe02ece0a0ef6cc8b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/28b9f8aa9f07db88404721af4a5b6c11.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/76cb696d89f827c907d66d9388d96553.png",
   "console": "megadrive",
   "_romArquivo": "Kid Chameleon (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

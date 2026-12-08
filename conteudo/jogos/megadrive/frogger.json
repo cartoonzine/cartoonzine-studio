@@ -4,12 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Frogger%20(US)%20(Rev-1).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Frogger%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2241a3a0b24471b74968ce9224785975.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--frogger--capa-05a78a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ecf3a02f5ddebd103faadb6c9ae0ad1f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/c91df118299b677e145f4504e088ca15.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--frogger--previa-324cef.png",
+  "descricao": "Sua tarefa nessa conversão de arcade é guiar um sapo por uma estrada e um rio traiçoeiros e até a segurança na parte superior da tela. Ambas as seções são preenchidas com uma variedade de riscos, cada um dos quais matará o sapo e custará uma vida se o contato for feito. A estrada está cheia de carros e caminhões, em velocidades variáveis. A água do rio em si é fatal, assim como as cobras que flutuam em níveis posteriores. O sapo deve usar o arranjo de troncos, tartarugas (que estão lá apenas por um curto período de tempo) e jacarés (mas fique longe de seus rostos), e então pular para uma das células abertas, de preferência uma que contenha uma mosca para pontos extras. Uma vez que todos os buracos tenham sido preenchidos, ele irá para o próximo nível.",
+  "ano": 1998,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Frogger (US) (Rev-1).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 504,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "05a78a39eed975509207c20f10831d91",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_previa": "324cefaf48d903f1d8aae994ec62c2c9",
+  "_ssMd5_cartucho": "e7aa72220146857a5a89e6a9ab7130e3",
+  "_ssMd5_caixa3d": "0b0c87efe62099d3f83a7e5579518bab",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

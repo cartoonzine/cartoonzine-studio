@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/McDonalds%20Treasure%20Land%20Adventure%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/McDonalds%20Treasure%20Land%20Adventure%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/78a36c5a651da872fbb7c2a3ee35bc5e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2284948a73dbd52268b415226ccf60bf.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/eae90ac54159b06d1ad2d26d2d3f49df.png",
   "console": "megadrive",
   "_romArquivo": "McDonalds Treasure Land Adventure (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

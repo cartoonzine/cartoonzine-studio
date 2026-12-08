@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Man%20Overboard!%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/822914ae57969c66fda82f39d4e908cd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/67a36c596457304eaf44f4c25e18562f.png",
   "console": "megadrive",
   "_romArquivo": "Man Overboard! (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

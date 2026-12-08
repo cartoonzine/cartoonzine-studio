@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mamono%20Hunter%20Youko%20-%20Dai%207%20no%20Keishou%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/08a55815bc3fbd9523670cad8b6c5a41.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9ae7b7ae2f4f3fc6861b417211e3a4e5.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d6f36fc44ceb21020a1e2ebd59810fb1.png",
   "console": "megadrive",
   "_romArquivo": "Mamono Hunter Youko - Dai 7 no Keishou (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

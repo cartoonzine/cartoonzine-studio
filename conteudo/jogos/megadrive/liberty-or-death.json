@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Liberty%20or%20Death%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/345847d17b48ada1ff621fd619d682b1.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/93666f5a21f7cf49ed9926c8142b1925.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/92b18a9709939272e3182bf27baed28c.png",
   "console": "megadrive",
   "_romArquivo": "Liberty or Death (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

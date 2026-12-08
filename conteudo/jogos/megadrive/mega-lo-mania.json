@@ -5,8 +5,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega-lo-Mania%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega-lo-Mania%20(FR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0761aa5ebfc72a8785456fc875738901.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/29e11ea8ec6c7804a7f939e8e78e9c18.png",
   "console": "megadrive",
   "_romArquivo": "Mega lo Mania (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -6,8 +6,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Monster%20World%204%20(US)%20(Genesis%20Mini).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Monster%20World%204%20(JP)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4544d3e864609d7d2b4630b77dc496eb.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8fe8b1a271feba2ac9af3584caddbf89.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/bd1ad48ebe1b57c253b927d4bbd9c153.png",
   "console": "megadrive",
   "_romArquivo": "Monster World 4 (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

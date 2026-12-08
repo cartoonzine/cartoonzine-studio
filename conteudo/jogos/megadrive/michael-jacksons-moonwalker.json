@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Michael%20Jacksons%20Moonwalker%20(JP%20-%20US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Michael%20Jacksons%20Moonwalker%20(WR)%20(Rev-A).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1a8a4f0b39988611cf778fa290ee3f88.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8f5c8acfebc4073ffd8f56522d137223.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/3b5e2c9be5002e87e0477099db5ff21b.png",
   "console": "megadrive",
   "_romArquivo": "Michael Jacksons Moonwalker (JP - US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

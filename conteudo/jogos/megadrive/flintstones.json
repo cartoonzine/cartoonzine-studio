@@ -1,14 +1,31 @@
 {
-  "nome": "FlintStones",
+  "nome": "The Flintstones",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/FlintStones%20(WR)%20(Sega%20Channel).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/fca46f641f522b4f72927f117828c597.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--the-flintstones--capa-a482ff.png",
   "banner": "https://cdn2.steamgriddb.com/hero/8792e982ee81a317e925b05e6f586498.png",
   "logo": "https://cdn2.steamgriddb.com/logo/9f1bb55242392b878a5183ad10614576.png",
+  "descricao": "Este é um jogo de plataforma baseado na famosa série Flintstones. O jogo apresenta muitos personagens originais dos Flintstones, como Fred, Wilma, Barney e outros. Em vez do habitual &quot;salvar a princesa&quot; ou &quot;libertar o mundo&quot;, &quot;The Flintstones&quot; é principalmente baseado em pequenas missões: Fred tem que recuperar um item perdido, etc. Os grandes níveis são divididos em estágios menores. No final de cada nível, há uma batalha de chefe. A jogabilidade envolve principalmente saltar e acertar os inimigos na cabeça com um taco. A saúde é medida pelos corações. Durante o jogo, Fred encontrará muitos itens úteis, incluindo alguns que aumentarão seu nível de saúde.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "FlintStones (WR) (Sega Channel).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 324,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "a482ff6efc77fc0f1961b9f0a8e3d73e",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "5b87c49ccfd9b96a581f09d64f931fe6",
+  "_ssMd5_caixa3d": "3a6800e7695c7656e49897afd7bd509e",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

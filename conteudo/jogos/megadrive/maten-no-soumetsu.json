@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Maten%20no%20Soumetsu%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e3371f4315bbac853a97be04eee76a43.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f341af344a51dd0a024949f15ba4b9cd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f7a20e8b82b8bdfdae1b0fd7aa954181.png",
   "console": "megadrive",
   "_romArquivo": "Maten no Soumetsu (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20SWIV%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c45f74f65722ff10fd45defd9174d8b5.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/de4760e367d03a126325218519c96406.png",
   "console": "megadrive",
   "_romArquivo": "Mega SWIV (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

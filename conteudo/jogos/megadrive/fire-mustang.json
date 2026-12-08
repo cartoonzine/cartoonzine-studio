@@ -5,9 +5,25 @@
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/f3f55afd2d27a4d48cd60c32c607508c.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/edff941bff2b709d9aa7200cf131f06b.png",
+  "descricao": "A bordo do caça P-51 Mustang, o jogador tem a missão de defender as tropas alemãs e japonesas em um game que se passa durante a 2ª Guerra Mundial. Seu caça atira freneticamente para frente enquanto solta bombas ao mesmo tempo em alvos terrestres, recolhendo diversos tipos de power-ups que o ajudarão a vencer as oito dificílimas etapas do game.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Fire Mustang (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 630,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "a7a5439ec029c44f83b42f33e4b22727",
+  "_ssMd5_caixa3d": "1b4552122595978a201d0b2713eb476f",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

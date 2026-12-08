@@ -1,11 +1,26 @@
 {
-  "nome": "Game no Kanzume Otokuyou",
+  "nome": "Game No Kanzume Otokuyou",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Game%20no%20Kanzume%20Otokuyou%20(JP)%20(Sega%20Channel).md"
   ],
+  "descricao": "Game no Kanzume Otokuyou (Lata de Jogos Versão Econômica) é uma compilação dos jogos do Sega Game Toshokan lançados para o Sega Mega Drive, uma versão resumida das coleções do Sega CD Game no Kanzume Vol.1 e Game no Kanzume Vol.2. Foi lançado exclusivamente através do Sega Channel japonês em algum momento desconhecido, e a ROM atual que conhecemos foi presumivelmente encontrada no disco para o Dream Passport 2, que veio com acesso a uma &quot;Dream Library&quot; de jogos no disco aos quais o acesso pode ser comprado online.\n\nJogos incluídos:\n\n1. 16tnn2. Awoguenn3. Fatal Labyrinthnn4. Flickynn5. Hyper Marblesnn6. Ikasuze! Koi no Doki Doki Penguin Land MDnn7. Medal Citynn8. Paddle Fighternn9. Putter Golfnn10. Pyramid Magicnn11. Robot Battlernn12. Teddy Boy Blues",
+  "ano": 1994,
+  "generos": [
+    "Compilação"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Game no Kanzume Otokuyou (JP) (Sega Channel).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 38962,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "819efba34d52093954467b19b90a51ed",
+  "_ssMd5_caixa3d": "cde3fbca2327b5c29c42d094bded4763",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

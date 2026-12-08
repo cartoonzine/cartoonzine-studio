@@ -1,11 +1,27 @@
 {
-  "nome": "Forca Alienigena",
+  "nome": "Força Alienígena",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Forca%20Alienigena%20(BR).md"
   ],
+  "descricao": "Jogo de tiro estilo Space Invaders. O game não foi vendido em mídia física, mas lançado apenas na memória de alguns modelos do console Mega Drive vendidos no Brasil, como o Sega Tec Toy Super Mega Drive 3 com 71 jogos na memória. Jogo lançado exclusivamente no Mega Drive.",
+  "ano": 2002,
+  "generos": [
+    "Tiro",
+    "Tiro / Estilo Space Invader"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Forca Alienigena (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 189122,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "519cd77c5e6a3c9d503faeb129f5344f",
+  "_ssMd5_caixa3d": "da8cef640d5418a4372e05d356deb2f5",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

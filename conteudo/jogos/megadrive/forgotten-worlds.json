@@ -4,12 +4,30 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Forgotten%20Worlds%20(WR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Forgotten%20Worlds%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e991fdd1385aee014e253a2937aa76f5.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--forgotten-worlds--capa-8f10e1.png",
   "banner": "https://cdn2.steamgriddb.com/hero/93f97410020f1aeb261aa376df54f44d.png",
   "logo": "https://cdn2.steamgriddb.com/logo/7a15f2c706072346e7638d0ed6de09eb.png",
+  "descricao": "Nosso planeta era bonito, com cidades maravilhosas e campos deslumbrantes. Isto até o ataque dos Aliens! Com fogo, bombas e napalm eles devastaram o mundo! Fizeram de nosso planeta algo tão abominável que ele passou a ser marginalizado pelo resto do Universo - o mundo esquecido (Forgotten World). Mas você decidiu que isto não pode continuar. Você é um super guerreiro dotado de incrível força e energia, que tomou como sua a tarefa de recuperar o planeta para seus verdadeiros donos: os homens. Não será fácil, pois você terá que enfrentar os punhos do Homem de Ferro, escapar da baforada de fogo do Dragão do Lixo e superar outros seres igualmente assustadores. Para tanto serão sete níveis diferentes até o confronto com o rei dos alienígenas: o Tirano da Guerra. Você deve recuperar o domínio do planeta e devolver seu verdadeiro nome: terra! Está preparado?",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Forgotten Worlds (WR) (Rev-A).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 316,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "8f10e1d749be6f0e9beee5d2d261e901",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "6e852c60c6a2aef6bcc6781879cb986d",
+  "_ssMd5_caixa3d": "f5768129b476b9426a17069c7d9dbbe9",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

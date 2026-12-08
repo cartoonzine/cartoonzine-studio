@@ -3,11 +3,29 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/ESPN%20Speed%20World%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c0a4b92978114c911f6577263f719269.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--espn-speed-world--capa-c2255f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/f3f0eddd051f8cad762850044605362a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--espn-speed-world--previa-adbcf4.png",
+  "descricao": "Neste jogo de corrida com a licença ESPN, o jogador será apresentado ao universo da NASCAR Racing, podendo escolher um dentre 24 pilotos fictícios para disputar provas em três modos diferentes: Super Speedway, Short Track e Road Courses, sendo 5 pistas diferentes para cada um desses modos. As corridas são realísticas no que diz respeito à física e é essencial fazer a configuração da suspensão, do ângulo do spoiler e da pressão dos pneus antes de cada prova.",
+  "ano": 1994,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "ESPN Speed World (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1056,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "c2255f7ca6700322e1f618e825bdf70c",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_previa": "adbcf4e0ebf087a6c5a8da1bdf84df72",
+  "_ssMd5_cartucho": "d37bda0d930431bb7ab1e3c8b5997c1f",
+  "_ssMd5_caixa3d": "84898af15e0b7149cd4abc6e45946223",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

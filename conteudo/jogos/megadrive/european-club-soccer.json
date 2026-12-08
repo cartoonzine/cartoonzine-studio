@@ -1,12 +1,31 @@
 {
-  "nome": "European Club Soccer",
+  "nome": "World Trophy Soccer",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/European%20Club%20Soccer%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/dac43d2525d0cc085360dcd9a97de8df.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--world-trophy-soccer--capa-5c59c8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--world-trophy-soccer--previa-5ee8e1.png",
+  "descricao": "O European Club Soccer tem dezenas de equipes de toda a Europa (cerca de 170) e cada país é representado por pelo menos duas equipes. Além de corrigir os nomes dos clubes, também tem imitações reconhecíveis de emblemas e conjuntos da equipe; embora conjuntos mais elaborados (como os usados ??pela Juventus, pelo FC Porto ou pelo Celtic F.C.) sejam simplificados (a Juventus tem uma camiseta prateada, o Porto azul e o Celtic verde). Os nomes dos jogadores, por outro lado, foram feitos misturando nomes encontrados em esquadrões reais. As equipas portuguesas, por exemplo, tiveram um grande número de jogadores iugoslavos no início dos anos 90, o que se reflectiu em nomes como Valentim Ivic (Valentim Loureiro e Tomislav Ivic, então o presidente do Boavista FC e treinador do S.L. Benfica, respectivamente). Os nomes não podiam ser alterados e, como o jogo não tinha bateria, ele não armazena as alterações feitas nos conjuntos e os passwords são usados para retomar os torneios (por exemplo, uma folha de passwords). O Rotherham United está incluído entre os clubes ingleses, apesar de nunca ter jogado na primeira divisão do futebol inglês, isto porque a desenvolvedora, Krisalis Software, é sediada em Rotherham. Todos os outros clubes jogaram no nível superior do seu próprio país.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "European Club Soccer (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 344,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "5c59c8cb679246975e321e372d14e807",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_previa": "5ee8e14443f16aeee2a693b6930da624",
+  "_ssMd5_cartucho": "ff2c92d91e32e13738eaf657b662c97c",
+  "_ssMd5_caixa3d": "76f2315eb85bd6e102edec5ed70c9d01",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

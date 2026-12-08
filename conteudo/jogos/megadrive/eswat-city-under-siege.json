@@ -1,14 +1,31 @@
 {
-  "nome": "ESWAT - City under Siege",
+  "nome": "E-SWAT",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/ESWAT%20-%20City%20under%20Siege%20(US%20-%20EU)%20(Rev-A).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e7db3925a3d47d0b27941fa0046cd9db.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--e-swat--capa-b98060.png",
   "banner": "https://cdn2.steamgriddb.com/hero/64e54c9133b69fe3c65de13960d6a453.png",
   "logo": "https://cdn2.steamgriddb.com/logo/7961483e4bc7be3729c46f24a33d88c4.png",
+  "descricao": "Você está olhando para E.Y.E., a mais poderosa organização terrorista. Mas você é o maior defensor da paz do planeta. Dizime a linha de combate inimiga com sua super metralhadora. Incinere os bandidos com seu lançador de chamas. Você começa como um soldado comum, e à medida que o combate avança vai se tornando cada vez mais poderoso, até se tornar um membro especial da E-SWAT.\r\n\r\nAtaque ferozmente! Aniquile helicópteros, máquinas e robôs maníacos. Sinta o perigo (e o cheiro) dos esgotos subterrâneos habitados por criaturas malignas, prontas para a destruição total. Enfrente os monstros biônicos, e prepare-se para a batalha final! Serão 8 missões, e o combate será cruel. Você terá armas high tech, mas também precisará de muita garra para vencer! E-SWAT conta com sua ajuda. O que você está esperando?",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "ESWAT - City under Siege (US - EU) (Rev-A).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 103616,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "b9806080390661a83c364fccb608f375",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "46b1f6afe54762742fe21124dabfeeda",
+  "_ssMd5_caixa3d": "91b7505c3a1f738a1540e2a32655c615",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

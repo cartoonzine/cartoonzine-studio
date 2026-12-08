@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Games%201%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d0359390e2fc515a3e9f3da7b3369438.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7b4e82cb855801d7098534835e2ca260.png",
   "console": "megadrive",
   "_romArquivo": "Mega Games 1 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

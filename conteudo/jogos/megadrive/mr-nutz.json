@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mr.%20Nutz%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6219659aa7ee04a76712669bfc827e39.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/af4001ce8ed3788395e64bae59f6d49b.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/2eda896b5a24ed1b2ba9848e53d445ef.png",
   "console": "megadrive",
   "_romArquivo": "Mr. Nutz (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

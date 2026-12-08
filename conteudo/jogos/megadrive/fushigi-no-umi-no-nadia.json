@@ -1,12 +1,27 @@
 {
-  "nome": "Fushigi no Umi no Nadia",
+  "nome": "Fushigi No Umi No Nadia",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fushigi%20no%20Umi%20no%20Nadia%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/aeac26b1e78990ecd22c285570385f37.png",
+  "descricao": "Desenvolvido pela Namco, os ocidentais só puderam ter uma tradução não oficial do título. Fushigi no Umi no Nadia é baseado na animação feita pelo estúdio Gainax, e tem como objetivo coletar itens e resolver enigmas ao longo do jogo. Não há as tradicionais batalhas em turnos do gênero, tornando-o mais semelhante aos jogos de &quot;aponte-e-clique&quot; para computadores do que um RPG de fato.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Fushigi no Umi no Nadia (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1067,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "08702f05728bb7bccb8bf08afe94e417",
+  "_ssMd5_caixa3d": "1be59db71427d8fdff024414a52a1cac",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

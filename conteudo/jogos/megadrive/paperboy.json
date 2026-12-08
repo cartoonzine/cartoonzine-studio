@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Paperboy%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Paperboy%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c5430dadd27f5f2373e16e677b500645.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/bdd7fe70283020085fc375b88f431fb5.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e1a8df8dc1935b26de67b0954a03117e.png",
   "console": "megadrive",
   "_romArquivo": "Paperboy (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

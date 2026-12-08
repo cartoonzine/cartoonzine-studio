@@ -3,11 +3,27 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ex-Mutants%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3803b685f58bab99c07d352d9e628c3c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ex-mutants--capa-f9279b.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5a4555e3fddf8d686d7a66d3cc160c4c.png",
+  "descricao": "Terra, 2055. A Terceira Guerra Mundial deixou suas marcas: as armas genéticas e biológicas utilizadas transformaram toda a população em mutantes e as paisagens em ruínas. Surgiu um líder - Sluggo - mal e impiedoso, disposto a matar todos aqueles que, mesmo remotamente, se assemelhem a um ser humano. E você está tendo a oportunidade, junto com mais cinco pessoas de ser mutante. O responsável por tal milagre é o Professor Kildare, um robô programado para repovoar o planeta... Oh, não! Este belo sonho já está se transformando em pesadelo: Sluggo acaba de raptar 4 de seus amigos!! Como Ackroyd ou Shannon, você terá que lutar por entre 11 níveis utilizando suas armas em cavernas sombrias, florestas tenebrosas, esgotos fedorentos e muito mais antes de se deparar frente a frente com Sluggo e salvar seus companheiros. Desta vez, você não é um simples mortal. Você é um Ex-Mutant!!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Ex-Mutants (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 248,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "f9279b918c8c4cbf53d5c2da99816258",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "68e23e4ea75df69ae1749ee40039657d",
+  "_ssMd5_caixa3d": "4c2d970e2c6947dd802518e2102f3db6",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

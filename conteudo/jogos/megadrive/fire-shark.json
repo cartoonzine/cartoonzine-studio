@@ -4,12 +4,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fire%20Shark%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fire%20Shark%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c75563128a07e17e1993397c0f8a8a0c.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fire-shark--capa-29d79a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/9ae82c26134ecd4981bda3c252fc1acf.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/fb8fe2e2ec4ce6a97a6ef73814260890.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fire-shark--previa-a0bb82.png",
+  "descricao": "O Fire Shark ocorre em torno de uma pequena ilha no Pacífico Sul. É um jogo de tiro aéreo de rolagem contínua com uma visão top-down. Seu biplano da era da Segunda Guerra Mundial foi modificado para atirar lasers e soltar poderosas bombas.\n\nExistem dez fases no jogo em que você enfrentará inimigos aéreos, aquáticos e terrestres. Todos eles disparam dezenas de mísseis contra você na tentativa de derrubá-lo do céu.\n\nEntre as fases, o seu avião aterrissará na pista para reabastecimento e manutenção. Você receberá pontos de bônus pelo número de bombas poupadas e o número de ícones de raios que você pegou na fase anterior.\n\nHá também muitos power-ups disponíveis em cada fase. Os dirigíveis de movimento lento contêm um ícone de ativação que é revelado após o zepelim explodir. Outros ícones aparecem quando vários outros inimigos ou edifícios são destruídos. Esses power-ups irão flutuar pela tela por vários segundos. Pegá-los com o seu avião, lhe dará uma atualização de arma ou pontos de bônus.\n\nAs armas padrão são a bomba e o Wide Shot. Conforme os power-ups são obtidos, o número de tiros por rajada pode aumentar até 16. O Wide Shot é uma arma comparativamente fraca, que geralmente requer vários tiros para derrubar um inimigo.\n\nO Shark Beam é um laser verde que dispara em espiral e a arma mais forte de todas é o Super Fire. Ele irá disparar continuamente enquanto o botão de fogo estiver pressionado. Os power-ups aumentam sua contagem de feixe até 4.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Fire Shark (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 462,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "29d79ac3ac6feae9d0ee2cdd2dbb3e73",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_previa": "a0bb820a400f83b201fb04a2f2a25a50",
+  "_ssMd5_cartucho": "aac3723b27059dcc708190ae0cc82392",
+  "_ssMd5_caixa3d": "e498e6efb32be468248314cba4b57f35",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

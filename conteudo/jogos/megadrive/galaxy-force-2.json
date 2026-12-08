@@ -1,17 +1,35 @@
 {
-  "nome": "Galaxy Force 2",
+  "nome": "Galaxy Force II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Galaxy%20Force%202%20(JP)%20(Virtual%20Console).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Galaxy%20Force%202%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Galaxy%20Force%202%20(US%20-%20EU)%20(SEGA%20Classic%20Collection).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Galaxy%20Force%202%20(WR)%20(Rev-B).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f2da9ac8bb87eeb26804d3b402966e3e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--galaxy-force-ii--capa-91ebd3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d3630f23e503069de93fd311c61fa7a2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/cd3c3a903bfbc1a6473ac648be9c4247.png",
+  "descricao": "Junos, um sistema solar localizado no final da Via Láctea, está sob ataque. O ataque não provocado é liderado por Halcyon, soberano do Quarto Império. Seu objetivo final é o controle de toda a galáxia. Ele deve ser impedido!\r\n\r\nGalaxy Force II é uma versão expandida do Galaxy Force. Ele adiciona duas fases adicionais, as fases antigas são revisadas (expandidas e reequilibradas) e os quatro mísseis podem ser disparados com um único apertar de botão.\r\n\r\nVocê está preso a uma espaçonave para enfrentar seis cenários perigosos, desde um agradável jardim a um fogo hostil e gelo duro. Você terá que voar livremente antes de cortar túneis e cânions e, finalmente, destruir uma base alienígena. Sua energia lida começa em 1200 e diminui à medida que os tiros acertam você, ou quando você entra em contato com uma parede ou bloqueio. Você tem infinitos canhões e mísseis guiados para ajudá-lo. Você pode obter recargas regulares de energia e aprimoramentos de energia, atirando e coletando seus casulos de energia.",
+  "ano": 1992,
+  "generos": [
+    "Tiro",
+    "Tiro / Avião em 3ª pessoa"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Galaxy Force 2 (JP) (Virtual Console).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 369,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "91ebd3d1c1f3729f6f0aee1298bd5ac3",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "5b081a89dbc51df207db380967cd2ba6",
+  "_ssMd5_caixa3d": "6959f4472097c32740d0bbaa83239b11",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

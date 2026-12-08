@@ -5,12 +5,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gain%20Ground%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gain%20Ground%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0abb727ad265aa72652272399608d373.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--gain-ground--capa-8995c1.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6b0190f1c3f3d3b7a4ae7fc280f82821.png",
   "logo": "https://cdn2.steamgriddb.com/logo/271cae8cc933c9d33a29cc2b9294aef4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--gain-ground--previa-c8141d.png",
+  "descricao": "O Gain Ground é um jogo de ação estilo arcade com um pouco de estratégia. O objetivo é levar todos os soldados para o lado oposto da tela ou matar todos os inimigos. Cada soldado do exército tem uma especialidade única, entre 20 tipos. Cada um pode atacar de duas maneiras diferentes, usando uma arma normal ou uma arma especial. A estratégia vem de decidir qual soldado seria melhor em determinada situação. Algumas armas são melhores para lidar com certos inimigos e obstáculos do que outras. Os jogadores começam com apenas três soldados, mas podem encontrar outros soldados que podem ser resgatados, tocando-os e levando-os até a saída. Há 50 fases no total, divididas em rodadas de 10. No final de cada rodada, os jogadores encontram um chefe inimigo.",
+  "ano": 1991,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Gain Ground (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 238,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "8995c15de25dd0235902c38d155cc35a",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_previa": "c8141d532c960a3a0f7f88d336ef6b95",
+  "_ssMd5_cartucho": "faf938a564e7e59b687905cb7ca7da1c",
+  "_ssMd5_caixa3d": "85a93caaef4e3bda1cda979e43285ea1",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

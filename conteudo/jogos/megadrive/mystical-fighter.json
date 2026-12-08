@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mystical%20Fighter%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9feab68f7bf5411038ec3c92351424bf.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c1e652a923d957c2acdfd53ce6dce0ab.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/79c741659ddb7680357349f321018af4.png",
   "console": "megadrive",
   "_romArquivo": "Mystical Fighter (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

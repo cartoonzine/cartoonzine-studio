@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/New%20Horizons%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9fd412a6ffe9c139d7c948796f746b07.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0ed3c99611eae3fc3c53fa0fbd130671.png",
   "console": "megadrive",
   "_romArquivo": "New Horizons (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

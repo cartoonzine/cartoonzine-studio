@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Lemmings%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Lemmings%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4fe03b2dd02881db071630dbab9291bd.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/00da3036c4f9e0858880633f661aaf27.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b555275c3a31179cda2cf2de0d150532.png",
   "console": "megadrive",
   "_romArquivo": "Lemmings (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

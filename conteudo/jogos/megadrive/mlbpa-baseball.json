@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/MLBPA%20Baseball%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/340b91b7d2ad1ec223d84e25158e30a0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/84cdde86a4560c17d00c9c437fc2f0da.png",
   "console": "megadrive",
   "_romArquivo": "MLBPA Baseball (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

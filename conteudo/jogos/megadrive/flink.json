@@ -1,14 +1,32 @@
 {
-  "nome": "Flink",
+  "nome": "Misadventures Of Flink, The",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Flink%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6a923382c8c5696a76af7a604937de28.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--misadventures-of-flink-the--capa-157d0c.png",
   "banner": "https://cdn2.steamgriddb.com/hero/02d1c57bee2e1f4096c95c7b1f9f4238.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3a8fcf2a8e88e290cf69a9b95726187a.png",
+  "descricao": "O mago demoníaco Wicked Wainwright capturou os 4 Sábios do mundo de Imagica e agora, na pele do aprendiz de feiticeiro Flink, o jogador deverá partir na missão de encontrar e derrotar o mago, pois só assim os sábios estarão livres. Neste belo jogo de animações fluidas e absurdamente detalhadas, Flink tem a habilidade de criar encantamentos combinando itens que são pegos de inimigos derrotados. São 10 magias ao todo, mas o herói deve tomar muito cuidado para não ser atingido, pois isso o deixará sem poder mágico.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma",
+    "Aventura"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Flink (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 96,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "157d0c76734481583ecb0ef480bd1e15",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "d7cdec41acb7f269bd72b78803303e92",
+  "_ssMd5_caixa3d": "aab14ebc6bc39eb82325abf44c214420",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

@@ -5,12 +5,30 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Eternal%20Champions%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Eternal%20Champions%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/07c370987d51b8273071fedf5931acf6.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--eternal-champions--capa-186380.png",
   "banner": "https://cdn2.steamgriddb.com/hero/a630084b00c44035229929fe6cb11dfe.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/f29fa72991dafa0ab83a053e89b9866a.png",
+  "descricao": "&quot;Eu sou o Eterno Campeão, responsável por este vasto complexo de luta. Meu objetivo é estabelecer o equilíbrio na Terra. Mas infelizmente, por um fatídico acontecimento, 9 indivíduos foram mortos antes da hora certa. Eu observei suas curtas vidas e esperei ansiosamente pelo momento de dar-lhes uma nova chance. Tristemente, eu só poderei conceder a um deles o presente da vida. Por esta razão a competição deve começar...&quot; \r\n\r\nVocê quer ser o grande vitorioso? Então escolha seu lutador, com base em 11 diferentes estilos de artes marciais e comece a treinar. Quando estiver pronto, decida o cenário da batalha, a sua duração e a velocidade da ação. E se quiser um desafio de verdade, entre no Torneio e enfrente até 32 jogadores! Se a vitória for surpreendente, assista-a novamente através do replay. E que vença o melhor!",
+  "ano": 1993,
+  "generos": [
+    "Luta",
+    "Luta / Versus"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Eternal Champions (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 83,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "186380f18d80205f00e924a51b86b06b",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "897ba6cbf8cfddcb4e8b9f4696f3a067",
+  "_ssMd5_caixa3d": "beae71c14d8f97d7dc411dcf959ce0cd",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

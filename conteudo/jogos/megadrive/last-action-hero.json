@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Last%20Action%20Hero%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/67a43974397b97e102d2d860793bf812.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/9941866fe30f57763717989f7410e57b.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/daa3645c38f966442e554b0ba57a54ee.png",
   "console": "megadrive",
   "_romArquivo": "Last Action Hero (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

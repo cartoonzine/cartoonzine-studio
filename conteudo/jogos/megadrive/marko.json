@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marko%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1060648c55af9c9e24761cce75b3137f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/bfe6d13a8576d8e170836934b89b56b1.png",
   "console": "megadrive",
   "_romArquivo": "Marko (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

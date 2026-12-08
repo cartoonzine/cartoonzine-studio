@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Jam%20(US%20-%20EU)%20(Rev-1).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Jam%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/36e5cac18a08285cf39432aaed2724ac.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/53cf6d1dea3f51192fa68f073309e7ac.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/f18d398a6ecfddd045e89e779b07507f.png",
   "console": "megadrive",
   "_romArquivo": "NBA Jam (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

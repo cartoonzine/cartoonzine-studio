@@ -10,8 +10,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Light%20Crusader%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Light%20Crusader%20(US)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/853e52781698c17072e0e6505b79e6b9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/19b6f0e016cb381b848ea23326085151.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/45c11ca9cfd3c6959188a848c2c64a94.png",
   "console": "megadrive",
   "_romArquivo": "Light Crusader (EU) (Mega Drive Mini).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

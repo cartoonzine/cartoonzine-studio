@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Kings%20Bounty%20-%20The%20Conquerors%20Quest%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1278fc97734f54ce31d4b69fd9b07221.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4be5a36cbaca8ab9d2066debfe4e65c1.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1521012ec9b16400a37eeffdb6032746.png",
   "console": "megadrive",
   "_romArquivo": "Kings Bounty - The Conquerors Quest (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

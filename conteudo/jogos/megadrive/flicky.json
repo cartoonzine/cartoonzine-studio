@@ -3,12 +3,30 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Flicky%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/abe6a913b161afe108b4ae47d90c65db.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--flicky--capa-b798be.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2aab4fece31478af8b52c2ca61b4dd86.png",
   "logo": "https://cdn2.steamgriddb.com/logo/43712d2b517f556ae18f936f1fc195f0.png",
+  "descricao": "Quando Flicky, o simpático pássaro azul, Tiger, o mais traiçoeiro dos gatos, e Iggy, o curioso lagarto, encontram-se, a confusão é geral. O problema é que Tiger e Iggy são loucos por pequenos passarinhos e Flicky está sempre tentando protegê-los. Tiger e Iggy realmente são impossíveis. Em alguns momentos será preciso atirar xícaras, vasos ou até mesmo maçãs para tentar deter esses terríveis animais! E tudo isto dentro de um imenso labirinto, passando por várias zonas: umas escuras, outras muito bonitas e outras assustadoras! Flicky já partiu para salvar seus amiguinhos. Afinal, ele ainda se lembra do quanto era perseguido quando era somente um pequeno filhote...",
+  "ano": 1991,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Flicky (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 293,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "b798bed929c3ba85ef362b6df549c2b4",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "66b882f6fc813dd02c160cce151a6bac",
+  "_ssMd5_caixa3d": "7a635c7dc31bcdd1fd1610eae98c1bb4",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

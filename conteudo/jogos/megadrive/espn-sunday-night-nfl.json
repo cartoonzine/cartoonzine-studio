@@ -3,11 +3,30 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/ESPN%20Sunday%20Night%20NFL%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/93f302821b8d243f519d870ed1f9a70f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--espn-sunday-night-nfl--capa-12b4b0.png",
   "logo": "https://cdn2.steamgriddb.com/logo/eda555165b5c7208330a328fac635686.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--espn-sunday-night-nfl--previa-842c04.png",
+  "descricao": "Este é o game de Futebol Americano da marca ESPN que traz todos os 28 times oficiais da NFL mas com elencos fictícios, devido à falta de licença da NFLPA. São quatro modos de jogo: Playoffs, Single Game, Season e Another Season, sendo este último uma continuação do modo Season. Condições climáticas afetam o estado do campo, que tem uma visão em perspectiva inclinada por trás da jogada apresentando efeitos de zoom em determinados momentos.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "ESPN Sunday Night NFL (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1057,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "12b4b01eefbf30a85e35c6b2fa3fd0aa",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_previa": "842c04a93d79102cac0dcc6b19a53fad",
+  "_ssMd5_cartucho": "aaecc28d310d4af500429d21465bc56e",
+  "_ssMd5_caixa3d": "5488610e618ff54a8ea3af25d30c8b2c",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Klax%20(JP)%20(Namco).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Klax%20(US%20-%20EU)%20(Tengen).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7aa16f7c3fc6f03bc36bb63525284306.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/cce4c4d7b34f965073ad5c8e70e090a1.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2f861ba9e11c7e15810214b1d17c4802.png",
   "console": "megadrive",
   "_romArquivo": "Klax (JP) (Namco).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

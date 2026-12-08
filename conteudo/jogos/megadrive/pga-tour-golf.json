@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/PGA%20Tour%20Golf%20(US%20-%20EU)%20(PGA09).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/PGA%20Tour%20Golf%20(US)%20(HeartBeat%20Catalyst).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6483bd11fcdf3f70104c30aa48f983e3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a4a12a4351c5ec128756357a02b96fb6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0561a503fcf0428f5fab565f772ad099.png",
   "console": "megadrive",
   "_romArquivo": "PGA Tour Golf (US - EU) (PGA07).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

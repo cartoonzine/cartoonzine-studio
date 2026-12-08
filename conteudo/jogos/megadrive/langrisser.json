@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Langrisser%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ab580847c42688b6b16f61dd03e52033.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/fd0e1b49012ca52ff8c338f999661187.png",
   "console": "megadrive",
   "_romArquivo": "Langrisser (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

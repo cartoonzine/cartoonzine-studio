@@ -1,14 +1,29 @@
 {
-  "nome": "Fatal Fury - One",
+  "nome": "Fatal Fury One",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Fatal%20Fury%20-%20One%20(US).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/dd51dd99aed8cb9d6bebf3dcf3f285cd.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/6ff05e7bfb82a4d50e29b052214a0c53.png",
   "logo": "https://cdn2.steamgriddb.com/logo/fdf0ac71ca479e1beaeed369d67aec38.png",
+  "descricao": "Fatal Fury One is a fully modified and patched version of the game on Mega Drive.\r\n\r\nUnlike the original which used 2 shots (foreground and background), this version forces the fight into a single line. This removes the cat and mouse game and makes the gameplay much more dynamic and nervous, close to a Street Fighter.\r\n\r\nThe animations have been reworked to be much more fluid, the introduction has been modified and the sound quality of the music has been greatly improved.\r\n\r\nFrom the start, 11 characters are playable in Versus mode (without secret code). Training modes and bonus mini-games (like arm wrestling) are included. Some characters even include surprise guests (like Ryu from Street Fighter).",
+  "ano": 2022,
+  "generos": [
+    "Luta"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Fatal Fury - One (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 538922,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_caixa3d": "0d465976dfc1caa9b1f78eb985631bee",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

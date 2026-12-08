@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Magical%20Taruruuto-kun%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5d79bb24b4a9be43c1776d9fbdd34589.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/1230d39e21a2296c34833ce4062b3764.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/cd2efafee4458ad3ad3a31f268b58caa.png",
   "console": "megadrive",
   "_romArquivo": "Magical Taruruuto-kun (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

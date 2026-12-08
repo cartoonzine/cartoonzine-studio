@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Lemmings%202%20-%20The%20Tribes%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Lemmings%202%20-%20The%20Tribes%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/95956b13453a5aeea9db63de9ba64dec.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/251713b2559f797b13ec939ab7550ac6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/dfb72f52212ce3e209fcaf3af7388a4d.png",
   "console": "megadrive",
   "_romArquivo": "Lemmings 2 - The Tribes (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

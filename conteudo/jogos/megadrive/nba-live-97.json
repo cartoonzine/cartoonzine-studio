@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Live%2097%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/21836acad5eb1d870392a67d19f7c356.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f5be2367840a312d1d6db3aa9c5f4740.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/7586857e661b374b9d5f4aaaa01ecaec.png",
   "console": "megadrive",
   "_romArquivo": "NBA Live 97 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/King%20of%20the%20Monsters%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/King%20of%20the%20Monsters%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6b1c40c4c217f0e7a5f7f70a92cc6735.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a6a506d4c5f267df973e248bb91942c0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b03e9b7b50eaa81eaab314f9bcc41b5a.png",
   "console": "megadrive",
   "_romArquivo": "King of the Monsters (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

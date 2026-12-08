@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mystic%20Defender%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Mystic%20Defender%20(US%20-%20EU)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6d19abde21e00b786c6686862282081e.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/2761cf3db7386f0c5bb85810bba52b64.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/0ceec66c0a5cce97620b5917dcc49798.png",
   "console": "megadrive",
   "_romArquivo": "Mystic Defender (US - EU) (Rev-A).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

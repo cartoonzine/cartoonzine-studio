@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mighty%20Morphin%20Power%20Rangers%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mighty%20Morphin%20Power%20Rangers%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/78394a0935ecb01a3bde763e6e1111bb.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/21d0b8282307c94ca527bddbe04b5168.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/de8a3ed278e460fbf67355f99a6a865f.png",
   "console": "megadrive",
   "_romArquivo": "Mighty Morphin Power Rangers (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

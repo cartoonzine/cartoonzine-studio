@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pac-Attack%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2bedc37ab848dd56838d092986da33c4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/95dd4833d24cd3fa494339c77f56d047.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7c39a5f991bef4a1e34187677a65871d.png",
   "console": "megadrive",
   "_romArquivo": "Pac-Attack (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Jurassic%20Park%20-%20Rampage%20Edition%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/63ca752102bb90cb6781e13fe4c89e6f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5055379fdebf55a5702d7dc09cd883ed.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/41bf9a159a04b2c5aad9f42d03eac490.png",
   "console": "megadrive",
   "_romArquivo": "Jurassic Park - Rampage Edition (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

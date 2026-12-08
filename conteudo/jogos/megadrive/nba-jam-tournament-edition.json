@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Jam%20-%20Tournament%20Edition%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d6c16c13eb3e387572d32d4a79977803.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/dd4ce4845291067a4d2d32949b576cb8.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/53caf8587737a974d0e47482ce6628c9.png",
   "console": "megadrive",
   "_romArquivo": "NBA Jam - Tournament Edition (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Man%20-%20The%20Wily%20Wars%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Man%20-%20The%20Wily%20Wars%20(US)%20(Genesis%20Mini).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4f15956a0972b99bd0286d81c39cfa9e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/de4d4ada2968c13a4eb3d7f023fd42a6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8e28d75dc475a11671dab21ec2b63f4f.png",
   "console": "megadrive",
   "_romArquivo": "Mega Man - The Wily Wars (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

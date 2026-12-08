@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mazin%20Wars%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4acdd8ef0af74603824644a71ba68685.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/b387849ab06001d4b058c4b5db8c0d97.png",
   "console": "megadrive",
   "_romArquivo": "Mazin Wars (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

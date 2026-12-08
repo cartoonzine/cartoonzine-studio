@@ -4,8 +4,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marvel%20Land%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marvel%20Land%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a4c38306ff0763b71cd8a5ae7e648c76.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/642ae2b5f2879e5c0a11703cc3c121d4.png",
   "console": "megadrive",
   "_romArquivo": "Marvel Land (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

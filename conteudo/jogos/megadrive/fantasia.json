@@ -5,12 +5,29 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fantasia%20(WR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fantasia%20(WR)%20(Sega%20Channel).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/567ec7983360eaf99bdb57a08c47227c.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fantasia--capa-bcafaf.png",
   "banner": "https://cdn2.steamgriddb.com/hero/44f89aa962e57f9f1cd9ec2b53284dad.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/5f80827ba02b3e418e0b5817ea801c4b.png",
+  "descricao": "Junte-se a Mickey Mouse na mais mágica de suas aventuras: Fantasia! Mickey, o aprendiz de feiticeiro, está adormecido no calabouço de seu mestre. De repente, um vendo aterrorizante começa a soprar do Monte Calvo, levando consigo as notas musicais.\r\n- Faça alguma coisa, Mickey!\r\nE ele faz. Ele segue as notas em seu sonho, através do mundo da Fantasia. Porém, algumas notas vão se espalhando... no quarto de trabalho de seu mestre, nas florestas, nos mares e nas profundeza das cavernas. E pelo mundo Fantasia elas misturam-se a cogumelos, cavalos voadores, hipopótamos bailarinos, e muito mais. Use a mágica para pular nas bolhas flutuantes. Salte sobre jacarés famintos, e não se esqueça de agarrar livros, bolas de cristal e ovos de dinossauros, pois eles darão a você mais energia. Explore todos os mundos. Mergulhe fundo nos mares cheios de criaturas velozes. Viagem pelo espaço desviando das estrelas! No Monte Calvo, duendes peraltas e bruxas farão tudo para prendê-lo. Será que Mickey conseguirá escapar de lá com as notas? Será que a música voltará a tocar? Só depende de você",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Fantasia (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 58,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "bcafafa6bd2ba4d40b82a207e04f372f",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "51dae3dce59df8b59bd4a0b08176dc7d",
+  "_ssMd5_caixa3d": "573bb45a787a72363200551dd9a93a63",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

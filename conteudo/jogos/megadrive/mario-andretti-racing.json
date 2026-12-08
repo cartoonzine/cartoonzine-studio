@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mario%20Andretti%20Racing%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/826b0e61c291a5191b3b910cf2c14c34.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/1917938f5650318015eca323fdbd6581.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e7118ae65f86510ba9fa45217250d33f.png",
   "console": "megadrive",
   "_romArquivo": "Mario Andretti Racing (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

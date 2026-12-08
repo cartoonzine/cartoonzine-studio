@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Might%20and%20Magic%20-%20Gates%20to%20Another%20World%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1636cb3bc0d1dcbdcd6ee96e017d80a1.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/891565c4dbecf15e2cd7f7f737931518.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ab4c389364232588a6680ad92ec170c7.png",
   "console": "megadrive",
   "_romArquivo": "Might and Magic - Gates to Another World (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

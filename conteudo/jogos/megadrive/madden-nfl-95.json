@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Madden%20NFL%2095%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/73c1c251dabffb7541174e7fac96e5f7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0ec2a0e85b4c62cbf0358762d20d2619.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/737719dd206d51cd97927fb8a9af613d.png",
   "console": "megadrive",
   "_romArquivo": "Madden NFL 95 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

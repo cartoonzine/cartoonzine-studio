@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Paperboy%202%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/737e64a610e4035161935596466c0d5e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/61bf3af39b95fc0f4b6451f3f8affbc6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/80177fe965b78111f4dfee80cfdc3689.png",
   "console": "megadrive",
   "_romArquivo": "Paperboy 2 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

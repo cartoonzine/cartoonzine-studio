@@ -3,11 +3,30 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/ESPN%20Baseball%20Tonight%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9803c80e82445d250613c68d2af61d9d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--espn-baseball-tonight--capa-2e94ba.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5887f8760164b5479d3ee9286057183d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--espn-baseball-tonight--previa-280659.png",
+  "descricao": "Este é um jogo de basebol que traz a marca ESPN em seu título. Em ESPN Baseball Tonight, o jogador disputará partidas de exibição e playoffs inteiros em um jogo que alterna visão em terceira pessoa e aérea, escolhendo uma dentre 28 equipes reais do basebol americano, mas formadas por jogadores fictícios. Existe a opção para que 2 jogadores possam disputar partidas em modo versus.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "ESPN Baseball Tonight (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1055,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "2e94ba1951d887c7d2549c809f9cbc3b",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_previa": "28065965a052cf2e5f6abb2f3b63ac32",
+  "_ssMd5_cartucho": "4362f49d41dbf660a5fd244e4530c120",
+  "_ssMd5_caixa3d": "3fa7f2dc2d1636aae5d288dd82b17145",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

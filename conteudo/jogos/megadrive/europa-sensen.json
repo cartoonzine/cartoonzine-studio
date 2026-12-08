@@ -1,14 +1,33 @@
 {
-  "nome": "Europa Sensen",
+  "nome": "Operation Europe : Path to Victory 1939-45",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Europa%20Sensen%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5ad2692c91c9202a06e0ae476b33ccb4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--operation-europe-path-to-victory-1939-45--capa-d45912.png",
   "banner": "https://cdn2.steamgriddb.com/hero/7e9336d5d2c0e71815af5c4a4f702281.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/2c25e22fb0a5e12a0ec534db84ba4b1d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--operation-europe-path-to-victory-1939-45--previa-e4d782.png",
+  "descricao": "O Mundo está Prestes a Mudar!\r\nO ano é 1939 e a máquina de guerra de Hitler está roncando pela Europa. Aqui está sua chance de traçar as estratégias que irão parar o Eixo em seus trilhos ou levá-lo à vitória.\r\nParticipe da guerra na África, das famosas batalhas de tanques em Kursk, da Batalha das Ardenas, da Batalha pela Normandia e da luta por Berlim. Dê ordens aos seus generais no campo: Patton, McAuliffe e Montgomery. Assassine os comandantes inimigos com forças especiais, faça com que os engenheiros instalem minas e use unidades de paraquedistas nas cidades ocupadas.\r\nO Eixo é um adversário implacável com comandantes como Rommel, Rundstedt e Manstein liderando a investida. Com seu armamento avançado e posição forte, não será fácil levá-los de volta a Berlim.\r\nDeixe a diplomacia para os políticos. Agora é a hora de os militares tomarem ações com suas próprias mãos!\r\n\r\n- Comande as forças Aliadas ou do Eixo\r\n- Reviva 6 batalhas históricas da Segunda Guerra Mundial\r\n- Selecione o seu comandante de uma lista que inclui Patton, Rommel e Montgomery\r\n- Sabote as linhas de suprimento para cidades inimigas\r\n- Assassine os comandantes inimigos usando forças especiais",
+  "ano": 1994,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Europa Sensen (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1137,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "d45912bae619e28e04dc674ad4d2a2a4",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_previa": "e4d782e08e093c39444916bc714b41b8",
+  "_ssMd5_cartucho": "e35fbb29a21ee75f87d0d056c30e7230",
+  "_ssMd5_caixa3d": "cb8cf62503c1498559f08b79a393229e",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

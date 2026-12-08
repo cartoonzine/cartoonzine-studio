@@ -1,14 +1,30 @@
 {
-  "nome": "Eyra - The Crow Maiden",
+  "nome": "Eyra : The Crow Maiden",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Eyra%20-%20The%20Crow%20Maiden%20(WR).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/e4b362fbe240270b5b3aa7f4441f3dfc.png",
   "banner": "https://cdn2.steamgriddb.com/hero/abd2857a16d0a15057cdd087d8d36d8f.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/d91216c0317e99d3211e4ebb566783c0.png",
+  "descricao": "Imagine um mundo muito pré-histórico e bárbaro onde não há cidades, mas as pessoas vivem em templos gigantes em vez de cidades. Templos localizados em montanhas, desertos e outros lugares estranhos onde os humanos se reúnem e vivem juntos para se proteger dos perigos externos, mas para servir aos mais velhos que dedicam seu tempo para se comunicar com os deuses em busca de conhecimento e poder. Você é Eyra, uma jovem guerreira sacerdotisa de uma tribo bárbara que foi atacada pela Marauder Infernal, uma guerreira malvada vinda de uma terra distante. Você deve viajar para longe do mundo que conhece para terras escuras e desconhecidas, com a única companhia de seu fiel familiar, um corvo corajoso treinado para o combate. Sua missão é simples, mas não fácil. Seus anciãos o enviaram para resgatar um grupo de soldados que foram sequestrados pelo Infernal Marauder que pretende experimentar neles a magia antiga para criar um exército nunca antes visto que o ajudará a destruir todos os que se opõem a ele. Pelo caminho você enfrentará muitos inimigos e alguns chefes que farão tudo o que estiver ao seu alcance para impedi-la.",
+  "ano": 2022,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Eyra - The Crow Maiden (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 367972,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "afb471a8cb0fbf4efe709c263505dbab",
+  "_ssMd5_caixa3d": "fbb5f87721045618030e966db3e4f6fb",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

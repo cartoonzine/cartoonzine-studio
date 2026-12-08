@@ -1,14 +1,31 @@
 {
-  "nome": "Dyna Brothers 2 Special",
+  "nome": "Dyna Brothers 2",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dyna%20Brothers%202%20Special%20(JP)%20(Virtual%20Console).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/97508bc27879d2afa995fc79d555ac6d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/0d027acefa6f870bd312eed9df6d48ff.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0a9f1e65f58217963050ce14588e84f8.png",
+  "descricao": "Planeta Jura é um lugar verde e bonito onde os dinossauros viveram por mais tempo do que qualquer um pode se lembrar. Um dia, porém, uma gigantesca nave negra aparece no céu e alienígenas descem à superfície e começam a atacar os dinossauros. Sentindo seu sofrimento, o criador dos dinossauros, O Ovo, desperta. Para proteger sua raça e seu planeta, os dinossauros devem lutar contra os alienígenas invasores e forçá-los a deixar o Planeta Jura.\n\nDyna Brothers 2 é um jogo de estratégia em tempo real, comparável ao Populous e à continuação de Dyna Brothers. O jogador controla seu pequeno exército de dinossauros contra o invasor exército alienígena inimigo. Existem seis tipos de unidades comparadas com as cinco do jogo original, cada uma com habilidades e proficiências diferentes. O jogador pode ordenar que seus dinossauros se movam ou ataquem, e também pode chocar novos dinossauros do Ovo. Há também comandos ambientais, como terremotos e raios.\n\nComo no jogo original, há um modo de cenário completo incluído. Novidades nesta sequela, no entanto, são um modo de prática, um modo de batalha livre e um modo de dois jogadores em que o segundo jogador assume o controle dos invasores alienígenas.",
+  "ano": 1993,
+  "generos": [
+    "Simulação",
+    "Estratégia"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Dyna Brothers 2 Special (JP) (Virtual Console).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 18381,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "6f7701354a394bdd7c42e67f92a73de2",
+  "_ssMd5_caixa3d": "fa66e2545c67fe61723a36e17bddeedf",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

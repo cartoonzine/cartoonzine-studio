@@ -3,11 +3,27 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/F-117%20Night%20Storm%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/386c384803b8a7857d63ecdca5c67c5d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--f-117-night-storm--capa-050db3.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6eaf7d9797ad0692cc318563a85fc968.png",
+  "descricao": "Tome controle de um caça Lockheed F-117 Nighthawk neste simulador de combate aéreo e encare um Modo Campanha com mais de 30 missões em um game que levará o jogador a combates intensos como o Conflito do Panamá e a Guerra do Golfo. Em F-117 Night Storm, ainda existe um Modo Arcade, que serve para treinar o piloto antes das verdadeiras missões.",
+  "ano": 1993,
+  "generos": [
+    "Simulação"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "F-117 Night Storm (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 569,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "050db3651abf4b364cfc0f958a6443b9",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "865f65d9cae2056d852e4f66160ee4c3",
+  "_ssMd5_caixa3d": "37cc99d5c36d0848d662163a09a75cd3",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

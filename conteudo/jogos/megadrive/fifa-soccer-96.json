@@ -3,12 +3,30 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/FIFA%20Soccer%2096%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/083cb0ea4f661584a7f761123e96638b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fifa-soccer-96--capa-b4fc46.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f39727627f00fce9ce6f7b021532372e.png",
   "logo": "https://cdn2.steamgriddb.com/logo/9e52879c2eb8bd9399aa646abfc98dd7.png",
+  "descricao": "FIFA 96 traz para você a versão mais fiel do esporte mais praticado no mundo. Controle sua emoção diante da vibração e dos gritos eufóricos dos torcedores.\r\nCalce suas chuteiras e dê um verdadeiro show de bola, lado a lado com os maiores craques da atualidade.\r\nMais de 3.800 jogadores e 237 times divididos nos 12 melhores campeonatos do planeta.\r\nEntre em campo e mostre quem é que tem intimidade com a bola com dribles e jogadas desconcertantes.\r\nFaça um aquecimento, antes do jogo, no Practise Mode.\r\nBateria incluída para salvar seus campeonatos.\r\nMilhares de animações em 3D totalmente desenvolvidas em Silicon Graphics.\r\nNovas setas de passe e círculos de força para você fazer lançamentos que vão deixar o seu artilheiro na cara do gol.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "console": "megadrive",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "FIFA Soccer 96 (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 218,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "b4fc46004ef68ad964144c109f52dc26",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "fcb33cafa124870b21dc79f767f2f910",
+  "_ssMd5_caixa3d": "143dd11a551eb6e43482a1274bd6d409",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

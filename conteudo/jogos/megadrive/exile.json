@@ -4,12 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Exile%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Exile%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6849aaba1d7e7f3b3e5442f5c22a467d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--exile--capa-0fbaf5.png",
   "banner": "https://cdn2.steamgriddb.com/hero/3c053666271d0d4f874e31e15fbeb082.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e7feb48d656984dfd1e6f33f2b3cbdab.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--exile--previa-9ecf3b.png",
+  "descricao": "Exile é um RPG com elementos de plataforma ambientado em uma versão fantasiosa do Oriente Médio, onde um guerreiro viajante chamado Sadler vai à procura de um artefato místico capaz de por fim a uma guerra religiosa. A exploração de cidades e mapas acontece na perspectiva top-down, comum a muitos RPGs, enquanto dungeons e demais locais onde as batalhas ocorrem constituem etapas laterais estilo metroidvania.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Exile (US) (Sega Channel).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 442,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "0fbaf5912efc7d7785adee2b61e6cf38",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_previa": "9ecf3bdcf4cd611e4d6bb37bd9740d83",
+  "_ssMd5_cartucho": "1e3b3f82cf2bad02ee903b66db545085",
+  "_ssMd5_caixa3d": "070e58662713c3a85c75e83caba99a4d",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }

@@ -3,9 +3,23 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fica%201%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "descricao": "O jogo Fica 1 é composto por 1 tabuleiro e 32 peças. É um jogo para um só jogador, cujo objetivo é deixar apenas uma peça no tabuleiro. Existem diversas posições iniciais para as peças, sendo a mais comum aquela em que todas as casas são ocupadas por peças, com exceção da casa central. A captura se dá por salto, desde que a casa seguinte esteja livre. Cada vez que uma peça pula sobre a outra, esta última é retirada do jogo. Só se captura peças em linha reta, ou seja, não se captura fazendo curvas ou na diagonal. O jogo prossegue com seguidos saltos até que não seja possível a captura de mais nenhuma peça. Para selecionar a peça que se deseja mover ou para cancelar a peça selecionada, aperte algum dos botões: A, B ou C. Boa sorte!\r\nJogo de quebra-cabeça. O game não foi vendido em mídia física, mas lançado apenas na memória de alguns modelos do console Mega Drive vendidos no Brasil, como o Sega TecToy Super Mega Drive 3 com 71 jogos na memória. Depois o jogo começou aparecer também em modelos da AtGames lançados pelo mundo. Jogo lançado exclusivamente no Mega Drive.",
+  "ano": 2003,
+  "generos": [
+    "Jogo de tabuleiro"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Fica 1 (BR) (Mega Drive 4).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 189115,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_caixa3d": "e47279ef21beff145444388cee3ad720",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
 }
