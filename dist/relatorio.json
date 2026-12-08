@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T04:42:07.308Z",
+  "geradoEm": "2026-12-08T04:58:40.727Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -94,7 +94,7 @@
     {
       "colecao": "jogos",
       "total": 5139,
-      "publicados": 3872,
+      "publicados": 3873,
       "erros": [],
       "avisos": [
         {
@@ -247,10 +247,6 @@
         },
         {
           "caminho": "conteudo/jogos/megadrive/alien-storm.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/megadrive/alisia-dragoon.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
@@ -5174,7 +5170,7 @@
         "nds": 0,
         "gbc": 0,
         "gba": 0,
-        "megadrive": 0,
+        "megadrive": 1,
         "mastersystem": 0,
         "gamegear": 0,
         "segacd": 0,
