@@ -1398,6 +1398,8 @@
         logo:   { rotulo: '🔤 Logo', tipos: { 'wheel-hd': 'logo HD', 'wheel': 'logo', 'wheel-carbon': 'logo carbono', 'wheel-steel': 'logo metal' }, padrao: ['wheel-hd', 'wheel', 'wheel-carbon', 'wheel-steel'] },
         banner: { rotulo: '🎞️ Banner / fundo', tipos: { 'fanart': 'fanart', 'screenmarquee': 'marquee', 'sstitle': 'tela de título', 'ss': 'tela do jogo' }, padrao: ['fanart', 'screenmarquee'] },
         previa: { rotulo: '🖼️ Imagem da tela de prévia', dica: 'aparece no banner antes do vídeo (snap) começar — ex.: a tela de título do jogo · vazio = usa o banner', tipos: { 'sstitle': 'tela de título', 'ss': 'tela do jogo', 'fanart': 'fanart', 'screenmarquee': 'marquee', 'mixrbv2': 'mix (caixa + telas)', 'box-2D': 'caixa 2D' }, padrao: ['sstitle', 'ss'] },
+        cartucho: { rotulo: '🕹️ Cartucho / disco', dica: 'aparece no emulador, ao lado da tela do jogo (padrão quando existe) · vem na região da ROM: versão Japão = cartucho japonês', tipos: { 'support-2D': 'cartucho / disco', 'support-texture': 'textura do cartucho' }, padrao: ['support-2D'] },
+        caixa3d: { rotulo: '📦 Caixa 3D', dica: 'opção no emulador (troca no Jaspion Painel) · na região da ROM', tipos: { 'box-3D': 'caixa 3D' }, padrao: ['box-3D'] },
         video:  { rotulo: '🎬 Vídeo', tipos: { 'video-normalized': 'vídeo normalizado', 'video': 'vídeo completo' }, padrao: ['video-normalized', 'video'] },
     };
     const REGIOES_SS = { wor: 'Mundial', us: 'EUA', eu: 'Europa', jp: 'Japão', br: 'Brasil', ss: 'ScreenScraper' };
@@ -1407,11 +1409,21 @@
         const e = Object.assign({}, ESTILOS_PADRAO[consoleId] || {}, (estilos && estilos[consoleId]) || {});
         return e;
     }
-    function midiasScreenScraper(jeu, estilo) {
+    /** 🌎 Região da ROM (USA, Europe, Japan…) pelo nome do arquivo ou pela versão → código do ScreenScraper. */
+    function regiaoDaRom(item) {
+        const t = [item && item._romArquivo, item && item._nomeDoArquivo, item && item.versao, item && nomeDoLink(((item && item.links) || [])[0] || '')].filter(Boolean).join(' ');
+        const r = [[/\b(japan|japão|japao|jpn?)\b/i, 'jp'], [/\b(usa|us|eua|america)\b/i, 'us'], [/\b(europe|europa|eur?|pal|uk|germany|france|spain|italy)\b/i, 'eu'],
+            [/\b(brazil|brasil|br)\b/i, 'br'], [/\b(world|mundial)\b/i, 'wor'], [/\b(korea|kr)\b/i, 'kr'], [/\b(asia)\b/i, 'asi']];
+        const m = String(t).match(/\(([^)]*)\)/g) || [];
+        for (const parte of m.concat([(item && item.versao) || ''])) for (const [re, cod] of r) if (re.test(parte)) return cod;   // só o que está entre parênteses (e a versão): "Game of Us" não é EUA
+        return '';
+    }
+    const ROTULO_REGIAO = { jp: 'Japão', us: 'EUA', eu: 'Europa', br: 'Brasil', wor: 'Mundial', kr: 'Coreia', asi: 'Ásia' };
+    function midiasScreenScraper(jeu, estilo, regiaoRom) {
         if (typeof estilo === 'string') estilo = estiloDoConsole(null, estilo);
         estilo = estilo || {};
         const medias = (jeu && jeu.medias) || [];
-        const ordemRegiao = ['br', 'wor', 'us', 'eu', 'ss', 'jp'];
+        const ordemRegiao = (regiaoRom ? [regiaoRom] : []).concat(['br', 'wor', 'us', 'eu', 'ss', 'jp']);
         const umTipo = (t, reg) => {
             const ms = medias.filter(m => (m.type || '') === t && m.url && (!reg || (m.region || 'wor') === reg));
             ms.sort((a, b) => {
@@ -1430,7 +1442,9 @@
             }
             return null;
         };
-        return { capa: achar('capa'), logo: achar('logo'), banner: achar('banner'), video: achar('video'), previa: achar('previa') };
+        const out = {};
+        for (const campo of Object.keys(ARTES_SS)) out[campo] = achar(campo);
+        return out;
     }
 
     /**
@@ -1441,7 +1455,10 @@
         return Object.assign({}, estiloDoConsole(estilos, item && item.console), (item && item._estiloArtes) || {});
     }
     function midiasDoJogo(jeu, estilos, item) {
+        // cartucho e caixa 3D: na região da ROM (versão Japão → cartucho japonês)
         const m = midiasScreenScraper(jeu, estiloDoJogo(estilos, item));
+        const daRegiao = midiasScreenScraper(jeu, estiloDoJogo(estilos, item), regiaoDaRom(item));
+        m.cartucho = daRegiao.cartucho; m.caixa3d = daRegiao.caixa3d;
         const fixas = (item && item._artesFixas) || {};
         const medias = (jeu && jeu.medias) || [];
         for (const [campo, fx] of Object.entries(fixas)) {
@@ -1830,6 +1847,8 @@
                 { k: 'destaque', rotulo: 'Destaque no banner da home', tipo: 'bool' },
                 { k: 'soPC', rotulo: 'Só PC (não aparece na TV)', tipo: 'bool', dica: 'marque nos jogos pesados ou que precisam de mouse/teclado' },
                 { k: 'video', rotulo: 'Vídeo (snap)', tipo: 'url', avancado: true, dica: 'preenchido pelo ScreenScraper; vira a prévia do jogo no banner' },
+                { k: 'cartucho', rotulo: 'Cartucho / disco (emulador)', tipo: 'url', imagem: true, avancado: true, dica: 'preenchido pelo ScreenScraper na região da ROM; aparece no emulador ao lado da tela do jogo' },
+                { k: 'caixa3d', rotulo: 'Caixa 3D (emulador)', tipo: 'url', imagem: true, avancado: true, dica: 'preenchida pelo ScreenScraper na região da ROM; opção no emulador' },
                 { k: 'previa', rotulo: 'Imagem da tela de prévia', tipo: 'url', imagem: true, avancado: true, dica: 'aparece no banner antes do vídeo (snap) começar — ex.: a tela de título do jogo · vazio = usa o banner' },
                 { k: 'core', rotulo: 'Core do emulador', tipo: 'texto', avancado: true, dica: 'opcional; vazio = o core do console (studio.config.json → consoles → core). Arcade: fbneo (padrão), mame2003, mame2003_plus, fbalpha2012_cps1, fbalpha2012_cps2 ou mame_capcom (MAME 0.289, jogos da Capcom; ROMs da versão 0.289) — todos ficam no card Arcade. Nos Jogos Web é sempre "web"' },
                 { k: 'chd', rotulo: 'Disco do jogo (CHD) — MAME', tipo: 'texto', avancado: true, dica: 'só arcade MAME com disco (CPS3, Konami 573, Naomi GD-ROM…): link(s) do .chd, separados por espaço, com o nome EXATO do MAME (ex.: …/sfiii/cap-sf3-3.chd). O jogo baixa o disco junto com o .zip · mesma versão do MAME dos cores (0.289)' },
@@ -2132,6 +2151,8 @@
                     logo: item.logo, video: item.video, preview: item.bannerVideo || item.video, previewThumb: item.previa,
                     bannerlogo: item.bannerLogo || item.logo,   // o banner do app usa "bannerlogo" no lugar do nome do jogo   // logo + vídeo snap (ScreenScraper) para o banner
                     console: item.console, players: item.jogadores, core: item.core || coreDoConsole(item.console, config),
+                    cart: item.cartucho, box3d: item.caixa3d,                                   // 🕹️ emulador: cartucho e caixa 3D (região da ROM)
+                    nomeBase: item.nome, regiao: regiaoDaRom(item) || undefined,                // versões do mesmo jogo (o emulador troca entre elas)
                     // 🎮 versão (tradução, hack, região…): no título, para o app já mostrar sem mudar nada; e em campo próprio
                     title: item.versao ? `${item.nome} (${item.versao})` : item.nome, versao: item.versao || undefined,
                     dosrun: item.comandoDos,                                                    // MS-DOS: programa do jogo dentro do zip
@@ -2612,7 +2633,7 @@
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
         versaoDaRom, mesmoNomeEVersao,
         itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, restricaoArchive, parearArquivosArchive, chaveArquivoRom, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
-        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, aplicarEstiloApp, AJUSTES_APP, SKINS_BANNER, FX_BANNER, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
+        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, regiaoDaRom, ROTULO_REGIAO, aplicarEstiloApp, AJUSTES_APP, SKINS_BANNER, FX_BANNER, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,
