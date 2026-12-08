@@ -755,7 +755,10 @@
             return out;
         };
         // alvo: 'console' (todos) | 'grupo' (selecionados) | 'jogo' (um só)
-        const selDoConsole = () => [...estado.sel].filter(c => (daCol.find(i => i.caminho === c) || {}).console === atual);
+        // grupo próprio da janela: começa com o que foi marcado nos cards e dá para marcar/desmarcar aqui mesmo
+        const grupoSel = new Set([...estado.sel].filter(c => daCol.some(i => i.caminho === c)));
+        let buscaGrupo = '';
+        const selDoConsole = () => [...grupoSel].filter(c => (daCol.find(i => i.caminho === c) || {}).console === atual);
         let alvo = selDoConsole().length ? 'grupo' : 'console';
         let jogo = '', itemJogo = null, jeuPrevia = null, itemGrupo = null, salvoMsg = '';
         const fundo = document.createElement('div');
@@ -777,13 +780,17 @@
               <div class="cheio"><label class="rot">2. Aplicar em</label>
                 <div style="display:flex;gap:6px;flex-wrap:wrap">
                   <button type="button" class="btn ${alvo === 'console' ? 'principal' : ''}" data-alvo="console">🎮 Todos (${conta(atual)})</button>
-                  <button type="button" class="btn ${alvo === 'grupo' ? 'principal' : ''}" data-alvo="grupo" title="${nSel ? '' : 'Marque os jogos em ☑ Selecionar vários antes de abrir'}">☑ Selecionados (${nSel})</button>
+                  <button type="button" class="btn ${alvo === 'grupo' ? 'principal' : ''}" data-alvo="grupo" title="Um grupo de jogos: marque na lista abaixo (já vem com os que você marcou nos cards)">☑ Selecionados (<span class="e-nsel">${nSel}</span>)</button>
                   <button type="button" class="btn ${alvo === 'jogo' ? 'principal' : ''}" data-alvo="jogo">🎯 Um jogo</button>
                 </div>
                 <div class="dica" style="margin-top:4px">${alvo === 'console' ? 'O estilo vale para todos os jogos deste console (menos os que têm estilo próprio).'
-                    : alvo === 'grupo' ? (nSel ? `Os ${nSel} jogos selecionados ganham este estilo próprio (passa por cima do estilo do console).` : 'Nenhum jogo deste console selecionado: feche, use ☑ Selecionar vários, marque os jogos e abra 🎨 de novo.')
+                    : alvo === 'grupo' ? 'Marque os jogos do grupo na lista abaixo. Eles ganham este estilo próprio (passa por cima do estilo do console).'
                     : 'Só o jogo escolhido abaixo. Clique nas miniaturas para fixar a arte exata.'}</div></div>
-              ${listaJogos().length ? `<div class="cheio"><label class="rot" for="e-jogo">${alvo === 'jogo' ? '3. Jogo' : alvo === 'grupo' ? '👁 Ver as artes de um dos selecionados' : '👁 Jogo de exemplo (para ver as artes)'}</label>
+              ${alvo === 'grupo' ? `<div class="cheio"><label class="rot" for="e-busca-g">3. Jogos do grupo · <span class="e-nsel">${nSel}</span> marcados</label>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px"><input class="campo" id="e-busca-g" type="search" placeholder="Filtrar por nome (ex.: Mega Man)" value="${esc(buscaGrupo)}" style="flex:1;min-width:180px">
+                  <button type="button" class="btn mini" id="e-g-todos">Marcar os da lista</button><button type="button" class="btn mini fantasma" id="e-g-nenhum">Desmarcar todos</button></div>
+                <div id="e-g-lista" style="max-height:230px;overflow:auto;border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:6px 10px"></div></div>` : ''}
+              ${listaJogos().length || alvo === 'grupo' ? `<div class="cheio"><label class="rot" for="e-jogo">${alvo === 'jogo' ? '3. Jogo' : alvo === 'grupo' ? '👁 Ver as artes de um dos marcados' : '👁 Jogo de exemplo (para ver as artes)'}</label>
                 <div style="display:flex;gap:8px;flex-wrap:wrap"><select class="campo" id="e-jogo" style="flex:1;min-width:200px">${listaJogos().slice(0, 600).map(i => `<option value="${esc(i.caminho)}" ${i.caminho === jogo ? 'selected' : ''}>${esc(i.nome || i.caminho)}</option>`).join('')}</select>
                 <button type="button" class="btn" id="e-ver">👁 Ver artes</button></div></div>` : ''}
               ${Object.entries(C.ARTES_SS).map(([campo, a]) => {
@@ -873,16 +880,39 @@
             for (const c of caminhos) { const it = c === jogo && itemJogo ? Object.assign({}, itemJogo) : await estado.repo.ler(c); mexer(it); mud.push({ caminho: c, conteudo: C.serializar(it) }); }
             await gravar(mud, msg, btn, { quieto: true });
         };
+        const filtradosGrupo = () => { const b = C.normText(buscaGrupo || ''); return jogosDoConsole().filter(i => !b || C.normText(i.nome || '').includes(b)); };
+        const desenharListaGrupo = () => {
+            const box = $('#e-g-lista', fundo);
+            if (!box) return;
+            const fs = filtradosGrupo();
+            box.innerHTML = fs.slice(0, 400).map(i => `<label style="display:flex;gap:8px;align-items:center;padding:3px 0;cursor:pointer"><input type="checkbox" data-g="${esc(i.caminho)}" ${grupoSel.has(i.caminho) ? 'checked' : ''}> ${esc(i.nome || i.caminho)}</label>`).join('')
+                + (fs.length > 400 ? `<div class="dica">… e mais ${fs.length - 400}: filtre pelo nome</div>` : '') + (!fs.length ? '<div class="dica">Nenhum jogo com esse nome.</div>' : '');
+            $$('[data-g]', box).forEach(cb => cb.onchange = () => { if (cb.checked) grupoSel.add(cb.dataset.g); else grupoSel.delete(cb.dataset.g); contarGrupo(); });
+        };
+        const contarGrupo = () => {
+            const n = selDoConsole().length;
+            $$('.e-nsel', fundo).forEach(x => { x.textContent = n; });
+            const bs = $('#e-salvar', fundo); if (bs && alvo === 'grupo') bs.textContent = `Salvar nos ${n} selecionados`;
+            const sj = $('#e-jogo', fundo);     // "ver artes" só entre os marcados
+            if (sj && alvo === 'grupo') { const l = listaJogos(); sj.innerHTML = l.slice(0, 600).map(i => `<option value="${esc(i.caminho)}" ${i.caminho === jogo ? 'selected' : ''}>${esc(i.nome || i.caminho)}</option>`).join(''); if (!l.some(i => i.caminho === jogo)) jogo = (l[0] || {}).caminho || ''; }
+        };
         const ligar = () => {
             $('#e-console', fundo).onchange = async ev => { atual = ev.target.value; jogo = ''; itemJogo = null; jeuPrevia = null; salvoMsg = ''; if (alvo === 'grupo' && !selDoConsole().length) alvo = 'console'; if (alvo === 'grupo') await carregarGrupo(); desenhar(); };
             $$('[data-alvo]', fundo).forEach(b => b.onclick = async () => { alvo = b.dataset.alvo; salvoMsg = ''; jeuPrevia = null; if (alvo === 'grupo') await carregarGrupo(); if (alvo === 'jogo' && !itemJogo) await carregarJogo(false); desenhar(); });
             const sj = $('#e-jogo', fundo);
             if (sj) sj.onchange = async ev => { jogo = ev.target.value; jeuPrevia = null; await carregarJogo(false); desenhar(); };
             const bv = $('#e-ver', fundo);
-            if (bv) bv.onclick = () => carregarJogo(true);
+            if (bv) bv.onclick = () => { if (!jogo) { const b = $('#e-artes', fundo); if (b) b.innerHTML = '<div class="dica">Marque pelo menos um jogo na lista acima.</div>'; return; } carregarJogo(true); };
             $$('select[data-campo]', fundo).forEach(x => x.addEventListener('change', desenharArtes));
             $$('[data-soltar]', fundo).forEach(b => b.onclick = () => { if (itemJogo && itemJogo._artesFixas) { delete itemJogo._artesFixas[b.dataset.soltar]; desenhar(); } });
             $('#e-fechar', fundo).onclick = fechar;
+            const bg = $('#e-busca-g', fundo);
+            if (bg) {
+                bg.oninput = () => { buscaGrupo = bg.value; desenharListaGrupo(); };
+                $('#e-g-todos', fundo).onclick = () => { filtradosGrupo().forEach(i => grupoSel.add(i.caminho)); desenharListaGrupo(); contarGrupo(); };
+                $('#e-g-nenhum', fundo).onclick = () => { selDoConsole().forEach(c => grupoSel.delete(c)); desenharListaGrupo(); contarGrupo(); };
+                desenharListaGrupo();
+            }
             const agora = new Date().toISOString();
             $('#e-salvar', fundo).onclick = async ev => {
                 const btn = ev.currentTarget, e = lerSelects();
@@ -893,7 +923,7 @@
                         salvoMsg = `✅ Estilo de ${nomeConsole(atual)} salvo (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada (workflow ou 05:17).`;
                     } else if (alvo === 'grupo') {
                         const cs = selDoConsole();
-                        if (!cs.length) { aviso('Nenhum jogo deste console selecionado.', 'ruim'); return; }
+                        if (!cs.length) { salvoMsg = ''; const er = $('#e-erros', fundo); er.textContent = 'Marque pelo menos um jogo na lista do grupo.'; er.style.display = 'block'; return; }
                         await salvarItens(cs, it => { if (Object.keys(e).length) it._estiloArtes = e; else delete it._estiloArtes; it._estiloArtesEm = agora; }, `Studio: estilo das artes em ${cs.length} jogos de ${atual}`, btn);
                         itemGrupo = Object.assign({}, itemGrupo || {}, { _estiloArtes: e });
                         salvoMsg = `✅ Estilo salvo nos ${cs.length} jogos selecionados (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada.`;
