@@ -19,6 +19,7 @@
    "console": "web-xbox360",
    "players": 4,
    "core": "web",
+   "nomeBase": "Castle Crashers",
    "aparelhos": [
     "tv",
     "pc"
@@ -43,6 +44,7 @@
    "console": "web-xbox360",
    "players": 1,
    "core": "web",
+   "nomeBase": "Sonic the Hedgehog 4: Episode I",
    "aparelhos": [
     "tv",
     "pc"

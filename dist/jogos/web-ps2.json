@@ -25,6 +25,7 @@
    "console": "web-ps2",
    "players": 2,
    "core": "web",
+   "nomeBase": "Gran Turismo 4",
    "aparelhos": [
     "tv",
     "pc"

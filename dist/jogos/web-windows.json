@@ -26,6 +26,7 @@
    "console": "web-windows",
    "players": 8,
    "core": "web",
+   "nomeBase": "Among Us",
    "aparelhos": [
     "tv",
     "pc"
@@ -55,6 +56,7 @@
    "bannerThumb": "https://cdn.mos.cms.futurecdn.net/6shBTwxAoEknpGcKq3DQZ5.jpg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Call of Duty: Black Ops Zombies",
    "aparelhos": [
     "tv",
     "pc"
@@ -86,6 +88,7 @@
    "console": "web-windows",
    "players": 8,
    "core": "web",
+   "nomeBase": "Stardew Valley",
    "aparelhos": [
     "tv",
     "pc"
@@ -119,6 +122,7 @@
    "console": "web-windows",
    "players": 4,
    "core": "web",
+   "nomeBase": "Terraria",
    "aparelhos": [
     "tv",
     "pc"
@@ -138,6 +142,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/6df9da662db7fb28873e3c33b06a5751.png",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "arco",
    "aparelhos": [
     "tv",
     "pc"
@@ -161,6 +166,7 @@
    "bannerThumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Astromenace_Gameplay.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Astromenace",
    "aparelhos": [
     "pc"
    ],
@@ -179,6 +185,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/004cbc35eed8995456a63ec720fe63c7.jpg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Atlantis: The Lost Tales",
    "aparelhos": [
     "tv",
     "pc"
@@ -207,6 +214,7 @@
    "console": "web-windows",
    "players": 8,
    "core": "web",
+   "nomeBase": "Brawlhalla",
    "aparelhos": [
     "tv",
     "pc"
@@ -226,6 +234,7 @@
    "bannerThumb": "https://bunnyhop.lol/about/ghost.webp",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Bunny Hop lol",
    "aparelhos": [
     "tv",
     "pc"
@@ -251,6 +260,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/1be3614ec5d67a9fe3fd389516f369ea.png",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Counter Strike & Half Life (2)",
    "aparelhos": [
     "tv",
     "pc"
@@ -283,6 +293,7 @@
    "console": "web-windows",
    "players": 2,
    "core": "web",
+   "nomeBase": "Cuphead",
    "aparelhos": [
     "tv",
     "pc"
@@ -306,6 +317,7 @@
    "bannerThumb": "https://4kwallpapers.com/images/wallpapers/cyberpunk-2077-johnny-silverhand-character-v-xbox-series-x-2560x1440-1617.jpg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Cyberpunk 2077 - Browser",
    "aparelhos": [
     "tv",
     "pc"
@@ -336,6 +348,7 @@
    "console": "web-windows",
    "players": 2,
    "core": "web",
+   "nomeBase": "Doki Doki Literature Club",
    "aparelhos": [
     "tv",
     "pc"
@@ -355,6 +368,7 @@
    "bannerThumb": "https://wallpaper.forfun.com/fetch/45/455c7479a00b47eb77b26cb238c4fcd5.jpeg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "GTA3Web",
    "aparelhos": [
     "tv",
     "pc"
@@ -384,6 +398,7 @@
    "console": "web-windows",
    "players": 2,
    "core": "web",
+   "nomeBase": "Hurrican",
    "aparelhos": [
     "tv",
     "pc"
@@ -411,6 +426,7 @@
    "bannerThumb": "https://www.lego.com/cdn/cs/aboutus/assets/bltb00f011e70e8b028/LEGO_Island_-_Project_Island.png",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Lego Island",
    "aparelhos": [
     "tv",
     "pc"
@@ -436,6 +452,7 @@
    "console": "web-windows",
    "players": 1,
    "core": "web",
+   "nomeBase": "Minecraft Cow Tools",
    "aparelhos": [
     "tv",
     "pc"
@@ -460,6 +477,7 @@
    "previewThumb": "https://images.launchbox-app.com//b01c371a-c728-4136-ba15-9304485eda43.jpg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Minecraft Story Mode",
    "aparelhos": [
     "tv",
     "pc"
@@ -485,6 +503,7 @@
    "bannerThumb": "https://images.igdb.com/igdb/image/upload/t_720p/sc80i3.webp",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Neverball",
    "aparelhos": [
     "tv",
     "pc"
@@ -513,6 +532,7 @@
    "bannerThumb": "https://images.launchbox-app.com//b3453545-543e-442c-80ec-305fec9d845e.jpg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Sonic Mania Plus",
    "aparelhos": [
     "tv",
     "pc"
@@ -539,6 +559,7 @@
    "console": "web-windows",
    "players": 2,
    "core": "web",
+   "nomeBase": "Taiko no Tatsujin",
    "aparelhos": [
     "tv",
     "pc"
@@ -558,6 +579,7 @@
    "bannerThumb": "https://gaming-cdn.com/images/products/22895/orig/the-simpsons-hit-and-run-remake-pc-cover.jpg?v=1781086923",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "The Simpsons: Hit & Run",
    "aparelhos": [
     "tv",
     "pc"

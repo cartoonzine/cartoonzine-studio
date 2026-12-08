@@ -26,6 +26,7 @@
    "console": "web-dos",
    "players": 1,
    "core": "web",
+   "nomeBase": "Duke Nukem 3D",
    "aparelhos": [
     "tv",
     "pc"
@@ -56,6 +57,7 @@
    "console": "web-dos",
    "players": 1,
    "core": "web",
+   "nomeBase": "Abuse",
    "aparelhos": [
     "tv",
     "pc"
@@ -85,6 +87,7 @@
    "console": "web-dos",
    "players": 1,
    "core": "web",
+   "nomeBase": "Alley Cat",
    "aparelhos": [
     "tv",
     "pc"
@@ -105,6 +108,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/fc910dce7e448dcd095ffe158fccd66b.jpg",
    "console": "web-dos",
    "core": "web",
+   "nomeBase": "Heroes of Might and Magic II (fheroes2, rgc.zone)",
    "aparelhos": [
     "tv",
     "pc"
@@ -129,6 +133,7 @@
    "previewThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--jump-n-bump--previa.png",
    "console": "web-dos",
    "core": "web",
+   "nomeBase": "Jump 'n Bump",
    "aparelhos": [
     "tv",
     "pc"
@@ -161,6 +166,7 @@
    "console": "web-dos",
    "players": 1,
    "core": "web",
+   "nomeBase": "Shadow Warrior",
    "aparelhos": [
     "tv",
     "pc"
@@ -190,6 +196,7 @@
    "bannerThumb": "https://images.launchbox-app.com//184f30f9-e535-44d5-a004-a308bafb1f0c.png",
    "console": "web-dos",
    "core": "web",
+   "nomeBase": "Tyrian (OpenTyrian)",
    "aparelhos": [
     "tv",
     "pc"

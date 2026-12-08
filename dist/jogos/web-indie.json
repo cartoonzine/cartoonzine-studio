@@ -19,6 +19,7 @@
    "console": "web-indie",
    "players": 1,
    "core": "web",
+   "nomeBase": "20 Minutes Till Dawn",
    "aparelhos": [
     "tv",
     "pc"
@@ -38,6 +39,7 @@
    "bannerThumb": "https://img.itch.zone/aW1hZ2UvMTY2NTcyNC8xODAxMzM4OS5wbmc=/original/gnMLyx.png",
    "console": "web-indie",
    "core": "web",
+   "nomeBase": "Ages of Conflict",
    "aparelhos": [
     "tv",
     "pc"
@@ -57,6 +59,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/229442eceda4cc3d4dcaf1fed6e24800.png",
    "console": "web-indie",
    "core": "web",
+   "nomeBase": "Amanda The Adventurer",
    "aparelhos": [
     "tv",
     "pc"
@@ -85,6 +88,7 @@
    "console": "web-indie",
    "players": 1,
    "core": "web",
+   "nomeBase": "Among Us",
    "aparelhos": [
     "tv",
     "pc"
@@ -106,6 +110,7 @@
    "url": "https://kripken.github.io/BananaBread/cube2/bb.html",
    "console": "web-indie",
    "core": "web",
+   "nomeBase": "BananaBread",
    "aparelhos": [
     "tv",
     "pc"
@@ -136,6 +141,7 @@
    "console": "web-indie",
    "players": 1,
    "core": "web",
+   "nomeBase": "Cave Story",
    "aparelhos": [
     "tv",
     "pc"
@@ -156,6 +162,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/442465f5282183631234848d916ce365.png",
    "console": "web-indie",
    "core": "web",
+   "nomeBase": "Doom (joeheyming, classic and mods)",
    "aparelhos": [
     "tv",
     "pc"
@@ -174,6 +181,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/b0d8489c8695e1b818f8144b6813e807.png",
    "console": "web-indie",
    "core": "web",
+   "nomeBase": "meteor 60 seconds",
    "aparelhos": [
     "tv",
     "pc"

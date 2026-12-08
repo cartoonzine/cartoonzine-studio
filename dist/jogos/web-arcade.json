@@ -22,6 +22,7 @@
    "console": "web-arcade",
    "players": 1,
    "core": "web",
+   "nomeBase": "Daytona USA",
    "aparelhos": [
     "tv",
     "pc"
@@ -50,6 +51,7 @@
    "console": "web-arcade",
    "players": 2,
    "core": "web",
+   "nomeBase": "Marvel vs. Capcom 2",
    "aparelhos": [
     "tv",
     "pc"
@@ -69,6 +71,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/aba53da2f6340a8b89dc96d09d0d0430.png",
    "console": "web-arcade",
    "core": "web",
+   "nomeBase": "Street Fighter III: 3rd Strike",
    "aparelhos": [
     "tv",
     "pc"
@@ -88,6 +91,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/e92ae67e4af9da61bbb3690018fa4f1e.png",
    "console": "web-arcade",
    "core": "web",
+   "nomeBase": "Virtual On: Cyber Troopers",
    "aparelhos": [
     "tv",
     "pc"

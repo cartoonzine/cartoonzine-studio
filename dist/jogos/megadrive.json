@@ -25,7 +25,9 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/f663b8c9b8331a8c625007b4337601ec.jpg",
    "console": "megadrive",
    "players": 1,
-   "core": "segaMD"
+   "core": "segaMD",
+   "nomeBase": "Alisia Dragoon",
+   "regiao": "eu"
   }
  ]
 }

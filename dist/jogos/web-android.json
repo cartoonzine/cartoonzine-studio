@@ -23,6 +23,7 @@
    "console": "web-android",
    "players": 1,
    "core": "web",
+   "nomeBase": "angry birds 2",
    "aparelhos": [
     "tv",
     "pc"
