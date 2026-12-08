@@ -808,6 +808,7 @@
               <button class="btn principal" id="e-salvar">${alvo === 'console' ? `Salvar para todos de ${esc(nomeConsole(atual))}` : alvo === 'grupo' ? `Salvar nos ${nSel} selecionados` : 'Salvar neste jogo'}</button>
               <button class="btn fantasma" id="e-padrao" title="${alvo === 'console' ? 'Apaga o estilo deste console' : 'Tira o estilo próprio (volta a seguir o console)'}">${alvo === 'console' ? 'Voltar ao padrão' : 'Seguir o console'}</button>
               <div class="espaco"></div>
+              <button class="btn ${lupa.on ? 'principal' : 'fantasma'}" id="e-lupa" title="Lupa: janela flutuante que mostra grande a arte em foco (passe o mouse ou use Tab) · tecla U">🔍 Lupa</button>
               <button class="btn fantasma" id="e-fechar">Fechar</button>
             </div>
           </div>`;
@@ -828,6 +829,60 @@
             return Object.assign(base, { _estiloArtes: lerSelects() });
         };
         const estilosDaTela = () => alvo === 'console' ? Object.assign({}, estilos, { [atual]: {} }) : estilos;
+        // 🔍 LUPA (igual à do Link Edit): janela flutuante, arrasta pelo topo e redimensiona no canto; mostra grande a arte em foco
+        const GUARDA_LUPA_E = 'cz-lupa-estilo';
+        const lupa = (() => { try { return Object.assign({ on: false, x: 0, y: 0, w: 380, h: 520 }, JSON.parse(localStorage.getItem(GUARDA_LUPA_E) || '{}')); } catch (e) { return { on: false, x: 0, y: 0, w: 380, h: 520 }; } })();
+        const guardarLupaE = () => { try { localStorage.setItem(GUARDA_LUPA_E, JSON.stringify(lupa)); } catch (e) { /* */ } };
+        let lupaMidia = null;
+        const lupaJanela = () => {
+            let el = document.getElementById('cz-lupa-estilo');
+            if (el) return el;
+            el = document.createElement('div'); el.id = 'cz-lupa-estilo'; el.className = 'cz-lupa';
+            el.innerHTML = `<div class="cz-lupa-topo" title="Arraste para mover"><b>🔍 Lupa</b><div class="cz-lupa-modos"></div><button class="cz-lupa-x" title="Fechar (U)">✕</button></div>
+              <div class="cz-lupa-img"><img alt="" referrerpolicy="no-referrer"><video muted loop playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain" hidden></video><span class="cz-lupa-sem"></span></div>
+              <div class="cz-lupa-pe"><b class="cz-lupa-nome"></b><small class="cz-lupa-meta"></small></div>`;
+            document.body.appendChild(el);
+            const vw = window.innerWidth, vh = window.innerHeight;
+            if (!lupa.x && !lupa.y) { lupa.x = 24; lupa.y = 90; }
+            Object.assign(el.style, { left: Math.max(0, Math.min(vw - 160, lupa.x)) + 'px', top: Math.max(0, Math.min(vh - 80, lupa.y)) + 'px', width: lupa.w + 'px', height: lupa.h + 'px' });
+            el.querySelector('.cz-lupa-x').onclick = () => alternarLupaE(false);
+            const topo = el.querySelector('.cz-lupa-topo');
+            topo.addEventListener('pointerdown', (e) => {
+                if (e.target.closest('button')) return;
+                e.preventDefault();
+                const x0 = e.clientX - el.offsetLeft, y0 = e.clientY - el.offsetTop;
+                const mover = (ev) => { el.style.left = Math.max(0, Math.min(window.innerWidth - 80, ev.clientX - x0)) + 'px'; el.style.top = Math.max(0, Math.min(window.innerHeight - 40, ev.clientY - y0)) + 'px'; };
+                const fim = () => { window.removeEventListener('pointermove', mover); window.removeEventListener('pointerup', fim); lupa.x = el.offsetLeft; lupa.y = el.offsetTop; guardarLupaE(); };
+                window.addEventListener('pointermove', mover); window.addEventListener('pointerup', fim);
+            });
+            if (window.ResizeObserver) new ResizeObserver(() => { if (el.offsetWidth > 50) { lupa.w = el.offsetWidth; lupa.h = el.offsetHeight; guardarLupaE(); } }).observe(el);
+            return el;
+        };
+        const atualizarLupaE = (m, rotulo) => {
+            if (m !== undefined) lupaMidia = m ? { m, rotulo } : null;
+            if (!lupa.on) return;
+            const el = lupaJanela(), img = el.querySelector('img'), vid = el.querySelector('video'), sem = el.querySelector('.cz-lupa-sem');
+            if (!lupaMidia) { img.hidden = true; vid.hidden = true; vid.removeAttribute('src'); sem.textContent = jeuPrevia ? 'Passe o mouse numa arte' : 'Clique em 👁 Ver artes'; el.querySelector('.cz-lupa-nome').textContent = ''; el.querySelector('.cz-lupa-meta').textContent = ''; return; }
+            const md = lupaMidia.m;
+            sem.textContent = '';
+            if (/^video/.test(md.type)) {
+                img.hidden = true; vid.hidden = false;
+                if (vid.getAttribute('src') !== md.url) { vid.src = md.url; vid.play().catch(() => {}); }
+            } else {
+                vid.hidden = true; vid.pause(); vid.removeAttribute('src');
+                let u = md.url; try { const x = new URL(md.url); x.searchParams.set('maxwidth', '1280'); x.searchParams.set('maxheight', '1280'); u = x.toString(); } catch (e) { /* */ }
+                img.hidden = false; if (img.getAttribute('src') !== u) img.src = u;
+                img.onerror = () => { img.hidden = true; sem.textContent = 'a imagem não abriu'; };
+            }
+            el.querySelector('.cz-lupa-nome').textContent = lupaMidia.rotulo;
+            el.querySelector('.cz-lupa-meta').textContent = ((itemJogo && itemJogo.nome) || '') + (md.resolution ? ' · ' + md.resolution : '');
+        };
+        const alternarLupaE = (on) => {
+            lupa.on = on == null ? !lupa.on : on; guardarLupaE();
+            if (!lupa.on) { const el = document.getElementById('cz-lupa-estilo'); if (el) el.remove(); }
+            else atualizarLupaE();
+            const b = $('#e-lupa', fundo); if (b) { b.classList.toggle('principal', lupa.on); b.classList.toggle('fantasma', !lupa.on); }
+        };
         const desenharArtes = () => {
             const box = $('#e-artes', fundo);
             if (!box || !jeuPrevia) { if (box) box.innerHTML = ''; return; }
@@ -846,6 +901,10 @@
                     return `<button type="button" class="btn" data-arte="${esc(campo)}" data-k="${k}" title="${esc(a.tipos[m.type] + ' · ' + (C.REGIOES_SS[m.region || 'wor'] || m.region))}" style="padding:4px;flex-direction:column;height:auto;${ok ? 'outline:3px solid #22c55e;' : ''}">${img}<span style="font-size:11px">${fx ? '📌 ' : ''}${esc(a.tipos[m.type])} · ${esc(C.REGIOES_SS[m.region || 'wor'] || m.region || '')}</span></button>`;
                 }).join('')}</div>`;
             }).join('');
+            $$('[data-arte]', box).forEach(b => {
+                const ver = () => { const campo = b.dataset.arte; const m = (jeuPrevia.medias || []).filter(x => C.ARTES_SS[campo].tipos[x.type] && x.url)[+b.dataset.k]; if (m) atualizarLupaE(m, C.ARTES_SS[campo].rotulo + ' · ' + b.title); };
+                b.addEventListener('mouseenter', ver); b.addEventListener('focus', ver);
+            });
             $$('[data-arte]', box).forEach(b => b.onclick = () => {
                 const campo = b.dataset.arte;
                 const m = (jeuPrevia.medias || []).filter(x => C.ARTES_SS[campo].tipos[x.type] && x.url)[+b.dataset.k];
@@ -906,6 +965,7 @@
             $$('select[data-campo]', fundo).forEach(x => x.addEventListener('change', desenharArtes));
             $$('[data-soltar]', fundo).forEach(b => b.onclick = () => { if (itemJogo && itemJogo._artesFixas) { delete itemJogo._artesFixas[b.dataset.soltar]; desenhar(); } });
             $('#e-fechar', fundo).onclick = fechar;
+            $('#e-lupa', fundo).onclick = () => alternarLupaE();
             const bg = $('#e-busca-g', fundo);
             if (bg) {
                 bg.oninput = () => { buscaGrupo = bg.value; desenharListaGrupo(); };
@@ -960,13 +1020,17 @@
                 } catch (er) { /* gravar já avisou */ }
             };
         };
-        const fechar = () => { fundo.remove(); document.removeEventListener('keydown', teclas); };
-        const teclas = ev => { if (ev.key === 'Escape') fechar(); };
+        const fechar = () => { fundo.remove(); document.removeEventListener('keydown', teclas); const l = document.getElementById('cz-lupa-estilo'); if (l) l.remove(); };
+        const teclas = ev => {
+            if (ev.key === 'Escape') fechar();
+            else if ((ev.key === 'u' || ev.key === 'U') && !/^(INPUT|SELECT|TEXTAREA)$/.test((ev.target && ev.target.tagName) || '')) { ev.preventDefault(); alternarLupaE(); }
+        };
         document.addEventListener('keydown', teclas);
         fundo.addEventListener('mousedown', ev => { if (ev.target === fundo) fechar(); });
         if (alvo === 'grupo') await carregarGrupo();
         desenhar();
         document.body.appendChild(fundo);
+        if (lupa.on) atualizarLupaE(null);
     }
 
     function abrirMassa(col, caminhos) {
