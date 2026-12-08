@@ -795,10 +795,21 @@
                 <button type="button" class="btn" id="e-ver">👁 Ver artes</button></div></div>` : ''}
               ${Object.entries(C.ARTES_SS).map(([campo, a]) => {
                   const fx = alvo === 'jogo' && itemJogo && itemJogo._artesFixas && itemJogo._artesFixas[campo];
-                  return `<div class="cheio"><label class="rot">${esc(a.rotulo)}${fx ? ` · 📌 fixada: ${esc((a.tipos[fx.tipo] || fx.tipo) + ' ' + (C.REGIOES_SS[fx.regiao] || fx.regiao || ''))} <button type="button" class="btn mini" data-soltar="${campo}">soltar</button>` : ''}</label>
+                  return `<div class="cheio"><label class="rot">${esc(a.rotulo)}${a.dica ? ` <span class="dica" style="font-weight:400">— ${esc(a.dica)}</span>` : ''}${fx ? ` · 📌 fixada: ${esc((a.tipos[fx.tipo] || fx.tipo) + ' ' + (C.REGIOES_SS[fx.regiao] || fx.regiao || ''))} <button type="button" class="btn mini" data-soltar="${campo}">soltar</button>` : ''}</label>
                 <div style="display:flex;gap:6px;flex-wrap:wrap">${[0, 1, 2].map(n => `<select class="campo" data-campo="${campo}" data-n="${n}" style="flex:1;min-width:170px" aria-label="${esc(a.rotulo)} opção ${n + 1}">
                   ${opcoesDe(campo, alvo).map(([v, r]) => `<option value="${esc(v)}" ${((e[campo] || [])[n] || '') === v ? 'selected' : ''}>${n + 1}ª: ${esc(r)}</option>`).join('')}</select>`).join('')}</div></div>`;
               }).join('')}
+              <div class="cheio" style="margin-top:6px"><label class="rot">⚙️ No app (ajustes da imagem)</label>
+                <div style="display:flex;gap:6px;flex-wrap:wrap">
+                  ${[['fundoImagem', 'Fundo do topo', [['', '(sem mudar)'], ['capa', '🖼️ capa'], ['banner', '🎞️ banner (se tiver)']]],
+                     ['posFundo', 'Altura da imagem no fundo', [['', '(sem mudar)'], ['0', 'topo'], ['25', '25%'], ['50', 'meio'], ['75', '75%'], ['100', 'base']]],
+                     ['bannerSkin', 'Skin do banner', [['', '(sem mudar)'], ...C.SKINS_BANNER.map(x => [x, x])]],
+                     ['bannerFx', 'Efeito do banner', [['', '(sem mudar)'], ...C.FX_BANNER.map(x => [x, x])]]].map(([k, rot, ops]) => {
+                      const v = appAtual()[k]; const vs = v == null ? '' : String(v);
+                      return `<label style="flex:1;min-width:150px;font-size:12px">${esc(rot)}<select class="campo" data-app="${k}">${ops.map(([ov, or]) => `<option value="${esc(ov)}" ${ov === vs ? 'selected' : ''}>${esc(or)}</option>`).join('')}</select></label>`;
+                  }).join('')}
+                </div>
+                <div class="dica" style="margin-top:4px">${alvo === 'console' ? 'Vale para os jogos deste console que não têm ajuste próprio (o build aplica).' : 'Grava direto nos jogos (passa por cima do console).'}</div></div>
             </div>
             <div class="dica" style="margin-top:6px">Até 3 opções em ordem: o robô usa a 1ª que o jogo tiver; sem nenhuma, não põe essa arte (fica a que já tem, como a do SteamGridDB). ${alvo === 'jogo' ? 'Clicar numa miniatura <b>fixa</b> aquela arte neste jogo.' : 'Clicar numa miniatura a coloca como 1ª opção.'} Borda verde = o que o robô pegaria. Artes que você pôs à mão nunca são trocadas.</div>
             <div id="e-artes" style="margin-top:8px"></div>
@@ -814,6 +825,18 @@
           </div>`;
             ligar();
             desenharArtes();
+        };
+        const appAtual = () => alvo === 'console' ? ((estilos[atual] || {}).app || {}) : alvo === 'jogo' ? (itemJogo || {}) : (itemGrupo || {});
+        const lerApp = () => {
+            const o = {};
+            $$('select[data-app]', fundo).forEach(x => { if (x.value !== '') o[x.dataset.app] = x.dataset.app === 'posFundo' ? +x.value : x.value; });
+            return o;
+        };
+        const mexerApp = (it, app) => {      // grupo / jogo: grava os ajustes no próprio jogo
+            for (const [k, v] of Object.entries(app)) {
+                if (k === 'fundoImagem') { if (v === 'banner') it.fundoImagem = 'banner'; else delete it.fundoImagem; }
+                else it[k] = v;
+            }
         };
         const lerSelects = () => {
             const e = {};
@@ -978,22 +1001,26 @@
                 const btn = ev.currentTarget, e = lerSelects();
                 try {
                     if (alvo === 'console') {
-                        estilos[atual] = Object.assign({ versao: agora }, e);
+                        const app = lerApp(), antes = estilos[atual] || {};
+                        const mudouArtes = JSON.stringify(Object.keys(C.ARTES_SS).map(k => e[k] || null)) !== JSON.stringify(Object.keys(C.ARTES_SS).map(k => antes[k] || null));
+                        estilos[atual] = Object.assign({ versao: mudouArtes || !antes.versao ? agora : antes.versao }, e, Object.keys(app).length ? { app } : {});
                         await salvarEstilos(`Studio: estilo das artes de ${atual}`, btn);
                         salvoMsg = `✅ Estilo de ${nomeConsole(atual)} salvo (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada (workflow ou 05:17).`;
                     } else if (alvo === 'grupo') {
                         const cs = selDoConsole();
                         if (!cs.length) { salvoMsg = ''; const er = $('#e-erros', fundo); er.textContent = 'Marque pelo menos um jogo na lista do grupo.'; er.style.display = 'block'; return; }
-                        await salvarItens(cs, it => { if (Object.keys(e).length) it._estiloArtes = e; else delete it._estiloArtes; it._estiloArtesEm = agora; }, `Studio: estilo das artes em ${cs.length} jogos de ${atual}`, btn);
-                        itemGrupo = Object.assign({}, itemGrupo || {}, { _estiloArtes: e });
+                        const app = lerApp();
+                        await salvarItens(cs, it => { if (Object.keys(e).length) it._estiloArtes = e; else delete it._estiloArtes; it._estiloArtesEm = agora; mexerApp(it, app); }, `Studio: estilo das artes em ${cs.length} jogos de ${atual}`, btn);
+                        itemGrupo = Object.assign({}, itemGrupo || {}, { _estiloArtes: e }); mexerApp(itemGrupo, app);
                         salvoMsg = `✅ Estilo salvo nos ${cs.length} jogos selecionados (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada.`;
                     } else {
                         if (!jogo) return;
-                        const fixas = (itemJogo && itemJogo._artesFixas) || {};
+                        const fixas = (itemJogo && itemJogo._artesFixas) || {}, appJ = lerApp();
                         await salvarItens([jogo], it => {
                             if (Object.keys(e).length) it._estiloArtes = e; else delete it._estiloArtes;
                             if (Object.keys(fixas).length) it._artesFixas = fixas; else delete it._artesFixas;
                             it._estiloArtesEm = agora;
+                            mexerApp(it, appJ);
                         }, `Studio: artes escolhidas para ${(itemJogo && itemJogo.nome) || jogo}`, btn);
                         itemJogo = await estado.repo.ler(jogo).catch(() => itemJogo);
                         salvoMsg = `✅ Artes de ${(itemJogo && itemJogo.nome) || 'este jogo'} salvas (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada.`;
