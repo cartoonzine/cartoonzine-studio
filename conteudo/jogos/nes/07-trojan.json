@@ -11,5 +11,22 @@
   "_romArquivo": "07. Trojan (USA).nes",
   "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
-  "_estiloArtesEm": "2026-12-08T06:34:35.579Z"
+  "_estiloArtesEm": "2026-12-08T06:35:05.025Z",
+  "_estiloArtes": {
+    "capa": [
+      "box-2D:us"
+    ],
+    "logo": [
+      "wheel:us"
+    ],
+    "banner": [
+      "fanart:us"
+    ],
+    "video": [
+      "video:wor"
+    ],
+    "previa": [
+      "mixrbv2:us"
+    ]
+  }
 }
