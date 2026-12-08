@@ -1996,7 +1996,7 @@
     // ==================================================================
     // Adição rápida
     // ==================================================================
-    const rapido = { texto: '', previa: null, arquivos: [] };
+    const rapido = { texto: '', previa: null, arquivos: [], existentes: guardar.ler('czs-existentes') || 'trocar' };   // jogos que já existem: trocar | pular | juntar
 
     function desenharRapido() {
         const col = colecaoAtual();
@@ -2184,6 +2184,17 @@ https://archive.org/details/algum_desenho
     }
     function acharExistente(col, item) {
         if (col.tipo === 'video') { const m = C.acharMesmoVideo(estado.indice, col, item); if (m) return Object.assign({ _mc: m.motivo }, m.r); }   // 🧬 mesmo TMDB/IMDb/link/nome
+        if (col.tipo === 'jogo') {   // 🎮 mesmo arquivo de ROM (mesmo nome, com ou sem a região) = o mesmo jogo, mesmo que o nome do card tenha mudado
+            const arq = item._romArquivo || (item.links || [])[0];
+            if (arq) {
+                const daCol = estado.indice.filter(i => i.caminho.startsWith('conteudo/' + col.id + '/') && (i.lks || []).length);
+                const k = C.chaveArquivoRom(arq), k2 = C.chaveArquivoRom(arq, true);
+                const exato = daCol.find(i => i.lks.some(l => C.chaveArquivoRom(l) === k));
+                if (exato) return exato;
+                const soltos = daCol.filter(i => i.lks.some(l => C.chaveArquivoRom(l, true) === k2));
+                if (soltos.length === 1) return soltos[0];
+            }
+        }
         const alvo = C.normText(item.nome);
         const sub = col.subpasta;
         return estado.indice.find(i => i.caminho.startsWith('conteudo/' + col.id + '/') && C.normText(i.nome) === alvo && C.normText(i.versao || '') === C.normText(item.versao || '') &&
@@ -2207,6 +2218,14 @@ https://archive.org/details/algum_desenho
               <div class="espaco"></div>
               <button class="btn principal" id="r-salvar" ${ok ? '' : 'disabled'}>Salvar ${ok} ${ok === 1 ? 'item' : 'itens'}</button>
             </div>
+            ${col.tipo === 'jogo' && linhas.some(l => l.incluir && l.existente) ? `<div class="linha-acoes" style="margin-top:8px">
+              <label class="rot" for="r-existentes">🧬 ${linhas.filter(l => l.incluir && l.existente).length} já existem no Studio:</label>
+              <select class="campo" id="r-existentes" style="max-width:420px">
+                <option value="trocar" ${rapido.existentes === 'trocar' ? 'selected' : ''}>🔗 Trocar o link pelo novo (mantém capa e dados)</option>
+                <option value="pular" ${rapido.existentes === 'pular' ? 'selected' : ''}>⏭ Ignorar (só adiciona os jogos que faltam)</option>
+                <option value="juntar" ${rapido.existentes === 'juntar' ? 'selected' : ''}>➕ Juntar como cópia (fica com os dois links)</option>
+              </select>
+              <span class="dica">Os que não existem entram como jogos novos.</span></div>` : ''}
             <div class="tabela-rolagem"><table class="tabela">
               <thead><tr><th style="width:36px"><span class="sr">Incluir</span></th><th>Nome</th><th>O que é</th><th>Destino</th></tr></thead>
               <tbody>${linhas.map((l, i) => `
@@ -2230,6 +2249,8 @@ https://archive.org/details/algum_desenho
             l.incluir = !l.erros.length;
             desenharPrevia(col);
         });
+        const rEx = $('#r-existentes');
+        if (rEx) rEx.onchange = () => { rapido.existentes = rEx.value; guardar.gravar('czs-existentes', rEx.value); };
         $('#r-salvar').onclick = () => salvarRapido(col);
     }
 
@@ -2243,9 +2264,17 @@ https://archive.org/details/algum_desenho
             const porCaminho = new Map(); // dois colados com o mesmo nome viram um só
             for (const l of escolhidos) {
                 const existente = l.existente || null;
+                if (existente && col.tipo === 'jogo' && rapido.existentes === 'pular') continue;   // ⏭ já tem: não mexe
                 if (existente) {
                     const atual = porCaminho.get(existente.caminho) || C.normalizarItem(await estado.repo.ler(existente.caminho), col);
                     // juntar com um item que já existe nunca o devolve para rascunho nem troca o nome dele
+                    if (col.tipo === 'jogo' && rapido.existentes !== 'juntar' && (l.item.links || []).length) {
+                        // 🔗 trocar a fonte: só o link (e o nome do arquivo da ROM) mudam; capa, nome, dados e rascunho ficam
+                        const novo = Object.assign({}, atual, { links: l.item.links.slice() });
+                        if (l.item._romArquivo) novo._romArquivo = l.item._romArquivo;
+                        porCaminho.set(existente.caminho, novo);
+                        continue;
+                    }
                     const extra = Object.assign({}, l.item); delete extra._rascunho; delete extra._nomeDoArquivo;
                     porCaminho.set(existente.caminho, C.mesclarItem(atual, extra));
                     continue;
@@ -2260,9 +2289,13 @@ https://archive.org/details/algum_desenho
             }
             for (const [caminho, item] of porCaminho) mudancas.push({ caminho, conteudo: C.serializar(item) });
             const emRasc = escolhidos.filter(l => l.item._rascunho && !l.existente).length;
+            if (!mudancas.length) { aviso('⏭ Nada novo: todos os jogos dessa lista já estão no Studio.', 'ok'); btn.disabled = false; btn.textContent = 'Salvar'; return; }
             await gravar(mudancas, `Studio: +${mudancas.length} em ${col.nome} (adição ${rapido.arquivos.length || mudancas.length > 30 ? 'em massa' : 'rápida'}${emRasc ? ', ' + emRasc + ' como rascunho' : ''})`, btn);
             const juntados = escolhidos.filter(l => l.existente).length;
-            if (juntados) aviso(`🧬 ${escolhidos.length - juntados} novos · ${juntados} já existiam e viraram cópia (1 card no app).`, 'ok');
+            if (juntados && col.tipo === 'jogo' && rapido.existentes === 'pular') aviso(`⏭ ${escolhidos.length - juntados} jogos novos adicionados · ${juntados} que já existiam foram ignorados.`, 'ok');
+            else if (juntados) aviso(col.tipo === 'jogo' && rapido.existentes !== 'juntar'
+                ? `🔗 ${escolhidos.length - juntados} jogos novos · ${juntados} já existiam e trocaram o link (capa e dados mantidos).`
+                : `🧬 ${escolhidos.length - juntados} novos · ${juntados} já existiam e viraram cópia (1 card no app).`, 'ok');
             rapido.previa = null; rapido.texto = ''; rapido.arquivos = [];
             estado.aba = 'itens';
             desenharArea();
