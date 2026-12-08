@@ -144,7 +144,8 @@ for (const colecao of config.colecoes) {
         const recente = item._ssEm && (Date.now() - Date.parse(item._ssEm)) < REFAZER_DIAS * 864e5;
         // já buscado há pouco: só volta à fila se foi encontrado e ainda não tentou a imagem da tela de prévia
         // (ou o vídeo, que antes podia falhar calado)
-        const estiloMudou = !!(item._ssId && versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console));   // 🎨 estilo novo: refaz as artes
+        const estiloMudou = !!(item._ssId && ((versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console))
+            || (item._estiloArtesEm && item._ssEstiloJogo !== item._estiloArtesEm)));   // 🎨 estilo novo (do console ou do jogo): refaz as artes
         if (!args.refazer && recente && !estiloMudou && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
         fila.push({ caminho, colecao, item });
     }
@@ -191,19 +192,29 @@ for (const { caminho, colecao, item } of lote) {
             const bate = oficial && (porRom || limpo(oficial) === limpo(item.nome) || limpo(oficial).startsWith(limpo(item.nome)) || limpo(item.nome).startsWith(limpo(oficial)));
             if (bate) { if (oficial !== item.nome) feito.push('nome oficial: ' + oficial); novo.nome = oficial; delete novo._nomeDoArquivo; }
         }
-        const estilo = Core.estiloDoConsole(ESTILOS, item.console);
-        const m = Core.midiasScreenScraper(jeu, estilo);   // 🎨 artes no estilo escolhido para o console
-        const refazEstilo = !!(versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console));
+        const estilo = Core.estiloDoJogo(ESTILOS, item);
+        const m = Core.midiasDoJogo(jeu, ESTILOS, item);   // 🎨 artes: fixadas no jogo > estilo do jogo/grupo > estilo do console
+        const refazJogo = !!(item._estiloArtesEm && item._ssEstiloJogo !== item._estiloArtesEm);
+        const refazEstilo = refazJogo || !!(versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console));
         if (versaoEstilo(item.console)) novo._ssEstilo = versaoEstilo(item.console);
+        if (item._estiloArtesEm) novo._ssEstiloJogo = item._estiloArtesEm;
+        const escolhido = (campo) => Array.isArray(estilo[campo]) || !!(item._artesFixas && item._artesFixas[campo]);
         const base = `${colecao.id}--${Core.slugify(item.console || 'jogo')}--${Core.slugify(novo.nome)}`.slice(0, 120);
         const pegar = async (campo, media, extra, rotulo) => {
             // estilo novo: as artes que o PRÓPRIO robô pôs antes podem ser trocadas (as que você pôs à mão, nunca)
-            if (!media || !(trocavel(item[campo]) || (refazEstilo && Array.isArray(estilo[campo]) && doRobo(item[campo])))) return;
+            if (!media || !(trocavel(item[campo]) || (refazEstilo && escolhido(campo) && doRobo(item[campo])))) return;
+            if (item[campo] && media.url && doRobo(item[campo]) && item['_ssMd5_' + campo] && media.md5 === item['_ssMd5_' + campo]) return;   // já é essa arte
             if (simular) { feito.push(rotulo + ' (simulação)'); return; }
             try {
                 const arq = await baixar(media, extra);
                 if (!arq) return;
-                novo[campo] = await enviar(`${base}--${campo}.${arq.ext}`, arq.buf, arq.tipo);
+                // nome com um pedaço do md5: arte trocada = link novo (o app não fica com a imagem velha em cache)
+                const antes = item[campo];
+                novo[campo] = await enviar(`${base}--${campo}${media.md5 ? '-' + String(media.md5).slice(0, 6) : ''}.${arq.ext}`, arq.buf, arq.tipo);
+                if (antes && antes !== novo[campo] && doRobo(antes)) {        // apaga a arte velha do robô (não deixa lixo no release)
+                    for (const [n, a] of assets) if (a.browser_download_url === antes) { try { await gh('DELETE', `/repos/${repo}/releases/assets/${a.id}`); assets.delete(n); } catch (e) { /* fica */ } }
+                }
+                if (media.md5) novo['_ssMd5_' + campo] = media.md5; else delete novo['_ssMd5_' + campo];
                 feito.push(rotulo);
             } catch (e) { console.log(`  ⚠ ${rotulo}: ${e.message}`); }
         };
