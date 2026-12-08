@@ -9,7 +9,10 @@ export const Core = require('../core/studio-core.js');
 export const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export function lerConfig(raiz = RAIZ) {
-    return JSON.parse(fs.readFileSync(path.join(raiz, 'studio.config.json'), 'utf8'));
+    const config = JSON.parse(fs.readFileSync(path.join(raiz, 'studio.config.json'), 'utf8'));
+    // 🎨 estilos das artes (ajustes de imagem do app por console) — o build aplica nos jogos sem ajuste próprio
+    try { config._estilosArtes = JSON.parse(fs.readFileSync(path.join(raiz, 'estilos-artes.json'), 'utf8')); } catch (e) { /* sem arquivo */ }
+    return config;
 }
 
 export function acharColecao(config, id) {

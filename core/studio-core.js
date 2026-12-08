@@ -1397,8 +1397,8 @@
         capa:   { rotulo: '📦 Capa', tipos: { 'box-2D': 'caixa 2D', 'box-3D': 'caixa 3D', 'support-2D': 'cartucho / disco' }, padrao: ['box-2D', 'box-3D'] },
         logo:   { rotulo: '🔤 Logo', tipos: { 'wheel-hd': 'logo HD', 'wheel': 'logo', 'wheel-carbon': 'logo carbono', 'wheel-steel': 'logo metal' }, padrao: ['wheel-hd', 'wheel', 'wheel-carbon', 'wheel-steel'] },
         banner: { rotulo: '🎞️ Banner / fundo', tipos: { 'fanart': 'fanart', 'screenmarquee': 'marquee', 'sstitle': 'tela de título', 'ss': 'tela do jogo' }, padrao: ['fanart', 'screenmarquee'] },
+        previa: { rotulo: '🖼️ Imagem da tela de prévia', dica: 'aparece no banner antes do vídeo (snap) começar — ex.: a tela de título do jogo · vazio = usa o banner', tipos: { 'sstitle': 'tela de título', 'ss': 'tela do jogo', 'fanart': 'fanart', 'screenmarquee': 'marquee', 'mixrbv2': 'mix (caixa + telas)', 'box-2D': 'caixa 2D' }, padrao: ['sstitle', 'ss'] },
         video:  { rotulo: '🎬 Vídeo', tipos: { 'video-normalized': 'vídeo normalizado', 'video': 'vídeo completo' }, padrao: ['video-normalized', 'video'] },
-        previa: { rotulo: '🖼️ Imagem da tela de prévia (antes do vídeo)', tipos: { 'sstitle': 'tela de título', 'ss': 'tela do jogo', 'fanart': 'fanart', 'screenmarquee': 'marquee', 'mixrbv2': 'mix (caixa + telas)', 'box-2D': 'caixa 2D' }, padrao: ['sstitle', 'ss'] }
     };
     const REGIOES_SS = { wor: 'Mundial', us: 'EUA', eu: 'Europa', jp: 'Japão', br: 'Brasil', ss: 'ScreenScraper' };
     // padrão de fábrica: Super Nintendo usa a caixa japonesa (vertical, cabe no formato DVD); sem ela, fica a do SteamGridDB
@@ -2184,6 +2184,24 @@
      * @returns {{arquivos: Object<string,string>, fontes: object[], relatorio: object}}
      *          arquivos: caminho relativo em dist/ -> conteúdo
      */
+    /**
+     * ⚙️ Ajustes de imagem do app por console (🎨 Estilo das artes → "No app"): fundo do topo, altura da imagem,
+     * skin e efeito do banner. Só preenche o que o jogo NÃO tem (o que foi posto no jogo ou no grupo vale mais).
+     * config._estilosArtes = estilos-artes.json (lerConfig põe; no painel, o Studio põe).
+     */
+    const AJUSTES_APP = ['fundoImagem', 'posFundo', 'bannerSkin', 'bannerFx'];
+    function aplicarEstiloApp(item, colecao, config) {
+        if (!colecao || colecao.tipo !== 'jogo' || !config || !config._estilosArtes || !item.console) return item;
+        const app = (config._estilosArtes[item.console] || {}).app;
+        if (!app) return item;
+        const out = Object.assign({}, item);
+        if (app.fundoImagem === 'banner' && !out.fundoImagem && out.banner) out.fundoImagem = 'banner';
+        if (Number.isFinite(app.posFundo) && out.posFundo == null) out.posFundo = app.posFundo;
+        if (app.bannerSkin && !out.bannerSkin && SKINS_BANNER.includes(app.bannerSkin)) out.bannerSkin = app.bannerSkin;
+        if (app.bannerFx && !out.bannerFx && FX_BANNER.includes(app.bannerFx)) out.bannerFx = app.bannerFx;
+        return out;
+    }
+
     function compilarColecao(colecao, entradas, config) {
         const arquivos = {};
         const fontes = [];
@@ -2194,7 +2212,7 @@
 
         for (const { caminho, item: bruto } of entradas) {
             rel.total++;
-            const item = normalizarItem(bruto, colecao);
+            const item = aplicarEstiloApp(normalizarItem(bruto, colecao), colecao, config);
             const { erros, avisos } = validarItem(item, colecao, config);
             avisos.forEach(a => rel.avisos.push({ caminho, msg: a }));
             if (erros.length) { erros.forEach(e => rel.erros.push({ caminho, msg: e })); continue; }
@@ -2594,7 +2612,7 @@
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
         versaoDaRom, mesmoNomeEVersao,
         itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, restricaoArchive, parearArquivosArchive, chaveArquivoRom, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
-        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
+        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, aplicarEstiloApp, AJUSTES_APP, SKINS_BANNER, FX_BANNER, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,
