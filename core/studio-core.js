@@ -1398,7 +1398,7 @@
         logo:   { rotulo: '🔤 Logo', tipos: { 'wheel-hd': 'logo HD', 'wheel': 'logo', 'wheel-carbon': 'logo carbono', 'wheel-steel': 'logo metal' }, padrao: ['wheel-hd', 'wheel', 'wheel-carbon', 'wheel-steel'] },
         banner: { rotulo: '🎞️ Banner / fundo', tipos: { 'fanart': 'fanart', 'screenmarquee': 'marquee', 'sstitle': 'tela de título', 'ss': 'tela do jogo' }, padrao: ['fanart', 'screenmarquee'] },
         video:  { rotulo: '🎬 Vídeo', tipos: { 'video-normalized': 'vídeo normalizado', 'video': 'vídeo completo' }, padrao: ['video-normalized', 'video'] },
-        previa: { rotulo: '🖼️ Tela da prévia', tipos: { 'sstitle': 'tela de título', 'ss': 'tela do jogo' }, padrao: ['sstitle', 'ss'] }
+        previa: { rotulo: '🖼️ Imagem da tela de prévia (antes do vídeo)', tipos: { 'sstitle': 'tela de título', 'ss': 'tela do jogo', 'fanart': 'fanart', 'screenmarquee': 'marquee', 'mixrbv2': 'mix (caixa + telas)', 'box-2D': 'caixa 2D' }, padrao: ['sstitle', 'ss'] }
     };
     const REGIOES_SS = { wor: 'Mundial', us: 'EUA', eu: 'Europa', jp: 'Japão', br: 'Brasil', ss: 'ScreenScraper' };
     // padrão de fábrica: Super Nintendo usa a caixa japonesa (vertical, cabe no formato DVD); sem ela, fica a do SteamGridDB
