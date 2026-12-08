@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fantastic%20Dizzy%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a42a071f4e0659e59ab823a070ad12df.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/94660adf7659580d61a5a858295fb921.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1bdd95f6a5e3fba9b2de21a16c8e651a.png",
   "console": "megadrive",
   "_romArquivo": "Fantastic Dizzy (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

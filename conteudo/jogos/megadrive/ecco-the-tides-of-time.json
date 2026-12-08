@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20-%20The%20Tides%20of%20Time%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20-%20The%20Tides%20of%20Time%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bbbe0af373b4e15ef675e44180b3a321.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/33c0802ccd55c286e13ce5ea9598d710.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e724e5ad0d0df625744239ef1c60e5e8.png",
   "console": "megadrive",
   "_romArquivo": "Ecco - The Tides of Time (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

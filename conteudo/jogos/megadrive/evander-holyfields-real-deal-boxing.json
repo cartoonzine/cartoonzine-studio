@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Evander%20Holyfields%20Real%20Deal%20Boxing%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4c5249419a0e7be227e3e805de1e4a41.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/e534a36507cba361162587409598251a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5f2b9e025f05eb5399adbf5c9ddf5def.png",
   "console": "megadrive",
   "_romArquivo": "Evander Holyfields Real Deal Boxing (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

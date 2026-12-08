@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Insector%20X%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Insector%20X%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2f3920539af918665c4788b9c0841f17.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/08027f325b385cf6df38c8bf89f6ebd2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/21cb1476287433e4d32cda7f20196c6a.png",
   "console": "megadrive",
   "_romArquivo": "Insector X (JP - KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

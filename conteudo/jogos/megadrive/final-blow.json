@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Final%20Blow%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0c72b39695c189e5f63113e66e95fdcd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0395b98de9a261e0dbc630e72b6bf183.png",
   "console": "megadrive",
   "_romArquivo": "Final Blow (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

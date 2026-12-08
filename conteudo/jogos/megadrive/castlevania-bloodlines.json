@@ -1,5 +1,5 @@
 {
-  "nome": "Castlevania - Bloodlines",
+  "nome": "Castlevania : Bloodlines",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Castlevania%20-%20Bloodlines%20(US%20-%20EU)%20(Switch%20Online).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Castlevania%20-%20Bloodlines%20(US)%20(Castlevania%20Anniversary%20Collection).md",
@@ -8,9 +8,22 @@
   "capa": "https://cdn2.steamgriddb.com/grid/6dcb35fd55d25d92c4a08f67ec636059.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e9f4bcf9d56d5602c41b7ec6ab371bdc.png",
   "logo": "https://cdn2.steamgriddb.com/logo/cfe12d07973eb647d2ba40f76257ce1a.png",
+  "descricao": "No ano de 1917, o mal ameaçou se levantar novamente na Transilvânia. Uma jovem chamada Elizabeth Bartley, que foi julgada como uma bruxa e morta há séculos atrás, estava planejando ressuscitar o Príncipe das Trevas, Conde Drácula, mais uma vez.\r\n\r\nO último da linhagem dos Belmont, John Morris, e seu amigo Eric Lecarde, agora devem viajar pela Europa para o Palácio de Versalhes, na França, onde Bartley está planejando a ressurreição. E, em seu caminho, seguem os seguidores mais fortes de Drácula...",
+  "ano": 1994,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Castlevania - Bloodlines (US - EU) (Switch Online).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 40,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

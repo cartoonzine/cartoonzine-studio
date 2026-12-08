@@ -6,9 +6,22 @@
   "capa": "https://cdn2.steamgriddb.com/grid/d1f1d4a4101dca1bb9e91d21d1da37f3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4d9c8d2d7462eeeb8ca3c70e57285c71.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/38e68b65e943486cc689f7417af4df18.png",
+  "descricao": "Problemas ocorrem no reino de Dilsarl: a jovem e bela princesa Salasa foi sequestrada pelo malvado arqui-mago Balrog. O rei procura ajuda dos quatro melhores guerreiros do país. A tarefa é clara, mas não tão simples: encontre Balrog, destrua seus malignos asseclas e outros monstros que vagam pela terra e resgatem a princesa.\r\n\r\nCadash é um jogo de RPG de ação de plataforma. O jogador escolhe uma das duas classes de personagens no início do jogo: lutador ou mago. O protagonista lança seu caminho através de masmorras, atacando fisicamente ou lançando feitiços (como mago). Como em jogos de plataformas comuns, há lugares onde o jogador precisa pular, agachar ou escalar. O protagonista ganha experiência ao derrotar monstros, e seu nível aumenta ao verdadeiro estilo de RPG.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma",
+    "Jogos de RPG"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Cadash (US - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 260,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

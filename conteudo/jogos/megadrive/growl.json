@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Growl%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/44f77af6baa6df0bfc57206eaac5fb0e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/496515dec2a1c280f145f6ccb34851fb.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ba91c53141a643c6e46492fc64d8eebb.png",
   "console": "megadrive",
   "_romArquivo": "Growl (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

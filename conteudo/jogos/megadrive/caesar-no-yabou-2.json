@@ -1,14 +1,26 @@
 {
-  "nome": "Caesar no Yabou 2",
+  "nome": "Warrior of Rome II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Caesar%20no%20Yabou%202%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/dde80df92d7c87b16e7f5590a1988884.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/bc95e434ccce6fb6f5c77e387545ecb6.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5c75765a72526e13a1a511b39cc7691c.png",
+  "descricao": "Warrior of Rome II é um jogo de estratégia em tempo real semelhante ao Populous, no qual o jogador controla o Exército Romano. O jogador controla um número de unidades individuais em cada mapa, que pode ser direcionado de várias maneiras, como aproximar e atacar um alvo em particular, construir ou demolir estruturas, ou formar ou desmembrar unidades.\r\n\r\nO cenário single-player começa com César recebendo ordens de Roma para reprimir uma revolta na Ásia. Há também um modo de batalha livre para um ou dois jogadores que possui várias dezenas de mapas para escolher. Uma característica única do jogo é o sistema de menus altamente configurável. O jogador pode mover, redimensionar, reorganizar e fechar qualquer uma das diferentes janelas de informações como achar melhor.",
+  "ano": 1992,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Caesar no Yabou 2 (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1225,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Duke%20Nukem%203D%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4fcf86be9106bf001cd5c131c72c5aae.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/95b428e98d2b66a8ab324313cfc45300.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5f5c19fa671886b5f7f205d541157c1f.png",
   "console": "megadrive",
   "_romArquivo": "Duke Nukem 3D (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

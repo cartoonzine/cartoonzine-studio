@@ -8,9 +8,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/3aadde0c98d1031a4ae4b3662efc3da8.png",
   "banner": "https://cdn2.steamgriddb.com/hero/bc770297ca3e0e226277659542b9b3bd.png",
   "logo": "https://cdn2.steamgriddb.com/logo/a735af4971cfc7c1e31bc3cbe493485d.png",
+  "descricao": "Esteja preparado para o último combate, no mais distante campo de batalha espacial. Somente os &quot;Space Fighters&quot; podem lutar neste lugar, e é por isso que você está em treinamento na &quot;Universidade da Terra&quot;, com sua colega Hiromi.\r\nPor 5 dias de rigorosos testes, você manobra bicicletas aéreas altamente velozes e caças espaciais letais, e as telas são tão extraordinárias que você sentirá todas as emoções de um treinamento de verdade.\r\nDesvende todos os terrenos da Terra e as ruínas das civilizações alienígenas, atirando mísseis e lasers para destruir robôs hostis. Derrote os chefes dos inimigos e, se for preciso, adquira armas mais poderosas, reabasteça as que já estiver usando ou consiga os escudos de invencibilidade.\r\nSe você escolher corretamente as armas e manobrar com habilidade seu veículo, passará nos testes. No 6º dia começa então o grande combate espacial, seu exame final. Vença-o e o titulo de &quot;Space Fighter&quot; será todo seu.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Burning Force (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 448,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

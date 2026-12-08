@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dynamite%20Headdy%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dynamite%20Headdy%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/776934778e8c51f10f15da6e9b30e0dd.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/64eec0c3fb6b12c43f51ec9e9c773fed.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/b49732e7c77fbc9badd37b4f49960698.png",
   "console": "megadrive",
   "_romArquivo": "Dynamite Headdy (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

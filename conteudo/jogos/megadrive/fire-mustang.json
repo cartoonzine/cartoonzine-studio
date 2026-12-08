@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fire%20Mustang%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f3f55afd2d27a4d48cd60c32c607508c.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/edff941bff2b709d9aa7200cf131f06b.png",
   "console": "megadrive",
   "_romArquivo": "Fire Mustang (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

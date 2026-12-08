@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/F1%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/059a6e9eb6ca091c7606ff8db8503e73.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b5d737b4ccad070a7ccae6fa6674d1dd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9e3fc2a6d0f45c7a999ab01ebcacaf94.png",
   "console": "megadrive",
   "_romArquivo": "F1 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

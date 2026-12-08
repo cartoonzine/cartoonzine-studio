@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/El.Viento%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/El%20Viento%20(US)%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c373e94f20518c0b318b896df51816c7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/bf96708cdf085ba206fc100ee802b4bb.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4397a09c4cb35e85a293b857c53c00ca.png",
   "console": "megadrive",
   "_romArquivo": "El.Viento (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

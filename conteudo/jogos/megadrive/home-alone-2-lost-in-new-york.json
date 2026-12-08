@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Home%20Alone%202%20-%20Lost%20in%20New%20York%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Home%20Alone%202%20-%20Lost%20in%20New%20York%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/51a339ebd0d9bc0feeac66c0219a2a8b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8c7a1f6836683f36018b24078db950a2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/fe8e30aba17456a57f008c4ae55c8a39.png",
   "console": "megadrive",
   "_romArquivo": "Home Alone 2 - Lost in New York (US) (Sega Channel).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

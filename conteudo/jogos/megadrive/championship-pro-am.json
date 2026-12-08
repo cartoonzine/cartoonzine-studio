@@ -6,9 +6,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/ffb0365f3bc7cb1d28f873a76b14a6a3.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/63a6bf0ddbee3f70788a888c1447ddb6.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3959ba9bb78f63eadf2bc40c9c7d1e4e.png",
+  "descricao": "Guie seu carro de controle remoto para a vitória neste jogo de corrida. Você tem que derrotar seus 5 oponentes em 32 pistas, evitando obstáculos como poças d'água e óleo e coletando itens de bônus como melhores motores e pneus. Você também pode coletar uma variedade de armas para expulsar seus oponentes do caminho.\r\n\r\nA versão de Mega Drive é basicamente o mesmo jogo que a versão de NES com algumas pequenas mudanças, como ter 5 oponentes em vez de 3, soletrando CHAMPION ao invés de NINTENDO e com gráficos aprimorados.",
+  "ano": 1992,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Championship Pro-Am (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 603,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

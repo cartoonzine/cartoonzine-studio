@@ -5,8 +5,22 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/DJ%20Boy%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/DJ%20Boy%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/89cdf85d8f8c289ae54ad9e8c376d122.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/9d59637d4cc60029d3e9498f0d943286.png",
+  "descricao": "A garota do patinador DJ Boy foi sequestrada pelos capangas da cidade e DJ Boy é o único que pode salvar o dia. Esta conversão do arcade oferece diferentes rodadas de jogabilidade beat-em-up de rolagem lateral, cada uma com um chefão. DJ Boy é capaz de socar, chutar, combiná-los em uma voadora e socar em ambos os lados ao mesmo tempo, apertando os botões de ataque principais. Embora os visuais sejam menos rudes e amigáveis do que os contemporâneos, a dificuldade é muito implacável. DJ Boy tem apenas quatro barras de vida e quando eles se vão, o jogo acaba sem continue. Os inimigos derrotados deixam para trás moedas. No final de cada fase, as moedas podem ser trocadas por um skate, um soco mais forte ou outros itens.",
+  "ano": 1990,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "DJ Boy (EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 418,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_completadoEm": "2026-12-08"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Indiana%20Jones%20and%20the%20Last%20Crusade%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Indiana%20Jones%20and%20the%20Last%20Crusade%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ae1e42f3b06c4a52820fefaef68a0750.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9a0ee0a9e7a42d2d69b8f86b3a0756b1.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/489d2e63af438bd79fa555e00ba73e2a.png",
   "console": "megadrive",
   "_romArquivo": "Indiana Jones and the Last Crusade (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -3,9 +3,21 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/BattleWomen%20(WR).md"
   ],
+  "descricao": "BattleWomen is a runner game in which you will control three heroines: the warrior Agnes, the sorceress Flora, and the archer Kim. Each has its own abilities, and to defeat all enemies, you need to combine them, so the gameplay won't consist only of running and overcoming obstacles. There will be different enemies in the game: skeletons, orcs, elves, gargoyles, and other evil creatures! Each of them requires a unique approach to defeating them. All the battles in the game will be on the move, but you are limited by time, so to think of the strategy, you will have to make decisions instantly.",
+  "ano": 2024,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula com rolagem"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "BattleWomen (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 563130,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

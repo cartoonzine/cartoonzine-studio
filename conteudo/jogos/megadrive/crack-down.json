@@ -8,9 +8,22 @@
   "capa": "https://cdn2.steamgriddb.com/grid/b9d5bc78f84e070f6c88f1ab4b967c54.png",
   "banner": "https://cdn2.steamgriddb.com/hero/956685427c5cd9dcb04f784272727336.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/9eeb3f3e5c71e45bdb37dcf1af09c76d.png",
+  "descricao": "Ben e Andy, os dois melhores agentes do Serviço Especial, aceitaram uma missão muito perigosa: eliminar a qualquer custo Mr. K e seu Sistema de Vida Artificial. O maligno Mr. K planeja acabar com todo e qualquer tipo de vida na Terra e para isso passou os últimos anos desenvolvendo terríveis robôs.\nOs dois agentes deverão destruir as instalações inimigas colocando bombas em lugares estratégicos e fazendo o possível para escapar antes da detonação.\nAs bases inimigas são fortemente guardadas e repletas de perigosas armadilhas.\nEstamos no século XXI e guerras entre homens e maquinas já não são mais uma raridade. Porém, este parece ser o confronto final. A missão é muito arriscada, mas se Ben e Andy não forem capazes de combater a destruição, quem sera?",
+  "ano": 1991,
+  "generos": [
+    "Tiro",
+    "Tiro / Tiro em 3ª pessoa"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Crack Down (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 257,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

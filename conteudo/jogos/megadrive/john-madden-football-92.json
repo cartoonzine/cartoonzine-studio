@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/John%20Madden%20Football%2092%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4189cf4dcdd1ecfebef652ec15e98fc0.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/da838feef62f47caf56ace851579d71b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e07ed2fe918ebcd1cedda9dcafdcd409.png",
   "console": "megadrive",
   "_romArquivo": "John Madden Football 92 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

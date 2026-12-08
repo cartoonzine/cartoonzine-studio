@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/International%20Superstar%20Soccer%20Deluxe%20(EU%20-%20BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cf5b6f0e6477c48793e51e4f31e0cdb9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6e98a07774134cd7335ad075d05c464a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/24df2ddc8f842b2c2047d7a6088f2845.png",
   "console": "megadrive",
   "_romArquivo": "International Superstar Soccer Deluxe (EU - BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

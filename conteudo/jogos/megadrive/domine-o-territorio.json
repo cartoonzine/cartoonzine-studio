@@ -1,10 +1,23 @@
 {
-  "nome": "Domine o Territorio",
+  "nome": "Domine o território",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Domine%20o%20Territorio%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "descricao": "Exploda seus adversários!\r\nMas cuidado para não explodir os itens, eles podem ser úteis!\r\nJogo de labirinto inspirado no modo batalha da franquia Bomberman. O game não foi vendido em mídia física, mas lançado apenas na memória de alguns modelos do console Mega Drive vendidos no Brasil, como o Sega TecToy Super Mega Drive 3 com 71 jogos na memória. Jogo lançado exclusivamente no Mega Drive.",
+  "ano": 2005,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Domine o Territorio (BR) (Mega Drive 4).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 189114,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_completadoEm": "2026-12-08"
 }

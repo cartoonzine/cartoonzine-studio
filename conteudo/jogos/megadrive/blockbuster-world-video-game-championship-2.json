@@ -1,13 +1,25 @@
 {
-  "nome": "Blockbuster World Video Game Championship 2",
+  "nome": "Blockbuster World Video Game Championship II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Blockbuster%20World%20Video%20Game%20Championship%202%20(US).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/1dd31e651b9375b6644ddf233f603434.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f65db7f64014f6f77ba9ee31e7ab0dd6.jpg",
+  "descricao": "Blockbuster World Video Game Championship II é um cartucho especial utilizado, como o nome sugere, pro segundo Blockbuster World Video Game Championship (Campeonato Mundial de Video Game da Blockbuster), realizado em filiais da Blockbuster. Foi construído pela Acclaim para unidades norte-americanas do Sega Mega Drive e contém versões diluídas do &quot;NBA Jam Tournament Edition&quot; e &quot;Judge Dredd&quot;.\r\n\r\nO evento foi organizado em 1995, dividindo concorrentes em categorias - aqueles com menos de 13 anos, e aqueles com idade igual ou superior a 14 anos. Os jogadores podiam escolher entre o console da Sega ou o SNES da Nintendo (que tinha um cartucho diferente - um produzido pela Rare com &quot;Donkey Kong Country&quot;). Cada loja Blockbuster na América do Norte realizou o evento entre 14 de junho e 9 de julho, produzindo &quot;campeões das lojas&quot;, que então avançariam para rodada seguinte em agosto, definido na sede da GamePro em San Francisco. Apesar do nome, não era realmente um &quot;campeonato mundial&quot;.\r\n\r\nEste cartucho do Mega Drive é excepcionalmente raro, não apenas porque apenas um punhado foi produzido, mas, ao contrário de sua contraparte SNES que poderia ser ganho pelos participantes, o cartucho da Acclaim foi ordenado a ser destruído após o uso. Independentemente disso, muitos cartuchos apareceram na internet, e os mais recentes foram vendidos em leilão por mais de 2000 dólares.",
+  "ano": 1995,
+  "generos": [
+    "Compilação"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Blockbuster World Video Game Championship 2 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1026,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dynamite%20Duke%20(WR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dynamite%20Duke%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ccf54eae829ac0611564596a3d2d79f4.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/b63a608935c28230d01549f50bf0c5f4.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3a7f1ac4ac4e326a8323b430271537c6.png",
   "console": "megadrive",
   "_romArquivo": "Dynamite Duke (WR) (Rev-A).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

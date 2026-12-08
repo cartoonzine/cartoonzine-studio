@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Go%20Net%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/49e6f7069cb5b68b1185a1030f531ece.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/df5fb19779700946f9dc474e7a03756b.png",
   "console": "megadrive",
   "_romArquivo": "Go Net (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

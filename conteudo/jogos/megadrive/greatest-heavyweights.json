@@ -5,8 +5,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Greatest%20Heavyweights%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Greatest%20Heavyweights%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/140ba508dddc2c07f28167256535bcfe.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b681aa7dccaaa3d31a114676795c31bf.png",
   "console": "megadrive",
   "_romArquivo": "Greatest Heavyweights (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

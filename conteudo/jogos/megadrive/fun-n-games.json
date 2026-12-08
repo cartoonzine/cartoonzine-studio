@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fun%20n%20Games%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fun%20n%20Games%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/422a154f3c420668db260ab1c731129e.png",
   "console": "megadrive",
   "_romArquivo": "Fun n Games (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

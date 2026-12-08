@@ -6,9 +6,22 @@
   "capa": "https://cdn2.steamgriddb.com/grid/fa3ba3bea70d9299375a387b376856b6.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/29b97ecc5839e61efb7bdc25e979d8c6.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/523b756b3f9ac7193d32cc5ce3b6d4a7.png",
+  "descricao": "Curse é um básico shoot 'em up de rolagem horizontal, um dos primeiros lançados para o Mega Drive, onde um piloto pilota um caça espacial através de ambientes mortais, como uma selva mutante, uma cidade em ruínas e um vulcão subterrâneo. O jogo apresenta cinco fases, e em vários pontos em cada fase, um chefão aparece, que deve ser destruído para continuar.\r\n\r\nHá uma variedade de power-ups de armas para coletar, cada uma com três níveis de poder. Há um tiro espalhado que pode cobrir quase toda a tela, uma bomba que explode em estilhaços quando se conecta, e um tiro largo que pode passar por obstáculos ambientais. Há também mísseis teleguiados, bombas inteligentes, aceleradores e uma opção que pode ser colocada em qualquer lado da nave. A nave também tem um escudo que pode absorver dano de balas menores, o que significa que pode levar alguns golpes antes de explodir, a menos que seja atingido por uma nave inimiga, parte da paisagem ou algumas armas inimigas especiais que simplesmente ignoram o escudo.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Curse (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 150,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

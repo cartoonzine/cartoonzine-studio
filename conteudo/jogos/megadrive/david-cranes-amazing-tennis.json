@@ -1,13 +1,25 @@
 {
-  "nome": "David Cranes Amazing Tennis",
+  "nome": "David Crane's Amazing Tennis",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/David%20Cranes%20Amazing%20Tennis%20(US).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/083d474d63ff8e087df51211e3d11ee1.png",
   "logo": "https://cdn2.steamgriddb.com/logo/f4893c0c471365ec6b19eff5b107b3fa.png",
+  "descricao": "Um jogo de tênis com um modo de exibição e um de torneio. No modo de exibição mano a mano, o jogador pode escolher seu oponente (com os oponentes de melhor classificação sendo melhores que os de menor classificação). O modo de torneio permite que 16 jogadores diferentes compitam para se tornar o campeão. Ambos os modos podem ser jogados em quadras de grama, piso duro ou de saibro. O jogador também pode escolher se quer ser um jogador de tênis canhoto ou destro.\n\nDurante o jogo, quem estiver servindo a bola estará mais perto da tela. Os jogadores poderão usar topspin, executar &quot;deixadinhas&quot;, fazer voleios, chapéus, cortes e smashes, e decidir entre um saque duro ou suave para manter o oponente fora de equilíbrio.\n\nEmbora o jogo contenha jogadores fictícios, é endossado pela Foot Locker.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Tênis"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "David Cranes Amazing Tennis (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 532,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

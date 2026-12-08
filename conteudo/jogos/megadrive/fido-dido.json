@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Fido%20Dido%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f97cdfa4dd4d65517f164ea65fe9dd12.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e29dd4f67cb75f88e798af418aaa16e1.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e025b5159bba8890d4f936973d0bcb2f.png",
   "console": "megadrive",
   "_romArquivo": "Fido Dido (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

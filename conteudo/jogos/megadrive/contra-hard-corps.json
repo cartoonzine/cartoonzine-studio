@@ -1,5 +1,5 @@
 {
-  "nome": "Contra - Hard Corps",
+  "nome": "Contra : Hard Corps",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Contra%20-%20Hard%20Corps%20(US%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Contra%20-%20Hard%20Corps%20(US)%20(Genesis%20Mini).md",
@@ -9,9 +9,22 @@
   "capa": "https://cdn2.steamgriddb.com/grid/21a0cf0088e7e13ca2a8ee316ed1ed2e.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6d8baf465e25dcb5f546646ee3f9c000.png",
   "logo": "https://cdn2.steamgriddb.com/logo/919635985f213275b60878669bba0be0.png",
+  "descricao": "Uma facção militar criminosa roubou uma célula alienígena remanescente da Alien War ocorrida no último game da franquia, Contra III, e planeja com ela ressuscitar e clonar um alien chamado Red Falcon, o mais perigoso ser que já existiu. Assim, o jogador é apresentado então aos Hard Corps, uma organização militar de defesa terrestre que conta com quatro soldados altamente treinados em técnicas e operações especiais de contenção alienígena e, na pele de um deles, deverá passar por diversas e dificílimas etapas de modo a impedir que os criminosos consigam realizar seus planos, algo que pode colocar o planeta inteiro em perigo.",
+  "ano": 1994,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Contra - Hard Corps (US - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 69,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

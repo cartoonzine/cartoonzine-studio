@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Game%20Panic%202%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ddcdb2c9da63c62ce6e345abe03af799.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/635cfe7980508d209991b4fdced58ab4.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/4e57f0fc3a582356d750d046f59efe7f.png",
   "console": "megadrive",
   "_romArquivo": "Game Panic 2 (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

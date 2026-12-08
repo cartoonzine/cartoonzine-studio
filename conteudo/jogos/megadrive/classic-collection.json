@@ -6,9 +6,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/6c27c04fe5d1327f5e246648f7d31e41.png",
   "banner": "https://cdn2.steamgriddb.com/hero/14c3eb8771891efffb837717ea96a8c9.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5a0948634378d18b07e1615c0f953076.png",
+  "descricao": "Uma coleção de quatro jogos em um único cartucho, selecionável a partir de um menu no jogo. Os jogos incluídos são:\r\n\r\n1. Alex Kidd in the Enchanted Castle\r\n2. Altered Beast\r\n3. Flicky\r\n4. Gunstar Heroes",
+  "ano": 1994,
+  "generos": [
+    "Compilação"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Classic Collection (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 18374,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

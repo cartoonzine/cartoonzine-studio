@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Goofys%20Hysterical%20History%20Tour%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7b88bb2005e447604d8687ad0f0bb919.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/5bf73f0ab50f712f61880e1254f1b723.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/240f73d926897aea1692eac5c5bd3cd6.png",
   "console": "megadrive",
   "_romArquivo": "Goofys Hysterical History Tour (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

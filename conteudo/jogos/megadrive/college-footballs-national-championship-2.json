@@ -1,12 +1,24 @@
 {
-  "nome": "College Footballs National Championship 2",
+  "nome": "College Football's National Championship II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/College%20Footballs%20National%20Championship%202%20(US).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/981fd7c028f317b93fed80950f62cb50.png",
+  "descricao": "Esta é a continuação do &quot;College Football's National Championship&quot; com a mesma engine de jogo de antes, que é essencialmente um clone do &quot;NFL Football starring Joe Montana&quot;.\r\n\r\nAinda tem o conjunto padrão de modos, como Exibição, Torneio e Temporada e listasgens atualizadas das melhores faculdades da época, refletindo a temporada de 1994. Existem 32 equipes com cinco adicionadas a esta versão (Wisconsin, Carolina do Norte, Estado do Colorado, Oregon e Estado de Washington), no entanto, para adicionar essas escolas, outras cinco foram retiradas que estavam no jogo anterior (Estado de San Diego, Pitt, LSU, Arkansas e Houston). Também acompanha 19 estatísticas diferentes, juntamente com autênticas jogadas ofensivas e defensivas atribuídas a cada equipe.\r\n\r\nEle também possui um backup de bateria para acompanhar as estatísticas e salvar jogos, além da capacidade de permitir que quatro jogadores diferentes compitam usando multi-tap. Há também novos efeitos de som adicionados a esta versão com o locutor da versão anterior removido desta.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "College Footballs National Championship 2 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1037,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

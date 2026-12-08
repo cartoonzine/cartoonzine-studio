@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dune%202%20-%20The%20Battle%20for%20Arrakis%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4774165006b1b56612265a02b527a12d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9f369b3d166fd7623b321cfe91ca4c9f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b236c744e94e72c48bb073c1e1fe4417.png",
   "console": "megadrive",
   "_romArquivo": "Dune 2 - The Battle for Arrakis (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

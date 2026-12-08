@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Frogger%20(US)%20(Rev-1).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Frogger%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2241a3a0b24471b74968ce9224785975.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ecf3a02f5ddebd103faadb6c9ae0ad1f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c91df118299b677e145f4504e088ca15.png",
   "console": "megadrive",
   "_romArquivo": "Frogger (US) (Rev-1).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Earthworm%20Jim%202%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Earthworm%20Jim%202%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c291ae7e6d21319d256897bb42d52af8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fe7212d1ad2166e6366228e01e1a258e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d616a8d3d6f93b0347f1faad28124948.png",
   "console": "megadrive",
   "_romArquivo": "Earthworm Jim 2 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

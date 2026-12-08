@@ -6,9 +6,22 @@
   "capa": "https://cdn2.steamgriddb.com/grid/0be7a091252e36e2e42838b9ac58ca38.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4016a6495c54271733743f1f86e898c2.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/a8d270c32b2b86a79ae2bddaf14f02ee.png",
+  "descricao": "Os comandantes Berry D. Mayers e Lori Bergin estavam retornando de uma bem sucedida missão em Urânia. Eles traziam importantes informações que são necessárias para a defesa da Terra quando, de repente, foram atacados pelas forças de Barrax. Última mensagem recebida: &quot;...capacidade de se tornar invisível por um período limitado de tempo... claridade enorme vindo em nossa direção...&quot;\r\nUma enorme fonte de energia foi identificada no local do ataque e agora ela está se deslocando para Terrânia. Acredita-se que os comandantes estejam presos no interior deste planeta.\r\nEntretanto, Terrânia possui radares precisos e, por isto, nesta missão só poderá ir um único piloto que deverá valer por muitos. Treine a pontaria, pois nenhum dos seus disparos poderá ser desperdiçado. Se isto acontecer, não somente a sua vida correrá perigo, mas também o futuro de nosso planeta. Boa sorte!",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Battle Squadron (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 338,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

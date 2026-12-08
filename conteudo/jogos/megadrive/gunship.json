@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gunship%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a46ad3d999d07127565a518830228e30.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/0ee5d40f91210fb9676b36ec6d7d3fa8.png",
   "console": "megadrive",
   "_romArquivo": "Gunship (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

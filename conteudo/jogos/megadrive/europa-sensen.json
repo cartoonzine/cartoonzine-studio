@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Europa%20Sensen%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5ad2692c91c9202a06e0ae476b33ccb4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7e9336d5d2c0e71815af5c4a4f702281.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/2c25e22fb0a5e12a0ec534db84ba4b1d.png",
   "console": "megadrive",
   "_romArquivo": "Europa Sensen (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

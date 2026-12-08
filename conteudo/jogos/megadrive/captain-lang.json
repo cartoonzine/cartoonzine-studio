@@ -1,14 +1,27 @@
 {
-  "nome": "Captain Lang",
+  "nome": "High Seas Havoc",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Captain%20Lang%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/1ca15c4a61d645e489c7fb09e773fb6f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/bd97d45d577a3870b66233f261c60ba2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/c9ce1073ab925d72782e22228ac4e2b7.png",
+  "descricao": "Havoc é um jovem viajante e caçador de tesouros, que vagueia pelos mares com seu companheiro de tripulação Tide. Um dia, ele encontra uma garota inconsciente na praia. Ela diz a Havoc que seu nome é Bridget, e que ela tem um mapa do tesouro que leva à localização de Emeralda, o lendário tesouro com poder único. Mas o malvado pirata Bernardo sequestrou Bridget e Tide e roubou o mapa do tesouro. Havoc tem que resgatar seus amigos e pegar o mapa de volta! Este é um jogo de ação em plataforma. Havoc pode rolar, pular e atacar inimigos enquanto pula ou simplesmente pular sobre eles. Ele também pode coletar vários itens e abrir baús de tesouro no caminho.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma",
+    "Aventura"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Captain Lang (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 18391,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

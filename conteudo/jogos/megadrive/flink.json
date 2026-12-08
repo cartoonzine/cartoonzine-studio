@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Flink%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6a923382c8c5696a76af7a604937de28.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/02d1c57bee2e1f4096c95c7b1f9f4238.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3a8fcf2a8e88e290cf69a9b95726187a.png",
   "console": "megadrive",
   "_romArquivo": "Flink (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

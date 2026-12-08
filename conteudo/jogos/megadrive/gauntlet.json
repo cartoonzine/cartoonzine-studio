@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gauntlet%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9a890c60993e189512a1316fee17b963.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a584750e807e73159a3ec38cf03ec65f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/eff7451f28530f1defbd5e78bb67a742.png",
   "console": "megadrive",
   "_romArquivo": "Gauntlet (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

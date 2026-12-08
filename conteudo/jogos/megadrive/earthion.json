@@ -26,8 +26,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Earthion%20(US)%20(Ver-5.3.0%20-%20Fix).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Earthion%20(US)%20(Ver-5.3.0).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1382980e32116c861245fd5ac9820dc2.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/94c52c22e9daa36a5c8da95c2a3575d1.png",
   "console": "megadrive",
   "_romArquivo": "Earthion (BR) (1.8.0).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

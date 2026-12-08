@@ -1,13 +1,24 @@
 {
-  "nome": "Chelnov",
+  "nome": "Atomic Runner",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chelnov%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/6ff8a25b0b39eaa129cfab5739d3eff0.png",
   "logo": "https://cdn2.steamgriddb.com/logo/092cb2cdeefc8741fd846537bcf23044.png",
+  "descricao": "O protagonista é o Atomic Runner, filho de um cientista, que usa um traje cibernético muito parecido ao de Samus Aran, do jogo Metroid.\r\n\r\nNa concepção original, como Chelnov, ele era um minerador que sofreu envenenamento radioativo e ganhou diversos poderes especiais. Interessante é que a palavra Chelnov é muito semelhante a Chernobyl, e o símbolo da foice e martelo chegam a aparecer no jogo. O presidente da Data East porém desmentiu qualquer referência, afirmando que Chelnov era primo de Karnov",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Chelnov (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 272,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

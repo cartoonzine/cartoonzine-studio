@@ -6,9 +6,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/a5b7343f3b6103bbc8b57f6158b561e7.png",
   "banner": "https://cdn2.steamgriddb.com/hero/7684e5225ab986f6b32ed950eec5621d.png",
   "logo": "https://cdn2.steamgriddb.com/logo/31ea4d7f6224981d94a3c33b0a028a7c.png",
+  "descricao": "Guie uma equipe de até seis soldados através de 72 fases de combate neste híbrido de ação/estratégia top-down, melhor pensado como cruzamento de &quot;Lemmings&quot; com &quot;Commando&quot; com &quot;Dune 2&quot;. Os personagens são controlados indiretamente usando o cursor, enquanto você ativa cada soldado ou grupo deles, os destacando, você movê-los para um ponto específico ou para que eles disparem armas contra um inimigo. Você também pode retirar granadas ou foguetes, que podem ser usados para destruir grupos de inimigos, edifícios ou alguns veículos.\r\n\r\nCada missão tem um objetivo específico, e alguns veículos como os tanques que tornam as coisas mais fáceis ao serem usados. Suas tropas podem atravessar a água, mas não podem disparar dentro dela, então encontrar e controlar as pontes é muitas vezes crucial. Você pode usar o arranjo de árvores para encontrar esconderijos para disparar, e deve estar atento aos soldados da CPU também fazendo isso.",
+  "ano": 1994,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Cannon Fodder (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 241,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

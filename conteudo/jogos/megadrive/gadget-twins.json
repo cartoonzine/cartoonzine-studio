@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gadget%20Twins%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d49970497df5c89db687dcba8271ac82.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/14006af3fe7bec64d189b3f4a8bc2002.png",
   "console": "megadrive",
   "_romArquivo": "Gadget Twins (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

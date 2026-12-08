@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fastest%201%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ce318a95c6aa246785a8eb7bfabe8ed9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4a7ed3c9a315fe944cebda3bbfd5a38e.png",
   "console": "megadrive",
   "_romArquivo": "Fastest 1 (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

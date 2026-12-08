@@ -1,11 +1,22 @@
 {
-  "nome": "Crude Buster",
+  "nome": "Two Crude Dudes",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Crude%20Buster%20(JP).md"
   ],
+  "descricao": "Há vinte anos, a cidade de Nova Iorque sofria um poderoso ataque nuclear. No presente, um cientista resolve colocar suas mutações nas ruas, mas dois cruéis lutadores de rua não deixarão que a invasão tenha êxito. A jogabilidade envolve progredir lateralmente na tela e confrontar os inimigos: você poderá desferir socos e chutes, saltar e agarrar objetos para arremessar contra os inimigos e facilitar a batalha. Serão seis fases de muita ação onde os jogadores precisarão vencer todos os inimigos para avançar ao próximo estágio.",
+  "ano": 1992,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Crude Buster (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 382,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

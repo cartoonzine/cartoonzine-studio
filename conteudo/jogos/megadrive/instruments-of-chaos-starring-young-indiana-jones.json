@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Instruments%20of%20Chaos%20Starring%20Young%20Indiana%20Jones%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d8e4d45544e5cb01cc751a678721abcf.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7a687b49105524f6ae84e390438fe3c4.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ed5cab5905d19e283c32f333149b026b.png",
   "console": "megadrive",
   "_romArquivo": "Instruments of Chaos Starring Young Indiana Jones (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

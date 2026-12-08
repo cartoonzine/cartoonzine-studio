@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Family%20Feud%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/58b8a630993d6bac4498d7795f243978.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/af08bbe15d16f13890311c1d03971440.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a31d148e20763c180ccdde0f6b9829da.png",
   "console": "megadrive",
   "_romArquivo": "Family Feud (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

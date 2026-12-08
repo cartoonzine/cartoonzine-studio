@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Jeopardy!%20-%20Deluxe%20Edition%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/236d00f3a5a6d4acd9842c3fdaabac89.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3bf204d1eadfa220e00c20a104612df1.png",
   "console": "megadrive",
   "_romArquivo": "Jeopardy! - Deluxe Edition (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

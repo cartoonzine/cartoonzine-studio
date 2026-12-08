@@ -1,5 +1,5 @@
 {
-  "nome": "Bubba N Stix",
+  "nome": "Bubba 'N' Stix",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bubba%20N%20Stix%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bubba%20N%20Stix%20(US).md"
@@ -7,9 +7,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/befbe1ccbb7e39ce2434c497731172a6.png",
   "banner": "https://cdn2.steamgriddb.com/hero/65684369725be7c63a49221213a928e6.png",
   "logo": "https://cdn2.steamgriddb.com/logo/4c32296316cec19d27f62e4e8db15430.png",
+  "descricao": "Bubba é um despreocupado entregador de animais para o zoológico local aqui na Terra. Um dia, ao fazer sua rotina diária, Bubba é sequestrado por um alienígena que planeja entregá-lo juntamente com vários outros alienígenas em seu zoológico. No caminho de volta ao seu planeta natal, a nave espacial alienígena perde o controle e quebra dando a oportunidade para Bubba, os outros estrangeiros e Stix (um alienígena galho senciente) escaparem. Bubba e Stix se tornam amigos e começam sua jornada para casa. Agora estão em um planeta alienígena, onde as coisas são um pouco diferentes do que eram na Terra. Assuma o controle de Bubba enquanto ele usa o Stix como uma ferramenta de resolução de enigmas (incluindo uma arma), enquanto tentam encontrar um caminho de volta para casa. Você terá que resolver enigmas incompreensíveis e lutar contra todos os tipos de alienígenas loucos. Se você está planejando voltar para a Terra, você terá que ter reflexos rápidos e poder pensar rápido e às vezes de outra forma.\r\n\r\nO jogo consiste em cinco fases que variam em termos de gráficos, música e tipo de quebra-cabeças que precisam ser resolvidos. No caminho, Bubba irá encontrar pequenas gotas e outros alienígenas que, após cada fase, são adicionados e de acordo com quantos deles forem coletados, o jogador recebe segundos adicionais na fase bônus.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Bubba N Stix (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 476,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

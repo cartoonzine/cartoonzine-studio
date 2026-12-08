@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Ghostbusters%20-%20Special%20Edition%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/17a773d9cff30d56377090824d54eb57.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b18d304d7a09e977430ae50ebc03056d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/73e7f14ef1c72a29badba7d3852994c5.png",
   "console": "megadrive",
   "_romArquivo": "Ghostbusters - Special Edition (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

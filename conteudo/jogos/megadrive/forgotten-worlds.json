@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Forgotten%20Worlds%20(WR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Forgotten%20Worlds%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e991fdd1385aee014e253a2937aa76f5.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/93f97410020f1aeb261aa376df54f44d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7a15f2c706072346e7638d0ed6de09eb.png",
   "console": "megadrive",
   "_romArquivo": "Forgotten Worlds (WR) (Rev-A).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

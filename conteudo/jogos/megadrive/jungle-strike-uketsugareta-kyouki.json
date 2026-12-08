@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Jungle%20Strike%20-%20Uketsugareta%20Kyouki%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/10f39dba81ce772b450e776e718ccff3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c994a9b0029e3f2dab7cdd694cb2f47b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6b72ae1b07bcd7ac94b68f62d7cf4d8b.png",
   "console": "megadrive",
   "_romArquivo": "Jungle Strike - Uketsugareta Kyouki (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Grind%20Stormer%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3eda4e98f4730884a27a25a1a3ca84ff.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5e9e93a0cea3699c24761c68c30b6362.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4eb269bdf2d3fb361eb837c219d26eac.png",
   "console": "megadrive",
   "_romArquivo": "Grind Stormer (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

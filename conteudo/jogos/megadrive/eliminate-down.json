@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Eliminate%20Down%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8bf4a53328f265bbf141fced6396bd01.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/6d1faa0297d99cef679e5cc3f3d3b59c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4d9070e4ecdc4e479b08bc7c12db6641.png",
   "console": "megadrive",
   "_romArquivo": "Eliminate Down (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

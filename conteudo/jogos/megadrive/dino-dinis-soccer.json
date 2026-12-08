@@ -1,10 +1,24 @@
 {
-  "nome": "Dino Dinis Soccer",
+  "nome": "Dino Dini's Soccer",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dino%20Dinis%20Soccer%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ca9b68d44a0358d7df1d873c659345c5.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/bfeb001eb5a0b3162d945f1b9cdcb912.png",
+  "descricao": "Embora este jogo de futebol seja baseado no &quot;Goal&quot;, ele apresenta um método de controle muito diferente, com a bola colada ao pé para facilitar a corrida com a bola. O jogo é visto de cima e jogado para cima e para baixo no campo, sem a opção de gol da esquerda para a direita. Os jogos podem ter entre 2 e 20 minutos, e o scanner que mostra as posições dos jogadores do resto do campo pode ser movido, redimensionado ou desativado.\r\n\r\nO jogo apresenta uma variedade de torneios, incluindo a Copa do Mundo e suas eliminatórias, e o Campeonato Europeu, ou partidas individuais, bem como a possibilidade de configurar uma liga ou copa de acordo com suas próprias especificações. Apenas equipes internacionais estão incluídas, embora seus nomes possam ser personalizados. Ao contrário da maioria dos jogos de futebol da época, as etnias dos jogadores são representadas com precisão.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "console": "megadrive",
   "_romArquivo": "Dino Dinis Soccer (EU).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 677,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_completadoEm": "2026-12-08"
 }

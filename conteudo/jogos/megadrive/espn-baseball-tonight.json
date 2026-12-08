@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/ESPN%20Baseball%20Tonight%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9803c80e82445d250613c68d2af61d9d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5887f8760164b5479d3ee9286057183d.png",
   "console": "megadrive",
   "_romArquivo": "ESPN Baseball Tonight (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

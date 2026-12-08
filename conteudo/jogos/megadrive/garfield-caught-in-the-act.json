@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Garfield%20-%20Caught%20in%20the%20Act%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/87a26397c8678c92154f1c651abed4c0.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ba7f37bc0d1e3171a2f832a4b4f5ece2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/33ef959b91093b5848efb4859187be24.png",
   "console": "megadrive",
   "_romArquivo": "Garfield - Caught in the Act (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

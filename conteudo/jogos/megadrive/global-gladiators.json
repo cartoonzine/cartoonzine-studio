@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Global%20Gladiators%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b538387a34738d976fecba4f73c0ec1d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8e6f51cf2520f6124d2f8b2ca34fb714.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c3ff09971aeb78b17e11ffa70fae8684.png",
   "console": "megadrive",
   "_romArquivo": "Global Gladiators (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

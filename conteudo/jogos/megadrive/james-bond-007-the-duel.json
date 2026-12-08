@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/James%20Bond%20007%20-%20The%20Duel%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/James%20Bond%20007%20-%20The%20Duel%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/26d23256fb6fae3033b3567a07b25bea.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ed956bfb0106a30ad63434f487922f00.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/16a81d9d2b9b2114a138e3a0ceaae7ff.png",
   "console": "megadrive",
   "_romArquivo": "James Bond 007 - The Duel (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

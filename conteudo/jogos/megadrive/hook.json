@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hook%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hook%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/85582a8c9ad0b0a0f99cbe219a073187.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/75ea6c4782bcc53ca0e23347dc0dbbfd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/58598c86145388889ea0e48f993c78f0.png",
   "console": "megadrive",
   "_romArquivo": "Hook (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

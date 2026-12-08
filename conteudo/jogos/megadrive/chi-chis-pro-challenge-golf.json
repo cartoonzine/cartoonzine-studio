@@ -1,12 +1,24 @@
 {
-  "nome": "Chi Chis Pro Challenge Golf",
+  "nome": "Chi Chi's Pro Challenge Golf",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chi%20Chis%20Pro%20Challenge%20Golf%20(US).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/b3006ca425b255708df6ec64e2ca7152.jpg",
+  "descricao": "Top Pro Golf 2 é a sequela do jogo de golfe da Soft Vision, &quot;Top Pro Golf&quot;, lançado em 1993 para o Sega Mega Drive. Ao contrário de sua prequela, este jogo foi lançado fora do Japão como &quot;Chi Chi's Pro Challenge Golf&quot;.\r\n\r\nChi Chi's Pro Challenge Golf é um jogo de golfe com Juan &quot;Chi Chi&quot; Rodriguez. Possui opções que permitem match play, stroke play e torneio. O jogador também pode optar por jogar contra diferentes níveis de oponentes, cujas habilidades são medidas nas habilidades de colocação, abordagem e controle desse oponente.\r\n\r\nO jogo permite que o jogador escolha se quer jogar em um campo de golfe americano ou japonês. Uma vez no curso, o jogador deve escolher qual taco de golfe usar, onde vai bater na bola e apontar a direção que ele quer que a bola vá. Uma vez que é decidido o jogador preenche um medidor de balanço e atinge a bola tentando acertar o buraco.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Chi Chis Pro Challenge Golf (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 672,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

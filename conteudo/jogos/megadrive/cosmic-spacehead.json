@@ -7,9 +7,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/ced17100990de8151cfb09b71d35ade0.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/7d9f0a59588d364b73949d0853e45f19.png",
   "logo": "https://cdn2.steamgriddb.com/logo/4769d940a4d2103ca18fbe965059c41e.png",
+  "descricao": "Linus caiu em um planeta distante chamado Terra, e voltou para casa novamente. O problema é que ninguém acredita em sua história do planeta que ele descobriu! Seu trabalho é ajudar Linus a voltar ao planeta Terra para tirar algumas fotos para convencer seus amigos. A jogabilidade consiste em duas partes, uma ação de aventura e arcade. No modo aventura, você pode explorar terras, encontrar objetos e conversar com pessoas. As sentenças podem ser construídas usando o ponteiro para selecionar ações ou objetos na tela (isso é semelhante à interface da LucasArts usada em jogos como Maniac Mansion). Alcançar muitos novos locais envolve o modo de ação, onde você precisará atravessar paisagens traiçoeiras e fugir de criaturas perigosas. Esta parte se parece com um jogo de plataforma de rolagem lateral. Depois de terminar uma sequência de ação, você não precisará fazer isso novamente caso decida revisitar um local. Sempre que desejar, você pode receber um password permitindo que você continue o jogo mais tarde a partir do mesmo ponto.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Cosmic Spacehead (EU) (Rev-1).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 548,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

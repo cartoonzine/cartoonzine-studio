@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Flashback%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Flashback%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c93555d2646d18e1681d4031ce1d4cfb.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0b99bbe436f28d115e4438efd42eeeea.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/2da6a99a5ce7553b10fb03803d4994a9.png",
   "console": "megadrive",
   "_romArquivo": "Flashback (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

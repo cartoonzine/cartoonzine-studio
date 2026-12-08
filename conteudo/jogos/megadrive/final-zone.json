@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Final%20Zone%20(JP%20-%20US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/63136a7f55dbac504e058242def28cba.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/2f1d2da9cdd34e8a6de9d327154666ee.png",
   "console": "megadrive",
   "_romArquivo": "Final Zone (JP - US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

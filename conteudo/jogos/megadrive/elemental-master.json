@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Elemental%20Master%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Elemental%20Master%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f462ffc86611cfa9c46dd12e388195b7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/00ccd2509099f53e1338cd732b9cbbb7.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/71004d4eb5f021f96164c74bdcd1c0c5.png",
   "console": "megadrive",
   "_romArquivo": "Elemental Master (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

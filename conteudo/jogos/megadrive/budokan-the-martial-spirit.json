@@ -1,14 +1,26 @@
 {
-  "nome": "Budokan - The Martial Spirit",
+  "nome": "Budokan : The Martial Spirit",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Budokan%20-%20The%20Martial%20Spirit%20(EU).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/28d6f49c82523560541b4a828a2bb5fc.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/1e3cad5329ca7d6266f2c620d37e9685.png",
   "logo": "https://cdn2.steamgriddb.com/logo/a5419b34e791ffdd85f5cc39993faf90.png",
+  "descricao": "Construído para os Jogos Olímpicos de 64 em Tóquio, o Budokan tem sido desde então o mais procurado dos palcos para lutas marciais.\r\nParticipar dos torneios do Budokan representa enfrentar os maiores mestres atuais dessas artes, surgidas com os samurais, os &quot;servidores do imperador&quot;, na Idade Média.\r\nÉ preciso dominar o Karatê, o Kendô, o Bô e o Nunchaku, pois só vence quem souber escolher corretamente a melhor arte para enfrentar cada adversário.\r\n&quot;Não basta ter espirito guerreiro, é preciso disciplina. Sempre existirá alguém mais experiente e mais bem preparado que você. Mas só o treino leva á vitória&quot;. Estes são os ensinamentos do Sensei. Lembre-se deles antes de entrar para este desafiante torneio!",
+  "ano": 1990,
+  "generos": [
+    "Luta"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Budokan - The Martial Spirit (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 388,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

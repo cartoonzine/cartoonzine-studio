@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gynoug%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gynoug%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d430250a9b65ff9d6a86da472af446a8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8146fb923e941d002e56e87c534577c9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d171a71acbe44cd5cd2f78a40570a069.png",
   "console": "megadrive",
   "_romArquivo": "Gynoug (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

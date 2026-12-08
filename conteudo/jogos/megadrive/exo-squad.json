@@ -4,8 +4,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Exo%20Squad%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Exo%20Squad%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a3fea8ff7d76c3e0b8d0994586ba4f2f.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/b8645aab12b6ba5e561fccefbf46cc0c.png",
   "console": "megadrive",
   "_romArquivo": "Exo Squad (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

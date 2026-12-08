@@ -1,14 +1,27 @@
 {
-  "nome": "Columns 3",
+  "nome": "Columns III",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Columns%203%20(US).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/189b709187821a19f2875be16364787b.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/f0837f171aae7ccf1a8909b6a0cc3559.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/533a42a835b25ce0b262e20e29e6d689.png",
+  "descricao": "Terceiro jogo da série Columns. Neste caótico quebra-cabeça rápido, seu objetivo é organizar três ou mais joias da mesma cor na horizontal, vertical ou diagonal para removê-las da tela do jogo. Enquanto as joias estão caindo, você pode mudar a ordem de suas cores. Nos modos Arcade, Versus e Time Trial, você pode testar suas habilidades contra um adversário, um relógio ou uma tarefa específica, como remover uma determinada joia. Os novos recursos incluem uma barra ascendente que pode ser usada para irritar oponentes e itens mágicos que tenham valor estratégico para alterar o resultado no meio do jogo.",
+  "ano": 1993,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Queda"
+  ],
   "console": "megadrive",
+  "jogadores": 5,
+  "fundoImagem": "banner",
   "_romArquivo": "Columns 3 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 567,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

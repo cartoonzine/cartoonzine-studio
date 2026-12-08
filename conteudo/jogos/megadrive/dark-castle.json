@@ -6,9 +6,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/7b4318dbdabe25ce0d7c9c876fe24b67.png",
   "banner": "https://cdn2.steamgriddb.com/hero/a2a7902052d85a18a7b564d8872f1ff6.png",
   "logo": "https://cdn2.steamgriddb.com/logo/a248316fb518936eeae7161fd0a823f5.png",
+  "descricao": "Se você adora sentir um frio na espinha com coisas assustadoras dentro de castelos escuros, você está no lugar certo: bem-vindo a Dark Castle!\r\nVocê terá que passar por três fases antes de deparar frente a frente com o Cavaleiro Negro.\r\nEm todas elas surgirão várias salas, onde você terá que destruir ratos, morcegos e temíveis lutadores que não lhe darão um minuto sequer de sossego.\r\nE um último conselho: só saia em busca do Cavaleiro Negro depois de treinar bastante nas outras salas. Aqui a prática pode não levar à perfeição, mas com certeza ela fará com que você permaneça vivo por mais algum tempo!",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dark Castle (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 175,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

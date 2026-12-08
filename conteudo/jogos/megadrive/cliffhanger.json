@@ -7,9 +7,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/5e4895500dbde306d029b711e2ea238b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/c5a5352ec9f29fcb8b16d2db06130fa9.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/7be43bdf8f44afd350a76e1a8df9fbf4.png",
+  "descricao": "Beat'em up side-scrolling padrão baseado no filme do Stallone, &quot;Risco Total&quot;. Você deve lutar contra os bandidos e o mau tempo enquanto malas de dinheiro roubado cairam ao redor dos picos das Montanhas Rochosas. Combate segue o padrão &quot;Streets of Rage&quot;, quebrado por algumas escaladas e fuga de avalanches.\r\n\r\nOs inimigos são os criminosos padrão de luta, ocasionalmente carregando armas e facas que o jogador pode pegar. O jogo tende a seguir um padrão de você ter que lidar com um perigo natural (escalando um penhasco, saltando sobre as lacunas), então bloqueando a tela para um segmento de luta, natureza de novo, lutando de novo, etc. Os golpes de luta disponíveis são limitados, em comparação com outros jogos deste tipo, e a capacidade de atingir um personagem inimigo é visivelmente menos precisa.\r\n\r\nO enredo é idêntico ao filme, com fases baseadas em/ou inspiradas por cenas do filme. Cenas animadas movem a história nos sistemas de cartuchos, enquanto clipes breves do filme tocam entre as fases no Sega CD.",
+  "ano": 1993,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Cliffhanger (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 531,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

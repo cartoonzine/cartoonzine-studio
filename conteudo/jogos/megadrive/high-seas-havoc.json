@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/High%20Seas%20Havoc%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9be40065eda57661b9bb830bd7629086.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/eaee024ae6b3e68e51831b8d5e771636.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/464adf7b911508701f4c4e70eab19a6e.png",
   "console": "megadrive",
   "_romArquivo": "High Seas Havoc (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

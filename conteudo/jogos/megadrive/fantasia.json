@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fantasia%20(WR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fantasia%20(WR)%20(Sega%20Channel).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/567ec7983360eaf99bdb57a08c47227c.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/44f89aa962e57f9f1cd9ec2b53284dad.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/5f80827ba02b3e418e0b5817ea801c4b.png",
   "console": "megadrive",
   "_romArquivo": "Fantasia (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

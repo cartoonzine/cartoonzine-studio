@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/FIFA%20Soccer%2095%20(KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/FIFA%20Soccer%2095%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/39e829afaf1c802d091ca209adbcbf3a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b963ffa54966dd3a941fc31a2d6cdd5d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2ba87eec587d84115ba12e26d79ecc3e.png",
   "console": "megadrive",
   "_romArquivo": "FIFA Soccer 95 (KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

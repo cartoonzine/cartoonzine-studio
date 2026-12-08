@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Formula%20One%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d292fe99b4d93f5eab7e54fe33171159.png",
   "console": "megadrive",
   "_romArquivo": "Formula One (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

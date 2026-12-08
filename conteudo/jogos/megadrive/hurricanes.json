@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hurricanes%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/de94f4860c5c775d6a221079afe07dd3.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/95efe103a34641050e01f45a9a265a8c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/771ccb8076f1e0267f2497c2c9b2ddb1.png",
   "console": "megadrive",
   "_romArquivo": "Hurricanes (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

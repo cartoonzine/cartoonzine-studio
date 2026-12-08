@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Iron%20Man%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a3813859f1619152f4e2a36c853f89d2.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/065bb40b4758d36ec70ad579b86078dc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/dd6104589ba32dbb95c3b20fa78561b5.png",
   "console": "megadrive",
   "_romArquivo": "Iron Man (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

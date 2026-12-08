@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ferrari%20Grand%20Prix%20Challenge%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ferrari%20Grand%20Prix%20Challenge%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3ddded59455f329e3281a89435b3645b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/1b1aaf466f0bd1ebc4d91f0c42abfddf.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f8e533347b0b2ac127391faaaae71357.png",
   "console": "megadrive",
   "_romArquivo": "Ferrari Grand Prix Challenge (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

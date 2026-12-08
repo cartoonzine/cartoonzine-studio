@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/F-117%20Night%20Storm%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/386c384803b8a7857d63ecdca5c67c5d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6eaf7d9797ad0692cc318563a85fc968.png",
   "console": "megadrive",
   "_romArquivo": "F-117 Night Storm (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

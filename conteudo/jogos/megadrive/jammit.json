@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Jammit%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6f68ab1a104e4c09ce9a5a2add3edfca.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2f56ea9071623167e489418876c95e2e.png",
   "console": "megadrive",
   "_romArquivo": "Jammit (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

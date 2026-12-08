@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/ESPN%20Speed%20World%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c0a4b92978114c911f6577263f719269.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f3f0eddd051f8cad762850044605362a.png",
   "console": "megadrive",
   "_romArquivo": "ESPN Speed World (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

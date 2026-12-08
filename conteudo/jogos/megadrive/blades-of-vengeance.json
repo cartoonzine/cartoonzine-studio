@@ -6,9 +6,22 @@
   "capa": "https://cdn2.steamgriddb.com/grid/2da986af9358454b8bef7feaed13edb9.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f128f3677b24f22168a78a82014b38d4.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/6ad35f559e7937dc2e8eeb0f22fced7e.png",
+  "descricao": "Blades of Vengeance é um jogo de plataforma que incorpora leves elementos de RPG e estilo de personagem, reminiscente de &quot;Gods&quot; da &quot;The Bitmap Brothers&quot;. A Dama das Trevas libertou hordas de monstros que você deve matar.\r\n\r\nO jogador pode escolher entre três personagens principais - o Caçador, o Guerreiro e o Feiticeiro, todos com habilidades diferentes. Ao longo do jogo, o jogador tem a opção de melhorar seus poderes coletando armaduras e armas (como uma clava e uma besta) ou usando feitiços. Cada uma das oito fases termina com um chefão.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma",
+    "Jogos de RPG"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Blades of Vengeance (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 333,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

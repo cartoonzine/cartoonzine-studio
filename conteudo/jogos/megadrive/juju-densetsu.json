@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/JuJu%20Densetsu%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/85667f7fede9e9cf67683584bf01fab3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/dab49080d80c724aad5ebf158d63df41.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/fc2c7c47b918d0c2d792a719dfb602ef.png",
   "console": "megadrive",
   "_romArquivo": "JuJu Densetsu (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

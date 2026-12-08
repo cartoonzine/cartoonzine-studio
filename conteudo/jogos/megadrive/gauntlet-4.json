@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gauntlet%204%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/715780ad99f97aafd2c9ee9d689120ef.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/a0b4b91a4d8b7da56ab2711853f7b588.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/56b42b0aecd33d5685b4c0ee2da477b2.png",
   "console": "megadrive",
   "_romArquivo": "Gauntlet 4 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

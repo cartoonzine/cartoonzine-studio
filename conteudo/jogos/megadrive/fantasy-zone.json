@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fantasy%20Zone%20(WR)%20(Genesis%20Mini%202).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3829e47ff07a0edbffe09ecca5eed965.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/98ab1ae6b3137d0066d73710a3055cce.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5f0a52ed96fe067cf5d07da7d86e99a3.png",
   "console": "megadrive",
   "_romArquivo": "Fantasy Zone (WR) (Genesis Mini 2).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

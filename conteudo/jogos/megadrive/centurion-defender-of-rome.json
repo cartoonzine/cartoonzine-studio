@@ -1,13 +1,24 @@
 {
-  "nome": "Centurion - Defender of Rome",
+  "nome": "Centurion : Defender of Rome",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Centurion%20-%20Defender%20of%20Rome%20(US%20-%20EU)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Centurion%20-%20Defender%20of%20Rome%20(US%20-%20EU).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/24ea9b6cf1537623528315fda90dce0a.png",
+  "descricao": "Começando como um jovem legionário romano em 275 aC, seu trabalho é conquistar o mundo conhecido através da força ou diplomacia, lutando na terra e no mar.\r\n\r\nCenturion: Defender of Rome é um jogo de estratégia baseado em turnos. Você começa com uma província, Roma e uma legião. Para terminar o jogo, você deve conquistar todas as províncias no mapa.\r\n\r\nUma parte do jogo é a microgestão de suas províncias. Você define taxas de imposto e torna as pessoas felizes organizando jogos. Em Roma, você pode organizar uma corrida de bigas, um combate de gladiadores ou mesmo uma batalha naval simulada; Isso inicia um mini-jogo de ação onde você controla o piloto de biga, o gladiador ou o navio.\r\n\r\nOutra parte do jogo é a conquista militar. Você pode levantar legiões ou fortalecê-las em qualquer província que você controle (apenas esperemos que haja homens na província, ou sua legião esteja incompleta e mais fraca). Existem três tipos de legiões, cada uma delas tem uma força diferente. Você também pode mover uma legião para uma província vizinha.\r\n\r\nQuando você entra em uma província que ainda não controla, você pode falar com o governante lá. Com sorte, você pode convencê-lo a dar-lhe a província gratuitamente; Mas isso não é muito provável, e muitas vezes você terá que lutar.\r\n\r\nQuando sua legião ataca uma província ou defende uma das suas províncias de um invasor, o jogo muda para uma visão isométrica do campo de batalha. Você pode dar ordens à sua legião (supondo que eles estejam dentro do alcance da voz de seu comandante) e assistir enquanto eles a fazem com as forças inimigas. Eventualmente, um dos lados será completamente apagado ou entrará em pânico e se retirará.\r\n\r\nFinalmente, você pode comprar navios de guerra e ter batalhas navais com a frota inimiga. Isso é representado como um mini-jogo de ação, representando um duelo de navios almirante; no entanto, o resultado da batalha realmente depende da força de sua frota.",
+  "ano": 1991,
+  "generos": [
+    "Estratégia"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Centurion - Defender of Rome (US - EU) (Sega Channel).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 247,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

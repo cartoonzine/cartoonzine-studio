@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dyna%20Brothers%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/97508bc27879d2afa995fc79d555ac6d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0d027acefa6f870bd312eed9df6d48ff.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0a9f1e65f58217963050ce14588e84f8.png",
   "console": "megadrive",
   "_romArquivo": "Dyna Brothers (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

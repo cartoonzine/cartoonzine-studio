@@ -1,14 +1,26 @@
 {
-  "nome": "Bubsy in - Claws Encounters of the Furred Kind",
+  "nome": "Bubsy in : Claws Encounters of the Furred Kind",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bubsy%20in%20-%20Claws%20Encounters%20of%20the%20Furred%20Kind%20(US%20-%20EU).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/021f3f147bb763073c430964d62ffa0f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/884a06e5988eb41cfbd466142929bffe.png",
   "logo": "https://cdn2.steamgriddb.com/logo/d460714d921ae13103d1231664e4df28.png",
+  "descricao": "Bubsy in Claws Encounters of the Furred Kind é um jogo de plataforma para o Sega Mega Drive lançado pela Accolade em 1993. É o primeiro da série Bubsy the Bobcat, e foi lançado no auge da &quot;guerra de mascotes&quot; nas quais mascotes de empresas como Sonic e Mario estrelavam populares video games.\r\n\r\nBubsy foi criado por Michael Berlyn, e durante a produção foi divulgado para ser &quot;o próximo Sonic the Hedgehog&quot;, apenas para receber críticas mistas de críticos. No entanto, gerou várias sequências, incluindo Bubsy II, e um piloto foi feito para uma série de desenho animado com o personagem.\r\n\r\nNeste jogo de ação de 15 fases, o jogador é Bubsy, the bobcat, que tem que derrotar os Woolies, os alienígenas que roubam novelos de lã. Existem cinco locais diferentes, como selva, oeste selvagem, etc., onde o jogador tem que pular e pousar em seus inimigos para matá-los. Cada vez que termina a fase, o jogador tem que derrotar o chefão, que fica em um nave alienígena.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Bubsy in - Claws Encounters of the Furred Kind (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 279,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

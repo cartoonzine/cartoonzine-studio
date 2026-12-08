@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/FlintStones%20(WR)%20(Sega%20Channel).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fca46f641f522b4f72927f117828c597.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8792e982ee81a317e925b05e6f586498.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9f1bb55242392b878a5183ad10614576.png",
   "console": "megadrive",
   "_romArquivo": "FlintStones (WR) (Sega Channel).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

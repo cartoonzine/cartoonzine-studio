@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Earnest%20Evans%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/140ff9af6135c886c22a4d057c52ec78.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/ed2af1dda82540e75d796d8e17ddf538.png",
   "console": "megadrive",
   "_romArquivo": "Earnest Evans (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

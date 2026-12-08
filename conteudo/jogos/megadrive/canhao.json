@@ -1,11 +1,23 @@
 {
-  "nome": "Canhao",
+  "nome": "Canhão",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Canhao%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "descricao": "Teste sua pontaria!\r\nAperte o botão A, B ou C uma vez para fixar a mira do canhão, e outra vez para definir a força e atirar uma bala.\r\nA seta no meio da tela indica a direção e intensidade do vento, preste atenção pois ele pode mudar a trajetória da bala. Se você tiver sorte, talvez não tenha vento para você se preocupar!\r\nVocê pode jogar sozinho contra o Mega Drive ou desafiar um amigo para uma partida de dois jogadores.\r\nJogo de ação. O game não foi vendido em mídia física, mas lançado apenas na memória de alguns modelos do console Mega Drive vendidos no Brasil, como o Sega TecToy Super Mega Drive 3 com 71 jogos na memória. Jogo lançado exclusivamente no Mega Drive.",
+  "ano": 2005,
+  "generos": [
+    "Tiro",
+    "Tiro / Horizontal"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Canhao (BR) (Mega Drive 4).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 189123,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

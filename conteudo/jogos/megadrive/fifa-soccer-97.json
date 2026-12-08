@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/FIFA%20Soccer%2097%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/61ac27028775f30b9346133833f1ac7f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/168126c20faea22c732b35ff228b9f1f.png",
   "console": "megadrive",
   "_romArquivo": "FIFA Soccer 97 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

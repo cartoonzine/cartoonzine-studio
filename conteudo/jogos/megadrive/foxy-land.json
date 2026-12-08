@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Foxy%20Land%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0159e9c66e95219d9d8711fca34f0ac7.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/52dee84f39254939be8a3f2fe51646a6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d6df17d3ae10d55d4e9a701305183649.png",
   "console": "megadrive",
   "_romArquivo": "Foxy Land (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

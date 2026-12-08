@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20the%20Dolphin%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20the%20Dolphin%20(US%20-%20EU%20-%20KR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b3d72af547b23265305eda666dd749f9.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/c0410c653460d525550e95c900d6b644.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/6fb52e71b837628ac16539c1ff911667.png",
   "console": "megadrive",
   "_romArquivo": "Ecco the Dolphin (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

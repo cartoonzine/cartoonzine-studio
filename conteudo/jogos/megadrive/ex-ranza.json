@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ex-Ranza%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3803b685f58bab99c07d352d9e628c3c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5a4555e3fddf8d686d7a66d3cc160c4c.png",
   "console": "megadrive",
   "_romArquivo": "Ex-Ranza (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

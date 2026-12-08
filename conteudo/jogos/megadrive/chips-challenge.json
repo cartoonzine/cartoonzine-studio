@@ -1,14 +1,26 @@
 {
-  "nome": "Chips Challenge",
+  "nome": "Chip's Challenge",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Chips%20Challenge%20(USA).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/6d132392447946eadbb1eba9cbcda36b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6710ad47901fc717935bc4c6aa9fe736.png",
   "logo": "https://cdn2.steamgriddb.com/logo/21f3d3617d918301203e6d1515a4c349.png",
+  "descricao": "Take on the role of puzzle-obsessed Chip, who desperately wants to join Melinda the Mental Marvel's computer club. His initiation test is a series of increasingly difficult puzzles. Chip must collect items, slide blocks, dodge hazards and more to collect the computer chips needed to pass each level.\r\n\r\nAre you up to the Challenge?",
+  "ano": 2021,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Chips Challenge (USA).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 542453,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

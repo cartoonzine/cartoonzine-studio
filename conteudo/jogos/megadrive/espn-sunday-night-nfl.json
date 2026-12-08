@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/ESPN%20Sunday%20Night%20NFL%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/93f302821b8d243f519d870ed1f9a70f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/eda555165b5c7208330a328fac635686.png",
   "console": "megadrive",
   "_romArquivo": "ESPN Sunday Night NFL (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

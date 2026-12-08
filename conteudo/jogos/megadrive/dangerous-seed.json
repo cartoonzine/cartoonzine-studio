@@ -6,9 +6,22 @@
   "capa": "https://cdn2.steamgriddb.com/grid/2982a89ce146840e17ea6a428ae975f1.png",
   "banner": "https://cdn2.steamgriddb.com/hero/39c1d3c0b89d4f57af5bc2f05c0da6f7.png",
   "logo": "https://cdn2.steamgriddb.com/logo/82f0f63f680b8d72892d2dee196402a0.png",
+  "descricao": "É o século 25, e o sistema solar foi atacado por um misterioso inimigo alienígena conhecido como Dangerous Seed. As forças humanas foram dizimadas e o próximo alvo dos alienígenas é a Terra! O inimigo se aproxima da base da linha de frente na lua por hora, e a linha final de defesa para a Terra, a nave de caça Moon Diver, foi lançada.\n\nDangerous Seed é um shooter de rolagem vertical convertido do arcade de 1989 da Namco. O jogador controla a nave de batalha de três partes Moon Diver em 12 fases para enfrentar a ameaça alienígena e garantir a paz no sistema solar. Cada uma das três partes da nave, Alfa, Beta e Gama, tem suas próprias propriedades que podem ser combinadas de várias maneiras. Cada tipo e combinação tem vários tipos de tiros que podem ser ligados, e há também opções e bombas disponíveis que contribuem para o extenso arsenal da Moon Diver.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dangerous Seed (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 538,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

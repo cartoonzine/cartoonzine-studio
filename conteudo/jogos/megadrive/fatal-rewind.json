@@ -4,8 +4,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fatal%20Rewind%20(US%20-%20EU)%20(Rev-1).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fatal%20Rewind%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/434d936028d0de05e5bc9db9c2b3837c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b2fe5df7d46565245c6b0e2847915dda.png",
   "console": "megadrive",
   "_romArquivo": "Fatal Rewind (US - EU) (Rev-1).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

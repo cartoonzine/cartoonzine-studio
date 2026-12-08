@@ -1,14 +1,26 @@
 {
-  "nome": "Cheese Cat-Astrophe Starring Speedy Gonzales",
+  "nome": "Cheese Cat-astrophe Starring Speedy Gonzales",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cheese%20Cat-Astrophe%20Starring%20Speedy%20Gonzales%20(EU).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/3166e3866f7d1d56b2646d6ffc2ce902.png",
   "banner": "https://cdn2.steamgriddb.com/hero/cbb25e2014ed0db4ae7a90c271cc8c21.png",
   "logo": "https://cdn2.steamgriddb.com/logo/32c0e8e0a9fb894b62bada120c0496b8.png",
+  "descricao": "Hola! O alter-ego do Frajola, o Dr. Cheesefinger, capturou a namorada de Ligeirinho, Carmel e pegou todo o suprimento de queijo com ele. Com a ajuda de alguns outros personagens dos Looney Tunes, você pode revidar através de um grande número de fases de plataforma.\r\n\r\nLigeirinho pode jogar o chapéu ou pular inimigos para vencê-los. Para obter um aliado, você precisa coletar certos objetos (por exemplo, cenouras para o Pernalonga) e, enquanto isso, você também precisa libertar seus amigos capturados. Ay, caramba!",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Cheese Cat-Astrophe Starring Speedy Gonzales (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 298,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

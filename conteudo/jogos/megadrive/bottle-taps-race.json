@@ -1,13 +1,25 @@
 {
-  "nome": "Bottle Taps Race",
+  "nome": "Corrida de Tampinhas",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bottle%20Taps%20Race%20(EU)%20(Sega%20Reactor).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/e2b40a61903bc0fd001e6d5af09e4169.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f4b6ba85d0f11b9a74a962fd2cea2513.png",
+  "descricao": "Use sua habilidade para mover sua tampinha por uma das pistas de areia.\r\nNa seleção de pistas você pode ver o número de voltas e o comprimento da pista.\r\nNa sua vez de mover a sua tampinha:\r\nUse o direcional para mudar a direção e aperte o botão A para confirmar.\r\nAperte A outra vez para escolher a força.\r\nA cada rodada as tampinhas são movidas em ordem. Cuidado para não sair da pista, ou a tampinha retornará ao último lugar no qual tenha parado.\r\nQuem completar todas as voltas da pista primeiro será o vencedor. BOA SORTE!!\r\nJogo de corrida. O game não foi vendido em mídia física, mas lançado apenas na memória de alguns modelos do console Mega Drive vendidos no Brasil, como o Sega TecToy Super Mega Drive 3 com 71 jogos na memória. Jogo lançado exclusivamente no Mega Drive.",
+  "ano": 2005,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Bottle Taps Race (EU) (Sega Reactor).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 481676,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

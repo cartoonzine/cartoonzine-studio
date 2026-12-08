@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fatal%20Labyrinth%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/549fe298eb435dc34bccf863412f9bc7.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/94a893da9f10363af558ad286e5f2206.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5e7d6d294ae4213d9bb55106edb140b4.png",
   "console": "megadrive",
   "_romArquivo": "Fatal Labyrinth (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

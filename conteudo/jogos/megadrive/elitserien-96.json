@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Elitserien%2096%20(Sweden).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/85d57c64b8a4843f4526bdce612453b5.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/7db089a0be5291700b6d2c9a0d6efee0.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/886355bf1af8a9815ab75938757c6102.png",
   "versao": "Suécia",
   "console": "megadrive",
   "_romArquivo": "Elitserien 96 (Sweden).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

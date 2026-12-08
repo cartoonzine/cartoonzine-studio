@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fire%20Shark%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fire%20Shark%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c75563128a07e17e1993397c0f8a8a0c.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/9ae82c26134ecd4981bda3c252fc1acf.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/fb8fe2e2ec4ce6a97a6ef73814260890.png",
   "console": "megadrive",
   "_romArquivo": "Fire Shark (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

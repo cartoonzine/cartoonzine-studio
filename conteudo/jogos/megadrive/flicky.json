@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Flicky%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/abe6a913b161afe108b4ae47d90c65db.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2aab4fece31478af8b52c2ca61b4dd86.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/43712d2b517f556ae18f936f1fc195f0.png",
   "console": "megadrive",
   "_romArquivo": "Flicky (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

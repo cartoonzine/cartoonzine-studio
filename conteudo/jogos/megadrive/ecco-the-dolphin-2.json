@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20the%20Dolphin%202%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9b314cde757971343d279f8ad1f10679.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5048a3d8324401a7fb6c04ae30c90afa.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/470ada290aba8299c777de4fc080f6d3.png",
   "console": "megadrive",
   "_romArquivo": "Ecco the Dolphin 2 (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

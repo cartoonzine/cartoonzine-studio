@@ -1,5 +1,5 @@
 {
-  "nome": "Cave Story - Doukutsu Monogatari",
+  "nome": "Cave Story",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Cave%20Story%20-%20Doukutsu%20Monogatari%20(BR)%20(0.8.0).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Cave%20Story%20-%20Doukutsu%20Monogatari%20(WR)%20(0.8.0).md"
@@ -7,9 +7,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/e646e2fec7dcbe33111f4481a96523af.png",
   "banner": "https://cdn2.steamgriddb.com/hero/97d0145823aeb8ed80617be62e08bdcc.png",
   "logo": "https://cdn2.steamgriddb.com/logo/c02064e6a401f91134e124c48970862c.png",
+  "descricao": "This is a rewrite/port of the popular freeware game Cave Story for Sega MegaDrive/Genesis. The engine is built using SGDK.\r\n\r\nCave Story is a metroidvania platformer with the amnesiac soldier Quote finding a city of rabbits called Mimigas. The Mimigas are preyed on by an evil doctor, who kidnaps them for his evil experiments.\r\n\r\nThey still remember Arthur, a hero from their past and others are awaiting for the return of Dragons. The soldier soon falls in with Sue, a stranger to the Mimigas, but the only one who seems to know about the Dragon Eggs. Unfortunately the doctor wants her next.\r\n\r\nThe game resembles a NES platformer with a fast gameplay. The main character collects weapons (blade, bubbler, fireball, machine gun, nemesis, super missile launcher, polar star, snake and spur) that can be leveled up 3 times.\r\n\r\nThere are also health capsules to increase his life bar. There is a variety of jumping puzzles and boss battles to challenge players as they explore the game.",
+  "ano": 2016,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Cave Story - Doukutsu Monogatari (BR) (0.8.0).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 535076,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

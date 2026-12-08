@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hokuto%20no%20Ken%20-%20Shin%20Seikimatsu%20Kyuuseishu%20Densetsu%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/85b737f82bdb40481ac81868e90b4e7a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9f6eaca5423c1bd7cc9689a47c7d1478.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4ec96ef90786e0f2d9f7b61b5ab0209b.png",
   "console": "megadrive",
   "_romArquivo": "Hokuto no Ken - Shin Seikimatsu Kyuuseishu Densetsu (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

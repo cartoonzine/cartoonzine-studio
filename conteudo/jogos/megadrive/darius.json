@@ -6,9 +6,22 @@
   "capa": "https://cdn2.steamgriddb.com/grid/be091795c6243ad74450cbc227947866.png",
   "banner": "https://cdn2.steamgriddb.com/hero/780d9ad6fe32c7a1e833e7e33daaa49f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/77ae1a5da3b68dc65a9d1648242a29a7.png",
+  "descricao": "Darius, ano 201. Invasão!\r\n\r\nOs cruéis Belsar atacaram o pacífico sistema de Darius, que agora enfrenta uma devastação absoluta em suas mãos abomináveis! Os combatentes de defesa de Darius não se mostraram à altura do poder de fogo esmagador das forças alienígenas, que destruíram toda a sua frota de uma só vez!\r\n\r\nSem mais nada para protegê-los, as pessoas só podiam sentar e esperar o abraço gelado da morte enquanto os bombardeios por satélite continuavam sem oposição. O cheiro do desespero pairava densamente no ar, toda a esperança de sobrevivência tinha sido anulada.\r\n\r\nMas então, da escuridão das nuvens em luto, surgiu uma única luz brilhante no céu.\r\n\r\n&quot;Silverhawk.........&quot;\r\n\r\nComo uma fênix trazida das brasas de um mundo em chamas, o rosto em forma de pássaro se tornou um farol da última luta do planeta pela sobrevivência! Talvez o fim não esteja tão próximo como apareceu pela primeira vez.",
+  "ano": 2019,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Darius (WR) (Genesis Mini).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 198766,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

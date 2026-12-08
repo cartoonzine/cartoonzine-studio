@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/F-22%20Interceptor%20(US)%20(Sega%20Channel).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/125a34dfd77c7ee931062753d234bf23.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5ea1c761c62307c1fc6041a3189ededd.png",
   "console": "megadrive",
   "_romArquivo": "F-22 Interceptor (US) (Sega Channel).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

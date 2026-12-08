@@ -1,5 +1,5 @@
 {
-  "nome": "Boogerman - A Pick and Flick Adventure",
+  "nome": "Boogerman : A Pick and Flick Adventure",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Boogerman%20-%20A%20Pick%20and%20Flick%20Adventure%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Boogerman%20-%20A%20Pick%20and%20Flick%20Adventure%20(US).md"
@@ -7,9 +7,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/96a249bbbd36bc6284edcce954c719f8.png",
   "banner": "https://cdn2.steamgriddb.com/hero/664c3a401e9193716088d399e5452134.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/8a8e04cd95933b42915d5f7897d0f96f.png",
+  "descricao": "O que é verde, usa capa, e quando não está combatendo o crime fica colocando o dedo no nariz? Eeeeeca!! Ele é o Boogerman, o mais divertido e nojento super-herói do mundo. Sua missão é reaver o poderoso cristal Snotrium 357 e livrar a Terra d toda sujeira.\r\nPara isso ele conta com seus super-poderes: o super pum, o super arroto e seus cuspes e mucos destruidores.\r\nAjude o nosso pequeno herói verde a derrotar o terrível Booger Meister e seus ajudantes &quot;sujos&quot;, num combate como você jamais viu antes. E se sentir algum cheiro estranho, Boogerman deve estar por perto... ou não?\r\nCriado a partir de mais de 1800 desenhos feitos à mão, este jogo proporciona toda a sensação dos desenhos animados, com mais de 30 frames por segundo.\r\nMais de vinte fases em pântanos, poços, montanhas de muco e cavernas nasais. São 24 mega de muita meleca!\r\nBoogerman, além de tudo, é ecológico e só usa gases naturais para enfrentar seus inimigos.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Boogerman - A Pick and Flick Adventure (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 18371,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

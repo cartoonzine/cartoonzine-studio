@@ -6,9 +6,21 @@
   "capa": "https://cdn2.steamgriddb.com/grid/a9fdb5bf3da99203c23c9052608c1b1a.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/aafa97ecf2b7e9f1f6e822455a90c17f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/fa8f585bed5e3e790f72ab230e2271de.png",
+  "descricao": "Combat Cars é um jogo de corrida em que o jogador não só compete com outros carros, tentando ultrapassá-los, mas também usa todos os tipos de armas e dispositivos para danificar seus oponentes. No começo do jogo, o jogador pode escolher um dos oito personagens disponíveis. Cada personagem tem seus pontos fortes e fracos (velocidade, manuseio de carros, etc.), além de armas exclusivas. As armas incluem uma arma simples, poças de cola que podem ser largadas para prender outros carros, mísseis teleguiados e outros. Existem 24 pistas diferentes disponíveis no jogo. O jogador deve completá-las de forma linear e, quando o tempo acabar, o jogo acaba.",
+  "ano": 1994,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Combat Cars (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 659,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

@@ -1,14 +1,26 @@
 {
-  "nome": "Breakthru",
+  "nome": "BreakThru!",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Breakthru%20(WR)%20(Sega%20Channel).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/e91207c4194ca9a289445233655c008a.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/7586a9ad27d2203fd21d05e2666d3aa7.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/9428f7ffa8e2c190a948de5d4b8ce1cd.png",
+  "descricao": "BreakThru! is a puzzle game. Spectrum HoloByte, the original version's publisher, had plans to bring BreakThru! to both the Sega Mega Drive (courtesy of developer Artech Digital Entertainments) and Sega Game Gear (courtesy of developer Realtime Associates) in 1994. While both these cartridge versions would be cancelled before release, the Mega Drive version actually ended up being broadcast to American Sega Channel subscribers in late 1996.",
+  "ano": 1996,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Breakthru (WR) (Sega Channel).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 540086,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

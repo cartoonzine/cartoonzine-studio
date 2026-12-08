@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/EA%20Sports%20Double%20Header%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cbde9c7d14c09737496f3de0d1cd15db.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d4a34a9d31ae0f563a48c5330167d80a.png",
   "console": "megadrive",
   "_romArquivo": "EA Sports Double Header (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

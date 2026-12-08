@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20Jr.%20(US%20-%20AU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/889de6f724bec5525b1c9d60b94f3984.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b576ea3ec4cf399963b7278bcbe8a3cc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/296dbdbbfda1cb172a55d481607e44dd.png",
   "console": "megadrive",
   "_romArquivo": "Ecco Jr. (US - AU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

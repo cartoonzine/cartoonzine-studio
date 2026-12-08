@@ -1,14 +1,26 @@
 {
-  "nome": "Battletoads-Double Dragon",
+  "nome": "Battletoads & Double Dragon",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Battletoads-Double%20Dragon%20(US).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/ac6ca9fea2a709e9af949f6ac0f37a5e.png",
   "banner": "https://cdn2.steamgriddb.com/hero/669ea75f1504b326e37d132fec021ee8.png",
   "logo": "https://cdn2.steamgriddb.com/logo/05aa634c4f32bf3fb30d0fde384831ff.png",
+  "descricao": "Em Ragnarok, os Battletoads deram uma verdadeira lição na Rainha das Trevas. Aqui na Terra, os gêmeos conhecidos como Double Dragons liquidaram o Shadow Boss. Com toda a certeza nenhum deles teria mais força para retornar sozinho. Mas juntos...\nA confusão está completa, cinco mestres das artes marciais (dois humanos e três anfíbios) são a única esperança do universo. Contra eles, duas vezes mais vilões do que você pode imaginar! Desta vez Linda Lash terá seus cabelos puxados pelos Battletoads e o Andarilho (Walker) vai virar picadinho nas mãos dos Double Dragons. Fases com motos voadoras, descida de abismos e até batalhas no espaço!\nO objetivo é destruir os planos da dupla de vilões (e se possível acabar com eles), entrar na nave Colossus e mostrar que sapos e homens podem formar uma equipe perfeita! Um por todos e todos pela diversão!",
+  "ano": 1995,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Battletoads-Double Dragon (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 2,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

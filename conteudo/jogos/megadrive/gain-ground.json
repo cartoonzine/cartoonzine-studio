@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gain%20Ground%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gain%20Ground%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0abb727ad265aa72652272399608d373.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6b0190f1c3f3d3b7a4ae7fc280f82821.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/271cae8cc933c9d33a29cc2b9294aef4.png",
   "console": "megadrive",
   "_romArquivo": "Gain Ground (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

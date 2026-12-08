@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Golden%20Axe%20(WR)%20(Rev-B)%20(Sega%20Smash%20Pack).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Golden%20Axe%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/36bddf5b1a3c2410ac9a49a4fbb22a07.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/362e95a098223bb09b80ff75afd0150f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/dc1913d422398c25c5f0b81cab94cc87.png",
   "console": "megadrive",
   "_romArquivo": "Golden Axe (WR) (Rev-A).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

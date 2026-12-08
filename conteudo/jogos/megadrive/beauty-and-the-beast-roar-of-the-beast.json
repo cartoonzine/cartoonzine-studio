@@ -1,5 +1,5 @@
 {
-  "nome": "Beauty and the Beast - Roar of the Beast",
+  "nome": "Beauty and the Beast : Roar of the Beast",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Beauty%20and%20the%20Beast%20-%20Roar%20of%20the%20Beast%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Beauty%20and%20the%20Beast%20-%20Roar%20of%20the%20Beast%20(US)%20(BR).md"
@@ -7,9 +7,22 @@
   "capa": "https://cdn2.steamgriddb.com/grid/34ee075262a8c19f2163b90b6a3ec18c.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6b556841e216842950dc73da44463db9.png",
   "logo": "https://cdn2.steamgriddb.com/logo/514c5158b04241c3ce15238dcb66161a.png",
+  "descricao": "Roar of the Beast é o segundo jogo de Mega Drive baseado no filme animado &quot;A Bela e a Fera&quot;, só que desta vez o jogador não controla Bela, mas a Fera durante todo o jogo. Não é uma sequencia do primeiro jogo, já que ambos os jogos foram lançados no mesmo ano. Este título relata em grande parte a história a partir da perspectiva da Fera. Começa com a Fera morando em um castelo na floresta escura com seus servos (Lumière, Horloge e Madame Samovar). Uma tempestade poderosa atinge o castelo e encanta todos os animais ao redor. Inicialmente, a fera precisa proteger a mágica rosa contra as criaturas. Em seguida, Bela e seu pai, Maurice, se envolvem, e eventualmente os aldeões que invadem o castelo.\r\n\r\nO jogo ocorre no castelo da Fera e na floresta ao redor. Através da jogabilidade de plataforma de rolagem lateral, a Fera pode atacar de três posições diferentes (agachar, levantar-se, pular) e desencadear uma quantidade limitada de rugidos que atordoam inimigos por um curto período de tempo. Após fases regulares, segue-se uma sequência com um chefão. Há também alguns mini-jogos onde Fera precisa terminar um quebra-cabeça e pegar pétalas de rosa. Certos eventos são de tempo limitado. O jogo acompanha a pontuação do jogador, com base em inimigos derrotados e tesouros coletados. Há uma quantidade ilimitada de continues e a história é contada através de cutscenes estáticas e desenhadas entre as missões.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma",
+    "Aventura"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Beauty and the Beast - Roar of the Beast (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 181,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

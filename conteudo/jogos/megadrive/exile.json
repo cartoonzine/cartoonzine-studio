@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Exile%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Exile%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6849aaba1d7e7f3b3e5442f5c22a467d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/3c053666271d0d4f874e31e15fbeb082.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e7feb48d656984dfd1e6f33f2b3cbdab.png",
   "console": "megadrive",
   "_romArquivo": "Exile (US) (Sega Channel).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

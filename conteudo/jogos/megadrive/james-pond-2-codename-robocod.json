@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/James%20Pond%202%20-%20Codename%20-%20Robocod%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0b86976b8b61f5c3a53862dd003a0cb8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5686481c8ce0beb89dd17fed45e5eddf.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/124598cce8945fb2d4f1385e94f68c00.png",
   "console": "megadrive",
   "_romArquivo": "James Pond 2 - Codename - Robocod (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

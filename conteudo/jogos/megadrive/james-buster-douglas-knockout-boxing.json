@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/James%20Buster%20Douglas%20Knockout%20Boxing%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d71bc59fcb028f8526e28027c8fd6ff3.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/1418e0e9b2557a85b1ffe6c95b51ab50.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/dc82dd270dc95eb6d5a8ad92484ef928.png",
   "console": "megadrive",
   "_romArquivo": "James Buster Douglas Knockout Boxing (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

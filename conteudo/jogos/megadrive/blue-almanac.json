@@ -1,13 +1,24 @@
 {
-  "nome": "Blue Almanac",
+  "nome": "Star Odyssey",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Blue%20Almanac%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/c7a5de3b6e92a05697373906039a7e8c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6fbf0a5376a259dfe496b01168c6b0ab.png",
+  "descricao": "Jamais publicado fora do Japão até 22 de junho de 2011 onde foi lançado mundialmente pela Super Fighter Team com o nome de Star Odyssey, Blue Almanac é um RPG que baseia sua narrativa em ficção científica. A história conta que num determinado momento a humanidade vai deixar a Terra e vai partir para outros planetas. Você encarna um jovem sobrevivente de um acidente com sua nave espacial que porventura precisou se refugiar em segurança em outro planeta. A aventura começa quando o protagonista decide vir à Terra. A ação é semelhante a outros RPGs, com batalhas aleatórias em perspectiva lateral para os combates.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Blue Almanac (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1191,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
 }

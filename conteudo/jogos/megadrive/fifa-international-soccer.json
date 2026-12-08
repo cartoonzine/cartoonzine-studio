@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/FIFA%20International%20Soccer%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/FIFA%20International%20Soccer%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b2b1e28cbc6f8f37ae3d8f39aa732319.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7361aba5e3f228181189f62990bdeb73.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e5d8d917a1d3aed132a6976b0e75bf88.png",
   "console": "megadrive",
   "_romArquivo": "FIFA International Soccer (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

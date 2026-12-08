@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/James%20Pond%20-%20Underwater%20Agent%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9dc8c63495af559018c3a33fa4ee71f4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/497973d699897abf7310eb4bb9b92383.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2afa67f25eb7e5a6832ae991bd386613.png",
   "console": "megadrive",
   "_romArquivo": "James Pond - Underwater Agent (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

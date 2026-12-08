@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Junction%20(JP%20-%20US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/42c582d035b69e2b85d561b3bff54393.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/fc338fa43180570a8ea616e97bb20dfa.png",
   "console": "megadrive",
   "_romArquivo": "Junction (JP - US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08"
 }

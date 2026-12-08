@@ -1,10 +1,25 @@
 {
-  "nome": "Doraemon - Yume Dorobou to 7 Nin no Gozans",
+  "nome": "Doraemon - Yume Dorobou To 7 Nin No Gozans",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Doraemon%20-%20Yume%20Dorobou%20to%207%20Nin%20no%20Gozans%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bda7069a6ac3481b27c9986c9bc51e49.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b164250f03b08804a9697111ba542f21.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/bb319a954eef4a99b72e60f9b295f123.png",
+  "descricao": "Um ladrão de sonhos veio e roubou os sonhos de todas as crianças, os usando para criar seu próprio paraíso pessoal onde ninguém pode passar. As crianças não podem continuar sem seus sonhos, e alguém precisa salvá-las... e esse alguém é Doraemon, o gato azul mecânico do futuro! Para encontrar seus amigos que ficaram inconscientes, Doraemon voa pelo céu e persegue o ladrão de sonhos em seu mundo dos sonhos.\r\n\r\nDoraemon: Yume Dorobou para 7-nin no Gozans (&quot;Doraemon: O Ladrão de Sonhos e os Sete Gozans&quot;) é um jogo de plataforma de ação baseado no popular desenho animado infantil Doraemon. Doraemon deve passar por cada uma das sete paisagens do sonho, atordoar os inimigos com uma pistola d'água, tirá-los do caminho e coletar moedas e estrelas. Ele pode correr e pular, e até mesmo agitar os braços para estender o alcance de seus saltos.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Doraemon - Yume Dorobou to 7 Nin no Gozans (JP).md",
-  "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 1050,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_completadoEm": "2026-12-08"
 }
