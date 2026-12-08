@@ -81,11 +81,17 @@ async function baixar(media, extra = {}) {
     if (!media || !media.url) return null;
     const u = new URL(media.url);
     for (const [k, v] of Object.entries(extra)) u.searchParams.set(k, String(v));
-    const r = await fetch(u.toString());
-    if (!r.ok) return null;
-    const tipo = String(r.headers.get('content-type') || '').split(';')[0].trim().toLowerCase();
+    let r = null;
+    for (let t = 0; t < 2 && !(r && r.ok); t++) {                 // vídeo é pesado: 2 tentativas, 2 min cada
+        try { r = await fetch(u.toString(), { signal: AbortSignal.timeout(120000) }); } catch (e) { r = null; if (t) throw new Error('sem resposta (' + e.message + ')'); }
+    }
+    if (!r || !r.ok) throw new Error('HTTP ' + (r ? r.status : '?'));
+    let tipo = String(r.headers.get('content-type') || '').split(';')[0].trim().toLowerCase();
     const buf = Buffer.from(await r.arrayBuffer());
-    if (!EXT[tipo] || buf.length < 1024) return null;           // "NOMEDIA" / erro em texto
+    // o ScreenScraper às vezes manda vídeo/imagem como "application/octet-stream": usa o formato da ficha
+    if (!EXT[tipo]) { const f = String(media.format || '').toLowerCase(); tipo = f === 'mp4' ? 'video/mp4' : f === 'png' ? 'image/png' : /^jpe?g$/.test(f) ? 'image/jpeg' : tipo; }
+    if (buf.length < 1024) throw new Error('resposta vazia: ' + buf.toString('utf8', 0, 80).trim());   // "NOMEDIA" / erro em texto
+    if (!EXT[tipo]) throw new Error('formato não aceito (' + tipo + ')');
     return { buf, tipo, ext: EXT[tipo] };
 }
 
@@ -107,6 +113,11 @@ async function impressaoDaRom(link) {
 // ---------- fila ----------
 // trocável: vazio, veio do SteamGridDB ou é a miniatura automática do Internet Archive (quase sempre
 //   uma tela do jogo, não a caixa)
+// 🎨 estilo das artes por console (Studio → "🎨 Estilo das artes")
+let ESTILOS = {};
+try { ESTILOS = JSON.parse(fs.readFileSync(path.join(RAIZ, 'estilos-artes.json'), 'utf8')); } catch (e) { /* sem arquivo: padrão */ }
+const versaoEstilo = (consoleId) => (ESTILOS[consoleId] && ESTILOS[consoleId].versao) || '';
+const doRobo = (v) => /\/releases\/download\/midia-jogos\//i.test(String(v || ''));
 const trocavel = (v) => !v || /^https?:\/\/([^/]*\.)?steamgriddb\.com\//i.test(String(v)) || /^https?:\/\/archive\.org\/services\/img\//i.test(String(v));
 // sinopse "de enchimento" das importações automáticas (ex.: "Jogo de MS-DOS (1998). Do acervo do Internet Archive.")
 const sinopseFraca = (t) => !t || String(t).trim().length < 90 || /^jogo de .{0,40}\(\d{4}\)\.?\s*do acervo/i.test(String(t).trim());
@@ -132,13 +143,15 @@ for (const colecao of config.colecoes) {
         if (item._travado || !item.nome) continue;
         const recente = item._ssEm && (Date.now() - Date.parse(item._ssEm)) < REFAZER_DIAS * 864e5;
         // já buscado há pouco: só volta à fila se foi encontrado e ainda não tentou a imagem da tela de prévia
-        if (!args.refazer && recente && !(item._ssId && !item.previa && !item._ssPreviaEm)) continue;
+        // (ou o vídeo, que antes podia falhar calado)
+        const estiloMudou = !!(item._ssId && versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console));   // 🎨 estilo novo: refaz as artes
+        if (!args.refazer && recente && !estiloMudou && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
         fila.push({ caminho, colecao, item });
     }
 }
 // nunca buscados primeiro, depois os buscados há mais tempo
 if (fundoAcertado) console.log(`🎞️ ${fundoAcertado} jogos que já tinham banner passaram a usar o banner no fundo do topo.`);
-fila.sort((a, b) => (a.item._ssEm || '').localeCompare(b.item._ssEm || ''));
+fila.sort((a, b) => (!!a.item._ssEm - !!b.item._ssEm) || ((a.item._ssEstilo === versaoEstilo(a.item.console)) - (b.item._ssEstilo === versaoEstilo(b.item.console))) || (a.item._ssEm || '').localeCompare(b.item._ssEm || ''));
 const lote = fila.slice(0, limite);
 console.log(`${fila.length} jogos na fila do ScreenScraper; vou fazer ${lote.length} agora${comVideo ? '' : ' (sem vídeo)'}.`);
 
@@ -178,10 +191,14 @@ for (const { caminho, colecao, item } of lote) {
             const bate = oficial && (porRom || limpo(oficial) === limpo(item.nome) || limpo(oficial).startsWith(limpo(item.nome)) || limpo(item.nome).startsWith(limpo(oficial)));
             if (bate) { if (oficial !== item.nome) feito.push('nome oficial: ' + oficial); novo.nome = oficial; delete novo._nomeDoArquivo; }
         }
-        const m = Core.midiasScreenScraper(jeu);
+        const estilo = Core.estiloDoConsole(ESTILOS, item.console);
+        const m = Core.midiasScreenScraper(jeu, estilo);   // 🎨 artes no estilo escolhido para o console
+        const refazEstilo = !!(versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console));
+        if (versaoEstilo(item.console)) novo._ssEstilo = versaoEstilo(item.console);
         const base = `${colecao.id}--${Core.slugify(item.console || 'jogo')}--${Core.slugify(novo.nome)}`.slice(0, 120);
         const pegar = async (campo, media, extra, rotulo) => {
-            if (!media || !trocavel(item[campo])) return;
+            // estilo novo: as artes que o PRÓPRIO robô pôs antes podem ser trocadas (as que você pôs à mão, nunca)
+            if (!media || !(trocavel(item[campo]) || (refazEstilo && Array.isArray(estilo[campo]) && doRobo(item[campo])))) return;
             if (simular) { feito.push(rotulo + ' (simulação)'); return; }
             try {
                 const arq = await baixar(media, extra);
@@ -194,7 +211,11 @@ for (const { caminho, colecao, item } of lote) {
         await pegar('logo', m.logo, { maxwidth: 800, maxheight: 400 }, 'logo');
         await pegar('banner', m.banner, { maxwidth: 1920, maxheight: 1080 }, 'banner');
         if (novo.banner && novo.banner !== item.banner && !item.fundoImagem) novo.fundoImagem = 'banner';   // 🎞️ tem banner: o topo do app usa ele (não a capa)
-        if (comVideo) await pegar('video', m.video, {}, 'vídeo');
+        if (comVideo) {
+            if (m.video) await pegar('video', m.video, {}, 'vídeo');
+            else if (!item.video) console.log('  · sem vídeo no ScreenScraper');
+        }
+        if (comVideo) novo._ssVideoEm = hoje;
         await pegar('previa', m.previa, { maxwidth: 1280, maxheight: 960 }, 'tela de prévia');
         novo._ssPreviaEm = hoje;
         // textos (sem URL, sem senha)

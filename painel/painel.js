@@ -561,6 +561,7 @@
             <input class="busca" type="search" placeholder="Buscar em ${esc(col.nome)}…" value="${esc(estado.busca)}" aria-label="Buscar">
             ${total ? `<select class="campo filtro-lista" aria-label="Filtrar">${opcoesFiltro.map(([v, r]) => `<option value="${esc(v)}" ${estado.filtro === v ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
             ${filtroMarcas(col)}
+            ${col.tipo === 'jogo' && total ? `<button class="btn" id="btn-estilo" title="Escolha o estilo das artes do ScreenScraper para cada console (capa japonesa, logo HD…). O robô segue nas próximas rodadas.">🎨 Estilo das artes</button>` : ''}
             <button class="btn ${estado.selecionando ? 'ativo-sel' : ''}" id="btn-selecionar" title="Escolha vários itens para mudar todos de uma vez (licença, console, publicar…)">☑ ${estado.selecionando ? 'Selecionando' : 'Selecionar vários'}</button>` : ''}
           </div>
           ${!total ? `<div class="vazio"><b>Nada aqui ainda</b>Use <b style="display:inline">⚡ Adicionar rápido</b> para colar vários links de uma vez, ou <b style="display:inline">+ Novo</b> para preencher um formulário.</div>` : ''}
@@ -605,6 +606,8 @@
         if (fm) fm.addEventListener('change', () => { estado.marca = fm.value; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); });
         const filtro = $('.filtro-lista');
         if (filtro) filtro.addEventListener('change', () => { estado.filtro = filtro.value; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); });
+        const bEst = $('#btn-estilo');
+        if (bEst) bEst.addEventListener('click', () => abrirEstiloArtes(col));
         const bSel = $('#btn-selecionar');
         if (bSel) bSel.addEventListener('click', () => { estado.selecionando = !estado.selecionando; if (!estado.selecionando) estado.sel.clear(); estado.ultimoSel = -1; desenharLista(); });
         $$('.card').forEach(c => c.addEventListener('click', ev => {
@@ -730,6 +733,83 @@
         l.push({ k: '_situacao', rotulo: 'Situação', opcoes: [['publicar', 'Publicar (tirar do rascunho)'], ['rascunho', 'Voltar para rascunho']] });
         return l;
     }
+    // 🎨 Estilo das artes por console → estilos-artes.json (o robô midia-jogos lê e refaz as artes que ele mesmo pôs)
+    const ARQ_ESTILOS = 'estilos-artes.json';
+    async function abrirEstiloArtes(col) {
+        let estilos = {};
+        try { estilos = await estado.repo.ler(ARQ_ESTILOS) || {}; } catch (e) { /* ainda não existe */ }
+        const consoles = (estado.config.consoles || []).filter(c => c && c.id);
+        const daCol = estado.indice.filter(i => i.caminho.startsWith('conteudo/' + col.id + '/'));
+        const conta = id => daCol.filter(i => i.console === id).length;
+        const usados = consoles.filter(c => conta(c.id)).sort((a, b) => conta(b.id) - conta(a.id));
+        const filtroAtual = String(estado.filtro || '').startsWith('console:') ? estado.filtro.slice(8) : '';
+        let atual = (usados.find(c => c.id === filtroAtual) || usados[0] || {}).id;
+        if (!atual) { aviso('Nenhum jogo com console definido nesta coleção.', 'ruim'); return; }
+        const opcoesDe = (campo) => {
+            const a = C.ARTES_SS[campo], out = [['', '(regra padrão)'], ['-', '🚫 nunca pôr']];
+            for (const [t, r] of Object.entries(a.tipos)) {
+                out.push([t, r + ' · qualquer região']);
+                for (const [rg, rr] of Object.entries(C.REGIOES_SS)) out.push([t + ':' + rg, r + ' · ' + rr]);
+            }
+            return out;
+        };
+        const fundo = document.createElement('div');
+        fundo.className = 'fundo-modal';
+        const desenhar = () => {
+            const e = C.estiloDoConsole(estilos, atual);
+            fundo.innerHTML = `
+          <div class="gaveta" role="dialog" aria-modal="true" aria-labelledby="e-titulo">
+            <h2 id="e-titulo">🎨 Estilo das artes</h2>
+            <div class="caminho">Para cada tipo de arte, escolha até 3 opções em ordem. O robô do ScreenScraper usa a 1ª que o jogo tiver; se o jogo não tiver nenhuma, ele não põe essa arte (fica a que já tem, como a do SteamGridDB).</div>
+            <div class="form" style="margin-top:14px">
+              <div class="cheio"><label class="rot" for="e-console">Console</label>
+                <select class="campo" id="e-console">${usados.map(c => `<option value="${esc(c.id)}" ${c.id === atual ? 'selected' : ''}>${esc(c.nome)} (${conta(c.id)} jogos)${estilos[c.id] ? ' · 🎨' : ''}</option>`).join('')}</select></div>
+              ${Object.entries(C.ARTES_SS).map(([campo, a]) => `<div class="cheio"><label class="rot">${esc(a.rotulo)}</label>
+                <div style="display:flex;gap:6px;flex-wrap:wrap">${[0, 1, 2].map(n => `<select class="campo" data-campo="${campo}" data-n="${n}" style="flex:1;min-width:170px" aria-label="${esc(a.rotulo)} opção ${n + 1}">
+                  ${opcoesDe(campo).map(([v, r]) => `<option value="${esc(v)}" ${((e[campo] || [])[n] || '') === v ? 'selected' : ''}>${n + 1}ª: ${esc(r)}</option>`).join('')}</select>`).join('')}</div></div>`).join('')}
+            </div>
+            <div class="dica" style="margin-top:10px">Ao salvar, os ${conta(atual)} jogos de ${esc((consoles.find(c => c.id === atual) || {}).nome || atual)} voltam para a fila do robô (até 300 por rodada). Artes que você pôs à mão nunca são trocadas.</div>
+            <div class="caixa-erros" id="e-erros"></div>
+            <div class="linha-acoes">
+              <button class="btn principal" id="e-salvar">Salvar estilo</button>
+              <button class="btn fantasma" id="e-padrao" title="Apaga o estilo deste console (volta à regra padrão)">Voltar ao padrão</button>
+              <div class="espaco"></div>
+              <button class="btn fantasma" id="e-fechar">Fechar</button>
+            </div>
+          </div>`;
+            $('#e-console', fundo).onchange = ev => { atual = ev.target.value; desenhar(); };
+            $('#e-fechar', fundo).onclick = fechar;
+            const gravarEstilos = async (btn, msg) => {
+                btn.disabled = true;
+                try {
+                    await gravar([{ caminho: ARQ_ESTILOS, conteudo: JSON.stringify(estilos, null, 2) + '\n' }], msg, btn, { quieto: true });
+                    aviso('🎨 Estilo salvo. Rode o workflow (ou espere a rodada das 05:17) para o robô aplicar.', 'ok');
+                    desenhar();
+                } catch (er) { btn.disabled = false; }
+            };
+            $('#e-salvar', fundo).onclick = () => {
+                const novo = { versao: new Date().toISOString() };
+                for (const campo of Object.keys(C.ARTES_SS)) {
+                    const v = $$(`select[data-campo="${campo}"]`, fundo).map(x => x.value).filter(Boolean);
+                    if (v.length) novo[campo] = v.slice(0, v.indexOf('-') >= 0 ? v.indexOf('-') + 1 : 3);
+                }
+                estilos[atual] = novo;
+                gravarEstilos($('#e-salvar', fundo), `Studio: estilo das artes de ${atual}`);
+            };
+            $('#e-padrao', fundo).onclick = () => {
+                if (!estilos[atual]) { aviso('Este console já está no padrão.', ''); return; }
+                delete estilos[atual];
+                gravarEstilos($('#e-padrao', fundo), `Studio: estilo das artes de ${atual} volta ao padrão`);
+            };
+        };
+        const fechar = () => { fundo.remove(); document.removeEventListener('keydown', teclas); };
+        const teclas = ev => { if (ev.key === 'Escape') fechar(); };
+        document.addEventListener('keydown', teclas);
+        fundo.addEventListener('mousedown', ev => { if (ev.target === fundo) fechar(); });
+        desenhar();
+        document.body.appendChild(fundo);
+    }
+
     function abrirMassa(col, caminhos) {
         if (!caminhos.length) return;
         const campos = camposMassa(col);
@@ -1996,7 +2076,7 @@
     // ==================================================================
     // Adição rápida
     // ==================================================================
-    const rapido = { texto: '', previa: null, arquivos: [] };
+    const rapido = { texto: '', previa: null, arquivos: [], existentes: guardar.ler('czs-existentes') || 'trocar' };   // jogos que já existem: trocar | pular | juntar
 
     function desenharRapido() {
         const col = colecaoAtual();
@@ -2184,6 +2264,17 @@ https://archive.org/details/algum_desenho
     }
     function acharExistente(col, item) {
         if (col.tipo === 'video') { const m = C.acharMesmoVideo(estado.indice, col, item); if (m) return Object.assign({ _mc: m.motivo }, m.r); }   // 🧬 mesmo TMDB/IMDb/link/nome
+        if (col.tipo === 'jogo') {   // 🎮 mesmo arquivo de ROM (mesmo nome, com ou sem a região) = o mesmo jogo, mesmo que o nome do card tenha mudado
+            const arq = item._romArquivo || (item.links || [])[0];
+            if (arq) {
+                const daCol = estado.indice.filter(i => i.caminho.startsWith('conteudo/' + col.id + '/') && (i.lks || []).length);
+                const k = C.chaveArquivoRom(arq), k2 = C.chaveArquivoRom(arq, true);
+                const exato = daCol.find(i => i.lks.some(l => C.chaveArquivoRom(l) === k));
+                if (exato) return exato;
+                const soltos = daCol.filter(i => i.lks.some(l => C.chaveArquivoRom(l, true) === k2));
+                if (soltos.length === 1) return soltos[0];
+            }
+        }
         const alvo = C.normText(item.nome);
         const sub = col.subpasta;
         return estado.indice.find(i => i.caminho.startsWith('conteudo/' + col.id + '/') && C.normText(i.nome) === alvo && C.normText(i.versao || '') === C.normText(item.versao || '') &&
@@ -2207,6 +2298,14 @@ https://archive.org/details/algum_desenho
               <div class="espaco"></div>
               <button class="btn principal" id="r-salvar" ${ok ? '' : 'disabled'}>Salvar ${ok} ${ok === 1 ? 'item' : 'itens'}</button>
             </div>
+            ${col.tipo === 'jogo' && linhas.some(l => l.incluir && l.existente) ? `<div class="linha-acoes" style="margin-top:8px">
+              <label class="rot" for="r-existentes">🧬 ${linhas.filter(l => l.incluir && l.existente).length} já existem no Studio:</label>
+              <select class="campo" id="r-existentes" style="max-width:420px">
+                <option value="trocar" ${rapido.existentes === 'trocar' ? 'selected' : ''}>🔗 Trocar o link pelo novo (mantém capa e dados)</option>
+                <option value="pular" ${rapido.existentes === 'pular' ? 'selected' : ''}>⏭ Ignorar (só adiciona os jogos que faltam)</option>
+                <option value="juntar" ${rapido.existentes === 'juntar' ? 'selected' : ''}>➕ Juntar como cópia (fica com os dois links)</option>
+              </select>
+              <span class="dica">Os que não existem entram como jogos novos.</span></div>` : ''}
             <div class="tabela-rolagem"><table class="tabela">
               <thead><tr><th style="width:36px"><span class="sr">Incluir</span></th><th>Nome</th><th>O que é</th><th>Destino</th></tr></thead>
               <tbody>${linhas.map((l, i) => `
@@ -2230,6 +2329,8 @@ https://archive.org/details/algum_desenho
             l.incluir = !l.erros.length;
             desenharPrevia(col);
         });
+        const rEx = $('#r-existentes');
+        if (rEx) rEx.onchange = () => { rapido.existentes = rEx.value; guardar.gravar('czs-existentes', rEx.value); };
         $('#r-salvar').onclick = () => salvarRapido(col);
     }
 
@@ -2243,9 +2344,17 @@ https://archive.org/details/algum_desenho
             const porCaminho = new Map(); // dois colados com o mesmo nome viram um só
             for (const l of escolhidos) {
                 const existente = l.existente || null;
+                if (existente && col.tipo === 'jogo' && rapido.existentes === 'pular') continue;   // ⏭ já tem: não mexe
                 if (existente) {
                     const atual = porCaminho.get(existente.caminho) || C.normalizarItem(await estado.repo.ler(existente.caminho), col);
                     // juntar com um item que já existe nunca o devolve para rascunho nem troca o nome dele
+                    if (col.tipo === 'jogo' && rapido.existentes !== 'juntar' && (l.item.links || []).length) {
+                        // 🔗 trocar a fonte: só o link (e o nome do arquivo da ROM) mudam; capa, nome, dados e rascunho ficam
+                        const novo = Object.assign({}, atual, { links: l.item.links.slice() });
+                        if (l.item._romArquivo) novo._romArquivo = l.item._romArquivo;
+                        porCaminho.set(existente.caminho, novo);
+                        continue;
+                    }
                     const extra = Object.assign({}, l.item); delete extra._rascunho; delete extra._nomeDoArquivo;
                     porCaminho.set(existente.caminho, C.mesclarItem(atual, extra));
                     continue;
@@ -2260,9 +2369,13 @@ https://archive.org/details/algum_desenho
             }
             for (const [caminho, item] of porCaminho) mudancas.push({ caminho, conteudo: C.serializar(item) });
             const emRasc = escolhidos.filter(l => l.item._rascunho && !l.existente).length;
+            if (!mudancas.length) { aviso('⏭ Nada novo: todos os jogos dessa lista já estão no Studio.', 'ok'); btn.disabled = false; btn.textContent = 'Salvar'; return; }
             await gravar(mudancas, `Studio: +${mudancas.length} em ${col.nome} (adição ${rapido.arquivos.length || mudancas.length > 30 ? 'em massa' : 'rápida'}${emRasc ? ', ' + emRasc + ' como rascunho' : ''})`, btn);
             const juntados = escolhidos.filter(l => l.existente).length;
-            if (juntados) aviso(`🧬 ${escolhidos.length - juntados} novos · ${juntados} já existiam e viraram cópia (1 card no app).`, 'ok');
+            if (juntados && col.tipo === 'jogo' && rapido.existentes === 'pular') aviso(`⏭ ${escolhidos.length - juntados} jogos novos adicionados · ${juntados} que já existiam foram ignorados.`, 'ok');
+            else if (juntados) aviso(col.tipo === 'jogo' && rapido.existentes !== 'juntar'
+                ? `🔗 ${escolhidos.length - juntados} jogos novos · ${juntados} já existiam e trocaram o link (capa e dados mantidos).`
+                : `🧬 ${escolhidos.length - juntados} novos · ${juntados} já existiam e viraram cópia (1 card no app).`, 'ok');
             rapido.previa = null; rapido.texto = ''; rapido.arquivos = [];
             estado.aba = 'itens';
             desenharArea();
