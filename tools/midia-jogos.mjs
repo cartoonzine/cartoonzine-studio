@@ -176,7 +176,7 @@ for (const colecao of config.colecoes) {
         const estiloMudou = !!(item._ssId && ((versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console))
             || (item._estiloArtesEm && item._ssEstiloJogo !== item._estiloArtesEm)));   // 🎨 estilo novo (do console ou do jogo): refaz as artes
         // envio falhou (ex.: release cheio) ou é de antes dessa marca: tenta as artes de novo
-        const faltouEnvio = !!(item._ssId > 0 && !item._ssMidiaOk);
+        const faltouEnvio = !!(item._ssId > 0 && (!item._ssMidiaOk || !item._ssCartEm));   // (ou de antes do cartucho/caixa 3D)
         if (!args.refazer && recente && !estiloMudou && !faltouEnvio && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
         fila.push({ caminho, colecao, item });
     }
@@ -260,6 +260,9 @@ for (const { caminho, colecao, item } of lote) {
         }
         if (comVideo) novo._ssVideoEm = hoje;
         await pegar('previa', m.previa, { maxwidth: 1280, maxheight: 960 }, 'tela de prévia');
+        await pegar('cartucho', m.cartucho, { maxwidth: 600, maxheight: 900 }, 'cartucho');
+        await pegar('caixa3d', m.caixa3d, { maxwidth: 600, maxheight: 900 }, 'caixa 3D');
+        if (!simular) novo._ssCartEm = hoje;
         novo._ssPreviaEm = hoje;
         if (!simular) { if (falhouEnvio) delete novo._ssMidiaOk; else novo._ssMidiaOk = hoje; }
         // textos (sem URL, sem senha)
