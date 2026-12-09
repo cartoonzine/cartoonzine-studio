@@ -420,6 +420,9 @@
             <button class="btn principal" id="btn-novo">+ Novo</button>
           </div>
           <div id="conteudo-aba"></div>`;
+        // 📌 a navbar (topo) é fixa: mede a altura de verdade para o cabeçalho encostar nela sem fresta
+        const topo = document.querySelector('.topo');
+        if (topo && window.ResizeObserver && !topo._medido) { topo._medido = true; new ResizeObserver(() => document.documentElement.style.setProperty('--topo-h', topo.offsetHeight + 'px')).observe(topo); }
         // 📌 cabeçalho e barra de ferramentas fixos: rolando os cards, os botões continuam à mão
         const cabFixo = $('#area .cab');
         if (cabFixo && window.ResizeObserver) { const ro = new ResizeObserver(() => $('#area').style.setProperty('--cab-h', cabFixo.offsetHeight + 'px')); ro.observe(cabFixo); }
