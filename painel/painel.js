@@ -1525,7 +1525,8 @@
         if (painel) { painel.remove(); return; }
         painel = document.createElement('div');
         painel.className = 'gaveta gaveta-ss';
-        painel.innerHTML = `<h2>🎨 ScreenScraper</h2><div class="caminho">${esc(item.nome || '')}</div><div class="dica" style="margin:8px 0">Clique numa arte: ela entra no campo do jogo na hora (depois é só Salvar). Borda verde = o que está no jogo agora.</div><div id="ss-corpo"><div class="dica">Buscando no ScreenScraper…</div></div>
+        painel.innerHTML = `<h2>🎨 ScreenScraper</h2><div class="caminho">${esc(item.nome || '')}</div><div class="dica" style="margin:8px 0">Clique numa arte: ela entra no campo <b>na hora</b>; a imagem é guardada junto quando você Salvar (1 commit só). Borda verde = escolhida.</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px"><button type="button" class="btn principal" id="ss-tudo" title="Escolhe sozinho capa, logo, banner, tela de prévia, cartucho, caixa 3D e vídeo pelo 🎨 Estilo das artes do console">⚡ Colocar tudo (pelo estilo)</button></div><div id="ss-corpo"><div class="dica">Buscando no ScreenScraper…</div></div>
             <div class="linha-acoes"><button type="button" class="btn fantasma" id="ss-fechar">Fechar o painel</button></div>`;
         fundo.insertBefore(painel, fundo.firstChild);
         $('#ss-fechar', painel).onclick = () => painel.remove();
@@ -1545,7 +1546,7 @@
                 if (!ms.length) return `<div class="rot" style="margin-top:12px">${esc(a.rotulo)}</div><div class="dica">nenhuma no ScreenScraper</div>`;
                 const alto = campo === 'capa' || campo === 'cartucho' || campo === 'caixa3d' ? 120 : 70;
                 return `<div class="rot" style="margin-top:12px">${esc(a.rotulo)}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${ms.map((m, k) => {
-                    const ok = atualMd5 && m.md5 === atualMd5;
+                    const ok = (pend[campo] && pend[campo].m === m) || (!pend[campo] && atualMd5 && m.md5 === atualMd5);
                     const img = /^video/.test(m.type) ? `<div style="height:${alto}px;width:100px;display:flex;align-items:center;justify-content:center;font-size:28px">▶</div>`
                         : `<img src="${esc(mini(m.url, 300, 300))}" alt="" loading="lazy" referrerpolicy="no-referrer" style="height:${alto}px;max-width:200px;object-fit:contain;display:block">`;
                     return `<button type="button" class="btn" data-c="${campo}" data-k="${k}" style="padding:4px;flex-direction:column;height:auto;${ok ? 'outline:3px solid #22c55e;' : ''}">${img}<span style="font-size:11px">${esc(a.tipos[m.type])} · ${esc(C.REGIOES_SS[m.region || 'wor'] || m.region || '')}</span></button>`;
@@ -1559,39 +1560,73 @@
             item._estiloArtesEm = new Date().toISOString();
             msg(`📌 ${C.ARTES_SS[campo].rotulo}: ${motivo} Ficou fixada no jogo — salve, e o robô baixa essa arte na próxima rodada.`);
         };
-        const escolher = async (b) => {
+        // ⚡ RÁPIDO: o clique só põe o link no campo (na hora) e começa a baixar em segundo plano;
+        //    as imagens vão para o GitHub junto com o jogo quando você clica em Salvar (um commit só).
+        const pend = fundo._ssPend || (fundo._ssPend = {});          // campo → { url, arq, p (Promise do base64), m } — sobrevive a fechar/abrir o painel
+        const modoGit = estado.repo && estado.repo.modo === 'github';
+        const baseArq = (caminho || ('conteudo/' + col.id + '/' + C.slugify(item.nome || 'jogo') + '.json')).replace(/^conteudo\//, '').replace(/\.json$/, '');
+        const baixar = async (campo, m) => {
+            const tam = campo === 'banner' || campo === 'previa' ? [1920, 1080] : campo === 'logo' ? [800, 400] : [600, 900];
+            const r = await fetchExterno(mini(m.url, tam[0], tam[1]));
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            const blob = await r.blob();
+            if (blob.size < 1024) throw new Error('veio vazio');
+            return new Promise((ok, falha) => { const fr = new FileReader(); fr.onload = () => ok(String(fr.result).split(',')[1]); fr.onerror = falha; fr.readAsDataURL(blob); });
+        };
+        const aplicar = (campo, m, silencioso) => {
+            const el = $(`[data-k="${CAMPO_DO_FORM[campo]}"]`, form);
+            if (/^video/.test(m.type) || !el || !modoGit) { fixar(campo, m, /^video/.test(m.type) ? 'vídeo é baixado pelo robô.' : 'neste modo o Studio não guarda imagens.'); return false; }
+            const ext = /png/i.test(m.format || '') ? 'png' : /jpe?g/i.test(m.format || '') ? 'jpg' : /webp/i.test(m.format || '') ? 'webp' : 'png';
+            const arq = `midia/jogos/${baseArq}--${campo}-${String(m.md5 || Date.now()).slice(0, 6)}.${ext}`;
+            const url = `https://raw.githubusercontent.com/${estado.repo.repo}/${estado.repo.branch}/${arq.split('/').map(encodeURIComponent).join('/')}`;
+            const p = baixar(campo, m); p.catch(() => {});
+            pend[campo] = { url, arq, p, m };
+            el.value = url;
+            el.dispatchEvent(new Event('input', { bubbles: true }));
+            let pv = el.parentElement.querySelector('.previa-img');
+            if (!pv) { pv = document.createElement('img'); pv.className = 'previa-img'; pv.referrerPolicy = 'no-referrer'; el.insertAdjacentElement('afterend', pv); }
+            pv.src = mini(m.url, 600, 600);                       // prévia na hora (só na tela; o link com senha não é salvo)
+            const det = el.closest('details'); if (det) det.open = true;
+            item['_ssMd5_' + campo] = m.md5 || '';
+            if (item._artesFixas) delete item._artesFixas[campo];
+            if (!silencioso) msg(`✅ ${C.ARTES_SS[campo].rotulo} no campo. Vai para o GitHub junto quando você Salvar.`);
+            return true;
+        };
+        const escolher = (b) => {
             const campo = b.dataset.c, m = (jeu.medias || []).filter(x => C.ARTES_SS[campo].tipos[x.type] && x.url)[+b.dataset.k];
             if (!m) return;
-            const el = $(`[data-k="${CAMPO_DO_FORM[campo]}"]`, form);
-            if (/^video/.test(m.type) || !el || !estado.repo || estado.repo.modo !== 'github') { fixar(campo, m, /^video/.test(m.type) ? 'vídeo é baixado pelo robô.' : 'neste modo o Studio não guarda imagens.'); return; }
-            b.disabled = true; msg('Baixando a imagem…');
-            try {
-                const tam = campo === 'banner' || campo === 'previa' ? [1920, 1080] : campo === 'logo' ? [800, 400] : [600, 900];
-                const r = await fetchExterno(mini(m.url, tam[0], tam[1]));
-                if (!r.ok) throw new Error('HTTP ' + r.status);
-                const blob = await r.blob();
-                const tipo = (blob.type || '').split(';')[0];
-                const ext = tipo === 'image/png' ? 'png' : /jpe?g/.test(tipo) ? 'jpg' : tipo === 'image/webp' ? 'webp' : String(m.format || '').toLowerCase().replace('jpeg', 'jpg');
-                if (!/^(png|jpg|webp)$/.test(ext) || blob.size < 1024) throw new Error('veio vazio');
-                const b64 = await new Promise((ok, falha) => { const fr = new FileReader(); fr.onload = () => ok(String(fr.result).split(',')[1]); fr.onerror = falha; fr.readAsDataURL(blob); });
-                const base = (caminho || ('conteudo/' + col.id + '/' + C.slugify(item.nome || 'jogo') + '.json')).replace(/^conteudo\//, '').replace(/\.json$/, '');
-                const arq = `midia/jogos/${base}--${campo}-${String(m.md5 || Date.now()).slice(0, 6)}.${ext}`;
-                msg('Guardando no GitHub…');
-                await estado.repo.salvar([{ caminho: arq, base64: b64 }], `Studio: ${campo} do ScreenScraper para "${item.nome || ''}"`);
-                const url = `https://raw.githubusercontent.com/${estado.repo.repo}/${estado.repo.branch}/${arq.split('/').map(encodeURIComponent).join('/')}`;
-                el.value = url;
-                el.dispatchEvent(new Event('input', { bubbles: true }));
-                let pv = el.parentElement.querySelector('.previa-img');
-                if (!pv) { pv = document.createElement('img'); pv.className = 'previa-img'; pv.referrerPolicy = 'no-referrer'; el.insertAdjacentElement('afterend', pv); }
-                pv.src = URL.createObjectURL(blob);
-                const det = el.closest('details'); if (det) det.open = true;
-                item['_ssMd5_' + campo] = m.md5 || '';
-                if (item._artesFixas) delete item._artesFixas[campo];
-                desenhar();
-                msg(`✅ ${C.ARTES_SS[campo].rotulo} no campo. Clique em Salvar para ir pro app.`);
-            } catch (e) {
-                fixar(campo, m, 'não deu para baixar aqui (' + e.message + ').');
-            } finally { b.disabled = false; }
+            aplicar(campo, m);
+            desenhar();
+        };
+        $('#ss-tudo', painel).onclick = async () => {
+            let estilos = {};
+            try { estilos = await estado.repo.ler('estilos-artes.json') || {}; } catch (e) { /* padrão */ }
+            const esc2 = C.midiasDoJogo(jeu, estilos, Object.assign({}, item, { console: item.console || (($('[data-k="console"]', form) || {}).value) }));
+            const feitos = [];
+            for (const campo of Object.keys(C.ARTES_SS)) {
+                const m = esc2[campo]; if (!m) continue;
+                const el = $(`[data-k="${CAMPO_DO_FORM[campo]}"]`, form);
+                if (el && el.value && !/screenscraper|steamgriddb|archive\.org\/services\/img|\/releases\/download\/midia-jogos/i.test(el.value) && !pend[campo]) continue;   // não troca o que você pôs à mão
+                if (aplicar(campo, m, true) || /^video/.test(m.type)) feitos.push(C.ARTES_SS[campo].rotulo);
+            }
+            desenhar();
+            msg(feitos.length ? `⚡ ${feitos.join(' · ')} — no jogo. Clique em Salvar.` : 'Nada novo: o jogo já tem as artes (ou o ScreenScraper não tem).');
+        };
+        // chamado pelo Salvar do editor: espera os downloads e devolve os arquivos para o mesmo commit
+        fundo._ssPendentes = async (novo) => {
+            const out = [];
+            for (const [campo, pd] of Object.entries(pend)) {
+                const k = CAMPO_DO_FORM[campo];
+                if (novo[k] !== pd.url) continue;                      // trocou de ideia (apagou/colou outro link)
+                try { out.push({ caminho: pd.arq, base64: await pd.p }); }
+                catch (e) {                                            // não baixou: fica fixada para o robô
+                    delete novo[k];
+                    novo._artesFixas = Object.assign({}, novo._artesFixas || {}, { [campo]: { tipo: pd.m.type, regiao: pd.m.region || 'wor', md5: pd.m.md5 || '' } });
+                    novo._estiloArtesEm = new Date().toISOString();
+                    aviso(`📌 ${C.ARTES_SS[campo].rotulo}: não deu para baixar aqui — o robô baixa na próxima rodada.`, '');
+                }
+            }
+            return out;
         };
         desenhar();
     }
@@ -1690,7 +1725,8 @@
                     }
                 }
             }
-            const mudancas = [];
+            const imgsSS = fundo._ssPendentes ? await fundo._ssPendentes(novo) : [];   // 🎨 imagens escolhidas no painel do ScreenScraper
+            const mudancas = imgsSS.slice();
             let destino = caminho;
             const sub = col.subpasta;
             if (!caminho || (sub && novo[sub] !== item[sub])) {
