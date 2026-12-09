@@ -183,7 +183,9 @@ for (const colecao of config.colecoes) {
 }
 // nunca buscados primeiro, depois os buscados há mais tempo
 if (fundoAcertado) console.log(`🎞️ ${fundoAcertado} jogos que já tinham banner passaram a usar o banner no fundo do topo.`);
-fila.sort((a, b) => (!!a.item._ssEm - !!b.item._ssEm) || ((a.item._ssEstilo === versaoEstilo(a.item.console)) - (b.item._ssEstilo === versaoEstilo(b.item.console))) || (a.item._ssEm || '').localeCompare(b.item._ssEm || ''));
+// 1º os jogos em que VOCÊ mexeu no estilo (🎨 grupo ou um jogo), depois os nunca buscados, depois o estilo do console…
+const pedido = (it) => !!(it._estiloArtesEm && it._ssEstiloJogo !== it._estiloArtesEm);
+fila.sort((a, b) => (pedido(b.item) - pedido(a.item)) || (!!a.item._ssEm - !!b.item._ssEm) || ((a.item._ssEstilo === versaoEstilo(a.item.console)) - (b.item._ssEstilo === versaoEstilo(b.item.console))) || (a.item._ssEm || '').localeCompare(b.item._ssEm || ''));
 const lote = fila.slice(0, limite);
 console.log(`${fila.length} jogos na fila do ScreenScraper; vou fazer ${lote.length} agora${comVideo ? '' : ' (sem vídeo)'}.`);
 
