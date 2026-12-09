@@ -5624,7 +5624,7 @@
   },
   {
    "title": "Batman Returns",
-   "desc": "Como a outra adaptação da Konami de Batman - O Retorno, a versão do NES é um beat 'em up de rolagem lateral. Além da ação de brigas, ele também possui duas seções nas quais o jogador controla o Batmóvel e o Batskiboat vistos no filme.\r\n\r\nNas seções beat'em up, Batman precisa derrotar um grande número de inimigos (membros da gangue de circo do Penguin) para avançar. Os possíveis ataques incluem socos, ataques deslizantes, chutes de queda e um poderoso ataque de barra de 360 ​​° que drenará a barra de saúde de Batman. Os gadgets a serem usados ​​incluem um número limitado de batarangs e um gancho. O gancho é útil para muitas coisas: pode derrubar inimigos voadores, elevar o Batman a níveis mais altos, deixá-lo subir em janelas abertas e muito mais. Escondidos em itens de segundo plano em algum lugar nos níveis, há power-ups, incluindo corações que reabastecem a barra de vida e batarangs extras.",
+   "desc": "Como a outra adaptação da Konami de Batman - O Retorno, a versão do NES é um beat 'em up de rolagem lateral. Além da ação de brigas, ele também possui duas seções nas quais o jogador controla o Batmóvel e o Batskiboat vistos no filme.\n\nNas seções beat'em up, Batman precisa derrotar um grande número de inimigos (membros da gangue de circo do Penguin) para avançar. Os possíveis ataques incluem socos, ataques deslizantes, chutes de queda e um poderoso ataque de barra de 360 ​​° que drenará a barra de saúde de Batman. Os gadgets a serem usados ​​incluem um número limitado de batarangs e um gancho. O gancho é útil para muitas coisas: pode derrubar inimigos voadores, elevar o Batman a níveis mais altos, deixá-lo subir em janelas abertas e muito mais. Escondidos em itens de segundo plano em algum lugar nos níveis, há power-ups, incluindo corações que reabastecem a barra de vida e batarangs extras.",
    "year": 1993,
    "genre": [
     "Briga de rua"
@@ -5634,6 +5634,7 @@
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-returns--video-21d997.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-returns--logo-67dd2d.png",
    "bgImg": "banner",
+   "bgPosY": 9,
    "studio": "jogos/nes/batman-returns",
    "url": "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20B/Batman%20Returns%20(USA).nes",
    "mirrors": [
