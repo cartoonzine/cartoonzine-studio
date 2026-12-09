@@ -17,8 +17,11 @@
   "console": "nes",
   "jogadores": 1,
   "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 0,
+  "bannerLogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/nes/back-to-the-future-part-ii-e-iii--logo-429ddd.png",
   "_romArquivo": "Back to the Future Part II & III (USA).nes",
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_estiloArtesEm": "2026-12-09T07:39:18.366Z",
   "_ssEm": "2026-12-09",
   "_ssRomEm": "2026-12-09",
   "_ssId": 1408,
@@ -33,5 +36,12 @@
   "_ssMd5_caixa3d": "39192ceddb2b3a70360634b8832d9e2c",
   "_ssCartEm": "2026-12-09",
   "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09"
+  "_ssMidiaOk": "2026-12-09",
+  "_artesFixas": {
+    "video": {
+      "tipo": "video",
+      "regiao": "wor",
+      "md5": "905d050d9265cbd3711f9eda412658dc"
+    }
+  }
 }
