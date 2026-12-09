@@ -7,8 +7,8 @@
   ],
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--3-d-worldrunner--capa-b94a7c.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--3-d-worldrunner--video-1eef0c.mp4",
-  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--3-d-worldrunner--previa-d579aa.png",
-  "descricao": "Em algum lugar em um lugar conhecido como Sistema Solar #517, o malvado Grax e sua horda de Serpentbeasts estão aterrorizando os povos dos oito mundos. É necessário um herói que possa correr e saltar. Saltar entre mundos, na verdade. Esse herói é o WorldRunner.\r\n\r\n3-D WorldRunner é um jogo de terceira pessoa. Sua única habilidade é a capacidade de pular. Salte buracos, inimigos e em cima de colunas. Itens bônus são encontrados no ar, em cima de colunas e no chão. Além disso, o jogo é visível em 3-D com um par de óculos 3-D (incluídos na caixa original).",
+  "previa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/nes/3-d-worldrunner--previa-d579aa.png",
+  "descricao": "Em algum lugar em um lugar conhecido como Sistema Solar #517, o malvado Grax e sua horda de Serpentbeasts estão aterrorizando os povos dos oito mundos. É necessário um herói que possa correr e saltar. Saltar entre mundos, na verdade. Esse herói é o WorldRunner.\n\n3-D WorldRunner é um jogo de terceira pessoa. Sua única habilidade é a capacidade de pular. Salte buracos, inimigos e em cima de colunas. Itens bônus são encontrados no ar, em cima de colunas e no chão. Além disso, o jogo é visível em 3-D com um par de óculos 3-D (incluídos na caixa original).",
   "ano": 1987,
   "generos": [
     "Plataforma",
@@ -16,8 +16,9 @@
   ],
   "console": "nes",
   "jogadores": 1,
+  "bannerLogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/nes/3-d-worldrunner--logo-facc74.png",
   "_romArquivo": "3-D WorldRunner (USA).nes",
-  "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
+  "_estiloArtesEm": "2026-12-09T18:04:04.007Z",
   "_estiloArtes": {
     "capa": [
       "box-2D:us"
@@ -47,5 +48,28 @@
   "_ssMd5_caixa3d": "611b28731ff88eb6d5b0f93744a6041e",
   "_ssCartEm": "2026-12-09",
   "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09"
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_logo": "facc7420ecad8d151cb37b7914777990",
+  "_artesFixas": {
+    "banner": {
+      "tipo": "fanart",
+      "regiao": "wor",
+      "md5": "1145c164929f58e2247bd57c53ec6551"
+    },
+    "cartucho": {
+      "tipo": "support-2D",
+      "regiao": "us",
+      "md5": "b645c020ab470d8ef4ed50f512c305cf"
+    },
+    "video": {
+      "tipo": "video",
+      "regiao": "wor",
+      "md5": "1eef0cb5f482589f0b02eb6ecf4177fb"
+    },
+    "caixa3d": {
+      "tipo": "box-3D",
+      "regiao": "us",
+      "md5": "611b28731ff88eb6d5b0f93744a6041e"
+    }
+  }
 }
