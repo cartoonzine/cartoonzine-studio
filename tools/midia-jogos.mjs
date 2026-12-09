@@ -158,12 +158,18 @@ const pareceIngles = (t) => {
 };
 // banner posto pelo robô (release midia-jogos) ou pelo SteamGridDB: o fundo do topo do app passa a usar o banner
 const bannerDoRobo = (v) => /\/releases\/download\/midia-jogos(-\d+)?\//i.test(String(v || '')) || /^https?:\/\/([^/]*\.)?steamgriddb\.com\//i.test(String(v || ''));
-let fundoAcertado = 0;
+let fundoAcertado = 0, versaoAcertada = 0;
 const fila = [];
 for (const colecao of config.colecoes) {
     if (colecao.tipo !== 'jogo' || (args.colecao && args.colecao !== colecao.id)) continue;
     for (const { caminho, item } of lerColecao(colecao).entradas) {
         // 🎞️ jogos que já ganharam banner antes desta regra: fundo do topo = banner (sem consultar o ScreenScraper)
+        // 🌎 Versão vazia e a região está no nome do arquivo: completa já (sem consultar o ScreenScraper)
+        if (!simular && !item.versao && Core.ROTULO_REGIAO[Core.regiaoDaRom(item)]) {
+            item.versao = Core.ROTULO_REGIAO[Core.regiaoDaRom(item)];
+            fs.writeFileSync(path.join(RAIZ, caminho), Core.serializar(Core.normalizarItem(item, colecao)));
+            versaoAcertada++;
+        }
         if (!simular && item.banner && !item.fundoImagem && bannerDoRobo(item.banner)) {
             item.fundoImagem = 'banner';
             fs.writeFileSync(path.join(RAIZ, caminho), Core.serializar(Core.normalizarItem(item, colecao)));
@@ -182,6 +188,7 @@ for (const colecao of config.colecoes) {
     }
 }
 // nunca buscados primeiro, depois os buscados há mais tempo
+if (versaoAcertada) console.log(`🌎 ${versaoAcertada} jogos ganharam a Versão pela região do arquivo da ROM.`);
 if (fundoAcertado) console.log(`🎞️ ${fundoAcertado} jogos que já tinham banner passaram a usar o banner no fundo do topo.`);
 // 1º os jogos em que VOCÊ mexeu no estilo (🎨 grupo ou um jogo), depois os nunca buscados, depois o estilo do console…
 const pedido = (it) => !!(it._estiloArtesEm && it._ssEstiloJogo !== it._estiloArtesEm);
@@ -224,6 +231,11 @@ for (const { caminho, colecao, item } of lote) {
             const limpo = (t) => Core.normText(String(t || '').replace(/\s*\(.*?\)\s*/g, ' '));
             const bate = oficial && (porRom || limpo(oficial) === limpo(item.nome) || limpo(oficial).startsWith(limpo(item.nome)) || limpo(item.nome).startsWith(limpo(oficial)));
             if (bate) { if (oficial !== item.nome) feito.push('nome oficial: ' + oficial); novo.nome = oficial; delete novo._nomeDoArquivo; }
+        }
+        // 🌎 Versão vazia: completa com a região da ROM (pelo nome do arquivo ou, se a ROM foi identificada, pelo ScreenScraper)
+        if (!item.versao) {
+            const reg = Core.regiaoDaRom(item) || (porRom ? Core.regiaoDoJeuSS(jeu) : '');
+            if (reg && Core.ROTULO_REGIAO[reg]) { novo.versao = Core.ROTULO_REGIAO[reg]; item.versao = novo.versao; feito.push('versão: ' + novo.versao); }
         }
         const estilo = Core.estiloDoJogo(ESTILOS, item);
         const m = Core.midiasDoJogo(jeu, ESTILOS, item);   // 🎨 artes: fixadas no jogo > estilo do jogo/grupo > estilo do console

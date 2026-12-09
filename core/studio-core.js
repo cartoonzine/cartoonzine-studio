@@ -1419,6 +1419,17 @@
         return '';
     }
     const ROTULO_REGIAO = { jp: 'Japão', us: 'EUA', eu: 'Europa', br: 'Brasil', wor: 'Mundial', kr: 'Coreia', asi: 'Ásia' };
+    /** Região da ROM segundo o ScreenScraper (quando a ROM foi identificada pelo arquivo: jeu.rom). Aceita os formatos da API. */
+    function regiaoDoJeuSS(jeu) {
+        const rom = jeu && (jeu.rom || (Array.isArray(jeu.roms) && jeu.roms.length === 1 ? jeu.roms[0] : null));
+        if (!rom) return '';
+        let v = rom.romregions || rom.regions || rom.regionshortnames || rom.region || '';
+        if (v && typeof v === 'object' && !Array.isArray(v)) v = v.regions_shortname || v.shortname || v.regions_id || Object.values(v)[0] || '';
+        if (Array.isArray(v)) v = v.map(x => (x && typeof x === 'object') ? (x.shortname || x.regions_shortname || x.text || '') : x).join(',');
+        const primeira = String(v || '').toLowerCase().split(/[,;|\s]+/).filter(Boolean)[0] || '';
+        const mapa = { us: 'us', usa: 'us', eu: 'eu', fr: 'eu', de: 'eu', uk: 'eu', es: 'eu', it: 'eu', jp: 'jp', br: 'br', wor: 'wor', ss: 'wor', kr: 'kr', asi: 'asi' };
+        return mapa[primeira] || '';
+    }
     function midiasScreenScraper(jeu, estilo, regiaoRom) {
         if (typeof estilo === 'string') estilo = estiloDoConsole(null, estilo);
         estilo = estilo || {};
@@ -2633,7 +2644,7 @@
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
         versaoDaRom, mesmoNomeEVersao,
         itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, restricaoArchive, parearArquivosArchive, chaveArquivoRom, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
-        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, regiaoDaRom, ROTULO_REGIAO, aplicarEstiloApp, AJUSTES_APP, SKINS_BANNER, FX_BANNER, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
+        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, regiaoDaRom, regiaoDoJeuSS, ROTULO_REGIAO, aplicarEstiloApp, AJUSTES_APP, SKINS_BANNER, FX_BANNER, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,
