@@ -78,12 +78,14 @@ async function prepararRelease() {
     }
     console.log('Releases de mídia: ' + releases.map(r => `${r.rel.tag_name} (${r.n})`).join(' · '));
 }
+let criando = null;
 async function releaseComEspaco() {
+    if (criando) await criando;
     let r = releases.find(x => x.n < MAX_ASSETS);
     if (!r) {
         const n = releases.length + 1;
-        r = { rel: await criarRelease(TAG + '-' + n, n), n: 0 };
-        releases.push(r);
+        let solta; criando = new Promise(ok => { solta = ok; });
+        try { r = { rel: await criarRelease(TAG + '-' + n, n), n: 0 }; releases.push(r); } finally { criando = null; solta(); }
         console.log('📦 release ' + TAG + '-' + n + ' criado (o anterior encheu).');
     }
     return r;
@@ -199,9 +201,10 @@ console.log(`${fila.length} jogos na fila do ScreenScraper; vou fazer ${lote.len
 if (!simular) await prepararRelease();
 
 let mudou = 0, achou = 0, naoAchou = 0;
+const emVoo = [], videosDepois = [];
 for (const { caminho, colecao, item } of lote) {
     if (Date.now() > prazo) { console.log(`⏱ Tempo de ${args.minutos} min esgotado: o resto fica para a próxima rodada.`); break; }
-    let jeu = null, porRom = false;
+    let jeu = null, porRom = false, logFinal = '';
     try {
         // ROM adicionada em massa: identifica pelo ARQUIVO (nome do arquivo + sistema, e md5/tamanho se der) — acha o nome oficial
         if (item._romArquivo && item.console && !item._ssRomEm) {
@@ -218,6 +221,8 @@ for (const { caminho, colecao, item } of lote) {
     const novo = Object.assign({}, item, { _ssEm: hoje });
     if (item._romArquivo) novo._ssRomEm = hoje;
     const feito = [];
+    let falhouEnvio = false;
+    const envios = [];          // envios para o GitHub deste jogo (em paralelo)
     if (!jeu) {
         naoAchou++;
         novo._ssId = 0;
@@ -245,7 +250,6 @@ for (const { caminho, colecao, item } of lote) {
         if (item._estiloArtesEm) novo._ssEstiloJogo = item._estiloArtesEm;
         const escolhido = (campo) => Array.isArray(estilo[campo]) || !!(item._artesFixas && item._artesFixas[campo]);
         const base = `${colecao.id}--${Core.slugify(item.console || 'jogo')}--${Core.slugify(novo.nome)}`.slice(0, 120);
-        let falhouEnvio = false;
         const pegar = async (campo, media, extra, rotulo) => {
             // estilo novo: as artes que o PRÓPRIO robô pôs antes podem ser trocadas (as que você pôs à mão, nunca)
             if (!media || !(trocavel(item[campo]) || (refazEstilo && escolhido(campo) && doRobo(item[campo])))) return;
@@ -256,23 +260,24 @@ for (const { caminho, colecao, item } of lote) {
                 if (!arq) return;
                 // nome com um pedaço do md5: arte trocada = link novo (o app não fica com a imagem velha em cache)
                 const antes = item[campo];
-                novo[campo] = await enviar(`${base}--${campo}${media.md5 ? '-' + String(media.md5).slice(0, 6) : ''}.${arq.ext}`, arq.buf, arq.tipo);
-                if (antes && antes !== novo[campo] && doRobo(antes)) {        // apaga a arte velha do robô (não deixa lixo no release)
-                    for (const [n, a] of assets) if (a.browser_download_url === antes) { try { await gh('DELETE', `/repos/${repo}/releases/assets/${a.id}`); assets.delete(n); for (const x of releases) if (String(a.browser_download_url).includes('/download/' + x.rel.tag_name + '/')) x.n--; } catch (e) { /* fica */ } }
-                }
-                if (media.md5) novo['_ssMd5_' + campo] = media.md5; else delete novo['_ssMd5_' + campo];
-                feito.push(rotulo);
+                // ⚡ o envio para o GitHub corre em paralelo enquanto o robô já baixa a próxima arte
+                envios.push(enviar(`${base}--${campo}${media.md5 ? '-' + String(media.md5).slice(0, 6) : ''}.${arq.ext}`, arq.buf, arq.tipo).then(async (url) => {
+                    novo[campo] = url;
+                    if (antes && antes !== url && doRobo(antes)) {        // apaga a arte velha do robô (não deixa lixo no release)
+                        for (const [n, a] of assets) if (a.browser_download_url === antes) { try { await gh('DELETE', `/repos/${repo}/releases/assets/${a.id}`); assets.delete(n); for (const x of releases) if (String(a.browser_download_url).includes('/download/' + x.rel.tag_name + '/')) x.n--; } catch (e) { /* fica */ } }
+                    }
+                    if (media.md5) novo['_ssMd5_' + campo] = media.md5; else delete novo['_ssMd5_' + campo];
+                    feito.push(rotulo);
+                    if (campo === 'banner' && !item.fundoImagem) novo.fundoImagem = 'banner';   // 🎞️ tem banner: o topo do app usa ele
+                }).catch(e => { falhouEnvio = true; console.log(`  ⚠ ${rotulo}: ${e.message}`); }));
             } catch (e) { falhouEnvio = true; console.log(`  ⚠ ${rotulo}: ${e.message}`); }
         };
         await pegar('capa', m.capa, { maxwidth: 600, maxheight: 900 }, 'capa');
         await pegar('logo', m.logo, { maxwidth: 800, maxheight: 400 }, 'logo');
         await pegar('banner', m.banner, { maxwidth: 1920, maxheight: 1080 }, 'banner');
-        if (novo.banner && novo.banner !== item.banner && !item.fundoImagem) novo.fundoImagem = 'banner';   // 🎞️ tem banner: o topo do app usa ele (não a capa)
-        if (comVideo) {
-            if (m.video) await pegar('video', m.video, {}, 'vídeo');
-            else if (!item.video) console.log('  · sem vídeo no ScreenScraper');
-        }
-        if (comVideo) novo._ssVideoEm = hoje;
+        if (comVideo && m.video && (trocavel(item.video) || (refazEstilo && escolhido('video') && doRobo(item.video))) && !(item.video && item._ssMd5_video && m.video.md5 === item._ssMd5_video)) {
+            videosDepois.push({ caminho, colecao, media: m.video, base, antes: item.video });   // 🎬 vídeo fica para o fim (é o mais pesado)
+        } else if (comVideo) novo._ssVideoEm = hoje;
         await pegar('previa', m.previa, { maxwidth: 1280, maxheight: 960 }, 'tela de prévia');
         await pegar('cartucho', m.cartucho, { maxwidth: 600, maxheight: 900 }, 'cartucho');
         await pegar('caixa3d', m.caixa3d, { maxwidth: 600, maxheight: 900 }, 'caixa 3D');
@@ -285,13 +290,46 @@ for (const { caminho, colecao, item } of lote) {
         if (d.ano && !item.ano) { novo.ano = d.ano; feito.push('ano'); }
         if (d.generos && d.generos.length && !(item.generos && item.generos.length)) { novo.generos = d.generos; feito.push('gêneros'); }
         if (d.jogadores && !item.jogadores) { novo.jogadores = d.jogadores; feito.push('jogadores'); }
-        console.log(`${feito.length ? '✅' : '·'} ${caminho}  [${d.nome || '?'} · ${d.sistema || '?'}${porRom ? ' · pela ROM' : ''}]  ${feito.join(' · ') || 'nada novo'}`);
+        const linha = `${caminho}  [${d.nome || '?'} · ${d.sistema || '?'}${porRom ? ' · pela ROM' : ''}]`;
+        if (envios.length) logFinal = '✅ ' + linha + '  ' + feito.join(' · ');
+        else console.log(`${feito.length ? '✅' : '·'} ${linha}  ${feito.join(' · ') || 'nada novo'}`);
     }
-    if (!simular) {
+    const gravarJogo = () => {
+        if (simular) return;
         const normal = Core.normalizarItem(novo, colecao);
         fs.writeFileSync(path.join(RAIZ, caminho), Core.serializar(normal));
         if (feito.length) mudou++;
+    };
+    if (!envios.length) gravarJogo();
+    else {
+        emVoo.push(Promise.allSettled(envios).then(() => {
+            if (!simular) { if (falhouEnvio) delete novo._ssMidiaOk; else novo._ssMidiaOk = hoje; }
+            if (logFinal) console.log(logFinal + (feito.length ? ' · ' + feito.join(' · ') : ''));
+            gravarJogo();
+        }));
+        if (emVoo.length >= 4) await emVoo.shift();
     }
     await new Promise(ok => setTimeout(ok, 300)); // educado com o ScreenScraper (1 pedido por vez)
 }
+await Promise.all(emVoo);
+
+// 🎬 VÍDEOS no fim, com o tempo que sobrou (o que não couber fica para a próxima rodada)
+let videos = 0;
+for (const v of videosDepois) {
+    if (Date.now() > prazo) { console.log(`⏱ ${videosDepois.length - videos} vídeos ficam para a próxima rodada.`); break; }
+    try {
+        const arq = await baixar(v.media, {});
+        if (!arq) continue;
+        const url = await enviar(`${v.base}--video${v.media.md5 ? '-' + String(v.media.md5).slice(0, 6) : ''}.${arq.ext}`, arq.buf, arq.tipo);
+        const atual = JSON.parse(fs.readFileSync(path.join(RAIZ, v.caminho), 'utf8'));
+        atual.video = url; atual._ssVideoEm = hoje;
+        if (v.media.md5) atual._ssMd5_video = v.media.md5;
+        fs.writeFileSync(path.join(RAIZ, v.caminho), Core.serializar(Core.normalizarItem(atual, v.colecao)));
+        if (v.antes && v.antes !== url && doRobo(v.antes)) for (const [n, a] of assets) if (a.browser_download_url === v.antes) { try { await gh('DELETE', `/repos/${repo}/releases/assets/${a.id}`); assets.delete(n); } catch (e) { /* fica */ } }
+        videos++;
+        console.log(`🎬 ${v.caminho}  vídeo`);
+    } catch (e) { console.log(`  ⚠ vídeo ${v.caminho}: ${e.message}`); }
+    await new Promise(ok => setTimeout(ok, 300));
+}
+if (videosDepois.length) console.log(`🎬 ${videos} de ${videosDepois.length} vídeos nesta rodada.`);
 console.log(`\nScreenScraper: ${achou} encontrados · ${naoAchou} não encontrados · ${mudou} jogos ganharam dados` + (simular ? ' (simulação, nada salvo)' : ''));
