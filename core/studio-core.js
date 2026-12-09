@@ -1434,7 +1434,9 @@
         if (typeof estilo === 'string') estilo = estiloDoConsole(null, estilo);
         estilo = estilo || {};
         const medias = (jeu && jeu.medias) || [];
-        const ordemRegiao = (regiaoRom ? [regiaoRom] : []).concat(['br', 'wor', 'us', 'eu', 'ss', 'jp']);
+        // região da ROM primeiro (com as "irmãs": Europa também aceita caixa UK/França/Alemanha…), depois a ordem padrão
+        const FAMILIA = { us: ['us', 'ame', 'cus'], eu: ['eu', 'uk', 'fr', 'de', 'sp', 'it', 'nl', 'se'], jp: ['jp'], br: ['br'], wor: ['wor', 'ss'], kr: ['kr', 'asi'], asi: ['asi'] };
+        const ordemRegiao = [...new Set((regiaoRom ? FAMILIA[regiaoRom] || [regiaoRom] : []).concat(['br', 'wor', 'us', 'eu', 'ss', 'jp']))];
         const umTipo = (t, reg) => {
             const ms = medias.filter(m => (m.type || '') === t && m.url && (!reg || (m.region || 'wor') === reg));
             ms.sort((a, b) => {
@@ -1466,10 +1468,10 @@
         return Object.assign({}, estiloDoConsole(estilos, item && item.console), (item && item._estiloArtes) || {});
     }
     function midiasDoJogo(jeu, estilos, item) {
-        // cartucho e caixa 3D: na região da ROM (versão Japão → cartucho japonês)
-        const m = midiasScreenScraper(jeu, estiloDoJogo(estilos, item));
-        const daRegiao = midiasScreenScraper(jeu, estiloDoJogo(estilos, item), regiaoDaRom(item));
-        m.cartucho = daRegiao.cartucho; m.caixa3d = daRegiao.caixa3d;
+        // 🌎 TODAS as artes na região da ROM (versão EUA → caixa, logo e cartucho americanos; Japão → japoneses…).
+        //    Opção do estilo com região escrita (ex.: "caixa 2D · Japão" no Super Nintendo) continua valendo por cima.
+        const reg = regiaoDaRom(item) || (item && item._regiaoSS) || '';
+        const m = midiasScreenScraper(jeu, estiloDoJogo(estilos, item), reg);
         const fixas = (item && item._artesFixas) || {};
         const medias = (jeu && jeu.medias) || [];
         for (const [campo, fx] of Object.entries(fixas)) {
