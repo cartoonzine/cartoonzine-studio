@@ -17,6 +17,8 @@
   "console": "nes",
   "jogadores": 2,
   "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 73,
   "_romArquivo": "Batman Shadows of Gotham v1.1.nes",
   "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
   "_ssEm": "2026-12-09",
