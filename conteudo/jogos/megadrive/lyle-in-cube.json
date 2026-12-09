@@ -1,15 +1,30 @@
 {
-  "nome": "Lyle in Cube",
+  "nome": "Lyle In Cube Sector",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Lyle%20in%20Cube%20(WR).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/4e9b0f832e10bc51de8b4d4937957119.png",
   "banner": "https://cdn2.steamgriddb.com/hero/10cac9550c37211d1d0bfba0834c0193.png",
   "logo": "https://cdn2.steamgriddb.com/logo/69e3858f218bceb1a7875574075005b3.png",
+  "descricao": "Oh no! Lyle's cat has been stolen and now he must traverse the wacky lands of CubeSector to find his meow-meow companion!\r\nFEATURES:\r\n* Throw cubes to defeat enemies *\r\n* Explore to acquire new cube powers *\r\n* Non-linear gameplay *\r\n* Retro 80s graphics *",
+  "ano": 2024,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Lyle in Cube (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 542456,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "5d1ad23b00a2d605e30a5f727b2b6a85"
 }

@@ -1,12 +1,23 @@
 {
-  "nome": "09 Double Dragon II - The Revenge",
+  "nome": "Double Dragon II : The Revenge",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20CousinGaming.com/09%20Double%20Dragon%20II%20-%20The%20Revenge%20(USA)%20(Rev%20A).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20CousinGaming.com/09%20Double%20Dragon%20II%20-%20The%20Revenge%20(USA)%20(Rev%20A).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-ii-the-revenge--capa-446b30.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-ii-the-revenge--banner-93c9ca.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-ii-the-revenge--logo-890f81.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-ii-the-revenge--previa-948d4d.png",
+  "descricao": "A adorável Marian foi resgatada das garras da gangue Black Warriors por Billy & Jimmy Lee no primeiro jogo Double Dragon, mas agora a gangue a matou em retaliação à derrota precoce. Os dragões agora devem embarcar em uma missão para vingar sua morte e derrotar os guerreiros negros pela segunda e última vez.\r\n\r\nA versão arcade original de &quot;Double Dragon II&quot; foi essencialmente uma versão melhorada do primeiro jogo. Além de oferecer áudio e recursos visuais renovados, bem como novas armadilhas, movimentos e personagens inimigos, &quot;Double Dragon II&quot; descartou os botões convencionais de soco e chute em favor de um sistema de ataque orientado à direção semelhante ao beat-em-techno original da Technos. Renegado.",
+  "ano": 1990,
+  "generos": [
+    "Briga de rua"
+  ],
+  "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "09 Double Dragon II - The Revenge (USA) (Rev A).nes",
-  "_nomeDoArquivo": true,
   "_estiloArtes": {
     "capa": [
       "box-2D"
@@ -36,5 +47,18 @@
     ]
   },
   "_estiloArtesEm": "2026-12-09T21:43:24.792Z",
-  "fundoImagem": "banner"
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1277,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstiloJogo": "2026-12-09T21:43:24.792Z",
+  "_ssMd5_capa": "446b3030effa3522bb518bb50fc0e26c",
+  "_ssMd5_logo": "890f8146ad9bb0941e3cc30d651bc794",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_banner": "93c9ca1d3c865a41328d31cb9a0bb090",
+  "_ssMd5_cartucho": "2f2ad8defada219919ea630dfd6c32e5",
+  "_ssMd5_previa": "948d4d9ad9504bf1813a451f5ed18597",
+  "_ssMd5_caixa3d": "323a4b940cd6ff13c8da3f124f530929"
 }

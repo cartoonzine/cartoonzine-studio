@@ -3,9 +3,26 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Metal%20Fangs%20(JP).md"
   ],
+  "descricao": "Neste jogo de corrida futurista, você começa montando uma equipe com quatro pilotos, cada um com características específicas, e depois equipa os veículos com armas e acessórios adquiridos em uma loja. Quando a corrida começa, o piloto automático cuida de todas as curvas para você, embora seja possível usar o direcional para corrigir a rota e fechar outros carros. A ideia é que o jogador fique livre para atacar os adversários sem se preocupar em bater. A corrida em si é uma operação de gerenciamento, onde se está sempre alternando para outros carros da equipe para atacar ou defender-se.",
+  "ano": 1993,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Metal Fangs (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 739,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ab7012105a5a5a5adac0214837bf6033",
+  "_ssMd5_caixa3d": "3fdc679300ade17ba990d80f20ef05e3"
 }

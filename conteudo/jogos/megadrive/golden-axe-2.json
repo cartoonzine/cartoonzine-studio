@@ -1,15 +1,33 @@
 {
-  "nome": "Golden Axe 2",
+  "nome": "Golden Axe II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Golden%20Axe%202%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6cc0dadbff0fce4f5a17ba415eb94b38.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--golden-axe-ii--capa-d7c4bb.png",
   "banner": "https://cdn2.steamgriddb.com/hero/335ebb59c2d4bc89cef80c692c9a10b7.png",
   "logo": "https://cdn2.steamgriddb.com/logo/57ebe10efddcad20314b2eb42fd3a5bd.png",
+  "descricao": "O diabólico Dark Guld recuperou-se de sua última derrota e voltou ainda mais determinado a fazer da Terra o palco de sua destruição. Ele veio acompanhado de um clã de perversas criaturas e roubou o Golden Axe, machado de ouro símbolo da paz e prosperidade.\r\nDe novo, nossos bravos guerreiros vão se colocar no caminho dos malfeitores. Eles são: Ax-Battler, o bárbaro; Tyris-Flare, a feroz amazona; e Gilius Thunderhead, o destemido anão.\r\n\r\nPor mais dura que seja a batalha, por mais longa que seja a jornada, nada vai impedi-los. O Golden Axe deve voltar para seu devido lugar. E estes terríveis inimigos da humanidade também! Ajude-os nesta árdua missão!",
+  "ano": 1992,
+  "generos": [
+    "Briga de rua"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Golden Axe 2 (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 88,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "d7c4bbb1a8cbb635af7a12009a5d3908",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "4609421e22ffe29c8a77faea6c999be3",
+  "_ssMd5_caixa3d": "d998baf6c2653bf96623701cd7a64c12"
 }

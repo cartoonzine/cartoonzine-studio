@@ -1,16 +1,35 @@
 {
-  "nome": "George Foremans KO Boxing",
+  "nome": "George Foreman's KO Boxing",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/George%20Foremans%20KO%20Boxing%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/George%20Foremans%20KO%20Boxing%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2c1aa021a460ed6729ae5e618abb60bf.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--george-foreman-s-ko-boxing--capa-376533.png",
   "banner": "https://cdn2.steamgriddb.com/hero/147428f09429a51b6d837e1c84397dfb.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/6af372925dee4b675a32d87ae1bc7c0c.png",
+  "descricao": "Apresentando o campeão dos pesos pesados ??George Foreman, esta é uma simulação de boxe onde os jogadores, assumindo o papel de Foreman, passam por uma série de doze rodadas contra diferentes pugilistas para ganhar o cinturão de campeão. Jogado a partir de uma perspectiva em terceira pessoa, os jogadores podem desviar de socos, bloquear e dar socos de esquerda e direita. o padrão é soco cruzado, mas mantendo pressionada a tecla Up, um soco jab pode ser usado. Evitando socos e acertando-os, muitas vezes fica disponível um super soco, que causa muito mais dano. Uma luta consiste no máximo de três rodadas com três minutos cada. Quando um pugilista é derrubado quatro vezes, a partida acaba (nocaute técnico). O mesmo acontece quando um boxeador cai três vezes em uma única rodada (nocaute regular). Quando estiver caído, os jogadores precisam pressionar os dois botões de soco rapidamente para se levantar. A tela mostra um medidor de energia que é drenado quando os socos são recebidos. Depois de ser derrubado e durante os intervalos, alguma energia é restaurada. Um sistema de senha é usado para salvar o progresso.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Boxe"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "George Foremans KO Boxing (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 673,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "376533d829d77e4ec920002eadb0b545",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "93d0eeb170544f6398c75831da3bf1ed",
+  "_ssMd5_caixa3d": "0209bbf0446cc613b2ddf13361ab0537"
 }

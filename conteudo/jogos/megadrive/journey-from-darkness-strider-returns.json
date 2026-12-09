@@ -1,15 +1,36 @@
 {
-  "nome": "Journey from Darkness - Strider Returns",
+  "nome": "Strider Returns : Journey from Darkness",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Journey%20from%20Darkness%20-%20Strider%20Returns%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9e1ac653981092b403c7edd2cfc5a4fd.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--strider-returns-journey-from-darkness--capa-71e78e.png",
   "banner": "https://cdn2.steamgriddb.com/hero/fc37033f20a23f1d2c5eec9a593418b3.png",
   "logo": "https://cdn2.steamgriddb.com/logo/8727f9545272b243cfed7a37c97df1d8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--strider-returns-journey-from-darkness--previa-db3e79.png",
+  "descricao": "A história de Strider Returns é bem interessante, a Tiertex foi a responsável pelos ports da primeira versão para os computadores europeus. Confiante que poderia dar prosseguimento à saga, a U.S. Gold colocou Strider novamente em ação agora no Mega Drive. A jogabilidade é falha e infelizmente não consegue empolgar nem o mais fanático fã da série e o enredo coloca uma linda donzela em perigo, o que pode motivar a honra do verdadeiro jogador em encarar essa missão.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Journey from Darkness - Strider Returns (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 237,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "71e78e02e6624d7f5443f35ecd1a3d20",
+  "_ssMd5_previa": "db3e7996e1797f94090e177b4f7fd828",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "05b9a3e3892059bf9fc1fe806b4e02c8",
+  "_ssMd5_caixa3d": "e2dd32e2bf998c100adebb18e41ba1ac"
 }

@@ -1,11 +1,31 @@
 {
-  "nome": "I Love Mickey Mouse - Fushigi no Oshiro Daibouken",
+  "nome": "Castle of Illusion Estrelando Mickey Mouse",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/I%20Love%20Mickey%20Mouse%20-%20Fushigi%20no%20Oshiro%20Daibouken%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--castle-of-illusion-estrelando-mickey-mouse--capa-6ec714.png",
+  "descricao": "A busca começou!\r\nMickey está atrás de uma bruxa malvada, chamada Mizrabel, que raptou Minnie. Mickey precisa encontrar as 7 gemas escondidas nas câmaras fantásticas e nas profundezas dos labirintos do Castelo da Ilusão, e usá-las para salvar Minnie.\r\nNesta aventura assustadora, Mickey rodopia pelos ares, é carregado por uma tromba d'água, e entra na maravilhosa Terra dos Brinquedos, onde a fantasia torna-se realidade.\r\nPara se safar das armadilhas, Mickey salta, pula, corre e atira maçãs e bolas de gude nos inimigos.\r\nÉ necessário ter muita coragem para embrenhar-se na escuridão do castelo, onde aparecem morcegos, dragões, e até fantasmas!\r\nFlutue sobre folhas, mas tome cuidado com as aranhas! Preste muita atenção dentro da biblioteca maluca, pois até os livros atacam! Ajude Mickey a derrotar a diabólica Mizrabel, e tirar Minnie de uma vez por todas das mãos desta bruxa!",
+  "ano": 1990,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula com rolagem"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "I Love Mickey Mouse - Fushigi no Oshiro Daibouken (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 22,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "6ec71440f53af13bbda20fa06f7cdfa6",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ba104f8de075e3dba72a8de7ab65aed7",
+  "_ssMd5_caixa3d": "5fb37f1e07b081c929449c4b0b959ca0"
 }

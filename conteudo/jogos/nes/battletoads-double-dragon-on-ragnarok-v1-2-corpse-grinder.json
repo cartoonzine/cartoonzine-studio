@@ -7,7 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--battletoads-e-double-dragon--banner-5d828e.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--battletoads-e-double-dragon--logo-209c05.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--battletoads-e-double-dragon--video-2308ae.mp4",
-  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--battletoads-e-double-dragon--previa-4c08b3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--battletoads-e-double-dragon--previa-25f17c.png",
   "descricao": "A Terra está sob fogo de Colossus, um navio de guerra do tamanho de uma cidade. Usando poderosos canhões de laser, ele destruiu a maioria das forças de defesa da Terra, enquanto suas muitas tropas limpam o resto do planeta. Todos esperam 5 guerreiros.\r\n\r\nOs Battletoads, que estão bem cientes das forças do mal na galáxia, unem forças com Billy e Jimmy Lee do Double Dragon para defender a Terra da nave mortal e de suas tropas. Usando uma variedade de movimentos especiais, você deve abrir caminho pelas ruas até o coração do navio e destruí-lo.",
   "ano": 1993,
   "generos": [
@@ -22,13 +22,13 @@
   "_ssEm": "2026-12-09",
   "_ssRomEm": "2026-12-09",
   "_ssId": 1249,
-  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssEstiloJogo": "2026-12-09T21:43:24.792Z",
   "_ssMd5_capa": "527ed693cc886d00bdfc80f1ec9247b4",
   "_ssMd5_logo": "209c05b2212eb6481543333401ea4fbe",
   "_ssMd5_banner": "5d828e6e97845476ddb4072274bcc2f5",
   "_ssMd5_video": "2308ae7b30d7672bca671851e2dec84e",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_previa": "4c08b3c97245d500c43236c5c74ce3e8",
+  "_ssMd5_previa": "25f17c49f33a86106e6445792be7a675",
   "_ssMd5_cartucho": "13233364801aa97482c4e54599ef3f7d",
   "_ssMd5_caixa3d": "bb832ea643ef1daee6c26d4a08290e73",
   "_ssCartEm": "2026-12-09",
@@ -61,5 +61,6 @@
       "video",
       "video-normalized"
     ]
-  }
+  },
+  "_ssRegiaoOk": "2026-12-09"
 }

@@ -1,13 +1,24 @@
 {
-  "nome": "Double Dragon III - The Sacred Stones",
+  "nome": "Double Dragon III : The Sacred Stones",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Double%20Dragon%20III%20-%20The%20Sacred%20Stones%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Double%20Dragon%20III%20-%20The%20Sacred%20Stones%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Double%20Dragon%20III%20-%20The%20Sacred%20Stones%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-iii-the-sacred-stones--capa-5695f6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-iii-the-sacred-stones--banner-80b587.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-iii-the-sacred-stones--logo-a0cc09.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-iii-the-sacred-stones--previa-25e971.png",
+  "descricao": "O jogo final da trilogia.\r\n\r\nBilly e Jimmy Lee estão voltando do treinamento de artes marciais quando seus caminhos cruzam uma cartomante. Ela conta a eles sobre um grande mal no Egito, seu adversário mais forte até o momento, e como os Rosetta Stones podem ajudá-los.\r\n\r\nEste jogo apresenta lojas de armas onde Billy e Jimmy podem comprar power-ups, truques, energia e vidas extras para ajudá-los a\r\nsua busca.\r\n\r\nOs power-ups fazem com que Billy e Jimmy tenham o dobro do tamanho, aumentando o dano causado e o alcance do ataque.\r\n\r\nOs gráficos dos personagens foram alterados, passando dos gráficos em estilo cartoon para os de aparência mais realista.",
+  "ano": 1991,
+  "generos": [
+    "Briga de rua"
+  ],
+  "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Double Dragon III - The Sacred Stones (USA).nes",
-  "_nomeDoArquivo": true,
   "_estiloArtes": {
     "capa": [
       "box-2D"
@@ -37,5 +48,18 @@
     ]
   },
   "_estiloArtesEm": "2026-12-09T21:43:24.792Z",
-  "fundoImagem": "banner"
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1379,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstiloJogo": "2026-12-09T21:43:24.792Z",
+  "_ssMd5_capa": "5695f65c7c4df0f930623d02469ea2ff",
+  "_ssMd5_logo": "a0cc090ca6a7daa42b1085c2c9510b80",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_previa": "25e9718748d1d61fae737b7166e63647",
+  "_ssMd5_banner": "80b58760d056243160841b47fce48754",
+  "_ssMd5_cartucho": "ad3c3342997d5a64088eced11e20aff4",
+  "_ssMd5_caixa3d": "2c64c86881d5f9d9f214bbc83174045f"
 }

@@ -4,13 +4,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Insector%20X%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Insector%20X%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2f3920539af918665c4788b9c0841f17.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--insector-x--capa-88b40b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/08027f325b385cf6df38c8bf89f6ebd2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/21cb1476287433e4d32cda7f20196c6a.png",
+  "descricao": "Depois de tantas guerras, os homens desapareceram da face da Terra. O planeia inteiro ficou para os insetos. O único remanescente da nossa espécie deve agora combater todos eles. Para ser menos reconhecido, ele se equipou para se parecer com um inseto também.\nEle sobrevoará as ruínas do nosso planeta combatendo estes pequenos seres. Seu principal armamento não será um spray mas sim eficientes armas laser. E os inimigos não dão simples picadas, mas atiram e matam.\nVoe com ele e veja como os insetos podem ser ainda nais nocivos do que você pensava!",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Insector X (JP - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 478,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "88b40b31b67733c755aacf4efdbd97cd",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "d9c401ec0cd4f4bad94032904dff4985",
+  "_ssMd5_caixa3d": "54e94973e6eeebd537874a7878bb3d1a"
 }

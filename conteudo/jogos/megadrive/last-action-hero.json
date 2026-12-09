@@ -3,13 +3,33 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Last%20Action%20Hero%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/67a43974397b97e102d2d860793bf812.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--last-action-hero--capa-71fd8f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/9941866fe30f57763717989f7410e57b.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/daa3645c38f966442e554b0ba57a54ee.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--last-action-hero--previa-9a71f4.png",
+  "descricao": "Danny Madigan está assistindo a uma prévia do filme mais recente de seu herói favorito, Jack Slater, quando ele é misteriosamente sugado para dentro da tela; Agora fique ao lado do seu ídolo favorito. Você é Jack Slater, um herói do filme de ação, que enfrenta o maníaco do machado &quot;The Ripper&quot; e Benedict, um vilão que quer usar o ingresso de Danny para trazer terror ao mundo real. O jogo é baseado no filme de mesmo nome, estrelado por Arnold Schwarzenegger, e é muito diferente para cada plataforma. Para a maioria deles, a jogabilidade pode ser dividida em duas partes: níveis de deslocamento lateral e perseguições de carros selvagens nas ruas.",
+  "ano": 1993,
+  "generos": [
+    "Briga de rua"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Last Action Hero (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 464,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "71fd8f5ac0fd57504b1e896f43bbbc04",
+  "_ssMd5_previa": "9a71f4f7dd946583079f1ff31f506815",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "1c2178dbbbb7cda5f181256b3358910e",
+  "_ssMd5_caixa3d": "74d2d3ca17fe3bbba2778a05333fa4cf"
 }

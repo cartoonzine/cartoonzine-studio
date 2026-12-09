@@ -1,15 +1,33 @@
 {
-  "nome": "Hard Drivin",
+  "nome": "Hard Drivin'",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hard%20Drivin%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b7c7a347bfbe9fa613e8ba9f64236cbe.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hard-drivin--capa-30b945.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1beb18258dd6b530ed2c8a012847ed43.png",
   "logo": "https://cdn2.steamgriddb.com/logo/102e829713147ce21031103193c3d1b0.png",
+  "descricao": "Responda rápido: onde você poderá fazer loopings verticais, corridas de alta velocidade e saltos voadores? Acertou: somente em Hard Drivin'.\nAqui você terá que escolher entre dois caminhos diferentes que testarão habilidades distintas. Se optar pela rota de velocidade, sua capacidade de acelerar nas pistas será testada. Se escolher o de acrobacia, terá que fazer curvas super inclinadas, pular pontes levadiças e entrar em loopings incríveis de 360 graus.\n\nOs cenários tridimensionais vão deixar você alucinado. Mas concentre-se, pois você só tem 1 minuto e 45 segundos. Assim, não perca tempo e não venha com desculpas, pois aqui você não precisará ter seu próprio carro e nem mesmo uma licença para dirigir. Então, aproveite!",
+  "ano": 1990,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Hard Drivin (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 579,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "30b9455a124c395d2b57eff6add52a20",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "fa3adf0afcfef08bd0a0a80149e8109f",
+  "_ssMd5_caixa3d": "eda32848cbe95dda0dfdae53a4365771"
 }

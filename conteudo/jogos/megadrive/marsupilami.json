@@ -4,10 +4,28 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marsupilami%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marsupilami%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5f59727a03c53fc95d359d60e676c702.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--marsupilami--capa-091128.png",
+  "descricao": "Marsupilami e seu inseparável companheiro, o elefante Bonelli, foram capturados por um malvado caçador e vendidos a um grande circo. A oportunidade de uma fuga surgiu quando um dos treinadores dormiu. Usando seu longo rabo, Marsupilami roubou a chave e abriu todas as jaulas do circo criando uma grande confusão. Agora, a liberdade deles depende apenas de você.\nMarsupilami conta com seu poderoso rabo de mil e uma utilidades para voltar para casa, ou melhor, para a selva a salvo.\nOs dois animais são personagens de grande sucesso na Disney da Europa.\nAjude os dois amigos a superar todos os obstáculos em sua fuga do circo, passando por guardas, palhaços hostis, anéis em chamas e muitos outros desafios.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Marsupilami (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 215,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "091128f6a66234c3a2bc6efae67a20b9",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "0ef60538d8d971b2c4aaf12406650c78",
+  "_ssMd5_caixa3d": "b90ccd42ec1c6bc79b02d5a24113a9a1"
 }

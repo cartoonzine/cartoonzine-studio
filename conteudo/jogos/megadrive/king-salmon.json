@@ -1,12 +1,31 @@
 {
-  "nome": "King Salmon",
+  "nome": "King Salmon : The Big Catch",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/King%20Salmon%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f9194dd454793f85790a99c2050059f4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--king-salmon-the-big-catch--capa-f15db9.png",
+  "descricao": "Nesta simulação de pesca realista, você precisará ser habilidoso, astuto e rápido, especialmente quando você coloca o anzol. Esses bebês não são apelidados de rei por nada, eles vão lutar até a morte, e se você não for bom, nunca conseguirá capturá-los. Entre no supremo derby de pesca ou derrube sua linha para se divertir. King Salmon promete ser a captura da sua vida; anzol, linha e chumbada! Caracterizando ambientes de pesca de Chinook realistas; Modos de lazer e campeonato.",
+  "ano": 1993,
+  "generos": [
+    "Caça e Pesca",
+    "Pesca"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "King Salmon (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 650,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "f15db91c034eecd38ff99b114ba326a6",
+  "_ssMd5_cartucho": "1a2fc575e79e5344ce256329a0fd2001",
+  "_ssMd5_caixa3d": "47dc80594bbeb13bdf260dd158944cf1"
 }

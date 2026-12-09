@@ -13,6 +13,7 @@
     "Tiro",
     "Tiro / Run and Gun"
   ],
+  "versao": "EUA",
   "console": "nes",
   "jogadores": 2,
   "fundoImagem": "banner",
@@ -42,7 +43,7 @@
   "_ssEm": "2026-12-09",
   "_ssRomEm": "2026-12-09",
   "_ssId": 18624,
-  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssEstiloJogo": "2026-12-09T17:33:34.913Z",
   "_ssMd5_capa": "b31814e62736f25e394c06b5269671a5",
   "_ssMd5_video": "0c73f8a4c9c2bf15f4d8ec175bef5ec1",
   "_ssVideoEm": "2026-12-09",
@@ -54,5 +55,6 @@
   "_ssMidiaOk": "2026-12-09",
   "_ssMd5_logo": "15a2ad847785f867980ac3843d52a048",
   "_artesFixas": {},
-  "_ssMd5_banner": "a3e468d550162793e64103683a1887d8"
+  "_ssMd5_banner": "a3e468d550162793e64103683a1887d8",
+  "_ssRegiaoOk": "2026-12-09"
 }

@@ -3,13 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Madden%20NFL%2096%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9df61e97fae3728958684d5a934163ca.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--madden-nfl-96--capa-1562be.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2d77dcdad2e53e1969e75e29a456564e.png",
   "logo": "https://cdn2.steamgriddb.com/logo/7d4c1ddef41cfd4afc9679851219be1e.png",
+  "descricao": "Mais uma vez utilizando o nome e a imagem do famoso comentarista John Madden, a série de futebol americano da EA apresentou ótimas novidades para o seu último título exclusivo da geração 16 bits. Em Madden NFL '96, o jogador tinha à disposição todos os times da temporada 1995/1996, com direito a novas animações e gráficos em 3D, novas estratégias e movimentos, um inédito modo de criação de jogadores (que permitia criar seus próprios avatares no jogo e depois adicioná-los em qualquer time) e o retorno dos times clássicos da NFL.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "Madden NFL 96 (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 718,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "1562be525ea64889e14877a3c9afb350",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "65899f3bab422ccc564a1959cc70514f",
+  "_ssMd5_caixa3d": "453be17d11d7ee97d1a858c5b9166203"
 }

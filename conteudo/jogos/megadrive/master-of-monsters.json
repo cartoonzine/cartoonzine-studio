@@ -4,13 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Master%20of%20Monsters%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Master%20of%20Monsters%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/db4ffdcf004b3a0ee64f3772a4687b80.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--master-of-monsters--capa-a9150b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/73c4c72ff493676848b5488d1cbe234b.png",
   "logo": "https://cdn2.steamgriddb.com/logo/bc6e732eff91ce310cc339f25490b771.png",
+  "descricao": "O mestre dos feiticeiros faleceu, dando início a uma disputa pelo poder. Cinco feiticeiros lutam para dominar as terras que ele deixou, invocando monstros incrivelmente poderosos em uma batalha que vai entrar para a história.\nNeste jogo de estratégia por turnos, os feiticeiros devem mover suas tropas monstruosas em um mapa dividido em hexágonos. Cada feiticeiro pode utilizar feitiços e criaturas diferentes e cada criatura tem suas particularidades. Os lagartos, por exemplo, movem-se melhor sobre a água. É importante conquistar torres no mapa para aumentar a quantidade de monstros que você pode invocar.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "Master of Monsters (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 580,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "a9150b9752ab140a8b17d6b158ac0254",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "313039df0d439814808623346eb33f6d",
+  "_ssMd5_caixa3d": "ac42a31f14f04ebbab448f098f6719ff"
 }

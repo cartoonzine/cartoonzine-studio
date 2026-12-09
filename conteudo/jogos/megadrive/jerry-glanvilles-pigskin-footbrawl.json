@@ -1,12 +1,33 @@
 {
-  "nome": "Jerry Glanvilles Pigskin Footbrawl",
+  "nome": "Jerry Glanville's Pigskin Footbrawl",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Jerry%20Glanvilles%20Pigskin%20Footbrawl%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f195ba3bfa6e8b260e143302dc999dfd.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--jerry-glanville-s-pigskin-footbrawl--capa-609414.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--jerry-glanville-s-pigskin-footbrawl--previa-afbd22.png",
+  "descricao": "A NFL encontra os tempos medievais enquanto você é o capitão de um esquadrão de jogadores de footbrawl medievais à medida que você concorre em um jogo perigoso que envolve espadas, maces, breves e armadilhas. Para o primeiro semestre, você joga em um campo aberto com pedras e poças de água para desacelerá-lo e uma variedade de armas por aí, enquanto na segunda metade você joga em uma masmorra com armas por aí, mas aprisiona as portas para tornar as coisas interessantes. Com base no jogo de arcade feito pela Midway e, na verdade, aprovado pelo então treinador da Falcons de Atlanta Jerry Glanville.",
+  "ano": 1990,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Jerry Glanvilles Pigskin Footbrawl (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 646,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "6094148ad8bc1524ae4734b22988a287",
+  "_ssMd5_previa": "afbd22a8606a4f94bafc9dc8cea80d7d",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ca11180d164d3a4e3427b966126f8ce2",
+  "_ssMd5_caixa3d": "2b4d7120aae3d7470eacf0343dbb4ef9"
 }

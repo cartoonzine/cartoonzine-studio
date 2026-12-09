@@ -1,15 +1,33 @@
 {
-  "nome": "James Pond 3",
+  "nome": "James Pond 3 : Operation Starfish",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/James%20Pond%203%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a55bb9195f55fec213dec52886ff27be.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--james-pond-3-operation-starfish--capa-bb7929.png",
   "banner": "https://cdn2.steamgriddb.com/hero/7acd475a79343e57e8e633873db3c04f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0d0e307e4ffe5531d2de1101f98992be.png",
+  "descricao": "Do que é feita a Lua? Pedras? Rochas? Não, no mundo do desenho animado e dos video games a Lua é feita de queijo! E queijo suíço da melhor qualidade! E foi pensando nisso que Dr. Maybe começou a criar problemas...\n&quot;Já que a Lua está lá longe, sozinha, e isolada, por que não torná-la util para humanidade, e para o meu bolso?&quot;, pensou Dr. Maybe. Como? Trazendo o queijo lunar e vendendo-o por preços menores do que os praticados pelos honestos laticinios terrestres. O mercado está em desespero!\nOnde existe problema, e principalmente quando Dr. Maybe é o causador, o agente James Pond chega para resolver tudo.\nDesta vez serão mais de 100 fases e 40 inimigos. Use seu foguete FISH e aproveite a ajuda do agente especial Finnius Frog. Agora você vai descobrir: a Lua não é feita nem de pedra nem de queijo. É feita de aventura!",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "James Pond 3 (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 259,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "bb7929e9526e7f90fb9a80eae708c072",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "b8df6beade951da55baa12f5e16c4dbe",
+  "_ssMd5_caixa3d": "b66bacb68160ce2171864dd0b18d4341"
 }

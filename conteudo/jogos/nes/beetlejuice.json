@@ -5,8 +5,33 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Rare/Beetlejuice%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Beetlejuice%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--beetlejuice--capa-22075c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--beetlejuice--banner-35ec6a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--beetlejuice--logo-b7f8d3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--beetlejuice--previa-0364ac.png",
+  "descricao": "Baseado no filme de Michael Keaton de 1988, Beetlejuice segue o enredo do filme. Um ghoul chamado Beetlejuice é contratado por um casal recém-falecido para espantar os novos ocupantes de sua antiga casa. É um jogo de ação de rolagem lateral onde o personagem principal pode correr, pular e pisar pela casa enquanto coleciona &quot;pontos de medo&quot; para ajudar em seu objetivo final. A casa está equipada com todo o tipo de armadilhas, incluindo lasers incineradores e tochas flamejantes.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Beetlejuice (USA).nes",
-  "_nomeDoArquivo": true,
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z"
+  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1454,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssMd5_logo": "b7f8d3116c84e82c91ae77b65d727c92",
+  "_ssMd5_capa": "22075cb1a0c1bf8a08f2d48496c4f8af",
+  "_ssMd5_banner": "35ec6a27f3aaf9e12196e8ab14d5055c",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "7f045e39de65359e6009f5d1485c896d",
+  "_ssMd5_previa": "0364acbe3e7570ed58d5ab98bed6fc73",
+  "_ssMd5_caixa3d": "1606a0f97ee00791afa77051046f1788"
 }

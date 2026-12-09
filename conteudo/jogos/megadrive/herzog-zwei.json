@@ -4,13 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Herzog%20Zwei%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Herzog%20Zwei%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/56ae29d4498e449970c307bd958b128b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--herzog-zwei--capa-ef6fa8.png",
   "banner": "https://cdn2.steamgriddb.com/hero/caf14d79a71090573d8741986b4ae1a4.png",
   "logo": "https://cdn2.steamgriddb.com/logo/096ce33c96792e289516407eb29b62bb.png",
+  "descricao": "A premissa é que duas forças opostas estão em combate uma com a outra. Cada jogador controla um avião a jato que passa pela tela e pode se transformar em um soldado terrestre. Estes soldados podem ferir as unidades inimigas, mas não podem afetar as bases. Para ocupar bases espalhadas pelo mapa (e, por fim, a base inimiga), os jogadores devem comprar novas unidades e transportá-las para certas posições. Desta forma, o jogador age mais como um transporte e gerenciamento de diferentes tipos de unidades do que um personagem de combate. Se o avião for destruído, ele será reiniciado no local da base do jogador. Como mencionado anteriormente, um nível está completo quando a base de cada lado é perdida para as forças opostas.",
+  "ano": 1988,
+  "generos": [
+    "Estratégia"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Herzog Zwei (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 397,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "ef6fa814880aadff7141f4f2087b24af",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "131aaef7753aabffb7ee57a01e7eae59",
+  "_ssMd5_caixa3d": "cc95e8de6d2c47547c8af88d159c69c3"
 }

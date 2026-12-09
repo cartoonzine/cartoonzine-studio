@@ -3,8 +3,33 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20B/Bill%20Elliott's%20NASCAR%20Challenge%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bill-elliott-s-nascar-challenge--capa-a803ad.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bill-elliott-s-nascar-challenge--banner-522eec.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bill-elliott-s-nascar-challenge--logo-98ceeb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bill-elliott-s-nascar-challenge--previa-a86872.png",
+  "descricao": "A assinatura do ex-campeão Bill Elliott adorna um dos primeiros jogos de corrida da NASCAR. Existem seis faixas, incluindo as favoritas como Watkins Glen e Talladega. O jogo é jogado através de uma visualização no carro. Modificações aerodinâmicas e o efeito de desenho são incorporados. Possui um modo de prática, bem como corridas completas. Muitos carros de marca da Pontiac e Ford, totalmente personalizáveis. Os detalhes da trilha são polígonos sombreados planos. Os replays instantâneos são controlados por um sistema no estilo VCR.",
+  "ano": 1991,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
+  "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Bill Elliott's NASCAR Challenge (USA).nes",
-  "_nomeDoArquivo": true,
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z"
+  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1690,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssMd5_capa": "a803ad173b3256ae93a79062a43a0779",
+  "_ssMd5_logo": "98ceeb15c0e6285e29c01fdd1255b275",
+  "_ssMd5_previa": "a86872e1cd9365a7ec4661da7e00c6a0",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "5f88ea1037ab3ea57cbb52305a7e441f",
+  "_ssMd5_banner": "522eec43055d0205c8b54935a1a580b3",
+  "_ssMd5_caixa3d": "d576b294b3a199696c9b9ca356ff72b4"
 }

@@ -3,10 +3,30 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mercs%20(WR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mercs--capa-92db35.png",
   "logo": "https://cdn2.steamgriddb.com/logo/56a32ddf374ecd774959be244161cb72.png",
+  "descricao": "Você é um integrante da MERCS e isto quer dizer que você é uma das pessoas de maior responsabilidade neste momento em seu país. Uma incansável força terrorista sequestrou o presidente e desencadeou uma onda de crimes e destruição. MERCS é uma organização formada por combatentes já acostumados em lidar comeste tipo de missão. Ela é também a única capaz de cumpri-la. Lute contra os bem-treinados guerrilheiros, metralhe as forças inimigas, faça uso de sues poderosas armas! Sempre atento ao fogo cruzado, rompa os limites das forças resistentes e traga de volta o presidente de seu país. Os terroristas têm um objetivo e você tem o seu: acabar com eles! Depois de tudo que fizeram, isto é mais que merecido!",
+  "ano": 1991,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Mercs (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 118,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "92db355b80812b2fa3ce0fd96e935d98",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "a49360f69c76c0ede6d0df0be8a147c2",
+  "_ssMd5_cartucho": "2b0f018f2473d24001e97effd35eb57d"
 }

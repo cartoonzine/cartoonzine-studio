@@ -3,13 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Last%20Battle%20(US%20-%20EU%20-%20KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a5fc2d6a1581ffac501ac1334ed6cdc7.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--last-battle--capa-21580d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/819ac58456aa2c0504df2db28a23999f.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/3529b20321508d579b96482376e24d54.png",
+  "descricao": "Você está preparado para dar socos, chutes e mandar todos os inimigos para o espaço? Se a resposta for afirmativa, vá em frente e arme-se de muita coragem, pois os valentões não estão para brincadeira. Além de força, você precisará de nervos de aço para conseguir transpor um labirinto cheio de passagens secretas que levam à vitória. Você é Aarzak, e tem um único sonho na vida: libertar seu povo da opressão. Você é mestre de Jet-Kwon-Do, a mais elitista das artes marciais e vai experimentar um combate jamais visto. Você é esperto, rápido e também mortífero. Mas será que você é bom o bastante para superar todas as criaturas malignas que se colocarão em seu caminho? Será que você é bom o suficiente para sobreviver a última Batalha?",
+  "ano": 1989,
+  "generos": [
+    "Briga de rua"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Last Battle (US - EU - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 76,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "8dcb256ceadf0f293e10d480bb963973",
+  "_ssMd5_capa": "21580d75dd519367bee8b9dc4ee87c43",
+  "_ssMd5_caixa3d": "a0c85957f2bed7a02dde5192b4138df9"
 }

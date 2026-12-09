@@ -1,14 +1,35 @@
 {
-  "nome": "John Madden Football 93",
+  "nome": "John Madden Football '93",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/John%20Madden%20Football%2093%20(US%20-%20EU)%20(EA%20Sports).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/John%20Madden%20Football%2093%20(US%20-%20EU)%20(EASN).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f860704249c27c977090c2f9c791cdce.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--john-madden-football-93--capa-d50bb7.png",
   "logo": "https://cdn2.steamgriddb.com/logo/16f8ea133121c82e23a0c6a6dff9b98a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--john-madden-football-93--previa-3f0f4c.png",
+  "descricao": "Outra atualização na série de futebol Madden. Novos gráficos e animações, incluindo um sorteio de moedas e alguns movimentos de jogadores. Novos recursos de jogabilidade são ofensas e cronometro. Há 28 equipes da temporada de 92 a 93, duas equipes da All Madden e oito da Greatest Ever. Os modos de jogo são a pré-temporada habitual, a temporada regular, a morte súbita e os playoffs. Um modo de playoff especial para as 8 melhores equipes também está disponível.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "John Madden Football 93 (US - EU) (EA Sports).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 322,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "d50bb7710560fcb246b9a45844cdb982",
+  "_ssMd5_previa": "3f0f4ca0a3a608d4cfff4627a31b7dd7",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "baa4efd599feea6d5c95a3c48b80d121",
+  "_ssMd5_caixa3d": "fbebfe10b1427b92444eedac851a25cc"
 }

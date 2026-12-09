@@ -14,6 +14,7 @@
   "generos": [
     "Aventura"
   ],
+  "versao": "EUA",
   "console": "nes",
   "jogadores": 1,
   "fundoImagem": "banner",
@@ -25,7 +26,7 @@
   "_ssEm": "2026-12-09",
   "_ssRomEm": "2026-12-09",
   "_ssId": 1408,
-  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssEstiloJogo": "2026-12-09T07:39:18.366Z",
   "_ssMd5_capa": "79babad37bc8c570a70d01dc93f924ee",
   "_ssMd5_logo": "429dddf11e0dbc1e4e58a866e5269b0c",
   "_ssMd5_banner": "282d029f80555d3d6e2dde1786c486b1",
@@ -43,5 +44,6 @@
       "regiao": "wor",
       "md5": "905d050d9265cbd3711f9eda412658dc"
     }
-  }
+  },
+  "_ssRegiaoOk": "2026-12-09"
 }

@@ -5,7 +5,7 @@
   ],
   "capa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/nes/010-crisis-force--capa-6e435e.png",
   "banner": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/nes/010-crisis-force--banner-da51bf.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/fda634a65d6ea993f27e5b4623ab9eee.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--crisis-force--logo-b06c4a.png",
   "previa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/nes/010-crisis-force--previa-b9e48a.png",
   "descricao": "O ano é 199x e um exército de robôs invadiu a cidade de Tóquio. Um menino e uma menina (que permanecem sem nome) embarcam em seus navios para combater a ameaça.\n\nEste é um jogo de tiro em rolagem vertical, visto de cima, onde o jogador pilota um navio de combate através de sete níveis de ação intensa de tiro. Cada nível atira inimigos e balas no navio do jogador, terminando com uma luta contra o chefe, exceto por um que, em vez disso, é um nível de ataque do chefe. O jogo permite que dois jogadores joguem ao mesmo tempo.",
   "ano": 1991,
@@ -21,10 +21,10 @@
   "posFundo": 26,
   "bannerLogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/nes/010-crisis-force--logo-b06c4a.png",
   "_romArquivo": "010 Crisis Force [T+Eng_S.Crusaders].nes",
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
   "_ssId": 1834,
-  "_ssPreviaEm": "2026-12-07",
+  "_ssPreviaEm": "2026-12-09",
   "_completadoEm": "2026-12-07",
   "_ssMd5_capa": "6e435e0a13960ea595451260e34ec37c",
   "_artesFixas": {
@@ -41,8 +41,12 @@
   },
   "_estiloArtesEm": "2026-12-09T17:13:18.553Z",
   "_ssMd5_banner": "da51bf82f81a6488509e310c2ef1ead2",
-  "_ssMd5_caixa3d": "5f14d56415fe05d1c17b85d1d2bc5fd9",
+  "_ssMd5_caixa3d": "d64241be9b002e9e3ba3bbc325af94bc",
   "_ssMd5_logo": "b06c4aed65e8f526caacf34c44a3b1df",
   "_ssMd5_previa": "b9e48a0b423601f67eaf974f68be5c2f",
-  "_ssMd5_cartucho": "542978ee12a172f535245afb8f94baa1"
+  "_ssMd5_cartucho": "542978ee12a172f535245afb8f94baa1",
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstiloJogo": "2026-12-09T17:13:18.553Z",
+  "_ssCartEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

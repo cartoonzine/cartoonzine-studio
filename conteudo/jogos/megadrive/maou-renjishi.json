@@ -1,12 +1,33 @@
 {
-  "nome": "Maou Renjishi",
+  "nome": "Mystical Fighter",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Maou%20Renjishi%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mystical-fighter--capa-0101b1.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6f69fa86accf2dca7fb4e3e12b3d29b4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mystical-fighter--previa-0611e4.png",
+  "descricao": "Um samurai entra em um portal do tempo para voltar à dinastia Shogun e derrotar o malvado lorde Kabuki. O jogo é basicamente um jogo de beat-em-side-scrolling, com o jogador controlando o samurai. O jogador pode dar chutes, socos e  realizar outros movimentos contra hordas de servos inimigos em cada estágio. O jogador também pode usar um poder mágico especial que é carregado pegando pergaminhos ao longo do nível. Cada fase deve ser terminada dentro de um certo tempo limite. No final de uma fase, o jogador deve derrotar um chefe inimigo para conseguir avançar para a próxima fase.",
+  "ano": 1992,
+  "generos": [
+    "Briga de rua"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Maou Renjishi (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1120,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "0101b1c0149510fc8ae46e1af3ddeaa2",
+  "_ssMd5_previa": "0611e4d5fea1589ec31124fbc6a9d507",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "5ae5acdc48a3a68418474a5a77e87f59",
+  "_ssMd5_caixa3d": "703862776bc9187df8288f0be6d9cf46"
 }

@@ -3,9 +3,25 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Junte%204%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "descricao": "Jogue contra o console ou contra um adversário. Os jogadores se alternam nas jogadas escolhendo uma das colunas. As peças sempre param uma casa acima da peça mais alta da coluna. O objetivo é formar 4 peças da sua cor em linha, coluna ou diagonal antes de seu adversário.",
+  "ano": 2003,
+  "generos": [
+    "Quebra-cabeças"
+  ],
+  "versao": "Brasil",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Junte 4 (BR) (Mega Drive 4).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 189116,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "c8d786a984024126c576fa5403f4665d"
 }

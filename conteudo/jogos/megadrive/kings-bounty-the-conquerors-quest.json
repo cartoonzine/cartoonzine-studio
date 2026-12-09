@@ -1,15 +1,33 @@
 {
-  "nome": "Kings Bounty - The Conquerors Quest",
+  "nome": "King's Bounty : The Conqueror's Quest",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Kings%20Bounty%20-%20The%20Conquerors%20Quest%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1278fc97734f54ce31d4b69fd9b07221.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--king-s-bounty-the-conqueror-s-quest--capa-671184.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4be5a36cbaca8ab9d2066debfe4e65c1.png",
   "logo": "https://cdn2.steamgriddb.com/logo/1521012ec9b16400a37eeffdb6032746.png",
+  "descricao": "Como um cavaleiro, paladino, bárbaro ou bruxa, construa um exército de criaturas para enfrentar os maus habitantes e buscar o Cetro da Ordem. Um jogo baseado em turnos com um limite de tempo que diminui de acordo com o nível de habilidade com o qual você joga. Dependendo de sua lealdade, você começará inicialmente com um conjunto diferente de criaturas, embora o rei não se importe se você for seu cavaleiro ou bárbaro. O jogo consiste em quatro mapas, cada um com mais criaturas do mal para controlar e lutar contra adversários malignos, mas adquirir esses mapas iniciais permitirá que você encontre e compre algumas criaturas do mal que ajudarão você a ganhar facilmente os mapas anteriores. Todas as outras criaturas estão fora do castelo do rei e podem ser recrutados independentemente do nível, mas o seu nível determina o número de criaturas que você pode encontrar para o recrutamento, mas tenha cuidado, porque se você não tiver salário suficiente para o seu exército, eles vão desertar ou se voltarão contra você.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Kings Bounty - The Conquerors Quest (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 265,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "6711845c2419a7e97bfa92fb77f3dce0",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "c5445d0bbeb2a94160566008fdde4206",
+  "_ssMd5_cartucho": "2285c022473d82a46b480416995ae715"
 }

@@ -5,9 +5,26 @@
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/a46ad3d999d07127565a518830228e30.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/0ee5d40f91210fb9676b36ec6d7d3fa8.png",
+  "descricao": "Em Gunship, pilotamos um helicóptero Apache equipado com uma poderosa metralhadora e um lança mísseis em missões que alternam entre um modo de visão em primeira pessoa de dentro do cockpit e visão lateral, ambas com gameplays distintos. A primeira lembra o clássico After Burner 2, onde temos que ir abatendo naves inimigas, mas é no segundo modo de visão que enfrentaremos os chefes de fase, que devem ser caçados em um plano de rolagem lateral.",
+  "ano": 1994,
+  "generos": [
+    "Shoot'em Up"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Gunship (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 653,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "3646af68859768d50a965ecd7d67beaf",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "ec2343c8e954137c1e3aae93772a2968"
 }

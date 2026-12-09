@@ -1,14 +1,33 @@
 {
-  "nome": "Joe Montana 2 - Sports Talk Football",
+  "nome": "Joe Montana II : Sports Talk Football",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Joe%20Montana%202%20-%20Sports%20Talk%20Football%20(WR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Joe%20Montana%202%20-%20Sports%20Talk%20Football%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/538ac63a152c215bbab6a29e523d1691.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--joe-montana-ii-sports-talk-football--capa-aea63a.png",
   "logo": "https://cdn2.steamgriddb.com/logo/dee1555d119f499221ce251242d2da3f.png",
+  "descricao": "Joe Montana. o mais popular astro do futebol americano, estará ao seu lado num jogo de ação contínua, anunciando jogada por jogada: &quot;Jogadores em Ação!&quot; &quot;São Francisco 23, Nova York, 6!&quot;. Controle a ação no campo e ouça simultaneamente a narração do jogo &quot;Ele sai correndo, cai para a esquerda e é bloqueado na linha das 42 jardas!&quot;\r\nOs jogadores avançam uma linha. Acompanhe tudo através de um close deslumbrante que aproxima em 6 vezes a imagem da jogada. Você verá tudo de perto: as intercepções, os tackles voadores e as colisões com a linha da defesa.\r\n\r\nArrume um parceiro. Monte a sua estratégia com mais de 50 opções, na chuva, na neve, na grama ou no campo artificial. Mas não se esqueça! Apesar de Joe o ajudar em suas escolhas, uma vez começado o jogo, é tudo com você! Mostre todas as suas habilidades e vença este grande desafio!",
+  "ano": 1991,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Joe Montana 2 - Sports Talk Football (WR) (Rev-A).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 559,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "aea63aef58350834662fd849fd38565b",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "20a8460f660394d7b7c3ff8289b6bbb9",
+  "_ssMd5_caixa3d": "32a5fc8485c3ab5e2ed183b0960d0108"
 }

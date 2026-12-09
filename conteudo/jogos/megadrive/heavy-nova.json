@@ -3,13 +3,33 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Heavy%20Nova%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/af6c23fd7fc9c024f0f15dd515f0f6b3.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--heavy-nova--capa-83c089.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2a9cab12025fd268e0fa8e9bde141a69.png",
   "logo": "https://cdn2.steamgriddb.com/logo/218ff969587194eafb574592f11f6e6b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--heavy-nova--previa-556868.png",
+  "descricao": "Em uma era de freqüentes ataques alienígenas, a Terra tem um governo unificado, que conta com uma linha de cyborgs conhecidos como Heavy Dolls para defesa. A maior delas é conhecida como Heavy Nova, título obtido ao passar por um rigoroso regime de treinamento. Você está assumindo os campos de simulação de prova, que são divididos em dois estilos de ação alternada. No primeiro você deve progredir (inicialmente puramente horizontalmente, embora mais tarde com o deslocamento vertical também) através de um ambiente hostil de inimigos, bombas e armadilhas, ganhando pontos para fazê-lo rapidamente e com muita energia sobrando. Inicialmente você pode voar e chutar conforme necessário. Uma vez que esta seção esteja completa, você passa para o combate um-a-um do estilo Street Fighter 2. Os primeiros inimigos têm muito menos energia do que você. Conforme avança no jogo, você recebe golpes adicionais de ataque, de uma maneira similar ao Brutal: Paws of Fury",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Heavy Nova (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1074,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "83c089fca7d612eded784421aa0515f5",
+  "_ssMd5_previa": "556868e2e4da5cf0c77128c9589f9297",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "66ee8a7c14c80b6925139b23c37a605a",
+  "_ssMd5_caixa3d": "9ba6f56c638797790ab1945954ebe8eb"
 }

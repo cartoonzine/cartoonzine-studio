@@ -3,11 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Jammit%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6f68ab1a104e4c09ce9a5a2add3edfca.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--jammit--capa-bcfc5e.png",
   "logo": "https://cdn2.steamgriddb.com/logo/2f56ea9071623167e489418876c95e2e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--jammit--previa-d41519.png",
+  "descricao": "Jammit é um jogo de basquete de rua da Virgin Games focado no confronto um contra um, onde a única regra é colocar a bola dentro da cesta. Existem três personagens rivais para serem escolhidos em partidas contra o computador ou contra um amigo em 8 modos de jogo disponíveis.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Jammit (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 595,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "bcfc5e2e713747f979c7feb3ba668d5a",
+  "_ssMd5_previa": "d41519afe978ac8d43201bcc44d2b0db",
+  "_ssMd5_cartucho": "73461f4680e393d0cc5898c245c30e79",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "b2e558ecc192d2998650b9d030f85973"
 }

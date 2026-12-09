@@ -1,12 +1,29 @@
 {
-  "nome": "Hyokkori Hyoutan-jima - Daitouryou wo Mezase!",
+  "nome": "Hyokkori Hyoutanjima - Daitouryou Wo Mezase!",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hyokkori%20Hyoutan-jima%20-%20Daitouryou%20wo%20Mezase!%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/2bcee94f697c826500ec6d711252c917.png",
+  "descricao": "Hyokkori Hyoutanjima: Daitouryou wo Mezase! (&quot;Almeje a Presidência!&quot;) é um jogo de tabuleiro para até quatro jogadores baseado em um programa infantil da TV japonesa NHK, em que quatro dos personagens do show resolvem se tornar presidentes da ilha em que vivem. Basicamente, o jogo é a campanha presidencial e quem se sair vitorioso será o próximo presidente. Uma contagem de pontos é o que decide o campeão e tudo vai depender do número de casas que cada um andar em sua vez de jogar.",
+  "ano": 1992,
+  "generos": [
+    "Estratégia"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Hyokkori Hyoutan-jima - Daitouryou wo Mezase! (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 18393,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "c5e3ad0c5f8f0e8218c15909a0ab5125",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "3756139d6d6fddd34e0d69d36695c908"
 }

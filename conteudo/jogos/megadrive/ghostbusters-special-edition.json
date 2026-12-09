@@ -1,15 +1,33 @@
 {
-  "nome": "Ghostbusters - Special Edition",
+  "nome": "Ghostbusters",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Ghostbusters%20-%20Special%20Edition%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/17a773d9cff30d56377090824d54eb57.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ghostbusters--capa-29b34e.png",
   "banner": "https://cdn2.steamgriddb.com/hero/b18d304d7a09e977430ae50ebc03056d.png",
   "logo": "https://cdn2.steamgriddb.com/logo/73e7f14ef1c72a29badba7d3852994c5.png",
+  "descricao": "Se você pensava que os Caça-Fantasmas haviam acabado seu trabalho depois de sua última vitória, você estava completamente enganado. Os fantasmas voltaram à cidade, Peter, Raymond e Egon retornaram aos seus postos prontos para salvar o mundo.\nMas, de novo, caçar fantasmas requer muito dinheiro, equipamentos e, claro, muita coragem. Será que você é audacioso o suficiente para conduzir os Caça-fantasmas até o final de sua missão?\n\nVocê é determinado a ponto de resolver o terrível mistério da lápide desaparecida?\n\nUma vez dentro do mundo dos demônios, não há como voltar atrás! Fantasmas, assombrações, duendes; chame como quiser. Eles estão aguardando a sua chegada. Portanto, antes de enfrentá-los, não se esqueça de se munir de armas poderosas. É o único meio de detê-los!",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Ghostbusters - Special Edition (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 85,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "29b34e18f37d57671037ce87f50a1aa7",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "4b1223f9b2c72e7288e74626072dc5b8",
+  "_ssMd5_caixa3d": "eb0647d47ca8df391f12c3e18e93caac"
 }

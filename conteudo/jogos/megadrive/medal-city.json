@@ -6,10 +6,28 @@
   "capa": "https://cdn2.steamgriddb.com/grid/65882ceeb151dbf75aee38dbb481b2b3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/3a8794e291d4a6e906041d31c82fb8af.png",
   "logo": "https://cdn2.steamgriddb.com/logo/7afe305244da2cd6e8bc208cd8a7635d.png",
+  "descricao": "Medal City é um jogo de cartas para o Sega Mega Drive, lançado exclusivamente no Japão em 1991, através do serviço Sega Game Toshokan. Você escolhe entre três jogos de azar; Poker, Blackjack e Slots. O objetivo de cada jogo (tirando o poker) é ganhar mais de 100.000 medalhas. Você então verá o final do jogo (exceto poker, já que o jogo nunca termina).",
+  "ano": 1991,
+  "generos": [
+    "Cassino",
+    "Cassino / Cartas"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Medal City (JP) (SegaNet).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 39011,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "cb1949f7d5d132c69d8c7febf8c7bebc",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "a256e5611f62a8628cc734ca500198e7"
 }

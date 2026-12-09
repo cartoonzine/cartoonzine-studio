@@ -6,10 +6,28 @@
   "capa": "https://cdn2.steamgriddb.com/grid/bc4ba159c39d419540d110026000211f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f6582dbf5bb1c1b04ff1a32d4f505aff.png",
   "logo": "https://cdn2.steamgriddb.com/logo/2c462c00a018b239483ac0185df9012f.png",
+  "descricao": "Kyuukai Douchuuki é um jogo de beisebol para arcade de 1990 da Namco, lançado para a Sega Mega Drive em 1991. Nenhuma das versões saiu do Japão. É um jogo de beisebol genérico onde você está apenas no controle do arremessador e do batedor; Uma vez que o batedor acerta a bola, você só pode ver o que sua equipe faz. Quando rebater, o D-pad se move e C balança. Quando lançar, Esquerda e Direita se movem e algum tempo segurando o botão C aparece para lançar.",
+  "ano": 1991,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Kyuukai Douchuuki (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1097,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "1ffa5f200f9b499098113ac2f4ed43f1",
+  "_ssMd5_caixa3d": "3ab97b770cda9ba1d485cc53c0f145b9"
 }

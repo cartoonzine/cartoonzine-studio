@@ -1,13 +1,31 @@
 {
-  "nome": "Mazin Wars",
+  "nome": "Mazin Saga : Mutant Fighter",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mazin%20Wars%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4acdd8ef0af74603824644a71ba68685.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mazin-saga-mutant-fighter--capa-66a2f2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b387849ab06001d4b058c4b5db8c0d97.png",
+  "descricao": "A história se passa em 1999, onde uma Besta Biológica com o nome de Inferno Godkaiser reinou suprema sobre a Terra, depois que um holocausto nuclear e biológico desfigurou a maioria da população e formou um exército chamado Força da Máscara de Aço. Os sobreviventes fugiram para o subsolo e são constantemente atacados pela horda dessa Besta até que um dia um cientista chamado Kabuto cria um mech, o Mazinger-Z, que pode ser usado contra os monstros. É aqui que o jogador assume o controle do protagonista e pilota a ação na tentativa de recuperar a Terra. A jogabilidade é um jogo de hack-n-slash. Os inimigos consistem em animais mutantes, como cães e besouros, bem como os soldados da Besta Biológica, que podem variar de soldados regulares, lutadores femininos e até ninjas. Existem cinco níveis ao todo (Tóquio, Ásia, Europa, Nova York e Egito) divididos em três etapas com um mini-chefe e um chefe principal que o jogador deve derrotar para avançar para o próximo nível. Há também itens espalhados pelos níveis que darão ao jogador pontos extras, recargas de saúde, uma vida extra e até um breve período de invencibilidade.",
+  "ano": 1993,
+  "generos": [
+    "Briga de rua"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Mazin Wars (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 18405,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "66a2f23d9ff432e31e5855a3b609781e",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "93b5b4e6341ee5f2125a135d28225b80",
+  "_ssMd5_caixa3d": "56820f6a236923049d9fa26c1ac532b1"
 }

@@ -5,11 +5,30 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Greatest%20Heavyweights%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Greatest%20Heavyweights%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/140ba508dddc2c07f28167256535bcfe.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--greatest-heavyweights--capa-7c2022.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b681aa7dccaaa3d31a114676795c31bf.png",
+  "descricao": "Violência, luta? Não, boxe não é nada disso, é um esporte olimpico, que exige ao mesmo tempo técnica, raciocínio e força. E quem é o melhor lutador de todos os tempos? Pergunte ao seu pai, ou até mesmo ao seu avô quem era o ídolo dele no boxe. Nomes como Jack Dempsey, Joe Louis, Floyd Patterson, Joe Frazier ou Rocky Marciano podem parecer estranhos para você. Assista a uma luta destes super astros na TV e você verá o que é um atleta com técnica de verdade!\n\nE Muhammad Ali, não é um nome familiar? Claro, esté e talvez o maior lutador que já passou pelos ringues. Mas além destas lendas fantásticas do esporte, você sentirá a emoção de ser um dos melhores da atualidade, como Larry Holmes, uma parede que nunca cai, ou Evander Holyfield, o físico mais perfeito da história do esporte. Três jurados fazem a análise segundo as regras reais. E até mesmo o que parece impossível está para acontecer. Que tal construir um lutador perfeito? O seu objetivo é o nocaute. O de seu adversário será a lona!",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Boxe"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Greatest Heavyweights (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1071,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "7c20222a78cbd71d93a98e73e00111b1",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "d0c3cee8b51046cf09e89d9461545635",
+  "_ssMd5_caixa3d": "7907a659d7a2ad2652acd10b72db2a6a"
 }

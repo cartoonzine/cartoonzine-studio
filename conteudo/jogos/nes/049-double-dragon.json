@@ -1,11 +1,22 @@
 {
-  "nome": "049 Double Dragon",
+  "nome": "Double Dragon",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/049%20Double%20Dragon%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon--capa-202199.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon--banner-8172d2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon--logo-e19513.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon--previa-15a4aa.png",
+  "descricao": "Ambientado em uma Nova York pós-apocalíptica, Double Dragon é a história de Billy e Jimmy Lee, irmãos gêmeos treinados no estilo de luta de Sou-Setsu-Ken. Juntos, eles administram uma pequena escola de treinamento de artes marciais, ensinando seus alunos em autodefesa. Um dia, a namorada de Billy, Marian, é sequestrada na rua pelos &quot;Black Warriors&quot;, uma gangue selvagem de rua liderada por um homem chamado Willy. Os Black Warriors exigem que os irmãos Lee divulguem seus segredos das artes marciais em troca da liberdade de Marian. Os irmãos Lee partem em uma missão de resgate para esmagar os Black Warriors e salvar Marian.\r\n\r\nUsando as técnicas que têm à disposição, desde socos e chutes básicos, até o golpe de cotovelo invulnerável, bem como qualquer arma que entre em suas mãos, os irmãos Lee devem perseguir a gangue pela favela da cidade, área industrial e a floresta, antes de chegar em seu seu esconderijo para enfrentar o grande chefe, Willy.",
+  "ano": 1988,
+  "generos": [
+    "Briga de rua"
+  ],
+  "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "049 Double Dragon (USA).nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtes": {
     "capa": [
@@ -36,5 +47,18 @@
     ]
   },
   "_estiloArtesEm": "2026-12-09T21:43:24.792Z",
-  "fundoImagem": "banner"
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1284,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstiloJogo": "2026-12-09T21:43:24.792Z",
+  "_ssMd5_capa": "202199ecc866400c725f76ab6221a501",
+  "_ssMd5_logo": "e195130fa80407b0c452f5da730c728d",
+  "_ssMd5_banner": "8172d2eec5da318caf2fe16a812072aa",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_previa": "15a4aa317c6e83ee769ee90a4337710d",
+  "_ssMd5_cartucho": "01e747b7eb8b9425603260fd958c88ab",
+  "_ssMd5_caixa3d": "ea3d52af2689a23e8452f688292bc179"
 }

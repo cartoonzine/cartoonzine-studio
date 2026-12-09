@@ -1,15 +1,32 @@
 {
-  "nome": "Maten no Soumetsu",
+  "nome": "Maten No Soumetsu",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Maten%20no%20Soumetsu%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/e3371f4315bbac853a97be04eee76a43.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f341af344a51dd0a024949f15ba4b9cd.png",
   "logo": "https://cdn2.steamgriddb.com/logo/f7a20e8b82b8bdfdae1b0fd7aa954181.png",
+  "descricao": "Em uma noite sombria, Zafan encontra um demônio na floresta. O monstro carrega nos braços um bebê humano e confia a criança a Zafan pouco antes de morrer misteriosamente. O menino é levado para a vila, onde vive uma vida normal. A aventura começa quando o jovem faz 16 anos e seu pai adotivo morre, não sem antes enviá-lo a uma jornada para desvendar os mistérios de sua origem.\r\nMaten no Soumetsu segue o básico dos RPGs japoneses, incluindo um grupo de aventureiros e combates por turnos, com gráficos de batalha caprichados. Uma particularidade é que o jogo tem um ciclo de dia e noite, coisa rara na época.",
+  "ano": 1993,
+  "generos": [
+    "Jogos de RPG"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Maten no Soumetsu (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1106,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "c8c2a5f24f509cbb83fb5f5017033b6f",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "59ec63d84301004479297190b586361b"
 }

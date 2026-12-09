@@ -1,12 +1,30 @@
 {
-  "nome": "Izzys Quest for the Olympic Rings",
+  "nome": "Izzy's Quest for the Olympic Rings",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Izzys%20Quest%20for%20the%20Olympic%20Rings%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b0a1f88d5ffbf988fe115f111b60e329.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--izzy-s-quest-for-the-olympic-rings--capa-c9f1d1.png",
+  "descricao": "Izzy's Quest for the Olympic Rings é o jogo oficial do mascote dos Jogos Olímpicos de 1996 em Atlanta. Como o nome sugere, Izzy deve encontrar os cinco anéis olímpicos, escondidos pelos guardiões para que Izzy não os leve ao seu mundo.\n\nO jogo funciona igual aos jogos do Mario; Para eliminar um oponente Izzy deve saltar sobre sua cabeça. Há dois saltos disponíveis, o salto esfera apropriado para a altura e o salto do obstáculo, apropriado para a distância. Ambos permitem Izzy derrotar um inimigo, mas o segundo o machuca. Se Izzy é atingido, então ele deve encontrar três medalhas, ou no próximo ataque ele perde uma vida. Existem alguns objetos extras, como tochas olímpicas, e ovos que chocam objetos para pontos de bônus, trampolins ou pontos de morph para alcançar áreas de outra forma inacessíveis ou armadilhas. Izzy também pode se transformar em um planador, um jogador de beisebol, um arqueiro ou um foguete, entre outros, para passar algumas seções das fases.\n\nOs gráficos e sons permanecem fieis às origens cartunescas do mascote.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Izzys Quest for the Olympic Rings (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 482,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "c9f1d1c1fb0243fc4e436f52485e6f33",
+  "_ssMd5_cartucho": "5bd8d8c273bbcb0eca0ed6253d4f6d1d",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "a0049d0ff54d9b9ecad4da0dfc7c09d8"
 }

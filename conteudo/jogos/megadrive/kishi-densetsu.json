@@ -6,10 +6,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/64092ae33bf484f1eb4632c912cec514.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f1dbcec5c952245f832dfe971d85ba96.png",
   "logo": "https://cdn2.steamgriddb.com/logo/577b6465d4d94470333a6472d4278bd4.png",
+  "descricao": "Kishi Densetsu é um jogo de simulação de guerra de 1993 para o Sega Mega Drive, do Instituto de Pesquisa Kodansha, lançado exclusivamente no Japão.",
+  "ano": 1993,
+  "generos": [
+    "Estratégia"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Kishi Densetsu (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 39002,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "e4d9238d5621a98179f7d56df84a6573",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "8741177ba02cc558c69e1e64085c5f0a"
 }

@@ -1,12 +1,33 @@
 {
-  "nome": "Kyuukyoku Tiger",
+  "nome": "Desert Attack Helicopter",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Kyuukyoku%20Tiger%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f5fed72bbb02f314ad6f74a3b1b39907.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--desert-attack-helicopter--capa-11084a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--desert-attack-helicopter--previa-83bdde.png",
+  "descricao": "Você é um experiente e renomado piloto de helicóptero que se ofereceu como voluntário para esta missão. Na época nem sabia quão importante e arriscada ela seria, mas agora, ao invés do medo, sente apenas muita vontade de decolar e voltar com a glória de ter cumprido sua missão.\r\nVocê terá que penetrar no território inimigo de Kanban, neutralizando as forças do exercito que pretende expandir seu domínio.\r\n\r\nSobrevoará o deserto e o mar, detonando bombas e atirando contra tudo e todos.\r\n\r\nEles têm o número: centenas de tanques, bases militares etc... Você tem a coragem e gosto pelo perigo. Vamos lá, pois cada minuto pode ser vital para Kanban e os territórios vizinhos",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Kyuukyoku Tiger (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 437,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "11084a78eea8a3a747f410400e630dca",
+  "_ssMd5_previa": "83bddef24c3f4d91fcc547f24477bf8b",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "bde2df3b6152c9fe20bca1ee0ff697d3",
+  "_ssMd5_caixa3d": "0b14c45ea51c9682fec49b997ad0a231"
 }

@@ -1,15 +1,35 @@
 {
-  "nome": "Ka-Ge-Ki - Fists of Steel",
+  "nome": "Ka-Ge-Ki : Fists of Steel",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ka-Ge-Ki%20-%20Fists%20of%20Steel%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/af958c629417981bcdd675c22f92eaa4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ka-ge-ki-fists-of-steel--capa-782c42.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1008662b3efb0f061ce7e7186ad50875.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3edef10bb3c1644206406ff254d0ed20.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ka-ge-ki-fists-of-steel--previa-0c9c0d.png",
+  "descricao": "Ka Ge Ki é um beat-'em-up de terceira pessoa, colocado em lutas Pit-Fighter clandestinas em que você deve acabar com todos os membros de uma gangue notória de motoqueiros. Cada jogo começa com um confronto com vários lacaios mais fracos e, em seguida, passa para o próximo dos 9 membros da gangue, que devem receber KO 3 vezes antes de avançar para a próxima rodada. O jogo permite que você mova seu personagem em qualquer direção, desde que ele não saia dos limites da arena, e lhe permita atacar através de uma combinação de botões que também ativam esquiva e param dependendo do botão pressionado. Os gráficos são 2D com um design super-deformado único (corpos rechonchudos com cabeças gigantescas).",
+  "ano": 1991,
+  "generos": [
+    "Luta"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Ka-Ge-Ki - Fists of Steel (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 696,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "782c42ec32cf20dd8c868fcc735dfcf7",
+  "_ssMd5_previa": "0c9c0dcfeacab723d1683ed68568f33c",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "6fda38f6674ac9bb2a42ca7edf44b69f",
+  "_ssMd5_cartucho": "64ff59a1c015aaa929181aceb0bf55e4"
 }

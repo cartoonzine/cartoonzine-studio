@@ -3,13 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Madden%20NFL%2095%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/73c1c251dabffb7541174e7fac96e5f7.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--madden-nfl-95--capa-e69a5f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/0ec2a0e85b4c62cbf0358762d20d2619.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/737719dd206d51cd97927fb8a9af613d.png",
+  "descricao": "John Madden está de volta na versão de 1995 da Madden NFL. Jogue na exibição, Super Bowl, playoffs ou temporada completa com qualquer uma das equipes de 1994 ou todas as equipes de Madden. Desta vez, você pode selecionar se quer ou não incluir condições meteorológicas, novas animações de jogadores, um campo maior e mais de 100 lesões. Também inclui todas as novas estratégias criadas por Madden e o emparelhamento de equipe que mostra como seus jogadores se comparam com o outro time em sua posição.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "Madden NFL 95 (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 717,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "e69a5f182db25e4c5c45c5c0b5023f9b",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "8ee957ebafa421feaf2ac604d18febeb",
+  "_ssMd5_caixa3d": "7f774f9664a16c6f74c75be59f7c2301"
 }

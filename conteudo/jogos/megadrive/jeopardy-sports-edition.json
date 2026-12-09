@@ -1,13 +1,31 @@
 {
-  "nome": "Jeopardy! - Sports Edition",
+  "nome": "Jeopardy! : Sports Edition",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Jeopardy!%20-%20Sports%20Edition%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/de76899dded0988ff81ba2fe6d4ea68c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--jeopardy-sports-edition--capa-1dcd76.png",
   "logo": "https://cdn2.steamgriddb.com/logo/037c2de02b0d16ce2c0a7c14ddaabdae.png",
+  "descricao": "Jeopardy! Sports Edition troca o tema de todas as perguntas do programa e adiciona mais de 3500 questões esportivas em mais de 700 categorias, todas enfatizando esportes populares nos Estados Unidos, como Basquete, Hóquei, Futebol Americano e Basebol. Os personagens do programa são atletas fictícios, então é só escolher o seu predileto e entrar no jogo com até três amigos em multiplayer, ou contra o computador.",
+  "ano": 1993,
+  "generos": [
+    "Quiz"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 3,
   "_romArquivo": "Jeopardy! - Sports Edition (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 687,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "1dcd76c3cb6cf1f1e2d3b6a55b25d946",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "e02e61f948f8b7dd56918252a54c2484",
+  "_ssMd5_caixa3d": "29e7bc323bfef2b7c6e98cc2ebf7d81c"
 }

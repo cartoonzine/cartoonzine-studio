@@ -1,13 +1,31 @@
 {
-  "nome": "Markos Magic Football",
+  "nome": "Marko",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Markos%20Magic%20Football%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1060648c55af9c9e24761cce75b3137f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--marko--capa-d55891.png",
   "logo": "https://cdn2.steamgriddb.com/logo/bfe6d13a8576d8e170836934b89b56b1.png",
+  "descricao": "Atenção: Este não é um jogo de futebol. Mas é preciso saber jogar bola para se dar bem. Isto não é um desenho animado. Mas os movimentos, gráficos e cenários são perfeitos. Então como é Marko's Magic Football? É como futebol: uma caixinha de surpresas! O terrível Coronel Brown está destruindo a natureza e seres indefesos. Somente Marko, um craque que conta com a sua ajuda, poderá colocar o bandido atrás das grades! Com a mais poderosa arma que um garoto poderia ter: uma bola de futebol mágica! Se você é fera no futebol, enfrente os inimigos com chutes de bicicleta, cabeçadas e as mais incríveis jogadas! A torcida está toda do seu lado. e o time de vilões do Coronel Brown está pronto para levar um baile!",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Markos Magic Football (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 597,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "d5589170d91e48e9c6cdecbedd123a1c",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "95b0c7e3d764aeec56f738cc50df34c5",
+  "_ssMd5_caixa3d": "ad94c2bfe11664245b2cb6a2424456b0"
 }

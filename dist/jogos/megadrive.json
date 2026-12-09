@@ -3,7 +3,7 @@
  "nome": "Mega Drive",
  "games": [
   {
-   "title": "Alisia Dragoon",
+   "title": "Alisia Dragoon (Europa)",
    "desc": "Quando era anda criança Alisia passou pelo pior período de sua vida: o assassinato de seu pai. Até hoje terríveis pesadelos permeiam as suas noites. O responsável por essa horrenda maldade foi o maléfico feiticeiro Baidour.\nNo dia da tragédia Alisia jurou: &quot;Baldour se arrependerá por ter causado tanto sofrimento&quot;. Entretanto, para que ela possa cumprir com a sua palavra terá que vencer batalhões de terríveis bárbaros, monstruosas centopéias venenosas e esquadrões de gnomos alados.\nContará somente com seus poderes mágicos e com uma das quatro criaturas amigas que ajudarão a protegê-la. Será que eia conseguirá destruir o casulo aonde Baldour descansa antes que ele acorde? Acreditamos que sim, pois ela é durona, guerreira e perigosa: ela é Alisia Dragoon!",
    "year": 1992,
    "genre": [
@@ -27,7 +27,8 @@
    "players": 1,
    "core": "segaMD",
    "nomeBase": "Alisia Dragoon",
-   "regiao": "eu"
+   "regiao": "eu",
+   "versao": "Europa"
   }
  ]
 }

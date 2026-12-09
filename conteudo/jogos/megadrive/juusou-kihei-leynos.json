@@ -1,15 +1,35 @@
 {
-  "nome": "Juusou Kihei Leynos",
+  "nome": "Target Earth",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Juusou%20Kihei%20Leynos%20(JP)%20(Switch%20Online).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Juusou%20Kihei%20Leynos%20(JP)%20(Virtual%20Console).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Juusou%20Kihei%20Leynos%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Juusou%20Kihei%20Leynos%20(JP)%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3a36e646b91f5dea1617e0f90710ff97.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--target-earth--capa-a470f5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--target-earth--previa-20db48.png",
+  "descricao": "Jogo de tiro espacial no futuro com a Terra sob ataque de robôs. Você é o piloto de um robô mech que pode andar nas superfícies do planeta ou voar no espaço. Existem dois tipos de níveis no jogo. Níveis de superfície ocorrem em planetas ou luas e permitem que o mech corra e pule para o final do nível enquanto luta contra inimigos, como em um jogo de rolagem lateral. Os níveis de espaço não têm gravidade e permitem que o mech se mova em qualquer direção. O mech pode ser equipado com uma grande variedade de metralhadoras, lasers e granadas.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Juusou Kihei Leynos (JP) (Switch Online).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 540,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "a470f5e0a8b0088cf6f33b2ea7c7da05",
+  "_ssMd5_previa": "20db485b5bb08dcf59e78066607333cd",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "f17b860a4af5b70d02af748edd88d602",
+  "_ssMd5_caixa3d": "d4479dd2a75eb3a37e955ec550a13b4f"
 }

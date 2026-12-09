@@ -3,13 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mario%20Andretti%20Racing%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/826b0e61c291a5191b3b910cf2c14c34.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mario-andretti-racing--capa-4efd00.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1917938f5650318015eca323fdbd6581.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e7118ae65f86510ba9fa45217250d33f.png",
+  "descricao": "Você é um piloto novato que sonha em se tornar campeão. Para realizar esse sonho, você conta com a ajuda de Mario Andretti, piloto campeão em diversas categorias do automobilismo.\nSão três categorias diferentes: Fórmula Indy, Stock Car e Sprint Cars, cada uma com suas características específicas. No modo de corrida simples, você pode definir um máximo de 80 voltas. Dois jogadores podem disputar com tela dividida e no modo de carreira é necessário turbinar gradualmente seu veículo. Há um modo de treino bastante útil em que Mario Andretti dá dicas sobre trechos de todas as pistas.",
+  "ano": 1994,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Mario Andretti Racing (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 285,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "4efd009fb90ce0cf953e1e826893d4f9",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "fb1e7419db0883ee2553324d870f5e46",
+  "_ssMd5_caixa3d": "cc377225f14d8cc932f5f48fb1acb4ae"
 }

@@ -1,14 +1,32 @@
 {
-  "nome": "Greendog - The Beached Surfer Dude!",
+  "nome": "Greendog : The Beached Surfer Dude!",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Greendog%20-%20The%20Beached%20Surfer%20Dude!%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Greendog%20-%20The%20Beached%20Surfer%20Dude!%20(US%20-%20EU)%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/36e01781e6d727caa25bdc18ed576ea6.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--greendog-the-beached-surfer-dude--capa-7b1c65.png",
   "logo": "https://cdn2.steamgriddb.com/logo/8dbe5bae98d79e33166891c075387088.png",
+  "descricao": "Surfistas de todo o mundo: preparem-se! Vocês irão à loucura com Greendog! Você estava arrepiando, surfando como nunca, quando de repente uma onda suicida o apanhou! O que aconteceu? Mistério: sua prancha sumiu e de alguma forma, no meio desta loucura toda, um estranho pingente apareceu em volta do seu pescoço!\r\nPara piorar a situação, você descobre que o pingente contém uma maldição!! Com ela, todos os seres do planeta - incluindo turistas - ficam enlouquecidos! Para acabar com eles lance seu disco mortal, e se isto não for suficiente, fuja: de skate, patins &quot;in line&quot; ou, ainda melhor, de helicóptero pessoal! Mas para pôr um ponto final nesta horrível maldição, você terá que achar os seis pedaços da sua prancha através de 12 níveis incríveis, que se passam ao longo do lugar mais fantástico do planeta: Caribe! Então, contagie-se com o delicioso ritmo &quot;reggae&quot; e enfrente de cara esta louca missão!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Greendog - The Beached Surfer Dude! (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 255,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "7b1c65a9d9b382d69a50eb1b3be12730",
+  "_ssMd5_cartucho": "2ec34b4a53ab21dd9472328714774086",
+  "_ssMd5_caixa3d": "e285041c8828b902e5b6c55293837a77"
 }

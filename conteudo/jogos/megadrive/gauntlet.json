@@ -1,15 +1,34 @@
 {
-  "nome": "Gauntlet",
+  "nome": "Gauntlet IV",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gauntlet%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9a890c60993e189512a1316fee17b963.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--gauntlet-iv--capa-f83ce0.png",
   "banner": "https://cdn2.steamgriddb.com/hero/a584750e807e73159a3ec38cf03ec65f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/eff7451f28530f1defbd5e78bb67a742.png",
+  "descricao": "Este port do original de arcade tem alguns modos extras disponíveis. Escolha novamente entre Thor, o Guerreiro, Thyra, a Valquíria, Merlin, o Mago, e Questor, o Elfo (cada um com suas próprias vantagens/desvantagens) e de 1 a 4 jogadores (suporta o adaptador de quatro jogadores da Sega).\n\nJuntamente com o modo arcade padrão, existem os modos Quest, Battle e Record.\n\nModo Quest: Derrote as quatro torres e resolva o mistério do antigo castelo; armas podem ser compradas com ouro coletado de comerciantes na área do hub principal, onde você também pode escolher qual torre tomar em seguida. Pontos de experiência são bons para aumentar suas estatísticas.\nBattle Mode: Lute com seus companheiros até a morte. Os mapas podem incluir teleportes/monstros/itens etc. Evite saídas (ou você estará fora da rodada).\nRecord Mode: Modo de arcade com algumas variações, como um password de continue, você também não pode morrer - embora pontos sejam perdidos para cada 500 pontos de vida perdidos.",
+  "ano": 1993,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "Gauntlet (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 350,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "f83ce0df44ae0928601a906b5159382e",
+  "_ssMd5_cartucho": "fdae0ef7beedec4fce18f70d7f2a573e",
+  "_ssMd5_caixa3d": "3a609395938c3fad1f8208811855e3c7"
 }

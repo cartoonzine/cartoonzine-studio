@@ -1,16 +1,34 @@
 {
-  "nome": "Landstalker - Le Tresor du Roi Nole",
+  "nome": "Landstalker",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Landstalker%20-%20Le%20Tresor%20du%20Roi%20Nole%20(FR)%20(Mega%20Drive%20Mini).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Landstalker%20-%20Le%20Tresor%20du%20Roi%20Nole%20(FR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/aadda33446a0633e97539c0c7f0b177b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--landstalker--capa-32e911.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4a5a062217abffbdda8a550968a24c7a.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5b89b8eb60c6bf4c4a7a8db3ddd26152.png",
+  "descricao": "Landstalker nos conta a história de Nigel, um famoso caçador de tesouros, que também possui um sexto sentido para o perigo! Após conseguir obter a Estátua de Jypta para um colecionador, ele conhece uma &quot;fadinha&quot; chamada Friday. Esta fadinha está sendo perseguida por três inimigos, Kayla, Ink e Wally. Eles desejam saber onde o lendário Tesouro do Rei Nole está escondido e acreditam que esta fadinha saiba onde ele está. Dizem que aquele que obter este tesouro terá não apenas riqueza, como também poderá conquistar o mundo. Após fugir de seus inimigos, ela decide se juntar a Nigel, ajudando-o a obter este tesouro, almejado por muitos no fantástico mundo de Landstalker. Serão Nigel e Friday capazes de obter tamanho tesouro, antes que outros o façam? Jogue e comprove!",
+  "ano": 1993,
+  "generos": [
+    "Jogos de RPG"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Landstalker - Le Tresor du Roi Nole (FR) (Mega Drive Mini).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 6,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "32e911324b3577c93bcf969f24a871a6",
+  "_ssMd5_cartucho": "dfd31bad5ff571138c2d77ad233d2284",
+  "_ssMd5_caixa3d": "f8329d07e01da55be68d775f8c764035"
 }

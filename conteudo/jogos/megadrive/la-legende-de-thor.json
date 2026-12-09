@@ -1,12 +1,34 @@
 {
-  "nome": "La Legende de Thor",
+  "nome": "A Lenda De Thor O Sucessor Da Luz",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/La%20Legende%20de%20Thor%20(FR)%20(Mega%20Drive%20Mini).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/La%20Legende%20de%20Thor%20(FR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--a-lenda-de-thor-o-sucessor-da-luz--capa-979225.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--a-lenda-de-thor-o-sucessor-da-luz--previa-361643.png",
+  "descricao": "Embarque em uma jornada atemporal de descobertas e aventuras em um dos RPGs de ação mais épicos da SEGA. Invoque espíritos elementais com o poder de um bracelete mágico para enfrentar um mal antigo que surgiu nas suas terras. De fortalezas nas montanhas às terras das sombras escuras, perigo e aventura aguardam a cada esquina?",
+  "ano": 1995,
+  "generos": [
+    "Jogos de RPG",
+    "RPG de Ação"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "La Legende de Thor (FR) (Mega Drive Mini).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 24,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "979225b5036731de218906455e151d43",
+  "_ssMd5_previa": "3616430bbadd6c48c2778f5a1c16aeb2",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "036377545809c9cf8b6dd93d20f0dcc8",
+  "_ssMd5_caixa3d": "be90be92d2ef565b2a7265cdacfc0a9c"
 }

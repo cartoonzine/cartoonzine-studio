@@ -1,16 +1,36 @@
 {
-  "nome": "Home Alone 2 - Lost in New York",
+  "nome": "Home Alone 2 : Lost in New York",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Home%20Alone%202%20-%20Lost%20in%20New%20York%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Home%20Alone%202%20-%20Lost%20in%20New%20York%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/51a339ebd0d9bc0feeac66c0219a2a8b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--home-alone-2-lost-in-new-york--capa-38660d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/8c7a1f6836683f36018b24078db950a2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/fe8e30aba17456a57f008c4ae55c8a39.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--home-alone-2-lost-in-new-york--previa-19dbc7.png",
+  "descricao": "A família McCallister está em Miami para passar as férias de Natal ao sol. O filho, Kevin, acaba no avião errado e acaba em Nova York sozinho. A dupla de bandidos que ele ajudou a pegar no primeiro filme também está lá e está querendo vingança. Home Alone 2 é um jogo de plataforma de ação baseado no filme de 1992 do mesmo título. Começando no aeroporto, o jogador controla Kevin enquanto ele corre por Nova York, visitando locais semelhantes aos do filme, e superando os bandidos Harry e Marv, que aparecem para assediá-lo em quase todos os turnos. Kevin tem uma variedade de armas apropriadas para crianças para enfrentar seus inimigos, incluindo bolas de beisebol, bolas de futebol e estilingues.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Home Alone 2 - Lost in New York (US) (Sega Channel).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1077,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "38660d8d62d22f4dc04f5a7885f161fe",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "12ec0b0ed65383c87ed91bbafa3fb548",
+  "_ssMd5_previa": "19dbc767d218e36b27cc9dab65592076",
+  "_ssMd5_caixa3d": "44e997b30e9882f3587116311e2d7ba9"
 }

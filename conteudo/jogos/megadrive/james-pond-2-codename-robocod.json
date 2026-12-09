@@ -1,15 +1,33 @@
 {
-  "nome": "James Pond 2 - Codename - Robocod",
+  "nome": "James Pond II : Codename, Robocod",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/James%20Pond%202%20-%20Codename%20-%20Robocod%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0b86976b8b61f5c3a53862dd003a0cb8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--james-pond-ii-codename-robocod--capa-becf5a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/5686481c8ce0beb89dd17fed45e5eddf.png",
   "logo": "https://cdn2.steamgriddb.com/logo/124598cce8945fb2d4f1385e94f68c00.png",
+  "descricao": "Transmissão secreta para James Pond: o sinistro Dr. Maybe está de volta! Ele conseguiu se infiltrar nas principais fábricas de brinquedos do Pólo Norte e está instalando bombas em forma de pinguins!\n\nNenhum ser humano até agora conseguiu detê-lo. Por isto, Pond terá que sair do mar, e para conseguir sobreviver em Terra, irá utilizar uma roupa especial que lhe permitirá atingir lugares antes inalcançáveis.\n\nEsquivando-se de balas velozes, fugindo de carros esfomeados, James Pond, ou melhor, o agente secreto RoboCod, terá que destruir uma legião de soldados antes de poder acabar com o terrível Dr. Maybe. Ele terá 48 horas, tempo que pode parecer pouco mas que deve ser suficiente para aquele que responde pelo nome de Pond, James Pond!",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "James Pond 2 - Codename - Robocod (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 171,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "becf5abc796ff00a1bfae76b4fce0b55",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "6b4dc98e8102b7d7753b88bab2a01305",
+  "_ssMd5_caixa3d": "e530fef3403940257feea31344513092"
 }

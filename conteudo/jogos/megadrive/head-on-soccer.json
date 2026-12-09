@@ -3,13 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Head-On%20Soccer%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/31778238ce9d94aa2d19f210b066d5b2.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--head-on-soccer--capa-c98801.png",
   "banner": "https://cdn2.steamgriddb.com/hero/fad771551e96b46252c52517861776a9.png",
   "logo": "https://cdn2.steamgriddb.com/logo/a6061a0c10b13bf3faf1373a525505c9.png",
+  "descricao": "Neste jogo de futebol isométrico, 51 equipes nacionais são representadas em dois modos de jogo: Exposição e Torneio (uma série de sete jogos em quatro continentes, com uma final contra o Mundial All-Stars), com a capacidade de definir o tempo, dificuldade nível, ver cutscenes depois de gols e se os jogadores estão livres para chutar uns aos outros sem (muitas) faltas.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Head-On Soccer (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 605,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "c98801ade0572fd45d6f4d0a9d250905",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "778652a3665babb4c42cb04c683b7be4",
+  "_ssMd5_caixa3d": "a85a5b0e0ac15a2d5bf00397cc64e19c"
 }

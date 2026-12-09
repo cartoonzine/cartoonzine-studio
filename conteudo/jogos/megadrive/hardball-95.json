@@ -1,12 +1,33 @@
 {
-  "nome": "HardBall 95",
+  "nome": "HardBall '95",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/HardBall%2095%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/147ac630f783dbe493a8959f7bb00f3a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hardball-95--capa-35cbac.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hardball-95--previa-cb92bf.png",
+  "descricao": "HardBall '95 é a atualização para a nova temporada da realística franquia de jogos de basebol HardBall, que conta com a licença da MLBPA para trazer mais de 700 jogadores reais em mais de 20 ligas do esporte. Com suporte para dois jogadores simultâneos em modo versus, o jogo traz várias opções e ajustes diversos, como dificuldade, criação de jogadores e times, top 10 e top 20 de jogadores em diversas categorias e muito mais.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "HardBall 95 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1073,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "35cbacec9edfafda469adc1f69d18553",
+  "_ssMd5_previa": "cb92bf3c72662be4839dbeccc830bd87",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "69afb2e4b7b26038ea9aba1cddd9721e",
+  "_ssMd5_caixa3d": "f43e7d623463516d0386de8accad4242"
 }

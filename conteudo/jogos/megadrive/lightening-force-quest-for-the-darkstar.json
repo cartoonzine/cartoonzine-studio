@@ -1,16 +1,37 @@
 {
-  "nome": "Lightening Force - Quest for the Darkstar",
+  "nome": "Lightening Force : Quest for the Darkstar",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Lightening%20Force%20-%20Quest%20for%20the%20Darkstar%20(US)%20(Sega%20Ages).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Lightening%20Force%20-%20Quest%20for%20the%20Darkstar%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a7f9724beb0b1ef68379844b37b46817.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--lightening-force-quest-for-the-darkstar--capa-838250.png",
   "banner": "https://cdn2.steamgriddb.com/hero/65c0108f6cb55913433885b2c40598cf.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e103d6bce070598e2c6999a4d6840d19.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--lightening-force-quest-for-the-darkstar--previa-bd2528.png",
+  "descricao": "O super computador que pensamos ter sido destruído só foi danificado. A federação decidiu te enviar em uma nave para destruir essa ameaça. Thunder Force IV, conhecido na América do Norte como Lightening Force: Quest for the Darkstar, é um jogo de 1992, desenvolvido e publicado pela Technosoft para Sega Genesis como a quarta edição da série Thunder Force. O jogo foi lançado no Japão em 24 de julho de 1992, na América do Norte em setembro de 1992 e na Europa em dezembro de 1992.",
+  "ano": 1992,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Lightening Force - Quest for the Darkstar (US) (Sega Ages).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 55,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "838250967666a86ebc27edb23dff5b92",
+  "_ssMd5_previa": "bd2528ba02f7c181e9988a21afd70d4d",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "7f9634915303e240dbe8b2aa076f7b65",
+  "_ssMd5_caixa3d": "3819cc5ce5ff743bb2b00fe229f36bd9"
 }

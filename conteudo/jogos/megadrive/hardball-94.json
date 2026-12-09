@@ -1,12 +1,31 @@
 {
-  "nome": "HardBall 94",
+  "nome": "HardBall '94",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/HardBall%2094%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/393111d6f507eec2e6287c89e48ac96a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hardball-94--capa-605473.png",
+  "descricao": "Em Hardball '94, o jogador pode escolher seu time dentre mais de 28 ligas oficiais com mais de 700 jogadores reais para partidas em modo versus contra um amigo ou em temporadas completadas, onde inclusive é possível construir seu próprio time e jogadores. O jogo alterna entre visão em terceira pessoa (durante os arremessos e rebatidas) e top-down, além de contar com um realismo surpreendente nas ações dentro de campo e nas opções táticas possíveis.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "HardBall 94 (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1072,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "605473a0ac934b6e7dcd9af8359678d7",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "b157a59cc25a5a9828fefbdf33506543",
+  "_ssMd5_caixa3d": "27af663076916906ee1a8b1646bf0f48"
 }

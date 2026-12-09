@@ -5,6 +5,7 @@
   ],
   "versao": "Hack",
   "console": "nes",
+  "fundoImagem": "banner",
   "_romArquivo": "Double Dragon III - The Sacred Stones 256+S (Hack).nes",
   "_nomeDoArquivo": true,
   "_estiloArtes": {
@@ -36,5 +37,7 @@
     ]
   },
   "_estiloArtesEm": "2026-12-09T21:43:24.792Z",
-  "fundoImagem": "banner"
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 0
 }

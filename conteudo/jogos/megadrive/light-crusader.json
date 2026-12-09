@@ -10,13 +10,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Light%20Crusader%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Light%20Crusader%20(US)%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/853e52781698c17072e0e6505b79e6b9.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--light-crusader--capa-29d554.png",
   "banner": "https://cdn2.steamgriddb.com/hero/19b6f0e016cb381b848ea23326085151.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/45c11ca9cfd3c6959188a848c2c64a94.png",
+  "descricao": "Dos mesmos criadores de Gunstar Heroes e Dynamite Headdy vem Light Crusader, a aventura mais incrível que você já viu. No papel de David, um talentoso espadachim do reino do rei Frederico, sua missão é descobrir o que ou quem está controlando o feitiço maligno que governa o povo medieval. Com suas habilidades com a espada, você resolverá dúzias de enigmas complicados e cruzará uma área extensa à procura da verdade, adquirindo pistas e soluções enquanto o jogo é desenvolvido. O Light Crusader oferece horas e horas de jogo, além de gráficos incríveis, aldeões amigáveis e inimigos ferozes.",
+  "ano": 1995,
+  "generos": [
+    "Jogos de RPG"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Light Crusader (EU) (Mega Drive Mini).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 50,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "29d55414634322cc9bba4569d409a430",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "b88f287521ceb746dfaf1fbe34206f09",
+  "_ssMd5_caixa3d": "a5db21b3489991f268672bdd7a19104b"
 }

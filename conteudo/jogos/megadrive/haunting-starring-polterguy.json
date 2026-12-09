@@ -3,13 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Haunting%20Starring%20Polterguy%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/dc5f9f00f49b14f4d7d202a1c69d1a97.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--haunting-starring-polterguy--capa-5be4f8.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ec6e96215bb784b84ea1920685db8425.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3d6696255f0c90fc3f3e3f2d6267e8cc.png",
+  "descricao": "O fantasma de um adolescente busca vingança contra uma família esnobe. Seu trabalho é assustá-los para que saiam de suas casas. Eles não podem ver você, então seu único meio de assustá-los é possuindo vários objetos em toda a casa. Por exemplo, possuir uma peça de mobília faria com que algo saísse dela e possuísse um objeto que a tornaria viva de uma forma ou de outra. Você precisa agir rapidamente, porque você tem algo chamado &quot;ecto&quot;, que atua como o combustível que permite que você percorra o mundo real. Quanto mais sustos você conseguir, mais ecto você ganha. Perder todo o ecto manda você para o submundo, onde você tem que recuperar o seu ecto a plena capacidade para voltar ao mundo real.",
+  "ano": 1993,
+  "generos": [
+    "Ação",
+    "Ação / Aventura"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Haunting Starring Polterguy (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 364,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "5be4f8658478c5e9152df5037d6fa9b0",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "d946b2a73d15c4ec48e9328835feb276",
+  "_ssMd5_caixa3d": "49a7bd9e0fe71d001e44b908024ca53e"
 }

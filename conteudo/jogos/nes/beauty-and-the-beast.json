@@ -1,12 +1,36 @@
 {
-  "nome": "Beauty and the Beast",
+  "nome": "Disney's Beauty And The Beast",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Disney/Beauty%20and%20the%20Beast%20(Europe).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Beauty%20and%20the%20Beast%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--disney-s-beauty-and-the-beast--capa-5414d6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--disney-s-beauty-and-the-beast--banner-b21b88.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--disney-s-beauty-and-the-beast--logo-dcdfbe.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--disney-s-beauty-and-the-beast--previa-c7ee49.png",
+  "descricao": "A Bela e a Fera da Disney é um típico jogo de plataforma side-scrolling baseado no filme da Disney de mesmo nome. O jogador assume o papel da Besta. Como uma Besta, o jogador pode andar, pular e acertar os inimigos com os punhos. a besta também pode escalar paredes.\n\nOs níveis apresentam vários power-ups que podem ser coletados, como corações que dão ao jogador vida extra e uma lupa que mostra a próxima localização do nível.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Beauty and the Beast (Europe).nes",
-  "_nomeDoArquivo": true,
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z"
+  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 18636,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssMd5_capa": "5414d629dbbaf1469cc9eecb4524bff6",
+  "_ssMd5_logo": "dcdfbe349df875aab73de2453930f957",
+  "_ssMd5_banner": "b21b88b4f780c075c2be5cc38fdafad6",
+  "_ssMd5_previa": "c7ee49e562ef1307a5557e75cc66af81",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "e81085515ae1857be89ea824443e36a9",
+  "_ssMd5_caixa3d": "26b887922ec462fcda77af4a47a9947a"
 }

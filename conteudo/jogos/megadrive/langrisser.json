@@ -1,13 +1,33 @@
 {
-  "nome": "Langrisser",
+  "nome": "Warsong",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Langrisser%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ab580847c42688b6b16f61dd03e52033.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--warsong--capa-761d96.png",
   "logo": "https://cdn2.steamgriddb.com/logo/fd0e1b49012ca52ff8c338f999661187.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--warsong--previa-f707e9.png",
+  "descricao": "O Império Dalsis invadiu o reino de Baltia, obrigando o rei Alfador a enviar seu filho único, o príncipe Garett, para áreas remotas do campo. Passado um tempo, você encarna o príncipe em sua sede de vingança. A jogabilidade é complexa e envolve uma apresentação dos personagens jogáveis. Você deve recrutar oito soldados para seguir o seu comando, equipando itens e atribuindo posições para cada um deles no mapa principal. A trama vai seguir e você precisará cumprir objetivos determinados para avançar na história. O jogo termina se o protagonista morrer em combate.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Langrisser (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 367,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "761d9619a85dc77c15a7fab26ad72713",
+  "_ssMd5_previa": "f707e9a88b61689565264029b089fb43",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "877145c80551b7311ff901f1c150d2d1",
+  "_ssMd5_caixa3d": "e68e6b109f1ca6399e3ccf75d32f3cbe"
 }

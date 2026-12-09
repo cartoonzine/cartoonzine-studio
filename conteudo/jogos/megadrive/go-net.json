@@ -5,9 +5,27 @@
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/49e6f7069cb5b68b1185a1030f531ece.png",
   "logo": "https://cdn2.steamgriddb.com/logo/df5fb19779700946f9dc474e7a03756b.png",
+  "descricao": "O Go Net é um raro cartucho de Sega Mega Drive desenvolvido como uma joint venture pela Sega e pela Aisystem Tokyo e lançado exclusivamente no Japão em 1992. Combinado com um Sega Mega Modem e uma assinatura, ele permite jogar Go com outros proprietários do cartucho.\n\nUm arquivo de perfil da empresa desenvolvedora Aisystem Tokyo mostra que uma versão pra Windows foi feita algum tempo depois.",
+  "ano": 1992,
+  "generos": [
+    "Jogo de tabuleiro Asiático",
+    "Go"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Go Net (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 78347,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "848b9d47e62020d9354daf3c2554c527",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "9d739b05f4e5d1f1089fb637d7bcfc98"
 }

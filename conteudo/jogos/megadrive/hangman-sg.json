@@ -3,9 +3,24 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Hangman%20SG%20(WR).md"
   ],
+  "descricao": "Developed using BEX (a Basic oriented language for the Megadrive), Hangman SG features 2 modes of play and 1000 unique puzzles in 11 categories (such as video games, movies, music, musicians, actors, landmarks, geography, dictionary, political, business and sports) to keep you busy for hours on end.",
+  "ano": 2011,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Hangman SG (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 557477,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "265afd4521549f81fc674508199cc22f"
 }

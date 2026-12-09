@@ -1,12 +1,29 @@
 {
-  "nome": "Ikasuze! Koi no Doki Doki Penguin Land MD",
+  "nome": "Ikasuze! Koi No Doki Doki Penguin Land Md",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ikasuze!%20Koi%20no%20Doki%20Doki%20Penguin%20Land%20MD%20(JP)%20(Game%20no%20Kanzume%20Otokuyou).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ikasuze!%20Koi%20no%20Doki%20Doki%20Penguin%20Land%20MD%20(JP)%20(SegaNet).md"
   ],
+  "descricao": "Ikasuze! Koi no Doki Doki Penguin Land MD é um remake de 16 bits do clássico jogo de quebra-cabeça do Master System Penguin Land. O jogador controla um pinguim que deve pegar um ovo do topo de cada fase para o chão, onde sua namorada está esperando por ele. O jogador deve quebrar blocos de gelo para abrir um caminho, mas se o ovo cai muito longe, ele vai quebrar. Existem inúmeros perigos que o jogador deve prestar atenção, incluindo plataformas móveis, blocos de ferro sólidos, blocos que irão quebrar assim que o ovo toca, espinhos e tubos através dos quais apenas o pinguim ou o ovo podem passar.\n\nO jogador também pode encontrar itens especiais para ajudar; Os corações aumentarão a contagem do bônus, as asas fazem o pinguim saltar mais alto, e os ovos de ferro deixam o ovo cair mais sem quebrar. Há um total de 30 quebra-cabeças para resolver, com uma senha dada a cada cinco fases. O jogo também permite que você pause o jogo para ver o mapa inteiro.",
+  "ano": 1992,
+  "generos": [
+    "Quebra-cabeças"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Ikasuze! Koi no Doki Doki Penguin Land MD (JP) (Game no Kanzume Otokuyou).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1082,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "637702834f6bf612a8152a5473cfe143",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "d0ed6f0ca64fc664c2a2a7fab657d9f0"
 }

@@ -6,10 +6,29 @@
   "capa": "https://cdn2.steamgriddb.com/grid/de94f4860c5c775d6a221079afe07dd3.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/95efe103a34641050e01f45a9a265a8c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/771ccb8076f1e0267f2497c2c9b2ddb1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hurricanes--previa-3b5a64.png",
+  "descricao": "Baseado no desenho infantil europeu &quot;Hurricanes - Os Craques da Bola&quot;, Hurricanes traz os principais personagens do desenho na missão de chegar ao estádio a tempo para o jogo. O personagem precisará ser guiado em um game com 15 etapas de plataforma que se estendem por diversos ambientes, como ruínas, calabouços e florestas, sempre usando a bola de futebol como arma.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Hurricanes (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 516,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "3b5a64e39ac311b99895ff032f0efd72",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "3ce9f15887bd2f2e564687add274461a",
+  "_ssMd5_caixa3d": "921c427930490ee2cc25b4405cadde98"
 }

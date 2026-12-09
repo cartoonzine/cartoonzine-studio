@@ -1,15 +1,34 @@
 {
-  "nome": "John Madden Football - Pro Football",
+  "nome": "John Madden Football '92",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/John%20Madden%20Football%20-%20Pro%20Football%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9d15b77597d2e597087dab48a3c713f6.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--john-madden-football-92--capa-326d0b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1d5988d346d89a4e49e0b43c0f0d28d0.png",
   "logo": "https://cdn2.steamgriddb.com/logo/ad2d2c0de8198b718f7549860771f604.png",
+  "descricao": "John Madden Football '92 continua a mais famosa série de jogos de futebol americano no Mega Drive, trazendo agora 29 times (28 regulares e 1 especial) e quatro modos de jogo: Pré-temporada, Temporada Completa, PlayOffs e Morte Súbita. Agora existem também diferentes condições climáticas que afetarão o desenrolar das partidas, replays instantâneos e contusões. Esteticamente, o jogo continua bem parecido com o primeiro título, e o multiplayer pode ser jogado em modo cooperativo.",
+  "ano": 1991,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "John Madden Football - Pro Football (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 620,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "326d0b327f10f01d868bc11f979fd5a4",
+  "_ssMd5_cartucho": "3e2ee5041036fc026753903e49c07b89",
+  "_ssMd5_caixa3d": "35db37fa3c6325ef2a4fae27931e8c10"
 }

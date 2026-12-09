@@ -3,13 +3,33 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Liberty%20or%20Death%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/345847d17b48ada1ff621fd619d682b1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--liberty-or-death--capa-7026d0.png",
   "banner": "https://cdn2.steamgriddb.com/hero/93666f5a21f7cf49ed9926c8142b1925.png",
   "logo": "https://cdn2.steamgriddb.com/logo/92b18a9709939272e3182bf27baed28c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--liberty-or-death--previa-22c8c5.png",
+  "descricao": "As guerras européias contra a Espanha e a França custaram caro ao Império Britânico. A fim de obter fundos adicionais para o esforço de guerra, a Coroa aumenta os impostos das colônias do Novo Mundo sem representação. Este ato obriga as colônias do Novo Mundo a protestar e boicotar contra o domínio britânico. Em 1775, a Coroa alarmada pelos protestos, boicotes e instabilidade política no Novo Mundo envia tropas para subjugar qualquer esforço rebelde dos colonos do Novo Mundo. Esta abordagem ameaçadora provoca a revolta das treze colônias. Assim começa a Guerra pela Independência no Novo Mundo (Guerra Revolucionária Americana).",
+  "ano": 1994,
+  "generos": [
+    "Estratégia"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Liberty or Death (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1100,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "7026d047fca7d38cf5a76980d1ba9f38",
+  "_ssMd5_previa": "22c8c5ea99f2b38b9ade1504cde50c47",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "c988031908af541f7572fc5c0b60ff05",
+  "_ssMd5_caixa3d": "ba41cd913afb1b5adb4cd7b57856d4ea"
 }

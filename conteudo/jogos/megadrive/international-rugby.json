@@ -6,10 +6,28 @@
   "capa": "https://cdn2.steamgriddb.com/grid/e90d00a100569be68ea8b578f0dd1169.png",
   "banner": "https://cdn2.steamgriddb.com/hero/715f390c232030c410b5ff0aa1034a1c.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/e05c7ba4e087beea9410929698dc41a6.png",
+  "descricao": "International Rugby é um jogo de rúgbi jogado de uma perspectiva de cima para baixo. O jogo consiste em torneios jogados como parte da Copa do Mundo com países como Inglaterra, EUA, Argentina, França, País de Gales, Escócia, Fiji, etc. Nas opções o tipo de torneio pode ser determinado, juntamente com a quantidade de vento e o tempo do jogo. Multiplayer é suportado para dois jogadores.\n\nNo kick off, durante uma luta e sempre que a bola passa por uma linha lateral, um medidor aparece para determinar a potência e a curva. É preenchido automaticamente e o jogador tem que apertar um botão duas vezes para o tempo em ambos os aspectos. Ao correr com a bola, ela pode ser passada ou chutada. Em uma posição defensiva é possível atacar e alternar entre os jogadores. Cada jogador tem estatísticas individuais baseadas em posição, altura, peso, velocidade, passe, ruck, placagem, táticas, expulsões e lesões. Os jogos da Copa do Mundo podem ser vistos em uma tela separada.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Rugby"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "International Rugby (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 494,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "0558baae9b819fc9f545cbb0971ca844",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "9f064609b86a7bf9772d0a550b0b660d"
 }

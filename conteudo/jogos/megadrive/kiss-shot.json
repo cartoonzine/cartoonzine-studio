@@ -3,9 +3,27 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Kiss%20Shot%20(JP)%20(SegaNet).md"
   ],
+  "descricao": "Kiss Shot é um jogo de bilhar simples para um até quatro jogadores. Ele usa um ponto de vista suspenso e um sistema de tiro muito similar ao Side Pocket da Data East, e possui um modo padrão de nove bolas para um ou dois jogadores, bem como um jogo de dez bolas chamado &quot;Boulard&quot; que incorpora elementos de boliche nas regras e permite até quatro jogadores. Em cada tiro, o jogador pode definir a direção, ângulo de acerto e poder de tiro.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Sinuca"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Kiss Shot (JP) (SegaNet).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1096,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "f5f9903125a64f471abf480b0bf9d752",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "8f29aa2a031d2463a33bcb576727371c"
 }

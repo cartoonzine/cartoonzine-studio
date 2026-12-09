@@ -1,12 +1,31 @@
 {
-  "nome": "Jashin Draxos",
+  "nome": "Risky Woods",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Jashin%20Draxos%20(JP%20-%20KR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--risky-woods--capa-9ff99a.png",
   "logo": "https://cdn2.steamgriddb.com/logo/cdc77d46ae05abc0e240ee9be06dd0fa.png",
+  "descricao": "Os monges antigos, responsáveis pela preservação e difusão da sabedoria nas Terras Perdidas, foram petrificados. Como mentes tão brilhantes puderam deixar que o perverso Daxon os transformasse em pedra? A verdade é que isto agora não importa mais. O momento é terrível: a maldade está espalhada por todos os lugares, cadáveres apodrecidos vagam pelas florestas, crianças estão em perigo e o mundo tornou-se um lugar maldito. Felizmente, você - o mais jovem guerreiro Rohan - chegou. Armado com correntes, machados e bolas de fogo, você terá que enfrentar 12 níveis e mais de 20 inimigos diferentes para salvar os monges. Batalhas sucessivas serão a sua rotina e você irá sentir na pele o elevado preço da restauração da sabedoria!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Jashin Draxos (JP - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 488,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "9ff99a365ef9f554e701edfad158f0e1",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ccfd68eab359046fa30524c9c1d9522b",
+  "_ssMd5_caixa3d": "c799df31da6e07f19e28a989b2642525"
 }

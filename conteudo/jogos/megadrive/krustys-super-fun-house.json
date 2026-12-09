@@ -1,16 +1,34 @@
 {
-  "nome": "Krustys Super Fun House",
+  "nome": "Krusty's Super Fun House",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Krustys%20Super%20Fun%20House%20(US%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Krustys%20Super%20Fun%20House%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2c0b63ee34715edf629f6c3e41c8a6b2.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--krusty-s-super-fun-house--capa-9a333f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/0af03ed6bc08aa81017a8453e36cdfa9.png",
   "logo": "https://cdn2.steamgriddb.com/logo/7df1ec7ad1993bee2f2f44c08bcb0102.png",
+  "descricao": "A Casa Divertida de Krusty, o Palhaço, foi invadida por ratos. Você deve ajudá-lo a capturar os ratos em armadilhas para eliminá-los. Para fazer isso, Krusty deve manipular seu ambiente para estabelecer caminhos para que os ratos estejam na direção certa. Objetos que Krusty movimenta incluem blocos, ventiladores e peças de tubulação. As armadilhas são operadas por outros personagens reconhecíveis de Simpson: Bart, Homer e Sideshow bob.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Krustys Super Fun House (US - EU) (Rev-A).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 201,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "9a333f765316791364f2299bd0b0b18c",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "707b7c79bc7b40e62d5d01bdd6969814",
+  "_ssMd5_caixa3d": "2f79418695fde25d218cbb72596c860a"
 }

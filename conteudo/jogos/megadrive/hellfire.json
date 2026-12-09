@@ -5,13 +5,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hellfire%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hellfire%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c5005152e4c8cce6bc82a63a11cf3b8b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hellfire--capa-1975dd.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d28ce9c0c1582d6543299276bc80bc95.png",
   "logo": "https://cdn2.steamgriddb.com/logo/f1b10d55008569bea228d59af4229365.png",
+  "descricao": "No ano de 2998, a humanidade finalmente alcançou as estrelas e foi capaz de construir uma sociedade próspera e pacífica. No entanto, uma matéria espacial conhecida como Nebulosa Negra começou a se espalhar, ameaçando engolir as galáxias controladas por humanos. Descobriu-se que um ditador robótico chamado Super Mech estava por trás dessa ocorrência. A Terra envia o Capitão Lancer, um habilidoso piloto que navega no poderoso avião CNCS1, equipado com a arma mais poderosa: o Hellfire. Este é um shooter espacial horizontal, com a premissa tradicional de um piloto solitário atravessando áreas hostis e superando manobras e/ou destruindo inimigos rápidos e numerosos. O jogo tem um conjunto padrão itens: ícones P para alimentar as armas, ícones S para aumentar a velocidade do navio, ícones B para bombas e ícones de pontuação.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Hellfire (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 196,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "1975dd79291eabaf083453aaeccac249",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "b19622e2db87a15083d08f5a462da386",
+  "_ssMd5_caixa3d": "b5df1e80aad5c31eab07ca3c97722ca7"
 }

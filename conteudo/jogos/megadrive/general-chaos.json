@@ -3,13 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/General%20Chaos%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b2541c8e6d2e56eeaf578dfc3752180d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--general-chaos--capa-2939e6.png",
   "banner": "https://cdn2.steamgriddb.com/hero/a1f4b75db2d8bf35c4f4e52a7a6623a5.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/2f3b82f30d8b886ad84cc1f665dec086.png",
+  "descricao": "A guerra está começando! De um lado os fortes e destemidos soldados do General Chaos. Do outro os corajosos e experientes homens do General Havoc. E no meio do tiroteio: você!\r\nEm General Chaos, você e seus amigos poderão escolher suas tropas, esperar o momento certo e atacar. Coloque seus soldados na melhor posição possível, escolha a melhor arma e monte uma estratégia! São muitos territórios para conquistar; e quem perder seus soldados antes...\r\n\r\nAntes de partir para a luta aberta, treine um pouco contra bonecos de pano e receba as instruções e seu General. Durante a batalha você passará por lutas abertas, trocará tiros e poderá até chamar um médico para recuperar os feridos. Prepare-se para a guerra mais divertida de todas!",
+  "ano": 1994,
+  "generos": [
+    "Estratégia"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "General Chaos (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 281,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "2939e604328aaf8c2a9ffc850a3a0feb",
+  "_ssMd5_cartucho": "9ce30c0c1acddf1d6d19b1d790e70220",
+  "_ssMd5_caixa3d": "dd4a20f84168b5606955922f936a3984"
 }

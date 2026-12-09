@@ -3,9 +3,33 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Bio%20Miracle%20Bokutte%20Upa%20(J)%20%5BT%2BEng1.00_Vice%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bio-miracle-bokutte-upa--capa-a40b25.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bio-miracle-bokutte-upa--banner-0d80fb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bio-miracle-bokutte-upa--logo-6e5545.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bio-miracle-bokutte-upa--previa-9423ff.png",
+  "descricao": "Neste jogo, você controla um bebê! O bebê rasteja por mundos imaginários, feitos de doces, chocolate, brinquedos e outras coisas que um bebê sonharia. Ele tem que atravessar esses níveis de plataforma para derrotar ou evitar vários inimigos. O modo como o bebê lida com os inimigos é bastante incomum: ele os infla. Quando inflados, os inimigos perdem o controle e começam a flutuar, até que finalmente explodem. O bebê pode usar isso a seu favor, montando nos inimigos enquanto eles estão flutuando, chutando-os para várias direções, fazendo-os ricochetearem nas paredes, usando-os como projéteis para acertar outros inimigos, etc. encontro. Existem vários itens espalhados pelos níveis, como o leite, que restaura sua saúde completamente.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Bio Miracle Bokutte Upa (J) [T+Eng1.00_Vice].nes",
-  "_nomeDoArquivo": true,
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z"
+  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1536,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssMd5_capa": "a40b251ce2546117f1094b6d14baeb4e",
+  "_ssMd5_logo": "6e554589ef62d6caa9c28f4342d9b5de",
+  "_ssMd5_banner": "0d80fb2ad8fd8d3abe8fb147fefea296",
+  "_ssMd5_previa": "9423ff91978f0bc30feb7919728a5d91",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "9e0b37e431f51555f70ddb2ce0821ed8",
+  "_ssMd5_caixa3d": "fbb6e23a7a1030b3805a7d0af54c7af9"
 }

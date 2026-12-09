@@ -4,13 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Kid%20Chameleon%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Kid%20Chameleon%20(US%20-%20EU)%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a0c3cc6e673041ffe02ece0a0ef6cc8b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--kid-chameleon--capa-31e6da.png",
   "banner": "https://cdn2.steamgriddb.com/hero/28b9f8aa9f07db88404721af4a5b6c11.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/76cb696d89f827c907d66d9388d96553.png",
+  "descricao": "Kid Chameleon é um jogo de plataforma side-scroller onde o personagem principal entra em uma realidade virtual chamada &quot;Wild Side&quot; para libertar outras crianças que foram capturadas. Ele pode alterar a sua forma em várias outras(daí o &quot;Chameleon&quot; - Camaleão em inglês). Isto lhe dá a habilidades especiais que devem ser usadas para passar cada um dos mais de 100 estágios do jogo.\r\n\r\nUm fato interessante sobre Kid Chameleon é que o jogo possui mais de 100 níveis(vários deles muito, mas muito difíceis) e que devem ser jogados em sequencia e não existe a possibilidade de salvar ou utilizar password - o que significa que completar este jogo é um feito extraordinário de perseverança(e paciência).",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Kid Chameleon (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 38,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "31e6dab59a66380798cca48195e5493d",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "2f7b90d725b0deb079738b1689ec10ba",
+  "_ssMd5_caixa3d": "0a3f35f086df638c7b1245329d1f6bdd"
 }

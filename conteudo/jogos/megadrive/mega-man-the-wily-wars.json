@@ -1,16 +1,35 @@
 {
-  "nome": "Mega Man - The Wily Wars",
+  "nome": "Mega Man : The Wily Wars",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Man%20-%20The%20Wily%20Wars%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Man%20-%20The%20Wily%20Wars%20(US)%20(Genesis%20Mini).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4f15956a0972b99bd0286d81c39cfa9e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mega-man-the-wily-wars--capa-9913b2.png",
   "banner": "https://cdn2.steamgriddb.com/hero/de4d4ada2968c13a4eb3d7f023fd42a6.png",
   "logo": "https://cdn2.steamgriddb.com/logo/8e28d75dc475a11671dab21ec2b63f4f.png",
+  "descricao": "Depois de ter falhado tantas vezes e visto seus planos frustrados pelo Mega Man, o Dr. Wily decide, usando a tecnologia do Escumador do Tempo, que ele roubou há relativamente pouco tempo, construir sua própria máquina do tempo. Dr. Wily se teletransporta para o passado restaurando todos os seus robôs derrotados e começa a causar o caos alterando o passado. Dr. Light, preocupado que Wily finalmente completará suas ambições, apressadamente faz uma máquina do tempo experimental para Mega Man, que é enviado ao passado e tem que reviver as primeiras 3 guerras que o Dr. Wily causou e restaurar a continuidade do tempo.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Mega Man - The Wily Wars (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 151,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "9913b2ccaf015f5dfe4189370aebda42",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ad87c38b70b431f6ea4b2c7f777ad556",
+  "_ssMd5_caixa3d": "0776d6a9b425508263766fadcc7b083c"
 }

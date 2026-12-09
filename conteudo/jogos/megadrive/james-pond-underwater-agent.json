@@ -1,15 +1,33 @@
 {
-  "nome": "James Pond - Underwater Agent",
+  "nome": "James Pond : Underwater Agent",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/James%20Pond%20-%20Underwater%20Agent%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9dc8c63495af559018c3a33fa4ee71f4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--james-pond-underwater-agent--capa-0ef571.png",
   "banner": "https://cdn2.steamgriddb.com/hero/497973d699897abf7310eb4bb9b92383.png",
   "logo": "https://cdn2.steamgriddb.com/logo/2afa67f25eb7e5a6832ae991bd386613.png",
+  "descricao": "Do tempestuoso Báltico até a Baía de Bengala, desde as colônias de pinguins até a região das calmarias do Oceano Atlântico, os três quartos do mundo que ficam sob o mar, estão ameaçados. Derramamentos de óleo, resíduos tóxicos, e o pior de tudo, o terrível dr. Maybe.\nQuem nadará em seu caminho? Seu nome é Pond, James Pond. Agente Bolha Bolha 7. Somente ele possui coragem suficiente para enfrentar tantos perigos e tentar salvar o mundo da destruição total.\n\nEle terá que completar 12 diferentes missões, todas elas dentro da água. Não será nada fácil, mas ele poderá contar com um relatório super confidencial baseado em importantes informações. Será que você vai conseguir fazer com que James Pond não perca a fama do melhor agente secreto do planeta?",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "James Pond - Underwater Agent (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 335,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "0ef5711be9635364972dcdba962d53c8",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "f79f07b4ddb8cee453e71386ab5be08e",
+  "_ssMd5_caixa3d": "b6916f7ee9513adfb4c1283492e62581"
 }

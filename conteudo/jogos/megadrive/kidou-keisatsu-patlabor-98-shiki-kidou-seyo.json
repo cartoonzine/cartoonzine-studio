@@ -1,15 +1,32 @@
 {
-  "nome": "Kidou Keisatsu Patlabor - 98-Shiki Kidou Seyo!",
+  "nome": "Kidou Keisatsu Patlabor - 98-shiki Kidou Seyo!",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Kidou%20Keisatsu%20Patlabor%20-%2098-Shiki%20Kidou%20Seyo!%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/49f3a4b0efba6cbb9b6e0315546800a1.png",
   "banner": "https://cdn2.steamgriddb.com/hero/196b8872e7be15c1fad14af539f43314.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/0e6175061abc25d19ad94fdf84a63ef6.png",
+  "descricao": "Kidou Keisatsu Patlabor é a adaptação para Megadrive da série animada japonesa de mesmo nome e transmitida na França no início dos anos 90. Neste universo futurista, grandes máquinas como guindastes foram substituídas por robôs gigantes. Para garantir que esses robôs não sejam usados para fins prejudiciais, o Patlabor foi criado. Você joga como os dois principais heróis da série, no controle de seus robôs.",
+  "ano": 1992,
+  "generos": [
+    "Aventura"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Kidou Keisatsu Patlabor - 98-Shiki Kidou Seyo! (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1095,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "ea9d9a6809f626f447da593941b4fd7d",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "cd9fc25a35482499ced394f1e4ceb675"
 }

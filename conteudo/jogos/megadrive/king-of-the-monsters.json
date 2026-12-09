@@ -5,13 +5,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/King%20of%20the%20Monsters%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/King%20of%20the%20Monsters%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6b1c40c4c217f0e7a5f7f70a92cc6735.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--king-of-the-monsters--capa-70aabc.png",
   "banner": "https://cdn2.steamgriddb.com/hero/a6a506d4c5f267df973e248bb91942c0.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b03e9b7b50eaa81eaab314f9bcc41b5a.png",
+  "descricao": "King of the Monsters é um jogo de luta de dois jogadores (ou um jogador versus computador), no qual os jogadores assumem o controle de dois monstros gigantescos (como Godzillas) e batalham em diferentes locais da cidade. A cidade é gradualmente destruída quando as duas criaturas lutam. Os jogadores também podem interagir com o cenário pegando barcos e outros, para usar como armas contra o outro jogador.",
+  "ano": 1991,
+  "generos": [
+    "Luta"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "King of the Monsters (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 518,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "70aabc0995da159bed5936dc5084f6bd",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "6d88d74177e13ea1e397e22b0ae271e7",
+  "_ssMd5_cartucho": "2f9a6548cc923c7667733b1dae2116cf"
 }

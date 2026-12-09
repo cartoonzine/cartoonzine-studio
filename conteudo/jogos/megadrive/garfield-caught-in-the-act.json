@@ -1,15 +1,33 @@
 {
-  "nome": "Garfield - Caught in the Act",
+  "nome": "Garfield : Caught in the Act",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Garfield%20-%20Caught%20in%20the%20Act%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/87a26397c8678c92154f1c651abed4c0.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--garfield-caught-in-the-act--capa-fa1594.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ba7f37bc0d1e3171a2f832a4b4f5ece2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/33ef959b91093b5848efb4859187be24.png",
+  "descricao": "Como Garfield, gato preguiçoso de desenho animado, você está preso em sua TV, é o que acontece quando se assiste muita TV. Vá e encontre todas as peças de controle remoto para sair dessa caixa, e verifique a geladeira para uma mudança. O jogador avança através de níveis e rodadas de bônus em sua tentativa de escapar. Ao contrário da maioria dos outros jogos de plataforma do seu tempo, Garfield ostentava uma arte completamente única em cada um dos seus seis níveis, tanto o cenário como  os personagens. Os níveis são inspirados em filmes clássicos, mas recebem um toque de Garfield, como &quot;Catsablanca&quot; e &quot;A maldição de Cleofartra&quot;.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Garfield - Caught in the Act (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 185,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "fa159434eb77501ac6215325b3629838",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "3af5419065dd0ff6e6d2f3463753c7a2",
+  "_ssMd5_caixa3d": "b4a08e35753183828e62c279714d7c27"
 }

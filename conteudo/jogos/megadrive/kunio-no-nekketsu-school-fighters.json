@@ -1,5 +1,5 @@
 {
-  "nome": "Kunio no Nekketsu - School Fighters",
+  "nome": "Kunio No Nekketsu - School Fighters",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Kunio%20no%20Nekketsu%20-%20School%20Fighters%20(WR)%20(Rev-1.4).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Kunio%20no%20Nekketsu%20-%20School%20Fighters%20(WR)%20(Rev-1.6).md"
@@ -7,10 +7,25 @@
   "capa": "https://cdn2.steamgriddb.com/grid/890488ef7f2638c47d9d60bce27d379d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/7e5987b8db0d993334e7f8b99f959d15.png",
   "logo": "https://cdn2.steamgriddb.com/logo/2b6f1b4730f4941808067c5b206da08a.png",
+  "descricao": "Students from rival schools gather in secret, far from prying eyes, to settle once and for all who is truly the strongest. Each fighter brings their own style, attitude, and school pride to the underground matches, creating an intense clash of power, skill, and spirit. Step into the hidden arenas and prove your strength in this underground battle for supremacy!",
+  "ano": 2025,
+  "generos": [
+    "Luta"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Kunio no Nekketsu - School Fighters (WR) (Rev-1.4).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 557402,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "4c3863f9769134199b73debf58a7fa79"
 }

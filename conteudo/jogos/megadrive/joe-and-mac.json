@@ -1,11 +1,32 @@
 {
-  "nome": "Joe and Mac",
+  "nome": "Joe & Mac",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Joe%20and%20Mac%20(US).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--joe-e-mac--capa-92c595.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--joe-e-mac--previa-2d63ba.png",
+  "descricao": "Joe e Mac eram os dois mais espertos e paquerados sujeitos da Pré-História. E tinham as namoradas mais bonitas do pedaço. Tinham. Os Neandertais resolveram sequestrá-las. E se meteram em uma grande encrenca...\r\nArmados com seus machados e bumerangues de pedra, Joe e Mac vão enfrentar 5 fases de aventura selvagem, derrotando os maiores perigos que já passaram pelo planeta. E ao som da autêntica música primitiva! Agora corra para ajudá-los neste resgate pré-histórico. As garotas não podem esperar!\r\n\r\nJoe e Mac podem contar com armas de última geração! (Pelo menos para os padrões da Pré-História!).\r\nSão muitas garotas em perigo. Corra para salvá-las e ganhe beijos de recompensa!",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Joe and Mac (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 430,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "92c595b29971285d9418d86edc8f7006",
+  "_ssMd5_previa": "2d63ba84473b849124ccee9c36c9d4d6",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "dad75163552a3d360b29d153d4c82c0c",
+  "_ssMd5_caixa3d": "a3362649672cb4edca2de14084d805ee"
 }

@@ -6,10 +6,28 @@
   "capa": "https://cdn2.steamgriddb.com/grid/5b93a1e0f5f6e349d3c8930946dab30b.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/42b4f8b1c343ef5266af68cb5736e663.png",
   "logo": "https://cdn2.steamgriddb.com/logo/01c81242a060d70f6f700f4f43117eff.png",
+  "descricao": "A terceira entrada na série Kick Off é a primeira que oferece uma vista isométrica em vez da antiga vista de cima para baixo. No jogo há quatro competições (Copa do Mundo, Liga, Knock Out Cup e o desafio). Há várias opções de velocidade de jogo e controle de bola para se adequar a jogadores novatos e habilidosos. Cada uma das 32 equipes no jogo tem um estilo distinto de jogo, garantindo que não haja dois jogos iguais. Cada equipe também tem &quot;jogadores-chave&quot;, como Liberos e Wingers, que desempenham um papel fundamental na forma como a equipe joga. Kick Off 3 oferece dois estilos de jogo: Arcade e Simulação. A diferença é que no modo Arcade você pode mudar de regras para se concentrar puramente em reflexos.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
+  "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Kick Off 3 - European Challenge (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 610,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ab302811d356948a8696c0f2bdaf0880",
+  "_ssMd5_caixa3d": "ad5b55cf3c9693e56a222866c2bb234b"
 }
