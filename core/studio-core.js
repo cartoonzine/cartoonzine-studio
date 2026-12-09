@@ -1396,11 +1396,17 @@
     const ARTES_SS = {
         capa:   { rotulo: '📦 Capa', tipos: { 'box-2D': 'caixa 2D', 'box-3D': 'caixa 3D', 'support-2D': 'cartucho / disco' }, padrao: ['box-2D', 'box-3D'] },
         logo:   { rotulo: '🔤 Logo', tipos: { 'wheel-hd': 'logo HD', 'wheel': 'logo', 'wheel-carbon': 'logo carbono', 'wheel-steel': 'logo metal' }, padrao: ['wheel-hd', 'wheel', 'wheel-carbon', 'wheel-steel'] },
-        banner: { rotulo: '🎞️ Banner / fundo', tipos: { 'fanart': 'fanart', 'screenmarquee': 'marquee', 'sstitle': 'tela de título', 'ss': 'tela do jogo' }, padrao: ['fanart', 'screenmarquee'] },
+        banner: { rotulo: '🎞️ Banner (🎬 Vitrine e fundo do topo)', dica: 'a imagem grande do banner principal da Vitrine e do topo do jogo no app', tipos: { 'fanart': 'fanart', 'screenmarquee': 'marquee', 'sstitle': 'tela de título', 'ss': 'tela do jogo' }, padrao: ['fanart', 'screenmarquee'] },
         previa: { rotulo: '🖼️ Imagem da tela de prévia', dica: 'aparece no banner antes do vídeo (snap) começar — ex.: a tela de título do jogo · vazio = usa o banner', tipos: { 'sstitle': 'tela de título', 'ss': 'tela do jogo', 'fanart': 'fanart', 'screenmarquee': 'marquee', 'mixrbv2': 'mix (caixa + telas)', 'box-2D': 'caixa 2D' }, padrao: ['sstitle', 'ss'] },
         cartucho: { rotulo: '🕹️ Cartucho / disco', dica: 'aparece no emulador, ao lado da tela do jogo (padrão quando existe) · vem na região da ROM: versão Japão = cartucho japonês', tipos: { 'support-2D': 'cartucho / disco', 'support-texture': 'textura do cartucho' }, padrao: ['support-2D'] },
         caixa3d: { rotulo: '📦 Caixa 3D', dica: 'opção no emulador (troca no Jaspion Painel) · na região da ROM', tipos: { 'box-3D': 'caixa 3D' }, padrao: ['box-3D'] },
         video:  { rotulo: '🎬 Vídeo', tipos: { 'video-normalized': 'vídeo normalizado', 'video': 'vídeo completo' }, padrao: ['video-normalized', 'video'] },
+    };
+    // ⭐ Padrão Cartoonzine (básico): sem região escrita = região da ROM; "Mundial" onde a arte é a mesma para todos
+    const PRESET_CARTOONZINE = {
+        capa: ['box-2D'], logo: ['wheel-hd', 'wheel'], banner: ['fanart:wor', 'fanart'], previa: ['mixrbv2', 'sstitle'],
+        cartucho: ['support-2D'], caixa3d: ['box-3D'], video: ['video:wor', 'video', 'video-normalized'],
+        app: { fundoImagem: 'banner' }
     };
     const REGIOES_SS = { wor: 'Mundial', us: 'EUA', eu: 'Europa', jp: 'Japão', br: 'Brasil', ss: 'ScreenScraper' };
     // padrão de fábrica: Super Nintendo usa a caixa japonesa (vertical, cabe no formato DVD); sem ela, fica a do SteamGridDB
@@ -2646,7 +2652,7 @@
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
         versaoDaRom, mesmoNomeEVersao,
         itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, restricaoArchive, parearArquivosArchive, chaveArquivoRom, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
-        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, estiloDoConsole, regiaoDaRom, regiaoDoJeuSS, ROTULO_REGIAO, aplicarEstiloApp, AJUSTES_APP, SKINS_BANNER, FX_BANNER, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
+        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, PRESET_CARTOONZINE, estiloDoConsole, regiaoDaRom, regiaoDoJeuSS, ROTULO_REGIAO, aplicarEstiloApp, AJUSTES_APP, SKINS_BANNER, FX_BANNER, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,
