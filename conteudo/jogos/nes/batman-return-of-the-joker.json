@@ -12,7 +12,7 @@
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-return-of-the-joker--logo-01c256.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-return-of-the-joker--video-26c6db.mp4",
   "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-return-of-the-joker--previa-f15aab.png",
-  "descricao": "O Coringa vive novamente na sequência da SunSoft para o NES\r\noriginal. De alguma forma, o Coringa conseguiu escapar do Arkham Asylum, e Batman deve lutar com ele em sete estágios para restaurar a paz em Gotham City.\r\n\r\nBatman carrega uma luva disparando balas básicas por padrão. Isso pode ser atualizado com upgrades de armas localizados em caixas por todo o nível, dando acesso a armas de retorno e armas de energia. Cada arma de atualização pode ser carregada para um ataque secundário, diferente para cada arma. Batman também tem um slide útil contra a maioria dos inimigos e alguns chefes.",
+  "descricao": "O Coringa vive novamente na sequência da SunSoft para o NES\noriginal. De alguma forma, o Coringa conseguiu escapar do Arkham Asylum, e Batman deve lutar com ele em sete estágios para restaurar a paz em Gotham City.\n\nBatman carrega uma luva disparando balas básicas por padrão. Isso pode ser atualizado com upgrades de armas localizados em caixas por todo o nível, dando acesso a armas de retorno e armas de energia. Cada arma de atualização pode ser carregada para um ataque secundário, diferente para cada arma. Batman também tem um slide útil contra a maioria dos inimigos e alguns chefes.",
   "ano": 1991,
   "generos": [
     "Plataforma"
@@ -20,6 +20,8 @@
   "console": "nes",
   "jogadores": 1,
   "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 36,
   "_romArquivo": "Batman - Return of the Joker (USA).nes",
   "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
   "_ssEm": "2026-12-09",
