@@ -209,6 +209,8 @@ textarea.soltando { outline: 2px dashed currentColor; outline-offset: 2px; }
   width: min(860px, 100%); height: 100%; overflow: auto; background: var(--fundo-2);
   border-left: 1px solid var(--borda); box-shadow: var(--sombra); padding: 22px clamp(16px, 3vw, 30px) 40px;
 }
+.gaveta-ss { width: min(520px, 45vw); border-left: 0; border-right: 1px solid var(--borda); }
+@media (max-width: 900px) { .gaveta-ss { position: absolute; inset: 0; width: 100%; z-index: 2; } }
 .gaveta h2 { margin: 0 0 4px; font-family: Orbitron, Inter, sans-serif; font-size: 20px; }
 .gaveta .caminho { color: var(--suave); font-size: 12px; font-family: ui-monospace, monospace; word-break: break-all; }
 .caixa-erros { margin: 14px 0 0; padding: 10px 14px; border-radius: 10px; border: 1px solid rgba(255, 84, 112, .35); background: rgba(255, 84, 112, .08); color: #ffc2cd; font-size: 13.5px; }
