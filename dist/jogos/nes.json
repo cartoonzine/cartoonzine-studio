@@ -10512,7 +10512,7 @@
   },
   {
    "title": "Double Dragon III : The Sacred Stones (EUA)",
-   "desc": "O jogo final da trilogia.\r\n\r\nBilly e Jimmy Lee estão voltando do treinamento de artes marciais quando seus caminhos cruzam uma cartomante. Ela conta a eles sobre um grande mal no Egito, seu adversário mais forte até o momento, e como os Rosetta Stones podem ajudá-los.\r\n\r\nEste jogo apresenta lojas de armas onde Billy e Jimmy podem comprar power-ups, truques, energia e vidas extras para ajudá-los a\r\nsua busca.\r\n\r\nOs power-ups fazem com que Billy e Jimmy tenham o dobro do tamanho, aumentando o dano causado e o alcance do ataque.\r\n\r\nOs gráficos dos personagens foram alterados, passando dos gráficos em estilo cartoon para os de aparência mais realista.",
+   "desc": "O jogo final da trilogia.\n\nBilly e Jimmy Lee estão voltando do treinamento de artes marciais quando seus caminhos cruzam uma cartomante. Ela conta a eles sobre um grande mal no Egito, seu adversário mais forte até o momento, e como os Rosetta Stones podem ajudá-los.\n\nEste jogo apresenta lojas de armas onde Billy e Jimmy podem comprar power-ups, truques, energia e vidas extras para ajudá-los a\nsua busca.\n\nOs power-ups fazem com que Billy e Jimmy tenham o dobro do tamanho, aumentando o dano causado e o alcance do ataque.\n\nOs gráficos dos personagens foram alterados, passando dos gráficos em estilo cartoon para os de aparência mais realista.",
    "year": 1991,
    "genre": [
     "Briga de rua"
@@ -10521,6 +10521,7 @@
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-iii-the-sacred-stones--logo-a0cc09.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-iii-the-sacred-stones--logo-a0cc09.png",
    "bgImg": "banner",
+   "bgPosY": 100,
    "studio": "jogos/nes/double-dragon-iii-the-sacred-stones",
    "url": "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Double%20Dragon%20III%20-%20The%20Sacred%20Stones%20(USA).nes",
    "mirrors": [
