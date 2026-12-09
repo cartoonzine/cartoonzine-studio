@@ -182,8 +182,10 @@ for (const colecao of config.colecoes) {
         const estiloMudou = !!(item._ssId && ((versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console))
             || (item._estiloArtesEm && item._ssEstiloJogo !== item._estiloArtesEm)));   // 🎨 estilo novo (do console ou do jogo): refaz as artes
         // envio falhou (ex.: release cheio) ou é de antes dessa marca: tenta as artes de novo
-        const faltouEnvio = !!(item._ssId > 0 && (!item._ssMidiaOk || !item._ssCartEm));   // (ou de antes do cartucho/caixa 3D)
-        if (!args.refazer && recente && !estiloMudou && !faltouEnvio && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
+        const faltouEnvio = !!(item._ssId > 0 && (!item._ssMidiaOk || !item._ssCartEm));
+        // 🌎 ROM de Japão/Europa/… processada antes da regra da região: refaz as artes do robô na região certa (uma vez)
+        const regiaoPendente = !!(item._ssId > 0 && !item._ssRegiaoOk && !['', 'us', 'wor', 'br'].includes(Core.regiaoDaRom(item)));   // (ou de antes do cartucho/caixa 3D)
+        if (!args.refazer && recente && !estiloMudou && !faltouEnvio && !regiaoPendente && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
         fila.push({ caminho, colecao, item });
     }
 }
@@ -237,8 +239,14 @@ for (const { caminho, colecao, item } of lote) {
             const reg = Core.regiaoDaRom(item) || (porRom ? Core.regiaoDoJeuSS(jeu) : '');
             if (reg && Core.ROTULO_REGIAO[reg]) { novo.versao = Core.ROTULO_REGIAO[reg]; item.versao = novo.versao; feito.push('versão: ' + novo.versao); }
         }
+        // região que o ScreenScraper informa da ROM (quando ele identificou o arquivo): ajuda quando o nome não diz
+        if (porRom && !Core.regiaoDaRom(item)) { const rs = Core.regiaoDoJeuSS(jeu); if (rs) item._regiaoSS = rs; }
         const estilo = Core.estiloDoJogo(ESTILOS, item);
-        const m = Core.midiasDoJogo(jeu, ESTILOS, item);   // 🎨 artes: fixadas no jogo > estilo do jogo/grupo > estilo do console
+        const m = Core.midiasDoJogo(jeu, ESTILOS, item);
+        const regUsada = Core.regiaoDaRom(item) || item._regiaoSS || '';
+        const refazRegiao = !item._ssRegiaoOk && !['', 'us', 'wor', 'br'].includes(regUsada);
+        if (!simular) novo._ssRegiaoOk = hoje;
+        if (regUsada) feito.push('🌎 ' + (Core.ROTULO_REGIAO[regUsada] || regUsada));   // 🎨 artes: fixadas no jogo > estilo do jogo/grupo > estilo do console
         const refazJogo = !!(item._estiloArtesEm && item._ssEstiloJogo !== item._estiloArtesEm);
         const refazEstilo = refazJogo || !!(versaoEstilo(item.console) && item._ssEstilo !== versaoEstilo(item.console));
         if (versaoEstilo(item.console)) novo._ssEstilo = versaoEstilo(item.console);
@@ -248,7 +256,7 @@ for (const { caminho, colecao, item } of lote) {
         let falhouEnvio = false;
         const pegar = async (campo, media, extra, rotulo) => {
             // estilo novo: as artes que o PRÓPRIO robô pôs antes podem ser trocadas (as que você pôs à mão, nunca)
-            if (!media || !(trocavel(item[campo]) || (refazEstilo && escolhido(campo) && doRobo(item[campo])))) return;
+            if (!media || !(trocavel(item[campo]) || (refazEstilo && escolhido(campo) && doRobo(item[campo])) || (refazRegiao && doRobo(item[campo])))) return;
             if (item[campo] && media.url && doRobo(item[campo]) && item['_ssMd5_' + campo] && media.md5 === item['_ssMd5_' + campo]) return;   // já é essa arte
             if (simular) { feito.push(rotulo + ' (simulação)'); return; }
             try {
