@@ -73,7 +73,7 @@ a { color: var(--azul); }
 
 /* ---------- layout ---------- */
 .app { display: grid; grid-template-columns: 250px 1fr; min-height: calc(100vh - 62px); }
-.lateral { border-right: 1px solid var(--borda); padding: 16px 10px; position: sticky; top: 62px; height: calc(100vh - 62px); overflow: auto; }
+.lateral { border-right: 1px solid var(--borda); padding: 16px 10px; position: sticky; top: var(--topo-h, 62px); height: calc(100vh - var(--topo-h, 62px)); overflow: auto; }
 .lateral h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--suave); margin: 6px 10px 10px; }
 .colecao {
   width: 100%; display: flex; align-items: center; gap: 10px; text-align: left;
@@ -891,5 +891,5 @@ select.le-card-rota.misto { color: #fbbf24; border-color: #a16207; }
 .cm-num { font-style: normal; margin-left: 6px; padding: 0 7px; border-radius: 99px; background: var(--amarelo); color: #000; letter-spacing: 0; }
 
 /* 📌 cabeçalho da coleção e barra de ferramentas ficam fixos ao rolar os cards */
-#area > .cab { position: sticky; top: 62px; z-index: 16; background: var(--fundo); padding-top: 10px; margin-top: -10px; }
-#area .barra-lista { position: sticky; top: calc(62px + var(--cab-h, 96px) - 1px); z-index: 15; background: var(--fundo); padding: 8px 0 10px; box-shadow: 0 10px 14px -12px rgba(0, 0, 0, .8); }
+#area > .cab { position: sticky; top: var(--topo-h, 62px); z-index: 16; background: var(--fundo); padding-top: 10px; margin-top: -10px; }
+#area .barra-lista { position: sticky; top: calc(var(--topo-h, 62px) + var(--cab-h, 96px) - 1px); z-index: 15; background: var(--fundo); padding: 8px 0 10px; box-shadow: 0 10px 14px -12px rgba(0, 0, 0, .8); }
