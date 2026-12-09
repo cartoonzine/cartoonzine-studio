@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-09T19:08:43.699Z",
+  "geradoEm": "2026-12-09T20:36:17.894Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -93,8 +93,8 @@
     },
     {
       "colecao": "jogos",
-      "total": 5139,
-      "publicados": 3873,
+      "total": 3231,
+      "publicados": 1965,
       "erros": [],
       "avisos": [
         {
@@ -5165,7 +5165,7 @@
       "porConsole": {
         "arcade": 0,
         "nes": 1873,
-        "snes": 1908,
+        "snes": 0,
         "n64": 0,
         "nds": 0,
         "gbc": 0,
