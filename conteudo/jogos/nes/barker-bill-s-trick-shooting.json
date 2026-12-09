@@ -18,6 +18,8 @@
   "console": "nes",
   "jogadores": 1,
   "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 26,
   "_romArquivo": "Barker Bill's Trick Shooting (USA).nes",
   "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
   "_ssEm": "2026-12-09",
