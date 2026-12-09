@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Streets%20of%20Rage%20(WR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Streets%20of%20Rage%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/786f2cc81ad1eeb3b8cd222ceb77d763.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e40bd8dcd68f31945a04bc8fafca88fc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9d949c3d8baa0f9df6f22c4661946a61.png",
   "console": "megadrive",
   "_romArquivo": "Streets of Rage (WR) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -1,13 +1,22 @@
 {
-  "nome": "05. Life Force",
+  "nome": "Life Force",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Auto-Scrolling%20Shmups%20-%20GameFaqs.com/05.%20Life%20Force%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20GameFAQs.com/05%20Life%20Force%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20GameFAQs.com/05%20Life%20Force%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--life-force--capa-ca59c3.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--life-force--video-952944.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--life-force--previa-bbd87b.png",
+  "descricao": "Em uma parte distante do universo, uma criatura alienígena chamada Zelos nasceu. À medida que crescia, seu apetite aumentava e logo ele começou a devorar galáxias, planetas e estrelas às centenas. Agora seu planeta apareceu no caminho de Zelos, e cabe a você e a um parceiro voar para a batalha para salvar seu mundo. Life Force é um shooter repleto de ação baseado no jogo de arcade. Existem seis níveis que alternam entre rolagem lateral e vertical, cada um deles terminando com um poderoso guardião. Ao longo do jogo, destruir certos inimigos liberará power-ups que podem ser usados ​​para equipar sua nave com armas mais poderosas, velocidade extra e escudos. A jogabilidade é para um jogador ou dois jogadores simultaneamente.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "05. Life Force (USA).nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
@@ -26,5 +35,18 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1446,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "ca59c3f0467600c5ab3152f46b0ab252",
+  "_ssMd5_video": "952944f582fed4531527d8dfc0338f67",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "bbd87b4bbc9ca55fbc9dd93b8b231337",
+  "_ssMd5_cartucho": "b2d4b48602fe7816cc26733b6e85fab1",
+  "_ssMd5_caixa3d": "a60a35301064f822e5baf75ec1501e28",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

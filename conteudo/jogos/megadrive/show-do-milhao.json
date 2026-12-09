@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Show%20do%20Milhao%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d825a036484fb4fa90f578da31ff6779.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b4b51f8efda3a70c3b76d43c190e3036.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/cc18611fd8c1391d28197e313425a37b.png",
   "console": "megadrive",
   "_romArquivo": "Show do Milhao (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

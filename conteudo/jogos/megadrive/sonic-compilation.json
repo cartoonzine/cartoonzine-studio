@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Compilation%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Compilation%20(US%20-%20EU%20-%20KR)%20(Rev-A).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2efeb41a1a7085a1dbd469c4895ac23e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fc1f8ede36fb77f2de1f89ca3990e92a.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/f775ec264c01adf8189da19ec86676fe.png",
   "console": "megadrive",
   "_romArquivo": "Sonic - Compilation (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

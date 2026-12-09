@@ -5,8 +5,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Hydlide%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Hydlide%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0e7a818106c3a89288ef0fa07d9de020.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/92f656cdb250c2d473b96a9df0bcec38.png",
   "console": "megadrive",
   "_romArquivo": "Super Hydlide (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

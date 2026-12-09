@@ -6,8 +6,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Streets%20of%20Rage%202%20(JP)%20(Mega%20Drive%20Mini).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Streets%20of%20Rage%202%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/be4fc8968b453e72b5e246cfddf8d968.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/16b3c684e83d985bb7b493cf75bbb145.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7bab7650be60b0738e22c3b8745f937d.png",
   "console": "megadrive",
   "_romArquivo": "Streets of Rage 2 (US) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

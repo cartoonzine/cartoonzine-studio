@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rise%20of%20the%20Robots%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/441752e47c4b0aac857492699100e9e0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9f37d87938938d473ff641d4781ea30c.png",
   "console": "megadrive",
   "_romArquivo": "Rise of the Robots (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -7,8 +7,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%202%20(WR)%20(Rev-B).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%202%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4a421463135a0f5e506740db32d16b97.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ab96c631d50e81c5f961bcbf25e49475.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1de77f62112ca5add5de20c6074f34b6.png",
   "console": "megadrive",
   "_romArquivo": "Sonic - The Hedgehog 2 (WR) (Rev-A) (Sonic - Classic Collection).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Speedball%202%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Speedball%202%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6642c092951509885e658c9f81ad00ff.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ae816a80e4c1c56caa2eb4e1819cbb2f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4c78f7b58f4de12ed2cab9bcb9ec0ba0.png",
   "console": "megadrive",
   "_romArquivo": "Speedball 2 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

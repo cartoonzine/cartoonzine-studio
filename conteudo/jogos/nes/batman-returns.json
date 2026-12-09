@@ -5,8 +5,34 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Batman%20Returns%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Batman%20Returns%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-returns--capa-410342.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-returns--banner-a0c130.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-returns--logo-67dd2d.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-returns--video-21d997.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-returns--previa-2c901a.png",
+  "descricao": "Como a outra adaptação da Konami de Batman - O Retorno, a versão do NES é um beat 'em up de rolagem lateral. Além da ação de brigas, ele também possui duas seções nas quais o jogador controla o Batmóvel e o Batskiboat vistos no filme.\r\n\r\nNas seções beat'em up, Batman precisa derrotar um grande número de inimigos (membros da gangue de circo do Penguin) para avançar. Os possíveis ataques incluem socos, ataques deslizantes, chutes de queda e um poderoso ataque de barra de 360 ​​° que drenará a barra de saúde de Batman. Os gadgets a serem usados ​​incluem um número limitado de batarangs e um gancho. O gancho é útil para muitas coisas: pode derrubar inimigos voadores, elevar o Batman a níveis mais altos, deixá-lo subir em janelas abertas e muito mais. Escondidos em itens de segundo plano em algum lugar nos níveis, há power-ups, incluindo corações que reabastecem a barra de vida e batarangs extras.",
+  "ano": 1993,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Batman Returns (USA).nes",
-  "_nomeDoArquivo": true,
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z"
+  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1373,
+  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssMd5_capa": "4103428f38d95db5072ecc1b29b381ee",
+  "_ssMd5_logo": "67dd2de8e34412d18f77d7bac7fcd169",
+  "_ssMd5_banner": "a0c1309c2b80ae5a8ad34a415309d3b5",
+  "_ssMd5_video": "21d997a837ca318ffb75066b84da84fb",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "2c901afd8de8e70f80b7182d02e4fecf",
+  "_ssMd5_cartucho": "44bc782e44277967cbe55fc058187933",
+  "_ssMd5_caixa3d": "d8bea78e232d3831199fa688aecf62a4",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

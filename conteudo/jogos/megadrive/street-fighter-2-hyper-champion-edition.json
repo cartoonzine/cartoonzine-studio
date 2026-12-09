@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Street%20Fighter%202%20-%20Hyper%20Champion%20Edition%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/082eed51e2c30b45afafc5bc959eaf88.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/de5eeca522e12fd5c9ff9077408dcf17.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6b17d006a2ed6f12f07c7ea60b8002b5.png",
   "console": "megadrive",
   "_romArquivo": "Street Fighter 2 - Hyper Champion Edition (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

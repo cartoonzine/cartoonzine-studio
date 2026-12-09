@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sparkster%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sparkster%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/874674fc3e0845add4495444114a4694.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/31429ccef08e1dfc4839ba23a3d2443a.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/396f686cd84859fa94f9279f7e58236c.png",
   "console": "megadrive",
   "_romArquivo": "Sparkster (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

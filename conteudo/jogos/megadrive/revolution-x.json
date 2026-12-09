@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Revolution%20X%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/28f5cb024e269cf13086501a490e9d02.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/d40330d668b4507f460fb722d1b766e9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9f71cb7d85f3ff834631d221f9089ff0.png",
   "console": "megadrive",
   "_romArquivo": "Revolution X (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

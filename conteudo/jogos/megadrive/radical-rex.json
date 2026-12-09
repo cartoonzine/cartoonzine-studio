@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Radical%20Rex%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Radical%20Rex%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6a764ea3984527a58430d4b3e9b22850.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/987b817caf9443a64771fecd43472229.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/45fc0eb58d18f3ebcb3de97a1962d741.png",
   "console": "megadrive",
   "_romArquivo": "Radical Rex (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

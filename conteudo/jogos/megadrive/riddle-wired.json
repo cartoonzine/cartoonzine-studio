@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Riddle%20Wired%20(JP)%20(SegaNet).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/23598b7172e29fffe38a3627c60c5ec2.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2a12b41adeedc754b55ec468d1a41d09.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/bac6ab6f28645db5cbbbbf00ed123f36.png",
   "console": "megadrive",
   "_romArquivo": "Riddle Wired (JP) (SegaNet).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

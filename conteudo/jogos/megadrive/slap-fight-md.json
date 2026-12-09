@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Slap%20Fight%20MD%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f759b1b9838c3a0359d5f1dfa4dcf8f6.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/9286a9932d06fe579abb5e11492f09d9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2690fbd4e01dc1610db7c23ca1fee1b8.png",
   "console": "megadrive",
   "_romArquivo": "Slap Fight MD (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

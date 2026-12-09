@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Steel%20Empire%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Steel%20Empire%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a0c7beafbfa94fc537ee8c80b3bb4526.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e0b50a72c5dcc5cebbcec31a6a220e30.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b367e525a7e574817c19ad24b7b35607.png",
   "console": "megadrive",
   "_romArquivo": "Steel Empire (US) (Sega Channel).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

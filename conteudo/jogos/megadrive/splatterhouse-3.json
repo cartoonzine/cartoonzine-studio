@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Splatterhouse%203%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e33de281205e8127d2e22e1bfdd24684.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/df72d61756ea365c919baad5103080ae.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/72d7e3b85700ddfd5f3f010d5507e13e.png",
   "console": "megadrive",
   "_romArquivo": "Splatterhouse 3 (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

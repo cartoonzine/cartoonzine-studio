@@ -1,13 +1,19 @@
 {
-  "nome": "04. Splatter House - Wanpaku Graffiti",
+  "nome": "Splatterhouse - Wanpaku Graffiti",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Halloween%20Games%20-%20blankmaninc.com/04.%20Splatter%20House%20-%20Wanpaku%20Graffiti%20(J)%20%5BT%2BEng2.0_Spinner8%5D.nes"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/e63d3a30502eec110b0a2f0659774b2d.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--splatterhouse-wanpaku-graffiti--video-14284b.mp4",
+  "descricao": "Wanpaku Graffiti é o primeiro jogo do Splatterhouse a aparecer em um console doméstico. Não está claro como isso se encaixa na linha do tempo da série, mas começa com Jennifer lamentando o túmulo de Rick (seu namorado). Um raio atinge seu túmulo e ele ressuscita. Antes que ela possa se alegrar, outro raio atinge o túmulo ao lado dele e um jack-o-lantern aparece. Esse rei da abóbora sequestra Jennifer e Rick mal tem tempo para limpar a poeira de suas roupas antes de partir para resgatar sua namorada.",
+  "ano": 1989,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "04. Splatter House - Wanpaku Graffiti (J) [T+Eng2.0_Spinner8].nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
@@ -26,5 +32,16 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1402,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_video": "14284bbbaeb161789f05d6b34a8424a7",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "fe3599d7d7ae3063d198701b2de2b4bf",
+  "_ssMd5_caixa3d": "a202f01a7d6fbaa290c06db43e6d8bfe",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

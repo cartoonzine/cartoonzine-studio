@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Show%20do%20Milhao%20Volume%202%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ea1560f4d7ed55cebb65a3b32408bf85.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0d2278420f899c5cefddd3889c361f59.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4ac0679be34fb787f3896b2a976a914d.png",
   "console": "megadrive",
   "_romArquivo": "Show do Milhao Volume 2 (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shin%20Souseiki%20Ragnacenty%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d09d9b95c43f12cfdeb33fbcec260ee9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/54795ec619ebda94c86d00184861c96f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9e69e41e77de02036b07dca91c05b099.png",
   "console": "megadrive",
   "_romArquivo": "Shin Souseiki Ragnacenty (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

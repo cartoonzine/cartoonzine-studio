@@ -1,12 +1,19 @@
 {
-  "nome": "04 Ghosts'n Goblins",
+  "nome": "Ghosts 'n Goblins",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Hardest%20Games%20-%20WatchMojo.com/04%20Ghosts'n%20Goblins%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e63d3a30502eec110b0a2f0659774b2d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--ghosts-n-goblins--capa-edaf33.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--ghosts-n-goblins--video-29d64a.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--ghosts-n-goblins--previa-acf21e.png",
+  "descricao": "O cavaleiro Arthur precisa enfrentar um vasto exército de monstros, fantasmas e demônios para salvar sua princesa, aprisionada no castelo de Astaroth. Para tal, o jogador deverá correr por vários cenários repletos de seres das trevas que querem derrotá-lo. Há armaduras e armas extras durante as fases.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "04 Ghosts'n Goblins (USA).nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
@@ -25,5 +32,18 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1273,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "edaf33125095b3f41b5e64ffa8f4a9e2",
+  "_ssMd5_video": "29d64ab19e73eefc914abdf526b219b8",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "acf21e7f6a7cb946c0b204961c8cb804",
+  "_ssMd5_cartucho": "941b49290eaee889cd62fe1aef23aa2c",
+  "_ssMd5_caixa3d": "90b4bce96c17c1655e59bf362c859185",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

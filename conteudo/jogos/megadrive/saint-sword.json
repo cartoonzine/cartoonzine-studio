@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Saint%20Sword%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Saint%20Sword%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/35e4d72e4490afd1c04d0bba91922a6b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/3dac889eedf559516f9f2f7d94367c0c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9c3c1b7c631a0d22e34e64e50593cd96.png",
   "console": "megadrive",
   "_romArquivo": "Saint Sword (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

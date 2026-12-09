@@ -1,13 +1,20 @@
 {
-  "nome": "06. Frankenstein - The Monster Returns",
+  "nome": "Frankenstein : The Monster Returns",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Halloween%20Games%20-%20blankmaninc.com/06.%20Frankenstein%20-%20The%20Monster%20Returns%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3cac79c1e3d5899f650542d152b4d851.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--frankenstein-the-monster-returns--capa-fd49ea.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0202b2b350b5b8ca4d0b717e8a3b5958.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--frankenstein-the-monster-returns--video-1bd8d7.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--frankenstein-the-monster-returns--previa-cf6e3d.png",
+  "descricao": "Os aldeões pensavam que estavam seguros. Mas agora é hora de aprenderem a terrível verdade ... Frankenstein se levantou, destruiu as terras ao redor da vila, reuniu um exército maligno de criaturas profanas e chegou ao ponto de capturar uma jovem garota.\r\n\r\nFrankenstein é uma aventura de side scroller contra todos os tipos de criaturas de pesadelo. Alguns podem até chamá-lo de um clone dos jogos Castlevania mais conhecidos do NES. Você começa o jogo com nada além de seus punhos ... mas pode adquirir um clube mágico dos inimigos. Encontrar upgrades adicionais permite ao clube jogar bolas de fogo. Existem baús de tesouro em várias salas, bem como personagens que podem ajudá-lo em sua busca através de dicas de diálogo.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "06. Frankenstein - The Monster Returns (USA).nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
@@ -26,5 +33,18 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1581,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "fd49eaddf9ec17e73cada93c82e7a906",
+  "_ssMd5_video": "1bd8d7e007a25d87ceb83c27fc7ba057",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "cf6e3d337c346f8a504bc207e8b29604",
+  "_ssMd5_cartucho": "abef89cdcda13a2c87ae9c1d0c5e97a1",
+  "_ssMd5_caixa3d": "eb9ba90a10ff2d5b06ce4eae1a97d718",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

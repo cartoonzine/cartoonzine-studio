@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Pulseman%20(JP)%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pulseman%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c93618deffad09b5327534af45699cd3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6dcb66034aed7493a93ef9b231ecaf14.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/aa00165fed22acf7b3370d43ab14a4aa.png",
   "console": "megadrive",
   "_romArquivo": "Pulseman (JP) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

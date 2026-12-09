@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Baseball%202020%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/eefa80caf938b5cc8754db4a1da5062e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f63c649129367904df2431088939696e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e457de57a8253b2fd4760156017f7518.png",
   "console": "megadrive",
   "_romArquivo": "Super Baseball 2020 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

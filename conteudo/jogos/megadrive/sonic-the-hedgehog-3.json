@@ -6,8 +6,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%203%20(US)%20(Sonic%20-%20Classic%20Collection).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%203%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/eda866dc38e946b387a0520d46df50b3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b985de8d8021da3bd6cf452f11a1e450.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/671355f4110cbbec1ff35af7e0754971.png",
   "console": "megadrive",
   "_romArquivo": "Sonic - The Hedgehog 3 (JP - KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

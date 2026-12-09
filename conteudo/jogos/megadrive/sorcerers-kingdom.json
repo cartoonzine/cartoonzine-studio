@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sorcerers%20Kingdom%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/be593499f05f668583abaccf6aee022a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9024ae2dbdf32747d7a323ac89e9eef0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0c11f3b6b21cc7e29c524f40c446bc66.png",
   "console": "megadrive",
   "_romArquivo": "Sorcerers Kingdom (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

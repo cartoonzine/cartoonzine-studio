@@ -1,11 +1,37 @@
 {
-  "nome": "Batman V1.2 by Macbee",
+  "nome": "Batman : The Video Game",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20A-B/Batman%20V1.2%20by%20Macbee%20(Batman%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-the-video-game--capa-29be5f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-the-video-game--banner-24fa02.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-the-video-game--logo-d8157f.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-the-video-game--video-791732.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-the-video-game--previa-0fd284.png",
+  "descricao": "A versão NES de Batman: The Video Game é vagamente baseada no filme de 1989. É um jogo de side-scrolling, com um Batman azul vestido combatendo inimigos como robôs, soldados cheios de jet, ninjas e mutantes.\r\n\r\nO jogo consiste em cinco níveis relacionados ao filme: Gotham City (com Killer Moth como chefe final), AXIS Chemical Factory (com o Machine Intelligence System como chefe), Underground Conduit (com o Electrocutioner como chefe), o Laboratory Ruins ( o Dual-Container Alarm como boss) e a Gotham's Cathedral (com Firebug como boss) onde Batman finalmente enfrenta o Curinga. Antes de cada nível, uma cena com cenas do filme é exibida.\r\n\r\nAlém de seus socos sempre confiáveis, Batman tem muitas armas em seu cinto de utilidades: o Batarang, o Spear Gun e o Dirk (uma arma de três direções). Batman tem um contador de munição compartilhado pelas três armas. O Batarang lança uma munição por tiro, a lança lança duas munição e o Dirk, três. O Batman também tem uma barra de vida de oito golpes, que pode ser reabastecida coletando corações derrubados por inimigos mortos. Os inimigos também dropam itens de munição (10 munição por item) e itens de bônus (que somam apenas pontos).\r\n\r\nO Batman também pode realizar um &quot;salto na parede&quot;: ele vai pegar uma parede ao pular em direção a ela, permitindo-lhe escalar algumas passagens estreitas. Batman tem três vidas e continua ilimitado.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Batman V1.2 by Macbee (Batman Hack).nes",
-  "_nomeDoArquivo": true,
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z"
+  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1287,
+  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssMd5_capa": "29be5f88c19814a37e416b9fc982311a",
+  "_ssMd5_logo": "d8157fce2983dd380b72f87278711f6a",
+  "_ssMd5_banner": "24fa02de08665541b9a7519f3d9307da",
+  "_ssMd5_video": "7917326cd64236e8e8cd19e82714e0ce",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "0fd28414164b31a4991eb63eec82e475",
+  "_ssMd5_cartucho": "c95ec9f143deab3c3c4c1deca3bb5d5b",
+  "_ssMd5_caixa3d": "90cc98c80579faa0053cc040bb3aa3eb",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

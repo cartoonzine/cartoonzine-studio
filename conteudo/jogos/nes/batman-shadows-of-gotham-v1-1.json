@@ -1,10 +1,37 @@
 {
-  "nome": "Batman Shadows of Gotham v1.1",
+  "nome": "Batman : Shadows of Gotham",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20A-B/Batman%20Shadows%20of%20Gotham%20v1.1.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-shadows-of-gotham--capa-81c228.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-shadows-of-gotham--banner-a9aab6.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-shadows-of-gotham--logo-159fdb.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-shadows-of-gotham--video-924736.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-shadows-of-gotham--previa-5af61c.png",
+  "descricao": "Este rom hack transforma Shadow of the Ninja em um jogo do Batman. Os jogadores assumem o papel de Batman e Robin. Inimigos e chefões foram transformados em vilões clássicos do Batman, incluindo Espantalho, Pinguim, Charada, Duas-Caras e Coringa, entre outros. Continues ilimitados também foram adicionados para uma dificuldade menos frustrante.",
+  "ano": 2014,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Batman Shadows of Gotham v1.1.nes",
-  "_nomeDoArquivo": true,
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z"
+  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 455600,
+  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssMd5_capa": "81c2284ed7df7f5fa16b20c4de8dc8f4",
+  "_ssMd5_logo": "159fdbafaf8882a1ada4bebf2b2c66cd",
+  "_ssMd5_banner": "a9aab658f146e6f5d2085bd79db6e1f0",
+  "_ssMd5_video": "9247362bdb094f4947fe586785c6219c",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "5af61c0767ef0f177582f8b32af46691",
+  "_ssMd5_cartucho": "adc2dd7accdbe6b35e6de6dc20272b9b",
+  "_ssMd5_caixa3d": "19a20bd0aba120a7d11209dc224877a0",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

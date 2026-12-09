@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sensible%20Soccer%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/678024c5d218f4108ff701b0606071a6.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/eceb5067b02a08dd221f4503c7e9f64a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ee8c3d01a0cd20eb211478f55ab861e8.png",
   "console": "megadrive",
   "_romArquivo": "Sensible Soccer (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

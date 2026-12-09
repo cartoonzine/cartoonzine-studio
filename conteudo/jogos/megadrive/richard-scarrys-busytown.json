@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Richard%20Scarrys%20Busytown%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fce8a4744014051b4cea774ec3bf5d0e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c2b75671322bf64cb5923bd6676b43f0.png",
   "console": "megadrive",
   "_romArquivo": "Richard Scarrys Busytown (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

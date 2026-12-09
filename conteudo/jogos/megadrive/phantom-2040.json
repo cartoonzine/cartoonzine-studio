@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phantom%202040%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phantom%202040%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9bf76c0dadf77f1852a8a6cae6c97479.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6968240043185f65f22097299b865f6b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/47060dfad0287968d7a4a022691b7f53.png",
   "console": "megadrive",
   "_romArquivo": "Phantom 2040 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

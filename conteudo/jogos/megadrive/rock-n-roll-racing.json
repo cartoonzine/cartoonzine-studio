@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rock%20n%20Roll%20Racing%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rock%20n%20Roll%20Racing%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/54ce34ad2dcc26ca64950728c7b772d5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f06048518ff8de2035363e00710c6a1d.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/8f5d1c52e7545c7072e15113a7d120e2.png",
   "console": "megadrive",
   "_romArquivo": "Rock n Roll Racing (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

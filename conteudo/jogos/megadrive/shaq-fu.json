@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shaq-Fu%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a487553c7c57eb37e2a56998a8983cb9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c26e59017b077ef0b4e29f932d79cb9a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/816a6db41f0e44644bc65808b6db5ca4.png",
   "console": "megadrive",
   "_romArquivo": "Shaq-Fu (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -1,12 +1,19 @@
 {
-  "nome": "04. Shatterhand",
+  "nome": "Shatterhand",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Underrated%20Action%20Platformers%20-%208bitcity/04.%20Shatterhand%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e63d3a30502eec110b0a2f0659774b2d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--shatterhand--capa-1a57b1.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--shatterhand--video-9065b4.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--shatterhand--previa-b2d0f0.png",
+  "descricao": "Shatterhand é um jogo de ação com rolagem em oito direções. Você controla Shatterhand em sua busca para encontrar e derrotar o General Grover, líder do Comando Metal. Durante o jogo, você encontrará todos os tipos de criaturas mecânicas e biomecânicas. A arma principal de Shatterhand são seus punhos cibernéticos e, portanto, a maioria dos inimigos deve ser derrotada por um soco.\r\n\r\nAjuda adicional pode ser fornecida por qualquer um dos oito robôs satélites, cada um com sua própria arma que dispara automaticamente quando Shatterhand dá um soco. Esses robôs de satélite podem ser obtidos coletando combinações de letras alfa-beta que aparecem quando você perfura algumas caixas brancas espalhadas por cada estágio.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "04. Shatterhand (USA).nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
@@ -25,5 +32,18 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1759,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "1a57b129c647fd159f1841f2a3afc0a6",
+  "_ssMd5_video": "9065b4195f41057151cb461d356c1d1f",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "b2d0f04d1654e2cdf3a3d32b7dcb0b83",
+  "_ssMd5_cartucho": "41c1d33c9f5adabb2245a789a58ced0d",
+  "_ssMd5_caixa3d": "f11f683aa17848f948b48cf039090ac2",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

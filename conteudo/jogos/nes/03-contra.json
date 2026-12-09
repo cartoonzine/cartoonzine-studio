@@ -1,14 +1,23 @@
 {
-  "nome": "03 Contra",
+  "nome": "Contra",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20CousinGaming.com/03%20Contra%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20GameFAQs.com/03%20Contra%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20CousinGaming.com/03%20Contra%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20GameFAQs.com/03%20Contra%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--contra--capa-b31814.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--contra--video-0c73f8.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--contra--previa-93cf33.png",
+  "descricao": "No ano de 2631, um pequeno meteorito caiu no arquipélago de Galuga, localizado a 20 quilômetros a nordeste da costa da Nova Zelândia. Dois anos depois, o grupo terrorista conhecido como Red Falcon capturou a ilha que estava em preparação para uma invasão alienígena. Os marines terrestres enviaram dois membros da unidade elite Contra, Bill Rizer e Lance Bean, para neutralizar os terroristas. \r\n\r\nControlando Bill(jogador 1) ou Lance(jogador 2), o jogador deverá chegar ao final de cada fase, atirando em tudo que estiver ao alcance, evitando o fogo dos inimigos. O jogador pode melhorar seu rifle padrão com uma das quatro diferentes armas, incluindo o poderoso S(spread shot).",
+  "ano": 1988,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "03 Contra (USA).nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
@@ -27,5 +36,18 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 18624,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "b31814e62736f25e394c06b5269671a5",
+  "_ssMd5_video": "0c73f8a4c9c2bf15f4d8ec175bef5ec1",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "93cf33743393e8c8fb3085f609d499e3",
+  "_ssMd5_cartucho": "32b8932d8232fd01b9be3053e29a0514",
+  "_ssMd5_caixa3d": "780f0f80dad9fc9da9fcd9c58370c619",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

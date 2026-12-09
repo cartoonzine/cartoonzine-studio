@@ -1,13 +1,20 @@
 {
-  "nome": "06 Kirby's Adventure",
+  "nome": "Kirby's Adventure",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Platformers%20-%20Cygnus%20Destroyer%20(YouTube)/06%20Kirby's%20Adventure%20(USA)%20(Rev%20A).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3cac79c1e3d5899f650542d152b4d851.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--kirby-s-adventure--capa-8711ba.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0202b2b350b5b8ca4d0b717e8a3b5958.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--kirby-s-adventure--video-808dd2.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--kirby-s-adventure--previa-2d32b3.png",
+  "descricao": "Kirby's Adventure é um jogo de ação/plataforma de rolagem horizontal. Nele, você controla a bolinha rosa Kirby, explorando numerosas e coloridas terras com uma variedade de inimigos para derrotar. Para ajudar em sua aventura, Kirby possui a habilidade de engolir inimigos e cuspi-los como projéteis. Além disso, certos inimigos podem ser engolidos e ter a sua habilidade absorvida (por exemplo, Kirby pode ganhar uma espada, disparar lasers ou até mesmo voar pelas fases). Existem sete localidades diferentes, cada uma dividida em múltiplas fases e, algumas vezes, contendo alguns minijogos bônus. O jogo possui opção de salvar o seu progresso, dispensando o uso de passwords.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "06 Kirby's Adventure (USA) (Rev A).nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
@@ -26,5 +33,18 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1279,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "8711ba72518cf7139bdc50bdc976b250",
+  "_ssMd5_video": "808dd2f4850c8c786ace8826a83b34cd",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "2d32b34ca956f7226e916b1fdc7d09b5",
+  "_ssMd5_cartucho": "465f807bb9c221167443d46f5833a363",
+  "_ssMd5_caixa3d": "ed386db5ebdbdc3c94fc6ff6b1a46190",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

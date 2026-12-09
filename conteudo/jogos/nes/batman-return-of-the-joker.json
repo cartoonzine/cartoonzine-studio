@@ -1,5 +1,5 @@
 {
-  "nome": "Batman - Return of the Joker",
+  "nome": "Batman : Return of the Joker",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20B/Batman%20-%20Return%20of%20the%20Joker%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Games%20That%20Pushed%20the%20Hardware%20Limits%20-%20Racketboy.com/Batman%20-%20Return%20of%20the%20Joker%20(USA).nes",
@@ -7,8 +7,34 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Comic%20Book%20Based/Batman%20-%20Return%20of%20the%20Joker%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Batman%20-%20Return%20of%20the%20Joker%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-return-of-the-joker--capa-8a9944.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-return-of-the-joker--banner-f826be.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-return-of-the-joker--logo-01c256.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-return-of-the-joker--video-26c6db.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--batman-return-of-the-joker--previa-f15aab.png",
+  "descricao": "O Coringa vive novamente na sequência da SunSoft para o NES\r\noriginal. De alguma forma, o Coringa conseguiu escapar do Arkham Asylum, e Batman deve lutar com ele em sete estágios para restaurar a paz em Gotham City.\r\n\r\nBatman carrega uma luva disparando balas básicas por padrão. Isso pode ser atualizado com upgrades de armas localizados em caixas por todo o nível, dando acesso a armas de retorno e armas de energia. Cada arma de atualização pode ser carregada para um ataque secundário, diferente para cada arma. Batman também tem um slide útil contra a maioria dos inimigos e alguns chefes.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Batman - Return of the Joker (USA).nes",
-  "_nomeDoArquivo": true,
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z"
+  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1298,
+  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssMd5_capa": "8a99448dfd0e00978a6e4bab1eb4510f",
+  "_ssMd5_logo": "01c2562d1b67b9496693ece3743b442a",
+  "_ssMd5_banner": "f826be4f3435d0c6a83eab311e1e1364",
+  "_ssMd5_video": "26c6dbffeac831730a4a200dd2e44e33",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "f15aabc86428e5142597d11b28245c78",
+  "_ssMd5_cartucho": "bd8395af8fa680b6239661e631c3464f",
+  "_ssMd5_caixa3d": "bb0ea5f27b9a7d9145c1c3d56ff504dd",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spider-Man%20X-Men%20-%20Arcades%20Revenge%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spider-Man%20X-Men%20-%20Arcades%20Revenge%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/052e92ca31906a5506d18a5b3337d541.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/03c9565f4e1fb79af34ca742ac3e1db2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/05d4d1064a3f35425953bef00657d133.png",
   "console": "megadrive",
   "_romArquivo": "Spider-Man X-Men - Arcades Revenge (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

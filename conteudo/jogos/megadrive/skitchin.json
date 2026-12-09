@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Skitchin%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/536a42af25500bebfbb7ab88d3ac1b16.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/57e514277af6d94429e3f2509384f3fc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/306762d072f821b7d0507f6dedf4e912.png",
   "console": "megadrive",
   "_romArquivo": "Skitchin (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

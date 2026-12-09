@@ -1,12 +1,19 @@
 {
-  "nome": "03. Crisis Force",
+  "nome": "Crisis Force",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Auto-Scrolling%20Shmups%20-%20GameFaqs.com/03.%20Crisis%20Force%20%5BT%2BEng_S.Crusaders%5D.nes"
   ],
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--crisis-force--video-eca55f.mp4",
+  "descricao": "O ano é 199x e um exército de robôs invadiu a cidade de Tóquio. Um menino e uma menina (que permanecem sem nome) embarcam em seus navios para combater a ameaça.\r\n\r\nEste é um jogo de tiro em rolagem vertical, visto de cima, onde o jogador pilota um navio de combate através de sete níveis de ação intensa de tiro. Cada nível atira inimigos e balas no navio do jogador, terminando com uma luta contra o chefe, exceto por um que, em vez disso, é um nível de ataque do chefe. O jogo permite que dois jogadores joguem ao mesmo tempo.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 2,
   "_romArquivo": "03. Crisis Force [T+Eng_S.Crusaders].nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
@@ -25,5 +32,16 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1834,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_video": "eca55f794de3c2ce8aabada69762cb4c",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "542978ee12a172f535245afb8f94baa1",
+  "_ssMd5_caixa3d": "d64241be9b002e9e3ba3bbc325af94bc",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

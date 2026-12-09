@@ -3,8 +3,34 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Backgammon%20(1990)(Nintendo).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--backgammon--capa-a5f55b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--backgammon--banner-029c30.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--backgammon--logo-907388.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--backgammon--video-120ee8.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--backgammon--previa-d9aa03.png",
+  "descricao": "O backgammon é um simulador do backgammon direto que permita até dois jogadores competir em jogos do backgammon. O jogo tem um tutorial que explica como o backgammon é jogado e oferece os modos de jogo de um único jogador (one-off) e Torneio (vários jogos). Há também o modo de dois jogadores em que dois jogadores humanos se revezam.",
+  "ano": 1990,
+  "generos": [
+    "Jogo de tabuleiro"
+  ],
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Backgammon (1990)(Nintendo).fds",
-  "_nomeDoArquivo": true,
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z"
+  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 98600,
+  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssMd5_capa": "a5f55b4b0293bc341868c083355bc52f",
+  "_ssMd5_logo": "9073888dc89d7e522ca737829f459fa8",
+  "_ssMd5_banner": "029c30400667f408175af2adb93054e4",
+  "_ssMd5_video": "120ee879124b9c15e7b2cd4b7107e8ab",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "d9aa0392f56e3d71270866d6d77479b9",
+  "_ssMd5_cartucho": "36b40f9ff5e601a2e36b6e93622a3181",
+  "_ssMd5_caixa3d": "345792f8930be71be7a64517658e8c5a",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

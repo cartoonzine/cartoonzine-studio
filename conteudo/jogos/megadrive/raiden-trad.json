@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Raiden%20Trad%20(JP%20-%20US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e5c3c6bb343ea20bd45547d185eb21c3.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/d4876889b3cda3d24e5b7cd6ccfb93f1.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/e4975f4a4b48593bae064581a28005b5.png",
   "console": "megadrive",
   "_romArquivo": "Raiden Trad (JP - US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

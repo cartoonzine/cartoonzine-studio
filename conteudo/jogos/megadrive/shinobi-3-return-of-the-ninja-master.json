@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shinobi%203%20-%20Return%20of%20the%20Ninja%20Master%20(US)%20(Genesis%20Mini).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shinobi%203%20-%20Return%20of%20the%20Ninja%20Master%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c5e84de96767b5d217316c52c0d20071.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/df308fd90635b28d82558cf580c73ed9.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/17c102e2bf09bd48ed0ae921bd162cc5.png",
   "console": "megadrive",
   "_romArquivo": "Shinobi 3 - Return of the Ninja Master (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

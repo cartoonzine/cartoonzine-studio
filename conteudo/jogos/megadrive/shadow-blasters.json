@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shadow%20Blasters%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8600663bc87ef4becda3e237393d1348.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8d8cbcfbf6ded417314f1e6ea3c115b4.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/735121f06e250a3ec34d60ef449db57f.png",
   "console": "megadrive",
   "_romArquivo": "Shadow Blasters (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

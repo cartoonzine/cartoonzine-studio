@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Prince%20of%20Persia%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Prince%20of%20Persia%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/003b36afc53d4e078a9df02e0e43fb28.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b571ecea16a9824023ee1af16897a582.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b6aef86083b784fdf8a5418bb69d66a1.png",
   "console": "megadrive",
   "_romArquivo": "Prince of Persia (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

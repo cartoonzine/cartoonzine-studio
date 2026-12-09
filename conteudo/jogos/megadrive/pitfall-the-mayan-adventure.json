@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pitfall%20-%20The%20Mayan%20Adventure%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pitfall%20-%20The%20Mayan%20Adventure%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/527933522b497476e57d39d7c6c47ba4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e3c586bec59ecb0430e34fb6bc37fb8d.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/36e425d506a15b14cec0d71abfb2ac44.png",
   "console": "megadrive",
   "_romArquivo": "Pitfall - The Mayan Adventure (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

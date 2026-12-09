@@ -7,8 +7,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Spinball%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Spinball%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/34a09c938e7edc58f4d485dee0bcaa4e.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/11baf1bde36bd1eb159631fb99d25d4b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4855678ca8b08b092ab353309336db8a.png",
   "console": "megadrive",
   "_romArquivo": "Sonic - Spinball (EU) (Mega Drive Mini).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

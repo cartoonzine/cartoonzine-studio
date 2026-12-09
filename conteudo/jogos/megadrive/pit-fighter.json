@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pit-Fighter%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2fda2ccae369e29f36057f4222e6dd73.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f4491326f73e0f884d96d841ee6281cd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b25b911ffc2b76a647454e5a53edf8b5.png",
   "console": "megadrive",
   "_romArquivo": "Pit-Fighter (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

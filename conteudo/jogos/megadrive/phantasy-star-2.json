@@ -8,8 +8,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phantasy%20Star%202%20(US%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phantasy%20Star%202%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d898b56d8d76a952291cad93c805877f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c78b93d4d09ef6235e9d494b3534420e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c432976945dc8b1ac46792dfa97ea068.png",
   "console": "megadrive",
   "_romArquivo": "Phantasy Star 2 (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

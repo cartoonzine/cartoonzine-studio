@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Space%20Harrier%202%20(JP)%20(Launch%20Cart).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Space%20Harrier%202%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e373d753f202fe956e9c283c2e05344e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/acf92d9539effcdb39d3997eecadfd49.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a9a6bc8f86138d7b4c7a186ceb947b62.png",
   "console": "megadrive",
   "_romArquivo": "Space Harrier 2 (JP) (Launch Cart).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

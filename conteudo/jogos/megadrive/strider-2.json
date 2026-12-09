@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Strider%202%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bbbbe1ade7fc26bb848062806c908d15.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d6c4516dce9459a651944de3729e7427.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ffad99a1f556e0e0595aec7b8060662d.png",
   "console": "megadrive",
   "_romArquivo": "Strider 2 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

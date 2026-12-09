@@ -1,16 +1,23 @@
 {
-  "nome": "07 Chip 'n Dale - Rescue Rangers",
+  "nome": "Chip 'N Dale : Rescue Rangers",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20CousinGaming.com/07%20Chip%20'n%20Dale%20-%20Rescue%20Rangers%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20CousinGaming.com/07%20Chip%20'n%20Dale%20-%20Rescue%20Rangers%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8bd27695dcce17552a73bff509abd068.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--chip-n-dale-rescue-rangers--capa-3392d2.png",
   "banner": "https://cdn2.steamgriddb.com/hero/fce34b6aef091b6fb2032870279690f8.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/63e8e3643e7f7198858eef325b0600f9.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--chip-n-dale-rescue-rangers--video-363fc2.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--chip-n-dale-rescue-rangers--previa-dba384.png",
+  "descricao": "A Conexão Salva-Ação (Rescue Rangers) é um grupo de pequenos heróis. Composto por dois esquilos, dois ratos e uma mosca... esses heróis podem ser pequenos, mas não há caso muito grande para eles assumirem. Este jogo começa de forma simples, com a missão de resgatar um gatinho pequeno, mas logo se transforma em um enredo mais amplo que coloca o grupo contra o seu arqui-inimigo, o rei do crime felino, Gatão (Fat Cat).",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "07 Chip 'n Dale - Rescue Rangers (USA).nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
@@ -29,5 +36,18 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1314,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "3392d26fd9c8f733c8a623066696d22f",
+  "_ssMd5_video": "363fc2ffd84bb6dd1fa5e84734502b84",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "dba384bfe66d42d686236d5a60715b8d",
+  "_ssMd5_cartucho": "91c2e465462057e1f5bac51b4d47ee9a",
+  "_ssMd5_caixa3d": "6820f56da1f8a241407993131c442e64",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

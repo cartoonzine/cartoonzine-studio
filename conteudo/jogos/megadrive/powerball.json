@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Powerball%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b9d9f81f77a45090ecef4f046b7be704.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/84ed30001fcccfc70cc54b02b82bbe7d.png",
   "console": "megadrive",
   "_romArquivo": "Powerball (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

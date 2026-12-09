@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sunset%20Riders%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sunset%20Riders%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8123fb007df403b1dfb263b3a5496d53.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0385463adce5f1040bb43d3ecfdc36c2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/21d58309d158bcb0e3e70a3827221e7c.png",
   "console": "megadrive",
   "_romArquivo": "Sunset Riders (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

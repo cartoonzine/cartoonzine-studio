@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Robot%20Battler%20(JP)%20(SegaNet).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/299c0e6b8590408f55aa58c14252f6a5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9e6317bf53d92822bd5c36dd5cfab5e7.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/26a22624501118d7e3fc0c11e948d63a.png",
   "console": "megadrive",
   "_romArquivo": "Robot Battler (JP) (SegaNet).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

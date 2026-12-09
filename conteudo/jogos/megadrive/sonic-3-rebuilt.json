@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Sonic%203%20-%20Rebuilt%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8d5c814bc831f35be11c5b95b26a534f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b5dd0e4351a65a23e2a13bf0483fe8cc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6b4a9e228208a5008088d8ad6e1b3dd7.png",
   "console": "megadrive",
   "_romArquivo": "Sonic 3 - Rebuilt (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

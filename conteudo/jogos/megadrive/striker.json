@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Striker%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2ee530cfbe073e4d1fbe7bf1b983e0ae.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b1930b61fe9011a84ab4eb80af65ec45.png",
   "console": "megadrive",
   "_romArquivo": "Striker (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

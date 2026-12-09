@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/SegaSonic%20Bros.%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f88f90a92e5afa54819b74a0dad27060.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/863f443c06e0d5ee8103c6a11716e9cc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/077efd55c94e1ea0c4e4583c8ea1c7f6.png",
   "console": "megadrive",
   "_romArquivo": "SegaSonic Bros. (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

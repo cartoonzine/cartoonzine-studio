@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Samurai%20Shodown%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Samurai%20Shodown%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e2b2ad10a0cce81f7b1757538471f089.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8f2ba96517924ee3d08ec132c4bad818.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/70511a1284530a38874efc696ec1ad26.png",
   "console": "megadrive",
   "_romArquivo": "Samurai Shodown (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

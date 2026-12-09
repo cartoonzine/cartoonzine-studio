@@ -5,8 +5,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Puyo%20Puyo%20Tsuu%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Puyo%20Puyo%20Tsuu%20(WR)%20(Rev-A)%20(Virtual%20Console).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/634c5393270d3edf5559095c034a2a75.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/06adc615fe94553fc16fbf5dec114697.png",
   "console": "megadrive",
   "_romArquivo": "Puyo Puyo Tsuu (JP) (Rev-A).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

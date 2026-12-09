@@ -3,9 +3,23 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20A-B/Balloon%20Mario%20(Balloon%20Fight%20Hack).nes"
   ],
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--balloon-mario--banner-dce2c9.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--balloon-mario--logo-e2d1b1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--balloon-mario--previa-1ccf7e.png",
   "versao": "Hack",
   "console": "nes",
+  "fundoImagem": "banner",
   "_romArquivo": "Balloon Mario (Balloon Fight Hack).nes",
-  "_nomeDoArquivo": true,
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z"
+  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 454220,
+  "_ssEstiloJogo": "2026-12-08T15:48:06.161Z",
+  "_ssMd5_logo": "e2d1b1f978b9c712fef6c7cd8a9b97d7",
+  "_ssMd5_banner": "dce2c902a1474af57571c3e560e67e59",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "1ccf7e892013a81f6bb2c83ec69ab9b7",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

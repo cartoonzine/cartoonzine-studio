@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spider-Man%20(US%20-%20EU)%20(Acclaim).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spider-Man%20(WR)%20(Sega).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ab54ae2145b66c0c6400e21f850f4aec.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/57696f4c6d8a92b1eb18308677a59ca2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3c11b06a39962827e21ddff5932f5262.png",
   "console": "megadrive",
   "_romArquivo": "Spider-Man (US - EU) (Acclaim).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

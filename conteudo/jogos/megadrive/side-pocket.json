@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Side%20Pocket%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Side%20Pocket%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/24f1270b36e8601858c167ade6a6715f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/81fa8ad16b19f8cd9091408b15570f14.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ee7f18a35a02dc1e2e9ba29982dedbd3.png",
   "console": "megadrive",
   "_romArquivo": "Side Pocket (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

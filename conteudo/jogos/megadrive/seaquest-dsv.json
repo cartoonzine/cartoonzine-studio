@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/seaQuest%20DSV%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/seaQuest%20DSV%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e4a6a97ec847e55f7ae5683197bd7471.jpg",
   "console": "megadrive",
   "_romArquivo": "seaQuest DSV (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ryuuko%20no%20Ken%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8c7ac48d1f927810ac465d84ccc6eefa.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b7588dd459b913ca3481f55afd265774.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/95173fad1b16beebdb9cf61d753e5b77.png",
   "console": "megadrive",
   "_romArquivo": "Ryuuko no Ken (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rainbow%20Islands%20Extra%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/dcad7e1332258ef0e91fa2aace49bae4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e83412360a45c12ced040e458255ee99.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/15a5acbf1130b6dc17c2c03e27b3e50f.png",
   "console": "megadrive",
   "_romArquivo": "Rainbow Islands Extra (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

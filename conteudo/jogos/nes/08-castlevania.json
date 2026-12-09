@@ -1,11 +1,21 @@
 {
-  "nome": "08 Castlevania",
+  "nome": "Castlevania",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Hardest%20Games%20-%20WatchMojo.com/08%20Castlevania%20(USA)%20(Rev%20A).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--castlevania--capa-33f78d.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--castlevania--video-ecba01.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--castlevania--previa-38f376.png",
+  "descricao": "A cada cem anos, o vampiro sombrio conhecido como Drácula ressuscita e aterroriza a terra. Um caçador de vampiros chamado Simon Belmont bravamente se aventura na mansão do Conde para derrotá-lo. Ao longo do caminho ele terá que derrotar esqueletos, morcegos, homens-peixe, cabeças de medusa e outras criaturas do mal.\r\n\r\nCastlevania é um jogo de ação de plataforma de rolagem lateral. O jogador que assume o papel de Simon Belmont é capaz de pular e chicotear. Poderes podem ser obtidos derrotando inimigos ou destruindo velas que aparecem no castelo. Um desses power-ups aumenta o poder e o comprimento do chicote de Simon. Diferentes armas podem ser coletadas, que consomem corações quando usadas, esses corações também podem ser coletados de monstros e velas. Além disso, algumas paredes esconderão segredos como o peru restaurador de saúde ou as habilidades de tiro duplo e triplo para as armas que Simon coletou. No final de cada seção do castelo existe um chefe, que deve ser derrotado. A progressão através do castelo eventualmente leva a um confronto com o próprio Conde Drácula.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Aventura",
+    "Plataforma / Corre e Pula com rolagem"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "08 Castlevania (USA) (Rev A).nes",
-  "_nomeDoArquivo": true,
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
     "capa": [
@@ -23,5 +33,18 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1268,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "33f78de7d24d57bbf96a9fac32d66522",
+  "_ssMd5_video": "ecba01c0a4b4cd75ccd6aae6964c269d",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "38f3767a5fb51f88d17652ab952aa73b",
+  "_ssMd5_cartucho": "7c80108e4c894fa30669b9bc860bd3f2",
+  "_ssMd5_caixa3d": "826822df3155b3cc7de7b0664b1b9996",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

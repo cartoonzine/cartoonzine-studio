@@ -6,8 +6,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Probotector%20(WR)%20(60hz)%20(Contra%20Anniversary%20Collection).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Probotector%20(WR)%20(Contra%20Anniversary%20Collection).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/91c2fe19d509eaa1fb9af9a6b058792b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/14bb2f2d64a6f6bdfd8ff8444d9d174e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a8fb991b9f4b68a5475513a61f02593c.png",
   "console": "megadrive",
   "_romArquivo": "Probotector (EU) (Mega Drive Mini).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spirou%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e2f9663bfa9c95cf83428ac1eb0b8c9b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/105890ae17da7c441bd2dd0dee06a748.png",
   "console": "megadrive",
   "_romArquivo": "Spirou (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Populous%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Populous%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0d86fbddd26739a7bdc746a8e5b82721.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/de3bf57704ebe71e6d1d024b820a6a82.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/150ddd71c042a911732c03cfc6c86ee1.png",
   "console": "megadrive",
   "_romArquivo": "Populous (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

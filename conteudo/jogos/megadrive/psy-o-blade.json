@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Psy-O-Blade%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/139c151c6ca3fa2278a04d3b20909953.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7458c2b9899d21977fa87a8dae1b623d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/905d444effcd4ee993c565218220f330.png",
   "console": "megadrive",
   "_romArquivo": "Psy-O-Blade (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

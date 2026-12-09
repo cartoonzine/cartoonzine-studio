@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Sonic%20-%20Delta%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/869ca63a0c033f0529cb6119cd931f1f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5c17e55d19592cb32d6605056e4b3770.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/800c9bd3a709bbdc9bfc4c508b3c2757.png",
   "console": "megadrive",
   "_romArquivo": "Sonic - Delta (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

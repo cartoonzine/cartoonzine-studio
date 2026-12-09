@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Speedball%202%20-%20Brutal%20Deluxe%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5f0a801ff47572ce6a5382b183a24a6b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0f69f766b0e791190d856ab6538d34b8.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/5d9c5ea2d5950e8ea2d01cdc092ffe29.png",
   "console": "megadrive",
   "_romArquivo": "Speedball 2 - Brutal Deluxe (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

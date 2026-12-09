@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shiten%20Myouou%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/2220c14020565c3e239696b9d832f9e4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ca97b5e5e3a33ab2786ac4db6bc88485.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/a85d58f89d4a5e8f8f9a6336b3dd18f7.png",
   "console": "megadrive",
   "_romArquivo": "Shiten Myouou (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

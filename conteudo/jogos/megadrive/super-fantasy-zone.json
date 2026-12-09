@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Fantasy%20Zone%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Fantasy%20Zone%20(US)%20(Genesis%20Mini).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c17d1a8aab6b9358083bc3c4bec3f778.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/0bfad113286cf6b1bc6dedbdbfc7e5ef.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/7af451c5ca299fcf0d689e9c7f102742.png",
   "console": "megadrive",
   "_romArquivo": "Super Fantasy Zone (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

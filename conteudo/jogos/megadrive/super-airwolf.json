@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Airwolf%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/789702bf241b0e31a302a5c860d383f4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d8a8aef8f409ccfdce7916701a689239.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6122f7bf0a27404c3f4a496cc68c201a.png",
   "console": "megadrive",
   "_romArquivo": "Super Airwolf (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

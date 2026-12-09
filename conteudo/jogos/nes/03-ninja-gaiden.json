@@ -1,11 +1,19 @@
 {
-  "nome": "03 Ninja Gaiden",
+  "nome": "Ninja Gaiden",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Hardest%20Games%20-%20WatchMojo.com/03%20Ninja%20Gaiden%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--ninja-gaiden--capa-bfaae5.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--ninja-gaiden--video-383966.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--ninja-gaiden--previa-4435a4.png",
+  "descricao": "Ninja Gaiden começa com uma animação cinematográfica em que 2 ninjas duelam até a morte; um desce. É revelado que o ninja condenado é o pai de Ryu Hayabusa. Quando Ryu fica sabendo disso, ele embarca em uma missão para descobrir quem matou seu pai e por quê. Esta busca o leva para a América para encontrar um arqueólogo com quem o pai de Ryu estava trabalhando. A partir daí, Ryu se envolve em uma conspiração maléfica e sobrenatural envolvendo um vilão chamado Jaquio, que tem planos de usar um antigo castelo e algumas relíquias para desencadear um terrível mal sobre o mundo.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "03 Ninja Gaiden (USA).nes",
-  "_nomeDoArquivo": true,
   "_completadoEm": "2026-12-07",
   "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
   "_estiloArtes": {
@@ -24,5 +32,18 @@
     "previa": [
       "mixrbv2:us"
     ]
-  }
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 18922,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "bfaae5d904acec324edb899a14ef8e8f",
+  "_ssMd5_video": "3839667ff9f5f6ce2494bd8f42c04119",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "4435a4f6a3e549a7598926ac4227e6cd",
+  "_ssMd5_cartucho": "c5220d8934912b6dba7810548ded1e8b",
+  "_ssMd5_caixa3d": "7fd934dd36b98d4829a5f197ca2219fd",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
 }

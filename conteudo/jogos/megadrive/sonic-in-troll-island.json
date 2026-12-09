@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Sonic%20in%20Troll%20Island%20(EU%20-%20US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bb49f226bf2b2d4e592580bd0f0e14b8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/85c8395916ffc2198dd670da1b20d108.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b757aa8b4d5f403e9c6c0a50a8cef71f.png",
   "console": "megadrive",
   "_romArquivo": "Sonic in Troll Island (EU - US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pocahontas%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pocahontas%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b438681d675fce08997f3379639010e2.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/3915553129a58407884e2ff728e11536.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9df9c66cfd379364358b56eefc3c201d.png",
   "console": "megadrive",
   "_romArquivo": "Pocahontas (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

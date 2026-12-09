@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Daisenryaku%20(JP)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Daisenryaku%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/74a35fcf1ba2aa63cba7208f6616362a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/09c9ecadd2512d84558d48f8631e0fcc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e64c339f7c2467931a01e638bf8c0568.png",
   "console": "megadrive",
   "_romArquivo": "Super Daisenryaku (JP) (Rev-A).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

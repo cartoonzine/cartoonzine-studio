@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Shadow%20of%20the%20Beast%202%20(US%20-%20EU)%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shadow%20of%20the%20Beast%202%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bdf429cf164fa35c126cfc08dbb80395.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2d2959e82e89b669b329c2926d32839f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/93603caaec04e07765adcabd7e248e7d.png",
   "console": "megadrive",
   "_romArquivo": "Shadow of the Beast 2 (US - EU) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

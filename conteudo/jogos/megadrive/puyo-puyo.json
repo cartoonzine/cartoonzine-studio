@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Puyo%20Puyo%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/80d066c42f2ae18584651636980dfb40.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5e876bfea81a39e42e3019fe17303d52.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5c4673bce4320da5b54cf78055e59098.png",
   "console": "megadrive",
   "_romArquivo": "Puyo Puyo (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

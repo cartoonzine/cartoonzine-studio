@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pirates!%20Gold%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b235c15bc8d795197555d364b6f1ba10.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7de47452d56d59cf1b1e1542f9baeb13.png",
   "console": "megadrive",
   "_romArquivo": "Pirates! Gold (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

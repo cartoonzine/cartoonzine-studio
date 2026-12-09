@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rolling%20Thunder%202%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rolling%20Thunder%202%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/59fb6f6feff45c182ce137fcbebc5b2d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e69280a475d6d585304560f6924f7cb9.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/138f45ac169b9d1115c5855b584cbb46.png",
   "console": "megadrive",
   "_romArquivo": "Rolling Thunder 2 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

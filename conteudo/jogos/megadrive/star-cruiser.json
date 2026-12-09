@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Star%20Cruiser%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f3f64102d3726f3a58c564c77b11117a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a1d7311f2a312426d710e1c617fcbc8c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/48a79bcf6049ad894ef98cbc17afec96.png",
   "console": "megadrive",
   "_romArquivo": "Star Cruiser (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

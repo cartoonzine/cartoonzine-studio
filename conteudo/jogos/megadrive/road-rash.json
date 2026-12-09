@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Road%20Rash%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Road%20Rash%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/de6c8193934ed25e3903f10336d5480f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fcd95bd51c91dfb5ae0184a7ae82bdc9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/fb12595fe3e3854389114b43d8cbc620.png",
   "console": "megadrive",
   "_romArquivo": "Road Rash (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

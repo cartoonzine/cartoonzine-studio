@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Splatterhouse%20Part%202%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bbd76d786b621dc3792e8a410042668c.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ba2e23ec594dd73918b7a5e949bc4889.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b78f81d5bdfed3168c472b237f37b43a.png",
   "console": "megadrive",
   "_romArquivo": "Splatterhouse Part 2 (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

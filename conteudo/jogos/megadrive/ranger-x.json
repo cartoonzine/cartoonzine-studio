@@ -5,8 +5,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ranger%20X%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ranger%20X%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8d488c7c06e27bb195a004e736c1e05c.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/daef4108aa4d503e5236ca711dfc182c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/020fb369eaa0a6d8be9cbb9f8d52410f.png",
   "console": "megadrive",
   "_romArquivo": "Ranger X (US) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

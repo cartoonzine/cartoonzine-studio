@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Risk%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/33f9607c495d82d5fa00c42f2f6dd31f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9862ae37ccd7baad91c449aec3b58f51.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/88dc6aff105a14cb76f8cde8ddce74e2.png",
   "console": "megadrive",
   "_romArquivo": "Risk (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Rick%20Dangerous%20-%20DX%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8d3c396c1e9f2d8988c9e164f895232d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/091fe63c4d0db2482743ef709f5c8d6a.png",
   "console": "megadrive",
   "_romArquivo": "Rick Dangerous - DX (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

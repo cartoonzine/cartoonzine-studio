@@ -4,8 +4,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Skeleton%20Krew%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Skeleton%20Krew%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/543fa4148fc79d81296841c29cfd7647.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0e9e7edad8cdcbd20502f0a7ce78dadb.png",
   "console": "megadrive",
   "_romArquivo": "Skeleton Krew (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

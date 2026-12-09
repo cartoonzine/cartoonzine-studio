@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Snow%20Bros.%20-%20Nick%20and%20Tom%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6486c9913b6c656e32153ed8899ba058.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2629dcd904a0f19b9f07427ece23f83b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/704e1619fc6b7a122d65c5eec0248768.png",
   "console": "megadrive",
   "_romArquivo": "Snow Bros. - Nick and Tom (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }

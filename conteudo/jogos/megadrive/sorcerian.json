@@ -5,8 +5,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sorcerian%20(JP)%20(Rev-1)%20(Virtual%20Console).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sorcerian%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c86f01ab9cd71ac3bcbe5b02b649a656.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4dae7032e72753a6c9d24a71307f561f.png",
   "console": "megadrive",
   "_romArquivo": "Sorcerian (JP) (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09"
 }
