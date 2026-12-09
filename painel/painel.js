@@ -420,6 +420,9 @@
             <button class="btn principal" id="btn-novo">+ Novo</button>
           </div>
           <div id="conteudo-aba"></div>`;
+        // 📌 cabeçalho e barra de ferramentas fixos: rolando os cards, os botões continuam à mão
+        const cabFixo = $('#area .cab');
+        if (cabFixo && window.ResizeObserver) { const ro = new ResizeObserver(() => $('#area').style.setProperty('--cab-h', cabFixo.offsetHeight + 'px')); ro.observe(cabFixo); }
         $$('.aba').forEach(b => b.addEventListener('click', () => { estado.aba = b.dataset.aba; desenharArea(); }));
         $('#btn-novo').addEventListener('click', () => abrirEditor(null));
         const bSis = $('#btn-novo-sistema'); if (bSis) bSis.addEventListener('click', () => abrirNovoSistema());
@@ -822,6 +825,7 @@
             ${salvoMsg ? `<div class="aviso-inline" style="margin-top:10px;padding:10px 12px;border-radius:10px;border:1px solid rgba(46,230,166,.45);background:rgba(46,230,166,.08)">${esc(salvoMsg)}</div>` : ''}
             <div class="caixa-erros" id="e-erros"></div>
             <div class="linha-acoes">
+              <button class="btn" id="e-preset" title="Capa 2D, logo PNG transparente, cartucho, caixa 3D e tela de prévia (mix) na região da ROM · banner fanart e vídeo completo mundiais · fundo do topo = banner. Preenche e já salva em: ${alvo === 'console' ? 'todos do console' : alvo === 'grupo' ? 'os marcados' : 'este jogo'}">⭐ Padrão Cartoonzine (1 clique)</button>
               <button class="btn principal" id="e-salvar">${alvo === 'console' ? `Salvar para todos de ${esc(nomeConsole(atual))}` : alvo === 'grupo' ? `Salvar nos ${nSel} selecionados` : 'Salvar neste jogo'}</button>
               <button class="btn fantasma" id="e-padrao" title="${alvo === 'console' ? 'Apaga o estilo deste console' : 'Tira o estilo próprio (volta a seguir o console)'}">${alvo === 'console' ? 'Voltar ao padrão' : 'Seguir o console'}</button>
               <div class="espaco"></div>
@@ -995,6 +999,16 @@
             $$('[data-soltar]', fundo).forEach(b => b.onclick = () => { if (itemJogo && itemJogo._artesFixas) { delete itemJogo._artesFixas[b.dataset.soltar]; desenhar(); } });
             $('#e-fechar', fundo).onclick = fechar;
             $('#e-lupa', fundo).onclick = () => alternarLupaE();
+            $('#e-preset', fundo).onclick = () => {      // ⭐ preenche tudo com o padrão e salva no alvo escolhido
+                const P = C.PRESET_CARTOONZINE;
+                for (const campo of Object.keys(C.ARTES_SS)) {
+                    const v = P[campo] || [];
+                    $$(`select[data-campo="${campo}"]`, fundo).forEach((sel, n) => { sel.value = v[n] || ''; if (sel.value !== (v[n] || '')) sel.value = ''; });
+                }
+                $$('select[data-app]', fundo).forEach(sel => { const v = P.app[sel.dataset.app]; sel.value = v == null ? '' : String(v); });
+                desenharArtes();
+                $('#e-salvar', fundo).click();
+            };
             const bg = $('#e-busca-g', fundo);
             if (bg) {
                 bg.oninput = () => { buscaGrupo = bg.value; desenharListaGrupo(); };
