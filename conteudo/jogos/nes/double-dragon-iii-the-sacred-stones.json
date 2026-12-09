@@ -9,7 +9,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-iii-the-sacred-stones--banner-80b587.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-iii-the-sacred-stones--logo-a0cc09.png",
   "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--double-dragon-iii-the-sacred-stones--previa-25e971.png",
-  "descricao": "O jogo final da trilogia.\r\n\r\nBilly e Jimmy Lee estão voltando do treinamento de artes marciais quando seus caminhos cruzam uma cartomante. Ela conta a eles sobre um grande mal no Egito, seu adversário mais forte até o momento, e como os Rosetta Stones podem ajudá-los.\r\n\r\nEste jogo apresenta lojas de armas onde Billy e Jimmy podem comprar power-ups, truques, energia e vidas extras para ajudá-los a\r\nsua busca.\r\n\r\nOs power-ups fazem com que Billy e Jimmy tenham o dobro do tamanho, aumentando o dano causado e o alcance do ataque.\r\n\r\nOs gráficos dos personagens foram alterados, passando dos gráficos em estilo cartoon para os de aparência mais realista.",
+  "descricao": "O jogo final da trilogia.\n\nBilly e Jimmy Lee estão voltando do treinamento de artes marciais quando seus caminhos cruzam uma cartomante. Ela conta a eles sobre um grande mal no Egito, seu adversário mais forte até o momento, e como os Rosetta Stones podem ajudá-los.\n\nEste jogo apresenta lojas de armas onde Billy e Jimmy podem comprar power-ups, truques, energia e vidas extras para ajudá-los a\nsua busca.\n\nOs power-ups fazem com que Billy e Jimmy tenham o dobro do tamanho, aumentando o dano causado e o alcance do ataque.\n\nOs gráficos dos personagens foram alterados, passando dos gráficos em estilo cartoon para os de aparência mais realista.",
   "ano": 1991,
   "generos": [
     "Briga de rua"
@@ -18,6 +18,8 @@
   "console": "nes",
   "jogadores": 2,
   "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 100,
   "_romArquivo": "Double Dragon III - The Sacred Stones (USA).nes",
   "_estiloArtes": {
     "capa": [
