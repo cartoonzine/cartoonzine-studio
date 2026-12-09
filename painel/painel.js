@@ -108,9 +108,15 @@
                     const ref = await (await this.api('/git/ref/heads/' + encodeURIComponent(this.branch), { cache: 'no-store' })).json();
                     const base = ref.object.sha;
                     const commitBase = await (await this.api('/git/commits/' + base)).json();
-                    const tree = mudancas.map(m => m.conteudo == null
-                        ? { path: m.caminho, mode: '100644', type: 'blob', sha: null }
-                        : { path: m.caminho, mode: '100644', type: 'blob', content: m.conteudo });
+                    const tree = [];
+                    for (const m of mudancas) {
+                        if (m.base64) {      // imagem (🎨 ScreenScraper manual): vira blob primeiro
+                            const b = await (await this.api('/git/blobs', { method: 'POST', body: JSON.stringify({ content: m.base64, encoding: 'base64' }) })).json();
+                            tree.push({ path: m.caminho, mode: '100644', type: 'blob', sha: b.sha });
+                        } else tree.push(m.conteudo == null
+                            ? { path: m.caminho, mode: '100644', type: 'blob', sha: null }
+                            : { path: m.caminho, mode: '100644', type: 'blob', content: m.conteudo });
+                    }
                     const novaArvore = await (await this.api('/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: commitBase.tree.sha, tree }) })).json();
                     const commit = await (await this.api('/git/commits', { method: 'POST', body: JSON.stringify({ message: mensagem, tree: novaArvore.sha, parents: [base] }) })).json();
                     await this.api('/git/refs/heads/' + encodeURIComponent(this.branch), { method: 'PATCH', body: JSON.stringify({ sha: commit.sha }) });
@@ -1500,11 +1506,94 @@
         };
         return `
             <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
+              <button type="button" class="btn mini principal" id="ed-ss" title="Abre ao lado as artes do ScreenScraper deste jogo: clique numa e ela entra no campo na hora">🎨 ScreenScraper manual</button>
               <a class="btn mini" style="text-decoration:none" href="${esc(ssUrl)}" target="_blank" rel="noopener" title="Abre a página do jogo no ScreenScraper (faça login lá para baixar as imagens)">🔎 ${item._ssId > 0 ? 'Ver no ScreenScraper' : 'Procurar no ScreenScraper'}</a>
               <a class="btn mini fantasma" style="text-decoration:none" href="https://github.com/${esc(repo)}/releases/tag/midia-jogos" target="_blank" rel="noopener" title="Tudo que o robô baixou do ScreenScraper — e onde você pode anexar imagens suas">📦 Arquivos baixados</a>
             </div>
             ${artes.length ? `<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:flex-start">${artes.map(mini).join('')}</div>` : ''}
             <div class="dica" style="margin-top:8px">Para trocar uma arte: baixe a imagem no ScreenScraper, anexe em "Arquivos baixados" (✏️ Edit → arraste o arquivo → Update release), copie o link do arquivo e cole no campo abaixo. O robô nunca troca um link que você pôs à mão.</div>`;
+    }
+    /**
+     * 🎨 ScreenScraper manual (editor do jogo): painel ao lado com as artes do jogo no ScreenScraper.
+     * Clicou numa imagem → o Studio baixa, guarda no repositório (midia/jogos/…) e põe o link no campo NA HORA
+     * (como colar um link). O link do ScreenScraper (tem senha) nunca é salvo. Vídeo, ou se o download falhar:
+     * a arte fica 📌 fixada no jogo e o robô baixa na próxima rodada.
+     */
+    const CAMPO_DO_FORM = { capa: 'capa', logo: 'bannerLogo', banner: 'banner', previa: 'previa', cartucho: 'cartucho', caixa3d: 'caixa3d', video: 'video' };
+    async function abrirPainelSS(fundo, form, item, col, caminho) {
+        let painel = $('.gaveta-ss', fundo);
+        if (painel) { painel.remove(); return; }
+        painel = document.createElement('div');
+        painel.className = 'gaveta gaveta-ss';
+        painel.innerHTML = `<h2>🎨 ScreenScraper</h2><div class="caminho">${esc(item.nome || '')}</div><div class="dica" style="margin:8px 0">Clique numa arte: ela entra no campo do jogo na hora (depois é só Salvar). Borda verde = o que está no jogo agora.</div><div id="ss-corpo"><div class="dica">Buscando no ScreenScraper…</div></div>
+            <div class="linha-acoes"><button type="button" class="btn fantasma" id="ss-fechar">Fechar o painel</button></div>`;
+        fundo.insertBefore(painel, fundo.firstChild);
+        $('#ss-fechar', painel).onclick = () => painel.remove();
+        const corpo = $('#ss-corpo', painel);
+        const ss = chaves().screenscraper;
+        if (!ss || !ss.dev) { corpo.innerHTML = '<div class="dica">Preencha o ScreenScraper em 🔑 Chaves (Dev ID, Dev password, usuário e senha).</div>'; return; }
+        let jeu = null;
+        try { jeu = item._ssId > 0 ? await C.jeuPorIdScreenScraper(item._ssId, ss, fetchExterno) : await C.buscarJogoScreenScraper(item.nome, ss, fetchExterno, item.console); }
+        catch (e) { corpo.innerHTML = `<div class="dica">Não deu: ${esc(e.message)}</div>`; return; }
+        if (!jeu) { corpo.innerHTML = '<div class="dica">Esse jogo não foi achado no ScreenScraper pelo nome. Confira o nome ou use "Ver no ScreenScraper".</div>'; return; }
+        const valorCampo = (campo) => { const el = $(`[data-k="${CAMPO_DO_FORM[campo]}"]`, form); return el ? el.value : ''; };
+        const mini = (u, w, h) => { try { const x = new URL(u); x.searchParams.set('maxwidth', w); x.searchParams.set('maxheight', h); return x.toString(); } catch (er) { return u; } };
+        const desenhar = () => {
+            corpo.innerHTML = Object.entries(C.ARTES_SS).map(([campo, a]) => {
+                const ms = (jeu.medias || []).filter(m => a.tipos[m.type] && m.url);
+                const atualMd5 = item['_ssMd5_' + campo];
+                if (!ms.length) return `<div class="rot" style="margin-top:12px">${esc(a.rotulo)}</div><div class="dica">nenhuma no ScreenScraper</div>`;
+                const alto = campo === 'capa' || campo === 'cartucho' || campo === 'caixa3d' ? 120 : 70;
+                return `<div class="rot" style="margin-top:12px">${esc(a.rotulo)}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${ms.map((m, k) => {
+                    const ok = atualMd5 && m.md5 === atualMd5;
+                    const img = /^video/.test(m.type) ? `<div style="height:${alto}px;width:100px;display:flex;align-items:center;justify-content:center;font-size:28px">▶</div>`
+                        : `<img src="${esc(mini(m.url, 300, 300))}" alt="" loading="lazy" referrerpolicy="no-referrer" style="height:${alto}px;max-width:200px;object-fit:contain;display:block">`;
+                    return `<button type="button" class="btn" data-c="${campo}" data-k="${k}" style="padding:4px;flex-direction:column;height:auto;${ok ? 'outline:3px solid #22c55e;' : ''}">${img}<span style="font-size:11px">${esc(a.tipos[m.type])} · ${esc(C.REGIOES_SS[m.region || 'wor'] || m.region || '')}</span></button>`;
+                }).join('')}</div>`;
+            }).join('') + '<div id="ss-msg" class="dica" style="margin-top:12px"></div>';
+            $$('[data-c]', corpo).forEach(b => b.onclick = () => escolher(b));
+        };
+        const msg = (t) => { const el = $('#ss-msg', corpo); if (el) el.textContent = t; };
+        const fixar = (campo, m, motivo) => {
+            item._artesFixas = Object.assign({}, item._artesFixas || {}, { [campo]: { tipo: m.type, regiao: m.region || 'wor', md5: m.md5 || '' } });
+            item._estiloArtesEm = new Date().toISOString();
+            msg(`📌 ${C.ARTES_SS[campo].rotulo}: ${motivo} Ficou fixada no jogo — salve, e o robô baixa essa arte na próxima rodada.`);
+        };
+        const escolher = async (b) => {
+            const campo = b.dataset.c, m = (jeu.medias || []).filter(x => C.ARTES_SS[campo].tipos[x.type] && x.url)[+b.dataset.k];
+            if (!m) return;
+            const el = $(`[data-k="${CAMPO_DO_FORM[campo]}"]`, form);
+            if (/^video/.test(m.type) || !el || !estado.repo || estado.repo.modo !== 'github') { fixar(campo, m, /^video/.test(m.type) ? 'vídeo é baixado pelo robô.' : 'neste modo o Studio não guarda imagens.'); return; }
+            b.disabled = true; msg('Baixando a imagem…');
+            try {
+                const tam = campo === 'banner' || campo === 'previa' ? [1920, 1080] : campo === 'logo' ? [800, 400] : [600, 900];
+                const r = await fetchExterno(mini(m.url, tam[0], tam[1]));
+                if (!r.ok) throw new Error('HTTP ' + r.status);
+                const blob = await r.blob();
+                const tipo = (blob.type || '').split(';')[0];
+                const ext = tipo === 'image/png' ? 'png' : /jpe?g/.test(tipo) ? 'jpg' : tipo === 'image/webp' ? 'webp' : String(m.format || '').toLowerCase().replace('jpeg', 'jpg');
+                if (!/^(png|jpg|webp)$/.test(ext) || blob.size < 1024) throw new Error('veio vazio');
+                const b64 = await new Promise((ok, falha) => { const fr = new FileReader(); fr.onload = () => ok(String(fr.result).split(',')[1]); fr.onerror = falha; fr.readAsDataURL(blob); });
+                const base = (caminho || ('conteudo/' + col.id + '/' + C.slugify(item.nome || 'jogo') + '.json')).replace(/^conteudo\//, '').replace(/\.json$/, '');
+                const arq = `midia/jogos/${base}--${campo}-${String(m.md5 || Date.now()).slice(0, 6)}.${ext}`;
+                msg('Guardando no GitHub…');
+                await estado.repo.salvar([{ caminho: arq, base64: b64 }], `Studio: ${campo} do ScreenScraper para "${item.nome || ''}"`);
+                const url = `https://raw.githubusercontent.com/${estado.repo.repo}/${estado.repo.branch}/${arq.split('/').map(encodeURIComponent).join('/')}`;
+                el.value = url;
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+                let pv = el.parentElement.querySelector('.previa-img');
+                if (!pv) { pv = document.createElement('img'); pv.className = 'previa-img'; pv.referrerPolicy = 'no-referrer'; el.insertAdjacentElement('afterend', pv); }
+                pv.src = URL.createObjectURL(blob);
+                const det = el.closest('details'); if (det) det.open = true;
+                item['_ssMd5_' + campo] = m.md5 || '';
+                if (item._artesFixas) delete item._artesFixas[campo];
+                desenhar();
+                msg(`✅ ${C.ARTES_SS[campo].rotulo} no campo. Clique em Salvar para ir pro app.`);
+            } catch (e) {
+                fixar(campo, m, 'não deu para baixar aqui (' + e.message + ').');
+            } finally { b.disabled = false; }
+        };
+        desenhar();
     }
     async function abrirEditor(caminho) {
         const col = colecaoAtual();
@@ -1568,6 +1657,8 @@
         document.addEventListener('keydown', teclas);
         fundo.addEventListener('mousedown', ev => { if (ev.target === fundo) fechar(); });
         $('#ed-fechar', fundo).onclick = fechar;
+        const bSS = $('#ed-ss', fundo);
+        if (bSS) bSS.onclick = () => abrirPainelSS(fundo, form, item, col, caminho);
         $('input,textarea,select', form)?.focus();
 
         async function salvar(rascunho) {
