@@ -6,5 +6,35 @@
   "versao": "Hack",
   "console": "nes",
   "_romArquivo": "Double Dragon III With Additional Moves By Shinwa (Hack).nes",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_estiloArtes": {
+    "capa": [
+      "box-2D"
+    ],
+    "logo": [
+      "wheel-hd",
+      "wheel"
+    ],
+    "banner": [
+      "fanart:wor",
+      "fanart"
+    ],
+    "previa": [
+      "mixrbv2",
+      "sstitle"
+    ],
+    "cartucho": [
+      "support-2D"
+    ],
+    "caixa3d": [
+      "box-3D"
+    ],
+    "video": [
+      "video:wor",
+      "video",
+      "video-normalized"
+    ]
+  },
+  "_estiloArtesEm": "2026-12-09T21:43:24.792Z",
+  "fundoImagem": "banner"
 }

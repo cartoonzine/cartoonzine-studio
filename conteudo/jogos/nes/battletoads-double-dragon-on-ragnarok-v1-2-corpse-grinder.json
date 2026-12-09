@@ -18,7 +18,7 @@
   "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Battletoads-Double Dragon On Ragnarok (Hack) v1.2 Corpse Grinder.nes",
-  "_estiloArtesEm": "2026-12-08T15:48:06.161Z",
+  "_estiloArtesEm": "2026-12-09T21:43:24.792Z",
   "_ssEm": "2026-12-09",
   "_ssRomEm": "2026-12-09",
   "_ssId": 1249,
@@ -33,5 +33,33 @@
   "_ssMd5_caixa3d": "bb832ea643ef1daee6c26d4a08290e73",
   "_ssCartEm": "2026-12-09",
   "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09"
+  "_ssMidiaOk": "2026-12-09",
+  "_estiloArtes": {
+    "capa": [
+      "box-2D"
+    ],
+    "logo": [
+      "wheel-hd",
+      "wheel"
+    ],
+    "banner": [
+      "fanart:wor",
+      "fanart"
+    ],
+    "previa": [
+      "mixrbv2",
+      "sstitle"
+    ],
+    "cartucho": [
+      "support-2D"
+    ],
+    "caixa3d": [
+      "box-3D"
+    ],
+    "video": [
+      "video:wor",
+      "video",
+      "video-normalized"
+    ]
+  }
 }

@@ -6,5 +6,35 @@
   "console": "nes",
   "_romArquivo": "058 Double Dragon (USA).nes",
   "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_estiloArtes": {
+    "capa": [
+      "box-2D"
+    ],
+    "logo": [
+      "wheel-hd",
+      "wheel"
+    ],
+    "banner": [
+      "fanart:wor",
+      "fanart"
+    ],
+    "previa": [
+      "mixrbv2",
+      "sstitle"
+    ],
+    "cartucho": [
+      "support-2D"
+    ],
+    "caixa3d": [
+      "box-3D"
+    ],
+    "video": [
+      "video:wor",
+      "video",
+      "video-normalized"
+    ]
+  },
+  "_estiloArtesEm": "2026-12-09T21:43:24.792Z",
+  "fundoImagem": "banner"
 }
