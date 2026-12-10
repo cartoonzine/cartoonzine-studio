@@ -691,7 +691,7 @@
     }
     /** Mudança feita à mão (no painel ou num envio do Sidechain): natureza e/ou campos do vídeo. */
     // ---------- 🖼 FICHA (igual ao "Novo" das Coleções): capa, banner, fundo do topo, sinopse, banner da home… ----------
-    const CAMPOS_FICHA_SC = ['capa', 'banner', 'previa', 'fundoImagem', 'posFundo', 'bannerOk', 'descricao', 'generos', 'classificacao', 'bannerLogo', 'bannerVideo', 'bannerSkin', 'bannerFx', 'destaque', 'imdb', 'notaImdb', 'votosImdb', 'tmdb', 'nota'];
+    const CAMPOS_FICHA_SC = ['selo', 'capa', 'banner', 'previa', 'fundoImagem', 'posFundo', 'bannerOk', 'descricao', 'generos', 'classificacao', 'bannerLogo', 'bannerVideo', 'bannerSkin', 'bannerFx', 'destaque', 'imdb', 'notaImdb', 'votosImdb', 'tmdb', 'nota'];
     /** junta a ficha nova na antiga: '' / null apaga o campo */
     function juntarFicha(antiga, nova) {
         const f = Object.assign({}, antiga || {});
@@ -879,12 +879,15 @@
     //   envio.selosGrupo: { grupo: 'Doramas' | 'nenhum' } acerta grupo por grupo (lista mista)
     //   Sai no item como "subcat" — o motor de sinopse da Home e o Filtros+ do app leem esse campo.
     const SELOS_AUTO = [
+        ['Novelinhas', /\bnovelinhas?\b|\bmini\s*-?(dramas?|novelas?|s[eé]ries?)\b|\bshort\s*-?dramas?\b|\bmicro\s*-?dramas?\b|\bvertica(l|is)\b/i],   // 📱 tela de celular, em pé
         ['Doramas', /\bdoramas?\b|\b[kcjt]-?dramas?\b|\bdrama\s*(coreano|asi[aá]tico|chin[eê]s|japon[eê]s)/i],
         ['Novelas', /\b(tele)?novelas?\b|\bsoap\b/i]
     ];
     const SELOS = SELOS_AUTO.map(x => x[0]);
     function seloDoGrupo(g) { for (const [nome, re] of SELOS_AUTO) if (re.test(String(g || ''))) return nome; return ''; }
     function seloDe(c, envio) {
+        const daFicha = (c && c.ficha && c.ficha.selo) || (c && c.fichaSerie && c.fichaSerie.selo);   // 🖼 Ficha manda por cima
+        if (daFicha) return daFicha === 'nenhum' ? '' : daFicha;
         const porGrupo = envio && envio.selosGrupo && envio.selosGrupo[grupoDe(c)];
         if (porGrupo) return porGrupo === 'nenhum' ? '' : porGrupo;
         const fixo = String((envio && envio.selo) || '').trim();
@@ -1519,6 +1522,7 @@
                 if (pref && pref.fundo && o.bannerThumb) o.bgImg = 'banner';
                 // 🖼 ficha arrumada à mão (a da série vale para todos os episódios; a do item manda por cima)
                 const f = Object.assign({}, c.fichaSerie, c.ficha);
+                if (f.selo) { if (f.selo === 'nenhum') delete o.subcat; else o.subcat = f.selo; }   // 🏷️ selo escolhido na Ficha
                 if (f.capa) o.thumb = f.capa;
                 if (f.banner) o.bannerThumb = f.banner;
                 if (f.previa) o.previewThumb = f.previa;
