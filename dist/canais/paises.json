@@ -5,12 +5,12 @@
    "codigo": "BR",
    "nome": "Brasil",
    "bandeira": "🇧🇷",
-   "total": 7,
+   "total": 24,
    "idiomas": [
     "Português"
    ],
    "categorias": {
-    "Filmes e Séries": 7
+    "Filmes e Séries": 24
    },
    "json": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/br.json",
    "m3u": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/br.m3u"
