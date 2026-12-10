@@ -285,6 +285,28 @@
    "language": "Português"
   },
   {
+   "title": "Jesus",
+   "added": "2026-12-10",
+   "logo": "https://images.metroimg.com/2020/05/04210141/jesus_logo_record.jpg",
+   "studio": "canais/br/jesus",
+   "url": "https://ribeirotv.ddns.net/ffhls?url=https://ribeirotv.ddns.net/live-api/media-channel-api/ffalconLive/v1/693bd7bc2df9f443e2855c2d/1920x1080/video.m3u8",
+   "group": "Novela",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Malhação Fast",
+   "added": "2026-12-10",
+   "logo": "https://image.tmdb.org/t/p/original/dCp8dUhAGX4MaIVfjfkB75HD5O6.png",
+   "studio": "canais/br/malhacao-fast",
+   "url": "https://amg00716-globo-amg00716c4-lg-br-9615.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg00716-globo-malhacao-lgbr/cb7d3e167b766f8dcec33f6c86a716a1d1503684573ad7633aa95ec672c31d5383eff791e71aea3d0abd248d2448314e5a79c311c07d13d3d772fe583c75127c879fbb7288841308e4d912237cb32e0359af5a13827751248eef4c59b707df086d9955ba0f2c50af8f4b9b041094ca53d75d01b19fbe1019e38e92ad776086ff1be7a7f12c188d2ef8e24d62a53575e5957a9df5d4d85341f07a45765f8180721cce27a6e098a7e03efc15eb370817117c96bf4992dc51b9e0eb03529f643a4a5102a8fbcbb01f4ee63d23569bae9fe8859e93215897e7099bcdb77115d2cb9e12d87d072f3aae/147/1920x1080_6046040/index.m3u8",
+   "group": "Novela",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
    "title": "MovieSphere",
    "added": "2026-12-10",
    "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2112f7942be7a7bf3f4b41e082cee2b8.webp",
@@ -302,6 +324,28 @@
    "studio": "canais/br/netmovies",
    "url": "http://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8",
    "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Novelissima",
+   "added": "2026-12-10",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Novelisima_logo.png",
+   "studio": "canais/br/novelissima",
+   "url": "https://ribeirotv.ddns.net/ssai-api/global-adinsertion-api/hls/live/v2/12d72d1a2d184982808da4e7dc859aed/manifest_abr/f3a6f1a4-1c62-4a81-9d57-507cd6e958ee/946cafd578f628eba5b742ec27dd1e98/0.m3u8",
+   "group": "Novela",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Pluto Novelas",
+   "added": "2026-12-10",
+   "logo": "https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/featuredImage.jpg",
+   "studio": "canais/br/pluto-novelas",
+   "url": "http://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8",
+   "group": "Novela",
    "country": "BR",
    "countryName": "Brasil",
    "language": "Português"
@@ -460,6 +504,17 @@
    "studio": "canais/br/spark-luz-tv",
    "url": "https://d25usgadhphvwi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sr15nxkp06uk9/playlist.m3u8?ROGERIOTORRES",
    "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Tela Brasil TV",
+   "added": "2026-12-10",
+   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPOpKZlNg92f0oSO3uNN5Z64FUa6Q-I9Xm0A&s",
+   "studio": "canais/br/tela-brasil-tv",
+   "url": "https://stmv.webtvninjas.com.br/mailson6054/mailson6054/playlist.m3u8",
+   "group": "Novela",
    "country": "BR",
    "countryName": "Brasil",
    "language": "Português"

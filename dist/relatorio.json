@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T05:54:16.448Z",
+  "geradoEm": "2026-12-10T06:10:16.813Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -75,8 +75,8 @@
     },
     {
       "colecao": "canais",
-      "total": 45,
-      "publicados": 45,
+      "total": 50,
+      "publicados": 50,
       "erros": [],
       "avisos": [
         {
@@ -85,7 +85,7 @@
         }
       ],
       "porPais": {
-        "BR": 44,
+        "BR": 49,
         "MX": 1
       }
     },
