@@ -11,5 +11,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864
 #EXTINF:-1 tvg-name="RunTime Romance" tvg-logo="https://raw.githubusercontent.com/mariosanthos/arquivos/main/runtime.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",RunTime Romance
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
+#EXTINF:-1 tvg-id="sonyemocoes" tvg-name="Sony Emoções" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a314b7e30030089dbb174ed79458610d.webp" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Sony Emoções
+https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Televisa" tvg-logo="https://logoeps.com/wp-content/uploads/2012/11/televisa-vector-logo.png" tvg-country="MX" tvg-language="Espanhol" group-title="Novela",Televisa
 https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8

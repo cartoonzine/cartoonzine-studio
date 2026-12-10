@@ -1,7 +1,7 @@
 {
   "projeto": "Cartoonzine Studio",
   "versaoStudio": "1.1.0",
-  "geradoEm": "2026-12-10T05:18:44.484Z",
+  "geradoEm": "2026-12-10T05:29:31.956Z",
   "baseUrl": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/",
   "colecoes": [
     {
@@ -106,7 +106,7 @@
       "nome": "Canais (TVzine)",
       "tipo": "canal",
       "app": "tvzine",
-      "publicados": 7,
+      "publicados": 8,
       "comErro": 0,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais.json",
@@ -118,7 +118,7 @@
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/paises.json"
       ],
       "porPais": {
-        "BR": 6,
+        "BR": 7,
         "MX": 1
       }
     },
