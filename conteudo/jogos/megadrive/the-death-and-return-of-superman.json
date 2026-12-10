@@ -4,13 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Death%20and%20Return%20of%20Superman%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Death%20and%20Return%20of%20Superman%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/cd2e789793c66812c812eabbb8639cbf.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-death-and-return-of-superman--capa-f6895e.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d33e104b12012e41cdfa8d254ec902e1.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6d70ce6a76432df607a25c6cbd486700.png",
+  "descricao": "Baseado inteiramente em uma série de quadrinhos, você inicia a aventura como Superman em uma batalha contra os Underworlders liderados por Clawster, após isso, Apocalypse aparece e acaba vencendo o Homem de Aço, deixando a cidade sem um salvador. A partir daí, teremos mais quatro personagens que conduzirão a história: O Superciborgue, O Erradicador, O Aço e o Superboy. Eles enfrentarão a horda de inimigos num total de dez fases de ação. O botão A desfere o golpe especial, o B ataca e o C salta. Pelo caminho existem itens especiais e muito inimigos querendo que Metrópolis caia nas mãos do crime.",
+  "ano": 1995,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "The Death and Return of Superman (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 262,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "f6895eb661289060ce1bf8ec6252dfbc",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "9e337f4eeb5382981f10fe482a654fcf",
+  "_ssMd5_caixa3d": "d8fd914c67fefa13ff25313ad4092e77"
 }

@@ -6,11 +6,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/d825a036484fb4fa90f578da31ff6779.png",
   "banner": "https://cdn2.steamgriddb.com/hero/b4b51f8efda3a70c3b76d43c190e3036.png",
   "logo": "https://cdn2.steamgriddb.com/logo/cc18611fd8c1391d28197e313425a37b.png",
+  "descricao": "Agora você poderá jogar o Show do Milhão, um dos maiores sucessos da televisão de todos os tempos, em sua casa direto de seu Mega Drive. Tudo isso com um realismo impressionante, e o que é melhor, sem precisar de um computador!\n\nNo Show do Milhão para Mega Drive, você irá responder perguntas dos mais variados temas. A cada pergunta que você acerta, você passa para uma próxima fase do jogo e ganha cada vez mais dinheiro. São ao todo 16 perguntas para que você chegue no arrisca tudo. A última pergunta do jogo, que vale 1 milhão de reais!\n\nCaso você não saiba ou esteja em dúvida sobre a resposta correta você pode pular a pergunta, ou ainda pedir auxílio das cartas, dos convidados ou das placas, igualzinho ao programa da TV.\n\nVocê ainda conta com a voz digitalizada do próprio Silvio Santos, para que seu jogo fique ainda mais parecido com o original e um repertório de 1000 perguntas que garantirão muitas horas de diversão para você e sua família.\n\nShow do Milhão é baseado em um programa de TV brasileiro de mesmo nome, apresentado por Silvio Santos, um famoso apresentador de TV brasileiro e proprietário do SBT, um dos maiores canais de TV do Brasil.\n\nShow do Milhão é basicamente um jogo de perguntas e respostas, com 16 perguntas divididas em três blocos de cinco perguntas cada, mais a pergunta de um milhão. Cada pergunta tem 4 alternativas, das quais apenas uma está certa. O jogador ganha um prêmio em dinheiro para cada resposta correta. Se ele decide parar em uma determinada pergunta, ele ganha metade do prêmio das perguntas. Se ele adivinhar errado, ganha um quarto do prêmio. Mas as regras são diferentes para a última pergunta: se ele adivinha errado, ele perde todo o dinheiro que ganhou durante o jogo. Se ele parar, leva metade do prêmio, como de costume.\n\nO jogador também pode pular perguntas até três vezes. Se ele pular uma pergunta, outra com o mesmo prêmio é exibida. Ele também pode pedir ajuda, que vem em três maneiras diferentes: cartas, placas e convidados.\n\nSe o jogador escolher a ajuda das cartas, ele deve escolher uma das três cartas embaralhadas (K, A, 2 e 3), cada uma correspondendo à quantidade de escolhas erradas que serão removidas da tela (o K significa nenhuma remoção).\n\nSe o jogador escolher as placas, os jogadores (neste caso, simulados) ajudam, uma tela que mostra a porcentagem de jogadores que adivinham cada resposta aparecerá (no programa de TV, muitos jogadores participam a cada noite, trocando de lugar).\n\nSe o jogador escolher a ajuda dos convidados, três convidados darão suas suposições na resposta, e você pode ir por suas suposições ou não (no programa, aqueles convidados eram estudantes universitários).",
+  "ano": 2001,
+  "generos": [
+    "Quiz"
+  ],
   "versao": "Brasil",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Show do Milhao (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 18429,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "e7998c662987f9ea6911ed2deefb32b3",
+  "_ssMd5_caixa3d": "796aef52d5ed5ac700deb8274ab12f62"
 }

@@ -1,12 +1,27 @@
 {
-  "nome": "Real Bout - Fatal Fury Genesis",
+  "nome": "Real Bout Fatal Fury Genesis",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Real%20Bout%20-%20Fatal%20Fury%20Genesis%20(WR).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/347e6fe061e7fa01aff215ad37716b4e.jpg",
+  "descricao": "Real Bout Fatal Fury Genesis é um port homebrew feito por fãs do clássico arcade de 1997 da SNK, Real Bout Fatal Fury Special. O jogo cabe em um enorme espaço de cartucho de 40 Megabits (5 Megabytes) para acomodar recursos de alta qualidade. Ele inclui os modos padrão Arcade, Survivor, Versus, Training (apresentando um estágio de grade único) e um modo Conquest. Devido aos limites de cartucho do Sega Genesis em comparação com as placas de arcade, algumas modificações foram feitas. O port de Genesis reduz a lista de 19 para 9 personagens principais (excluindo lutadores como Andy Bogard, Duck King e Tung Fu Rue). Ele inclui as versões EX de Terry, Joe, Mai e Blue Mary, ao lado da variante Omega de Wolfgang Krauser. Para manter as coisas inéditas, o desenvolvedor adicionou um estágio personalizado totalmente novo apresentando Hattori Hanzo da série Samurai Shodown da SNK. As lutas são restritas a um único plano 2D (removendo o sistema de saltos de cenário em múltiplos planos dos jogos originais).",
+  "ano": 2024,
+  "generos": [
+    "Luta"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Real Bout - Fatal Fury Genesis (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 539186,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_caixa3d": "8a7220d815a02ff73f10458763530da4"
 }

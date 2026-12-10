@@ -1,14 +1,31 @@
 {
-  "nome": "Sparkster - Rocket Knight Adventures 2",
+  "nome": "Sparkster",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sparkster%20-%20Rocket%20Knight%20Adventures%202%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b8c9ba18585f1cbb8e2847095e30a07e.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sparkster--capa-556be0.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0c623d74b1a1273f07895abcb0fb6f3d.png",
+  "descricao": "O rei Gedol e seus asseclas trouxeram perigo e destruição ao mundo de Sparkster. Nosso herói, munido de seu jetpack, precisará encarar o desafio em oito fases de tirar o fôlego. Os lagartos não darão sossego ao nosso herói, que nessa aventura ainda precisará coletar seis espadas douradas durante as fases para aumentar significativamente seus poderes e, assim, acessar o verdadeiro final da aventura.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Sparkster - Rocket Knight Adventures 2 (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 219,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "556be0fd0ec3bc6fc21520f2eeaf7fbb",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "86e6b46e0d1f1d01cc22bfa847a7c53c",
+  "_ssMd5_caixa3d": "ed2e29fcee916928954b1d57ae4e78b8"
 }

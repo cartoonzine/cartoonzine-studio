@@ -1,14 +1,31 @@
 {
-  "nome": "T2 - Terminator 2 - Judgment Day",
+  "nome": "Terminator 2 : Judgment Day",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/T2%20-%20Terminator%202%20-%20Judgment%20Day%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5cb09584a3aca37e09a08720c501b6a1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--terminator-2-judgment-day--capa-f55f20.png",
   "logo": "https://cdn2.steamgriddb.com/logo/be35d08cf3ef6f114e9935f6d72c49fa.png",
+  "descricao": "O Exterminador do Futuro 2 fez grande sucesso nas bilheterias do mundo todo e o Mega Drive não ficou de fora da festa. Nesse jogo de ação, você controla o ciborgue Exterminador T-800 com a incumbência de proteger o jovem John Connor, alvo do perigoso Exterminador T-1000 que veio do futuro para acabar com sua vida antes que John consiga formar a resistência. Você está equipado com sua poderosa arma e precisa avançar pelas fases eliminando os inimigos um a um.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "T2 - Terminator 2 - Judgment Day (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 131,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "f55f200d9fa49571ffe0d6676a892abb",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "429fe4bc3be811b897fc33eeb8b16bd1",
+  "_ssMd5_caixa3d": "fdfd1533329bddf64d9ed6483af0622e"
 }

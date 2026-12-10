@@ -1,15 +1,36 @@
 {
-  "nome": "Tecmo Super Bowl 3 - Final Edition",
+  "nome": "Tecmo Super Bowl III : Final Edition",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20Bowl%203%20-%20Final%20Edition%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ed4515728a3aa0a609460e47cfbe5a51.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl-iii-final-edition--capa-cf775b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/bdf1d800c8ff8398731ac27f60d7de91.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/dc90ccf23b2b02344a6f79592dd1e241.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl-iii-final-edition--previa-958043.png",
+  "descricao": "A Tecmo propagandeou que a versão Final Edition se tratava de sua sexta versão anual da série Super Bowl (presente nos games desde 1989, com Tecmo Bowl no NES). O jogo traz as 30 equipes pertencentes à NFL com todos os jogadores mais uma vez. É possível criar o seu próprio talento e fazer história nos campos. Novas animações estão disponíveis para colocar você dentro do jogo. Os efeitos sonoros ganharam mais vida e novamente poderemos encarar partidas na chuva, na neve e com tempo ensolarado.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Tecmo Super Bowl 3 - Final Edition (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 664,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "cf775bcbe90d50d9c07f2339fad79558",
+  "_ssMd5_previa": "958043c95a9ac1e5134af9fa1260b795",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "e603d5c5e1d5960e56f7eba036d407f6",
+  "_ssMd5_caixa3d": "cc9eadf34cad221fa42ef22a8c5a94ca"
 }

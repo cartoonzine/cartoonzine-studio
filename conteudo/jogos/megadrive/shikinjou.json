@@ -4,10 +4,27 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shikinjou%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/8f5bc8246a50af55b07b06077b9a2139.png",
+  "descricao": "O desafio do Shanghai é o mote nesse jogo. Você precisa formar pares com as peças para que elas desapareçam e desobstruam a passagem. A intenção do jogo é fazer o protagonista mover as peças sempre para frente na direção para a qual está caminhando, assim ele consegue chegar até a saída, geralmente nos cantos da tela. Essa versão trouxe como novidade a possibilidade de jogar no multiplayer em rede via Mega Modem pelo serviço Sega Meganet do Japão.",
+  "ano": 1991,
+  "generos": [
+    "Jogo de tabuleiro Asiático",
+    "Mahjong"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Shikinjou (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 18461,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "4d8d86f03bd7f7c03935b1578f749f0b",
+  "_ssMd5_caixa3d": "599df5ba89947da0fb98248c0907a086"
 }

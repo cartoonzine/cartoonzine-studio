@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Raiden%20Trad%20(JP%20-%20US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e5c3c6bb343ea20bd45547d185eb21c3.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--raiden-trad--capa-7aed37.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d4876889b3cda3d24e5b7cd6ccfb93f1.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/e4975f4a4b48593bae064581a28005b5.png",
+  "descricao": "Estamos no ano de 2029. O mundo é atacado por estranhos seres de outro planeta que ameaçam acabar com a raça humana.\nAssustados, os diversos países resolver unir suas forças para tentar deter os inimigos. Os melhores cientistas mergulham em pesquisas e analisam os destroços dos aviões inimigos que foram atacados. O resultado é a criação de una incrível nave bombardeira com poderes jamais vistos ou imaginados!\n\nEntretanto, somente uma pessoa conseguirá pilotar uma nave tão potente e sofisticada: VOCÊ! Ela está pronta para decolar então, coloque os seus nervos no lugar e enfrente este grande desafio, pois o mundo agora depende de RAIDEN TRAD!",
+  "ano": 1993,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Raiden Trad (JP - US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 587,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "7aed375b04b713153922909aa0161908",
+  "_ssMd5_cartucho": "8dc2a6331425b39995493e1017f1dc32",
+  "_ssMd5_caixa3d": "d955c56edea54901c0cc707d3c2fb85c"
 }

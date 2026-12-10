@@ -5,13 +5,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tetris%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tetris%20(US)%20(Genesis%20Mini).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4ea8982596915ae3bf5e9dc46e17222c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tetris--capa-bd98b5.png",
   "banner": "https://cdn2.steamgriddb.com/hero/7bf570282789f2798b7d6c1714e63ce9.png",
   "logo": "https://cdn2.steamgriddb.com/logo/08fcb5ead4e963a6f0bbdbc971f4a3ee.png",
+  "descricao": "Vindo diretamente dos arcades da própria Sega, Tetris ganharia uma versão caseira para o Mega Drive no ano de 1989, mas o acordo de licença com a Nintendo impediu que o cartucho chegasse às lojas. Estima-se que ao menos 10 cartuchos foram produzidos. O esquema de jogo é derivado da criação de Alexey Pajitnov ainda na União Soviética, no ano de 1984. A jogabilidade envolve posicionar os blocos para que formem uma linha de um lado ao outro do poço, para que ela suma e você precisa eliminar todas as linhas, evitando que os blocos subam até o limite superior.",
+  "ano": 1989,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Queda"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Tetris (JP) (Mega Drive Mini).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 68,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "bd98b50f310feaf240c0aff83c20342f",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "2d62af769b8b84c58073597d2544b7f1",
+  "_ssMd5_caixa3d": "52bb3292e29a592ea4cab2bf365d4e56"
 }

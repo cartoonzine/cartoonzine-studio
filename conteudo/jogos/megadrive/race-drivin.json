@@ -1,16 +1,33 @@
 {
-  "nome": "Race Drivin",
+  "nome": "Race Drivin'",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Race%20Drivin%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9aeef86c4bba2ad78bbe011fc5d7816b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--race-drivin--capa-90ebaf.png",
   "banner": "https://cdn2.steamgriddb.com/hero/a43ede972e14aede485ac33ce6ecd881.png",
   "logo": "https://cdn2.steamgriddb.com/logo/91b3abebde0a7a99c3942b9bd3060cc2.png",
+  "descricao": "Saindo diretamente dos arcades para a sua sala de estar, Race Drivin' coloca o jogador no controle de três carros, podendo encarar o desafio em quatro pistas. O estilo de visão é em primeira pessoa, o que pode dificultar para algumas pessoas no início. A missão é chegar ao final da corrida no menor tempo possível. No painel do seu carro, você tem a possibilidade de ver a velocidade alcançada, a temperatura do carro, o nível de óleo, os giros do motor e a gasolina.",
+  "ano": 1993,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Race Drivin (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 713,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "90ebaf06674b3be548b1c40295469b01",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "20fe7a02b2930334dda6cabb62de0d00",
+  "_ssMd5_caixa3d": "ac57dfd51788094a4897735aa1b5ea58"
 }

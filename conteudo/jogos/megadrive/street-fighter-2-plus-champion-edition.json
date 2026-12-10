@@ -1,17 +1,34 @@
 {
-  "nome": "Street Fighter 2 Plus - Champion Edition",
+  "nome": "Street Fighter II' : Special Champion Edition",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Street%20Fighter%202%20Plus%20-%20Champion%20Edition%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Street%20Fighter%202%20Plus%20-%20Champion%20Edition%20(JP)%20(Virtual%20Console).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6b55f00da01b1282c17d91c7760d2df9.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--street-fighter-ii-special-champion-edition--capa-a3d4bd.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f6f154417c4665861583f9b9c4afafa2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/9b5977b4521e5e48a8ef03ae73c4112d.png",
+  "descricao": "Tudo começou em um simples campeonato de artes marciais. Mas simples não é uma palavra correta para os lutadores que participavam deste torneio. Eram os doze melhores do mundo, e tinham uma coisa em comum: um forte motivo para lutar. O mais cruel deles é M. Bison, o primeiro do ranking e o pior vilão de todos, responsável pela morte do maio amigo de Guile. Sagat tem como objetivo a vingança contra Ryu, causador de sua cicatriz. E. Honda quer provar que o sumô é a mais poderosa forma de luta. Chun Li quer vingar a more do pai. Assim são os doze monstros das lutas, com seus golpes e estilos próprios. O objetivo: a vitória! São 24 Mega de ação constante! Nos mais diversos locais do mundo você poderá jogar a incrível Champion Edition ou o super veloz Hyper Mode. Encare o Group Battle Mode, onde você monta sua equipe com estas feras e enfrenta qualquer adversário em torneios eliminatórios exclusivos para o Mega Drive! Prepare-se, tudo o que você sempre pensou a respeito de jogos de luta acaba de passar por uma revolução: Special Champion Edition!",
+  "ano": 1993,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Street Fighter 2 Plus - Champion Edition (JP - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 57,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "a3d4bd0c803d4c9028f71cc6b7aebb55",
+  "_ssMd5_cartucho": "35d8597a2a40ad54785bf714c34dfd75",
+  "_ssMd5_caixa3d": "32b5cae65d401da7f9fb250cad465b11"
 }

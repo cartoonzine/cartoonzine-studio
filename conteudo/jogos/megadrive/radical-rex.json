@@ -4,14 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Radical%20Rex%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Radical%20Rex%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6a764ea3984527a58430d4b3e9b22850.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--radical-rex--capa-5fade7.png",
   "banner": "https://cdn2.steamgriddb.com/hero/987b817caf9443a64771fecd43472229.png",
   "logo": "https://cdn2.steamgriddb.com/logo/45fc0eb58d18f3ebcb3de97a1962d741.png",
+  "descricao": "Você controla o próprio Radical Rex, um Tiranossauro Rex que precisa salvar o nosso planeta Terra e a sua namorada Rexanne de um poderoso feiticeiro chamado Sethron. O nosso herói consegue atingir seus inimigos com um poderoso rugido e também com uma espécie de sopro ardente. Você precisará encarar 10 estágios que variam entre florestas perigosas, cemitérios com espíritos assombrando o local, cavernas subaquáticas e até mesmo o interior de um dinossauro gigante.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Radical Rex (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 545,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "5fade739c2b024604e8419acfd6210d6",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "75567df769b512036c225221edd6622d",
+  "_ssMd5_caixa3d": "e16ee9522722e461b95fbc90752156c2"
 }

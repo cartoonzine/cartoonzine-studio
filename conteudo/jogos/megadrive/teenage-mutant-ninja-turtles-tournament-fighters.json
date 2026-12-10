@@ -1,16 +1,34 @@
 {
-  "nome": "Teenage Mutant Ninja Turtles - Tournament Fighters",
+  "nome": "Teenage Mutant Ninja Turtles : Tournament Fighters",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Teenage%20Mutant%20Ninja%20Turtles%20-%20Tournament%20Fighters%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Teenage%20Mutant%20Ninja%20Turtles%20-%20Tournament%20Fighters%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e78b5e4fed0d3fb2c3ab313c8eabd578.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--teenage-mutant-ninja-turtles-tournament-fighters--capa-bcda7d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/0d76cc6238e9e8f92aa5cca763a8c334.png",
   "logo": "https://cdn2.steamgriddb.com/logo/131e5e456501e46069e0c2778320e419.png",
+  "descricao": "Baseado nos quadrinhos e na série animada, a Konami não perdeu tempo e levou as Tartarugas Ninja para combates um contra um no melhor estilo Street Fighter II. A jogabilidade foi inspirada nos jogos de luta contemporâneos tanto nos botões como nos movimentos dos golpes especiais: temos um botão de soco, um de chute e um de provocação. São oito lutadores à disposição: Leonardo, Donatello, Raphael, Michelangelo, Casey Jones, Ray Fillet, April O'Neil e Sisyphus, com três lutadores não selecionáveis, Triceraton, Krang's Android e Karai.",
+  "ano": 1993,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Teenage Mutant Ninja Turtles - Tournament Fighters (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 122,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "bcda7deeb62a87f4f6c483c84ddd8e0d",
+  "_ssMd5_cartucho": "5b3971d809c1304a1d4a956376117f4f",
+  "_ssMd5_caixa3d": "29a8af36fd85389d216a685d35d3a757"
 }

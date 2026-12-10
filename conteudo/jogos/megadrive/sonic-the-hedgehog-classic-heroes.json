@@ -1,16 +1,33 @@
 {
-  "nome": "Sonic the Hedgehog - Classic Heroes",
+  "nome": "Sonic Classic Heroes",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Sonic%20the%20Hedgehog%20-%20Classic%20Heroes%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/628c144ce3ba7496660a5e241f506865.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-classic-heroes--capa-3642ef.png",
   "banner": "https://cdn2.steamgriddb.com/hero/baa13e850c37d5eceedd26df330d3aeb.png",
   "logo": "https://cdn2.steamgriddb.com/logo/84ff24bff0006a50c19f73b614388650.png",
+  "descricao": "Sonic Classic Heroes é uma ROM hack para o Sega Mega Drive que é o resultado de uma colaboração entre flamewing e ColinC10, combinando seus respectivos hacks Sonic 2 Heroes e Sonic 1 and 2. É, portanto, uma única ROM que oferece todas as campanhas de Sonic the Hedgehog e Sonic the Hedgehog 2, sozinho ou em conjunto; e permite ao jogador jogar com vários personagens como Sonic, Tails e Knuckles. O hack é nomeado devido à capacidade de controlar uma equipe de personagens, que é uma reminiscência do jogo 3D Sonic Heroes.\n\nO hack é baseado na engine do Sonic 2, que foi aprimorado tanto pelo flamewing quanto pelo ColinC10 para ter novos recursos. Estes incluem: vários elementos de jogabilidade do Sonic 3 & Knuckles, como escudos elementais e habilidades específicas dos personagens; a habilidade de salvar progresso, pontuações, etc. para o SRAM (algo raramente implementado em Sonic 2, como o outro exemplo notável sendo o Sonic 2 Delta do Esrael); várias correções de bugs e melhorias na mecânica dos jogos originais; e muitos outros recursos, implementados e planejados.",
+  "ano": 2013,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 3,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic the Hedgehog - Classic Heroes (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 143285,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "3642ef3843c414f2f76a45e9da372e7b",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "19a7d87e9abfa71fefbb384f0ff1f3f3",
+  "_ssMd5_caixa3d": "d4e9713fd720a9bad7257a1c9c06d0ca"
 }

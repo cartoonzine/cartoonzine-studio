@@ -4,12 +4,30 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20NBA%20Basketball%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20NBA%20Basketball%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/bc89f34cb8ad95f55668fa58d69168f1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-nba-basketball--capa-0e454e.png",
   "logo": "https://cdn2.steamgriddb.com/logo/05f0cc36e41080795a7f23cf91fc6dcd.png",
+  "descricao": "O Tecmo Super NBA possui equipes reais (todos os 27 times contemporâneos) e uma lista de jogadores reais (mais de 320). Um ou dois jogadores podem competir em temporadas regulares, reduzidas ou curtas, ou jogar um jogo de exibição. Os elementos esperados de basquete estão presentes tais como substituições, penalidades, roubos e bloqueios, tempo limite, prorrogações.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Tecmo Super NBA Basketball (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 447,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "0e454e361d87261e507eabdf03a048ef",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_caixa3d": "cb29b79e77339d6fa955b47f51f035a3",
+  "_ssMd5_cartucho": "551c0249f41138e6e6b48b876daea2eb"
 }

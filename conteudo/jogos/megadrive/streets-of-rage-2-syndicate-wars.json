@@ -1,16 +1,33 @@
 {
-  "nome": "Streets of Rage 2 - Syndicate Wars",
+  "nome": "Streets of Rage 2",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Streets%20of%20Rage%202%20-%20Syndicate%20Wars%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/be4fc8968b453e72b5e246cfddf8d968.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--streets-of-rage-2--capa-e69a21.png",
   "banner": "https://cdn2.steamgriddb.com/hero/16b3c684e83d985bb7b493cf75bbb145.png",
   "logo": "https://cdn2.steamgriddb.com/logo/7bab7650be60b0738e22c3b8745f937d.png",
+  "descricao": "Streets of Rage 2 é a continuação de Streets of Rage, sendo que seu enredo basicamente conta que no passado os jovens ex-policiais Axel Stone, Adam Hunter e Blaze Fielding comemoravam a vitória contra o sindicato criminoso, após um ano de sua queda. Axel virou guarda costas e Blaze agora trabalha como professora de dança, porém Adam resolve se juntar novamente a polícia e passa a morar numa pequena casa junto com seu irmão mais novo.\r\n\r\nUm dia Axel recebe um telefonema desesperado de Eddie &quot;Skate&quot; Hunter (também conhecido como Eddie &quot;Sammy&quot; Hunter) dizendo que ao chegar na pequena casa, ela estava toda revirada e destruída. O desaparecimento de Adam marca o começo do pesadelo, em poucos dias o sindicato estava de volta às ruas, agora totalmente renovados e com muitos novos lutadores criminosos, desde ninjas armados até mesmo motociclistas que arremessam bombas.\r\n\r\nAxel contacta Max, seu velho amigo; Blaze e Sammy (Skate), e decidem se unir para destruir novamente a organização criminal do sindicato, resgatar Adam e restabelecer a ordem e a paz.",
+  "ano": 1992,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Streets of Rage 2 - Syndicate Wars (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 20,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "e69a2117c85927024ce6959f24c70789",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "bbb26ecf730263bca82f78dcd3158be3",
+  "_ssMd5_caixa3d": "147d545360860a0c0cfd2891d9b81b22"
 }

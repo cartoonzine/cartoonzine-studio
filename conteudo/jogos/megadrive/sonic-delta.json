@@ -1,16 +1,31 @@
 {
-  "nome": "Sonic - Delta",
+  "nome": "Sonic Delta Reloaded",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Sonic%20-%20Delta%20(US).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/869ca63a0c033f0529cb6119cd931f1f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/5c17e55d19592cb32d6605056e4b3770.png",
   "logo": "https://cdn2.steamgriddb.com/logo/800c9bd3a709bbdc9bfc4c508b3c2757.png",
+  "descricao": "Sonic 2 Delta é uma série inovadora de ROM hacks do famoso membro da cena Sonic, Esrael Neto, que restaura várias fases e elementos protótipos para o Sonic the Hedgehog 2 para o Sega Mega Drive. Vários recursos do Sonic 2 Delta, comuns em toda a série, apesar da existência de várias versões/ramificações do hack, incluem o uso de arte e música dos betas e Sonic the Hedgehog e a reimplementação de badniks que foram removidos do jogo final. A ordem de fases do Sonic 2 Delta também é semelhante à ordem original pretendida, em vez da usada na versão final. Esta versão do hack, que é a principal, é intitulada Sonic 2 Delta e foi baseada no protótipo de Simon Wai, antes que a versão 0.24 transferisse a base de código para a 'revision 2' do Sonic 2 do Sonic Classics.",
+  "ano": 2021,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic - Delta (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 154209,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10"
 }

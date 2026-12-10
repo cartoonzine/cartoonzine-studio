@@ -6,11 +6,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/8401d8c4c2704237f32756b8b4c128fd.png",
   "banner": "https://cdn2.steamgriddb.com/hero/7916236b2d58d04babe57b5e2c082c24.png",
   "logo": "https://cdn2.steamgriddb.com/logo/f3a1e7532ec0f3ef7467454fe1a59d70.png",
+  "descricao": "Sega Sports 1 é uma compilação para o Sega Mega Drive contendo três jogos esportivos de Mega Drive lançados anteriormente. É semelhante a outras compilações do Mega Drive - Mega Games 1, Mega Games 2, Mega Games 3, Sonic Classics, etc. O Sega Sports 1 só foi lançado na Europa em 1995.\r\n\r\nComo algumas outras compilações da Sega (Master Games 1, Sega Ages: Volume 1), nunca houve um &quot;Sega Sports 2&quot;.\r\n\r\nJogos incluídos:\r\nSuper Monaco GP (rotulado como &quot;Super Monaco&quot;)\r\nWimbledon Championship Tennis (rotulado como &quot;Wimbledon&quot;)\r\nUltimate Soccer",
+  "ano": 1995,
+  "generos": [
+    "Compilação"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 8,
   "fundoImagem": "banner",
   "_romArquivo": "Sega Sports 1 (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1170,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "f0f24e5f860828e060bd69adcc570d06",
+  "_ssMd5_caixa3d": "28e0939f5449d146ea6651967938e5d7"
 }

@@ -3,14 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rings%20of%20Power%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1614b7a5686ac4060b487eca6ef8f31b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rings-of-power--capa-b41fff.png",
   "banner": "https://cdn2.steamgriddb.com/hero/9aa9953a766c6d636bbd879b8abaa2c2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/a9687ef36ab1ff9792e93d3455541c8b.png",
+  "descricao": "A Naughty Dog mundialmente conhecida nos dias atuais já teve seus momentos de glória no 16 bits da Sega. Em Rings of Power, você precisa conduzir seis poderosos magos que precisam encontrar os Anéis do Poder para livrar seu reino de poderosos demônios. A aventura acontece no estilo RPG e vai conduzir o jogador através de batalhas contra dinossauros e através de explorações, onde você poderá velejar em um navio pirata e voar em cima de um dragão. O jogo conta com mais de 100 feitiços disponíveis para conseguir cumprir seu objetivo.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Rings of Power (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 294,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "b41fff671fb1ca48c4b947841b146154",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "4f42ff356dc5153409464d62244c1361",
+  "_ssMd5_caixa3d": "7246443d7e3721f8182dc6e8db254b23"
 }

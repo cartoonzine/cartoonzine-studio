@@ -1,16 +1,35 @@
 {
-  "nome": "Splatterhouse Part 3",
+  "nome": "Splatterhouse 3",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Splatterhouse%20Part%203%20(JP%20-%20KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/bbd76d786b621dc3792e8a410042668c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--splatterhouse-3--capa-41de44.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ba2e23ec594dd73918b7a5e949bc4889.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b78f81d5bdfed3168c472b237f37b43a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--splatterhouse-3--previa-601e5c.png",
+  "descricao": "Já faz um tempo desde a fuga em Splatterhouse 2 e Rick está lentamente recuperando sua sanidade. À noite, ele ainda é assombrado por pesadelos do lugar. Rick se casou com Jennifer e eles têm um filho, David. No capítulo final desta trilogia de terror, Rick descobre que uma entidade chamada The Evil One raptou seus amados membros da família. Ele não tem escolha a não ser usar a máscara demoníaca com os poderes sobrenaturais para salvar Jennifer e David da Splatterhouse infestada de demônios.\n\nO terceiro título da série baseia-se na jogabilidade de seus antecessores. O jogo consiste em seis níveis consecutivos em uma enorme mansão. Em uma corrida contra o tempo, você tem que limpar os demônios de cada sala e encontrar o caminho mais rápido para a área do chefe. Depois de limpar uma sala, você pode usar um mapa no jogo para decidir a rota mais rápida. As melhorias no segundo título incluem a movimentação entre salas em múltiplas direções, múltiplos finais baseados em seu desempenho, movimentos especiais para Rick e gráficos mais nítidos.\n\nAinda tem um tema de terror e mantém o mesmo nível de violência e violência. Você pode coletar armas como um bastão de baseball com esmagamento de crânio, um machado e blocos de cimento. Se você for derrubado, um fantasma tentará pegar sua arma e soltá-la em outro cômodo da casa. Outros itens colecionáveis ??incluem vidas extras, carne saudável ou orbs. Esses orbes constroem um medidor de energia. Após a conclusão, você tem a capacidade de se transformar em um mutante berserk por um curto período de tempo. As cenas apresentam atores reais que representam os personagens.",
+  "ano": 1993,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Splatterhouse Part 3 (JP - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 194,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "41de445693fab45f42e8276d4544dd6a",
+  "_ssMd5_previa": "601e5cb2945e356fed1bb0f50f4133f2",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "8630bbd2428633f02866a125fab341a3",
+  "_ssMd5_caixa3d": "cc5ae0c3273a2c64d8b3cd173daa37fc"
 }

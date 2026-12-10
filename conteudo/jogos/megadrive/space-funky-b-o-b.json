@@ -1,14 +1,32 @@
 {
-  "nome": "Space Funky B.O.B.",
+  "nome": "B.O.B.",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Space%20Funky%20B.O.B.%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3c9e842f5f848e42dbbd705b6ef78f01.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--b-o-b--capa-97da4c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/dd3a54601e970e901811f4372eddfa14.png",
+  "descricao": "B.O.B. é um robô adolescente em seu primeiro encontro, e seu pai diz para ele estar de volta às 23h com o foguete da família intacto ou então ele nunca irá dirigir novamente... mas ao longo do caminho, ele se confunde com uma placa de fim de caminho e bate de frente em um guarda asteróides, caindo em um lugar estranho (a primeira fase) em um cinturão de asteróides hostil, e agora deve lutar no caminho de volta (com a ajuda de uma nova arma).\r\nGuie B.O.B através de um jogo colorido com os inimigos mais estranhos que você já viu, para encontrar um foguete novo para chegar em casa...",
+  "ano": 1993,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Space Funky B.O.B. (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 184,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "97da4c08c63392aab5ad1d8ee5c299b8",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "0532bbd94e4b4f050bac7da4ebddf4ef",
+  "_ssMd5_caixa3d": "713763c5d6f5059f191b8d274f340b6c"
 }

@@ -5,14 +5,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Hang-On%20(JP%20-%20US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Hang-On%20(WR)%20(Sega%20Smash%20Pack%202).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4ddf4a515fa3574e1022a2970870f454.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-hang-on--capa-8da017.png",
   "banner": "https://cdn2.steamgriddb.com/hero/a843614335162ccd4b657efdc8f3e636.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/303807c0c0db7db426d7b6d2081a276f.png",
+  "descricao": "Contagem regressiva para grandes emoções. SUPER HANG ON espera por você em atemorizantes corridas que garantem acelerar a sua máquina. Você correrá contra o tempo, percorrendo caminhos através de quatro continentes diferentes. Não há vibração melhor do que o ronco dos escapamentos quando se impõe um ritmo forte, em sincronismo com sua rapidez em pilotar. Há mais prêmios do que uma simples bandeira quadriculada. Dinheiro é um deles, e poderá ajudá-lo a transformar sua motocicleta numa máquina formidável. A glória da vitória não pára aqui. É uma exaustiva corrida contra o relógio, onde você corre por puro prazer. Apanhe seu capacete, vista-se e mostre a sua coragem, pois é hora de arrancar para ser o rei do asfalto. As oportunidades o aguardam, mas primeiro você deve provar que é fera! Dê a partida e prepare-se para vencer!",
+  "ano": 1991,
+  "generos": [
+    "Corrida, Pilotagem",
+    "Corrida de moto em 3ª pessoa"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Super Hang-On (EU) (Rev-A).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 114,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "8da017e48367d4508897e861e86c3c12",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "d0f35c35e378a5c203bdb4a75270c047",
+  "_ssMd5_caixa3d": "b6fb650a403e952d6ef95f430795c245"
 }

@@ -1,15 +1,33 @@
 {
-  "nome": "Rockman - Mega World",
+  "nome": "Mega Man : The Wily Wars",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rockman%20-%20Mega%20World%20(JP)%20(Mega%20Drive%20Mini).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rockman%20-%20Mega%20World%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c1a19a1f3c50dee579d8b7fdbcd63b1d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mega-man-the-wily-wars--capa-9913b2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/823840e9b6a2d39447db218c69612fcd.png",
+  "descricao": "Depois de ter falhado tantas vezes e visto seus planos frustrados pelo Mega Man, o Dr. Wily decide, usando a tecnologia do Escumador do Tempo, que ele roubou há relativamente pouco tempo, construir sua própria máquina do tempo. Dr. Wily se teletransporta para o passado restaurando todos os seus robôs derrotados e começa a causar o caos alterando o passado. Dr. Light, preocupado que Wily finalmente completará suas ambições, apressadamente faz uma máquina do tempo experimental para Mega Man, que é enviado ao passado e tem que reviver as primeiras 3 guerras que o Dr. Wily causou e restaurar a continuidade do tempo.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Rockman - Mega World (JP) (Mega Drive Mini).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 151,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "9913b2ccaf015f5dfe4189370aebda42",
+  "_ssMd5_cartucho": "5d43e01916c22545c758ba2a51194b9c",
+  "_ssMd5_caixa3d": "39c63d150dc622849703b7122825947b"
 }

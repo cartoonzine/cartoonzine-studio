@@ -3,13 +3,33 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Adventures%20of%20Rocky%20and%20Bullwinkle%20and%20Friends%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/29560e4e8223124a2aedbff6f3f7e622.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-rocky-and-bullwinkle-and-friends--capa-1f1d03.png",
   "banner": "https://cdn2.steamgriddb.com/hero/055860724af49231ea65db2f4e0beb47.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0f89678746cb637c0ed1c809ed11e16f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-rocky-and-bullwinkle-and-friends--previa-4f2941.png",
+  "descricao": "Parece que a vida soprou a favor de Bullwinkle quando ele descobre que é o Conde de Moosechester. O alce vai precisar da ajuda de seu amigo Rocky, o esquilo, para ir de Minnesota nos Estados Unidos até Abominable Manor, na Inglaterra, para conseguir sua pequena fortuna de herança. A ação envolve atravessar as fases e para isso Bullwinkle consegue quebrar pedras com seus chifres e lançar frutas que ele recolhe pelo caminho. Já o esquilo Rocky, pode voar e atacar os inimigos com seu golpe especial. Ambos só precisam tomar cuidado com os vilões Boris e Natasha, que farão de tudo para a dupla não chegar ao seu destino.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "The Adventures of Rocky and Bullwinkle and Friends (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 588,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "1f1d031c9218669a6de0a16dcfa6425e",
+  "_ssMd5_previa": "4f294174916373c1ec1e49e875aa7aed",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "1a7cff800fb68ea9388a5ec2c2344ead",
+  "_ssMd5_caixa3d": "f86fa55693ac10cf52aa2672a054c638"
 }

@@ -7,11 +7,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/c93618deffad09b5327534af45699cd3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6dcb66034aed7493a93ef9b231ecaf14.png",
   "logo": "https://cdn2.steamgriddb.com/logo/aa00165fed22acf7b3370d43ab14a4aa.png",
+  "descricao": "Pulseman é um herói elétrico que foi criado para combater o crime cibernético. Combate a gangue &quot;galaxy&quot; ao longo de 7 estágios com cerca de 50 níveis. Pulseman é melhor descrito como uma fusão entre a jogabilidade de Sonic the Hedgehog e Mega Man na forma de jogar.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Pulseman (JP) (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 210,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_cartucho": "d6170940026d0625dd8b04e37e61face",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_caixa3d": "a985b367252bacae53cf129d0a7a1da8"
 }

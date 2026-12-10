@@ -1,15 +1,33 @@
 {
-  "nome": "Sonic and Knuckles + Sonic - The Hedgehog 2",
+  "nome": "Sonic & Knuckles + Sonic The Hedgehog 2",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20and%20Knuckles%20%2B%20Sonic%20-%20The%20Hedgehog%202%20(WR)%20(Rev-A).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/274bc976f40f515d28d1db0ebfd438b3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-e-knuckles-sonic-the-hedgehog-2--capa-355221.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4579da10f367382f6c82a034cac778ad.png",
   "logo": "https://cdn2.steamgriddb.com/logo/99cb44f8f5bb2427ae078ed73b3977d8.png",
+  "descricao": "Knuckles the Echidna in Sonic the Hedgehog 2 (ou simplesmente Knuckles in Sonic 2) é um jogo de plataforma resultado da junção do Sonic & Knuckles com o Sonic the Hedgehog 2 usando a exclusiva tecnologia de &quot;lock-on&quot; do cartucho. Como o nome sugere, este jogo é essencialmente idêntico ao Sonic the Hedgehog 2 com a exceção de Knuckles the Echidna estrelando como o personagem principal e Sonic the Hedgehog e Miles &quot;Tails&quot; Prower não são jogáveis no jogo.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic and Knuckles + Sonic - The Hedgehog 2 (WR) (Rev-A).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1184,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "3552215dfb21b63a0b1b2331b06b7b42",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_caixa3d": "2ff1b7841183f0d41b8c026a4c97ba29",
+  "_ssMd5_cartucho": "e05ded27afa1fa584fdc76efe3cbabbd"
 }

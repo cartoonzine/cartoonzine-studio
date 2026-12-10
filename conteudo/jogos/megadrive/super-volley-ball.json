@@ -1,14 +1,33 @@
 {
-  "nome": "Super Volley Ball",
+  "nome": "Super Volleyball",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Volley%20Ball%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4cb4ba066c1ba7d98331bbd5a40371f4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-volleyball--capa-313da9.png",
   "logo": "https://cdn2.steamgriddb.com/logo/bf13edef2b4a35c3eca7c5a5849d2c05.png",
+  "descricao": "Esquente a torcida com um saque &quot;Viagem ao fundo do Mar&quot;, ou com uma largada na segunda bola ou com uma violenta cortada na cara de seu adversário. Super Volleyball vai fazer você suar na linha de saque, enquanto espera o apito do juiz. A movimentação é tão real que você vai sentir como se seus próprios punhos estivessem batendo na bola, e fazendo-a voar!! Deixe o ritmo hipnotizante do jogo tomar conta de você, a medida que você der seus saques, correr e voar para dar uma cortada rasante que vai deixar seu adversário com a cara no chão. Defenda seu placar com bloqueios precisos, manchetes ou mergulhos para salvar a bola antes que ela atinja o chão. Escolha a melhor formação para o seu time. com defensores, atacantes e um levantador. Seja o técnico de alguns dos melhores times do mundo, como China, Brasil, Itália, Unido Soviética e outros quatro países. Faça as substituições que achar convenientes, e ajuste a velocidade da bola à medida que sua habilidade aumentar. Vibre junto com o ataque quando este fizer um ponto. Grite com a defesa se o ponto for do adversário. E fique sempre de olhos abertos... Seus oponentes são espertos e cheios de truques. Esteja preparado para tudo. Será que você tem fôlego para aguentar este desafio?",
+  "ano": 1991,
+  "generos": [
+    "Esporte",
+    "Estratégia",
+    "Esporte / Voleibol"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Super Volley Ball (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 393,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "313da9a240898ab8353dbbeb8046f872",
+  "_ssMd5_cartucho": "79cef08af62fce52f7228a8bd8d7604c",
+  "_ssMd5_caixa3d": "390f5084a104f12fe1e1a5fc7f1e89d8"
 }

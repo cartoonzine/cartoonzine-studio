@@ -6,13 +6,33 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Monaco%20GP%20(WR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Monaco%20GP%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/cae88add236e564ada9e586962a04a49.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-monaco-gp--capa-ba413b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2defa0c94e4f29a7ff9d7e4a3afaa6f7.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/7184ecb74b5367f397de499f59bf37d0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-monaco-gp--previa-74f776.png",
+  "descricao": "Super Monaco GP leva você para as pistas mais alucinantes do circuito da Fórmula 1. Escolha a transmissão de seu carro. Treine um pouco com pilotos automáticos, que serão seus rivais nesta competição, onde os carros usarão as 4 marchas, ou vá em busca da vitória pilotando uma máquina quentíssima de 7 marchas. Olhe pelo espelho retrovisor e veja seus adversários comerem poeira. O Cockpit detalhado mostra todos os instrumentos necessários para que você tenha total controle do carro. A imagem da pista mostra a posição dos outros pilotos, para que você trace sua estratégia. Você conhecerá 16 pistas do circuito internacional, e correrá com os melhores pilotos do mundo. Aqueça seus pneus fazendo o balé da Fórmula 1, e entre pra valer nesta prova de velocidade, habilidade e domínio das pistas.",
+  "ano": 1990,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Super Monaco GP (JP - US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 263,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "ba413b7b48febc45582c260384a6884a",
+  "_ssMd5_previa": "74f776842988286af747c31d86d30f7f",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "f1c29f37b78809f69be7c4f602f82116",
+  "_ssMd5_caixa3d": "4e3931467fa98abfcc14b0dc15e0e661"
 }

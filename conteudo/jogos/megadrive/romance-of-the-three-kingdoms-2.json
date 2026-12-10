@@ -1,16 +1,34 @@
 {
-  "nome": "Romance of the Three Kingdoms 2",
+  "nome": "Romance of the Three Kingdoms II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Romance%20of%20the%20Three%20Kingdoms%202%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f1d4201a9bed88071e79081c91170193.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--romance-of-the-three-kingdoms-ii--capa-c019c6.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2c6944695be1003e29d489d250501596.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/121d4c973d204e73a2ca95616451f49e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--romance-of-the-three-kingdoms-ii--previa-da16c1.png",
+  "descricao": "A história em Romance of the Three Kingdoms II relata uma China totalmente fragmentada. A missão no jogo é escolher entre o viril Liu Bei, o cruel Cao Cao ou outra personalidade histórica da reunificação da república da China. A ação acontece no gênero estratégia, onde cada passo precisa ser meticuloso. É necessário destruir certos inimigos e se aliar a outros para conseguir expandir seu domínio e sua influência através do povo. O controle da China estará em suas mãos, assim como as responsabilidades que isso acarretará dentro do jogo.",
+  "ano": 1992,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "megadrive",
   "fundoImagem": "banner",
   "_romArquivo": "Romance of the Three Kingdoms 2 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 714,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "c019c66c44de1cf7b9e36a49a24d68cd",
+  "_ssMd5_previa": "da16c1791353ab059913650aaa9ca89a",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "01f7f5b614bbb395f025d998e38da1a7",
+  "_ssMd5_caixa3d": "4f7283b2ad316f5f7a106a58f5bb89fb"
 }

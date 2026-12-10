@@ -1,17 +1,35 @@
 {
-  "nome": "Sonic - Compilation",
+  "nome": "Sonic Classics",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Compilation%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Compilation%20(US%20-%20EU%20-%20KR)%20(Rev-A).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2efeb41a1a7085a1dbd469c4895ac23e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-classics--capa-01975b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/fc1f8ede36fb77f2de1f89ca3990e92a.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/f775ec264c01adf8189da19ec86676fe.png",
+  "descricao": "Sonic Classics compila três jogos da série Sonic the Hedgehog em um cartucho. Eles são:\n\nSonic the HedgehognnSonic the Hedgehog 2nnDr. Robotnik's Mean Bean Machine\n\nCada um dos três jogos tem o mesmo controle de suas versões separadas. Os jogos são selecionados a partir de um menu, no entanto apenas um jogo pode ser jogado por vez. Além disso, mesmo que Sonic the Hedgehog 2 esteja neste cartucho, não é possível para este jogo se juntar com Sonic & Knuckles e liberar Knuckles the Echidna.",
+  "ano": 1997,
+  "generos": [
+    "Plataforma",
+    "Compilação"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic - Compilation (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 18435,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "01975b688c19f1a81e45c2e42cb56e29",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "6ad0a3c3e3c456cb099bb992094744d1",
+  "_ssMd5_caixa3d": "500130e7f72a92ba5b046cc44d18f0ef"
 }

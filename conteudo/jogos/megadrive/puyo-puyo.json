@@ -6,11 +6,28 @@
   "capa": "https://cdn2.steamgriddb.com/grid/80d066c42f2ae18584651636980dfb40.png",
   "banner": "https://cdn2.steamgriddb.com/hero/5e876bfea81a39e42e3019fe17303d52.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5c4673bce4320da5b54cf78055e59098.png",
+  "descricao": "Este é um quebra-cabeça de peças em queda, Puyo Puyo foi originado no sistema MSX e mais tarde transformado em uma versão  de arcade. Pegue quatro puyos da mesma cor tocando um ao outro para fazê-los desaparecer. Se mais puyos da mesma cor estiverem conectados, eles também desaparecerão. Este jogo pode ser jogado simultaneamente por dois jogadores para um jogo competitivo. Impeça seu oponente fazendo várias combinações de puyo.",
+  "ano": 1992,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Queda"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Puyo Puyo (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 243,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "9786d83a8dfc1e6b8a69552c6e2ccfb1",
+  "_ssMd5_caixa3d": "d3c9562cbc970e84b0ea7230dfbe203b"
 }

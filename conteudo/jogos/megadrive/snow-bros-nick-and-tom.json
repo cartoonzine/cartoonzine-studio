@@ -1,16 +1,33 @@
 {
-  "nome": "Snow Bros. - Nick and Tom",
+  "nome": "Snow Bros. Nick & Tom",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Snow%20Bros.%20-%20Nick%20and%20Tom%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6486c9913b6c656e32153ed8899ba058.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--snow-bros-nick-e-tom--capa-2cba0f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2629dcd904a0f19b9f07427ece23f83b.png",
   "logo": "https://cdn2.steamgriddb.com/logo/704e1619fc6b7a122d65c5eec0248768.png",
+  "descricao": "Os irmãos Nick e Tom precisam sair ao resgate de duas princesas que foram raptadas por um inescrupuloso demônio. Os heróis terão que atravessar 50 fases e só poderão se defender atirando flocos de neve nos inimigos, que irão se transformar em bolas de neve e basta rolá-los contra os outros para conseguir derrotá-los. Existem diversos power-ups espalhados pelo cenário, que aumentarão o poder do personagem. A cada dez fases superadas, o chefão do local irá aparecer para desafiar os nossos heróis.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Snow Bros. - Nick and Tom (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 583,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "2cba0f85c689f68167114e80835b32b1",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "952d2b9d39588693534904d5e644e762",
+  "_ssMd5_caixa3d": "43684c24b93bc2835a39998db5579854"
 }

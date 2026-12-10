@@ -4,14 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Saturday%20Night%20Slammasters%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Saturday%20Night%20Slammasters%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/073ab04d69b5fdd93ac5433643a3b357.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--saturday-night-slammasters--capa-9df4bc.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2b45eff9c8b89150444adfeb1802a86b.png",
   "logo": "https://cdn2.steamgriddb.com/logo/a19c477ad72b23bf84cb5dddd8b75e9e.png",
+  "descricao": "Saturday Night Slam Masters pegou para si o esquema de jogo de Street Fighter II e o colocou nos ringues de luta livre. São dez personagens no total, que diversificam satisfatoriamente o estereótipo de lutadores da categoria. Temos a presença especial de Mike Haggar (antes dele se tornar o prefeito de Metro City) na busca pelo título da categoria e se tornar o novo mestre da Associação Profissional de Luta Livre da Capcom. Esse port do Mega Drive traz como novidade o modo DeathMatch, onde as cordas dos ringues são eletrificadas, tudo para deixar a luta ainda mais emocionante.",
+  "ano": 1994,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Saturday Night Slammasters (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 608,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "9df4bc9a988903368d1aecd90ffcc56b",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "7c2bd07f60177c238f8356d1f53731c5",
+  "_ssMd5_caixa3d": "2b11b27a07de7c28b65bb60041593663"
 }

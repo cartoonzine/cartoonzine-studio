@@ -1,16 +1,36 @@
 {
-  "nome": "Roger Clemens MVP Baseball",
+  "nome": "Roger Clemens' MVP Baseball",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Roger%20Clemens%20MVP%20Baseball%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/96a6263420190a040da7c5d3dd04f5a7.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--roger-clemens-mvp-baseball--capa-acc47d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/7c9c098a1245c88bc958d35974a831a4.png",
   "logo": "https://cdn2.steamgriddb.com/logo/9a068fa8969065348525823b28ed43f2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--roger-clemens-mvp-baseball--previa-2f9dc3.png",
+  "descricao": "Você poderá jogar ao lado da estrela Roger &quot;The Rocket&quot; Clemens, um dos melhores arremessadores da história da MLB (Major League Baseball), no Mega Drive. O jogo traz gráficos avançados que retratam perfeitamente o calor da partida e destacam as principais jogadas. Os efeitos sonoros somados às trilhas musicais possuem qualidade para você se sentir em sua sala de estar acompanhando uma partida de basebol pela TV.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Roger Clemens MVP Baseball (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 702,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "acc47d82086adae05896c915e9ae3b53",
+  "_ssMd5_previa": "2f9dc323069c09cd48c7b19cf2eeb777",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "15779416abbb189ac6fc53b0607270c4",
+  "_ssMd5_caixa3d": "546a6e1b9e9b8c1275b28a6c0bd32d96"
 }

@@ -1,14 +1,32 @@
 {
-  "nome": "Shanghai 2 - Dragons Eye",
+  "nome": "Shanghai II : Dragon's Eye",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shanghai%202%20-%20Dragons%20Eye%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d4d076507c26f1f8a0a291a76c6f5175.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--shanghai-ii-dragon-s-eye--capa-1f2788.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3ca1be4235700f3b74751a141456d764.png",
+  "descricao": "Com mais de 3 mil anos de história, o popular quebra-cabeça aportou nessa versão de Mega Drive no ocidente. O shanghai requer astúcia e parcimônia em seus movimentos. A missão do jogador é limpar o quadro. É preciso escolher a melhor formação no modo básico para depois desafiar o grande Dragon's Eye na batalha final.",
+  "ano": 1994,
+  "generos": [
+    "Jogo de tabuleiro Asiático",
+    "Mahjong"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Shanghai 2 - Dragons Eye (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 731,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "a4ca0d30f4d69317ed1b3a7c90a398ff",
+  "_ssMd5_caixa3d": "79cd0bb5cad59194d021e8a035fcceb9",
+  "_ssMd5_capa": "1f278882b236eb644973bba36c42b2ac"
 }

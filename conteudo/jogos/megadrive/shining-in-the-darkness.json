@@ -5,14 +5,33 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shining%20in%20the%20Darkness%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shining%20in%20the%20Darkness%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d65c63693338bc9fcb684a23eb0d9dcd.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--shining-in-the-darkness--capa-756f5c.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e904831f48e729f9ad8355a894334700.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/2046e4fc6f92ae6657d213cc0590d2d7.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--shining-in-the-darkness--logo-5c0356.png",
+  "descricao": "Dê um fim às diabólicas forças do Sol Negro e restaure a paz no reino encantado de Thornwood. Procure pelas poderosas Armas da Luz e enfrente selvagens criaturas que vagam na escuridão do Labirinto.\nSomente sua habilidade e astúcia de guerreiro podem ajudá-lo a passar no teste dos Anciãos e fazer com que você se torne um Cavaleiro da Luz.\nVocê estará sozinho e terá que se virar usando armas, escudos, armaduras, magias e outros objetos para salvar a princesa e o reino numa emocionante aventura medieval.\nA perspectiva em primeira pessoa coloca você dentro da aventura.\nImagens panorâmicas e cinematográficas incríveis.\nUm jogo com 8 Mega de memória e bateria para salvar todos os seus passos.\nUma calorosa recepção.\nDescubra as últimas novidades do reino.\nExtermine as hordas de monstros em um labirinto com 9 níveis.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG",
+    "RPG Medieval"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Shining in the Darkness (US - EU) (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 90,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "756f5cef08011c8e40b52686ea7f46fd",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_logo": "5c0356dc4a297aa55bd7ba7d4af87921",
+  "_ssMd5_cartucho": "db89cffc920d6a4ebeb8924e100b289d",
+  "_ssMd5_caixa3d": "be45bca97b23dd536d3b6c1abd887284"
 }

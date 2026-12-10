@@ -1,17 +1,34 @@
 {
-  "nome": "Spider-Man X-Men - Arcades Revenge",
+  "nome": "Spider-Man & X-Men : Arcade's Revenge",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spider-Man%20X-Men%20-%20Arcades%20Revenge%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spider-Man%20X-Men%20-%20Arcades%20Revenge%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/052e92ca31906a5506d18a5b3337d541.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--spider-man-e-x-men-arcade-s-revenge--capa-1f7958.png",
   "banner": "https://cdn2.steamgriddb.com/hero/03c9565f4e1fb79af34ca742ac3e1db2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/05d4d1064a3f35425953bef00657d133.png",
+  "descricao": "O Homem-Aranha e os membros do X-Men se uniram neste jogo de ação para lutar contra Arcade, que construiu um parque de diversões gigante com o único propósito de capturar e destruir os super-heróis. Você joga primeiro como Homem-Aranha, que vê os X-Men sendo sequestrados pelo Arcade e os segue. Depois de entrar no parque do Arcade, você pode optar por jogar como Homem-Aranha, Ciclope, Tempestade, Gambit ou Wolverine, cada um dos quais está preso em uma parte diferente do labirinto de armadilhas mortais de Arcade. Você deve libertar todos os cinco em segurança, usando suas diferentes habilidades enquanto derrota bandidos e chefes ao longo do caminho.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Spider-Man X-Men - Arcades Revenge (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 207,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "1f79588b449b2dbcb8fb30d6fcd0656f",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "18f2def704ecdadba33bf4efdf3216f8",
+  "_ssMd5_caixa3d": "4bdb5fbad4b1f731cc2276f5e7d285e7"
 }

@@ -4,13 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Thunder%20Blade%20(JP)%20(Launch%20Cart).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Thunder%20Blade%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e54a28de0ac334fbbdab13b0812eee23.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-thunder-blade--capa-a2a475.png",
   "banner": "https://cdn2.steamgriddb.com/hero/974ad829958458fe548220937a2eadaf.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/9f365ac1b27ce95a3f99bdcc68420756.png",
+  "descricao": "Como parte da Tropa de Operação da Força Aérea Especial, você precisa tomar o controle do incrível Super Thunder Blade para derrotar a guerrilha armada que tem como plano dominar o mundo. Felizmente Super Thunder Blade possui uma alta tecnologia. Remilitarizado com um corpo de liga metálica, ele vôa a 523 Km por hora e dispara 4.800 tiros por minuto. Apesar de você ter esta impressionante potência na ponta dos dedos, alcançar a base da guerrilha será um grande desafio, que poucos estão preparados para enfrentar. Você será atacado por terra mar e espaço, pelos aviões de caça Mig, por comandos de tanques e por submarinos nucleares. A única maneira de manter-se vivo é dominando o combate aéreo e descarregando precisamente os seus mísseis. O mundo depende de você, então faça este helicóptero dançar e acabe com todos estes inimigos!",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Super Thunder Blade (JP) (Launch Cart).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 214,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "a2a475bfedcde49cd35c8beba54aaf13",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "f9f86e3a6ddd026c11a464de89cb7776",
+  "_ssMd5_caixa3d": "1ab21b6c7420e989b76c70e7854741c4"
 }

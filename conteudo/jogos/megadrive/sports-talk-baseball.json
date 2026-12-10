@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sports%20Talk%20Baseball%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e6a64ac8020097475992a566db299828.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--sports-talk-baseball--capa-5f7fe6.png",
   "banner": "https://cdn2.steamgriddb.com/hero/360f28d8d8d026a5275b632b6320a9ba.png",
   "logo": "https://cdn2.steamgriddb.com/logo/bf8477749a831f29e143717eee7d7ff6.png",
+  "descricao": "Um jogo de basebol da Sega com os times oficiais e os jogadores reais da temporada de 1991. É possível disputar um campeonato completo, com até 162 jogos, mas, apesar disso tudo, o grande diferencial do jogo está no som: todas as partidas são narradas. Antes de cada arremesso, o narrador diz o número do rebatedor e a emoção em sua voz é condizente com o sucesso ou o fracasso da rebatida. O jogo é completamente narrado e mesmo as jogadas mais triviais são descritas de forma bastante precisa. Uma curiosidade: nos momentos mais empolgantes, o som da torcida chega a abafar a voz do narrador.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Sports Talk Baseball (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 752,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "5f7fe66d0dd76c95e49c849685f3a027",
+  "_ssMd5_cartucho": "2d608edccee42f7a08e9d6c4d0ff4224",
+  "_ssMd5_caixa3d": "46961b56ad8d9d766e62cdf06db7f997"
 }

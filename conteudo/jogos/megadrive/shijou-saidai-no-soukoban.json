@@ -1,16 +1,33 @@
 {
-  "nome": "Shijou Saidai no Soukoban",
+  "nome": "Shove It! ...The Warehouse Game",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shijou%20Saidai%20no%20Soukoban%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0ca1aaee9faff31cc7238d7cd0356678.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--shove-it-the-warehouse-game--capa-9919ae.png",
   "banner": "https://cdn2.steamgriddb.com/hero/b5cca6fc9303e3e9e3f7a31bd7d37e82.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b741a3e15ae217d692b1206047788d15.png",
+  "descricao": "O sonhador Stevedore trabalha ajeitando estoque em um depósito. Ele precisa empurrar as caixas, ou organizá-las, para conseguir ganhar uma graninha e - quem sabe - tornar seus sonhos uma realidade. Seu desejo não é dos mais simples: um carro vermelho de grife junto a uma namorada. A ação consiste em ultrapassar 10 níveis, num total de 16 estágios. O desafio do jogador é alocar perfeitamente as caixas sobre os locais de destino, mas isso só será possível quebrando muito a cabeça para encontrar os atalhos.",
+  "ano": 1990,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Shijou Saidai no Soukoban (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 623,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "9919aee8e9d4c38bb2f2e2ad24f9145c",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "aa8b24a967625651e18c7982dba10e97",
+  "_ssMd5_caixa3d": "d6ea824bdc1d439d4af0f6264dbac938"
 }

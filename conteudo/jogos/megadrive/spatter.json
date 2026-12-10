@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spatter%20(US%20-%20EU)%20(Genesis%20Mini%202).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5e22a696b092008e66219a95af62f8c5.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--spatter--capa-787db6.png",
   "banner": "https://cdn2.steamgriddb.com/hero/fb02bb5e227d3e7200adb766311df1b4.png",
   "logo": "https://cdn2.steamgriddb.com/logo/33407be4b5168f09b45b33b72739fedc.png",
+  "descricao": "O jogador controla Sanrin Sanchan, um garoto em um triciclo que coleta flores em um labirinto de estradas suspenso no céu. Para não ser encurralado, ele precisa desviar de inimigos como carros, robôs com hélice e tratores, podendo pular por cima deles em situações de aperto. Carros podem ser derrotados usando as cercas do cenário: se o jogador estiver do lado oposto, ao saltar contra a cerca Sanrin a usa como aríete e derruba o inimigo da fase. Já os robôs com hélice exigem outra tática: Sanrin deve bater em blocos espalhados, que avançam até colidir com outra parte do labirinto. Os tratores não podem ser destruídos e devem apenas ser evitados. Ao coletar todas as flores, a fase termina e o jogo avança. A cada três estágios, há uma etapa especial em que Sanrin entrega as flores a uma senhora numa cadeira de balanço na varanda, podendo coletar frutas para bônus; depois o ciclo retorna ao labirinto com novo fundo e dificuldade maior.",
+  "ano": 2022,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Spatter (US - EU) (Genesis Mini 2).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 481760,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "787db6776e4938cc2745470fbf68ab64",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "adbe7614f36c5c9743dd9be08d6058ed",
+  "_ssMd5_caixa3d": "1315ff732c93556814065097ec2c3c69"
 }

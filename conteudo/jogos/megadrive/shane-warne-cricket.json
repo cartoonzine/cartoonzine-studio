@@ -1,11 +1,27 @@
 {
-  "nome": "Shane Warne Cricket",
+  "nome": "Brian Lara Cricket 96",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shane%20Warne%20Cricket%20(AU).md"
   ],
+  "descricao": "Brian Lara Cricket '96 é uma versão atualizada de &quot;Brian Lara Cricket&quot; no SEGA Mega Drive. É basicamente o mesmo jogo, com sprites e listagens atualizadas.\r\n\r\nO jogo apresenta partidas internacionais, partidas do condado inglês (com 18 times) e 6 clássicas partidas históricas (de 1960 a 1994). Também estão disponíveis a competição da Copa do Mundo (com 12 times nacionais) e um Test Series. O jogo também possui um editor de times, backup de progresso salvo por bateria e um modo multiplayer de 1 a 4 jogadores.",
+  "ano": 1996,
+  "generos": [
+    "Esporte"
+  ],
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Shane Warne Cricket (AU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 108003,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_cartucho": "b71877c64784aeb60e0d400aeb87a280",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_caixa3d": "c345f1da8071b62290e00af24f87376d"
 }

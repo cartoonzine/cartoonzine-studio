@@ -25266,7 +25266,12 @@
    "versao": "Japão"
   },
   {
-   "title": "Yu Yu Hakusho - Gaiden (Japão)",
+   "title": "Yu Yu Hakusho Gaiden (Japão)",
+   "desc": "Indo pelo estilo &quot;adventure&quot;, a Nextech levou a turma de Yusuke Urameshi para o Mega Drive. Você precisa conduzir o time de heróis pela cidade na missão de descobrir monstros Youkai que estão espalhados e infiltrados pelas ruas, &quot;disfarçados&quot; de humanos. Ao encontrar o inimigo, a tela fecha no combate e você precisa se movimentar e apertar o botão para atacar. A ação envolve explorar locais, conversar com pessoas e encontrar esses invasores do Mundo das Trevas.",
+   "year": 1994,
+   "genre": [
+    "Aventura"
+   ],
    "added": "2026-12-07",
    "bannerlogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--logo-f39db4.png",
    "bgImg": "banner",
@@ -25276,8 +25281,9 @@
    "bannerThumb": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--banner-834cd5.jpg",
    "previewThumb": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--previa-6e6954.png",
    "console": "megadrive",
+   "players": 1,
    "core": "segaMD",
-   "nomeBase": "Yu Yu Hakusho - Gaiden",
+   "nomeBase": "Yu Yu Hakusho Gaiden",
    "regiao": "jp",
    "versao": "Japão"
   },

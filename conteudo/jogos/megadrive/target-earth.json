@@ -4,13 +4,33 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Target%20Earth%20(US%20-%20EU)%20(Switch%20Online).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Target%20Earth%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0e858b62c1ab4a7a495a4d48eded12b4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--target-earth--capa-a470f5.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6eb0ff909f213716054871d24d31057f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/2ae659bde981b0ad9c0f24835a8d1232.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--target-earth--previa-20db48.png",
+  "descricao": "Jogo de tiro espacial no futuro com a Terra sob ataque de robôs. Você é o piloto de um robô mech que pode andar nas superfícies do planeta ou voar no espaço. Existem dois tipos de níveis no jogo. Níveis de superfície ocorrem em planetas ou luas e permitem que o mech corra e pule para o final do nível enquanto luta contra inimigos, como em um jogo de rolagem lateral. Os níveis de espaço não têm gravidade e permitem que o mech se mova em qualquer direção. O mech pode ser equipado com uma grande variedade de metralhadoras, lasers e granadas.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Target Earth (US - EU) (Switch Online).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 540,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "a470f5e0a8b0088cf6f33b2ea7c7da05",
+  "_ssMd5_cartucho": "10bdc55db548bf7afcc87f715b972bdb",
+  "_ssMd5_previa": "20db485b5bb08dcf59e78066607333cd",
+  "_ssMd5_caixa3d": "9055853ffe6e7b4752f3dfc52a58b3ba"
 }

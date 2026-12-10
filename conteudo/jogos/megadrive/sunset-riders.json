@@ -4,14 +4,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sunset%20Riders%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sunset%20Riders%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8123fb007df403b1dfb263b3a5496d53.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sunset-riders--capa-d5cafe.png",
   "banner": "https://cdn2.steamgriddb.com/hero/0385463adce5f1040bb43d3ecfdc36c2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/21d58309d158bcb0e3e70a3827221e7c.png",
+  "descricao": "Em Sunset Riders, o que vale é caçar recompensas perseguindo os bandidos mais perigosos do velho oeste. Está em suas mãos a captura de Greedwell, Paco Loco, Chief Scalpen e Sir Richard Rose, mas eles não estarão sozinhos nessa empreitada que envolve desde pistoleiros a bandidos que roubam cavalos. A versão de Mega traz apenas dois personagens (Billy e Cormano) sendo possível andar e atirar ao mesmo tempo. O jogo conta com quatro capítulos divididos em duas fases cada e caso os jogadores decidam ver quem é o gatilho mais rápido do oeste, basta encarar o modo versus da aventura.",
+  "ano": 1992,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Sunset Riders (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 81,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "d5cafed2906a3130da167453c9a309a5",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "e4a4c27a9f4286676b0f4568dce9d82b",
+  "_ssMd5_caixa3d": "f706927eea0e08778f8bd96ce3930589"
 }

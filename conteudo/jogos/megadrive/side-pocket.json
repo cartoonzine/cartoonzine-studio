@@ -5,14 +5,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Side%20Pocket%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Side%20Pocket%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/24f1270b36e8601858c167ade6a6715f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--side-pocket--capa-ce44ee.png",
   "banner": "https://cdn2.steamgriddb.com/hero/81fa8ad16b19f8cd9091408b15570f14.png",
   "logo": "https://cdn2.steamgriddb.com/logo/ee7f18a35a02dc1e2e9ba29982dedbd3.png",
+  "descricao": "O objetivo principal é atravessar diferentes cidades dos EUA e alcançar as pontuações predeterminadas para seguir em frente. Mas lembre-se: você terá apenas 16 bolas e cada erro pode ser letal! O jogo também vem com modos para 2 jogadores com duas variantes: 2P Pocket Game (o modo tradicional) e 2P 9-Ball Game, onde a premissa é afundar 9 bolas antes que o outro jogador as faça primeiro. Se preferir, teste seu alvo no Trick Game ou até mesmo ouça sua música favorita no Jukebox. Após cada etapa concluída (e alguma sorte), uma fase de bônus aparecerá, assim como a chance de ganhar bolas extras. Você só precisará de um bom alvo no bloco de tacos!",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Sinuca"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Side Pocket (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 522,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "ce44eec78f16e7e26d163a2eb4fb6d38",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "617a40d22cbdee133cbc78491bca21e2",
+  "_ssMd5_caixa3d": "73503e84d82dfaea248ff1013704b6e1"
 }

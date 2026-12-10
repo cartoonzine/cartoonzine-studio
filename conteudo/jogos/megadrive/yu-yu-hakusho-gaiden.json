@@ -1,18 +1,23 @@
 {
-  "nome": "Yu Yu Hakusho - Gaiden",
+  "nome": "Yu Yu Hakusho Gaiden",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Yu%20Yu%20Hakusho%20-%20Gaiden%20(JP).md"
   ],
   "capa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--capa-dfa6df.png",
   "banner": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--banner-834cd5.jpg",
   "previa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--previa-6e6954.png",
+  "descricao": "Indo pelo estilo &quot;adventure&quot;, a Nextech levou a turma de Yusuke Urameshi para o Mega Drive. Você precisa conduzir o time de heróis pela cidade na missão de descobrir monstros Youkai que estão espalhados e infiltrados pelas ruas, &quot;disfarçados&quot; de humanos. Ao encontrar o inimigo, a tela fecha no combate e você precisa se movimentar e apertar o botão para atacar. A ação envolve explorar locais, conversar com pessoas e encontrar esses invasores do Mundo das Trevas.",
+  "ano": 1994,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "bannerOk": true,
   "bannerLogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--logo-f39db4.png",
   "_romArquivo": "Yu Yu Hakusho - Gaiden (JP).md",
-  "_nomeDoArquivo": true,
   "_ssMd5_capa": "dfa6df98707ccc437f8b83e0dd08239c",
   "_ssMd5_banner": "834cd50700d498f3f200b4f36ae434b0",
   "_ssMd5_cartucho": "4ad360337b0a9ebf00174f7fe810cb93",
@@ -26,5 +31,14 @@
   },
   "_estiloArtesEm": "2026-12-10T06:50:25.811Z",
   "_ssMd5_previa": "6e69540efd3d79a12da21bd5131ab310",
-  "_ssMd5_logo": "f39db4d89a03a82b92e2345f87b42c45"
+  "_ssMd5_logo": "f39db4d89a03a82b92e2345f87b42c45",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 490,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstiloJogo": "2026-12-10T06:50:25.811Z",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10"
 }

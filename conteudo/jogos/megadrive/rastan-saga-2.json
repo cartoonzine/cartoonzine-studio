@@ -1,14 +1,32 @@
 {
-  "nome": "Rastan Saga 2",
+  "nome": "Rastan Saga II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rastan%20Saga%202%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rastan%20Saga%202%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/82ef5a19b48788a6b8ba4fdc55c998af.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rastan-saga-ii--capa-30987b.png",
+  "descricao": "A &quot;Rastania&quot; era um local sagrado, no qual o templo sagrado, &quot;Skyscraper&quot;, subia para o céu. Diz-se que quem conquistar o &quot;arranha-céu&quot; governaria a &quot;Rastania&quot;. Um grupo malvado invadiu o &quot;arranha-céu&quot; e tentou torná-lo seu. Se a situação for deixada como está, o lugar acabaria sendo controlado pelo grupo perverso.\n\nRastan Saga 2 é a sequela de Rastan, contendo a mesma jogabilidade de hack-em '/ slash-em' que o original. Você é um guerreiro que precisa passar por vários níveis e tentar coletar pedras preciosas que só podem ser obtidas derrotando os chefes do final do nível. Coletar power-ups ao longo do caminho lhe concede vida extra ou armas melhores.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Rastan Saga 2 (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 550,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "30987b8b974d55452deb73a325b784d0",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "ec17200a621d02ac849deb6ca4163893",
+  "_ssMd5_caixa3d": "4a36abdcf61c4ab65570a2d05911b0a4"
 }

@@ -3,13 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sylvester%20and%20Tweety%20in%20Cagey%20Capers%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4e1d403e1a8a79758bada8eef057d453.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sylvester-and-tweety-in-cagey-capers--capa-2607ba.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d802a3e63c700493242d9d104389c7df.png",
   "logo": "https://cdn2.steamgriddb.com/logo/95616f3aeb1feb9c4afb8768c0997527.png",
+  "descricao": "Eu acho que vi um gatinho! Mas não é um gatinho qualquer. Ele é grande, atrapalhado e muito famoso. Esta fama já até ultrapassou os limites de sua terra natal, os EUA. Lá ele é conhecido como Sylvester. Mas provavelmente o conhece por outro nome... Frajola era o gato mais azarado do planeta. Era. Agora ele decidiu pedir ajuda a um profissional de movimentos rápidos e agilidade incomparável: você! Ele tem apenas nove vidas e conta com você para mudar o final deste incrível jogo que mais parece um desenho animado. Isso mesmo, um desenho como os da TV, com as mesmas cores e o mesmo tamanho dos personagens. Só que você estará no comando! O seu objetivo é capturar seu pequeno grande inimigo, o causador de seu problemas, e se possível, seu próximo almoço: Tweety para os americanos, ou Piu-Piu para os mais íntimos. Mas você terá muitos problemas, de uma vovó nada inofensiva, ao seu grande inimigo canino. E muitas aventuras!\nThat's All Folks! Ou melhor: por hoje é só, pessoal!",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Sylvester and Tweety in Cagey Capers (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 471,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "2607baf7486a85d1ca46193bc4a4013e",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "c61b3ef68852a04635ab7248dd6f7927",
+  "_ssMd5_caixa3d": "d18db33633161e836f5420778295985d"
 }

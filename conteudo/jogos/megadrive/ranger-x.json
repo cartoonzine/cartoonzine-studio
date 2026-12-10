@@ -5,14 +5,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ranger%20X%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ranger%20X%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8d488c7c06e27bb195a004e736c1e05c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--ranger-x--capa-f52f7b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/daef4108aa4d503e5236ca711dfc182c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/020fb369eaa0a6d8be9cbb9f8d52410f.png",
+  "descricao": "O Ranger X foi lançado bem tarde na vida do megadrive. Vindo de um desenvolvedor desconhecido, foi lançado com pouca propaganda, mas se tornou uma das melhores demonstrações do que o genesis/megadrive é capaz de fazer. O jogo é um shooter de rolagem lateral. Você controla um grande mech (robô). Apesar de controlar apenas o mech principal, o jogador pode atirar tanto para frente quanto para trás usando diferentes botões. O mech também pode usar seu pacote de foguetes para impulsionar o solo e pairar por um tempo curto. Os níveis não são necessariamente da esquerda para a direita (embora na maior parte, eles são) e o jogo é uma mistura interessante de jogo de plataforma e shoot-em-up.",
+  "ano": 1993,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Ranger X (US) (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 227,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "f52f7b7fd2ab119b75ec46b0a390743d",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "805c63bd8d273cb9a674f0b9916c607a",
+  "_ssMd5_caixa3d": "227b24728da787325ea7e34bf24bc27f"
 }

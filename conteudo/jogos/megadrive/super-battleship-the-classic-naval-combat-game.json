@@ -1,14 +1,33 @@
 {
-  "nome": "Super Battleship - The Classic Naval Combat Game",
+  "nome": "Super Battleship",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Battleship%20-%20The%20Classic%20Naval%20Combat%20Game%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/412fed84ddef2de6259d2af99baeee5f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-battleship--capa-fc34cc.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6997ddb1e5a92369327a9943ba02e5be.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-battleship--previa-ec0d3a.png",
+  "descricao": "O jogo de tabuleiro &quot;Batalha Naval&quot; colocava dois jogadores se enfrentando para descobrir quem destruiria a frota do rival. Tal ideia foi reaproveitada em Super Battleship e você poderá comandar a sua frota em uma batalha animada contra os adversários. O jogador consegue escolher diversas opções de armas e recursos de combate. Movimente sua tropa pelo mar e aguarde o inimigo se posicionar para lançar seu ataque. A jogabilidade é por turnos e o jogador consegue escolher diversas ações para vencer o combate no painel abaixo da tela.",
+  "ano": 1993,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Super Battleship - The Classic Naval Combat Game (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 561,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "fc34cc0af7e5b12a8cefcdb779b7cb93",
+  "_ssMd5_previa": "ec0d3aaf1b45360d1d24a02e69b031a5",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "111550fb0b3d72efa732dc3d5d0e65f4",
+  "_ssMd5_caixa3d": "25690fd8cb4cfaa0f3e3721cf885b397"
 }

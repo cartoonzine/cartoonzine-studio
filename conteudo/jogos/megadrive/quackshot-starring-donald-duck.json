@@ -6,14 +6,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/QuackShot%20Starring%20Donald%20Duck%20(WR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/QuackShot%20Starring%20Donald%20Duck%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/cb4247f0aeaad7529c8956f9b070f399.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--quackshot-starring-donald-duck--capa-ecfca5.png",
   "banner": "https://cdn2.steamgriddb.com/hero/5f0453f78909173a7ce2eb874d2a7f52.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5c528e25e1fdeaf9d8160dc24dbf4d60.png",
+  "descricao": "Quando o Pato Donald desenterrou aquele velho e empoeirado pergaminho, ele jamais poderia pensar no que estava por descobrir... &quot;Quack!&quot; - exclamou, &quot;um tesouro perdido!&quot;. Mas seu inimigo número 1, Bafo de Onça, estava à espreita e partiu também em busca da chave que abre a arca do tesouro. Agora, vence quem for o mais rápido! Eles terão que desviar de cactus e escorpiões, aventurar-se no deserto e na cidade. E o safado Bafo de Onça instruiu seu bando para ficar na cola de Donald, tentando atrapalhá-lo. Mas azar deles: vão ser recebidos com muitos desentupidores de pia! Donald não quis admitir, mas ele precisava da ajuda de seus espertos sobrinhos: Huguinho, Zezinho e Luizinho. Juntos, eles estarão nesta perigosa e atrapalhada expedição, na qual só está faltando você!",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Brasil",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "QuackShot Starring Donald Duck (WR) (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 27,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "ecfca5e58f4e8050d5fe5ef8dce6fd31",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "4804a35b49cd2f04e488764608733ca4",
+  "_ssMd5_caixa3d": "6218b505ca7f8b92a0c04b4245f15e40"
 }

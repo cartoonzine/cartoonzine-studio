@@ -1,14 +1,33 @@
 {
-  "nome": "Sangokushi 3",
+  "nome": "Romance of the Three Kingdoms III : Dragon of Destiny",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sangokushi%203%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/943f3580ebc4ef11b3b68024730683d7.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--romance-of-the-three-kingdoms-iii-dragon-of-destiny--capa-a8ad2b.png",
   "logo": "https://cdn2.steamgriddb.com/logo/103ac568e62fd31843941e865041a36f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--romance-of-the-three-kingdoms-iii-dragon-of-destiny--previa-ec31ea.png",
+  "descricao": "A dinastia Han conseguiu pacificar a China, mas infelizmente uma poderosa mancha escura caiu sobre o céu de Pequim. Você terá o poder em suas mãos para definir o que for preciso para a paz voltar a reinar. O jogador deverá expandir seus territórios e fortalecer seu exército de defesa. Os rivais estão escondidos, mas irão aparecer para reivindicar o seu lugar na história. Até oito jogadores poderão conquistar a China em seis cenários reais com 33 personalidades para escolha.",
+  "ano": 1993,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 8,
   "_romArquivo": "Sangokushi 3 (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 39849,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "a8ad2b195cef8c940f2b2b1e89e1844b",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_previa": "ec31eadfd5363eb3bf5c0d149da9fd0b",
+  "_ssMd5_cartucho": "0e3a944a298f7fe730b8c01051532693",
+  "_ssMd5_caixa3d": "2deb3c3d9710bbbb9220fea1f8ab5434"
 }

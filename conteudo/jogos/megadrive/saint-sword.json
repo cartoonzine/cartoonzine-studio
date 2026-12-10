@@ -4,14 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Saint%20Sword%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Saint%20Sword%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/35e4d72e4490afd1c04d0bba91922a6b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--saint-sword--capa-badb17.png",
   "banner": "https://cdn2.steamgriddb.com/hero/3dac889eedf559516f9f2f7d94367c0c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/9c3c1b7c631a0d22e34e64e50593cd96.png",
+  "descricao": "O demônio Gorgan novamente apareceu para dominar o mundo. Apenas um forte guerreiro que manja sua espada com habilidade poderá confrontar o tirano atravessando as fases e enfrentando esqueletos, dragãos, aves perigosas, entre outros animais demoníacos. Conforme você derrota os inimigos, o personagem irá adquirir novas habilidades que o tornarão muito mais forte e resistente aos ataques. Após encontrar a chave, uma setinha irá aparecer na tela indicando o local exato da saída, pois o jogo se trata de um grande labirinto.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Saint Sword (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 453,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "badb17b4f2ac91fd5ee875cf13f24c8b",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "b30e340be6c568f7ef006f1f567a011c",
+  "_ssMd5_caixa3d": "dd4064b0591664333d66eaf37869af76"
 }

@@ -4,11 +4,28 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/seaQuest%20DSV%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/seaQuest%20DSV%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4a6a97ec847e55f7ae5683197bd7471.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--seaquest-dsv--capa-70eaab.png",
+  "descricao": "Baseado na primeira temporada da série de TV com o mesmo nome, seu personagem é um oficial da UEO: The United Earth Oceans Organization. Você inicia o jogo em uma simulação de treinamento, que após sua conclusão garante sua transferência para a equipe DSV da SeaQuest, onde será solicitado que você execute as mesmas tarefas. Sua função principal é navegar com o navio de imersão profunda SeaQuest em torno do mapa submarino para várias &quot;áreas de missão&quot;, onde você será solicitado a usar os veículos a bordo para realizar alguma tarefa. Missões típicas incluem operações de resgate, desarmamento de explosivos submarinos, exterminação de inimigos e exploração. O dano à propriedade subaquática é deduzido do seu orçamento e a conclusão dos objetivos é concluída. O dinheiro deve ser usado para reabastecer armas e comprar veículos adicionais.",
+  "ano": 1995,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "seaQuest DSV (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 708,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "70eaab4cba423224249969e0da722598",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "15a68918fd1db260b7a231365e4a1e47",
+  "_ssMd5_caixa3d": "434c06bc16b24dea55fe5ba2f3a02fbd"
 }

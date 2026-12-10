@@ -1,17 +1,34 @@
 {
-  "nome": "Sonic and Knuckles + Sonic - The Hedgehog",
+  "nome": "Sonic & Knuckles + Sonic the Hedgehog : Blue Sphere",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20and%20Knuckles%20%2B%20Sonic%20-%20The%20Hedgehog%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20and%20Knuckles%20%2B%20Sonic%20-%20The%20Hedgehog%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/274bc976f40f515d28d1db0ebfd438b3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-e-knuckles-sonic-the-hedgehog-blue-sphere--capa-e7864a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4579da10f367382f6c82a034cac778ad.png",
   "logo": "https://cdn2.steamgriddb.com/logo/99cb44f8f5bb2427ae078ed73b3977d8.png",
+  "descricao": "Blue Sphere é um jogo secreto no cartucho de Sonic & Knuckles para o Sega Mega Drive, acessível ao anexar qualquer cartucho de Mega Drive (que não seja Sonic the Hedgehog 2 ou Sonic the Hedgehog 3) na entrada lock-on de Sonic & Knuckles. Blue Sphere é uma coleção de Special Stages no mesmo estilo e engine dos apresentados em Sonic the Hedgehog 3 e Sonic & Knuckles.\n\nO nome Blue Sphere vem do nome mostrado na listagem em Sonic Mega Collection e Sonic Mega Collection Plus.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic and Knuckles + Sonic - The Hedgehog (JP - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1183,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "e7864affade28a08a104ad5f04b3676d",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "ce42a391394098b9ec469bbb2d68af3f",
+  "_ssMd5_caixa3d": "988bb1f566b52b4a16a21002a9301851"
 }

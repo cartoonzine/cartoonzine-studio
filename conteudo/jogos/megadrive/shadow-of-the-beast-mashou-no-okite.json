@@ -1,16 +1,34 @@
 {
-  "nome": "Shadow of the Beast - Mashou no Okite",
+  "nome": "Shadow of the Beast",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shadow%20of%20the%20Beast%20-%20Mashou%20no%20Okite%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6895ba78e8ba648aee3455425dd6bae3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--shadow-of-the-beast--capa-cbebcf.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e98aebc54e5513e88b2014574d209255.png",
   "logo": "https://cdn2.steamgriddb.com/logo/d28c252abf26d8ffa69ad522c66b698e.png",
+  "descricao": "Embora muito jovem, Aarbron foi sequestrado e escravizado pelos Sacerdotes do Senhor dos animais. Ele cresceu com drogas feitas para destruir sua própria vontade e transformá-lo no Mensageiro da Besta, uma criatura poderosa que serve a Maletoth, o próprio Lord da Besta. Ele fez seu trabalho, até que um dia ele notou um homem prestes a ser sacrificado em um ritual, seu rosto desencadeando memórias antigas ... e quando a faca sacrificial desceu no corpo do homem, Aarbron reconhece o rosto. De seu pai.\r\nÀ medida que seu pai morre no altar, emergiram memórias de sua infância e passado atormentado nas mãos do Senhor da Besta, e quando os sentimentos de ódio sobre seus captores o dominaram, ele jurou vingança e fugiu do templo, conhecendo o caminho para vingar o seu Pai e redenção seria difícil.\r\n\r\nShadow of the Beast, um dos títulos mais populares da Psygnosis durante a era do computador de 16 bits é um platformer de rolagem lateral mais conhecido pelo uso de rolagem de paralaxe ao longo de gráficos exuberantes, uma partitura musical de David Whittaker, uma capa icônica de Roger Dean e O que muitos consideram uma jogabilidade implacável, equilibrando entre o &quot;muito desafiador&quot; e o &quot;impossível&quot;. O jogador tem que navegar por várias áreas cheias de inimigos e armadilhas, colecionar chaves e ativar disparadores do que abrir novas áreas ou dar a Aarbron os meios para superar um sub-chefe. O número de movimentos que o jogador tem à disposição é limitado: pato, salto e apenas dois ataques: soco e pontapé voador. Enquanto a maioria dos inimigos morre com apenas um hit, o jogador deve medir cada ataque com precisão. No entanto, existem também armadilhas de objetos que não podem ser destruídos, e estes exigem que o jogador salte, pique ou se mova de acordo com a seqüência. O jogador tem apenas uma vida com 12 pontos de vida que podem ser reabastecidos coletando alguns objetos escondidos no nível (como um local fora da rota ou um sub-megalito), o que também contribui para o nível de dificuldade.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Shadow of the Beast - Mashou no Okite (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 246,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "cbebcf7d3cf528656d648b8db7edcb7b",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "42af67954b1545f97ad6edab083dd794",
+  "_ssMd5_caixa3d": "8cff896ffc92b69a4079cf60999e13a2"
 }

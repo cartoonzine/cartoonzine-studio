@@ -1,16 +1,32 @@
 {
-  "nome": "Robot Battler",
+  "nome": "Robot Wreckage",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Robot%20Battler%20(JP)%20(SegaNet).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/299c0e6b8590408f55aa58c14252f6a5.png",
   "banner": "https://cdn2.steamgriddb.com/hero/9e6317bf53d92822bd5c36dd5cfab5e7.png",
   "logo": "https://cdn2.steamgriddb.com/logo/26a22624501118d7e3fc0c11e948d63a.png",
+  "descricao": "Robot Battler é um simples jogo de simulação de ação para o Sega Mega Drive, lançado exclusivamente no Japão através do serviço Sega Game Toshokan, onde o jogador constrói um robô e o coloca contra o outro. Ao construir seu robô, o jogador deve primeiro distribuir pontos para cinco estatísticas diferentes, e então também pode comprar armas e partes do corpo. Quando a configuração estiver concluída, é hora de ir para a batalha.\r\n\r\nO jogador controla diretamente o robô em batalha, movendo-o pela arena e atacando com suas armas (se houver alguma equipada). O uso das armas esgotará a energia do robô, embora o contato direto entre os dois robôs danifique ambos, e seja um ataque viável se a energia for esgotada. Se o robô do jogador for vitorioso, pontos de atributos adicionais e dinheiro são ganhos, e o jogador passa para a próxima luta.",
+  "ano": 1991,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Robot Battler (JP) (SegaNet).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1168,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_cartucho": "332dccc95105e48c07ab1787e7b4c747",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_caixa3d": "250bd677eb5c199e25d637a2d2d303fb"
 }

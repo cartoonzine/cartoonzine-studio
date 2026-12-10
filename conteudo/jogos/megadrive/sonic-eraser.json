@@ -1,16 +1,31 @@
 {
-  "nome": "Sonic - Eraser",
+  "nome": "Sonic Eraser",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Eraser%20(JP)%20(SegaNet).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/227bf180c11a736e50cf8cde600b4176.png",
   "banner": "https://cdn2.steamgriddb.com/hero/c54c06a5015e5b3670281eb32711221b.png",
   "logo": "https://cdn2.steamgriddb.com/logo/d645959cbc0d365520b54320c4266be1.png",
+  "descricao": "Sonic Eraser é um jogo de quebra-cabeça muito semelhante a Columns que apresenta o mascote da Sega Sonic the Hedgehog. Peças em arranjos diferentes caem em um poço; Se duas ou mais peças correspondentes tocam, elas desaparecem e as peças acima caem para tomar seu lugar. Existem quatro modos de jogo para um jogador:\r\n\r\nRound: Cada fase começa com peças já no poço. Existem várias peças verdes, que devem ser destruídas para terminar a fase.\r\n\r\nNormal: Um modo interminável padrão no qual a velocidade do jogo aumenta continuamente conforme as combinações são feitas.\r\n\r\nDoubt: Não aparecerão blocos de cor branca nas formações de queda, mas muitas vezes um bloco aleatório na formação mudará para um bloco branco depois que ele for colocado.\r\n\r\nBlock: Semelhante ao modo Normal, mas os blocos não cairão da formação até que uma combinação seja feita, permitindo combos impressionantes.\r\n\r\nEstes modos podem ser jogados em um ou dois jogadores simultâneos em campos separados. Há também um modo versus para um ou dois jogadores, em que a criação de uma combinação de três ou mais atacará o jogador adversário, o que faz com que ele perca o controle de suas peças por um curto período de tempo.",
+  "ano": 1991,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic - Eraser (JP) (SegaNet).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 291,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_caixa3d": "670af674c77518b6e0a5943c5bee80c7"
 }

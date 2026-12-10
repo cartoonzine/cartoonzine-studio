@@ -3,14 +3,33 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Socket%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6a899ac5339c4d5100e67bbeccb27f8f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--socket--capa-4565e1.png",
   "banner": "https://cdn2.steamgriddb.com/hero/28906041af66e9058de9fde01d54540d.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6e17975032144d7b4866b4953eb0ecab.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--socket--previa-a76393.png",
+  "descricao": "O herói Socket (ou Minute, na versão japonesa) é um viajante do tempo e precisa deter o perigoso Time Dominator. O jogo se inspira muito em Sonic, inclusive em sua velocidade, e coloca o pato viajante como um grande condutor de energia elétrica, o que explicaria a sua agilidade. A jogabilidade tem ênfase no estilo plataforma. Será necessário escapar de labirintos e explorar as fases em busca de itens.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Socket (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1181,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "4565e14bd91e7d05730608287402eb26",
+  "_ssMd5_previa": "a76393889660032616aee4c284a1314c",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "d53dc095cfb8ebd5a304cb03fb848c4e",
+  "_ssMd5_caixa3d": "9146f5c6311fea202b400f977360e9d5"
 }

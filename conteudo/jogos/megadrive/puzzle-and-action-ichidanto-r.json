@@ -1,13 +1,29 @@
 {
-  "nome": "Puzzle and Action - Ichidanto-R",
+  "nome": "Puzzle And Action - Ichidant-r",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Puzzle%20and%20Action%20-%20Ichidanto-R%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Puzzle%20and%20Action%20-%20Ichidanto-R%20(WR)%20(Sega%20Ages).md"
   ],
+  "descricao": "Puzzle & Action: Ichidanto-R é a segunda parte da série Puzzle & Action para o Mega Drive. Uma verdadeira salada de jogos nesse lançamento da Sega no mercado nipônico. A série Puzzle & Action, como o próprio nome sugere, coloca o jogador no caminho de diversos jogos curtos que irão testar suas habilidades motoras e sensoriais. Vinte novos minigames estão presentes, incluindo a montagem de foguetes, um concurso de rebatidas e frear em um carro em alta velocidade. O jogo mais uma vez inclui um modo arcade para um ou dois jogadores. Desta vez, o jogador está tentando resgatar uma princesa sequestrada de um cavaleiro maligno. Há também um modo de missões que joga como um simples RPG, onde as batalhas são travadas através de minigames. Graficamente, o jogo presta uma homenagem à franquia Bonanza Bros. e nunca foi lançado fora do Japão na época.",
+  "ano": 1995,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Puzzle and Action - Ichidanto-R (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 18418,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_cartucho": "3c478074f5883fa4547e8090d9b630ad",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_caixa3d": "969357e56418cdb6cf8bff6dcfe0b03a"
 }

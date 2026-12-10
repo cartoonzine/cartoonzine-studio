@@ -1,17 +1,34 @@
 {
-  "nome": "Speedball 2",
+  "nome": "Speedball 2 : Brutal Deluxe",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Speedball%202%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Speedball%202%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6642c092951509885e658c9f81ad00ff.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--speedball-2-brutal-deluxe--capa-b0f461.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ae816a80e4c1c56caa2eb4e1819cbb2f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/4c78f7b58f4de12ed2cab9bcb9ec0ba0.png",
+  "descricao": "Estamos chegando ao final do século 21, mais precisamente no ano 2095, e um esporte chamado Speedball, uma mescla entre handebol e hóquei no gelo, emerge, em um futuro corrupto e totalmente pró-corrupção. Após dez anos, os organizadores resolvem construir arenas no subsolo para a prática deste violento esporte. Essa sequência conta com nove jogadores ao invés dos cinco da versão original. A jogabilidade envolve acertar as redes, como também o adversário. Você poderá encarar os modos: Knockout, Cup, League, Practice e por fim o Multiplayer com os amigos.",
+  "ano": 1991,
+  "generos": [
+    "Esporte"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Speedball 2 (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 223,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "b0f46160790659608e5e3ce888800305",
+  "_ssMd5_cartucho": "791e1e5ccd03bbe954448b57d584a98a",
+  "_ssMd5_caixa3d": "7f9674c3a18ae33356584799b0117d63"
 }

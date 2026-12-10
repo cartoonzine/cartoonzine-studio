@@ -4,13 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sword%20of%20Vermilion%20(US%20-%20EU)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sword%20of%20Vermilion%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5a390e1961ee89635c1d9e96f883bb3d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sword-of-vermilion--capa-f10b85.png",
   "banner": "https://cdn2.steamgriddb.com/hero/69736ccce4b6429fbb29dc791de35767.png",
   "logo": "https://cdn2.steamgriddb.com/logo/c105ca8b5f446bfd69de73e75defe1ac.png",
+  "descricao": "Desenvolvido pela SEGA e produzido pelo Yu Suzuki, Sword of Vermilion é um RPG de Ação que hoje em dia alcançou status de &quot;clássico do Mega Drive&quot;. Entre os elogios estão a história envolvente e fácil de acompanhar, com intrigantes subtramas, além da música e gráficos que estão entre os melhores de sua época, com cenários e sprites detalhados. Quem curte um RPG de ação retrô, deve testá-lo.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Sword of Vermilion (US - EU) (Sega Channel).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 200,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "f10b85f7215e2f0174902aee365d27e9",
+  "_ssMd5_caixa3d": "13a8ae97f4058e8d8cbc8bd0aedc0564",
+  "_ssMd5_cartucho": "52fda71ce457493ac3535418fe50da5b"
 }

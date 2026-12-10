@@ -1,12 +1,31 @@
 {
-  "nome": "San Guo Zhi Lie Zhuan - Luan Shi Qun Ying",
+  "nome": "Romance of the Three Kingdoms II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/San%20Guo%20Zhi%20Lie%20Zhuan%20-%20Luan%20Shi%20Qun%20Ying%20(HK).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--romance-of-the-three-kingdoms-ii--capa-c019c6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--romance-of-the-three-kingdoms-ii--previa-da16c1.png",
+  "descricao": "A história em Romance of the Three Kingdoms II relata uma China totalmente fragmentada. A missão no jogo é escolher entre o viril Liu Bei, o cruel Cao Cao ou outra personalidade histórica da reunificação da república da China. A ação acontece no gênero estratégia, onde cada passo precisa ser meticuloso. É necessário destruir certos inimigos e se aliar a outros para conseguir expandir seu domínio e sua influência através do povo. O controle da China estará em suas mãos, assim como as responsabilidades que isso acarretará dentro do jogo.",
+  "ano": 1992,
+  "generos": [
+    "Estratégia"
   ],
   "versao": "Hack",
   "console": "megadrive",
   "_romArquivo": "San Guo Zhi Lie Zhuan - Luan Shi Qun Ying (HK).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 714,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "c019c66c44de1cf7b9e36a49a24d68cd",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_previa": "da16c1791353ab059913650aaa9ca89a",
+  "_ssMd5_cartucho": "01f7f5b614bbb395f025d998e38da1a7",
+  "_ssMd5_caixa3d": "4f7283b2ad316f5f7a106a58f5bb89fb"
 }

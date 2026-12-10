@@ -3,14 +3,34 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sagaia%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9bb40f0401bfc7a46650c0ffbe305152.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--sagaia--capa-14e75b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/a749e38ee300e3af5079a1dd4e87b606.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/f18d73a64b193be20f0bbcd135d6f988.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--sagaia--previa-c99206.png",
+  "descricao": "Há muito tempo atrás, o planeta de Darius entrou em ruína, mas Proco e Tiat de Darius deram à luz um novo planeta e o chamaram de Orga. Após muitos séculos passarem, Proco Jr. e Tiat Young recebem uma estranha transmissão de rádio da galáxia. Eles descobrem que a transmissão de rádio é um sinal de mayday de outro descendente de Darius. Eles embarcam no Silverhawk, preparando-se para derrotar uma força maligna e viajar para a galáxia.\n\nDarius II, ou Sagaia como é conhecido no Ocidente, é a segunda parte da série shoot'em up de Taito. Suas principais características distintivas são o sistema de nível não-linear e os inimigos, que são diferentes tipos de frutos do mar.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Sagaia (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 360,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "14e75b79c923eab8083e9d50e0c3884f",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_previa": "c99206f6437eba92a05efa493683cf77",
+  "_ssMd5_cartucho": "40ffca24a440e244720f78ceb0d73398",
+  "_ssMd5_caixa3d": "fe1692a4359b9d7428588e8c68466646"
 }

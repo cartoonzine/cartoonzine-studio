@@ -4,10 +4,27 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Star%20Mobile%20(JP)%20(Mega%20Drive%20Mini%202).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Star%20Mobile%20(US%20-%20EU)%20(Genesis%20Mini%202).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--star-mobile--capa-c8da7a.png",
+  "descricao": "Star Mobile is a real-time puzzle game. A large scale is displayed on the screen, and stars continuously fall on it from above. The goal is to move the stars horizontally as they are falling in such a way that the weight on the scale is balance. Each stage contains a set amount of stars required for the player to handle. Stars come in different colors that represent their weight. Both right and left side of the scale contain several spots where the stars can land. If there are too many stars on the same spot, they will fall down, greatly decreasing the weight on the side they were in. This was a bonus release with the Mega Drive / Genesis Mini 2.",
+  "ano": 2022,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Star Mobile (JP) (Mega Drive Mini 2).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 481772,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "c8da7a378460ef3538b1ffef65eee4ab",
+  "_ssMd5_caixa3d": "11980b41c64c8005d8419f81241fccea"
 }

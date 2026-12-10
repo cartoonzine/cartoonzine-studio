@@ -4,12 +4,29 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sword%20of%20Sodan%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sword%20of%20Sodan%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2fa6e0ae21a0028eaaa6e234f19ae2b1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sword-of-sodan--capa-3d4258.png",
   "logo": "https://cdn2.steamgriddb.com/logo/46b04be5e22b73ac89f8495bb3bfda9b.png",
+  "descricao": "Zoras, o malévolo feiticeiro, por muito tempo viveu exilado em uma torre de ossos dedicando seus dias a odiar a humanidade. Numa certa manhã porém, decidiu que era chegada a hora de usar seus poderes e vingar-se. O feiticeiro tomou então o trono do bom rei com um redemoinho de fogo demoníaco. Mas Zoras cantou vitória cedo demais. Nem todos os legítimos donos do trono tinham sido eliminados. O casal de filhos do rei havia sido retirado secretamente do palácio e entregue aos cuidados de um lendário guerreiro: Sodan. Eles iriam crescer sob a égide da espada. Shardan e Brodan cresceram sabendo que um dia seria deles a missão de punir Zoras e libertar as cidades da tirania. De Sodan receberam a espada e os conselhos. Não demorou muito para que saíssem para o combate.",
+  "ano": 1992,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Sword of Sodan (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 278,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "3d4258e7cfd2b9b84a8babeb45a7f672",
+  "_ssMd5_cartucho": "840348431e94e8ec34874e7ee52af2f6",
+  "_ssMd5_caixa3d": "155f174291f4e1190e714e98dee5e9d6"
 }

@@ -3,14 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Stargate%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d8dc77adb1868e576d5bea6a23798e9c.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--stargate--capa-960b38.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d2ab45f6a5a05140f7671246f5374a68.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e929f2dd90fea25ce5af4f75c839f05e.png",
+  "descricao": "Baseado no filme de mesmo nome, um portal circular místico chamado de &quot;Stargate&quot; foi descoberto. Na tentativa de desbloquear seus segredos, seu poder é desbloqueado criando uma passagem para um mundo diferente chamado Abydos. Uma equipe de forças especiais é enviada ao novo mundo para investigar, mas logo é emboscada e seus suprimentos são levados, incluindo uma poderosa bomba nuclear. Como Coronel O'Neil, uma variedade de objetivos deve ser alcançada, começando com a recuperação de suprimentos e com a descoberta de outros companheiros de equipe, incluindo o arqueólogo civil Daniel Jackson. Uma vez reagrupado, O'Neil deve liderar o ataque ao deus Ra e fugir de volta à Terra antes que o poder da bomba nuclear possa ser liberado neste novo mundo. O jogo é uma aventura em plataforma. O jogador controla O'Neil em uma variedade de objetivos e está armado com um rifle e granadas. Embarcando através do deserto, cavernas e cidades nômades... eventualmente para o palácio de Ra.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Stargate (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 112,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "960b385ff7c83b0a964d1447d32cb8a2",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "c39e36fe9caa978d52f6cc5d03f48eaa",
+  "_ssMd5_caixa3d": "d0f0dfe0459f9dc8d26b77ee7281ca83"
 }

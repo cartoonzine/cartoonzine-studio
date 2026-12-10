@@ -5,13 +5,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sub-Terrania%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sub-Terrania%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/660d50715cba3551bce153d42d31c5a1.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sub-terrania--capa-fc22b9.png",
   "banner": "https://cdn2.steamgriddb.com/hero/956e37b00a1b1dfde5e9cb9c722be1ab.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/5b9a872ce0312c835e4e4a857858c7c0.png",
+  "descricao": "Enfim o ser humano ultrapassa os limites, do espaço e da superfície. Os mistérios do subterrâneo começam a ser desvendados, colônias de pesquisadores e mineiros são instaladas a quilômetros de profundidade. Mas estranhos alienígenas invadiram estas colônias e tudo pode ser destruído. A menos que você mergulhe nesta aventura! Uma nave especial será sua arma para resgatar os mineiros e derrotar os aliens. É preciso ter reflexos rápidos para vencer os inimigos e a ação da força da gravidade. Encontre equipamentos e transforme sua nave em uma poderosa máquina submergível, para incríveis combates sub-aquáticos. Você é capaz de aguentar a pressão?",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Sub-Terrania (AS).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1194,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "fc22b921a35a46f032a2090f74c5aecf",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "bb816e73e631712cc94e187d04004032",
+  "_ssMd5_caixa3d": "f235821ed924f435990d1f73f737829e"
 }

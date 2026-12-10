@@ -6,10 +6,25 @@
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/7245a1f47c93f5e86b5455ab1584f262.png",
   "logo": "https://cdn2.steamgriddb.com/logo/562349ff823569877f0937b1bfc481ec.png",
+  "descricao": "Pyramid Magic é um jogo de quebra cabeça que joga o jogador como um jovem explorador que procura um tesouro escondido no fundo de uma pirâmide. Cada estágio contém blocos, caixas do tesouro e uma saída bloqueada por um fantasma. O explorador pode chutar e destruir os blocos, bem como transportá-los, e também pode mover-se através de pequenas aberturas, carregando blocos para eles. No entanto, se ele cair até um quadrado para baixo, o bloco vai esmagá-lo e a fase deve ser reiniciada. Ele deve coletar o conteúdo de cada caixa em ordem - o último contém um item que irá matar o fantasma - e alcançar a saída sem capturar ou esmagar-se com os blocos.Depois de limpar cada etapa, um bônus de tempo é premiado e uma vida extra é ganha por cada 3000 pontos. Em cada cinco etapas, o jogador recebe uma senha com a qual retomar o jogo e também é permitido saltar duas etapas. Há um total de 35 enigmas para resolver.",
+  "ano": 1991,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Pyramid Magic (JP) (Game no Kanzume Otokuyou).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1163,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_caixa3d": "f077cef407678b86bbeae5e4a7e31355"
 }

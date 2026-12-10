@@ -1,13 +1,32 @@
 {
-  "nome": "Teitoku no Ketsudan",
+  "nome": "P.T.O. : Pacific Theater of Operations",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Teitoku%20no%20Ketsudan%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/618b063d122a0ac9d17070d81c952253.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--p-t-o-pacific-theater-of-operations--capa-3aa402.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--p-t-o-pacific-theater-of-operations--previa-4b61c5.png",
+  "descricao": "Os jogadores precisam escolher entre nove cenários para iniciar o seu jogo. Todo o cenário é composto por momentos de guerra reais que precisam ser revividos pelo jogador para conseguir avançar na trama. A jogabilidade é em turnos e o jogador precisa decidir pela melhor estratégia dentro do combate para conseguir vencer o inimigo. As escolhas envolvem as nações, a batalha pelos territórios ocupados e o abatimento da força inimiga.",
+  "ano": 1993,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Teitoku no Ketsudan (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1139,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "3aa4028da22ae176213351475b06d7e1",
+  "_ssMd5_cartucho": "4784a5e2fb4961ff9092892d7a769135",
+  "_ssMd5_previa": "4b61c5401f318cb8d37bb146f84a5b2b",
+  "_ssMd5_caixa3d": "c324b05ed75769eeb887d9fa2f7d8258"
 }

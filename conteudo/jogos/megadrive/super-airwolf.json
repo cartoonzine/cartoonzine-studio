@@ -1,16 +1,36 @@
 {
-  "nome": "Super Airwolf",
+  "nome": "Cross Fire",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Airwolf%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/789702bf241b0e31a302a5c860d383f4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--cross-fire--capa-aefc8a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d8a8aef8f409ccfdce7916701a689239.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6122f7bf0a27404c3f4a496cc68c201a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--cross-fire--previa-a776ee.png",
+  "descricao": "O triângulo dos narcóticos é uma zona onde foram estabelecidos os principais produtores de drogas do mundo: Colômbia na América do Sul, Mongólia na Ásia e Irã no Oriente Médio. Por causa deste grupo, o mundo vem assistindo sua própria decadência: corrupção, jovens viciados em drogas e líderes de governo sendo mantidos como reféns no quartel general da organização. O maléfico cartel tenta agora tirar vantagem deste caos para invadir e conquistar o mundo.\r\nPercebendo a gravidade da situação, Billy finalmente decide entrar em ação para destruir o perverso império das drogas. Com seu incrível helicóptero ele terá que disparar certeiramente suas bombas e mísseis.\r\nEntretanto, a batalha final será travada em terra, e aí somente a sua garra e habilidade serão levadas em conta. Então não perca tempo, entre na base inimiga, resgate os reféns e tente escapar ileso desta importante missão que foi colocada em suas mãos!",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Super Airwolf (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 495,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "aefc8a20444a745413ae415a19bc8ff3",
+  "_ssMd5_previa": "a776ee8364bea49f0829120ccccf1f0e",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "83a04769f119e37bb633c1913fcd5a98",
+  "_ssMd5_caixa3d": "3c262f143170a0ab29a370e4b22fe755"
 }

@@ -1,16 +1,35 @@
 {
-  "nome": "Super H.Q.",
+  "nome": "Chase H.Q. II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20H.Q.%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/952727bc49cbea60e15553ca610b5d1f.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--chase-h-q-ii--capa-aa5e2d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1fba3f59cc32935ea56d3ed84872085e.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/7421f9a5c324f16711e12467bfcf268e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--chase-h-q-ii--previa-3922fd.png",
+  "descricao": "Semelhante a Chase H.Q. de certa forma: mesma jogabilidade, mesmo número de fases e mesmo objetivo. Se você ainda não conhece esse jogo, basicamente, você dirige uma rodovia tentando alcançar cinco criminosos que cometeram crimes, mas o tempo está contra você. Se você acompanhar o veículo dos criminosos, você pode encurralar para fazer algum dano. Se você causar danos suficientes, o carro danificará e você prenderá os suspeitos. Você também pode usar até três impulsionadores turbo que vem equipado com o carro se você estiver muito atrás dos suspeitos.\r\n\r\nNo entanto, o que torna este jogo diferente é o fato de que você pode escolher um dos três veículos para dirigir: um carro esportivo, um carro 4x4 e um caminhão articulado, cada um deles com suas vantagens e desvantagens. Por exemplo, o caminhão pode ser lento na velocidade, mas pode causar uma enorme quantidade de dano. O carro esportivo, por outro lado, pode funcionar a velocidades mais altas, mas tem uma má eficiência de ataque. Além de ultrapassar carros, sua tarefa é dificultada por obstáculos, como barricadas, na rodovia. Finalmente, alguns veículos no jogo terão alguém atirando em você. E cuidado com o helicóptero que tenta jogar bombas em você.",
+  "ano": 1993,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Super H.Q. (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 423,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "aa5e2ddfb6cf6ee4c7c53fc5cd1a6fa9",
+  "_ssMd5_previa": "3922fd1d685b5cbc18a1e95555d93df3",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "d1e6b641e8282145d44c5ec368dd6a8f",
+  "_ssMd5_caixa3d": "aa06748558847bfec8a4aa16982144d3"
 }

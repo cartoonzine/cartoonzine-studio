@@ -1,16 +1,33 @@
 {
-  "nome": "Super Bubble Bobble MD",
+  "nome": "Super Bubble Bobble",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Super%20Bubble%20Bobble%20MD%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0eec7c14a8a672b66857d3db74f5b41d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-bubble-bobble--capa-eea8b0.png",
   "banner": "https://cdn2.steamgriddb.com/hero/a1d70ec62f32f1bab8ddaf0d4b5a0733.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3e382edc81eb36297225095d614a4f5c.png",
+  "descricao": "Super Bubble Bobble MD é um jogo não licenciado para Sega Mega Drive, provavelmente desenvolvido pela Gamtec. Como o nome sugere, é uma tentativa não autorizada de imitar a fórmula dos jogos BUBBLE BOBBLE da Taito.\n\nA jogabilidade é semelhante ao Bubble Bobble Part 2 para NES e Bubble Bobble 2 para Arcade. O jogo consiste em 10 mundos divididos em 5 fases cada, com um chefão na quinta fase. Você pode selecionar um personagem dos 4 jogáveis como no jogo de arcade e como no jogo de NES apertando o botão para atirar bolhas fará Bub ou Cororon inflarem como balões, enquanto Crayon Shin-Chan usa um de seus capacetes de brinquedo e Doraemon usa o Hopter para voar.\n\nO jogo permite ao usuário jogar como Bub e Cororon, bem como os personagens de anime, Crayon Shin-Chan e Doraemon (Bob e Kululun não aparecem).",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Super Bubble Bobble MD (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1196,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "eea8b0aa132dc506c8170458b8a0b52a",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "99fabb72aee617fe6f8c7fab476e3a0b",
+  "_ssMd5_caixa3d": "9db8380b23a1eebe89d2018ede63d49d"
 }

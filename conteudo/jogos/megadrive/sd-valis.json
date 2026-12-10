@@ -1,12 +1,32 @@
 {
-  "nome": "SD Valis",
+  "nome": "Syd of Valis",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/SD%20Valis%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--syd-of-valis--capa-85c478.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--syd-of-valis--previa-a933e8.png",
+  "descricao": "SYD of Valis é uma versão reformulada do jogo de plataforma de ação Valis II, com uma jogabilidade simplificada e um design gráfico &quot;super deformado&quot; e amigável para crianças. A jovem Yuko aparece trajada como estudante nessa aventura em SD (Super Deformed), mas é a verdadeira guerreira da saga Valis. A guerreira acaba ouvindo uma voz familiar convocando-a para novamente enfrentar o Imperador Megas no mundo de Dream World. O jogador conduz a heroína através de plataformas e a missão é disparar tiros mágicos. Yuko consegue &quot;trocar de roupa&quot;, habilitando novas opções em seus atributos de combate.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "SD Valis (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 535,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "85c4780061fa16c29c10b42ed533a3f3",
+  "_ssMd5_previa": "a933e894f778a13d7e545a1330b08d54",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "3e92641425a70cfd4f7f2548edc3eb5b",
+  "_ssMd5_caixa3d": "3a28a79de632143fcf2fc3f5aa1dae34"
 }

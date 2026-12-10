@@ -3,14 +3,33 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shadow%20Blasters%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8600663bc87ef4becda3e237393d1348.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--shadow-blasters--capa-85e032.png",
   "banner": "https://cdn2.steamgriddb.com/hero/8d8cbcfbf6ded417314f1e6ea3c115b4.png",
   "logo": "https://cdn2.steamgriddb.com/logo/735121f06e250a3ec34d60ef449db57f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--shadow-blasters--previa-163f12.png",
+  "descricao": "O deus Ashura decidiu colocar a Terra sob ataque de seus demônios, com a intenção de tomar o planeta para si. Em contrapartida, o deus Hyperion decidiu confrontar esse ataque recrutando quatro poderosos guerreiros que irão proteger o nosso planeta, são eles: Horatio, Tiffany, Marco e Leo. A ação do jogo acontece em progressão lateral em seis fases e o jogador terá como escolher um dos heróis que possuem habilidades exclusivas na batalha contra o mal. É possível a obtenção de power-ups que irão melhorar atributos de combate.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Shadow Blasters (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 582,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "85e03232742dea31fba3c78015ff1bea",
+  "_ssMd5_previa": "163f12570262d2eb85e0b0e192fbd4dd",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "b22d5402503cf66cebf44d24167ce57e",
+  "_ssMd5_caixa3d": "7c0a7aa0b46611de01709b01486e6975"
 }

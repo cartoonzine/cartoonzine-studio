@@ -4,12 +4,29 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Stormlord%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Stormlord%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9fd6eb471527128b727ab8e3a3c26329.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--stormlord--capa-d4ceda.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3ec27c2cff04bc5fd2586ca36c62044e.png",
+  "descricao": "Você precisará percorrer as fases em progressão horizontal em busca das princesas aprisionadas em sepulturas por uma velha bruxa, cuja intenção maligna é conquistar a terra que o próprio StormLord habita. Você precisa resgatar as princesas e defender a paz do reino a todo custo. A jogabilidade consiste em lançar magias e atacar com espadas todos os inimigos do jogo. Uma particularidade interessante se dá na polêmica das fadas nuas que apareciam em sprites nas fases e que a Sega não gostou nem um pouco e rescindiu a licença da RazorSoft de publicar jogos para o Mega Drive até que a nudez fosse censurada.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Stormlord (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 509,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "d4ceda3d6106dc31847d24b2dd139ec1",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "7240c2fd476eb60aed85c45b195d67de",
+  "_ssMd5_caixa3d": "26e7b3e1a67b4b400dbf0b6e7face971"
 }

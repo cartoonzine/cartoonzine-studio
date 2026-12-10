@@ -1,16 +1,33 @@
 {
-  "nome": "Street Fighter 2 - Hyper Champion Edition",
+  "nome": "Street Fighter II' : Special Champion Edition",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Street%20Fighter%202%20-%20Hyper%20Champion%20Edition%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/082eed51e2c30b45afafc5bc959eaf88.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--street-fighter-ii-special-champion-edition--capa-a3d4bd.png",
   "banner": "https://cdn2.steamgriddb.com/hero/de5eeca522e12fd5c9ff9077408dcf17.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6b17d006a2ed6f12f07c7ea60b8002b5.png",
+  "descricao": "Tudo começou em um simples campeonato de artes marciais. Mas simples não é uma palavra correta para os lutadores que participavam deste torneio. Eram os doze melhores do mundo, e tinham uma coisa em comum: um forte motivo para lutar. O mais cruel deles é M. Bison, o primeiro do ranking e o pior vilão de todos, responsável pela morte do maio amigo de Guile. Sagat tem como objetivo a vingança contra Ryu, causador de sua cicatriz. E. Honda quer provar que o sumô é a mais poderosa forma de luta. Chun Li quer vingar a more do pai. Assim são os doze monstros das lutas, com seus golpes e estilos próprios. O objetivo: a vitória! São 24 Mega de ação constante! Nos mais diversos locais do mundo você poderá jogar a incrível Champion Edition ou o super veloz Hyper Mode. Encare o Group Battle Mode, onde você monta sua equipe com estas feras e enfrenta qualquer adversário em torneios eliminatórios exclusivos para o Mega Drive! Prepare-se, tudo o que você sempre pensou a respeito de jogos de luta acaba de passar por uma revolução: Special Champion Edition!",
+  "ano": 1993,
+  "generos": [
+    "Luta"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Street Fighter 2 - Hyper Champion Edition (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 57,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "a3d4bd0c803d4c9028f71cc6b7aebb55",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "a6a3981de05f5fb272d0f2c0d5a08d11",
+  "_ssMd5_caixa3d": "fabf7fd24566badd23dc4def63608e2e"
 }

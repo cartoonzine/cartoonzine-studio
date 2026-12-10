@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Baseball%202020%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/eefa80caf938b5cc8754db4a1da5062e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-baseball-2020--capa-cdca30.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f63c649129367904df2431088939696e.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e457de57a8253b2fd4760156017f7518.png",
+  "descricao": "Estamos no ano de 2020 e o esporte convencional praticado na década de 90 não existe mais. A Super Baseball Association colocou jogadores com características robóticas contra os melhores atletas do campeonato. Houve trapaças para o time dos robôs em favor da SBA, mas agora, com o equilíbrio em voga, veremos quem é o melhor nessa disputa. É possível escolher entre 12 equipes masculinas, femininas ou do time de robôs. A NuFX adicionou diversos closes para captar maior realismo nas jogadas e até dois jogadores podem disputar uma partida.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Super Baseball 2020 (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 455,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "cdca30e2c1d958a7ab0863b9bbf017fa",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "c165f11703d22fe5f3d6aa99f07a9867",
+  "_ssMd5_caixa3d": "74a12123f0482fe3a113c6478a831e29"
 }

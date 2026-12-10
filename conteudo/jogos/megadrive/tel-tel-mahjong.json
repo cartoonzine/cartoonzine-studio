@@ -1,12 +1,29 @@
 {
-  "nome": "Tel-Tel Mahjong",
+  "nome": "Tel-tel Mahjong",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tel-Tel%20Mahjong%20(JP).md"
   ],
+  "descricao": "Tel-Tel Mahjong é um jogo de mahjong para o Sega Mega Drive de 1990 da Sunsoft. Foi o primeiro jogo de Mega Drive a oferecer suporte ao Sega Mega Modem. Uma das muitas conversões do antigo jogo chinês. O principal atrativo desta versão em particular é o jogo online através do Mega Modem, mas este serviço há muito tempo foi descontinuado. Com base na versão de quatro jogadores do jogo, o jogador pode jogar contra três jogadores controlados pelo computador, e há tanto um modo de jogo regular com uma ampla gama de opções de jogo, quanto um modo de classificação onde o jogador deve enfrentar oponentes cada vez mais habilidosos.",
+  "ano": 1990,
+  "generos": [
+    "Jogo de tabuleiro Asiático",
+    "Mahjong"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Tel-Tel Mahjong (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 18443,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "70a4cd872f1770bb76aa1598a29ef099",
+  "_ssMd5_caixa3d": "698852aab2e8c2154da2a62cef438397"
 }

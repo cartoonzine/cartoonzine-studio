@@ -1,15 +1,36 @@
 {
-  "nome": "The Chaos Engine",
+  "nome": "Soldiers of Fortune",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Chaos%20Engine%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d6857a9680e7ffb4633a6c1a36e68461.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--soldiers-of-fortune--capa-2e02bd.png",
   "banner": "https://cdn2.steamgriddb.com/hero/dda6979aa83d183bb602fb05860849fe.png",
   "logo": "https://cdn2.steamgriddb.com/logo/1d6408264d31d453d556c60fe7d0459e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--soldiers-of-fortune--previa-7c1ca0.png",
+  "descricao": "Em algum momento do século passado, um experimentador do tempo, do espaço e dos primeiros computadores criou uma máquina bizarra. O nome do inventor era Barão Fortesco. A máquina era ... O Motor do Caos. Embora primitiva, a máquina tornou-se incrivelmente poderosa e enlouqueceu, transformando humanos comuns e animais de estimação em máquinas de matar com dentes de navalha e armaduras. Digite 6 mercenários para contratar. Estes ball-breakers são armados até os dentes com mais de 25 armas e uma série de dispositivos destrutivos específicos para sua classe. Selecione 2 personagens para formar sua festa e entre no World of Chaos. A aventura alastrando abrange 4 mundos gráficos e 16 níveis carregados com armadilhas diabólicas, quebra-cabeças e passagens secretas. Coloque em suas mãos espingardas, coquetéis molotov e uma enorme quantidade de armamentos, e compre, embace ou abra caminho através de hordas de diferentes monstros para lutar com a máquina final de matar, THE CHAOS ENGINE!",
+  "ano": 1993,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "The Chaos Engine (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 205,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "2e02bdccca1e0ffde9be2d75d977e43c",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "4922b8800c8f62bbf5a5ef429d53c29d",
+  "_ssMd5_previa": "7c1ca0b0340b8b6a1801d6692c7e6baf",
+  "_ssMd5_caixa3d": "ef38bb3b1693ce572236abf8981f0434"
 }

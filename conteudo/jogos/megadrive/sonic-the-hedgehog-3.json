@@ -1,19 +1,36 @@
 {
-  "nome": "Sonic - The Hedgehog 3",
+  "nome": "Sonic The Hedgehog 3",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%203%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%203%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%203%20(US)%20(Sonic%20-%20Classic%20Collection).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%203%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/eda866dc38e946b387a0520d46df50b3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-the-hedgehog-3--capa-bbb955.png",
   "banner": "https://cdn2.steamgriddb.com/hero/b985de8d8021da3bd6cf452f11a1e450.png",
   "logo": "https://cdn2.steamgriddb.com/logo/671355f4110cbbec1ff35af7e0754971.png",
+  "descricao": "O Death Egg do Dr. Robotnik aterrissou na Angel Island, também conhecida como Ilha Flutuante porque aproveita o poder da Master Emerald para flutuar no ar. Robotnik precisa dela para reparar o Death Egg, então ele diz ao guardião da ilha, Knuckles the Echidna que Sonic e Tails estão lá para roubá-la. Com Knuckles enganado e tentando parar os heróis, eles serão capazes de impedir Robotnik a tempo?",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic - The Hedgehog 3 (JP - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1187,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "bbb9555fdbdc334940a0531c39f740a7",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "48f36d4d3e05de0533a98260cb32bf65",
+  "_ssMd5_caixa3d": "e2beb1f3dfd9c87baf4ec716315a00e5"
 }

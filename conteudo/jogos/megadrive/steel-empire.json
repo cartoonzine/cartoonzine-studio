@@ -4,14 +4,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Steel%20Empire%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Steel%20Empire%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a0c7beafbfa94fc537ee8c80b3bb4526.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--steel-empire--capa-bf5380.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e0b50a72c5dcc5cebbcec31a6a220e30.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b367e525a7e574817c19ad24b7b35607.png",
+  "descricao": "O jogo se apresenta como um filme de guerra dos velhos tempos produzido pela &quot;HOT-B Film Corporation&quot;. No filme os céus estão povoados por zepelins, grandes naves de guerra e fortalezas voadoras. Nesta era do aço, o Império Motorhead conquistou e escravizou quase todo o planeta. A última nação livre, a República de Silverhead, tenta derrubar o Império Motorhead usando sua arma recém-desenvolvida, a bomba relâmpago.\r\n\r\nAlém de seu incomum cenário Steampunk, Steel Empire é um shoot-'em-up de rolagem lateral bastante tradicional. No começo de cada fase, o jogador escolhe entre um avião de ataque e um zepelim. Enquanto o avião é mais rápido, o zepelim tem uma barra de vida mais longa e pode, portanto, sofrer mais danos. Ambos as naves usam a mesma arma padrão, que pode ser disparada para frente ou para trás, bem como bombas que são liberadas automaticamente durante o disparo. Também está disponível um número limitado de bombas relâmpago que danificam ou destroem todos os inimigos na tela.\r\n\r\nOs inimigos derrotados geralmente perdem power-ups, incluindo corações que reabastecem a saúde, bombas relâmpago, pontos de bônus, vidas extras, opções e pontos de experiência.\r\n\r\nAs opções são pequenos &quot;drones&quot; que voam ao lado da nave do jogador e imitam seu comportamento.\r\n\r\nPontos de experiência podem ser coletados para subir de nível as armas das naves (até o nível 20) e assim aumentar seu poder de fogo.",
+  "ano": 1992,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Steel Empire (US) (Sega Channel).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 188,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "bf538060952c58a16f9c9da44b31dc7a",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "54d5746e3399eacd7ebdd2a2e7d9962c",
+  "_ssMd5_caixa3d": "7297cb7f047a3095b37fb6a777e9079f"
 }

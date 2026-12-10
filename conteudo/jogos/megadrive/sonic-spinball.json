@@ -1,5 +1,5 @@
 {
-  "nome": "Sonic - Spinball",
+  "nome": "Sonic the Hedgehog Spinball",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Spinball%20(EU)%20(Mega%20Drive%20Mini).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Spinball%20(EU).md",
@@ -7,14 +7,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Spinball%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Spinball%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/34a09c938e7edc58f4d485dee0bcaa4e.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-the-hedgehog-spinball--capa-766b49.png",
   "banner": "https://cdn2.steamgriddb.com/hero/11baf1bde36bd1eb159631fb99d25d4b.png",
   "logo": "https://cdn2.steamgriddb.com/logo/4855678ca8b08b092ab353309336db8a.png",
+  "descricao": "O maior astro dos video games está de volta! E o culpado, como sempre, é o terrível Dr. Robotnik. Desta vez ele passou dos limites, transformou uma ilha vulcânica em uma fábrica de robôs, aprisionando milhares de animais! Você conhece este porco-espinho... isto não vai ficar assim!\r\n\r\nA ilha é protegida pelo Pinball Defense System, um sistema de segurança no qual os visitantes são recebidos (e expulsos) de uma maneira nada gentil: dentro de máquinas de fliperama! Nosso herói supersônico vai encarar 5 fases da mais maluca aventura, atravessando cavernas perigosas, piscinas tóxicas e passando por verdadeiros rios de lava!\r\n\r\nSonic está impossível! Correndo para as alturas, e até mesmo voando, ele está disposto a encontrar as Esmeraldas Caóticas e acabar com os planoss do vilão gordinho. Você precisa ajudá-lo, desta vez ele ainda terá a companhia, nada agradável, dos terríveis Roboheads, Krondors e Buzz Bombers! Prepare-se, quando Sonic está ao seu lado a diversão é garantida!",
+  "ano": 1993,
+  "generos": [
+    "Pinball"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic - Spinball (EU) (Mega Drive Mini).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 115,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "766b49f04a7b4c4991cd7e7fa9c8a8dc",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_caixa3d": "c8de5085ea4e44b57a377a2e0bb23cb5",
+  "_ssMd5_cartucho": "e7f5c21c0aacba30e8e5e7eb5b70c329"
 }

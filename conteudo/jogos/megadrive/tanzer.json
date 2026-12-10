@@ -1,13 +1,29 @@
 {
-  "nome": "Tanzer",
+  "nome": "Tänzer",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Tanzer%20(WR).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/8b61382f2a37c48ed97d75fc15eabab1.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/5f104c707f6d7265e4fe658e7780a71a.png",
+  "descricao": "Um vírus mortal se espalhou pelo mundo, deixando nossa protagonista feminina como a única sobrevivente, que agora tem a responsabilidade de eliminar a ameaça do nível de extinção. Ela é a última chance de um futuro das humanidades. Hack & Slash seu caminho através de mais de 40 níveis de brutalidade de arcade. Do Velho Oeste à Roma Antiga, desafie-se através dos pixels velozes que Tanzer tem a oferecer. Torne-se o último sobrevivente de uma praga interestelar enquanto esmaga os inimigos, pega itens e se transforma com poderes transmutacionais.",
+  "ano": 2019,
+  "generos": [
+    "Briga de rua"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Tanzer (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 213419,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "24df83cbed5c1c90bfb47abea614aee9",
+  "_ssMd5_caixa3d": "2ef82df375bcdca1bf70fa1ac8284af7"
 }

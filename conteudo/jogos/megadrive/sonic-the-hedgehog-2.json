@@ -1,5 +1,5 @@
 {
-  "nome": "Sonic - The Hedgehog 2",
+  "nome": "Sonic The Hedgehog 2",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%202%20(WR)%20(Rev-A)%20(Sonic%20-%20Classic%20Collection).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%202%20(WR)%20(Rev-A)%20(Sonic%20-%20Mega%20Collection).md",
@@ -7,13 +7,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%202%20(WR)%20(Rev-B).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%202%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4a421463135a0f5e506740db32d16b97.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-the-hedgehog-2--capa-438d76.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ab96c631d50e81c5f961bcbf25e49475.png",
   "logo": "https://cdn2.steamgriddb.com/logo/1de77f62112ca5add5de20c6074f34b6.png",
+  "descricao": "Sonic the Hedgehog 2 é um jogo de plataforma side-scrolling baseado em velocidade e a sequela de Sonic the Hedgehog. Como o original, os jogadores correm através de diferentes mundos chamados de &quot;zonas&quot; onde cada uma tem seu próprio tema específico. Há dois Atos em quase todas as 10 Zonas, e no final do último Ato de cada Zona é uma máquina que Robotnik controla que você deve derrotar para progredir. O malvado Dr. Robotnik quer conquistar o mundo. Para fazer isso, ele aprisiona e transforma todos os animais em robôs chamados &quot;Badniks&quot;. Desta forma eles podem construir sua poderosa arma, o Death Egg. Apenas Sonic the Hedgehog, e seu novo parceiro, Miles 'Tails' Prower, podem impedir Robotnik e seu exército de Badniks de conquistar o mundo.\n\nSonic e Tails podem coletar anéis que estão espalhados por todas as fases. Tal como acontece com a maioria dos jogos de plataformas, quando o jogador coleta 100 anéis, eles ganham uma vida extra. No entanto, os anéis também atuam como proteção; se Sonic é atingido quando ele está carregando anéis, eles se espalham por toda parte e ele é brevemente invencível. Se ele for atingido novamente quando não tiver anéis, ele perderá uma vida. Se o jogador atingir um poste de checkpoint com 50 ou mais anéis, eles poderão acessar o Special Stage. Nesta fase, você deve reunir uma quantidade definida de anéis em uma fase estilo pista de skate antes de chegar a um checkpoint. Complete todos os checkpoints e você ganhará uma das sete Chaos Emeralds.\n\nNovidade para Sonic the Hedgehog 2 é a capacidade de jogar o jogo co-op com um amigo - a qualquer momento, um jogador pode ligar um segundo controle e assumir o controle do Tails. Tails tem vidas infinitas e a câmera permanece focada em Sonic, o que significa que Tails não impedirá o jogo. Sonic (e Tails) agora também podem obter velocidade pressionando baixo e repetidamente o botão de salto para um &quot;Spin Dash&quot;. Isso é útil quando estiver preso perto de encostas íngremes ou outras áreas onde você precisa de algum impulso. O jogo também possui um modo versus de 2 jogadores. Este modo é uma corrida de tela dividida horizontalmente através de fases baseadas em três das zonas do jogo principal.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic - The Hedgehog 2 (WR) (Rev-A) (Sonic - Classic Collection).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 3,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "438d7661a53185e8ca3a5a776cc2f19c",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "83e0b6a5579ba0b55b94ccdb4f910a93",
+  "_ssMd5_caixa3d": "bb81f8ca777758f0c258335c891ee0da"
 }

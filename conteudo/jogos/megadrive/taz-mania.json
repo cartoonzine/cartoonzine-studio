@@ -3,12 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Taz-Mania%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0ab5f22d6150acf0347d5eabc1f98cc5.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--taz-mania--capa-8b7a63.png",
   "banner": "https://cdn2.steamgriddb.com/hero/cd036ac36b5fd9c378daa1f59ee8c0c0.png",
   "logo": "https://cdn2.steamgriddb.com/logo/046997696670dbd3c8d37ae519f18dfb.png",
+  "descricao": "Pouca paciência e muito apetite são suas características? Que bom! Assim você se dará tem como TAZ o faminto demônio da Tasmânia! A procura de um ovo perdido gigante, TAZ irá percorrer 17 níveis de alta energia e pura diversão: trombas d água, geleiras, selvas, areias movediças... Tudo isso para quê? Para fazer o maior omelete do mundo!! E para satisfazer seu sonho (e também seu apetite!), TAZ precisará liquidar com muitos inimigos. Mas eles que se cuidem ao ouvirem certos resmungos como &quot;UH-OH&quot; e &quot;OUCH!&quot;: isto significa que TAZ está começando a ficar nervoso, quando isto acontece é melhor sair da frente, pois ele começa a rodopiar e acaba se transformando num ciclone alucinado!!!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Taz-Mania (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 136,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "8b7a63a99924e3cbfd04ff2d04f17572",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "354af46ae25df5dcf9b37a785980efb2",
+  "_ssMd5_caixa3d": "baa1c2f795452808a696f45a5cc6a129"
 }

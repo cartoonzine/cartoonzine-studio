@@ -1,18 +1,36 @@
 {
-  "nome": "Strider Hiryuu",
+  "nome": "Strider",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Strider%20Hiryuu%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Strider%20Hiryuu%20(JP)%20(Rev-A)%20(Mega%20Drive%20Mini).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Strider%20Hiryuu%20(JP)%20(Rev-A)%20(Virtual%20Console).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/fc5a33a1edbfce6519e15efd1b25edfb.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--strider--capa-d991b8.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2381681e4f2c2fa35663f58ed908104d.png",
   "logo": "https://cdn2.steamgriddb.com/logo/d5447db4e54f5b3966dd967f22a9a07b.png",
+  "descricao": "Será que seus nervos aguentam 8 Mega de muita emoção? Sim, por que é preciso ter nervos de aço e muita coragem nesta aventura alucinante. Você é Strider, uma montanha de músculos dono de um eficiente soco e de uma espada a laser. Você está numa terra futura com um ambiente do passado e o Mestre do Mal está zombando de sua derrota. Proteja seus punhos com braceletes de ferro e adentre a fortaleza. Você terá que sobreviver ao ataque de robôs com asas, de animais pré-históricos amedrontadores e de um exército inteiro. Lute contra sedutoras amazonas que atiram violentos bumerangues e entre numa guerra destinada a dominar até a sua mente. Deslize, abaixe-se, fuja das bombas, enfrente macacos e centopéias gigantes de metal! Sinta seus bíceps estourarem enquanto você se esforça para derrotar homens musculosos, que ainda por cima emitem grunhidos. Strider, o Mestre do Mal, o espera. Você sabe que pode derrotá-lo!",
+  "ano": 1990,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Strider Hiryuu (JP - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 78,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "d991b8042791bc70f105a0634b2269b8",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "dfc9249fb898529f64de88e4958d0817",
+  "_ssMd5_caixa3d": "c431f66e8cfcaace449baf9ae8dad208"
 }

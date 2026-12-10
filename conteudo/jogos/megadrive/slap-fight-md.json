@@ -1,16 +1,33 @@
 {
-  "nome": "Slap Fight MD",
+  "nome": "Slap Fight Md",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Slap%20Fight%20MD%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/f759b1b9838c3a0359d5f1dfa4dcf8f6.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/9286a9932d06fe579abb5e11492f09d9.png",
   "logo": "https://cdn2.steamgriddb.com/logo/2690fbd4e01dc1610db7c23ca1fee1b8.png",
+  "descricao": "Slap Fight foi lançado nos arcades em 1986 e a Tengen decidiu lançar uma versão melhorada para o Mega Drive, exclusivamente no território japonês. Nessa versão, novas fases foram adicionadas, assim como power-ups na ação de jogo. Slap Fight MD traz gráficos atualizados e uma trilha sonora para lá de especial composta pelo mago Yuzo Koshiro. O jogo oferece ainda a possibilidade de jogar a versão original de arcade.",
+  "ano": 1993,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Slap Fight MD (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1177,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "a4eb1841388c70733048734c399e02b8",
+  "_ssMd5_caixa3d": "4eb6c672a0691d89294c6be83c2bfb18"
 }

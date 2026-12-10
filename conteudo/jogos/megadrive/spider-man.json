@@ -4,14 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spider-Man%20(US%20-%20EU)%20(Acclaim).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spider-Man%20(WR)%20(Sega).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ab54ae2145b66c0c6400e21f850f4aec.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--spider-man--capa-4acaa9.png",
   "banner": "https://cdn2.steamgriddb.com/hero/57696f4c6d8a92b1eb18308677a59ca2.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3c11b06a39962827e21ddff5932f5262.png",
+  "descricao": "S.O.S ... Nova York está em perigo. Um grupo formado por super vilões uniram suas forças e planejam controlar a cidade. O único que pode livrar Nova York do terrível mal que se aproxima é o Homem-Aranha. Se defender a cidade de um destes foras-da-lei já era difícil, de todos juntos será quase impossível. O nosso herói contará com seu sentido aguçado, sua habilidade de subir em paredes, suas teias de aranha e toda a sua agilidade. Se a coisa estiver feia, ele poderá chamar os poderosos Quatro Fantásticos para ajudá-lo. A caçada está para começar. Mas quem será a presa?",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Spider-Man (US - EU) (Acclaim).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 286,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "4acaa98d1c2cc21a2bfa44f7b625f2f4",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "5ed1efc3ebe5f184fd27664541d761c3",
+  "_ssMd5_caixa3d": "12b35abc55c0c4f2e44f42c61be0fccb"
 }

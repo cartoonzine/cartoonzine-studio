@@ -1,15 +1,33 @@
 {
-  "nome": "Superman - The Man of Steel",
+  "nome": "Superman",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Superman%20-%20The%20Man%20of%20Steel%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4abce3f9b9c5f98e6aeee0e8d8efa8f6.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--superman--capa-942ec4.png",
   "banner": "https://cdn2.steamgriddb.com/hero/09d4dbee251587a452795e571c5960f9.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5a2b18375de7f48025d85018748d326e.png",
+  "descricao": "O vilão Brainiac planeja destruir a Terra com a sua Doom Star. Para entreter o Homem de Aço, ele planejou sequestrar diversos cidadãos, incluindo Lois Lane. Você encarna o herói e precisa avançar pelas cinco fases em busca das pessoas desaparecidas, enfrentando diversos inimigos oriundos da história em quadrinhos. As habilidades de Superman são diversas: você pode voar, desferir a visão de calor, um poderoso soco e um ataque giratório contra os inimigos.",
+  "ano": 1992,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Superman - The Man of Steel (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1199,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "942ec4f7dfb5b017383f7705c6d0ae1b",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "8e5a13c8bdd28f4fbfbed0d9802a85b9",
+  "_ssMd5_caixa3d": "ecbb1a0bd5dab95ff2d2bf87078becd4"
 }

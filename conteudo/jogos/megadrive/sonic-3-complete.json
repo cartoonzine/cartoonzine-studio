@@ -1,16 +1,34 @@
 {
-  "nome": "Sonic 3 - Complete",
+  "nome": "Sonic 3 Complete",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Sonic%203%20-%20Complete%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/430d39529512cfd84b5b02695a263d5b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-3-complete--capa-7ecd34.png",
   "banner": "https://cdn2.steamgriddb.com/hero/bdbd5ebfde4934142c8a88e7a3796cd5.png",
   "logo": "https://cdn2.steamgriddb.com/logo/a3730c053af5cc03c79a0ec559f404c5.png",
+  "descricao": "Sonic 3 Complete é um hack &quot;Sonic 3 & Knuckles&quot; criado por Tiddles. O objetivo é fornecer uma variante muito melhorada do jogo original, com muitas novas opções e recursos, que se mantêm fiéis aos níveis ou jogabilidade originais. A inclusão de modos separados para Sonic 3, Sonic & Knuckles e Blue Sphere também o torna um primo próximo da compilação para PC Sonic & Knuckles Collection, embora projetado para o hardware original de 16 bits.",
+  "ano": 2013,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula com rolagem"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic 3 - Complete (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 268206,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "7ecd344cac448b1324990daa99a6313e",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "d7e571a757863a42994266b3801c7ae8",
+  "_ssMd5_caixa3d": "03cd79eae81e684e6e563954829f3fd3"
 }

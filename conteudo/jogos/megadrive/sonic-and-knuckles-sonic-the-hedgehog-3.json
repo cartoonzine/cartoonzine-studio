@@ -1,18 +1,36 @@
 {
-  "nome": "Sonic and Knuckles + Sonic - The Hedgehog 3",
+  "nome": "Sonic & Knuckles + Sonic The Hedgehog 3",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20and%20Knuckles%20%2B%20Sonic%20-%20The%20Hedgehog%203%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20and%20Knuckles%20%2B%20Sonic%20-%20The%20Hedgehog%203%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20and%20Knuckles%20%2B%20Sonic%20-%20The%20Hedgehog%203%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/274bc976f40f515d28d1db0ebfd438b3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-e-knuckles-sonic-the-hedgehog-3--capa-7334df.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4579da10f367382f6c82a034cac778ad.png",
   "logo": "https://cdn2.steamgriddb.com/logo/99cb44f8f5bb2427ae078ed73b3977d8.png",
+  "descricao": "O Death Egg do Dr. Eggman (conhecido como Dr. Robotnik) foi mais uma vez destruído por Sonic, despenhando-se no cume de um vulcão na Floating Island (Ilha Flutuante).\r\nDr. Eggman ainda está em liberdade, e Sonic não o pode deixar deitar as mãos na Master Emerald de modo a consertar o Death Egg. Sonic deverá também manter-se longe de Knuckles, que também está com problemas. Sendo o guardião da Floating Island e de todas as esmeraldas, Knuckles tem a responsabilidade de manter a ilha segura. Enquanto Sonic e Knuckles estão ocupados em confrontos, quem vai travar o Dr. Eggman?",
+  "ano": 1994,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula com rolagem"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Sonic and Knuckles + Sonic - The Hedgehog 3 (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1185,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "7334df99eea07d9cf433e9ce4d76e3c7",
+  "_ssMd5_caixa3d": "b5face78bd132ecbebcc29d5f56c7bc2",
+  "_ssMd5_cartucho": "392fd5caa9dc4d8d45bdfd2acc8cd2bc"
 }

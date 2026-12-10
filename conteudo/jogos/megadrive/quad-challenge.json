@@ -3,14 +3,33 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Quad%20Challenge%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/716e5f68cac2650effb34ce16b84654c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--quad-challenge--capa-e601b7.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4f1464945ba0919dc5d5c04b1baf48b8.png",
   "logo": "https://cdn2.steamgriddb.com/logo/919385ee4ed14ee098c48c23776e8c2f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--quad-challenge--previa-579e0a.png",
+  "descricao": "Os veículos aqui não são os mais rápidos, mas com certeza são os mais barulhentos em força de motor. Você precisa controlar seu veículo na curva e conseguir vencer o seu rival na rápida disputa. É possível usar e abusar dos drifts, mas cuidado, caso você perca o controle, seu veículo irá para fora da pista e seu adversário não lhe dará outra chance. O jogador pode escolher entre nove trilhas e quatro veículos que possuem características únicas.",
+  "ano": 1991,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Quad Challenge (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 688,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "e601b7d94acc20f1a3cbf53c3bb26f3f",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_previa": "579e0a3bba6ee1f0d9da122fd9837585",
+  "_ssMd5_cartucho": "11b89d2ab973f7d4c6aee20c4b5cd5e9",
+  "_ssMd5_caixa3d": "9367302e53f78e262a6602af8f2a05dc"
 }

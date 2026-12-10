@@ -4,14 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/RoadBlasters%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/RoadBlasters%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/eec3d5b5b3e8f39af425a5bb713f9b4e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--roadblasters--capa-667f6c.png",
   "banner": "https://cdn2.steamgriddb.com/hero/98dad8d267920635fc39a486ecb3c6d0.png",
   "logo": "https://cdn2.steamgriddb.com/logo/af4c3de9272a80f660d076a204e88c43.png",
+  "descricao": "Vindo diretamente dos arcades, RoadBlasters coloca o jogador em uma sociedade sem lei. Você deve pilotar um super carro equipado com metralhadoras e precisa se proteger dos inimigos mandando bala em todos os carros. A aceleração é automática e é preciso apenas se preocupar com as curvas e com a gasolina. O jogo envolve ultrapassar 50 checkpoints, que garantirão mais combustíveis. A cada explosão do seu carro, um pouco de combustível será perdido, dificultando a sua missão.",
+  "ano": 1991,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "RoadBlasters (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 607,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "667f6c57a55c0db941aa64f1841c3671",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "f2f4e6663204b4fe6e3e7a0ac1f7bd1b",
+  "_ssMd5_caixa3d": "bb6f3225b1dd3f54006e9ab1af36a802"
 }

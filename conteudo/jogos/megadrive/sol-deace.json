@@ -4,11 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sol-Deace%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sol-Deace%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/385d27a208cf9bc0ba4d64f439f70b7a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sol-deace--capa-a71ba5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sol-deace--previa-c63c18.png",
+  "descricao": "O Sol-Feace é um shoot'em up para Megadrive com seis níveis diferentes e várias armas (bolas de plasma, lasers ou mísseis). Durante o jogo é possível realinhar suas armas para fazê-las atirar em outra direção.",
+  "ano": 1992,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Sol-Deace (US) (Sega Channel).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 1182,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "a71ba564d340209651c23361061520f9",
+  "_ssMd5_previa": "c63c18c384ca8e13891e5664ac81cce3",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "0fe30c58e7f281a8e606c265b0e945e0",
+  "_ssMd5_caixa3d": "53d5a95870aee783e8c275e371daa085"
 }

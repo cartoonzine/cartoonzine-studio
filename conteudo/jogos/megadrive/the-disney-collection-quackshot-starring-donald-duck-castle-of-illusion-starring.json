@@ -1,15 +1,33 @@
 {
-  "nome": "The Disney Collection - QuackShot Starring Donald Duck + Castle of Illusion Starring Mickey Mouse",
+  "nome": "Disney Collection, The",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Disney%20Collection%20-%20QuackShot%20Starring%20Donald%20Duck%20%2B%20Castle%20of%20Illusion%20Starring%20Mickey%20Mouse%20(EU).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/9458a2f8516751e16831dfba0c019582.png",
   "banner": "https://cdn2.steamgriddb.com/hero/894db62f7b7a6ed2f2a277dae56a017c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/76b6bc63289595c217847bfba8463470.png",
+  "descricao": "Disney Collection é um cartucho de Megadrive que contém dois jogos de plataforma da Disney. O primeiro é o Castle of Illusion, estrelado por Mickey Mouse, e o segundo é o QuackShot, estrelado pelo Pato Donald.",
+  "ano": 1996,
+  "generos": [
+    "Compilação",
+    "Aventura"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "The Disney Collection - QuackShot Starring Donald Duck + Castle of Illusion Starring Mickey Mouse (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 209,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "289b109763a60a20c87a551a2f40ffc5",
+  "_ssMd5_caixa3d": "45d30707ecd82e9dea68502ade6c9024"
 }
