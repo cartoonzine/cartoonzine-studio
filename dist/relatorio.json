@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T10:34:02.277Z",
+  "geradoEm": "2026-12-10T15:12:52.938Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -104,7 +104,7 @@
     {
       "colecao": "jogos",
       "total": 3231,
-      "publicados": 1967,
+      "publicados": 1968,
       "erros": [],
       "avisos": [
         {
@@ -4824,10 +4824,6 @@
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
-          "caminho": "conteudo/jogos/megadrive/virtua-racing.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
           "caminho": "conteudo/jogos/megadrive/virtual-bart.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
@@ -5172,7 +5168,7 @@
         "nds": 0,
         "gbc": 0,
         "gba": 0,
-        "megadrive": 3,
+        "megadrive": 4,
         "mastersystem": 0,
         "gamegear": 0,
         "segacd": 0,

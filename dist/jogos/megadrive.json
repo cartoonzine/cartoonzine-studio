@@ -31,6 +31,28 @@
    "versao": "Europa"
   },
   {
+   "title": "Virtua Racing (USA)",
+   "added": "2026-12-07",
+   "bannerlogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--logo-b32247.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/97250eb3250c1fa40a321076d5be217d.png",
+   "bgImg": "banner",
+   "bgPosY": 44,
+   "studio": "jogos/megadrive/virtua-racing",
+   "url": "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Racing%20(US).md",
+   "mirrors": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Racing%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Racing%20(JP).md"
+   ],
+   "thumb": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--capa-2d1bba.png",
+   "bannerThumb": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--banner-33ac83.png",
+   "previewThumb": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--previa-c8de45.png",
+   "console": "megadrive",
+   "core": "segaMD",
+   "nomeBase": "Virtua Racing",
+   "regiao": "eu",
+   "versao": "USA"
+  },
+  {
    "title": "XenoCrisis",
    "added": "2026-12-07",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/899e0b68a9c29f71e128a380cbb0c64e.png",
