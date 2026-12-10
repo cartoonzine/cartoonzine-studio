@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T16:11:31.181Z",
+  "geradoEm": "2026-12-10T16:17:01.342Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -104,7 +104,7 @@
     {
       "colecao": "jogos",
       "total": 3231,
-      "publicados": 1968,
+      "publicados": 1969,
       "erros": [],
       "avisos": [
         {
@@ -501,10 +501,6 @@
         },
         {
           "caminho": "conteudo/jogos/megadrive/battletech-a-game-of-armored-combat.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/megadrive/battletoads-double-dragon.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
@@ -5168,7 +5164,7 @@
         "nds": 0,
         "gbc": 0,
         "gba": 0,
-        "megadrive": 4,
+        "megadrive": 5,
         "mastersystem": 0,
         "gamegear": 0,
         "segacd": 0,
