@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Super%20Street%20Fighter%202%20-%20Lord%20Hiryu%20Edition%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ed78e24f321f88514f882fd171dd2d26.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2cb8f89f760e8f5ce2b5a5a591fa3e9a.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/a5e308070bd6dd3cc56283f2313522de.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Super Street Fighter 2 - Lord Hiryu Edition (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

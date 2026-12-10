@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Turma%20da%20Monica%20na%20Terra%20dos%20Monstros%20(textos%20revisados)%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Turma%20da%20Monica%20na%20Terra%20dos%20Monstros%20(BR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9cc88889ba9c18259afd01d28d783b50.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0703e7b301c5449f4ffc07c748327c95.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/72f18dc73d84f15529e830711443ca4d.png",
   "versao": "Brasil",
   "console": "megadrive",
   "_romArquivo": "Turma da Monica na Terra dos Monstros (textos revisados) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

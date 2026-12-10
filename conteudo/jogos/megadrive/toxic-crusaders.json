@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Toxic%20Crusaders%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e51b991a5eec4f569d3ca4634bf1017d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0499dc53af0b50516e9ae6a8d6fa0cb5.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Toxic Crusaders (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

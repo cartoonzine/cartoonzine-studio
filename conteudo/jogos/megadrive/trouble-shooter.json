@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Trouble%20Shooter%20(US)%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Trouble%20Shooter%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/32f1454c89b0e978c91bf9272ca84cbb.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/b674ba68525a6e86baec1bd68fc893f5.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c8f7bf02bd9c675a7ea4ac59da9ea58a.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Trouble Shooter (US) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

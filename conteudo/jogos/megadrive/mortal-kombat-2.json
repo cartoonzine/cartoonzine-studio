@@ -1,15 +1,34 @@
 {
-  "nome": "Mortal Kombat 2",
+  "nome": "Mortal Kombat II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mortal%20Kombat%202%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/cc8876475abade4d13f0abb81c146fe6.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mortal-kombat-ii--capa-089993.png",
   "banner": "https://cdn2.steamgriddb.com/hero/de4dbaab116c6ce122ca050041e1546f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/696186d1596721cb6e79013d4655c5d9.png",
+  "descricao": "Da última vez você conseguiu sobreviver. Mas desta vez noda poderá garantir isto! Os poderosos lutadores do maior sucesso dos arcades se reuniram para um novo desafio: Mortal Kombat II! Shao Kahn, o mestre de Shang Tsung está buscando a vingança. Por isso ele trouxe os inimigos para o seu mundo. São 12 lutadores sob o seu controle, incluindo Reptile, Baraka e o próprio Shang Tsung! Cenários incríveis, repletos de armadilhas, para aumentar ainda mais a tensão. Novos golpes, surpresas escondidas, Babalities (golpes que farão dos inimigos simples bebezinhos) o movimentos finais fantásticos! E sangue - de preferência do lutador adversário! Tudo sob o seu controle! Movimentos finais sensacionais. Coragem é o mínimo que você vai precisar! Escolha entre doze grandes lutadores. E espere por surpresas. Muitas surpresas. Amizade? Os lutadores também tem coração! Pelo menos enquanto não forem arrancados!",
+  "ano": 1994,
+  "generos": [
+    "Luta",
+    "Luta / Versus"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Mortal Kombat 2 (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 33,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "0899938ef31b79417fcd343775bd7515",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "a3bcab27a913457f676215488033430a",
+  "_ssMd5_caixa3d": "e268680b35e261ed8fb5a4dee60119c5"
 }

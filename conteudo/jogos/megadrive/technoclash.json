@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/TechnoClash%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/81dd6903ef5bb796f32c6a064ea51565.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a97df88e48d4b1a5edfb75845ceafc38.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "TechnoClash (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

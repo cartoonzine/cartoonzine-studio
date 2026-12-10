@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Technocop%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bd882dce13e7d8ed7c173fecf61aa7af.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2b51b007f559d86565d5a9927b6f92c3.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Technocop (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

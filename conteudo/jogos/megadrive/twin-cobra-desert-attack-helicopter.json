@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Twin%20Cobra%20-%20Desert%20Attack%20Helicopter%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0eceb6779c88ce0564d49f4cde5fdddd.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f907f2eee70c5b831f520f1546e8cf07.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/860465608dc1bb5eec2f1a135e2d8800.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Twin Cobra - Desert Attack Helicopter (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

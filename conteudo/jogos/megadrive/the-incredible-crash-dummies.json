@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Incredible%20Crash%20Dummies%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ebc4dcd6245bdf46e4d6ffd89a1e3ec2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9b1fc5df81cadf52164c02bf92678f95.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Incredible Crash Dummies (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

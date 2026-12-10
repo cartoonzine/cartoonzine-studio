@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Virtual%20Bart%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3208f2e96b6605aa98e8cf931c779812.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/541d598917c637c4b3a540869abca683.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9c3ded0eb70f044be4c52b5d6243b04b.png",
   "console": "megadrive",
   "_romArquivo": "Virtual Bart (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

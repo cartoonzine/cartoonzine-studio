@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Adventures%20of%20Rocky%20and%20Bullwinkle%20and%20Friends%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/29560e4e8223124a2aedbff6f3f7e622.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/055860724af49231ea65db2f4e0beb47.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0f89678746cb637c0ed1c809ed11e16f.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Adventures of Rocky and Bullwinkle and Friends (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

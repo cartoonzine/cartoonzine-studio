@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Top%20Gear%202%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e84c63fcbbe5b0258f2ee8c0f2414126.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/aa9abedcb245985b4d98dbc804e7bc7a.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/dcd364f49eb0908aa37698a72d2d0213.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Top Gear 2 (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

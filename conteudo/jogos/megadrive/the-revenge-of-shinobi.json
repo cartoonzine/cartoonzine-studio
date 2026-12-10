@@ -8,9 +8,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Revenge%20of%20Shinobi%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Revenge%20of%20Shinobi%20(WR)%20(Rev-B)%20(Virtual%20Console).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7dc9600dd3d594ab6a4017596a7b8f0f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/1e932f24dc0aa4e7a6ac2beec387416d.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/99bddc0e3c7548714c48171b8595faac.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Revenge of Shinobi (jump and colors fix) (US) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

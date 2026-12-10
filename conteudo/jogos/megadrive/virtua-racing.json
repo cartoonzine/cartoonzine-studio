@@ -5,9 +5,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Racing%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Racing%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4ca729e39627cf59fbc4478a9a1d7385.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/522742fb1eec899696ce43b3d01bf843.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/97250eb3250c1fa40a321076d5be217d.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Virtua Racing (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

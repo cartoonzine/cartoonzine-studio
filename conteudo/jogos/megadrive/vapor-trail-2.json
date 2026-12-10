@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Vapor%20Trail%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ba373e50f55b677a6dc910832d01e9b7.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/c4b244a966e26c6a213b3979dd1fc1c7.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ca936d70b26ac2f9c68a65575d7fa7eb.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Vapor Trail (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

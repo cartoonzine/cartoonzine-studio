@@ -4,9 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Championship%20Soccer%202%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Championship%20Soccer%202%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9370206e56d0fb5025c1983ca99e90cc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0619979e7654990b34ea465061724a4b.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "World Championship Soccer 2 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

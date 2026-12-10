@@ -3,14 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Predator%202%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6c9e2c1026e8414eecc22e056816dc1d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--predator-2--capa-eda7aa.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e6987416785e6bd395e2ee8af209d261.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/262a4ef0cb547e082e9c172f64aeee16.png",
+  "descricao": "A missão em Predator 2 envolve muito sangue, violência e sobrevivência. Você encarna o detetive Mike Harrigan e precisa investigar e prender o perigoso Predador. O inimigo está à espreita, fazendo vítimas fatais na cidade de Los Angeles. A ação de jogo acontece com visão superior e o jogador controla o detetive em todas as direções pelas ruas da cidade, enfrentando inimigos com sua arma e resgatando cidadãos sitiados. Aliás, essa é a sua missão: resgatar vidas.",
+  "ano": 1992,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Predator 2 (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 167,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "eda7aa9b0bfa18f16e23076f09856e65",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "709376d2b34f01225f43c5723da0343d",
+  "_ssMd5_caixa3d": "f93e1c86bb5127d4f01b9034a3dd3a78"
 }

@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Class%20Leader%20Board%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/746c24ee5920aa797dc3f500d149dbc4.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/17a6801ea0db68ae2eea064215430cd3.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "World Class Leader Board (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

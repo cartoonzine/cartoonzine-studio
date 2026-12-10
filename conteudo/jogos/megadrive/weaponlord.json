@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/WeaponLord%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9936487fa1fa5f3b79cf4760fd2f8447.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/088ed8611f5cac7c746cc31383547313.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/649eef70df6f4fb3280504c2b6d9ec0a.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "WeaponLord (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

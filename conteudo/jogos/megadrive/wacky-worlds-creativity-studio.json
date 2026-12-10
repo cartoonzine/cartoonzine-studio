@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wacky%20Worlds%20Creativity%20Studio%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4a585d133c5d286186321c3810ca6de2.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/32557a17bce1e37dec2d224213c8c181.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/429cc6f36bbc0a31c67e358375da003e.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Wacky Worlds Creativity Studio (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

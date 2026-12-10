@@ -1,16 +1,36 @@
 {
-  "nome": "MUSHA - Metallic Uniframe Super Hybrid Armor",
+  "nome": "MUSHA : Metallic Uniframe Super Hybrid Armor",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/MUSHA%20-%20Metallic%20Uniframe%20Super%20Hybrid%20Armor%20(US%20-%20EU)%20(Switch%20Online).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/MUSHA%20-%20Metallic%20Uniframe%20Super%20Hybrid%20Armor%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/354b0d30f54c5c5d798bc796f7451af5.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--musha-metallic-uniframe-super-hybrid-armor--capa-80e482.png",
   "banner": "https://cdn2.steamgriddb.com/hero/710a1e3da7ae243a95a4d94bfdb7caba.jpg",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--musha-metallic-uniframe-super-hybrid-armor--previa-969356.png",
+  "descricao": "M.U.S.H.A é um shoot'em up para Megadrive. Você está no cockpit de uma &quot;Metallic Uniframe Super Hybrid Armor&quot; ou &quot;Suoer Armadura Híbrida Uniframe Metálica&quot; e seu objetivo é destruir o máximo de inimigos ao longo dos níveis do jogo. Vários bônus podem ser pegos ao longo do caminho, incluindo pequenos satélites que podem te defender ou atacar por você.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "MUSHA - Metallic Uniframe Super Hybrid Armor (US - EU) (Switch Online).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 186,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "80e4827a0bcf4e3f307e2a479cbc6f97",
+  "_ssMd5_previa": "969356dab3da61705eb58df978ff9dac",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "d0d86dcf4735f161b1503c91e71ee525",
+  "_ssMd5_caixa3d": "855486e1c7318535074110c710cd8530"
 }

@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/WWF%20Royal%20Rumble%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1c0e506be5c77b19edc01428d0a5d752.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f3836388d3b8805f3672383c3559a912.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/912128f324fd3ea3f5d9cb517b4d9001.png",
   "console": "megadrive",
   "_romArquivo": "WWF Royal Rumble (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

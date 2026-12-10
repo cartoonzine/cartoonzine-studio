@@ -4,9 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Adventures%20of%20Mighty%20Max%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Adventures%20of%20Mighty%20Max%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/57359ba6c8d4bca3ede330d99b7890a8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b08289b350517a29da27635624b95811.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "The Adventures of Mighty Max (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wiz%20n%20Liz%20-%20The%20Frantic%20Wabbit%20Wescue%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4430bddc61f4155b4e2a5123744bf1f2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f1f1d6e382f9b7dd80e5e7c782cdcab9.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Wiz n Liz - The Frantic Wabbit Wescue (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

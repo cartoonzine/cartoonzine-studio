@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Great%20Circus%20Mystery%20Starring%20Mickey%20and%20Minnie%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9fafa622a1f0dbc2bee82d3ac129ea6f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/89b2d96d7e05597d4f5cb5a8a0953c9d.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/c03dada7934786d94b4c77a67108b3b8.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Great Circus Mystery Starring Mickey and Minnie (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

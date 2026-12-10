@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wrestle%20War%20(JP%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/68283d8c2c3b6f9440ba7207af489c4e.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/1b68701d9f3edfdc0135e0cd3f236f07.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1996a22474064a8fefda6b29a77112ff.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Wrestle War (JP - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

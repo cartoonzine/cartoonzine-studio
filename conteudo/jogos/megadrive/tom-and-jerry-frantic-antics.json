@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tom%20and%20Jerry%20-%20Frantic%20Antics%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tom%20and%20Jerry%20-%20Frantic%20Antics!%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5206254fbd43bb3269a08a082ec4969f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e1921233472d867fcb0a0116309f3776.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/77715582d1743a53e2fd79d5878cfc6f.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Tom and Jerry - Frantic Antics (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

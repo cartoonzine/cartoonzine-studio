@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Thunder%20Force%203%20(JP%20-%20US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cf809a9d370bf79652354d65f0e14b7e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5f4c9e35c043b2f85affa590cc70fd5e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/c4536001673379765300886594b6b485.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Thunder Force 3 (JP - US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

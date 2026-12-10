@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Faery%20Tale%20Adventure%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b363829391590e53b698e858e673abfb.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/4a33e78e8057dcf3cf7c10b25c456f55.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/a14a86f50d336daf416764eba84972af.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Faery Tale Adventure (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

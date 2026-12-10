@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Winter%20Challenge%20(US%20-%20EU)%20(Rev-1).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/408009d7664805f3a3fbd116a64bebd6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1999c64abb6e85ce70f8cdc66810a65b.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Winter Challenge (US - EU) (Rev-1).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

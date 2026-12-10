@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Simpsons%20-%20Bart%20vs.%20the%20Space%20Mutants%20(US%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Simpsons%20-%20Bart%20vs.%20the%20Space%20Mutants%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4aff075630a02bbed130800cdbb9cf47.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f4819b0f91ac06547f4e4af7490b94ee.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e7b51e38cc1234fff284d2dbaa301e3b.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Simpsons - Bart vs. the Space Mutants (US - EU) (Rev-A).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

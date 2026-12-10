@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Aquatic%20Games%20Starring%20James%20Pond%20and%20the%20Aquabats%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/843188527ad56b4cf0e6ffec7180600d.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/6876e21c3f3025d941cd0df37a54307e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d3f51540472c95839ff93fe11a9c614b.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Aquatic Games Starring James Pond and the Aquabats (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

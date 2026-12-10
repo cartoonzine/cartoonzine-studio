@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Yogi%20Bear%20-%20Cartoon%20Capers%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/93e6c0b3e978fce4091fee1161dff5c2.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9ac02e8dee903da68d3e0dd0af2cb976.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7e0f69ef2eb6e17a79c7ac366f22a05c.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Yogi Bear - Cartoon Capers (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

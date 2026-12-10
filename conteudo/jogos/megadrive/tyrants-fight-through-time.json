@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tyrants%20-%20Fight%20Through%20Time%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/229e6dd7b04cefd30f12308d016db1a1.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/7ae0829bda65f9668f28a02316d7f40b.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Tyrants - Fight Through Time (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

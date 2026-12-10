@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wonder%20Boy%203%20-%20Monster%20Lair%20(JP%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/eaf735ae4f6a1ec5aeb1f1bf20d67dca.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f0dc93c88adb92bda4c16ff5ad2b3346.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b88764f1c889943b3800a04d001e29c0.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Wonder Boy 3 - Monster Lair (JP - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

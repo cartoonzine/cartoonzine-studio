@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Trampoline%20Terror!%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fe017e33d8ec2429e86cb2899a8a4eb3.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e60fe516b66e4286aecbb5fdec1d75ce.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Trampoline Terror! (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

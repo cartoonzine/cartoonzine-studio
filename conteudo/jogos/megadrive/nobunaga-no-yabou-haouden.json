@@ -1,13 +1,29 @@
 {
-  "nome": "Nobunaga no Yabou - Haouden",
+  "nome": "Nobunaga No Yabou - Haouden",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nobunaga%20no%20Yabou%20-%20Haouden%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/d31a11e03728c31016232dcee05ebae3.png",
+  "descricao": "Diferentemente da primeira versão da série de estratégia com batalhas em tempo real inspiradas na época do shogun Oda Nobunaga, na qual os campos feudais e as províncias eram alvos da guerra, em Haouden iremos formar um exército para dominarmos os poderosos castelos dos senhores feudais japoneses. A batalha segue em turnos e desafia o jogador a planejar metodicamente seu exército para romper as fronteiras dos adversários. Até oito jogadores podem particpar alternadamente desta grande aventura pela história do Japão.",
+  "ano": 1994,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 8,
   "_romArquivo": "Nobunaga no Yabou - Haouden (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 120710,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "a953515b5682c1171ace6000a94ae0b4",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "b403c92105589cd6073bb9c69d317ef4"
 }

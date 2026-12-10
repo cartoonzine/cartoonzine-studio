@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20of%20Illusion%20Starring%20Mickey%20Mouse%20and%20Donald%20Duck%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20of%20Illusion%20Starring%20Mickey%20Mouse%20and%20Donald%20Duck%20(US%20-%20KR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4212177566423c8dfbc9772efbab7f99.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8d06969939c8f260b8d1db5b900f7653.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/757c2fe3f0a1fec2853a77316b96f2e1.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "World of Illusion Starring Mickey Mouse and Donald Duck (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

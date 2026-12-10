@@ -1,14 +1,32 @@
 {
-  "nome": "NFL Sports Talk Football 93 Starring Joe Montana",
+  "nome": "NFL Sports Talk Football '93 Starring Joe Montana",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NFL%20Sports%20Talk%20Football%2093%20Starring%20Joe%20Montana%20(US%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/NFL%20Sports%20Talk%20Football%2093%20Starring%20Joe%20Montana%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/567170fcf282977a0785c80ae19d6170.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nfl-sports-talk-football-93-starring-joe-montana--capa-f9f35b.png",
+  "descricao": "Você terá à disposição todas as 28 equipes pertencentes ao campeonato de futebol americano. Essa versão foi a estreia da licença NFL nos video games da Sega e trouxe, além dos times, todos os jogadores que fizeram parte da temporada de 1991. O narrador Lon Simmons emprestou sua voz e o jogo conta com aproximadamente 500 palavras que fazem a imersão nas partidas prevalecer. O jogador poderá disputar a temporada completa com 16 jogos para depois competir nos playoffs e tentar realizar a partida final no Super Bowl.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "NFL Sports Talk Football 93 Starring Joe Montana (US - EU) (Rev-A).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1132,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "f9f35b9f8e3114102926469b0dc25d48",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "4e02ecaae1ece8e46f3ca327f7c02d92",
+  "_ssMd5_caixa3d": "8dc0e97d0b763d5e5f9fbe8cf8df4cd1"
 }

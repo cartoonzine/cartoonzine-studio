@@ -4,14 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Prince%20of%20Persia%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Prince%20of%20Persia%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/003b36afc53d4e078a9df02e0e43fb28.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--prince-of-persia--capa-7fba27.png",
   "banner": "https://cdn2.steamgriddb.com/hero/b571ecea16a9824023ee1af16897a582.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b6aef86083b784fdf8a5418bb69d66a1.png",
+  "descricao": "A ação em Prince of Persia acontece na antiga Pérsia, onde o Sultão acabou se ausentando para lutar em uma guerra enquanto o vizir Jaffar o acaba traindo e tomando o poder. Para concluir seus objetivos, o vilão aprisiona a filha do Sultão em uma torre, com o destino de ser sua esposa. O nosso herói acaba sendo preso nas masmorras e precisa sair de lá para salvar sua amada. O jogo segue em progressão horizontal com diversos inimigos e quebra-cabeças, mas talvez o grande desafio do jogador seja encarar a contagem de tempo: temos somante uma hora para salvar a donzela.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Prince of Persia (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 144,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "7fba27db3046584d0eee2bc901a6ad60",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "7ca376569ecf0cdd1ea1301312507439",
+  "_ssMd5_caixa3d": "44dfa05f0b10b499405c9b0218c6d192"
 }

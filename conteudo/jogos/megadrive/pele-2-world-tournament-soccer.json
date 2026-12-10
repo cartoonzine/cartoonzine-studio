@@ -1,13 +1,31 @@
 {
-  "nome": "Pele 2 - World Tournament Soccer",
+  "nome": "Pelé II : World Tournament Soccer",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pele%202%20-%20World%20Tournament%20Soccer%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3906f5b76357a46c9ce4666896ee4887.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pele-ii-world-tournament-soccer--capa-095ea8.png",
+  "descricao": "O ano de 1994 foi o palco da Copa do Mundo nos Estados Unidos e, como a geração dos 16 bits estava no auge na época, muitas empresas se arriscaram e trouxeram lançamentos baseados na pelota. Pelé II trouxe a assinatura do Rei do Futebol e conta com as 24 seleções que participaram da Copa, ou seja, seleções clássicas como França e Inglaterra estão de fora. Você pode encarar a Copa do Mundo ou, se preferir, pode jogar uma partida amistosa entre amigos, afinal de contas, até quatro jogadores podem jogar utilizando o multitap da Sega.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Pele 2 - World Tournament Soccer (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1144,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "095ea8bbac2dd94a46eeaf04592db532",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "af678bb9f50a1218cbb35eea412732e5",
+  "_ssMd5_caixa3d": "f5654e0cc2030b233f6bafd58cd035df"
 }

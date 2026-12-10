@@ -4,8 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Truxton%20(WR)%20(Arcade%20Audio)%20(Genesis%20Mini%202).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Truxton%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/26b71f405538e2ab05ab1da874dcf165.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/b9f7cdf776489fef1cc6068b9b9f7dbd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/cd3695fb409b3ce6dc60ca44b08983ac.png",
   "console": "megadrive",
   "_romArquivo": "Truxton (WR) (Arcade Audio) (Genesis Mini 2).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

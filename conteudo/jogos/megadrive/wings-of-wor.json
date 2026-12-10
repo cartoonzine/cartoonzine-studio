@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wings%20of%20Wor%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/dbe973b9e338fc2c7f04c4cdf16b3390.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ad338cd1d1c7547cc5ce21bf990267d6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/7b04fb1bdb3c9575b152d8f4292b17ea.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Wings of Wor (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

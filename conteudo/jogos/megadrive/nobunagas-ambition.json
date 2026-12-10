@@ -1,16 +1,35 @@
 {
-  "nome": "Nobunagas Ambition",
+  "nome": "Nobunaga's Ambition",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nobunagas%20Ambition%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1aa0d70a554b3e175a7c2d3732903ffd.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nobunaga-s-ambition--capa-4350a9.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ed1674aa2079cfcac644f0c79f7e92d6.png",
   "logo": "https://cdn2.steamgriddb.com/logo/00dc5000951c268cc8655294daf67b1b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nobunaga-s-ambition--previa-5b4ba0.png",
+  "descricao": "Nobunaga's Ambition foi o primeiro jogo da série a ser lançado no ocidente para o Mega Drive. O jogador tem a incumbência de escolher entre 50 figuras históricas do Japão - inclusive Oda Nobunaga - e lutar estrategicamente para controlar o Japão do século XVI. Você vai precisar se preocupar com o seu vilarejo e com o desenvolvimento social das pessoas, estabelecendo um elo político-social. Através da diplomacia entre líderes, será necessário garantir a segurança com um exército poderoso. As batalhas ocorrem em turnos como nos outros jogos da série. O destino do Japão está em suas mãos e suas ações refletirão no futuro de toda a sociedade.",
+  "ano": 1993,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 8,
   "fundoImagem": "banner",
   "_romArquivo": "Nobunagas Ambition (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1136,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "4350a93a8d4ccf1aaeb65a017490ac51",
+  "_ssMd5_cartucho": "dbdd867b2968695d8f41029821f3f5ee",
+  "_ssMd5_previa": "5b4ba05982b0a7a4be17f375b27e0abf",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "9732e37639b5bbb63b6d1bd10b1f69a7"
 }

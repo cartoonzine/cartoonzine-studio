@@ -1,16 +1,34 @@
 {
-  "nome": "NFL Football 94 Starring Joe Montana",
+  "nome": "NFL Football '94 Starring Joe Montana",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NFL%20Football%2094%20Starring%20Joe%20Montana%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5347e8ca257b15dac8020c53b1642c4b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nfl-football-94-starring-joe-montana--capa-639801.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e5f6b3376edfba5bedf42e3807db0e2f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3ab7434b949fbf9a19c3fcc830c1bdf1.png",
+  "descricao": "A maior temporada de todos os tempos está para começar. Ao seu lado o maior de todos os quarterbacks: Joe Montana. Sozinho? Não, com mais de 800 jogadores da temporada de 94 da NFL, e seus 28 times. Entre ele estarão os melhores e mais bem pagos do mundo, como Sanders, Derrick Thomas, White e Rice.\r\nComo chegar ao touchdown? Preste atenção nas 6 novas perspectivas, aproveite a velocidade e faça o passe perfeito! Sabe para quem? Para você mesmo, o experiente atacante, que após um incrível mergulho é capaz de dar giros de 360º para livrar-se dos monstros da defesa. A emoção de cruzar a &quot;end-line&quot; é única! O campeonato mais fantástico do mundo, nas suas mãos, com 16 jogos, playoffs e a grande final Super Bowl. Ponha seu capacete - ou seu boné - e corra para a vitória. Quem sabe está nascendo mais um super astro da NFL?",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "NFL Football 94 Starring Joe Montana (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 711,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "6398013c0d25dee16987811312b252cc",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "227849572c29a033f93ef8c479ed8c62",
+  "_ssMd5_caixa3d": "fbd083c253fef0b3036055103cf0d39b"
 }

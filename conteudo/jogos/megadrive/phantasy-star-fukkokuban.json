@@ -6,11 +6,26 @@
   "capa": "https://cdn2.steamgriddb.com/grid/886f0410a970bbf54f78aad64045072b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/627fb92e3ebba0b88ce4a16d38f53e37.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/f2a4d34f5e4caeab38d3d6b5720e7e48.png",
+  "descricao": "Em 1994, a Sega lançou uma versão para o Mega Drive da Sega, Phantasy Star Fukkokuban. Esta versão é meramente a versão do Master System em uma placa de cartucho do Mega Drive com o pino conector apropriado para sinalizar que o modo Master System seja ativado (que é o modo como os dispositivos adaptadores como o Power Base Converter funcionam). A situação por trás desta versão é desconhecida; o rumor mais proeminente é que foi uma oferta de algum concurso.",
+  "ano": 1994,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Phantasy Star Fukkokuban (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 190893,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "17cb1672a7304789032b5931d0445e4e"
 }

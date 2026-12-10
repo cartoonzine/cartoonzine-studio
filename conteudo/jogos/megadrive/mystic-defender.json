@@ -1,18 +1,35 @@
 {
-  "nome": "Mystic Defender",
+  "nome": "Mystic Defense",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mystic%20Defender%20(US%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mystic%20Defender%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Mystic%20Defender%20(US%20-%20EU)%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6d19abde21e00b786c6686862282081e.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mystic-defense--capa-2593d6.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2761cf3db7386f0c5bb85810bba52b64.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/0ceec66c0a5cce97620b5917dcc49798.png",
+  "descricao": "Castelo Azuchi: Imenso, aterrorizante e fora de alcance! E o reduto dos discípulos do Demônio e do Imperador do Mal! É também onde a bela Alexandra é mantida como prisioneira, sendo ameaçada de morte. Será que você pode salvá-la? Você é Yamato, um incrível guerreiro e possuidor de Mágica. Sua viagem estará cercada pelo perigo. Centopéias monstruosas, aranhas grotescas, sapos e larvas estão esperando para avançar em seu corpo e mastigar sua cabeça. Você aguenta tudo isso? Pode sobreviver em meio a uma batalha de duendes voadores, esqueletos e fantasmas de seis faces? Você consegue chegar ao gênio maníaco Zareth antes de ele roubar a alma da bela Alexandra? Exploda seus inimigos com Mágica! Confunda-os, lance suas chamas, empurre-os para o lixo com o Dragão do Trovão. O Castelo está à sua espera!",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Mystic Defender (US - EU) (Rev-A).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 117,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "2593d61bd5de667122fb1b1d9e5bbf62",
+  "_ssMd5_cartucho": "eac0a9fd6c2150de632a7dd06145388b",
+  "_ssMd5_caixa3d": "b1d6962e029edfbfe5877f29594a4854"
 }

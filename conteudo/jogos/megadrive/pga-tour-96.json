@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/PGA%20Tour%2096%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/15df22d3f6f598c55bc50bb62e2d55a2.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pga-tour-96--capa-f4751a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/553369c97088bf9fd18b38c88d426a61.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/6b845e6bf968a204da1df19cd1bbd54a.png",
+  "descricao": "A tecnologia 3D chegou aos consoles da geração 16 bits e a franquia PGA Tour não perdeu tempo e se valeu dela para vender a nova atualização do jogo. Essa versão conta com dez campeonatos e mais de 50 jogadores à disposição. O cartucho conta com bateria para salvar seus progressos. Os campos de jogo foram modelados em 3D para aumentar a imersão da partida e não decepcionam os fãs. Encare os modos Match, Shoot-Out, Skins, Stroke e Tournament em busca da excelência.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "PGA Tour 96 (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 733,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "f4751a2520318cb9bd1ce34c52900143",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "0925eb13f720f534a1152a4bc0d5c0b1",
+  "_ssMd5_caixa3d": "016c25d2a8e8c4aa757da12548b967b3"
 }

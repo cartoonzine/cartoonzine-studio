@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Smash%20T.V.%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/76c5322248041c96e5e7677ace8b8cc0.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4e34e41e8da6334ccebf195957f45728.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1d89489ef93142f71ad9a0cd7cba45d1.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Super Smash T.V. (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

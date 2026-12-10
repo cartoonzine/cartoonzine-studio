@@ -4,12 +4,30 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Olympic%20Summer%20Games%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Olympic%20Summer%20Games%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ddd40a2f87b8c3c748db7834ddc3d62a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--olympic-summer-games--capa-eff920.png",
   "logo": "https://cdn2.steamgriddb.com/logo/78d705691857b9f9f4c20ebe20e40d7d.png",
+  "descricao": "Olympic Games é o jogo oficial de 16 bits dos Jogos Olímpicos de 1996, realizado em Atlanta, o terceiro e último título oficial do COI lançado no console. ele inclui 10 eventos (100m sprint, 110m com barreiras, salto com vara, salto em distância, salto triplo, dardo, salto em altura, disco, tiro ao alvo e arco e flecha) e 32 países de todo o mundo competem nas Olimpíadas. Dois jogadores podem competir frente a frente nos eventos de sprint, e um total de oito pode jogar no mesmo jogo. Três níveis de dificuldade permitem eventos competitivos para novatos e veteranos do gênero.",
+  "ano": 1996,
+  "generos": [
+    "Esporte",
+    "Esporte / Poliesportivo"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 8,
   "_romArquivo": "Olympic Summer Games (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 681,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "eff920347f1744f1f8932c349a337bd0",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "8533b4d62d84f19c26ec828ab434477d",
+  "_ssMd5_caixa3d": "a69ff7bf494ff09845a085c9de225d43"
 }

@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Story%20of%20Thor%20-%20Hikari%20o%20Tsugumono%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0e4a84f31c18bdb468c9b6e3146f19f6.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/57c3d7adca3390d6f84c181fa579ea33.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f1f49699d5abb3a62e57c6541770b65d.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "The Story of Thor - Hikari o Tsugumono (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

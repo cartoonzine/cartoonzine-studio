@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Winter%20Olympic%20Games%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a38264c31109a671c8e12964fbefa5e5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/52e1326ed63e137281fe69a759fd2a4a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ba18dd6a12ba0d543d2546ee828d6fdb.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Winter Olympic Games (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

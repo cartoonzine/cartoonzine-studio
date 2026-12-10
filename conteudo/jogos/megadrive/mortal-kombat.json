@@ -3,13 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mortal%20Kombat%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8b4ac86682a6a1c8e255e72c769c96df.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mortal-kombat--capa-11a6aa.png",
   "banner": "https://cdn2.steamgriddb.com/hero/27ffcc21c5948f9b8595a1c79c4045ed.png",
   "logo": "https://cdn2.steamgriddb.com/logo/ced92d38d8fec10f1da779dfa44f8bbe.png",
+  "descricao": "Simplesmente Mortal! Os sete melhores lutadores estão reunidos para derrotar o grande campeão Goro e o terrível demônio Shang Tsung. Estilos de luta diferentes e golpes especiais de arrepiar! Um grande sucesso dos arcades, agora no Mega Drive, com 16 Mega de gráficos digitalizados e muita velocidade nos movimentos. Lembre-se: a mente é muito mais poderosa do que o corpo. Em combate entre dois lutadores iguais, o que decide é a sabedoria. Escolha a melhor estratégia, concentre-se e boa sorte! O que está em jogo não é a vitória. É a sua vida! Detone os inimigos com o chute sombra de Johnny Cage! A bola de fogo de Liu Kang vai apagar os adversários! Encare os melhores guerreiros do torneio! Goro ainda resiste! Destrua-o! Venha aqui! Você está sob o controla de Scorpion! Muito energia e concentração. Quem é o melhor?",
+  "ano": 1993,
+  "generos": [
+    "Luta"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Mortal Kombat (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 12,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "11a6aa3a8697b073e13db9f2a651e8aa",
+  "_ssMd5_cartucho": "38d7a5a6c561567c98275d9e2d5d5dd4",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "468cf8ea604d7dfb3e8aa575d0bd196c"
 }

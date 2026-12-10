@@ -6,14 +6,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phelios%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phelios%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8532cb6cd08fea86186d940a94c61c93.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--phelios--capa-484285.png",
   "banner": "https://cdn2.steamgriddb.com/hero/68b3cff1f7cdc732b19b2de0eea4f7b8.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/1c8fc99016492e9944e011058f71db17.png",
+  "descricao": "Os deuses estão em guerra! Apollo, o deus do Sol, deve mover a Terra, o céu e o mundo subterrâneo para resgatar Ártemis, deusa da Lua. Typhon, o terrível ditador da escuridão, raptou-a, e ninguém sabe até quando ela vai resistir. Galopando no Pégasus, seu cavalo alado, Apollo parte em busca de Ártemis, com sua espada de luz. Serão 7 fases de combate em mundos infestados de monstros. Conquiste poderes especiais para tornar-se ainda mais forte, e então enfrente Typhon, e salve a deusa da Lua.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Phelios (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 267,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "484285faf2c77399327c1e631aafab5a",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "a1313c665a82abf50e49790def0bc96f",
+  "_ssMd5_caixa3d": "3983c04761551d7f3a21b52ac4624936"
 }

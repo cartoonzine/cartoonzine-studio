@@ -1,12 +1,29 @@
 {
-  "nome": "New 3D Golf Simulation - Waialae no Kiseki",
+  "nome": "New 3d Golf Simulation - Waialae No Kiseki",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/New%203D%20Golf%20Simulation%20-%20Waialae%20no%20Kiseki%20(JP).md"
   ],
+  "descricao": "Lançado exclusivamente no mercado japonês, New 3D Golf Simulation: Waialae no Kiseki coloca o jogador no Havaí, no famoso Waialae Country Club, em partidas de golfe com até quatro jogadores. São quatro modos de jogo principais divididos em diversas opções de disputa em que a jogabilidade envolve definir a direção e a potência da tacada. Após a rodada, você terá a informação em jardas da tacada, dando a vez para o adversário seguir na partida. Na tela de jogo você terá informações do campo, da bolinha e da distância em jardas da bola até o buraco.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "New 3D Golf Simulation - Waialae no Kiseki (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1131,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "39c60bd563bc31819d563862e771e9e8",
+  "_ssMd5_caixa3d": "d67d5b289a7c11400ac728d6daa76428"
 }

@@ -1,14 +1,32 @@
 {
-  "nome": "Pele!",
+  "nome": "Pelé!",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pele!%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6731d5def03d37cee01c320fd706bbd7.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pele--capa-8ac4da.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0854f0fc5a3ea8b81aa5e6ff8ebae093.png",
+  "descricao": "Pelé! é um jogo de futebol que permite ao jogador assumir o controle da lenda do futebol Edson Arantes do Nascimento (mais conhecido como Pelé, o nome do jogo). Há 40 times internacionais diferentes para escolher e o jogo tem dois modos single player separados. Na prática, o jogador escolhe as equipes e aprende os fundamentos básicos do jogo. Na temporada, o jogador compete em uma temporada de 18 jogos para competir pelo campeonato.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Pele! (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1145,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "8ac4daa3199c7aea74641ba417a0ef98",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "e801fa00c6fd7be38b0d314c3859895b",
+  "_ssMd5_caixa3d": "126e44e66f61608d1dc5a790aae08d28"
 }

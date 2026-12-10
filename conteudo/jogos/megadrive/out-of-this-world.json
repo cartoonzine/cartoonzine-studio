@@ -1,16 +1,35 @@
 {
-  "nome": "Out of This World",
+  "nome": "Out of this World",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Out%20of%20This%20World%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/99cc2b667f14043d5de90d402a353e85.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--out-of-this-world--capa-7932ec.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6397bb2d04a32b954909e4356bd68793.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e478e32db06016263b67cc03b751558e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--out-of-this-world--previa-387c63.png",
+  "descricao": "Na bela abertura do game somos apresentados ao protagonista, o cientista Lester Knight Chaykin, que chega em seu laboratório subterrâneo em uma Ferrari. Ele está trabalhando em um experimento usando um acelerador de partículas. Ao iniciar os testes, uma estranha tempestade começa e então um raio atinge o laboratório, interferindo o ensaio e teleportando Lester para um mundo desconhecido. E assim começa o game, cheio de mistério sem o jogador saber exatamente o que está acontecendo. Neste mundo estranho, habitado por criaturas bizarras selvagens e aliens humanoides, Lester é capturado e preso para trabalhar como escravo. Com a ajuda de outro alien prisioneiro eles escapam da prisão e assim tem início uma aventura épica que fez milhares de jogadores ficarem grudados na tela da TV, na esperança de ajudar Lester a voltar para o seu mundo.",
+  "ano": 1993,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Out of This World (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 10,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "7932ece74b8472294c2848557cefcabd",
+  "_ssMd5_previa": "387c63e07011fc12aa9394e8daed83a6",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "6e678888ee15a190e4c0187736d3ad37",
+  "_ssMd5_caixa3d": "63e9e1b5548148ff574e923748900847"
 }

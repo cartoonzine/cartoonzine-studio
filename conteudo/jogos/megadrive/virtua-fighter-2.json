@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Fighter%202%20(KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Fighter%202%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e2bd79902aa2c126084f080211564dc8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f20c89ce6620e9bef06b8c5e3248457c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4f0707d3501c6ff1532c927f43685768.png",
   "versao": "Coreia",
   "console": "megadrive",
   "_romArquivo": "Virtua Fighter 2 (KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

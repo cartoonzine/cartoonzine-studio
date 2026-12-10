@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Where%20in%20the%20World%20Is%20Carmen%20Sandiego%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Where%20in%20the%20World%20Is%20Carmen%20Sandiego%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b41b72cb176c62f458414fca1cc9183a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/305ec2f907e0fcbb74f06fef40c9a4ac.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/019665ab81a95464a25e2bf069f942f9.png",
   "versao": "Brasil",
   "console": "megadrive",
   "_romArquivo": "Where in the World Is Carmen Sandiego (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

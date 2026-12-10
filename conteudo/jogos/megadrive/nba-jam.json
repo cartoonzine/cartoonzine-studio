@@ -5,14 +5,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Jam%20(US%20-%20EU)%20(Rev-1).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Jam%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/36e5cac18a08285cf39432aaed2724ac.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nba-jam--capa-1a9ae5.png",
   "banner": "https://cdn2.steamgriddb.com/hero/53cf6d1dea3f51192fa68f073309e7ac.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/f18d398a6ecfddd045e89e779b07507f.png",
+  "descricao": "Qual a sensação de jogar basquente contra Scottie Pippen, Patrick Ewing, Dominique Wiikins, Hakeem Olajuwon, Chris Mullin e Karl Malone entre outras feras da NBA? Você não sabe. Então descubra com o NBA JAM TOURNAMENT EDITION.\r\nEnterradas, assistências, tocos, jogadas espetaculares e até cotoveladas fazem parte desta nova temporada de duplas da NBA\r\n\r\nMostre que você pode vencer este duelo de gigantes. Afinal, tamanho não é documento. Ou é?\r\n\r\n&quot;OH! MY! HE'S ON FIRE&quot; Ao ouvir isto, você verá que esta é mais do que uma simples partida de basquete!\r\nOlhe bem as estatísticas. Elas podem fazer diferença nos momentos finais.\r\nUse o TURBO para ganhar mais velocidade e fazer bloqueios sensacionais!\r\nE se alguém se machucar? Não se preocupe, você poderá fazer substituições.\r\nSão 27 times profissionais e um time de estreantes com os destaques do campeonato universitário.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "NBA Jam (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 138,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "1a9ae5fb6a8e74d4d3dc54c6cae800d6",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "65dc3a3909e662c5a8f4f336e7369fc9",
+  "_ssMd5_caixa3d": "69d52449fb558f7b85edf152e74d61f1"
 }

@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Winter%20Olympics%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Winter%20Olympics%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/69a8bc6c5211274d3cd7cf6f44842a29.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/82193c37f5be47e484c300e675e2fd37.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9101ee80be38812226d31d9dd6b4f70b.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Winter Olympics (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

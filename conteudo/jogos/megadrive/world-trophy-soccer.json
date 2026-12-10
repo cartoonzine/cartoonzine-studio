@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Trophy%20Soccer%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fdeafe1c406a72ab2d99418026457b15.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2b4d72fe74344d43f38c65aa1f6bccc4.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "World Trophy Soccer (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

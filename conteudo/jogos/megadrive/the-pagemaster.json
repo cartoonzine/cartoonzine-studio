@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Pagemaster%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Pagemaster%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/de38b9116626d59b361994e00875feb8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8a91157161fc4306d68471c4773a41dd.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/af1fe82173715488900ae3f31567b4ab.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "The Pagemaster (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

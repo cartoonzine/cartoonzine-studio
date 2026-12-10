@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Twinkle%20Tale%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/be0474ff2cee916c235ff318e53c67ac.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/dd24a0df06a66fdfd2e90030df25aa3f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/609145334a7c987505ef24db36818708.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Twinkle Tale (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

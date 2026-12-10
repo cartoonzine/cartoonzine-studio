@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/VR%20Troopers%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cc13f06cb5bf2e6ca5dc6a4b9a98cae3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/1e904ffe891f70b9d14548acdc9ef179.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/769406a9e8282a334e370a852f841937.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "VR Troopers (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

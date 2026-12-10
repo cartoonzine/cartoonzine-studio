@@ -7,11 +7,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/b466ef5a299a06576a1d3804cb793863.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/41a337b12e4fee1f6f5641387cd347d4.png",
   "logo": "https://cdn2.steamgriddb.com/logo/514e5f200a15c7c9f62336c74ffa6840.png",
+  "descricao": "MicroMachines 2: Turbo Tournament é um jogo de corrida para Megadrive. O jogo coloca você em miniatura de carros famosos e o objetivo é chegar em primeiro lugar, tomando cuidado para distanciar os outros jogadores para fazê-los perder pontos. A jogabilidade é idêntica à edição anterior: as corridas são vistas a partir de uma perspectiva top-down e os jogadores correm em em ambientes como banheiro e mesas de bilhar (muitas faixas contêm obstáculos, tais como objetos domésticos comuns) em veículos, incluindo lanchas e helicópteros. O jogo adiciona dezesseis veículos.",
+  "ano": 1994,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 8,
   "fundoImagem": "banner",
   "_romArquivo": "Micro Machines 2 - Turbo Tournament (EU) (J-Cart).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 204,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "b2aee1371b51b811b1ad5b8258327a30",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "5d2c6c1abeaba6e479f1a2a1c3747ac3"
 }

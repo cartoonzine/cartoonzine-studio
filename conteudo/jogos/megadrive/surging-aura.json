@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Surging%20Aura%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/506562eec14bdbe0089eb547e8431a97.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c411fcc0b7f0f270042d924fc2e98bd7.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6185e56c2cc78ba47a751d63d62b7488.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Surging Aura (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

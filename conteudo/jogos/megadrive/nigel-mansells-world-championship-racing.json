@@ -1,17 +1,34 @@
 {
-  "nome": "Nigel Mansells World Championship Racing",
+  "nome": "Nigel Mansell's World Championship Racing",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nigel%20Mansells%20World%20Championship%20Racing%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nigel%20Mansells%20World%20Championship%20Racing%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e02724d57bfd9b79af5fbad0b4905875.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nigel-mansell-s-world-championship-racing--capa-6662d5.png",
   "banner": "https://cdn2.steamgriddb.com/hero/bdcb0c3f6d67999723518ef3c2ad5494.png",
   "logo": "https://cdn2.steamgriddb.com/logo/f336a38ca7e0bfc0d845ebe33c8b84d4.png",
+  "descricao": "Você poderá disputar a temporada de 1992 na principal categoria do automobilismo mundial. O jogador tem a opção de encarar a temporada completa, correr por exibição ou ainda treinar em circuitos particulares com o próprio leão Nigel Mansell fornecendo valiosas dicas de pilotagem para você aprimorar suas técnicas. A temporada inteira conta com 16 GPs ao redor do mundo e você pode criar o seu piloto e escolher a sua nacionalidade. De todos os pilotos reais representados no título, apenas Mansell conta com uma representação por sprites.",
+  "ano": 1993,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Nigel Mansells World Championship Racing (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1133,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "6662d523a7768d1f63f840df69965b0d",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "76a7aa4666abd84a9d79fdec6def07b0",
+  "_ssMd5_caixa3d": "19a23eabfcbe3340de14fd91bc754a2c"
 }

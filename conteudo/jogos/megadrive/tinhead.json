@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tinhead%20(US)%20(Ballistic).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tinhead%20(US)%20(Spectrum%20HoloByte).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d5c0396ed6ea54e67687aaa1a3332ddb.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/adbda927009c48b0ef450c157b00d81c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/49cccdf660f1fa9e366d086da413e152.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Tinhead (US) (Ballistic).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

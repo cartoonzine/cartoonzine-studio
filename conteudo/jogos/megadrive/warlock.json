@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Warlock%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fcc24e2056fa49485699c5eb5e060585.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0cbf4e44627d428d44bfbc1826c12616.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f3904a73094a38c26de78d122d639ab1.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Warlock (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

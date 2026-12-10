@@ -5,9 +5,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Vampire%20Killer%20(JP)%20(Mega%20Drive%20Mini).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Vampire%20Killer%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/55abf1dfb04644e238f888c3601febe0.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/576cfa55f705a769f6bfe050f89469ea.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/94266168611faef77b81da13549edc4c.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Vampire Killer (JP) (Castlevania Anniversary Collection).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tiny%20Toon%20Adventures%20-%20Busters%20Hidden%20Treasure%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tiny%20Toon%20Adventures%20-%20Busters%20Hidden%20Treasure%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ada1538d267b5b0b9d68a3222c8c8bb5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/bec2ed3bd6ae12e2fef54a00b37201e6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/13154dc363019a7ea7cdf791f89909c1.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Tiny Toon Adventures - Busters Hidden Treasure (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

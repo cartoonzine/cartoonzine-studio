@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/X-Men%202%20-%20Clone%20Wars%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/069d8406c177865d545b9a143bb23abb.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/53f5040ad7f51d37a525e86c91241235.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8bb30d678ae46c02570c83038ef64980.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "X-Men 2 - Clone Wars (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

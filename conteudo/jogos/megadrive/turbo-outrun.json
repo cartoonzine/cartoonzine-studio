@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Turbo%20OutRun%20(JP%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/18b7cb2e7e4a87ab9f70624b74611ef9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/eef7c9b1b1d71701f94d9a90f02adde5.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/598c9008d9442cd720cd31a53ff67b5e.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Turbo OutRun (JP - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

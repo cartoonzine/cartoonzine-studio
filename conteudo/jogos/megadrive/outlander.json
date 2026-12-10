@@ -3,14 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Outlander%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/695ac39003b2a2b64e73cfe0d31193ab.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outlander--capa-a6d966.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f35380c93a7ffadc12da17da2dbe3ded.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b19d3c9e40467f65287c078ea8970b83.png",
+  "descricao": "Outlander oferece ao jogador um misto entre pilotagem em primeira pessoa e ação lateral. A intenção da Mindscape era trazer essa versão para o mundo pós-apocalíptico de Mad Max, mas, como a empresa perdeu os direitos no decorrer do desenvolvimento, todo o trabalho já concebido teve uma tratativa de homenagem. Será preciso gerenciar o combustível do veículo, bem como sua munição de combate, e o jogador terá a possibilidade de encarar fases em ação lateral para recuperar mantimentos, água e combustível. O cenário é desolador e a única maneira de sobreviver é manter-se alerta e atirar em tudo que oferecer perigo.",
+  "ano": 1992,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Outlander (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 351,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "a6d966e543692c743e62ceabbd73a1e2",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "9e99bf66a09c839d0aa81190241f4047",
+  "_ssMd5_caixa3d": "b79c0931c42e18003ab1150a06d4b536"
 }

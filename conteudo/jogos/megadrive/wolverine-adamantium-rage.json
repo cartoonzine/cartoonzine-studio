@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wolverine%20-%20Adamantium%20Rage%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/23155d23776233a5fe7996d1572cd23a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0485b4f266b3fbbcb84f192cf0513a92.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/12e1b435e5e53888e787d22c1e8d262d.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Wolverine - Adamantium Rage (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

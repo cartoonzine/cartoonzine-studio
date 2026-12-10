@@ -1,17 +1,34 @@
 {
-  "nome": "Mighty Morphin Power Rangers - The Movie",
+  "nome": "Mighty Morphin Power Rangers : The Movie",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mighty%20Morphin%20Power%20Rangers%20-%20The%20Movie%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mighty%20Morphin%20Power%20Rangers%20-%20The%20Movie%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0f98833d79b2d0fd0f8571329d033ab3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mighty-morphin-power-rangers-the-movie--capa-bcb508.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6e67efa62323ffc82e981279517ada9d.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/1d1ceedb74e07d0ad8f9c5512642d44d.png",
+  "descricao": "O jogo segue o estilo de pancadaria 2D, consagrado por Streets of Rage, onde até dois jogadores simultâneos podem controlar os vários Rangers e seus Zords. São seis cenários ao todo, que não se baseiam apenas no filme, mas também em alguns episódios da segunda temporada da série ? como o retorno de Tommy como o Ranger Branco. A história é centrada no vilão Ivan Ooze e seus planos para conquistar a Terra e destruir Zordon e os Rangers, que é mostrada com detalhes nas cutscenes de uma fase para outra. Mighty Morphin Power Rangers: The Movie para Mega Drive é um jogo que adapta fielmente a narrativa do filme e ainda consegue introduzir partes extras da série de forma muito bem elaborada, que com certeza vai agradar em cheio os fãs do nostálgico seriado. É hora de morfar!",
+  "ano": 1995,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Mighty Morphin Power Rangers - The Movie (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 191,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "bcb5083ae91402ea96d7f5cc0f6a5516",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "6eacd2643cf77a010f43cea384dae73c",
+  "_ssMd5_caixa3d": "4d2c10655796bb72571f7f4c2504137d"
 }

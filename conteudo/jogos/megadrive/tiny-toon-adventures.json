@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tiny%20Toon%20Adventures%20(KR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7fb3b7b9789cb9d854e5d8d5cfca27a8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d259cdbfe410454a67ee7b5f3b785b3b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1b1c877005bed0f5cdf2c97866a5787b.png",
   "versao": "Coreia",
   "console": "megadrive",
   "_romArquivo": "Tiny Toon Adventures (KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

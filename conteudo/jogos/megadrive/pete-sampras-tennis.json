@@ -5,14 +5,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pete%20Sampras%20Tennis%20(US%20-%20EU)%20(J-Cart).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pete%20Sampras%20Tennis%20(US%20-%20EU)%20(Rev-1)%20(J-Cart).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/68243b887788ec2b3359a2aa78fec555.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pete-sampras-tennis--capa-11fd71.png",
   "banner": "https://cdn2.steamgriddb.com/hero/27184a444bdf1106fc1a4fa9a57223be.png",
   "logo": "https://cdn2.steamgriddb.com/logo/f95156726ffce023e26b74b63b9b7691.png",
+  "descricao": "O super tenista americano Pete Sampras assinou o cartucho baseado no esporte e trouxe um lançamento de qualidade ao Mega Drive. Apenas Sampras está representado de forma real dentre os demais tenistas do jogo, mas os atributos que fazem valer o equilíbrio entre eles está presente, fazendo o jogador estudar bem os pontos fortes e fracos de cada um para escolher o seu preferido. Todos os botões do Mega têm um papel crucial na recepção das jogadas, aumentando o leque de opções dentro do jogo. Como novidade, a Codemasters colocou no cartucho o sistema J-Cart, com dois plugues extras para partidas de até quatro jogadores.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Tênis"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "Pete Sampras Tennis (EU) (Rev-2).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 371,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "11fd71979f85d2e8c242606e021a0916",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "5accfddf097d8fff2aa1880e9329b22e",
+  "_ssMd5_caixa3d": "88571dfc0f46172ceb9a310fb9a0a2bf"
 }

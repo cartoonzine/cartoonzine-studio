@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Virtual%20Pinball%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b046c5817fc9f984b014686b4180b7f9.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/884efae1dceb401bc4a760488c051f3f.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Virtual Pinball (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

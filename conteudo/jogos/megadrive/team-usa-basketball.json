@@ -3,9 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Team%20USA%20Basketball%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/731bfc104d9b1d6cb0b7c83316cf57c3.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Team USA Basketball (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

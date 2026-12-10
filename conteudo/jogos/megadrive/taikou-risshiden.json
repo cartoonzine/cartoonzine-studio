@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Taikou%20Risshiden%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/ec2b3c22b7e434a8ff244fb34d3963eb.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f112aacb9dfd810e5971ea4188cd276f.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/069ee64c84b92c92c25764d677a7023f.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Taikou Risshiden (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

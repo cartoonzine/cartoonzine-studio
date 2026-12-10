@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ultraman%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3c235e37aab7f883079f34be8d5e14ac.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ff1d218cb29c3b93378e14dd2b586987.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d71c675dc66cc6ea722b2e226edab4fd.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Ultraman (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

@@ -1,16 +1,33 @@
 {
-  "nome": "Might and Magic - Gates to Another World",
+  "nome": "Might and Magic : Gates to Another World",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Might%20and%20Magic%20-%20Gates%20to%20Another%20World%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1636cb3bc0d1dcbdcd6ee96e017d80a1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--might-and-magic-gates-to-another-world--capa-404b09.png",
   "banner": "https://cdn2.steamgriddb.com/hero/891565c4dbecf15e2cd7f7f737931518.png",
   "logo": "https://cdn2.steamgriddb.com/logo/ab4c389364232588a6680ad92ec170c7.png",
+  "descricao": "Shelten, o vilão do jogo anterior, atravessou o portal para o mundo Cron e está prestes a lançar o planeta rumo ao sol. Um grupo de aventureiros assume a missão de derrotar Shelten, mas eles terão que atravessar os quatro planos elementais e a própria malha do tempo para atingir seu objetivo.\nMonte seu grupo de aventureiros, escalando guerreiros, magos e outros arquétipos para explorar o mundo tridimensional de Might and Magic. As possibilidades de exploração são muitas e é altamente recomendado que o jogador desenhe seus próprios mapas enquanto explora o território para não se perder depois.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Might and Magic - Gates to Another World (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 244,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "404b0920f5128dc362501a41d386cdd9",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "e47e08a6fe8cc3be08812153798dcb9f",
+  "_ssMd5_caixa3d": "fa9385be6a3a30d7e451db2f7cab7afc"
 }

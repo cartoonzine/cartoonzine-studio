@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tintin%20in%20Tibet%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/31dd54a3f6ed2582916fbec165eeadd1.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fdcb79e0b957d89357d51d95d40744aa.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f9ab9a0f7c56435e35dc4dadf0eb6945.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Tintin in Tibet (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

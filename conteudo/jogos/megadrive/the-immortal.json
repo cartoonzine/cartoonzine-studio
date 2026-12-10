@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Immortal%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bacc3dd0a0a844834d7b846a3d95313d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/17591bf745a1d33c3d5b971ed37b04bc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0d3066dd38b53380a4cc1c6c9e61f09b.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Immortal (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

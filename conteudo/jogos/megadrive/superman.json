@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Superman%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/400b54e3b614db5cfbf0e22c4b07d6df.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/55b86ca9346c69d2f494c71dc812bfe0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a181f030fedf685910738330867c18e6.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Superman (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

@@ -1,5 +1,5 @@
 {
-  "nome": "Micro Machines - Turbo Tournament 96",
+  "nome": "Micro Machines - Turbo Tournament '96",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Micro%20Machines%20-%20Turbo%20Tournament%2096%20(EU)%20(J-Cart).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Micro%20Machines%20-%20Turbo%20Tournament%2096%20(EU)%20(Rev-1)%20(J-Cart).md"
@@ -7,11 +7,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/953a8b4ab24e8bc7520bbc928a9a66cf.png",
   "banner": "https://cdn2.steamgriddb.com/hero/550376d6affd1b0e4d79416885cfaa9c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/aa2d7a1ea43c395f37a4e61d5cc10e9b.png",
+  "descricao": "Lançado como uma atualização do original Micro Machines 2, aqui temos algumas novidades como novas pistas e a possibilidade de editarmos nossas próprias pistas, como já era possível no port da segunda versão para PC. Além disso, novas músicas estão presentes. Acelerando fundo com o B apertado, você controla Karts, carros de Fórmula 1, carros de Rally e muito mais.\nCada tipo de veículo é utilizado em pistas bem ambientadas, você percorre um acampamento com o carro de Fórmula 1 ou ainda uma academia com os Karts, sem falar que ainda deve se preocupar com os mais diversos obstáculos espalhados pelo chão.",
+  "ano": 1995,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 8,
   "fundoImagem": "banner",
   "_romArquivo": "Micro Machines - Turbo Tournament 96 (EU) (J-Cart).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 256,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "63d64c3dae8197216af845d47cc72609",
+  "_ssMd5_caixa3d": "a8fc60153d3e58fb2fb84fe905630fec"
 }

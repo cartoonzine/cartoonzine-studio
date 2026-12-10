@@ -4,9 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Task%20Force%20Harrier%20EX%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Task%20Force%20Harrier%20EX%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cfbc5f5dbfb33c2054c8fc698ac893ec.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/34a699c964a740fca3e768f3c9ceb5ef.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Task Force Harrier EX (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

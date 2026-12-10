@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Cup%20USA%2094%20(US%20-%20EU%20-%20KR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/631926ce60b4fbd0ddc6ab3156512aac.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f520f65cba281c31e29c857faa651872.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b8dafcd1ce604ea947af89d5096b7be9.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "World Cup USA 94 (US - EU - KR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

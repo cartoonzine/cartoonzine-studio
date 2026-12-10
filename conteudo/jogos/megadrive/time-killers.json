@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Time%20Killers%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Time%20Killers%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6f487ffecb5e6d0ab1d5a5dc541ab23d.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5d72aa81c615b3e31cbce199fd677a04.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/934cdec56d450281ac096f0755dac1f2.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Time Killers (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

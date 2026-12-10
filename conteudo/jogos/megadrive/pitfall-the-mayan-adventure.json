@@ -1,17 +1,35 @@
 {
-  "nome": "Pitfall - The Mayan Adventure",
+  "nome": "Pitfall : The Mayan Adventure",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pitfall%20-%20The%20Mayan%20Adventure%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pitfall%20-%20The%20Mayan%20Adventure%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/527933522b497476e57d39d7c6c47ba4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pitfall-the-mayan-adventure--capa-b47169.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e3c586bec59ecb0430e34fb6bc37fb8d.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/36e425d506a15b14cec0d71abfb2ac44.png",
+  "descricao": "Harry Jr. Fui capturado pelo espírito de um guerreiro Maia diabólico. Preciso de ajuda o mais rápido possível! Continue a jornada como planejado anteriormente, através de florestas tropicais e minas abandonadas, passando por cachoeiras e ruínas. Cuidado... o império Maia está protegido por armadilhas e inimigos mortais. Pense rápido e mova-se ainda mais rápido. Apresse-se !!! Meu tempo está se esgotan.... Pitfall Harry\r\n\r\nBalance nos cipós, dê uma volta num carro de uma mina abandonada enquanto você se aventura por cinco mundos de muita ação. Escondida neste jogo está a versão original completa de Pitfall. Fique esperto com os sinistros gárgulas, com os crocodilos mortais, esqueletos fantasmas e armadilhas letais.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Pitfall - The Mayan Adventure (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 249,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "b471691618356839b49b8a352e913029",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "6eaac10ad466f5ffdf175f06892350e4",
+  "_ssMd5_caixa3d": "ff9b341b5333551bb5629bec45ab93eb"
 }

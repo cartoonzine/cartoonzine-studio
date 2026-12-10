@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wizard%20of%20the%20Immortal%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/88497e55e1d105f4dae582d11aba6c25.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0ff6ac92a71d1f59bb43f325a95cc8f6.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Wizard of the Immortal (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

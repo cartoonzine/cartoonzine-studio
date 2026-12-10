@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Vixen%20357%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/905fb01b3e06a01b46a77c6e4a8299d4.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/77e55f7c62c8e7460b9b3327d58665cb.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Vixen 357 (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

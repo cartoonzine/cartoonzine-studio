@@ -3,9 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ultimate%20QIX%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cdd7d594d18665ab6f64303301b915e4.jpg",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Ultimate QIX (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

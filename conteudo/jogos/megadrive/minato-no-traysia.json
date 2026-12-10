@@ -1,16 +1,35 @@
 {
-  "nome": "Minato no Traysia",
+  "nome": "Traysia",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Minato%20no%20Traysia%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d9a97a8f84b9a9e93b97df44b46fe9a1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--traysia--capa-82392e.png",
   "banner": "https://cdn2.steamgriddb.com/hero/03ff447ef1e3bdc63deeadf72ab15acd.png",
   "logo": "https://cdn2.steamgriddb.com/logo/a666b3e582733d0c2a86a6e20cff5006.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--traysia--previa-52f3a5.png",
+  "descricao": "O enredo conta a história de Roy, sobrinho de um mercador que viaja pelo mundo. Certo dia, seu tio o deixou nos porões do misterioso Kingdom of Salon, prometendo que viria no futuro ver o seu crescimento. Roy cresceu e se tornou um forte guerreiro com o hábito de caçar fortunas. Em uma dessas aventuras, ele descobriu que um grupo de bruxos está decidido a destruir o mundo com sua magia. A jogabilidade envolve explorar cidades e locais interagindo com pessoas para aprender novas magias e enfrentar perigosos inimigos em combates por turno que renderão ao jogador o aumento de seus atributos.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Minato no Traysia (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 669,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "82392efd2dd2f2d5fd0c0fd55b429f57",
+  "_ssMd5_previa": "52f3a58b4628d7296d1a9d1c9926ea00",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "a8a3b800599e3ec16bdd413492bb8938",
+  "_ssMd5_caixa3d": "7b9f48cd917ed93404a50f52696eed20"
 }

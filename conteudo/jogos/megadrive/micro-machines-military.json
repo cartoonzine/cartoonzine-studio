@@ -5,10 +5,26 @@
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/4715be5598ac12c24314bda9b160c1ff.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/6e3e177c2e09ada3ca087ea9c75fdd14.png",
+  "descricao": "Mais um episódio da franquia Micro Machines. O jogo mantém a fórmula de carros em miniatura correndo em ambientes do nosso cotidiano, mas desta vez acrescenta uma temática militar: o jogador pode controlar tanques, helicópteros e outros veículos e disparar contra os rivais em plena corrida.\nAssim como na versão anterior, há um cartucho com entradas adicionais para controles, para que até oito pessoas possam jogar simultaneamente (duas em cada um dos quatro controles) e 16 alternadamente no modo especial. Um novo modo de arena foi incluído, no qual os participantes trocam tiros e empurrões para jogar seus rivais para fora. Quem sobreviver, vence o jogo.",
+  "ano": 1996,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 8,
   "_romArquivo": "Micro Machines - Military (EU) (J-Cart).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 400,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "ece8c12069d83e4e4ff1e3590c9e2831",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "bf9f89b41690c0b578eecc6d142ddbc9"
 }

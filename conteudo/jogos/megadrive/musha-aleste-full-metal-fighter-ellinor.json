@@ -1,15 +1,35 @@
 {
-  "nome": "Musha Aleste - Full Metal Fighter Ellinor",
+  "nome": "MUSHA : Metallic Uniframe Super Hybrid Armor",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Musha%20Aleste%20-%20Full%20Metal%20Fighter%20Ellinor%20(JP)%20(Switch%20Online).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Musha%20Aleste%20-%20Full%20Metal%20Fighter%20Ellinor%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/51faa5186ab2b7537e2c41233e45c364.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--musha-metallic-uniframe-super-hybrid-armor--capa-80e482.png",
   "logo": "https://cdn2.steamgriddb.com/logo/df2a3e9e504593d5b2dc0c84d1c0cf02.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--musha-metallic-uniframe-super-hybrid-armor--previa-969356.png",
+  "descricao": "M.U.S.H.A é um shoot'em up para Megadrive. Você está no cockpit de uma &quot;Metallic Uniframe Super Hybrid Armor&quot; ou &quot;Suoer Armadura Híbrida Uniframe Metálica&quot; e seu objetivo é destruir o máximo de inimigos ao longo dos níveis do jogo. Vários bônus podem ser pegos ao longo do caminho, incluindo pequenos satélites que podem te defender ou atacar por você.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Musha Aleste - Full Metal Fighter Ellinor (JP) (Switch Online).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 186,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "80e4827a0bcf4e3f307e2a479cbc6f97",
+  "_ssMd5_previa": "969356dab3da61705eb58df978ff9dac",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ad6350eecdeb96ad2012053cc2599311",
+  "_ssMd5_caixa3d": "7cd8f804a2ef7be443c34019344f3e07"
 }

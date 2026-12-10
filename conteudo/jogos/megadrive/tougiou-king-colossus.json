@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tougiou%20King%20Colossus%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8e489417638f6078f835b734c0add25c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/0c60f72407c67943088c077f3300018f.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Tougiou King Colossus (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

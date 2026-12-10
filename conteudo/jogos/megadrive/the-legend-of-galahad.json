@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Legend%20of%20Galahad%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0383caf72eb0502bb39a2e81fa4fbf01.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/afc2637129ad904485e07d2c0e6b0688.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f2669241f7cca3f1306082b7a9f458ed.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Legend of Galahad (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

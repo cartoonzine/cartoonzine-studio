@@ -4,14 +4,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Paperboy%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Paperboy%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c5430dadd27f5f2373e16e677b500645.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--paperboy--capa-891635.png",
   "banner": "https://cdn2.steamgriddb.com/hero/bdd7fe70283020085fc375b88f431fb5.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e1a8df8dc1935b26de67b0954a03117e.png",
+  "descricao": "Baseado no jogo de arcade, o objetivo do Paperboy é entregar os jornais aos seus clientes, causando o máximo de dano possível às casas de seus não-clientes. Para tornar as coisas mais difíceis, inúmeros obstáculos entram no seu caminho, incluindo trabalhadores da construção civil, pneus desgovernados, skatistas, cães e gatos, carros e até mesmo um furacão ocasional.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Ciclismo"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Paperboy (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 250,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "8916355bb61f33f5aaa9f3ee157c322e",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "c811de22d08009d51c38bb59996f2fa0",
+  "_ssMd5_caixa3d": "31bd68cd0cd2c7c80d83d8bc7fc03a80"
 }

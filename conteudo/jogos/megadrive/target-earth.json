@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Target%20Earth%20(US%20-%20EU)%20(Switch%20Online).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Target%20Earth%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0e858b62c1ab4a7a495a4d48eded12b4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6eb0ff909f213716054871d24d31057f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2ae659bde981b0ad9c0f24835a8d1232.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Target Earth (US - EU) (Switch Online).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

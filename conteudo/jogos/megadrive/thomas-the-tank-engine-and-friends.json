@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Thomas%20the%20Tank%20Engine%20and%20Friends%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d34436826b533d7e6af279c8d2854a86.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4a613785cf27067b07416b25c1559422.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/348ff59ec3c07fe84960f63a167d58f9.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Thomas the Tank Engine and Friends (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

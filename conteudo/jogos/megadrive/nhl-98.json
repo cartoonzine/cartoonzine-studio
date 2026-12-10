@@ -3,14 +3,34 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NHL%2098%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/7d148feb64eef8538fa531cc1e94e767.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nhl-98--capa-07386a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/78d66e7514954eb0c2a6a7067a792d66.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/99cd3843754d20ec3c5885d805db8a32.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nhl-98--previa-bc9463.png",
+  "descricao": "A última versão da série para o Mega Drive trouxe novos aprimoramentos na parte técnica. Os gráficos não apresentam mudanças substanciais, mas a jogabilidade ganhou maior esmero por parte da High Score Productions, como novos movimentos adicionados e melhor inteligência artificial nos adversários. O jogador tem à disposição 44 equipes para iniciar seu campeonato nas pistas de gelo com todos os jogadores aparecendo com seus atributos. É possível escolher os modos exibição, temporada completa, playoffs, como também as disputas de shootout, os famosos pênaltis.",
+  "ano": 1997,
+  "generos": [
+    "Esporte",
+    "Esporte / Hóquei"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "NHL 98 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 622,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "07386a12770f4a0f2fe1bf3f22120493",
+  "_ssMd5_previa": "bc9463a66404e9b6947b936310db429a",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ac6a8aca681ec1ce98fc0544750b3d0a",
+  "_ssMd5_caixa3d": "31b3223eec925235d0fe80b4b11db38b"
 }

@@ -3,11 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NCAA%20Final%20Four%20Basketball%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/cf2cef80a5aadbbc2f9e78130c7dc742.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--ncaa-final-four-basketball--capa-d2f03f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--ncaa-final-four-basketball--previa-502cea.png",
+  "descricao": "A Mindscape optou em recriar a experiência dos estudantes da liga NCAA de basquete norte-americano. Você estará entre os quatro melhores times do torneio e a sua missão é se sagrar campeão para chamar a atenção dos grandes times profissionais. A visão frontal facilita a visualização de todo o campo de jogo e a câmera está posicionada bem distante, retratando os jogadores com tamanho menor em relação aos jogos similares de basquete. A torcida está presente, junto às batidas da bola e também aos sons característicos dos tênis dos jogadores no piso da quadra. É hora de se destacar e ser convocado para a NBA na NBA, só depende de você.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "NCAA Final Four Basketball (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1125,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "d2f03fb1e96babe9c3e6172c5e417cb4",
+  "_ssMd5_previa": "502cea7277b34da7a41ed38b85487959",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "6bb00a8227ba8afa1756cfbe26036b66",
+  "_ssMd5_caixa3d": "556c9211cc253867453ef3a317f11bac"
 }

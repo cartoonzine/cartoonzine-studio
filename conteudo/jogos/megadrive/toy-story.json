@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Toy%20Story%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Toy%20Story%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/207e384185cf2f7e2f4e1b2cedada218.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4a378e98899ec97647c6553589f7b55e.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/d3fad7d3634dbfb61018813546edbccb.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Toy Story (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

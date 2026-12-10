@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/The%20Addams%20Family%20(US%20-%20EU)%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Addams%20Family%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a77d1d90434235848ed35e091d18fce7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2f3926f0a9613f3c3cc21d52a3cdb4d9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6f611188ad4a81ffc2edab83b0705d76.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Addams Family (US - EU) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

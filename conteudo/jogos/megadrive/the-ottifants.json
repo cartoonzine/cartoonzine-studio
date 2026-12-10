@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Ottifants%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/baa126587f93fc110b19f0baeef1cb44.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/cb5e196860cba6bafaa9a802815f252d.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "The Ottifants (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

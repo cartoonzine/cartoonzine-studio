@@ -3,12 +3,30 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20All-Star%20Challenge%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6c8f34b5a2ea8f82510ca1c8d9c22f84.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nba-all-star-challenge--capa-c53b9f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0428be7495f8f382d0943cdd4738ffbb.png",
+  "descricao": "O verdadeiro desafio das estrelas na NBA está aqui. All-Star Challenge oferece a possibilidade de jogar com 27 astros da liga profissional americana de basquete, cada um representando sua equipe em diversos modos de jogo: um contra um, lances livres, arremessos de três pontos, torneio de um contra um e por fim o popular modo HORSE. O jogo traz diversos atributos e estatísticas dos principais jogadores, que devem ser escolhidos por suas equipes ao invés de seus nomes na tela de seleção.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "NBA All-Star Challenge (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 636,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "c53b9f63ba6f6cbf34911228e430d23d",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ab12e91bdb27a0f3ddc632175f83590b",
+  "_ssMd5_caixa3d": "fcda16c0402611afb92ab0046e61eaca"
 }

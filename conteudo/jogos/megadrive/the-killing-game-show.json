@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Killing%20Game%20Show%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/39b4073e178b5f0d16c5f2c193b08f0e.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f59cde6347594ba16d056e97b920a373.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/9fca0cde755c3322ddd4e8c702aea6c2.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "The Killing Game Show (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

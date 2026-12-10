@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Disney%20Collection%20-%20QuackShot%20Starring%20Donald%20Duck%20%2B%20Castle%20of%20Illusion%20Starring%20Mickey%20Mouse%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/9458a2f8516751e16831dfba0c019582.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/894db62f7b7a6ed2f2a277dae56a017c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/76b6bc63289595c217847bfba8463470.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "The Disney Collection - QuackShot Starring Donald Duck + Castle of Illusion Starring Mickey Mouse (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

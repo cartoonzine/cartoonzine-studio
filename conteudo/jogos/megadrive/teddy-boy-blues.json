@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Teddy%20Boy%20Blues%20(JP)%20(SegaNet).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/f09c928f3f280f8829026a1365f2b221.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/e4acfffc730e46f05feb3a4442214079.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6bf803b210d695b2d1c7ae8bcb75563c.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Teddy Boy Blues (JP) (SegaNet).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

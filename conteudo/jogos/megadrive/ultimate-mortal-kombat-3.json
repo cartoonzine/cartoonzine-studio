@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ultimate%20Mortal%20Kombat%203%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ultimate%20Mortal%20Kombat%203%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1b0087ddc6378c7dd7f3c156301f181f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c24cd76e1ce41366a4bbe8a49b02a028.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8f1413c110295f3ea61b667558c6f9b8.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Ultimate Mortal Kombat 3 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

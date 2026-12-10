@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Twin%20Hawk%20(JP%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/804f3ce74ef2f047184a1ee9cf7c85fb.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/1506c055e487079a81c6c7407c0fdc76.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/6a1b7b799de3b005babc07cf7f4e5a4f.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Twin Hawk (JP - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

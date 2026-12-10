@@ -6,9 +6,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Monaco%20GP%20(WR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Monaco%20GP%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cae88add236e564ada9e586962a04a49.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/2defa0c94e4f29a7ff9d7e4a3afaa6f7.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/7184ecb74b5367f397de499f59bf37d0.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Super Monaco GP (JP - US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

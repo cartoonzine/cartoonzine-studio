@@ -1,16 +1,35 @@
 {
-  "nome": "Pac-Man 2 - The New Adventures",
+  "nome": "Pac-Man 2 : The New Adventures",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pac-Man%202%20-%20The%20New%20Adventures%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ae56099c8f56df643a42d951bb172afb.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pac-man-2-the-new-adventures--capa-836696.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f28c1abb074b9ec6502bfcce1b3e709f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/4cf74f094d50e52c41911ca622abe608.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pac-man-2-the-new-adventures--previa-b4cc83.png",
+  "descricao": "Junte-se ao Pac-Man em uma aventura de rolagem lateral onde você deve guiá-lo através do Pac-Land, resolver quebra-cabeças e encontrar objetos para derrotar o malvado Ghost Witch of Nentor. Você não controla o Pac-Man, já que você deve mostrar a ele para onde ir e o que procurar, enquanto usa o estilingue para derrubar e encontrar itens ou abrir portas e derrotar bandidos antes que o Pac-Man colida com eles. Você pode guardar, no inventário, itens que você encontra nos caminhos da casa do Pac-Man e usá-los em um dia posterior.",
+  "ano": 1994,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Pac-Man 2 - The New Adventures (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 330,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "836696890a3f0a80f7e66791c87cadf3",
+  "_ssMd5_previa": "b4cc838e109d74c64354c2949082e679",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "4075970f27289dbab26c6438f4386deb",
+  "_ssMd5_caixa3d": "9b3da869b3f4b1ba0763e1c4854934b0"
 }

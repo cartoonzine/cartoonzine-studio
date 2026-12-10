@@ -3,14 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Primal%20Rage%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c54a863fdbf62313d74e4acfbab08de0.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--primal-rage--capa-9491d0.png",
   "banner": "https://cdn2.steamgriddb.com/hero/3b4231700df65bd1e280187eabbb0395.png",
   "logo": "https://cdn2.steamgriddb.com/logo/1e051a5c9bd08c027eb09b522c26ba88.png",
+  "descricao": "Os dinossauros estão de volta !!! Você provavelmente já ouviu isto antes. Pois trate de se preocupar, pois desta vez eles não estão presos em nenhum parque. Um meteoro gigante se chocou contra a Terra. O impacto foi tão grande que provocou mudanças e destruição em todo o planeta. Alguns seres humanos conseguiram sobreviver porém, já não são mais uma ameaça. Agora eles vivem de uma forma primitiva nas ruínas do que antigamente eram as cidades. Deste caos ressurgem sete ferozes dinossauros prontos para conquistar esse novo mundo. Extintos há mais de 60 milhões de anos esses animais começaram a lutar entre si para iniciar um novo período na terra que se chama Primal Rage.",
+  "ano": 1995,
+  "generos": [
+    "Luta"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Primal Rage (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 125,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "9491d041b1f653ab43761605e6333ced",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "7d85da846a0c800388f8419c8012d901",
+  "_ssMd5_caixa3d": "5550de66c1cb0ee5d257ae8e31e0eddd"
 }

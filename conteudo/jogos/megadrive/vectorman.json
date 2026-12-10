@@ -5,9 +5,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Vectorman%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Vectorman%20(US)%20(Genesis%20Mini).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d14c453c305c50a1647ccedf88ec0268.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/29e11dc359bad383e1243f730bdbe032.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/d958e1f17d03638bba20ad39b2fb989e.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Vectorman (US - EU) (Sega Smash Pack 2).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

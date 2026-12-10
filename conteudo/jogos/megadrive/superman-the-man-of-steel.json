@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Superman%20-%20The%20Man%20of%20Steel%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4abce3f9b9c5f98e6aeee0e8d8efa8f6.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/09d4dbee251587a452795e571c5960f9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5a2b18375de7f48025d85018748d326e.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Superman - The Man of Steel (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

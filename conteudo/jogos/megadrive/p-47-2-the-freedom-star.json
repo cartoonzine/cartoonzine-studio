@@ -1,13 +1,30 @@
 {
-  "nome": "P-47-2 - The Freedom Star",
+  "nome": "P-47 II MD : The Freedom Star",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/P-47-2%20-%20The%20Freedom%20Star%20(WR).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/cd3e7aa0803c80c57609dd7b3979ecf8.png",
   "logo": "https://cdn2.steamgriddb.com/logo/f9cceea1c41c8b42117b4b5cab9d12db.png",
+  "descricao": "P-47 II MD funciona mais como sequência: Segunda Guerra, visuais revisados, mecânicas novas, trilha atualizada e mais lutas contra chefes.\r\n\r\nO avião começa fraco e lento; você melhora derrubando helicópteros para obter speed-ups, power de tiro e armas especiais (bombas, mísseis, tiro duplo e escudo ofensivo), que evoluem ao repetir o item. Há bombas Hyper que limpam a tela, mas custam 1 dos 3 pontos de vida, exigindo uso tático. São seis fases, cada uma com chefe difícil (incluindo o encouraçado Yamato). É um teste duro: morrer zera upgrades e pode gerar sequência de mortes. Por ser um jogo finalizado em 1990, tem limitações visíveis e o modo 2 jogadores do arcade não existe.",
+  "ano": 2025,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "P-47-2 - The Freedom Star (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 493832,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "24db869ad577a4f71d8fa1d46e9c6779",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "d030f8b2dc5faf3a8b6a730130be7fcf"
 }

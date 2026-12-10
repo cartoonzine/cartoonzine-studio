@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Todds%20Adventures%20in%20Slime%20World%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/3d7173ae274f1a9e20847ffd517f3eeb.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a627b295a25831bcfa2e0ae76b0f4dc1.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/14146087648d8dd9dd416efcfcaab7be.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Todds Adventures in Slime World (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

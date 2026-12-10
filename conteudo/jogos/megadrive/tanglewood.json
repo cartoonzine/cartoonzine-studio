@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Tanglewood%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cbfb1ba0abb2c4fc16896795b218bf80.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b3e9173e62be882150d0a7b28dbc8f82.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/84b069ebd287d467cb7fd26e53c6a0c9.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Tanglewood (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

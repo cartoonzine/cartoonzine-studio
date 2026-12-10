@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Toughman%20Contest%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e6fb1ad00af2ae2b6f311b93065646b1.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6050696807cd7b7dabf9b26f53c8ab0d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/da9200380ad608bdef05c63cb9adc837.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Toughman Contest (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Taz%20in%20Escape%20from%20Mars%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Taz%20in%20Escape%20from%20Mars%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/07d87a49fed03cc7d85a6f919f781c24.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/93c89a4b9cb44ca5abe30785d226d695.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a544abb197a74a4fce50a04e5537c39f.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Taz in Escape from Mars (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

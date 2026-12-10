@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Worms%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e110761eaf7da2a6a514091b57328643.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8cbaa1cf297b251c6f905d55b0b866bf.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/3c26496c57764077d8ef078e75185ba3.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Worms (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

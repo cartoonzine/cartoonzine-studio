@@ -5,9 +5,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/The%20Hybrid%20Front%20(JP)%20(WR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Hybrid%20Front%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7721aa353c643ecacdd0b66d6b17d4c3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d2b2758b6a8490b76797c9da7a488fa2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6294359b378d8b1cec16f282978a3187.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "The Hybrid Front (JP) (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

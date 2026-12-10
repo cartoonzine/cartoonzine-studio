@@ -1,12 +1,29 @@
 {
-  "nome": "New 3D Golf Simulation - Harukanaru Augusta",
+  "nome": "New 3d Golf Simulation - Harukanaru Augusta",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/New%203D%20Golf%20Simulation%20-%20Harukanaru%20Augusta%20(JP).md"
   ],
+  "descricao": "New 3D Golf Simulation: Harakunaru Augusta é um jogo de golfe com pitadas de ambientação 3D, que transforma o jogador em um golfista de primeira linha para participar do tradicional torneio Augusta National Course. Até à pessoas podem jogar em multiplayer e o jogo conta com ajustes de vento, direção e força muito precisos e que vão exigir bastante cuidado em cada tacada.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "New 3D Golf Simulation - Harukanaru Augusta (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1129,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "183b9e1a3d7511cf58a81d60ace57de7",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "eb42860912a41adfc3ee7dbcf692a470"
 }

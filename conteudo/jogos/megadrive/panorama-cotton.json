@@ -6,11 +6,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/17a6168c8e5bccac8a0b36d633f00b8f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/feb18a9acde02761dfc127d65e91e903.png",
   "logo": "https://cdn2.steamgriddb.com/logo/29593862a6bb4adb29f5855b81199c95.png",
+  "descricao": "Com fortes influências do clássico Space Harrier, a jovem bruxinha monta em sua vassoura e precisa avançar pelo cenário atirando em tudo que se move, recolhendo os principais itens. Os inimigos virão de encontro à sua personagem, sendo necessário destreza e atenção para não ser atingido pelos tiros inimigos. A jovem consegue atingir até cinco níveis de poder e atirar feitiços coletando os diversos power-ups espalhados pelo cenário.",
+  "ano": 1994,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Panorama Cotton (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1142,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "9aa2af4fff88d3748c03a8f3cf28f6d2",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "8946a58023eb8cc4040f3a923c8a2ba9"
 }

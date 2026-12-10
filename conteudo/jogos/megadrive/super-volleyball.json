@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Volleyball%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4cb4ba066c1ba7d98331bbd5a40371f4.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/bf13edef2b4a35c3eca7c5a5849d2c05.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Super Volleyball (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

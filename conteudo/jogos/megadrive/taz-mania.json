@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Taz-Mania%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0ab5f22d6150acf0347d5eabc1f98cc5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/cd036ac36b5fd9c378daa1f59ee8c0c0.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/046997696670dbd3c8d37ae519f18dfb.png",
   "console": "megadrive",
   "_romArquivo": "Taz-Mania (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

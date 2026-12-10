@@ -1,15 +1,33 @@
 {
-  "nome": "PGA Tour Golf 2",
+  "nome": "PGA Tour Golf II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/PGA%20Tour%20Golf%202%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/PGA%20Tour%20Golf%202%20(US%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/PGA%20Tour%20Golf%202%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ef93653abb802137063cf6ed58f68c60.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pga-tour-golf-ii--capa-f4bfe6.png",
+  "descricao": "Esta versão é exclusiva do Mega Drive e trouxe diversas adições especiais. Podemos iniciar pelo número de jogadores, que são 60 no total, assim como novos campos de jogo com jogadas aprimoradas para melhorar a imersão e o desafio da partida. Temos novas condições do tempo, como velocidade do vento, e também um aprimoramento das câmeras, que irão acompanhar as jogadas de pertinho. A bateria continua salvando seus progressos e as estatísticas de jogo. Dispute os torneios e seja o rei dos campos de golfe.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "PGA Tour Golf 2 (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 700,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "f4bfe6de78078d7ec6f32831c1add323",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "f5c433ab2a34af77662ac6ef92adc590",
+  "_ssMd5_caixa3d": "8a9857ce9f20888406b8dc54167424ae"
 }

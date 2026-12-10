@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Teenage%20Mutant%20Hero%20Turtles%20-%20The%20Hyperstone%20Heist%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c723579a45101c08f6e4a185e0f2384b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2bd5e4e70ac82c255d2f51391faa6cc3.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8ea2e910312e70cd89fca468251614ec.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Teenage Mutant Hero Turtles - The Hyperstone Heist (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

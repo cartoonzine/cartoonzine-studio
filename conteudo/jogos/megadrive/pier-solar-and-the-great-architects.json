@@ -3,13 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Pier%20Solar%20and%20the%20Great%20Architects%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5b33129a30de07281e7a46d4fa31d142.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pier-solar-and-the-great-architects--capa-b3f3eb.png",
   "banner": "https://cdn2.steamgriddb.com/hero/3e30c0a4a1617a0deacf755804b59a12.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/0e46c9990c6daf3876b5166b2bc79fdc.png",
+  "descricao": "Em comemoração ao 20º Aniversário do SEGA Mega Drive, a WaterMelon orgulha-se de lançar o maior RPG do sistema até o momento!\r\n\r\nA história de Pier Solar conta sobre Hoston, um jovem botânico que está em uma missão para salvar seu pai de uma doença misteriosa. Ele ouve rumores de que uma cura para a doença de seu pai provavelmente pode ser encontrada na floresta mais próxima e ele, junto de seus amigos Alina e Edessot, ignora as advertências de sua mãe e viaja para encontrar a cura.\r\n\r\nO jogo é um RPG de console clássico com batalhas por turno, semelhante à série Phantasy Star do mesmo sistema.\r\n\r\nAlém do cartucho, o jogo também faz uso do Sega CD, se disponível, reproduz música e efeitos sonoros de um CD de trilha sonora incluído.",
+  "ano": 2010,
+  "generos": [
+    "Jogos de RPG",
+    "RPG Japonês"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Pier Solar and the Great Architects (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1155,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "b3f3ebc35fbad22a2e8e892816d0f695",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "1caca0c23472d4f1cc1a8d89882509d7",
+  "_ssMd5_caixa3d": "ba470b03e0a8f0ec03fdf0c25ccbad67"
 }

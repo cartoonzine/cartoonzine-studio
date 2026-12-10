@@ -5,9 +5,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Flintstones%20(JP)%20(Taito).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Flintstones%20(US)%20(Taito).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/dc4e4bf7eb033fb625bb562baed4ec73.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5103622823b97e2dd42aed77d2911d8c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/bb8fab48c58e21a6e63eb8f9be0e7717.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "The Flintstones (EU) (Taito).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

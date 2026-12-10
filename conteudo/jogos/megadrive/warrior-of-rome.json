@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Warrior%20of%20Rome%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6ee6fea1e2974ac027b0adf59be71239.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/23541c796bb077a724b57b258d3ac216.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Warrior of Rome (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

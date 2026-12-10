@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wardner%20no%20Mori%20Special%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b17febd11dbe9fb35ebc1257b780341b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a05c942f96c156e1cbba2bfb498fd545.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e7b55c842bbdf965bb955b777d040007.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Wardner no Mori Special (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

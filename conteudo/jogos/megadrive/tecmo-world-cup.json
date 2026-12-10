@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20World%20Cup%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/268d6569db9b4fdddc121f282b90159b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/431442776227da3581151dd86db0ddfb.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Tecmo World Cup (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

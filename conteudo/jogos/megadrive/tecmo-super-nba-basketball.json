@@ -4,9 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20NBA%20Basketball%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20NBA%20Basketball%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bc89f34cb8ad95f55668fa58d69168f1.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/05f0cc36e41080795a7f23cf91fc6dcd.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Tecmo Super NBA Basketball (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

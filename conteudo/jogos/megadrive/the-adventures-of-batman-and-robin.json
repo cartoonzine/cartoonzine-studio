@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Adventures%20of%20Batman%20and%20Robin%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Adventures%20of%20Batman%20and%20Robin%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4c8c0d20fc1915bcb9492c837f98d1ef.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/555de622a59f737b14387a9cac6b12f7.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/760ecd81f16f7038adaeef079aa1b69e.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "The Adventures of Batman and Robin (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

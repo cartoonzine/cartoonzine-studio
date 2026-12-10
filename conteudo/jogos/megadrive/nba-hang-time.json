@@ -4,14 +4,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Hang%20Time%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Hang%20Time%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0632a0ecd32bbe30aad68c981f945f29.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nba-hang-time--capa-f4d8f3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4369db0d59ac05b34ecb586a742eab31.png",
   "logo": "https://cdn2.steamgriddb.com/logo/60b36ccba68ad8fdd6530b356d2808c4.png",
+  "descricao": "PARE DE USAR BONÉS E UNIFORMES DE SEUS ÍDOLOS DA NBA!\r\nCHEGOU A HORA DE JUNTAR-SE A ELES OU ATÉ ENFRENTÁ-LOS\r\n\r\n- Crie seus próprios jogadores.\r\n- Códigos secretos ativam novos Personagens, Quadras e Opções!\r\n- Jogue contra até 4 amigos ou desafie o computador.\r\n- Movimentos inacreditáveis: enterrados, fintas desconcertantes, contra-ataques rápidos e bandejas.\r\n- Todos os 29 times da NBA representados com 5 jogadores cada.",
+  "ano": 1996,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "NBA Hang Time (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1123,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "f4d8f35e2661c0297761a8545df8fd9f",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "261ad0b5c2ed6ffd31d730771cd2a353",
+  "_ssMd5_caixa3d": "97abdd2fe932475d042c596f5bb09520"
 }

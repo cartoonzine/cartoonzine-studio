@@ -3,13 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NCAA%20Football%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2561035c17a0f83b0fe0772b1cb771de.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--ncaa-football--capa-601123.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4b7f7fc48c93e7b175275c5e5ac997b2.png",
+  "descricao": "O futebol americano é um dos esportes mais populares na terra do Tio Sam, por essa razão, diversos estudantes participam de campeonatos entre colégios para buscar um caminho entre os profissionais. A Mindscape lançou NCAA Football para recriar a experiência dos jogadores em suas fases juvenis. Com os modos exibição e torneio, o jogador irá escolher a sua equipe a fim de se sagrar campeão. A perspectiva é superior frontal e coloca o jogador na melhor visão do certame. Escolha a melhor estratégia e tente superar as equipes adversárias em busca do título.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "NCAA Football (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1126,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "601123cf8f3f86ee4217f5e1fc330f49",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "c6cc101e3067944de9bc96e18edfb7e3",
+  "_ssMd5_caixa3d": "9f172ed24aba035ace321420c68b2b79"
 }

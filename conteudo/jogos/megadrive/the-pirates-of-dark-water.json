@@ -5,9 +5,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Pirates%20of%20Dark%20Water%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Pirates%20of%20Dark%20Water%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/961a9c07ee0940b788d0d941d7966271.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/b3d8835898ba14ecce2e029ee99c6ab5.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/8417990ede5b8e7dc3295d4dd63e4062.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Pirates of Dark Water (US - EU) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

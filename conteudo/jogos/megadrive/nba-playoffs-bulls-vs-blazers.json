@@ -1,16 +1,34 @@
 {
-  "nome": "NBA Playoffs - Bulls vs Blazers",
+  "nome": "Bulls Vs Blazers And The Nba Playoffs",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Playoffs%20-%20Bulls%20vs%20Blazers%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3fd974d0333888d7f1b76926d7c15835.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--bulls-vs-blazers-and-the-nba-playoffs--capa-3107c1.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1334fd4f30cfed573694544a977cfa73.png",
   "logo": "https://cdn2.steamgriddb.com/logo/30926d802633ecde87f2ac188dadc154.png",
+  "descricao": "Outra atualização na série de basquete da Electronic Arts, desta vez apresentando as equipes e os jogadores das eliminatórias da NBA de 1992, mais as Estrelas do Leste e do Oeste.\r\n\r\nOs recursos inalterados dos jogos anteriores incluem estatísticas detalhadas, replay instantâneo, substituições, T-meter de lançamento livre e movimentos típicos (signature move), alguns dos quais são novos.\r\n\r\nExclusivo para a versão de Mega Drive é a capacidade de criar suas próprias equipes All-Star e fazer jogadas defensivas.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Basquete"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "NBA Playoffs - Bulls vs Blazers (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 554,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "3107c1cfa276ad6649a0aa25673a1fa6",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "8152e1dc87fc56a7aa90c830db1e136d",
+  "_ssMd5_caixa3d": "e4d424c78a61ef338b2058235932b8bf"
 }

@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Smurfs%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Smurfs%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a3d66b960ccbd5bac6179ff3cfe2ab08.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e3cfe7e0a4271a14d3dad39253b15f1d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/5f5e194f53a1954f7b842d439bfb80ff.png",
   "versao": "Brasil",
   "console": "megadrive",
   "_romArquivo": "The Smurfs (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

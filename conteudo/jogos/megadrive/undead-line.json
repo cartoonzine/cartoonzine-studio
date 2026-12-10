@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Undead%20Line%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/1eeaa435415ae19ae9b8890d09263159.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/bb55408ead5dcb75a28618dbc998a0a9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ec721811e61b2ea5fa515964ceb95067.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Undead Line (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

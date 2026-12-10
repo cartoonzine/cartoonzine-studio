@@ -1,12 +1,31 @@
 {
-  "nome": "New 3D Golf Simulation - Pebble Beach no Hatou",
+  "nome": "Pebble Beach Golf Links",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/New%203D%20Golf%20Simulation%20-%20Pebble%20Beach%20no%20Hatou%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pebble-beach-golf-links--capa-96927a.png",
+  "descricao": "O histórico circuito de Pebble Beach localizado na Califórnia teve sua representação digital para estrelar nos video games. O campo foi o palco do US Open de 1992 e traz um cenário perfeito para praticar o cadenciado jogo de golfe. O jogo vem com uma bateria especial que salva seus progressos durante a partida, descartando o uso dos temíveis passwords. A jogabilidade oferece todas as movimentações clássicas do esporte, com direito a uma ajudinha do seu parceiro Caddy.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "New 3D Golf Simulation - Pebble Beach no Hatou (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1130,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "96927aafcff289e29ca318da91c2422a",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "fa7f42e393b63ebdb8bcfcaf1e08a657",
+  "_ssMd5_caixa3d": "7947ae4444419e6c6658d5dd01eab954"
 }

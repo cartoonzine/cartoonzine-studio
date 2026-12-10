@@ -1,18 +1,35 @@
 {
-  "nome": "Phantasy Star 4",
+  "nome": "Phantasy Star IV",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phantasy%20Star%204%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phantasy%20Star%204%20(US)%20(Genesis%20Mini).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phantasy%20Star%204%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c7b86021bc60e4fa90a836c2005c4247.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--phantasy-star-iv--capa-102048.png",
   "banner": "https://cdn2.steamgriddb.com/hero/8b48da0029078d5132c2ec4cb9f48ab4.png",
   "logo": "https://cdn2.steamgriddb.com/logo/cff6f114888a614a9e44c8f7e97a8d37.png",
+  "descricao": "O sistema estelar da Algo está em tempos difíceis ...\r\n\r\nMuitos milhares de anos atrás, o Sistema Algo Star era um sistema pacífico. Três planetas rodeavam a pacífica estrela do Algo e estavam em perfeita harmonia: Palma, um planeta verde exuberante, onde seus cidadãos dedicaram suas vidas às artes e às ciências. Motavia, um planeta deserto, habitado por humanos e Motavians nativos, e o enigmático Dezolis, um planeta gelado, onde os cidadãos eram tão desconhecidos quanto o próprio planeta. Infelizmente, a harmonia e o equilíbrio não durariam. Palma explodiu e, com isso, 90% da população de Algo morreu. Motavia tinha caído em condições horríveis a partir da explosão, transformando-se quase em um total terreno baldio. A escuridão espalhou sua mão sobre a terra ...\r\n\r\nAgora, 1.000 anos se passaram. Motavia tinha se curado um pouco, e a vida estava começando a voltar ao que era há milhares de anos atrás. A Guilda dos Caçadores em Motavia ajudou a manter as coisas estáveis. Mas agora, um mal escuro que uma vez pensou-se estar morto está começando a se mexer novamente, e o jovem Caçador, Chaz, está prestes a começar sua última aventura - e tudo começou com uma simples tarefa de rotina ...\r\n\r\nA jogabilidade da quarta entrada em Phantasy Star é semelhante ao da segunda parcela, compartilhando características notáveis, como a capacidade de equipar duas armas ao mesmo tempo, diferentes itens de cura para humanos e andróides, a maioria das &quot;técnicas&quot; (equivalente a magias em jogos comparáveis), etc. Como antes, o nivelamento e o aprendizado técnico são automáticos. Existem alguns segmentos no jogo com combate veicular, que seguem a mesma fórmula baseada em turnos das batalhas regulares. As missões secundárias estão presentes em forma de tarefas de caçador para Chaz e seus amigos.",
+  "ano": 1994,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Phantasy Star 4 (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-09"
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 30,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "10204857f8b2d15a9a87aa855f9c0816",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "50786053434998be4f88510ca3b20cfc",
+  "_ssMd5_caixa3d": "7b552d64649e6291a9db95465c71bc97"
 }

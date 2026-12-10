@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wimbledon%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8c0694d21db32efd40d11a6489c841e8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c52ba9db910f2812582e20a2a3471ff2.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Wimbledon (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

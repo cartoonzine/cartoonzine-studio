@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Magic%20School%20Bus%20-%20Space%20Exploration%20Game%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/0af736a8e1bbc2a63cf19afc23a42356.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a1351003cfbd7043b59eaf743861c884.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Magic School Bus - Space Exploration Game (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

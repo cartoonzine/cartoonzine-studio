@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Punisher%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Punisher%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fdfe44e68dc9914b41cab590f0a77ecc.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a13dc47c4b83187f1e645a65c936b837.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/51664f0519dc74d4ceb12b79d1d66442.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "The Punisher (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

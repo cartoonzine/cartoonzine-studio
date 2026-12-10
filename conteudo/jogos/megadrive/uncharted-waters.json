@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Uncharted%20Waters%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/a4e5884c945983db4c9fa72e030e2a3b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d3bc387894c78ab0d27bac6be81b244a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/63d196328512c582293ce6c845521bb6.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Uncharted Waters (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

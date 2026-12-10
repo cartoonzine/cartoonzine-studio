@@ -5,9 +5,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Thunder%20Force%204%20(JP)%20(Sega%20Ages).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Thunder%20Force%204%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/99804966c10d3d79d5d851048e0d4bd3.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e8d0467189fccf2dff63796aa47202fc.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/f916b2ed383e62ec91b915de8ba77e0b.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Thunder Force 4 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

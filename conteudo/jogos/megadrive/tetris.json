@@ -5,9 +5,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tetris%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tetris%20(US)%20(Genesis%20Mini).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4ea8982596915ae3bf5e9dc46e17222c.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/7bf570282789f2798b7d6c1714e63ce9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/08fcb5ead4e963a6f0bbdbc971f4a3ee.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Tetris (JP) (Mega Drive Mini).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

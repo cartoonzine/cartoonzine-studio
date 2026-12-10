@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Berenstain%20Bears%20Camping%20Adventure%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4c8dcec392e56938dd4671186bf8135e.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8e53ccfcb06b2561f160a2966b5be87d.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Berenstain Bears Camping Adventure (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wolfchild%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e2b9f34cdbf89aef620d4cba111183d1.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/33e88e3708c6adc4777761fcf6900eff.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/9ff673c83cc6230e08904ed4ed21ba24.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Wolfchild (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

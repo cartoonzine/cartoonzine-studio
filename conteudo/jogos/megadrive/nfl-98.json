@@ -3,14 +3,34 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NFL%2098%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1021cd5f87bc8b4c0820a3c5a86dbef4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nfl-98--capa-7e031f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4ad01b18f076ac367936f8e86cc67a41.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/26edb036adbac782fa51c6c732995651.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nfl-98--previa-fd7535.png",
+  "descricao": "NFL 98 foi um dos últimos jogos esportivos lançados para a geração 16 bits. O jogo é baseado na temporada de 1997 da NFL e traz todos os 30 times com seus jogadores e suas estatísticas de jogo à disposição. Você pode agora criar jogadores e também cravar o seu time como o melhor do campeonato. Novas opções de câmera estão à disposição para o jogador se sentir em um verdadeiro Super Bowl.",
+  "ano": 1997,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "NFL 98 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 108791,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "7e031fa6654088e70c81468e16c3afc6",
+  "_ssMd5_previa": "fd75350f98362e0c03586622277aa827",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "2cf4f644b93ba3bc0924014278162740",
+  "_ssMd5_caixa3d": "9c35cca796942aabc1cef748e8702857"
 }

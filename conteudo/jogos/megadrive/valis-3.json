@@ -5,9 +5,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Valis%203%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Valis%203%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/36dd0df1360a36af1484c2512c4a166c.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0654b2f2190e07eb8799f7174eb01be3.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/56dfff50a8534dfa8c6d4dc3d905f8b1.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Valis 3 (US) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Teenage%20Mutant%20Ninja%20Turtles%20-%20The%20Hyperstone%20Heist%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/db0a956cfd25f254a9361f90f63eaf7b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/016b591af37eb0bb85eb9fb633b2a4b3.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4aa6ee65ccaaa8371719b72dab6a1cb9.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Teenage Mutant Ninja Turtles - The Hyperstone Heist (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

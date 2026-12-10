@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/TaleSpin%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/05897ecdec24ab06adcc3d5b7b0aa6d4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b82bb348160c1143020224fb02609564.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/f7d39620fd98ccb30f1c7741fe158210.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "TaleSpin (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

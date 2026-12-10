@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/X-Men%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/X-Men%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/abac2e160023bcce4ff4ed0ed446138f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/ad84a0f16b417e91bb6f070d5b76a999.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ec1e28295c9fe4e013bbc4c45e2ed0ea.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "X-Men (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

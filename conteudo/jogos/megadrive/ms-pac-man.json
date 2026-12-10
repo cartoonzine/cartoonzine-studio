@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ms.%20Pac-Man%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4a8d2878a1ffe32070100ea57573218d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--ms-pac-man--capa-0d9d08.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ffd118594a87c765e72d11d803520149.png",
   "logo": "https://cdn2.steamgriddb.com/logo/7dd2ae7db7d18ee7c9425e38df1af5e2.png",
+  "descricao": "Continuação do clássico Pac-Man, este jogo segue os passos de seu predecessor. Controlando Ms. Pac-Man, namorada do herói original, você deve comer todas as pastilhas espalhadas pelo labirinto e evitar os fantasmas, que são letais. Comendo a pastilha especial, você pode atacar os fantasmas por tempo limitado.\r\nHá quatro tipos diferentes de labirinto: Arcade, com os labirintos do arcade; Mini, com labirintos menores; Big, com labirintos maiores; e Strange, com labirintos em formatos estranhos. De tempos em tempos, surgem animações divertidas ilustrando o romance de Pac-Man e Ms. Pac-Man.",
+  "ano": 1991,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Ms. Pac-Man (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1119,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "0d9d08f184fc45061e08e82dadf8a071",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "3ef58f9321d6e02dce5a6480a7cabcd3",
+  "_ssMd5_caixa3d": "d6394b5729f44dea1ae62e860fe95ce9"
 }

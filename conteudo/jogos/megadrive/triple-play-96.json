@@ -3,9 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Triple%20Play%2096%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/41b367ef3451203256e88a0dc017ce81.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Triple Play 96 (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Cup%20Italia%2090%20(EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/7c7c3f278571c8601bd44b4d155922ad.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/326fd684a3f65ce5c2d76d38594dde64.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/02f5d1311e099203fe5c07735f321bac.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "World Cup Italia 90 (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

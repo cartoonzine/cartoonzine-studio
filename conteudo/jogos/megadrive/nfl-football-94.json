@@ -1,17 +1,35 @@
 {
-  "nome": "NFL Football 94",
+  "nome": "Madden NFL '94",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NFL%20Football%2094%20(JP)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/NFL%20Football%2094%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5347e8ca257b15dac8020c53b1642c4b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--madden-nfl-94--capa-4f2d9a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e5f6b3376edfba5bedf42e3807db0e2f.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3ab7434b949fbf9a19c3fcc830c1bdf1.png",
+  "descricao": "Depois do sucesso dos jogos da série John Madden Football, a EA conseguiu a licença para utilizar a sigla da NFL em seus simuladores de futebol americano. E a estreia do novo título, agora chamado apenas de Madden NFL, foi em Madden NFL '94. Com a licença da liga, a EA permitiu que os jogadores disputassem toda uma temporada de 16 jogos regulares da liga americana, podendo controlar 80 times reais (28 equipes da temporada 1993/1994, 38 times do Super Bowl de 1966 a 1991, 12 equipes All-Star e dois times All-Madden) em partidas cheias de emoção e disputa.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "NFL Football 94 (JP) (Sega Channel).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 467,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "4f2d9a89831db2cc03c9d57c6160a793",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "c8e973647e203208c3bb6d545b6af43e",
+  "_ssMd5_caixa3d": "ee9ff0ff0c30e220a58cb220f5cd822d"
 }

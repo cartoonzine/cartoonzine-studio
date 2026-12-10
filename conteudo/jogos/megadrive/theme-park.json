@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Theme%20Park%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/fd7a409cb2730ccab3a4587e109be5b7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9bda7c6fe28e932019d80a352cafb764.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b0d8489c8695e1b818f8144b6813e807.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Theme Park (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

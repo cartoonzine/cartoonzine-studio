@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/The%20Lost%20World%20-%20Jurassic%20Park%20(US%20-%20EU)%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Lost%20World%20-%20Jurassic%20Park%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/45605c7a6be3394394827efa08a9799b.jpg",
+  "banner": "https://cdn2.steamgriddb.com/hero/2b99581c579d192b4b78c4a879b6e2e1.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/d56fac4fc074379769b86e77e00422dc.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "The Lost World - Jurassic Park (US - EU) (BR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

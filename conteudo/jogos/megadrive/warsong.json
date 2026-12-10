@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Warsong%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/37cb28714bcb408e9859bef8aa07d952.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/50f3857ebd31434b4451fa3a2853717b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6162bffa34f3905087a820916637d155.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Warsong (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

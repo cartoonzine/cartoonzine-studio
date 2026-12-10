@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Viewpoint%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/99f6dfa7771dbc7b55cdbf256e57d8a0.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/285e161ff08d9968c62e1c7a5b46a291.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/472a2564e184fd7fc2d118d3d74e7261.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Viewpoint (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

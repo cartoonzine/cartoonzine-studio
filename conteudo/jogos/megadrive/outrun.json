@@ -5,14 +5,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/OutRun%20(US%20-%20EU)%20(Sega%20Smash%20Pack).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/OutRun%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d01309496ec309c4d609a2d6fdefb834.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrun--capa-0045b0.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4d7e0d72898ae7ea3593eb5ebf20c744.png",
   "logo": "https://cdn2.steamgriddb.com/logo/59be87529097e488e3b631d6a4c62bc7.png",
+  "descricao": "Pise fundo no acelerador, aumente o volume do rádio e largue para esta emocionante corrida! Seu carro é vermelho e envenenado e quem está ao seu lado é aquela gatinha que você sempre sonhou levar para dar um passeio! Você vai percorrer lugares incríveis, como praias e montanhas, mas não se deixe hipnotizar pela beleza das paisagens! Uma vez que vence quem chegar primeiro, procure elaborar os melhores trajetos. E se a velocidade for tanta que você não conseguir fazer a curva, mantenha os pulsos firmes e vá mais devagar. Out Run não é somente um teste para ver quem dirige mais rápido. É muito mais! É um teste para ver quem possui a melhor estratégia, quem melhor sabe a hora de reduzir e acelerar!",
+  "ano": 1991,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "OutRun (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 162,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "0045b09571b9d028d90d739d7f957c93",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "44d96dc1bc48e89dfef6ae216619dcb1",
+  "_ssMd5_caixa3d": "9bddcaa8a7018b52846b26dbb2071b2b"
 }

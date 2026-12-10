@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Death%20and%20Return%20of%20Superman%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Death%20and%20Return%20of%20Superman%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/cd2e789793c66812c812eabbb8639cbf.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d33e104b12012e41cdfa8d254ec902e1.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/6d70ce6a76432df607a25c6cbd486700.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "The Death and Return of Superman (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

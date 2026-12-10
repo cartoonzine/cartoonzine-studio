@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Williams%20Arcades%20Greatest%20Hits%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/18fa8efb89195daa919b82ae63b796be.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/2c31ee4b5fa75ec6690dfb4ea3e5e652.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/ee1db97a3997cdd575a42d2930402069.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Williams Arcades Greatest Hits (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

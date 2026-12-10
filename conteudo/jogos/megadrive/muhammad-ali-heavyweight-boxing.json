@@ -4,12 +4,30 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Muhammad%20Ali%20Heavyweight%20Boxing%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Muhammad%20Ali%20Heavyweight%20Boxing%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6f421ff57787811119db2305f1d504b8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--muhammad-ali-heavyweight-boxing--capa-a200ef.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5401533c36e904fd39a935d6ce6c3561.png",
+  "descricao": "O eterno campeão Muhammad Ali e nove lutadores fictícios estrelam este jogo de boxe. Você escolhe um boxeador e pode disputar lutas isoladas ou um torneio.\r\nOs boxeadores são sprites 2D, mas o ringue é tridimensional e você pode se mover livremente. Além do modo básico, em que o jogo determina sozinho o braço de cada golpe, você pode ativar o modo de simulação. Nesse modo, cada botão é responsável por um braço e você deve segurar o botão enquanto pressiona uma direção para definir a altura do golpe. Fique atento à barra de velocidade: você fica mais lento se apanhar muito.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Boxe"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Muhammad Ali Heavyweight Boxing (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 542,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "a200ef9a9e9855701221fdbd0b14ed83",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "c782a0080af5e191f95bb54dac722a48",
+  "_ssMd5_caixa3d": "47ec828d595afe209c04965b627b5c8a"
 }

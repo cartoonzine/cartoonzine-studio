@@ -1,12 +1,28 @@
 {
-  "nome": "NHK Taiga Drama - Taiheiki",
+  "nome": "Nhk Taiga Drama - Taiheiki",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NHK%20Taiga%20Drama%20-%20Taiheiki%20(JP).md"
   ],
+  "descricao": "NHK Taiga Drama é uma produção televisiva japonesa com atores reais criada pela emissora NHK e que aborda passagens históricas do Japão em formato de seriado semanal. Taiheiki - Crônica da Grande Paz -, envolve um período da história do Japão entre os anos de 1319 e 1367. O jogo de estratégia conta essas passagens e coloca o jogador junto aos líderes da Corte do Norte e do Imperador Go-Daigo pertencente à Corte do Sul. Você precisa conduzir a história a favor do seu povo, conseguindo aliados e conquistando territórios. Batalhas políticas e militares estarão esperando por você nessa aventura.",
+  "ano": 1991,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "NHK Taiga Drama - Taiheiki (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 39839,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ba6f13431d7c1e188c826693575032de",
+  "_ssMd5_caixa3d": "770b0f333f4fb28ea7787eb4d6ff15db"
 }

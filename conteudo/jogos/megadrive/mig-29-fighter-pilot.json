@@ -1,15 +1,33 @@
 {
-  "nome": "Mig-29 Fighter Pilot",
+  "nome": "MIG-29 Fighter Pilot",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mig-29%20Fighter%20Pilot%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mig-29%20Fighter%20Pilot%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mig-29%20Fighter%20Pilot%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a6aa39dafec8e01187991daf434ea5f3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mig-29-fighter-pilot--capa-dd5073.png",
+  "descricao": "No Oriente Médio, o ditador Hasouz invadiu um país cheio de petróleo chamado Sautar. Você deve estar reconhecendo esta história de algum lugar e imaginando: os americanos irão defender este pais, certo? Errado!\n\nDesta vez quem tomou as dores da vítima foi a Comunidade de Estados Independentes, com todo o poder de ataque da antiga União Soviética. E você, um jovem russo com uma carreira brilhante como piloto foi recrutado. Sua arma: o MiG-29, o mais moderno caça do mundo!\n\nMiG-29 traz uma perfeita simulação de vôo para o Mega Drive, com gráficos tridimensionais, o maior e mais moderno arsenal de misseis e armas, radar, reabastecimento de combustivel em pleno vôo, e muito mais! Treine com um joystick na tela, mostrando o que fazer e acabe com as bases e aviões do inimigo. Segure a respiração e voe baixo!",
+  "ano": 1993,
+  "generos": [
+    "Tiro",
+    "Tiro / Avião"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Mig-29 Fighter Pilot (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 452,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "dd5073719dffd7610a0facb83e83aacc",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "01427cb366578eb6540455f3d0e5fef2",
+  "_ssMd5_caixa3d": "775a7bb093bb541fba4c87263c9b57b9"
 }

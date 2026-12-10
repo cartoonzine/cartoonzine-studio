@@ -3,9 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20Hockey%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/6d117b57d55f63febe392e40a478011f.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Tecmo Super Hockey (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

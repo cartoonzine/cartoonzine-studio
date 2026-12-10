@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Thunder%20Force%202%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/8559a23222fcc156b185c1e8aec36fe6.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/27adbf7fc9dd2c144f5cee93569fe2c1.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/25e1cacca4ed260e758af5d015088139.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Thunder Force 2 (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

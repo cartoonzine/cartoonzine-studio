@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Teenage%20Mutant%20Ninja%20Turtles%20-%20Tournament%20Fighters%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Teenage%20Mutant%20Ninja%20Turtles%20-%20Tournament%20Fighters%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/e78b5e4fed0d3fb2c3ab313c8eabd578.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0d76cc6238e9e8f92aa5cca763a8c334.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/131e5e456501e46069e0c2778320e419.png",
   "versao": "Japão",
   "console": "megadrive",
   "_romArquivo": "Teenage Mutant Ninja Turtles - Tournament Fighters (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

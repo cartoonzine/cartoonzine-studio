@@ -4,9 +4,12 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Two%20Crude%20Dudes%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Two%20Crude%20Dudes%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d157edfcdbd27e7362befd4b551e4c99.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/6decb45ee2fdf2b300637381ee1dbb70.jpg",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Two Crude Dudes (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

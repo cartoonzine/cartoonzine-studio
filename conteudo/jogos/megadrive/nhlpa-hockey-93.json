@@ -5,14 +5,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/NHLPA%20Hockey%2093%20(US%20-%20EU)%20(EASN).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/NHLPA%20Hockey%2093%20(US%20-%20EU)%20(Rev-A).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/993f41cc4757bb2c8f481c54aef9dd0b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nhlpa-hockey-93--capa-cdcba8.png",
   "banner": "https://cdn2.steamgriddb.com/hero/808a46e5ab78a9480abe4add854305dd.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/4f8948a9b724d5348d3177d8db3e5198.png",
+  "descricao": "NHLPA Hockey '93 se trata do segundo título desenvolvido pela Electronic Arts no Mega Drive licenciado pela NHLPA. O jogo não traz a licença oficial da NHL no título, mas conseguiu garantir a presença de mais de 500 jogadores filiados à NHLPA. No lugar dos times, temos as cidades onde eles estão sediados. O jogo se baseia na temporada 91/92 da NHL, com todos os jogadores e estatísticas das equipes. Essa versão introduziu o uso das baterias para salvar o progresso e eliminou de vez o uso dos passwords.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Hóquei"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "NHLPA Hockey 93 (US - EU) (EA Sports).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 343,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "cdcba8f0fe5ffdc8da0128152c6744ae",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "be60914a00184185bc77a8b897f8f33f",
+  "_ssMd5_caixa3d": "e04a2c17a375b598ece50fd4b2547617"
 }

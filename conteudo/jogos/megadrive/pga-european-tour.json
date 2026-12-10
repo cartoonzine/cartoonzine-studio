@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/PGA%20European%20Tour%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ddd24d5aaf90c9eea5767362beb14a0c.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pga-european-tour--capa-42f647.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6488517bf6015b4964f5576aae4206e9.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/e43cdadb38998281bc51a4b159292f8b.png",
+  "descricao": "Para os amantes do golfe, um verdadeiro simulador do esporte foi lançado para o Mega Drive pela Electronic Arts. Você encarará um Tour pela Europa em busca de reconhecimento e glória. O jogador terá à disposição valiosas dicas de como obter o melhor rendimento com o taco nas mais variadas situações de terreno e de jogo. São 10 jogadores representando seus respectivos países nesse torneio de tirar o fôlego em que até quatro jogadores podem disputar no console da Sega.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "PGA European Tour (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 699,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "42f64708edf272f2c3bbfcd9a2dcf878",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "6d79b1bc71e85fe1f57662caf225b55e",
+  "_ssMd5_caixa3d": "538a627ba4d7d894d7507aacafbbd0be"
 }

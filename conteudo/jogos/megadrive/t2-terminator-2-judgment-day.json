@@ -3,9 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/T2%20-%20Terminator%202%20-%20Judgment%20Day%20(US%20-%20EU).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/5cb09584a3aca37e09a08720c501b6a1.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/be35d08cf3ef6f114e9935f6d72c49fa.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "T2 - Terminator 2 - Judgment Day (US - EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

@@ -7,14 +7,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Micro%20Machines%20(US)%20(Rev-1).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Micro%20Machines%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/80e2acc262653817a33d3c5edc99b462.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--micro-machines--capa-6939c5.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ba691dc7bdbccf4eb9022645429a2343.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6495cf7ca745a9443508b86951b8e33a.png",
+  "descricao": "Um jogo de corrida com uma proposta diferente; em vez de grandes veículos, você controla carros em miniatura. As provas são disputadas em meio a objetos comuns do dia a dia, mas que parecem gigantes diante de carros tão pequenos: lápis, apontadores, manchas de tinta, pregos, biscoitos e outros.\r\nNo modo Challenge, você disputa corridas comuns contra três carros. Já no modo Head to Head, a briga é contra um único rival ou outro jogador. Neste último, as regras mudam e você ganha pontos quando abre uma tela de vantagem sobre o rival. Somando pontos suficientes, você ganha a corrida antes mesmo dela terminar.",
+  "ano": 1993,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Micro Machines (EU) (Alt-2).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 225,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "6939c55125b9b941a4ae43ca703c4139",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "297f61f6258e410073f1eaee6aa03416",
+  "_ssMd5_caixa3d": "f4ae42b6007590bdd5a6074fda9db465"
 }

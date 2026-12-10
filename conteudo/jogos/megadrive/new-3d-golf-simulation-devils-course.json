@@ -1,12 +1,29 @@
 {
-  "nome": "New 3D Golf Simulation - Devils Course",
+  "nome": "New 3d Golf Simulation - Devil's Course",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/New%203D%20Golf%20Simulation%20-%20Devils%20Course%20(JP).md"
   ],
+  "descricao": "New 3D Golf Simulation: Devil's Course é um simulador de golfe com ambientação 3D em que até quatro jogadores poderão competir em quatro modos de jogo, todos disputados em cenários poligonais com montanhas, depressões e vários objetos que estão lá com a única função de dificultar a travessia pelos 18 buracos que compõem o curso inteiro.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "New 3D Golf Simulation - Devils Course (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1128,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_cartucho": "bd06124601ed6266a0f7e67495c99504",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "5faf048567f3d5f0559c23612279ae89"
 }

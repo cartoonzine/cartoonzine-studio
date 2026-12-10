@@ -3,9 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Traysia%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/d206574e633a1875a5c889f6eb59f7e2.jpg",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Traysia (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }

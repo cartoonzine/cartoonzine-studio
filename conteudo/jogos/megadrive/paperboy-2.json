@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Paperboy%202%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/737e64a610e4035161935596466c0d5e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--paperboy-2--capa-fcd25b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/61bf3af39b95fc0f4b6451f3f8affbc6.png",
   "logo": "https://cdn2.steamgriddb.com/logo/80177fe965b78111f4dfee80cfdc3689.png",
+  "descricao": "Abram caminho para o entregador, ou para a entregadora, de jornais mais legal do mundo! Voando baixo em sua bike ele quer bater todos os recordes de velocidade sobre duas rodas, com quilos e quilos de jornal nas costas! O importante é que o leitor receba suas notícias na hora exata que desejar. Desde que não seja pela janela da sala! Mas os problemas estão maiores do que nunca. São muitos assinantes para atender dos dois lados da rua, muitos não assinantes para molestar, e obstáculos por toda parte. E não vai faltar o que fazer! É preciso agarrar ladrões, deter pichadores e salvar bebês em 21 fases. E todos os dias, depois do trabalho é hora de treinar duro para manter a forma. É isso aí, pegue a sua bike e mostre que é fera!",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Ciclismo"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Paperboy 2 (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 483,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "fcd25b26432a82e0d5fafd65e5019c89",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "72c4ab89314cf4bec6abab5bf153672b",
+  "_ssMd5_caixa3d": "e6320021af5b228d95bca3d6646b493d"
 }

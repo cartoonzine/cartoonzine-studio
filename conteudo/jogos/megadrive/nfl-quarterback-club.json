@@ -3,10 +3,29 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NFL%20Quarterback%20Club%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8340af152bbd3527a882502b55991b58.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nfl-quarterback-club--capa-9a767c.png",
+  "descricao": "NFL Quarterback Club traz ao jogador literalmente 3 jogos distintos em um mesmo cartucho. O primeiro é um verdadeiro QB Challenge, ou Desafio dos Quarterbacks, cuja missão envolve escolher entre 12 dos principais quarterbacks da NFL para participar de uma competição direcionada. O jogo ainda dispõe do modo &quot;Play NFL&quot;, em que será necessário escolher entre jogar a temporada completa ou encarar os desafios finais nos playoffs. Para finalizar, temos o modo &quot;Simulation&quot; onde o jogador vai precisar encarar 30 simulações de jogo nas condições mais adversas, como placar e tempo restante, em uma verdadeira simulação de jogo.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 5,
   "_romArquivo": "NFL Quarterback Club (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-08"
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 720,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "9a767cdb2e5cf299e96d9eec5b63ed5a",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "35b1077891e514172aba418d7f810c9e",
+  "_ssMd5_caixa3d": "a0eeae3e3c4026a56c43b0bb1b7afdb2"
 }

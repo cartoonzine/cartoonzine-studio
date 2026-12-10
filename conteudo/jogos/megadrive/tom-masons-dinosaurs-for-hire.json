@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tom%20Masons%20Dinosaurs%20for%20Hire%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/b249bc1736c7b63b1d5abad05dee73b2.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/1543843a4723ed2ab08e18053ae6dc5b.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/d82c8d1619ad8176d665453cfb2e55f0.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Tom Masons Dinosaurs for Hire (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10"
 }
