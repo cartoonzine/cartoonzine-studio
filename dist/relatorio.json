@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T06:38:51.474Z",
+  "geradoEm": "2026-12-10T06:52:39.804Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -104,7 +104,7 @@
     {
       "colecao": "jogos",
       "total": 3231,
-      "publicados": 1965,
+      "publicados": 1966,
       "erros": [],
       "avisos": [
         {
@@ -5112,10 +5112,6 @@
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
-          "caminho": "conteudo/jogos/megadrive/yu-yu-hakusho-gaiden.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
           "caminho": "conteudo/jogos/megadrive/yu-yu-hakusho-makyou-toitsusen.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
@@ -5180,7 +5176,7 @@
         "nds": 0,
         "gbc": 0,
         "gba": 0,
-        "megadrive": 1,
+        "megadrive": 2,
         "mastersystem": 0,
         "gamegear": 0,
         "segacd": 0,
