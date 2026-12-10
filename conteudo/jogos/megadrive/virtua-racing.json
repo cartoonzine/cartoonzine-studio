@@ -1,18 +1,35 @@
 {
   "nome": "Virtua Racing",
   "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Racing%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Racing%20(EU).md",
-    "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Racing%20(JP).md",
-    "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Racing%20(US).md"
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Racing%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4ca729e39627cf59fbc4478a9a1d7385.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/522742fb1eec899696ce43b3d01bf843.png",
+  "capa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--capa-2d1bba.png",
+  "banner": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--banner-33ac83.png",
   "logo": "https://cdn2.steamgriddb.com/logo/97250eb3250c1fa40a321076d5be217d.png",
-  "versao": "Europa",
+  "previa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--previa-c8de45.png",
+  "versao": "USA",
   "console": "megadrive",
   "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 44,
+  "bannerLogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--logo-b32247.png",
   "_romArquivo": "Virtua Racing (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssMd5_capa": "2d1bbac7ffacae05040189fe1417b117",
+  "_ssMd5_logo": "b32247511e3953cd8c13e8b8caa0e019",
+  "_ssMd5_banner": "33ac831aeb3aed2d0573c3245e91f7ac",
+  "_ssMd5_previa": "c8de457ad92838fce7c1fff38afe30c1",
+  "_ssMd5_cartucho": "c46523f464b8f0b84a5d9b497c72b676",
+  "_ssMd5_caixa3d": "cfa00d2fdfa5d056db9e0272b7c94cd8",
+  "_artesFixas": {
+    "video": {
+      "tipo": "video",
+      "regiao": "wor",
+      "md5": "647661e94dc576f37607d990ebbe955d"
+    }
+  },
+  "_estiloArtesEm": "2026-12-10T15:10:42.150Z"
 }
