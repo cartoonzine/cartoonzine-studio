@@ -894,3 +894,8 @@ select.le-card-rota.misto { color: #fbbf24; border-color: #a16207; }
 /* 📌 cabeçalho da coleção e barra de ferramentas ficam fixos ao rolar os cards */
 #area > .cab { position: sticky; top: var(--topo-h, 62px); z-index: 16; background: var(--fundo); padding-top: 10px; margin-top: -10px; }
 #area .barra-lista { position: sticky; top: calc(var(--topo-h, 62px) + var(--cab-h, 96px) - 1px); z-index: 15; background: var(--fundo); padding: 8px 0 10px; box-shadow: 0 10px 14px -12px rgba(0, 0, 0, .8); }
+
+/* ⚠ "esse vídeo já existe" no editor */
+.ed-dup { margin-top: 12px; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255, 196, 0, .45); background: rgba(255, 196, 0, .08); font-size: 13.5px; }
+.ed-dup .dup-linha { display: flex; align-items: center; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+.ed-dup .dup-acoes { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }

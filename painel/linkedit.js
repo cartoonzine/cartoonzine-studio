@@ -3760,5 +3760,11 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
         });
     }
 
-    window.CZLinkEdit = { desenhar, parar: pararVideo, _estado: E };
+    // ▶ testador de vídeo (o mesmo da 🖼 Ficha) para o editor das Coleções
+    const testador = {
+        html: (titulo) => telaHTML(titulo),
+        tocar: (box, url, titulo) => tocarEm(box, {}, url, titulo),
+        parar: (box) => pararFicha(box && box.querySelector('video'))
+    };
+    window.CZLinkEdit = { desenhar, parar: pararVideo, testador, _estado: E };
 })();

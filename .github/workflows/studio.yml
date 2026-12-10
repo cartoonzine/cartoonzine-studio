@@ -98,7 +98,9 @@ jobs:
         run: node tools/saude-copias.mjs
 
       - name: Gerar DBs
-        run: node tools/build.mjs
+        run: |
+          node tools/build.mjs
+          node tools/indice-obras.mjs || true      # 🔎 o editor do Studio avisa "esse vídeo já existe"
 
       - name: Publicar se mudou
         run: |
