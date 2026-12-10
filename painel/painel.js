@@ -1647,6 +1647,87 @@
         };
         desenhar();
     }
+    // ---------- 🎬 vídeos: ▶ testar e ⚠ "já existe" (Studio, Sidechain) ----------
+    let indiceObras = null;
+    async function obrasDoSidechain() {
+        if (indiceObras) return indiceObras;
+        try { indiceObras = await estado.repo.ler('listas/indice-obras.json'); } catch (e) { indiceObras = { tmdb: {}, nome: {} }; }
+        return indiceObras || (indiceObras = { tmdb: {}, nome: {} });
+    }
+    function chaveTmdb(t, col) {
+        const m = String(t || '').match(/(movie|tv)\D+(\d+)/i);
+        if (m) return m[1].toLowerCase() + ':' + m[2];
+        const d = String(t || '').match(/^\d+$/);
+        return d ? (/serie|anime|cartoon|desenho/i.test(col.id) ? 'tv:' : 'movie:') + d[0] : '';
+    }
+    function ligarVideoEditor(fundo, form, lerItem, col, caminho, salvarDesligado, fechar) {
+        // ▶ testador (o mesmo do Sidechain)
+        const det = $('#ed-teste', fundo), tela = $('#ed-teste-tela', fundo), lista = $('#ed-teste-links', fundo);
+        const T = window.CZLinkEdit && CZLinkEdit.testador;
+        const pintarLinks = () => {
+            const it = lerItem(), ls = (it.links || []).filter(Boolean);
+            if (!T) { lista.innerHTML = '<span class="dica">O testador vem do Link Edit (recarregue a página com Ctrl+F5).</span>'; return; }
+            if (!ls.length) { lista.innerHTML = '<span class="dica">Coloque o link do vídeo no campo de link para testar. (Série: teste pelos episódios no Link Edit.)</span>'; return; }
+            lista.innerHTML = ls.map((u, i) => { let h = ''; try { h = new URL(u).host; } catch (e) { h = u.slice(0, 30); } return `<button type="button" class="btn mini" data-tocar="${i}">▶ ${i === 0 ? 'principal' : 'reserva ' + i} · ${esc(h)}</button>`; }).join('');
+            $$('[data-tocar]', lista).forEach(b => b.onclick = () => {
+                if (!tela.firstElementChild) tela.innerHTML = T.html(it.nome || '');
+                T.tocar(tela.querySelector('.le-tv'), ls[+b.dataset.tocar], it.nome || '');
+            });
+        };
+        det.addEventListener('toggle', () => { if (det.open) pintarLinks(); else if (T) T.parar(tela); });
+        form.addEventListener('change', () => { if (det.open) pintarLinks(); });
+
+        // ⚠ já existe?
+        const caixa = $('#ed-dup', fundo);
+        let tempo = 0;
+        const checar = async () => {
+            const it = lerItem();
+            const nome = C.normText(it.nome || ''), ano = it.ano || '', kT = chaveTmdb(it.tmdb, col), links = new Set((it.links || []).filter(Boolean));
+            if (!nome && !kT && !links.size) { caixa.hidden = true; return; }
+            const noStudio = estado.indice.filter(r => r.caminho !== caminho && /^conteudo\//.test(r.caminho) && !/^conteudo\/lixeira\//.test(r.caminho) && (
+                (kT && r.tmdb && chaveTmdb(r.tmdb, { id: (r.caminho.split('/')[1] || '') }) === kT) ||
+                (nome && C.normText(r.nome || '') === nome && (!ano || !r.ano || String(r.ano) === String(ano))) ||
+                (links.size && (r.lks || []).some(l => links.has(l)))));
+            const ob = await obrasDoSidechain();
+            const sc = (kT && ob.tmdb[kT]) || (nome && (ob.nome[nome + '|' + ano] || (!ano && Object.keys(ob.nome).find(k => k.startsWith(nome + '|')) && ob.nome[Object.keys(ob.nome).find(k => k.startsWith(nome + '|'))])));
+            if (!noStudio.length && !sc) { caixa.hidden = true; return; }
+            const nomeCol = (c) => ((estado.config.colecoes || []).find(x => x.id === c.split('/')[1]) || {}).nome || c.split('/')[1];
+            caixa.hidden = false;
+            caixa.innerHTML = `<b>⚠ Esse vídeo já existe</b>
+              ${noStudio.slice(0, 4).map(r => `<div class="dup-linha">📚 ${esc(nomeCol(r.caminho))} › ${esc(r.nome || '')}${r.ano ? ' (' + esc(r.ano) + ')' : ''} <button type="button" class="btn mini" data-abrir="${esc(r.caminho)}">Abrir</button></div>`).join('')}
+              ${sc ? `<div class="dup-linha">🔗 Sidechain: ${esc(sc[0])}${sc[1] ? ' · grupo ' + esc(sc[1]) : ''}</div>` : ''}
+              <div class="dup-acoes">
+                ${noStudio.length && links.size ? `<button type="button" class="btn mini" id="dup-reserva" title="Não cria outro card: os links deste vão para o existente, desligados (reserva guardada no Studio; ligue no 🧬 Multi Copy quando precisar)">🧬 Guardar o link como reserva desligada em "${esc(noStudio[0].nome || '')}"</button>` : ''}
+                <button type="button" class="btn mini fantasma" id="dup-desligado" title="Salva este item como rascunho: fica no Studio, mas não vai para o app">💤 Salvar desligado (rascunho)</button>
+              </div>`;
+            $$('[data-abrir]', caixa).forEach(b => b.onclick = () => { fechar(); abrirEditorDe(b.dataset.abrir); });
+            const bR = $('#dup-reserva', caixa);
+            if (bR) bR.onclick = async () => {
+                bR.disabled = true;
+                try {
+                    const alvo = noStudio[0].caminho, ex = await estado.repo.ler(alvo);
+                    const ja = new Set([...(ex.links || []), ...(ex.linksDesativados || [])]);
+                    const novos = [...links].filter(l => !ja.has(l));
+                    if (!novos.length) { aviso('Esses links já estão no item existente.', ''); bR.disabled = false; return; }
+                    ex.linksDesativados = (ex.linksDesativados || []).concat(novos);
+                    await gravar([{ caminho: alvo, conteudo: C.serializar(ex) }], `Studio: ${novos.length} link(s) de reserva (desligados) em "${ex.nome || alvo}"`, bR);
+                    aviso(`🧬 ${novos.length} link(s) guardados como reserva desligada em "${ex.nome || ''}". Ligue no 🧬 Multi Copy quando precisar.`, 'ok');
+                    fechar();
+                } catch (e) { bR.disabled = false; }
+            };
+            $('#dup-desligado', caixa).onclick = () => salvarDesligado();
+        };
+        form.addEventListener('input', () => { clearTimeout(tempo); tempo = setTimeout(checar, 500); });
+        form.addEventListener('change', () => { clearTimeout(tempo); tempo = setTimeout(checar, 200); });
+        if (!caminho) setTimeout(checar, 300); else setTimeout(checar, 800);
+    }
+
+    // abre o editor de um item de QUALQUER coleção (troca para a coleção dele antes)
+    function abrirEditorDe(caminhoItem) {
+        const id = String(caminhoItem).split('/')[1];
+        if (id && id !== estado.col && estado.config.colecoes.some(c => c.id === id)) { estado.col = id; estado.aba = 'itens'; desenharApp(); }
+        abrirEditor(caminhoItem);
+    }
     async function abrirEditor(caminho) {
         const col = colecaoAtual();
         const tipo = C.TIPOS[col.tipo];
@@ -1666,6 +1747,9 @@
             <h2 id="ed-titulo">${caminho ? esc(item.nome || 'Editar') : 'Novo em ' + esc(col.nome)}</h2>
             <div class="caminho">${caminho ? esc(caminho) : 'o arquivo é criado ao salvar'}</div>
             ${col.tipo === 'jogo' ? barraJogo(item) : ''}
+            ${col.tipo === 'video' ? `<div id="ed-dup" class="ed-dup" hidden></div>
+            <details class="ed-teste" id="ed-teste" style="margin-top:12px"><summary class="rot" style="cursor:pointer">▶ Testar o vídeo</summary>
+              <div id="ed-teste-links" style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"></div><div id="ed-teste-tela"></div></details>` : ''}
             <div class="caixa-erros" id="ed-erros"></div>
             <form class="form" id="ed-form" style="margin-top:16px" novalidate>
               ${normais.map(c => campoHtml(c, item[c.k], 'f', item)).join('')}
@@ -1704,13 +1788,14 @@
         };
         $('#ed-json-box', fundo).addEventListener('toggle', atualizarJson);
 
-        const fechar = () => { fundo.remove(); document.removeEventListener('keydown', teclas); };
+        const fechar = () => { const tv = $('#ed-teste-tela', fundo); if (tv && window.CZLinkEdit && CZLinkEdit.testador) CZLinkEdit.testador.parar(tv); fundo.remove(); document.removeEventListener('keydown', teclas); };
         const teclas = ev => { if (ev.key === 'Escape') fechar(); };
         document.addEventListener('keydown', teclas);
         fundo.addEventListener('mousedown', ev => { if (ev.target === fundo) fechar(); });
         $('#ed-fechar', fundo).onclick = fechar;
         const bSS = $('#ed-ss', fundo);
         if (bSS) bSS.onclick = () => abrirPainelSS(fundo, form, item, col, caminho);
+        if (col.tipo === 'video') ligarVideoEditor(fundo, form, lerItem, col, caminho, () => salvar(true), fechar);
         $('input,textarea,select', form)?.focus();
 
         async function salvar(rascunho) {

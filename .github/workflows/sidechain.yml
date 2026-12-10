@@ -43,6 +43,7 @@ jobs:
         run: |
           if [ ! -f sidechain/envios.json ]; then echo "Sem envios ainda."; exit 0; fi
           node tools/sidechain.mjs --max 4000
+          node tools/indice-obras.mjs || true      # 🔎 o editor do Studio avisa "esse vídeo já existe"
         env:
           # ~600 mil itens na memória: o limite padrão do Node (~4 GB) estourava ("heap out of memory").
           # A máquina do GitHub tem 16 GB.
