@@ -90072,7 +90072,18 @@
       "gruposRevisados": {},
       "fichasSerie": {},
       "criadoEm": "2026-11-22T22:35:37.766Z",
-      "tmdbPedidoEm": "2026-12-05T04:03:51.593Z"
+      "tmdbPedidoEm": "2026-12-10T03:48:22.584Z",
+      "tmdbCampos": [
+        "capa",
+        "banner",
+        "previa",
+        "bannerLogo",
+        "descricao",
+        "generos",
+        "classificacao",
+        "imdb",
+        "tmdb"
+      ]
     },
     {
       "id": "saimo-series",
