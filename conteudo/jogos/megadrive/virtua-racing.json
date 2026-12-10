@@ -8,6 +8,7 @@
   "capa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--capa-2d1bba.png",
   "banner": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--banner-33ac83.png",
   "logo": "https://cdn2.steamgriddb.com/logo/97250eb3250c1fa40a321076d5be217d.png",
+  "video": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/virtua-racing--video-647661.mp4",
   "previa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--previa-c8de45.png",
   "versao": "USA",
   "console": "megadrive",
@@ -24,12 +25,7 @@
   "_ssMd5_previa": "c8de457ad92838fce7c1fff38afe30c1",
   "_ssMd5_cartucho": "c46523f464b8f0b84a5d9b497c72b676",
   "_ssMd5_caixa3d": "cfa00d2fdfa5d056db9e0272b7c94cd8",
-  "_artesFixas": {
-    "video": {
-      "tipo": "video",
-      "regiao": "wor",
-      "md5": "647661e94dc576f37607d990ebbe955d"
-    }
-  },
-  "_estiloArtesEm": "2026-12-10T15:28:14.045Z"
+  "_artesFixas": {},
+  "_estiloArtesEm": "2026-12-10T15:28:14.045Z",
+  "_ssMd5_video": "647661e94dc576f37607d990ebbe955d"
 }
