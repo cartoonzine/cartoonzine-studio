@@ -150,6 +150,39 @@
    "language": "Português"
   },
   {
+   "title": "Filmelier Esperança",
+   "added": "2026-12-10",
+   "logo": "https://www.sofadigital.com/wp-content/uploads/2025/05/filmelier-esperanca.png",
+   "studio": "canais/br/filmelier-esperanca",
+   "url": "https://ribeirotv.ddns.net/ssai-api/global-adinsertion-api/hls/live/v2/d8c82ef3962a4866bbff81317936d8cf/playlist.m3u8",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Filmelier Paixão",
+   "added": "2026-12-10",
+   "logo": "https://www.sofadigital.com/wp-content/uploads/2025/05/filmelier-paixao.png",
+   "studio": "canais/br/filmelier-paixao",
+   "url": "https://ribeirotv.ddns.net/ssai-api/global-adinsertion-api/hls/live/v2/a7ca4eafcd6d46528c96254bc06836f5/playlist.m3u8",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Filmelier Vida Real",
+   "added": "2026-12-10",
+   "logo": "https://www.sofadigital.com/wp-content/uploads/2025/05/filmelier-vidareal.png",
+   "studio": "canais/br/filmelier-vida-real",
+   "url": "https://ribeirotv.ddns.net/ssai-api/global-adinsertion-api/hls/live/v2/565cfbea4dd84fe9af37cf67e9036de7/playlist.m3u8",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
    "title": "Filmes Ação",
    "added": "2026-12-10",
    "logo": "https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/featuredImage.jpg",
@@ -188,6 +221,75 @@
    "logo": "https://images.pluto.tv/channels/5f171d3442a0500007362f22/featuredImage.jpg",
    "studio": "canais/br/filmes-suspenses",
    "url": "http://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Hello Classic",
+   "added": "2026-12-10",
+   "logo": "https://hallo.tv.br/img/CLASSIC.png",
+   "studio": "canais/br/hello-classic",
+   "url": "https://cdn-5.nxplay.com.br/HALLOCLASSIC/tracks-v1a1/mono.m3u8",
+   "group": "Filmes e Séries",
+   "tvgId": "helloclassic",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Hello Movies",
+   "added": "2026-12-10",
+   "logo": "https://hallo.tv.br/img/MOVIES.png",
+   "studio": "canais/br/hello-movies",
+   "url": "https://cdn-5.nxplay.com.br/HALLOMOVIES/tracks-v1a1/mono.m3u8",
+   "group": "Filmes e Séries",
+   "tvgId": "hellomovies",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Hello Séries",
+   "added": "2026-12-10",
+   "logo": "https://hallo.tv.br/img/SERIES.png",
+   "studio": "canais/br/hello-series",
+   "url": "https://cdn-5.nxplay.com.br/HALLOSERIES/tracks-v1a1/mono.m3u8",
+   "group": "Filmes e Séries",
+   "tvgId": "helloseries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "MovieSphere",
+   "added": "2026-12-10",
+   "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2112f7942be7a7bf3f4b41e082cee2b8.webp",
+   "studio": "canais/br/moviesphere",
+   "url": "https://amg00353-amg00353c29-plex-us-3205.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00353-lionsgatetvfast-moviespherebrazil-plexus/cb7d3e167b766f8dcec33f6c86a713a4d10f3482573adc356ca85e9221c81c5380b9a092e718ba6e5dbd40a33e40340d0136d41cc07c11dfb923f6056b3b5464e4fca27ad9871202a2bf56742cb7710e19f80a0cc0541362d5ec2d0d8716bc6d4a46bb5e200564cdf522d5122fb99c1ad72672debdaa346a2605468f2e05a7ff03f6e0e0594dc66cbfb10248854c14b1d30090cb19b887ca589851927ef917c89bf18ed70d8782c331b456b33258152378cad234c2cc5bef8fcf6b38992370452c6f8cd2fb74f38fe73d217ecabdad9d77fe09c78557f90a558821e88100ade811c73aa8f45aa8ed9ad2475330a7c521016dc0b7e7e2ff44ab8ee53e595d8bd305b932aba629354878685a199df8d91d87c25aa5b72cba84680834cfab88faf7bdaee0aa844690248592bac87d0a796a0a06894ab1da43ef698c28e69e48616b444afbce0e849e8f0a79226e969052d1241ebbf08297905b689d2e480ca828f2733141e0782c70ec26fcda1b698a2d05cc751ef34a3a8d47b3e978ade98bab5675e59ef443f96efdbc4587a555e73e6a2b77d9981b564b4872c7fd265c600ba46bd0939bb139597aaf9dabd9cf5c3f0b3c6d222f83f0e87d9ece8d692a1fcf572977675270b201c562cb0f590a4c9d4833cda9c35cb64740be894c79ff83317b9fd0ae856533aa/46/1920x1080_6046040/index.m3u8",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Netmovies",
+   "added": "2026-12-10",
+   "logo": "https://images.pluto.tv/channels/663b9de4f999220008230fa8/featuredImage.jpg",
+   "studio": "canais/br/netmovies",
+   "url": "http://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Romance Channel",
+   "added": "2026-12-10",
+   "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-l/b0497eae34efe1bcebdfeaa5c5756696.webp",
+   "studio": "canais/br/romance-channel",
+   "url": "https://ribeirotv.ddns.net/ssai-api/global-adinsertion-api/hls/live/v2/3f5318807c544310b8a422251ea1afaa/playlist.m3u8",
    "group": "Filmes e Séries",
    "country": "BR",
    "countryName": "Brasil",
@@ -249,11 +351,69 @@
    "language": "Português"
   },
   {
+   "title": "Runtime Espanto",
+   "added": "2026-12-10",
+   "logo": "https://img3.static-ottera.com/prod/run/linear_channel/thumbnails/widescreen/960x540/runtime_cinespanto_16x9_1.jpg",
+   "studio": "canais/br/runtime-espanto",
+   "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Runtime Familia",
+   "added": "2026-12-10",
+   "logo": "https://ribeirotv.ddns.net/imagens/runtime/familia.png",
+   "studio": "canais/br/runtime-familia",
+   "url": "https://run-rufb.otteravision.com/run/rufb/rufb.m3u8",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
    "title": "RunTime Romance",
    "added": "2026-11-18",
    "logo": "https://raw.githubusercontent.com/mariosanthos/arquivos/main/runtime.png",
    "studio": "canais/br/runtime-romance",
    "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866",
+   "mirrors": [
+    "https://run-ro-br.otteravision.com/run/ro_br/ro_br_720.m3u8"
+   ],
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Runtime TV e Filmes",
+   "added": "2026-12-10",
+   "logo": "https://ribeirotv.ddns.net/imagens/runtime/tvefilmes.png",
+   "studio": "canais/br/runtime-tv-e-filmes",
+   "url": "https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Series Comedia",
+   "added": "2026-12-10",
+   "logo": "https://images.pluto.tv/channels/655e5bc94261ca000810cb17/featuredImage.jpg",
+   "studio": "canais/br/series-comedia",
+   "url": "http://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Sessão Trash",
+   "added": "2026-12-10",
+   "logo": "https://images.plex.tv/photo?size=small-60&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fefb02a84-6b0e-4937-b7f1-dd9646f24b5f%2FTrashWhite_Logo_RDX.png",
+   "studio": "canais/br/sessao-trash",
+   "url": "https://amg00711-zylo-amg00711c12-plex-us-8636.playouts.now.amagi.tv/playlist1080p.m3u8",
    "group": "Filmes e Séries",
    "country": "BR",
    "countryName": "Brasil",
@@ -267,6 +427,50 @@
    "url": "https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8",
    "group": "Filmes e Séries",
    "tvgId": "sonyemocoes",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Spark Luz TV",
+   "added": "2026-12-10",
+   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRubqjLIxFjMf0yfgus9F9uTqiSegk8BniDeeS8FMK4-e6cEl0b9YrjTRs&s=10",
+   "studio": "canais/br/spark-luz-tv",
+   "url": "https://d25usgadhphvwi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sr15nxkp06uk9/playlist.m3u8?ROGERIOTORRES",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Terror Trash",
+   "added": "2026-12-10",
+   "logo": "https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/featuredImage.jpg",
+   "studio": "canais/br/terror-trash",
+   "url": "http://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Top Mix TV",
+   "added": "2026-12-10",
+   "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c2756e6ae8adbd01291e9c5dda56f0e3.webp",
+   "studio": "canais/br/top-mix-tv",
+   "url": "https://video03.logicahost.com.br/filmestopmixtv/filmestopmixtv/chunklist.m3u8?ROGERIOTORRES",
+   "group": "Filmes e Séries",
+   "country": "BR",
+   "countryName": "Brasil",
+   "language": "Português"
+  },
+  {
+   "title": "Xumo TV",
+   "added": "2026-12-10",
+   "logo": "https://image.xumo.com/v1/channels/channel/99992307/600x200.png?type=white_cropped",
+   "studio": "canais/br/xumo-tv",
+   "url": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992307&ads.xumo_streamId=99992307&ads.channelId=99992307&ads.csid=lgchannels_br_xumofreemoviesbrazil_ssai&ads.channelName=xumofreemoviesbrazil_br&ads.xumo_contentName=XumoFreeMoviesBrazil&ads.xumo_contentId=5&ads.xumo_providerName=XumoFreeMoviesBrazil&ads.xumo_providerId=5&ads.content_category=IAB1-7&ads.content_genre=Movies&ads.content_language=en&ads.content_rating=tv-ma&ads.coppa=0&ads.did=[IFA]&ads.is_lat=[LMT]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.appName=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_version=[APP_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_storeurl=[APP_STOREURL",
+   "group": "Filmes e Séries",
    "country": "BR",
    "countryName": "Brasil",
    "language": "Português"

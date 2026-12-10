@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T05:34:59.903Z",
+  "geradoEm": "2026-12-10T05:40:13.211Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -75,12 +75,17 @@
     },
     {
       "colecao": "canais",
-      "total": 25,
-      "publicados": 25,
+      "total": 43,
+      "publicados": 43,
       "erros": [],
-      "avisos": [],
+      "avisos": [
+        {
+          "caminho": "conteudo/canais/br/runtime-espanto.json",
+          "msg": "mesmo link de conteudo/canais/br/runtime-cinespanto.json"
+        }
+      ],
       "porPais": {
-        "BR": 24,
+        "BR": 42,
         "MX": 1
       }
     },
