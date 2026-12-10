@@ -1,12 +1,16 @@
 {
-  "geradoEm": "2026-12-10T02:25:27.126Z",
+  "geradoEm": "2026-12-10T02:26:49.243Z",
   "colecoes": [
     {
       "colecao": "cartoons",
       "total": 24,
-      "publicados": 23,
+      "publicados": 22,
       "erros": [],
       "avisos": [
+        {
+          "caminho": "conteudo/cartoons/colecao-esquilo-sem-grilo-lula-lele-e-feiticeira-faceira.json",
+          "msg": "rascunho (_rascunho: true) — não publicado"
+        },
         {
           "caminho": "conteudo/cartoons/pica-pau-e-seus-amigos-2.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
