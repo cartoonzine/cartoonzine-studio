@@ -188,7 +188,9 @@ for (const colecao of config.colecoes) {
         // 🌎 ROM de Japão/Europa/… processada antes da regra da região: refaz as artes do robô na região certa (uma vez)
         const regiaoPendente = !!(item._ssId > 0 && !item._ssRegiaoOk && !['', 'us', 'wor', 'br'].includes(Core.regiaoDaRom(item)));   // (ou de antes do cartucho/caixa 3D)
         // 🌎 card com várias regiões (links USA/Europa/Japão): falta o cartucho/caixa 3D de cada uma
-        const variasRegioes = !!(item._ssId > 0 && !item._ssCartsEm && Core.regioesDosLinks(item).length > 1);
+        // (e quando entra um link de região NOVA — ex.: (Brazil) — o jogo volta à fila só para pegar o cartucho dela)
+        const regsAgora = Core.regioesDosLinks(item).sort().join(',');
+        const variasRegioes = !!(item._ssId > 0 && Core.regioesDosLinks(item).length > 1 && item._ssCartsRegs !== regsAgora);
         if (!args.refazer && recente && !estiloMudou && !faltouEnvio && !regiaoPendente && !variasRegioes && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
         fila.push({ caminho, colecao, item });
     }
@@ -314,7 +316,7 @@ for (const { caminho, colecao, item } of lote) {
                 } catch (e) { falhouEnvio = true; console.log(`  ⚠ ${rot} ${r}: ${e.message}`); }
             }
         }
-        if (!simular && regs.length > 1) novo._ssCartsEm = hoje;
+        if (!simular && regs.length > 1) { novo._ssCartsEm = hoje; novo._ssCartsRegs = [...regs].sort().join(','); }
         novo._ssPreviaEm = hoje;
         if (!simular) { if (falhouEnvio) delete novo._ssMidiaOk; else novo._ssMidiaOk = hoje; }
         // textos (sem URL, sem senha)
