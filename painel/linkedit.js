@@ -3387,6 +3387,7 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
           <div class="le-fs-grade">
             ${!ep ? `<label class="le-fs-campo"><span>Título</span><input class="le-campo" id="le-fs-titulo" value="${esc((c.video && c.video.titulo) || '')}" placeholder="${esc(c.nome)}"></label>
             <label class="le-fs-campo"><span>Ano</span><input class="le-campo" id="le-fs-ano" type="number" value="${esc((c.video && c.video.ano) || '')}" placeholder="—"></label>` : ''}
+            ${sel('selo', '🏷️ Selo', L.SELOS.concat(['nenhum']), '(o da lista: automático)')}
             <label class="le-fs-campo cheio"><span>TMDB da obra</span><input class="le-campo" data-fs="tmdb" value="${esc(v('tmdb') || '')}" placeholder="cole o link do TMDB ou ${ep ? 'tv' : 'movie'}/123 — vazio = automático"><small>diz exatamente qual obra é (o robô busca a capa, o banner e a sinopse dela) · use quando o nome é igual ao de outra produção</small></label>
             ${url('capa', 'Capa (imagem vertical)')}
             ${url('banner', 'Banner (imagem horizontal)')}

@@ -1770,7 +1770,7 @@
         { k: 'ano', rotulo: 'Ano', tipo: 'numero' },
         { k: 'generos', rotulo: 'Gêneros', tipo: 'lista', dica: 'separados por vírgula' },
         { k: 'marca', rotulo: 'Marca / universo', tipo: 'escolha', opcoesDe: 'marcas', livre: true, dica: 'de quem é a coleção: Turma da Mônica, DC Comics, Marvel Comics, Disney, Nintendo… vira filtro no app (a coleção completa, além dos gêneros)' },
-        { k: 'subcat', rotulo: '🏷️ Selo', tipo: 'escolha', opcoes: ['', 'Doramas', 'Novelas'], livre: true, dica: 'subcategoria: continua na coleção (ex.: Séries), mas aparece na aba Doramas/Novelas do motor de sinopse e no filtro Coleção do app' }
+        { k: 'subcat', rotulo: '🏷️ Selo', tipo: 'escolha', opcoes: ['', 'Doramas', 'Novelas', 'Novelinhas'], livre: true, dica: 'subcategoria: continua na coleção (ex.: Séries), mas aparece na aba Doramas/Novelas do motor de sinopse e no filtro Coleção do app' }
     ];
     // sugestões do campo "Marca / universo" (dá para digitar outra; as que já estão em uso também aparecem)
     const MARCAS = ['Turma da Mônica', 'DC Comics', 'Marvel Comics', 'Disney', 'Pixar', 'DreamWorks', 'Warner Bros.', 'Hanna-Barbera', 'Looney Tunes', 'Cartoon Network', 'Nickelodeon',
