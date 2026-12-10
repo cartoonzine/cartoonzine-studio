@@ -1424,6 +1424,13 @@
         for (const parte of m.concat([(item && item.versao) || ''])) for (const [re, cod] of r) if (re.test(parte)) return cod;   // só o que está entre parênteses (e a versão): "Game of Us" não é EUA
         return '';
     }
+    const FAMILIA_REGIAO = { us: ['us', 'ame', 'cus'], eu: ['eu', 'uk', 'fr', 'de', 'sp', 'it', 'nl', 'se'], jp: ['jp'], br: ['br'], wor: ['wor', 'ss'], kr: ['kr', 'asi'], asi: ['asi'] };
+    /** a arte (região do ScreenScraper) serve para a ROM dessa região? (Europa aceita UK/França…) */
+    const combinaRegiao = (regMidia, r) => (FAMILIA_REGIAO[r] || [r]).includes(regMidia || 'wor');
+    /** região de UM link (pelo nome do arquivo: "(US)", "(Japan)"…) */
+    const regiaoDoLink = (url) => regiaoDaRom({ _romArquivo: nomeDoLink(String(url || '')) });
+    /** 🌎 regiões de todos os links do jogo, na ordem (um card com USA + Europa + Japão → ['us','eu','jp']) */
+    const regioesDosLinks = (item) => [...new Set(((item && item.links) || []).map(regiaoDoLink).filter(Boolean))];
     const ROTULO_REGIAO = { jp: 'Japão', us: 'EUA', eu: 'Europa', br: 'Brasil', wor: 'Mundial', kr: 'Coreia', asi: 'Ásia' };
     /** Região da ROM segundo o ScreenScraper (quando a ROM foi identificada pelo arquivo: jeu.rom). Aceita os formatos da API. */
     function regiaoDoJeuSS(jeu) {
@@ -1436,12 +1443,18 @@
         const mapa = { us: 'us', usa: 'us', eu: 'eu', fr: 'eu', de: 'eu', uk: 'eu', es: 'eu', it: 'eu', jp: 'jp', br: 'br', wor: 'wor', ss: 'wor', kr: 'kr', asi: 'asi' };
         return mapa[primeira] || '';
     }
+    function mapaRegioes(principal, extras, item) {
+        const m = Object.assign({}, extras || {});
+        const r0 = regiaoDaRom(item);
+        if (principal && r0 && !m[r0]) m[r0] = principal;
+        return Object.keys(m).length > 1 ? m : undefined;     // só vale a pena com 2 regiões ou mais
+    }
     function midiasScreenScraper(jeu, estilo, regiaoRom) {
         if (typeof estilo === 'string') estilo = estiloDoConsole(null, estilo);
         estilo = estilo || {};
         const medias = (jeu && jeu.medias) || [];
         // região da ROM primeiro (com as "irmãs": Europa também aceita caixa UK/França/Alemanha…), depois a ordem padrão
-        const FAMILIA = { us: ['us', 'ame', 'cus'], eu: ['eu', 'uk', 'fr', 'de', 'sp', 'it', 'nl', 'se'], jp: ['jp'], br: ['br'], wor: ['wor', 'ss'], kr: ['kr', 'asi'], asi: ['asi'] };
+        const FAMILIA = FAMILIA_REGIAO;
         const ordemRegiao = [...new Set((regiaoRom ? FAMILIA[regiaoRom] || [regiaoRom] : []).concat(['br', 'wor', 'us', 'eu', 'ss', 'jp']))];
         const umTipo = (t, reg) => {
             const ms = medias.filter(m => (m.type || '') === t && m.url && (!reg || (m.region || 'wor') === reg));
@@ -2171,6 +2184,8 @@
                     bannerlogo: item.bannerLogo || item.logo,   // o banner do app usa "bannerlogo" no lugar do nome do jogo   // logo + vídeo snap (ScreenScraper) para o banner
                     console: item.console, players: item.jogadores, core: item.core || coreDoConsole(item.console, config),
                     cart: item.cartucho, box3d: item.caixa3d,                                   // 🕹️ emulador: cartucho e caixa 3D (região da ROM)
+                    // 🌎 um card com várias regiões (links USA/Europa/Japão): o cartucho e a caixa 3D de CADA região
+                    carts: mapaRegioes(item.cartucho, item._cartuchos, item), box3ds: mapaRegioes(item.caixa3d, item._caixas3d, item),
                     nomeBase: item.nome, regiao: regiaoDaRom(item) || undefined,                // versões do mesmo jogo (o emulador troca entre elas)
                     // 🎮 versão (tradução, hack, região…): no título, para o app já mostrar sem mudar nada; e em campo próprio
                     title: item.versao ? `${item.nome} (${item.versao})` : item.nome, versao: item.versao || undefined,
@@ -2652,7 +2667,7 @@
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
         versaoDaRom, mesmoNomeEVersao,
         itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, restricaoArchive, parearArquivosArchive, chaveArquivoRom, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
-        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, PRESET_CARTOONZINE, estiloDoConsole, regiaoDaRom, regiaoDoJeuSS, ROTULO_REGIAO, aplicarEstiloApp, AJUSTES_APP, SKINS_BANNER, FX_BANNER, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
+        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, PRESET_CARTOONZINE, estiloDoConsole, regiaoDaRom, regiaoDoJeuSS, regiaoDoLink, regioesDosLinks, combinaRegiao, ROTULO_REGIAO, aplicarEstiloApp, AJUSTES_APP, SKINS_BANNER, FX_BANNER, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,

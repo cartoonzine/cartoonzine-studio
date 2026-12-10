@@ -1542,7 +1542,7 @@
         if (painel) { painel.remove(); return; }
         painel = document.createElement('div');
         painel.className = 'gaveta gaveta-ss';
-        painel.innerHTML = `<h2>🎨 ScreenScraper</h2><div class="caminho">${esc(item.nome || '')}</div><div class="dica" style="margin:8px 0">Clique numa arte: ela entra no campo <b>na hora</b>; a imagem é guardada junto quando você Salvar (1 commit só). Borda verde = escolhida.</div>
+        painel.innerHTML = `<h2>🎨 ScreenScraper</h2><div class="caminho">${esc(item.nome || '')}</div><div class="dica" style="margin:8px 0">Clique numa arte: ela entra no campo <b>na hora</b>; a imagem (e o vídeo) é guardada junto quando você Salvar (1 commit só; o vídeo demora um pouco mais). Borda verde = escolhida.</div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px"><button type="button" class="btn principal" id="ss-tudo" title="Escolhe sozinho capa, logo, banner, tela de prévia, cartucho, caixa 3D e vídeo pelo 🎨 Estilo das artes do console">⚡ Colocar tudo (pelo estilo)</button></div><div id="ss-corpo"><div class="dica">Buscando no ScreenScraper…</div></div>
             <div class="linha-acoes"><button type="button" class="btn fantasma" id="ss-fechar">Fechar o painel</button></div>`;
         fundo.insertBefore(painel, fundo.firstChild);
@@ -1588,21 +1588,29 @@
             if (!r.ok) throw new Error('HTTP ' + r.status);
             const blob = await r.blob();
             if (blob.size < 1024) throw new Error('veio vazio');
+            if (blob.size > 45 * 1024 * 1024) throw new Error('vídeo grande demais para o navegador (' + Math.round(blob.size / 1048576) + ' MB)');
             return new Promise((ok, falha) => { const fr = new FileReader(); fr.onload = () => ok(String(fr.result).split(',')[1]); fr.onerror = falha; fr.readAsDataURL(blob); });
         };
         const aplicar = (campo, m, silencioso) => {
             const el = $(`[data-k="${CAMPO_DO_FORM[campo]}"]`, form);
-            if (/^video/.test(m.type) || !el || !modoGit) { fixar(campo, m, /^video/.test(m.type) ? 'vídeo é baixado pelo robô.' : 'neste modo o Studio não guarda imagens.'); return false; }
-            const ext = /png/i.test(m.format || '') ? 'png' : /jpe?g/i.test(m.format || '') ? 'jpg' : /webp/i.test(m.format || '') ? 'webp' : 'png';
+            if (!el || !modoGit) { fixar(campo, m, 'neste modo o Studio não guarda arquivos.'); return false; }
+            const ehVideo = /^video/.test(m.type);
+            const ext = ehVideo ? 'mp4' : /png/i.test(m.format || '') ? 'png' : /jpe?g/i.test(m.format || '') ? 'jpg' : /webp/i.test(m.format || '') ? 'webp' : 'png';
             const arq = `midia/jogos/${baseArq}--${campo}-${String(m.md5 || Date.now()).slice(0, 6)}.${ext}`;
-            const url = `https://raw.githubusercontent.com/${estado.repo.repo}/${estado.repo.branch}/${arq.split('/').map(encodeURIComponent).join('/')}`;
+            const [dono, nomeRepo] = String(estado.repo.repo).split('/');
+            // 🎬 vídeo: pelo GitHub Pages (entrega como vídeo de verdade; o raw manda como arquivo genérico)
+            const url = ehVideo ? `https://${dono}.github.io/${nomeRepo}/${arq.split('/').map(encodeURIComponent).join('/')}`
+                : `https://raw.githubusercontent.com/${estado.repo.repo}/${estado.repo.branch}/${arq.split('/').map(encodeURIComponent).join('/')}`;
             const p = baixar(campo, m); p.catch(() => {});
             pend[campo] = { url, arq, p, m };
             el.value = url;
             el.dispatchEvent(new Event('input', { bubbles: true }));
             let pv = el.parentElement.querySelector('.previa-img');
-            if (!pv) { pv = document.createElement('img'); pv.className = 'previa-img'; pv.referrerPolicy = 'no-referrer'; el.insertAdjacentElement('afterend', pv); }
-            pv.src = mini(m.url, 600, 600);                       // prévia na hora (só na tela; o link com senha não é salvo)
+            if (ehVideo) { if (pv) pv.remove(); }
+            else {
+                if (!pv) { pv = document.createElement('img'); pv.className = 'previa-img'; pv.referrerPolicy = 'no-referrer'; el.insertAdjacentElement('afterend', pv); }
+                pv.src = mini(m.url, 600, 600);                   // prévia na hora (só na tela; o link com senha não é salvo)
+            }
             const det = el.closest('details'); if (det) det.open = true;
             item['_ssMd5_' + campo] = m.md5 || '';
             if (item._artesFixas) delete item._artesFixas[campo];
@@ -1624,7 +1632,7 @@
                 const m = esc2[campo]; if (!m) continue;
                 const el = $(`[data-k="${CAMPO_DO_FORM[campo]}"]`, form);
                 if (el && el.value && !/screenscraper|steamgriddb|archive\.org\/services\/img|\/releases\/download\/midia-jogos/i.test(el.value) && !pend[campo]) continue;   // não troca o que você pôs à mão
-                if (aplicar(campo, m, true) || /^video/.test(m.type)) feitos.push(C.ARTES_SS[campo].rotulo);
+                if (aplicar(campo, m, true)) feitos.push(C.ARTES_SS[campo].rotulo);
             }
             desenhar();
             msg(feitos.length ? `⚡ ${feitos.join(' · ')} — no jogo. Clique em Salvar.` : 'Nada novo: o jogo já tem as artes (ou o ScreenScraper não tem).');

@@ -187,7 +187,9 @@ for (const colecao of config.colecoes) {
         const faltouEnvio = !!(item._ssId > 0 && (!item._ssMidiaOk || !item._ssCartEm));
         // 🌎 ROM de Japão/Europa/… processada antes da regra da região: refaz as artes do robô na região certa (uma vez)
         const regiaoPendente = !!(item._ssId > 0 && !item._ssRegiaoOk && !['', 'us', 'wor', 'br'].includes(Core.regiaoDaRom(item)));   // (ou de antes do cartucho/caixa 3D)
-        if (!args.refazer && recente && !estiloMudou && !faltouEnvio && !regiaoPendente && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
+        // 🌎 card com várias regiões (links USA/Europa/Japão): falta o cartucho/caixa 3D de cada uma
+        const variasRegioes = !!(item._ssId > 0 && !item._ssCartsEm && Core.regioesDosLinks(item).length > 1);
+        if (!args.refazer && recente && !estiloMudou && !faltouEnvio && !regiaoPendente && !variasRegioes && !(item._ssId && !item.previa && !item._ssPreviaEm) && !(comVideo && item._ssId && !item.video && !item._ssVideoEm)) continue;
         fila.push({ caminho, colecao, item });
     }
 }
@@ -290,6 +292,29 @@ for (const { caminho, colecao, item } of lote) {
         await pegar('cartucho', m.cartucho, { maxwidth: 600, maxheight: 900 }, 'cartucho');
         await pegar('caixa3d', m.caixa3d, { maxwidth: 600, maxheight: 900 }, 'caixa 3D');
         if (!simular) novo._ssCartEm = hoje;
+        // 🌎 as OUTRAS regiões do mesmo card (links USA + Europa + Japão): um cartucho e uma caixa 3D para cada
+        const regs = Core.regioesDosLinks(item), r0 = Core.regiaoDaRom(item);
+        for (const r of regs) {
+            if (r === r0) continue;
+            const mr = Core.midiasScreenScraper(jeu, estilo, r);
+            for (const [campo, mapa, rot] of [['cartucho', '_cartuchos', 'cartucho'], ['caixa3d', '_caixas3d', 'caixa 3D']]) {
+                const media = mr[campo];
+                if (!media || !Core.combinaRegiao(media.region, r)) continue;                 // não tem dessa região: o app usa o principal
+                const atual = (item[mapa] || {})[r];
+                if (atual && !doRobo(atual)) continue;                                        // posto à mão: nunca troca
+                if (atual && item['_ssMd5_' + campo + '_' + r] && media.md5 === item['_ssMd5_' + campo + '_' + r]) continue;
+                try {
+                    const arq = await baixar(media, { maxwidth: 600, maxheight: 900 });
+                    if (!arq) continue;
+                    envios.push(enviar(`${base}--${campo}-${r}${media.md5 ? '-' + String(media.md5).slice(0, 6) : ''}.${arq.ext}`, arq.buf, arq.tipo).then((url) => {
+                        novo[mapa] = Object.assign({}, novo[mapa] || item[mapa] || {}, { [r]: url });
+                        if (media.md5) novo['_ssMd5_' + campo + '_' + r] = media.md5;
+                        feito.push(rot + ' ' + (Core.ROTULO_REGIAO[r] || r));
+                    }).catch(e => { falhouEnvio = true; console.log(`  ⚠ ${rot} ${r}: ${e.message}`); }));
+                } catch (e) { falhouEnvio = true; console.log(`  ⚠ ${rot} ${r}: ${e.message}`); }
+            }
+        }
+        if (!simular && regs.length > 1) novo._ssCartsEm = hoje;
         novo._ssPreviaEm = hoje;
         if (!simular) { if (falhouEnvio) delete novo._ssMidiaOk; else novo._ssMidiaOk = hoje; }
         // textos (sem URL, sem senha)
