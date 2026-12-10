@@ -1,0 +1,17 @@
+{
+ "pais": "MX",
+ "nome": "México",
+ "channels": [
+  {
+   "title": "Televisa",
+   "added": "2026-12-10",
+   "logo": "https://logoeps.com/wp-content/uploads/2012/11/televisa-vector-logo.png",
+   "studio": "canais/mx/televisa",
+   "url": "https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8",
+   "group": "Novela",
+   "country": "MX",
+   "countryName": "México",
+   "language": "Espanhol"
+  }
+ ]
+}

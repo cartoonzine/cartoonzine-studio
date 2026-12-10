@@ -14,6 +14,20 @@
    },
    "json": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/br.json",
    "m3u": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/br.m3u"
+  },
+  {
+   "codigo": "MX",
+   "nome": "México",
+   "bandeira": "🇲🇽",
+   "total": 1,
+   "idiomas": [
+    "Espanhol"
+   ],
+   "categorias": {
+    "Novela": 1
+   },
+   "json": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/mx.json",
+   "m3u": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/mx.m3u"
   }
  ]
 }
