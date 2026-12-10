@@ -3,9 +3,28 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Yu%20Yu%20Hakusho%20-%20Gaiden%20(JP).md"
   ],
+  "capa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--capa-dfa6df.png",
+  "banner": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--banner-834cd5.jpg",
+  "previa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--previa-6e6954.png",
   "versao": "Japão",
   "console": "megadrive",
+  "fundoImagem": "banner",
+  "bannerOk": true,
+  "bannerLogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--logo-f39db4.png",
   "_romArquivo": "Yu Yu Hakusho - Gaiden (JP).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_ssMd5_capa": "dfa6df98707ccc437f8b83e0dd08239c",
+  "_ssMd5_banner": "834cd50700d498f3f200b4f36ae434b0",
+  "_ssMd5_cartucho": "4ad360337b0a9ebf00174f7fe810cb93",
+  "_ssMd5_caixa3d": "59d2518e6823f68c7605477cc10f3a28",
+  "_artesFixas": {
+    "video": {
+      "tipo": "video",
+      "regiao": "wor",
+      "md5": "b04913987ee229361fc104e5c31afc22"
+    }
+  },
+  "_estiloArtesEm": "2026-12-10T06:50:25.811Z",
+  "_ssMd5_previa": "6e69540efd3d79a12da21bd5131ab310",
+  "_ssMd5_logo": "f39db4d89a03a82b92e2345f87b42c45"
 }
