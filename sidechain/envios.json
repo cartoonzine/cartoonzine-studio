@@ -248136,6 +248136,54 @@
         "n:entrelinhas pontilhadas s01e05|": "2026-12-02",
         "n:entrelinhas pontilhadas s01e06|": "2026-12-02"
       }
+    },
+    {
+      "id": "saimo-novelas",
+      "nome": "Saimo Novelas",
+      "url": "https://raw.githubusercontent.com/cartoonzine/cz-fire/refs/heads/main/listas/novelas.json",
+      "listas": [],
+      "ativo": true,
+      "tipoLista": "mista",
+      "destino": {
+        "colecao": ""
+      },
+      "rotas": [
+        {
+          "id": "rmxh1x2ak1",
+          "destino": {
+            "colecao": "series"
+          },
+          "grupos": [
+            "Novelas"
+          ]
+        }
+      ],
+      "gruposNovos": "esperar",
+      "modo": "auto",
+      "soVivos": null,
+      "filtros": {
+        "idiomas": [],
+        "tipos": [],
+        "paises": [],
+        "categorias": [],
+        "excluirTipos": [
+          "Adulto"
+        ],
+        "busca": "",
+        "confiancaMin": 0
+      },
+      "avulsa": false,
+      "tmdb": true,
+      "tmdbModo": "falta",
+      "tmdbFundo": true,
+      "pularStudio": true,
+      "desvios": {},
+      "regras": [],
+      "ajustes": {},
+      "gruposRevisados": {},
+      "fichasSerie": {},
+      "criadoEm": "2026-12-10T04:22:12.237Z",
+      "tmdbPedidoEm": "2026-12-10T04:24:30.433Z"
     }
   ]
 }
