@@ -1,198 +1,248 @@
 {
-  "nome": "Coleção Esquilo sem Grilo, Lula Lelé e Feiticeira Faceira",
+  "nome": "Esquilo Sem Grilo",
+  "tmdb": "tv/4752",
+  "imdb": "tt0058847",
+  "notaImdb": 6.6,
+  "notaTmdb": 7.5,
+  "popularidade": 14.9,
+  "duracao": 6,
   "classificacao": "L",
   "qualidade": "HD",
+  "votosImdb": 1910,
+  "capa": "https://image.tmdb.org/t/p/w500/d7reQgA0XB2mDzhuj0Gnajtmltn.jpg",
+  "banner": "https://image.tmdb.org/t/p/w1280/9CzupCCCpyIOC3DLaTed27AJ1Ff.jpg",
+  "previa": "https://image.tmdb.org/t/p/w1280/qwPQDpAWMILnYkJMXBeIGHtXuy.jpg",
+  "descricao": "Coleção Esquilo sem Grilo, Lula Lelé e Feiticeira Faceira",
   "ano": 1965,
+  "generos": [
+    "Animação",
+    "Comédia",
+    "Action & Adventure",
+    "Crime",
+    "Kids",
+    "Família"
+  ],
   "marca": "Hanna-Barbera",
   "audio": "Dublado",
+  "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 36,
+  "bannerLogo": "https://image.tmdb.org/t/p/w500/kZYD3n8B24npazp8kTSfg2ZmrsF.png",
   "temporadas": [
     {
       "numero": 1,
+      "capa": "https://image.tmdb.org/t/p/w500/5kysPF4tNIWlgkWIyLH5qpGq5j1.jpg",
       "episodios": [
         {
           "numero": 1,
           "titulo": "01 O Larápio Sub-aquático - Uma Lula em Órbita - Príncipe de Araque",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/01%20O%20Lar%C3%A1pio%20Sub-aqu%C3%A1tico%20-%20Uma%20Lula%20em%20%C3%93rbita%20-%20Pr%C3%ADncipe%20de%20Araque.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/A45AZYySkizuHMwhY61M3Iuy8FM.jpg"
         },
         {
           "numero": 2,
           "titulo": "02 A Vovó Mascarada - Uma Lula na Lona - A Pequena Grande Liga",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/02%20A%20Vov%C3%B3%20Mascarada%20-%20Uma%20Lula%20na%20Lona%20-%20A%20Pequena%20Grande%20Liga.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/wZz9Jho2fyAi1qGd25TfulkBDN.jpg"
         },
         {
           "numero": 3,
           "titulo": "03 Elementar Meu Caro Moleza - Uma Lula no Teatro - Vassourinha e o Chapeuzinho Vermelho",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/03%20Elementar%20Meu%20Caro%20Moleza%20-%20Uma%20Lula%20no%20Teatro%20-%20Vassourinha%20e%20o%20Chapeuzinho%20Vermelho.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/uX3sJpYZSm37Cd1Bx7T1vlrEFQC.jpg"
         },
         {
           "numero": 4,
           "titulo": "04 Robin Hood Não Me Ilude - O Capitão e a Confusão - Operação Piaçava",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/04%20Robin%20Hood%20N%C3%A3o%20Me%20Ilude%20-%20O%20Capit%C3%A3o%20e%20a%20Confus%C3%A3o%20-%20Opera%C3%A7%C3%A3o%20Pia%C3%A7ava.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/ck1tZU2Ze50mu2VrRX42rQjJV29.jpg"
         },
         {
           "numero": 5,
           "titulo": "05 Lobo em Pele de Imitação - Cuidado com os Nervos - Vassourinha e João e Maria",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/05%20Lobo%20em%20Pele%20de%20Imita%C3%A7%C3%A3o%20-%20Cuidado%20com%20os%20Nervos%20-%20Vassourinha%20e%20Jo%C3%A3o%20e%20Maria.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/dbWN0PTktfscB1xsF1eIPjQlSQU.jpg"
         },
         {
           "numero": 6,
           "titulo": "06 Gente Fina é Outra Coisa - É uma Água - Vassoura Transportadora",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/06%20Gente%20Fina%20%C3%A9%20Outra%20Coisa%20-%20%C3%89%20uma%20%C3%81gua%20-%20Vassoura%20Transportadora.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/zoUUup3qBolt2RL9oSZ2cYNXq5n.jpg"
         },
         {
           "numero": 7,
           "titulo": "07 Um Detetive Completo - Está Pra Mim - Vassourinha a Professorinha",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/07%20Um%20Detetive%20Completo%20-%20Est%C3%A1%20Pra%20Mim%20-%20Vassourinha%20a%20Professorinha.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/4WUyer7U1OeCxNjrqlqjZe5k1qb.jpg"
         },
         {
           "numero": 8,
           "titulo": "08 Cinco é Demais - Aos Trancos e Barrancos - Vassourinha e a Gata Borralheira",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/08%20Cinco%20%C3%A9%20Demais%20-%20Aos%20Trancos%20e%20Barrancos%20-%20Vassourinha%20e%20a%20Gata%20Borralheira.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/g4rctWg14DRPXaWVKwADrzPyrUj.jpg"
         },
         {
           "numero": 9,
           "titulo": "09 Interrompeu Meu Treinamento - Problema Duplo - Os Nenês de Vassourinha",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/09%20Interrompeu%20Meu%20Treinamento%20-%20Problema%20Duplo%20-%20Os%20Nen%C3%AAs%20de%20Vassourinha.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/4I9BRIuBnjowQN1hCsLZk3m0AUr.jpg"
         },
         {
           "numero": 10,
           "titulo": "10 A Arma Secreta - Mas Que Complicação - Piaçava Você me Acaba",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/10%20A%20Arma%20Secreta%20-%20Mas%20Que%20Complica%C3%A7%C3%A3o%20-%20Pia%C3%A7ava%20Voc%C3%AA%20me%20Acaba.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/rulIRiBkdDGubYLVBl77lRd2EX1.jpg"
         },
         {
           "numero": 11,
           "titulo": "11 Está Querendo Fazer Hora - Que Monstruosidade - Vassourinha a Delegada",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/11%20Est%C3%A1%20Querendo%20Fazer%20Hora%20-%20Que%20Monstruosidade%20-%20Vassourinha%20a%20Delegada.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/b2AofjGVb8PzRTh7KHQ61k3yMYc.jpg"
         },
         {
           "numero": 12,
           "titulo": "12 Gato Escaldado - Que Palhaçada! - Sempre Alerta",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/12%20Gato%20Escaldado%20-%20Que%20Palha%C3%A7ada!%20-%20Sempre%20Alerta.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/yie7o0b9mq4HoCxA1UhnasdNY1L.jpg"
         },
         {
           "numero": 13,
           "titulo": "13 Antes Só - Prêmio Surpresa - Seja Bem Vindo",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/13%20Antes%20S%C3%B3%20-%20Pr%C3%AAmio%20Surpresa%20-%20Seja%20Bem%20Vindo.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/jjIdEjJOhRAqs1gKcXS9mgNkSfZ.jpg"
         },
         {
           "numero": 14,
           "titulo": "14 Vamos Com Calma - Uma Babá de Amargar - Essa Não, Espião",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/14%20Vamos%20Com%20Calma%20-%20Uma%20Bab%C3%A1%20de%20Amargar%20-%20Essa%20N%C3%A3o%2C%20Espi%C3%A3o.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/lusDPcRRcgNy1j7E0oOKGFKiV5p.jpg"
         },
         {
           "numero": 15,
           "titulo": "15 Um Ídolo Diferente - Astronauta Biruta - Hollywood Lá Vou Eu",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/15%20Um%20%C3%8Ddolo%20Diferente%20-%20Astronauta%20Biruta%20-%20Hollywood%20L%C3%A1%20Vou%20Eu.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/7arwqWNZkjrDcKbZe9DM3ylNznU.jpg"
         },
         {
           "numero": 16,
           "titulo": "16 Nem Tudo Que Reluz é Ouro - Às Volta com Fantasmas - Vassourinha e o Lobo",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/16%20Nem%20Tudo%20Que%20Reluz%20%C3%A9%20Ouro%20-%20%C3%80s%20Volta%20com%20Fantasmas%20-%20Vassourinha%20e%20o%20Lobo.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/c2VOmYgKvO1G6cfbbEwnutcknor.jpg"
         },
         {
           "numero": 17,
           "titulo": "17 Dupla Traição - Um Caso de Sorte - Vassourinha e o Caçador",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/17%20Dupla%20Trai%C3%A7%C3%A3o%20-%20Um%20Caso%20de%20Sorte%20-%20Vassourinha%20e%20o%20Ca%C3%A7ador.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/t8IWu6u7y09VU4ABHmJxpgxCgmr.jpg"
         },
         {
           "numero": 18,
           "titulo": "18 O Capitão Mandão - Fofoca com a Foca - Coceira com a Feiticeira",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/18%20O%20Capit%C3%A3o%20Mand%C3%A3o%20-%20Fofoca%20com%20a%20Foca%20-%20Coceira%20com%20a%20Feiticeira.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/5uo9y8eO7ABhibPuSC97JWBdPh0.jpg"
         },
         {
           "numero": 19,
           "titulo": "19 Ação e Confusão - Assim é Demais - Quem é Você",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/19%20A%C3%A7%C3%A3o%20e%20Confus%C3%A3o%20-%20Assim%20%C3%A9%20Demais%20-%20Quem%20%C3%A9%20Voc%C3%AA.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/3sB3fxKh5Ix0zVTuUtcEZvO1UsG.jpg"
         },
         {
           "numero": 20,
           "titulo": "20 Um Caso de Rotina - Fera do Cinema - Um Problema Feio",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/20%20Um%20Caso%20de%20Rotina%20-%20Fera%20do%20Cinema%20-%20Um%20Problema%20Feio.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/izmmnXKp7Z3o1Ut9SERrgDWBMj5.jpg"
         },
         {
           "numero": 21,
           "titulo": "21 O Caso do Robo - Um Cavaleiro Negro - É Muita Sorte",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/21%20O%20Caso%20do%20Robo%20-%20Um%20Cavaleiro%20Negro%20-%20%C3%89%20Muita%20Sorte.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/8yglLl9iUIL3PJkIzzWLtPqECxf.jpg"
         },
         {
           "numero": 22,
           "titulo": "22 O Perigo Cor de Rosa - Peixe de Araque - Vem Gatinho!",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/22%20O%20Perigo%20Cor%20de%20Rosa%20-%20Peixe%20de%20Araque%20-%20Vem%20Gatinho!.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/hiskBTwVKuVFesAqLUIR0bcCby.jpg"
         },
         {
           "numero": 23,
           "titulo": "23 Espião no Céu - Olha Eu Aqui - Cachorrada Marinha",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/23%20Espi%C3%A3o%20no%20C%C3%A9u%20-%20Olha%20Eu%20Aqui%20-%20Cachorrada%20Marinha.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/xszxNAFp7Cf28eu77n5RcN6b2h3.jpg"
         },
         {
           "numero": 24,
           "titulo": "24 Olá Espião - Viva a Feiticeira - Às Voltas com o Robô",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/24%20Ol%C3%A1%20Espi%C3%A3o%20-%20Viva%20a%20Feiticeira%20-%20%C3%80s%20Voltas%20com%20o%20Rob%C3%B4.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/mOFvrbigqmkTEc1TTm4ChjjHtJ5.jpg"
         },
         {
           "numero": 25,
           "titulo": "25 Navio de Espiões - Feiticeira Pistoleira - Só Vale Quem Tem",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/25%20Navio%20de%20Espi%C3%B5es%20-%20Feiticeira%20Pistoleira%20-%20S%C3%B3%20Vale%20Quem%20Tem.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/b4MR9a1OZv15QmLZOPPloagEnwB.jpg"
         },
         {
           "numero": 26,
           "titulo": "26 Um Inimigo Diferente - O Homem Mosquito - Vassourinha a Delegada",
           "links": [
             "https://archive.org/download/colecao-esquilo-secreto-lula-lele-feiticeira-faceira/26%20Um%20Inimigo%20Diferente%20-%20O%20Homem%20Mosquito%20-%20Vassourinha%20a%20Delegada.mp4"
-          ]
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/kpJ082uPEcN4ACOuBt9DwStowJ1.jpg"
         }
       ]
     }
   ],
-  "_rascunho": true
+  "_tmdbPorBusca": true
 }
