@@ -25140,6 +25140,20 @@
    "versao": "EUA"
   },
   {
+   "title": "XenoCrisis",
+   "added": "2026-12-07",
+   "bannerlogo": "https://cdn2.steamgriddb.com/logo/899e0b68a9c29f71e128a380cbb0c64e.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/899e0b68a9c29f71e128a380cbb0c64e.png",
+   "bgImg": "banner",
+   "studio": "jogos/megadrive/xenocrisis",
+   "url": "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/XenoCrisis%20(WR).md",
+   "thumb": "https://cdn2.steamgriddb.com/grid/3d7c240be8fba05e7e1c40d52c4eb4be.png",
+   "bannerThumb": "https://cdn2.steamgriddb.com/hero/bf9cc8633560b3d6545b3653b3fbdd14.png",
+   "console": "megadrive",
+   "core": "segaMD",
+   "nomeBase": "XenoCrisis"
+  },
+  {
    "title": "Xenophobe (EUA)",
    "added": "2026-12-07",
    "studio": "jogos/nes/xenophobe",
