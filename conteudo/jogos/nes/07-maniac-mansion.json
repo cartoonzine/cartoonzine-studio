@@ -1,0 +1,53 @@
+{
+  "nome": "Maniac Mansion",
+  "links": [
+    "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Halloween%20Games%20-%20blankmaninc.com/07.%20Maniac%20Mansion%20(U)%20(Prototype)%20%5B!%5D.nes"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--maniac-mansion--capa-cc0aa2.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fce34b6aef091b6fb2032870279690f8.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/63e8e3643e7f7198858eef325b0600f9.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--maniac-mansion--video-419fca.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--maniac-mansion--previa-632fce.png",
+  "descricao": "A mansão Edison sempre foi uma casa velha e assustadora nos arredores da cidade. Houve rumores de experiências estranhas acontecendo e de criaturas estranhas vivendo entre a família Edison. Há até uma história de que um meteorito caiu perto de casa há quase 20 anos. Mais imediatamente, uma garota chamada Sandy desapareceu da escola secundária local e seu namorado Dave jura que viu o Dr. Fred a seqüestrando. Dave sabe que não pode fazer isso sozinho e precisará de ajuda de outros dois estudantes, se tiver alguma esperança de se infiltrar na mansão e resgatar Sandy.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
+  "versao": "Protótipo",
+  "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "07. Maniac Mansion (U) (Prototype) [!].nes",
+  "_completadoEm": "2026-12-07",
+  "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
+  "_estiloArtes": {
+    "capa": [
+      "box-2D:us"
+    ],
+    "logo": [
+      "wheel-hd:us"
+    ],
+    "banner": [
+      "fanart:us"
+    ],
+    "video": [
+      "video:wor"
+    ],
+    "previa": [
+      "mixrbv2:us"
+    ]
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1336,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "cc0aa2c85d850bb86a5e7e2a7dc948ae",
+  "_ssMd5_video": "419fca9509e82ec1627dcdf11092018b",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "632fce31997e0707c3f20b7e40445c3e",
+  "_ssMd5_cartucho": "b9b83f5e09d7bbc8aee5737b0092eca6",
+  "_ssMd5_caixa3d": "a7a5b29aa7290249209e6c310fc3801a",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
+}

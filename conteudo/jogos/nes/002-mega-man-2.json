@@ -1,0 +1,59 @@
+{
+  "nome": "Mega Man 2",
+  "links": [
+    "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/002%20Mega%20Man%202%20(USA).nes"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--mega-man-2--capa-6a3e64.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--mega-man-2--banner-d53b9c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--mega-man-2--logo-bf056c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--mega-man-2--previa-659d14.png",
+  "descricao": "Depois de derrotar os seis robôs do Dr. Light que foram reprogramados pelo vilão Dr. Wily em Mega Man, parecia que o mundo estava seguro. Mas não por muito tempo. O Dr. Wily escapou da prisão e está mais furioso do que nunca, desta vez criando oito novos Robots Masters para dominar o mundo e esmagar Mega Man! O mundo está condenado?\r\n\r\nMega Man 2 é a sequencia do jogo Mega Man do NES. Novas adições ao jogo incluem o 'E-Tank' - um item que pode ser usado a qualquer momento para recarregar completamente a energia do herói, e um sistema de senha, que permite aos jogadores continuarem seus jogos de onde pararam. Mega Man 2 também remove o sistema de pontuação do jogo original.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
+  "versao": "EUA",
+  "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "002 Mega Man 2 (USA).nes",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1255,
+  "_ssPreviaEm": "2026-12-09",
+  "_completadoEm": "2026-12-07",
+  "_artesFixas": {
+    "capa": {
+      "tipo": "box-2D",
+      "regiao": "us",
+      "md5": "6a3e648189a0c979391368a66fb97172"
+    },
+    "logo": {
+      "tipo": "wheel",
+      "regiao": "wor",
+      "md5": "bf056c2f6c673f60e17bf0a58c615506"
+    },
+    "video": {
+      "tipo": "video",
+      "regiao": "wor",
+      "md5": "f5d0eefa6f7455f79dc4f43508f659f3"
+    },
+    "previa": {
+      "tipo": "mixrbv2",
+      "regiao": "us",
+      "md5": "659d1484697543b9ab3a5205b8842e15"
+    }
+  },
+  "_estiloArtesEm": "2026-12-08T06:34:10.487Z",
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstiloJogo": "2026-12-08T06:34:10.487Z",
+  "_ssMd5_capa": "6a3e648189a0c979391368a66fb97172",
+  "_ssMd5_logo": "bf056c2f6c673f60e17bf0a58c615506",
+  "_ssMd5_banner": "d53b9c71d25878ea85881ecb8fbeff24",
+  "_ssMd5_previa": "659d1484697543b9ab3a5205b8842e15",
+  "_ssCartEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "b54a1d78ed88da1c10e1ddb5bb0a0112",
+  "_ssMd5_caixa3d": "e26c2368ba809b2c7417904cc788e708"
+}

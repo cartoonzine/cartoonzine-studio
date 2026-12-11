@@ -108,9 +108,15 @@
                     const ref = await (await this.api('/git/ref/heads/' + encodeURIComponent(this.branch), { cache: 'no-store' })).json();
                     const base = ref.object.sha;
                     const commitBase = await (await this.api('/git/commits/' + base)).json();
-                    const tree = mudancas.map(m => m.conteudo == null
-                        ? { path: m.caminho, mode: '100644', type: 'blob', sha: null }
-                        : { path: m.caminho, mode: '100644', type: 'blob', content: m.conteudo });
+                    const tree = [];
+                    for (const m of mudancas) {
+                        if (m.base64) {      // imagem (🎨 ScreenScraper manual): vira blob primeiro
+                            const b = await (await this.api('/git/blobs', { method: 'POST', body: JSON.stringify({ content: m.base64, encoding: 'base64' }) })).json();
+                            tree.push({ path: m.caminho, mode: '100644', type: 'blob', sha: b.sha });
+                        } else tree.push(m.conteudo == null
+                            ? { path: m.caminho, mode: '100644', type: 'blob', sha: null }
+                            : { path: m.caminho, mode: '100644', type: 'blob', content: m.conteudo });
+                    }
                     const novaArvore = await (await this.api('/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: commitBase.tree.sha, tree }) })).json();
                     const commit = await (await this.api('/git/commits', { method: 'POST', body: JSON.stringify({ message: mensagem, tree: novaArvore.sha, parents: [base] }) })).json();
                     await this.api('/git/refs/heads/' + encodeURIComponent(this.branch), { method: 'PATCH', body: JSON.stringify({ sha: commit.sha }) });
@@ -252,12 +258,12 @@
     // Estado
     // ==================================================================
     const estado = { repo: null, config: null, indice: [], col: null, aba: 'itens', busca: '', tela: 'colecoes',
-        filtro: 'todos', pais: '', selecionando: false, sel: new Set(), ultimoSel: -1 };
+        filtro: 'todos', pais: '', estante: '', idiomaLivro: '', marca: '', selecionando: false, sel: new Set(), ultimoSel: -1 };
 
     const colecaoAtual = () => estado.config.colecoes.find(c => c.id === estado.col) || estado.config.colecoes[0];
     const itensDaColecao = id => estado.indice.filter(i => i.caminho.startsWith('conteudo/' + id + '/'));
 
-    const telaDoHash = () => location.hash === '#vitrine' ? 'vitrine' : location.hash === '#prateleira' ? 'prateleira' : location.hash === '#linkedit' ? 'linkedit' : location.hash === '#multicopy' ? 'multicopy' : location.hash === '#czcloud' ? 'czcloud' : 'colecoes';
+    const telaDoHash = () => location.hash === '#vitrine' ? 'vitrine' : location.hash === '#prateleira' ? 'prateleira' : location.hash === '#linkedit' ? 'linkedit' : location.hash === '#multicopy' ? 'multicopy' : location.hash === '#czcloud' ? 'czcloud' : location.hash === '#chatmestre' ? 'chatmestre' : 'colecoes';
 
     async function conectar(repo) {
         estado.repo = await repo.iniciar();
@@ -274,6 +280,7 @@
         $('#btn-linkedit').hidden = false;
         $('#btn-multicopy').hidden = false;
         $('#btn-czcloud').hidden = false;
+        $('#btn-chatmestre').hidden = false;
         $('#btn-colecoes').hidden = false;
         estado.tela = telaDoHash();
         await recarregarIndice();
@@ -353,7 +360,7 @@
         </div>`;
         $$('.colecao').forEach(b => b.addEventListener('click', () => {
             if (estado.tela === 'vitrine' && !sairDaVitrineOk()) return;
-            estado.col = b.dataset.col; estado.busca = ''; estado.filtro = 'todos'; estado.pais = ''; estado.mostrar = PASSO_LISTA; estado.selecionando = false; estado.sel.clear(); guardar.gravar('czs-col', estado.col);
+            estado.col = b.dataset.col; estado.busca = ''; estado.filtro = 'todos'; estado.pais = ''; estado.estante = ''; estado.idiomaLivro = ''; estado.marca = ''; estado.mostrar = PASSO_LISTA; estado.selecionando = false; estado.sel.clear(); guardar.gravar('czs-col', estado.col);
             if (estado.tela !== 'colecoes') { estado.tela = 'colecoes'; history.replaceState(null, '', location.pathname + location.search); }
             desenharApp();
         }));
@@ -362,10 +369,12 @@
         $('#btn-linkedit').classList.toggle('ativo', estado.tela === 'linkedit');
         $('#btn-multicopy').classList.toggle('ativo', estado.tela === 'multicopy');
         $('#btn-czcloud').classList.toggle('ativo', estado.tela === 'czcloud');
+        $('#btn-chatmestre').classList.toggle('ativo', estado.tela === 'chatmestre');
         if (estado.tela !== 'czcloud' && window.CZCloud) window.CZCloud.parar();
         $('#btn-colecoes').classList.toggle('ativo', estado.tela === 'colecoes');
         if (estado.tela !== 'linkedit' && window.CZLinkEdit) window.CZLinkEdit.parar();     // saiu do Link Edit: o visualizador para
         if (estado.tela === 'vitrine') desenharVitrine();
+        else if (estado.tela === 'chatmestre') window.CZChatMestre.desenhar($('#area'), { esc, aviso, guardar, C, config: () => estado.config, indice: () => estado.indice, ler: (c) => estado.repo.ler(c) });
         else if (estado.tela === 'czcloud') window.CZCloud.desenhar($('#area'), { RepoGitHub, esc, aviso, guardar, lerStudio: (c) => estado.repo ? estado.repo.ler(c) : Promise.reject(new Error('sem repositório')), config: () => estado.config, token: () => (estado.repo && estado.repo.token) || (guardar.ler('czs-github') || {}).token || '' });
         else if (estado.tela === 'multicopy') window.CZMultiCopy.desenhar($('#area'), { C, esc, aviso, config: () => estado.config, indice: () => estado.indice, ler: (c) => estado.repo.ler(c), gravar: (m, msg) => gravar(m, msg), local: () => !!(estado.repo && estado.repo.usaProxy) });
         else if (estado.tela === 'linkedit') window.CZLinkEdit.desenhar($('#area'), { aviso, esc, navbarSim, NAVBAR_SIM, local: () => !!(estado.repo && estado.repo.usaProxy), C, config: () => estado.config, indice: () => estado.indice, ler: (c) => estado.repo.ler(c), gravar: (m, msg) => gravar(m, msg), temTmdb: () => !!chaves().tmdb, completar: (it) => C.completarItem(it, { tmdb: chaves().tmdb, omdb: chaves().omdb, wiki: true, fetchFn: fetchExterno, tipoColecao: 'video' }) });
@@ -411,6 +420,12 @@
             <button class="btn principal" id="btn-novo">+ Novo</button>
           </div>
           <div id="conteudo-aba"></div>`;
+        // 📌 a navbar (topo) é fixa: mede a altura de verdade para o cabeçalho encostar nela sem fresta
+        const topo = document.querySelector('.topo');
+        if (topo && window.ResizeObserver && !topo._medido) { topo._medido = true; new ResizeObserver(() => document.documentElement.style.setProperty('--topo-h', topo.offsetHeight + 'px')).observe(topo); }
+        // 📌 cabeçalho e barra de ferramentas fixos: rolando os cards, os botões continuam à mão
+        const cabFixo = $('#area .cab');
+        if (cabFixo && window.ResizeObserver) { const ro = new ResizeObserver(() => $('#area').style.setProperty('--cab-h', cabFixo.offsetHeight + 'px')); ro.observe(cabFixo); }
         $$('.aba').forEach(b => b.addEventListener('click', () => { estado.aba = b.dataset.aba; desenharArea(); }));
         $('#btn-novo').addEventListener('click', () => abrirEditor(null));
         const bSis = $('#btn-novo-sistema'); if (bSis) bSis.addEventListener('click', () => abrirNovoSistema());
@@ -420,6 +435,22 @@
         else desenharLista();
     }
 
+    // 🏷️ Marca / universo (Turma da Mônica, DC Comics, Marvel…): filtro da lista + sugestões do campo
+    const temMarca = (col) => !!(C.TIPOS[col.tipo] && C.TIPOS[col.tipo].campos.some(c => c.k === 'marca'));
+    function marcasEmUso() {
+        const s = new Set((estado.indice || []).map(i => i.marca).filter(Boolean));
+        estado.config._marcasEmUso = [...s];
+        return s;
+    }
+    function filtroMarcas(col) {
+        if (!temMarca(col)) return '';
+        const todos = itensDaColecao(col.id), conta = new Map();
+        todos.forEach(i => { const k = i.marca || '—'; conta.set(k, (conta.get(k) || 0) + 1); });
+        marcasEmUso();
+        const ks = [...conta.keys()].filter(k => k !== '—').sort((a, b) => a.localeCompare(b, 'pt'));
+        if (!ks.length && !estado.marca) return `<select class="campo filtro-marca" aria-label="Marca / universo" title="Marca / universo: preencha no item (ou em ☑ Selecionar vários) para filtrar aqui"><option value="">🏷️ Marca: nenhuma ainda</option></select>`;
+        return `<select class="campo filtro-marca" aria-label="Marca / universo"><option value="">🏷️ Todas as marcas (${todos.length})</option>${ks.map(k => `<option value="${esc(k)}" ${estado.marca === k ? 'selected' : ''}>${esc(k)} (${conta.get(k)})</option>`).join('')}${conta.get('—') ? `<option value="—" ${estado.marca === '—' ? 'selected' : ''}>❔ Sem marca (${conta.get('—')})</option>` : ''}</select>`;
+    }
     // filtros da lista: todos · rascunhos · publicados · (jogos) sem licença conferida
     const semLicenca = i => !i.licenca || i.licenca === 'nao-verificada';
     function filtrarItens(col) {
@@ -428,6 +459,9 @@
         return itensDaColecao(col.id)
             .filter(i => !alvo || C.normText(i.nome).includes(alvo) || C.normText(i.caminho).includes(alvo))
             .filter(i => !estado.pais || !temPaises(col) || (estado.pais === '—' ? !i.pais : i.pais === estado.pais))
+            .filter(i => !estado.idiomaLivro || col.tipo !== 'livro' || (estado.idiomaLivro === '—' ? !i.idioma : i.idioma === estado.idiomaLivro))
+            .filter(i => !estado.marca || (estado.marca === '—' ? !i.marca : i.marca === estado.marca))
+            .filter(i => !estado.estante || col.tipo !== 'livro' || (estado.estante === '—' ? !i.categoria : C.traduzirCategoria(i.categoria || '') === estado.estante || i.categoria === estado.estante))
             .filter(i => f === 'todos' || (f === 'rascunhos' ? i.rascunho : f === 'publicados' ? !i.rascunho : f === 'semlicenca' ? semLicenca(i) : f === 'sopc' ? !!i.soPC : f.startsWith('console:') ? i.console === f.slice(8) : true))
             .sort((a, b) => String(a.nome).localeCompare(String(b.nome), 'pt', { numeric: true }));
     }
@@ -475,6 +509,47 @@
           </div>`;
     }
 
+    // 📚 Bookzine: as ESTANTES (os mesmos tipos de leitura do app), separadas pelos 4 grupos do hub
+    const ICONE_GRUPO_LIVRO = { 'Leitura': '📖', 'Quadrinhos e Revistas': '💬', 'Cultura e Hobbies': '🎮', 'Conhecimento': '🎓' };
+    function barraEstantes(col) {
+        if (!col || col.tipo !== 'livro') return '';
+        // cada idioma tem as suas estantes: as contagens são só do idioma escolhido lá em cima
+        const il = estado.idiomaLivro;
+        const todos = itensDaColecao(col.id).filter(i => !il || (il === '—' ? !i.idioma : i.idioma === il)), conta = new Map();
+        todos.forEach(i => { const k = i.categoria ? (C.traduzirCategoria(i.categoria) || i.categoria) : '—'; conta.set(k, (conta.get(k) || 0) + 1); });
+        const grupos = estado.config.gruposLivros || { Estantes: estado.config.categoriasLivros || [] };
+        const conhecidas = new Set(Object.values(grupos).flat());
+        const soltas = [...conta.keys()].filter(k => k !== '—' && !conhecidas.has(k));
+        const chip = (k, rot) => `<button class="chip-pais chip-estante${estado.estante === k ? ' on' : ''}${k && !conta.get(k) ? ' vazio' : ''}" data-estante="${esc(k)}">${esc(rot)} <small>${k ? conta.get(k) || 0 : todos.length}</small></button>`;
+        const nomeIl = il ? ((IDIOMAS_SISTEMA.find(x => x[0] === il) || [, il === '—' ? '❔ Sem idioma' : il])[1]) : '';
+        return `<div class="barra-estantes" role="tablist" aria-label="Estantes">
+            ${il ? `<div class="estantes-idioma">Estantes em <b>${esc(nomeIl)}</b></div>` : ''}
+            <div class="estantes-topo">${chip('', '📚 Todas')}${conta.get('—') ? chip('—', '❔ Sem estante') : ''}${soltas.map(k => chip(k, k)).join('')}</div>
+            ${Object.entries(grupos).map(([g, ests]) => {
+                const n = ests.reduce((t, e) => t + (conta.get(e) || 0), 0);
+                return `<div class="estantes-grupo${n ? '' : ' vazio'}"><b>${ICONE_GRUPO_LIVRO[g] || '📚'} ${esc(g)} <small>${n}</small></b><div>${ests.map(e => chip(e, e)).join('')}</div></div>`;
+            }).join('')}
+          </div>`;
+    }
+
+    // 🌐 Bookzine: os idiomas do sistema (os 8 do app, com bandeira) + os outros que aparecerem nos livros
+    const IDIOMAS_SISTEMA = [['Português', '🇧🇷 Português (Brasil)'], ['Português (Portugal)', '🇵🇹 Português (Portugal)'], ['Espanhol', '🌎 Español'], ['Inglês', '🌐 English'],
+        ['Francês', '🇫🇷 Français'], ['Italiano', '🇮🇹 Italiano'], ['Alemão', '🇩🇪 Deutsch']];
+    function barraIdiomasLivro(col) {
+        if (!col || col.tipo !== 'livro') return '';
+        const todos = itensDaColecao(col.id), conta = new Map();
+        todos.forEach(i => { const k = i.idioma || '—'; conta.set(k, (conta.get(k) || 0) + 1); });
+        const sistema = new Set(IDIOMAS_SISTEMA.map(x => x[0]));
+        const outros = [...conta.keys()].filter(k => k !== '—' && !sistema.has(k)).sort((a, b) => conta.get(b) - conta.get(a));
+        const chip = (k, rot) => `<button class="chip-pais${estado.idiomaLivro === k ? ' on' : ''}${k && !conta.get(k) ? ' vazio' : ''}" data-idioma-livro="${esc(k)}">${esc(rot)} <small>${k ? conta.get(k) || 0 : todos.length}</small></button>`;
+        return `<div class="barra-paises" role="tablist" aria-label="Idiomas">
+            ${chip('', '🌐 Todos os idiomas')}
+            ${IDIOMAS_SISTEMA.map(([k, r]) => chip(k, r)).join('')}
+            ${outros.length ? '<span class="sep-paises" aria-hidden="true"></span>' + outros.map(k => chip(k, k)).join('') : ''}
+            ${conta.get('—') ? chip('—', '❔ Sem idioma') : ''}
+          </div>`;
+    }
+
     function desenharLista() {
         const col = colecaoAtual();
         const largo = col.tipo === 'canal' || col.tipo === 'radio' || col.tipo === 'canal24h';
@@ -492,9 +567,13 @@
             .concat(consolesUsados.map(c => ['console:' + c, 'Console: ' + (consoles.get(c) || c)]));
         $('#conteudo-aba').innerHTML = `
           ${barraPaises(col)}
+          ${barraIdiomasLivro(col)}
+          ${barraEstantes(col)}
           <div class="barra-lista">
             <input class="busca" type="search" placeholder="Buscar em ${esc(col.nome)}…" value="${esc(estado.busca)}" aria-label="Buscar">
             ${total ? `<select class="campo filtro-lista" aria-label="Filtrar">${opcoesFiltro.map(([v, r]) => `<option value="${esc(v)}" ${estado.filtro === v ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
+            ${filtroMarcas(col)}
+            ${col.tipo === 'jogo' && total ? `<button class="btn" id="btn-estilo" title="Escolha o estilo das artes do ScreenScraper para cada console (capa japonesa, logo HD…). O robô segue nas próximas rodadas.">🎨 Estilo das artes</button>` : ''}
             <button class="btn ${estado.selecionando ? 'ativo-sel' : ''}" id="btn-selecionar" title="Escolha vários itens para mudar todos de uma vez (licença, console, publicar…)">☑ ${estado.selecionando ? 'Selecionando' : 'Selecionar vários'}</button>` : ''}
           </div>
           ${!total ? `<div class="vazio"><b>Nada aqui ainda</b>Use <b style="display:inline">⚡ Adicionar rápido</b> para colar vários links de uma vez, ou <b style="display:inline">+ Novo</b> para preencher um formulário.</div>` : ''}
@@ -519,6 +598,7 @@
             <span class="dica">Dica: Shift + clique escolhe um intervalo</span>
             <div class="espaco"></div>
             <button class="btn principal" id="sel-aplicar" ${sel.size ? '' : 'disabled'}>Mudar ${sel.size || ''} de uma vez…</button>
+            <button class="btn perigo mini" id="sel-excluir" ${sel.size ? '' : 'disabled'} title="Apaga os itens selecionados (pede confirmação)">🗑 Excluir…</button>
             <button class="btn fantasma mini" id="sel-sair">Sair da seleção</button>
           </div>` : ''}`;
         rolarParaMais($('#lista-mais'), () => { estado.mostrar = MAX + PASSO_LISTA; desenharLista(); });
@@ -530,10 +610,16 @@
             const nova = $('.busca'); nova.focus(); nova.setSelectionRange(pos, pos);
         });
         $$('[data-pais]').forEach(b => b.addEventListener('click', () => { estado.pais = b.dataset.pais; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
+        $$('[data-idioma-livro]').forEach(b => b.addEventListener('click', () => { estado.idiomaLivro = b.dataset.idiomaLivro; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
+        $$('[data-estante]').forEach(b => b.addEventListener('click', () => { estado.estante = b.dataset.estante; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
         const outroPais = $('#pais-outro');
         if (outroPais) outroPais.addEventListener('change', () => { if (outroPais.value) { estado.pais = outroPais.value; estado.mostrar = PASSO_LISTA; desenharLista(); } });
+        const fm = $('.filtro-marca');
+        if (fm) fm.addEventListener('change', () => { estado.marca = fm.value; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); });
         const filtro = $('.filtro-lista');
         if (filtro) filtro.addEventListener('change', () => { estado.filtro = filtro.value; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); });
+        const bEst = $('#btn-estilo');
+        if (bEst) bEst.addEventListener('click', () => abrirEstiloArtes(col));
         const bSel = $('#btn-selecionar');
         if (bSel) bSel.addEventListener('click', () => { estado.selecionando = !estado.selecionando; if (!estado.selecionando) estado.sel.clear(); estado.ultimoSel = -1; desenharLista(); });
         $$('.card').forEach(c => c.addEventListener('click', ev => {
@@ -555,6 +641,7 @@
             $('#sel-limpar').onclick = () => { sel.clear(); estado.ultimoSel = -1; desenharLista(); };
             $('#sel-sair').onclick = () => { estado.selecionando = false; sel.clear(); desenharLista(); };
             $('#sel-aplicar').onclick = () => abrirMassa(col, [...sel]);
+            $('#sel-excluir').onclick = () => excluirMassa(col, [...sel], $('#sel-excluir'));
         }
     }
 
@@ -619,6 +706,23 @@
     }
 
     // ==================================================================
+    // 🗑 Excluir vários de uma vez — 2 confirmações: o aviso e digitar a quantidade (evita apagar sem querer)
+    async function excluirMassa(col, caminhos, btn) {
+        const n = caminhos.length;
+        if (!n) return;
+        const nomes = caminhos.slice(0, 5).map(c => '• ' + ((estado.indice.find(i => i.caminho === c) || {}).nome || c)).join('\n');
+        if (!confirm(`⚠ EXCLUIR ${n} ${n === 1 ? 'item' : 'itens'} de "${col.nome}"?\n\n${nomes}${n > 5 ? `\n… e mais ${n - 5}` : ''}\n\nEles somem do Studio e do app no próximo build. (Dá para recuperar pelo histórico do GitHub, mas dá trabalho.)`)) return;
+        const r = prompt(`Para confirmar, digite a quantidade de itens que serão excluídos: ${n}`);
+        if (r === null) return;
+        if (String(r).trim() !== String(n)) { aviso('Número diferente — nada foi excluído.', 'ruim'); return; }
+        try {
+            await gravar(caminhos.map(caminho => ({ caminho, conteudo: null })), `Studio: exclui ${n} ${n === 1 ? 'item' : 'itens'} de ${col.nome}`, btn, { quieto: true });
+            estado.sel.clear(); estado.selecionando = false; estado.ultimoSel = -1;
+            aviso(`🗑 ${n} ${n === 1 ? 'item excluído' : 'itens excluídos'} de ${col.nome}.`, 'ok');
+            desenharApp();
+        } catch (e) { /* gravar já avisou */ }
+    }
+
     // ☑ Mudar vários de uma vez (licença, console, peso, controle, publicar/rascunho)
     //   Lê cada item, aplica só o que foi escolhido, confere (jogo web sem licença não publica)
     //   e grava TUDO num commit só. Trocar o console move o arquivo para a pasta do console novo.
@@ -634,9 +738,351 @@
             l.push({ k: 'controles', rotulo: 'Controle', opcoes: (C.CONTROLES_WEB || []).map(v => [v, v]).concat([['', '(apagar)']]) });
             l.push({ k: 'soPC', rotulo: 'Só PC (não aparece na TV)', opcoes: [['sim', '☑ Só PC'], ['', '☐ TV e PC']] });
         }
+        // 📚 Bookzine: pôr vários livros/gibis na estante certa de uma vez
+        if (col.tipo === 'livro') l.push({ k: 'categoria', rotulo: 'Estante', opcoes: (estado.config.categoriasLivros || []).map(v => [v, v]) });
+        if (col.tipo === 'livro') l.push({ k: 'idioma', rotulo: 'Idioma', opcoes: C.opcoesDe('idiomas', estado.config).map(o => [o.v, o.r]) });
+        if (temMarca(col)) { marcasEmUso(); l.push({ k: 'marca', rotulo: 'Marca / universo (ex.: Turma da Mônica, DC Comics, Marvel Comics)', livre: true, opcoes: C.opcoesDe('marcas', estado.config).map(o => [o.v, o.r]) }); }
         l.push({ k: '_situacao', rotulo: 'Situação', opcoes: [['publicar', 'Publicar (tirar do rascunho)'], ['rascunho', 'Voltar para rascunho']] });
         return l;
     }
+    // 🎨 Estilo das artes por console → estilos-artes.json (o robô midia-jogos lê e refaz as artes que ele mesmo pôs)
+    const ARQ_ESTILOS = 'estilos-artes.json';
+    async function abrirEstiloArtes(col) {
+        let estilos = {};
+        try { estilos = await estado.repo.ler(ARQ_ESTILOS) || {}; } catch (e) { /* ainda não existe */ }
+        const consoles = (estado.config.consoles || []).filter(c => c && c.id);
+        const daCol = estado.indice.filter(i => i.caminho.startsWith('conteudo/' + col.id + '/'));
+        const conta = id => daCol.filter(i => i.console === id).length;
+        const usados = consoles.filter(c => conta(c.id)).sort((a, b) => conta(b.id) - conta(a.id));
+        const filtroAtual = String(estado.filtro || '').startsWith('console:') ? estado.filtro.slice(8) : '';
+        let atual = (usados.find(c => c.id === filtroAtual) || usados[0] || {}).id;
+        if (!atual) { aviso('Nenhum jogo com console definido nesta coleção.', 'ruim'); return; }
+        const nomeConsole = id => (consoles.find(c => c.id === id) || {}).nome || id;
+        const opcoesDe = (campo, alvo) => {
+            const a = C.ARTES_SS[campo], out = [['', alvo === 'console' ? '(regra padrão)' : '(igual ao console)'], ['-', '🚫 nunca pôr']];
+            for (const [t, r] of Object.entries(a.tipos)) {
+                out.push([t, r + ' · qualquer região']);
+                for (const [rg, rr] of Object.entries(C.REGIOES_SS)) out.push([t + ':' + rg, r + ' · ' + rr]);
+            }
+            return out;
+        };
+        // alvo: 'console' (todos) | 'grupo' (selecionados) | 'jogo' (um só)
+        // grupo próprio da janela: começa com o que foi marcado nos cards e dá para marcar/desmarcar aqui mesmo
+        const grupoSel = new Set([...estado.sel].filter(c => daCol.some(i => i.caminho === c)));
+        let buscaGrupo = '';
+        const selDoConsole = () => [...grupoSel].filter(c => (daCol.find(i => i.caminho === c) || {}).console === atual);
+        let alvo = selDoConsole().length ? 'grupo' : 'console';
+        let jogo = '', itemJogo = null, jeuPrevia = null, itemGrupo = null, salvoMsg = '';
+        const fundo = document.createElement('div');
+        fundo.className = 'fundo-modal';
+        const jogosDoConsole = () => daCol.filter(i => i.console === atual);
+        const estiloAtual = () => alvo === 'console' ? C.estiloDoConsole(estilos, atual) : alvo === 'jogo' && itemJogo ? (itemJogo._estiloArtes || {}) : alvo === 'grupo' && itemGrupo ? (itemGrupo._estiloArtes || {}) : {};
+        // grupo: mostra o estilo que os selecionados já têm (o do 1º) e deixa ver as artes de um deles
+        const carregarGrupo = async () => { const c = selDoConsole()[0]; itemGrupo = c ? await estado.repo.ler(c).catch(() => null) : null; };
+        const listaJogos = () => alvo === 'grupo' ? jogosDoConsole().filter(i => selDoConsole().includes(i.caminho)) : jogosDoConsole();
+        const desenhar = () => {
+            const e = estiloAtual(), nSel = selDoConsole().length;
+            if (!jogo || !listaJogos().some(i => i.caminho === jogo)) jogo = (listaJogos()[0] || {}).caminho || '';
+            fundo.innerHTML = `
+          <div class="gaveta" role="dialog" aria-modal="true" aria-labelledby="e-titulo">
+            <h2 id="e-titulo">🎨 Estilo das artes</h2>
+            <div class="form" style="margin-top:10px">
+              <div class="cheio"><label class="rot" for="e-console">1. Console</label>
+                <select class="campo" id="e-console">${usados.map(c => `<option value="${esc(c.id)}" ${c.id === atual ? 'selected' : ''}>${esc(c.nome)} (${conta(c.id)} jogos)${estilos[c.id] ? ' · 🎨' : ''}</option>`).join('')}</select></div>
+              <div class="cheio"><label class="rot">2. Aplicar em</label>
+                <div style="display:flex;gap:6px;flex-wrap:wrap">
+                  <button type="button" class="btn ${alvo === 'console' ? 'principal' : ''}" data-alvo="console">🎮 Todos (${conta(atual)})</button>
+                  <button type="button" class="btn ${alvo === 'grupo' ? 'principal' : ''}" data-alvo="grupo" title="Um grupo de jogos: marque na lista abaixo (já vem com os que você marcou nos cards)">☑ Selecionados (<span class="e-nsel">${nSel}</span>)</button>
+                  <button type="button" class="btn ${alvo === 'jogo' ? 'principal' : ''}" data-alvo="jogo">🎯 Um jogo</button>
+                </div>
+                <div class="dica" style="margin-top:4px">${alvo === 'console' ? 'O estilo vale para todos os jogos deste console (menos os que têm estilo próprio).'
+                    : alvo === 'grupo' ? 'Marque os jogos do grupo na lista abaixo. Eles ganham este estilo próprio (passa por cima do estilo do console).'
+                    : 'Só o jogo escolhido abaixo. Clique nas miniaturas para fixar a arte exata.'}</div></div>
+              ${alvo === 'grupo' ? `<div class="cheio"><label class="rot" for="e-busca-g">3. Jogos do grupo · <span class="e-nsel">${nSel}</span> marcados</label>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px"><input class="campo" id="e-busca-g" type="search" placeholder="Filtrar por nome (ex.: Mega Man)" value="${esc(buscaGrupo)}" style="flex:1;min-width:180px">
+                  <button type="button" class="btn mini" id="e-g-todos">Marcar os da lista</button><button type="button" class="btn mini fantasma" id="e-g-nenhum">Desmarcar todos</button></div>
+                <div id="e-g-lista" style="max-height:230px;overflow:auto;border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:6px 10px"></div></div>` : ''}
+              ${listaJogos().length || alvo === 'grupo' ? `<div class="cheio"><label class="rot" for="e-jogo">${alvo === 'jogo' ? '3. Jogo' : alvo === 'grupo' ? '👁 Ver as artes de um dos marcados' : '👁 Jogo de exemplo (para ver as artes)'}</label>
+                <div style="display:flex;gap:8px;flex-wrap:wrap"><select class="campo" id="e-jogo" style="flex:1;min-width:200px">${listaJogos().slice(0, 600).map(i => `<option value="${esc(i.caminho)}" ${i.caminho === jogo ? 'selected' : ''}>${esc(i.nome || i.caminho)}</option>`).join('')}</select>
+                <button type="button" class="btn" id="e-ver">👁 Ver artes</button></div></div>` : ''}
+              ${Object.entries(C.ARTES_SS).map(([campo, a]) => {
+                  const fx = alvo === 'jogo' && itemJogo && itemJogo._artesFixas && itemJogo._artesFixas[campo];
+                  return `<div class="cheio"><label class="rot">${esc(a.rotulo)}${a.dica ? ` <span class="dica" style="font-weight:400">— ${esc(a.dica)}</span>` : ''}${fx ? ` · 📌 fixada: ${esc((a.tipos[fx.tipo] || fx.tipo) + ' ' + (C.REGIOES_SS[fx.regiao] || fx.regiao || ''))} <button type="button" class="btn mini" data-soltar="${campo}">soltar</button>` : ''}</label>
+                <div style="display:flex;gap:6px;flex-wrap:wrap">${[0, 1, 2].map(n => `<select class="campo" data-campo="${campo}" data-n="${n}" style="flex:1;min-width:170px" aria-label="${esc(a.rotulo)} opção ${n + 1}">
+                  ${opcoesDe(campo, alvo).map(([v, r]) => `<option value="${esc(v)}" ${((e[campo] || [])[n] || '') === v ? 'selected' : ''}>${n + 1}ª: ${esc(r)}</option>`).join('')}</select>`).join('')}</div></div>`;
+              }).join('')}
+              <div class="cheio" style="margin-top:6px"><label class="rot">⚙️ No app (ajustes da imagem)</label>
+                <div style="display:flex;gap:6px;flex-wrap:wrap">
+                  ${[['fundoImagem', 'Fundo do topo', [['', '(sem mudar)'], ['capa', '🖼️ capa'], ['banner', '🎞️ banner (se tiver)']]],
+                     ['posFundo', 'Altura da imagem no fundo', [['', '(sem mudar)'], ['0', 'topo'], ['25', '25%'], ['50', 'meio'], ['75', '75%'], ['100', 'base']]],
+                     ['bannerSkin', 'Skin do banner', [['', '(sem mudar)'], ...C.SKINS_BANNER.map(x => [x, x])]],
+                     ['bannerFx', 'Efeito do banner', [['', '(sem mudar)'], ...C.FX_BANNER.map(x => [x, x])]]].map(([k, rot, ops]) => {
+                      const v = appAtual()[k]; const vs = v == null ? '' : String(v);
+                      return `<label style="flex:1;min-width:150px;font-size:12px">${esc(rot)}<select class="campo" data-app="${k}">${ops.map(([ov, or]) => `<option value="${esc(ov)}" ${ov === vs ? 'selected' : ''}>${esc(or)}</option>`).join('')}</select></label>`;
+                  }).join('')}
+                </div>
+                <div class="dica" style="margin-top:4px">${alvo === 'console' ? 'Vale para os jogos deste console que não têm ajuste próprio (o build aplica).' : 'Grava direto nos jogos (passa por cima do console).'}</div></div>
+            </div>
+            <div class="dica" style="margin-top:6px">Até 3 opções em ordem: o robô usa a 1ª que o jogo tiver; sem nenhuma, não põe essa arte (fica a que já tem, como a do SteamGridDB). ${alvo === 'jogo' ? 'Clicar numa miniatura <b>fixa</b> aquela arte neste jogo.' : 'Clicar numa miniatura a coloca como 1ª opção.'} Borda verde = o que o robô pegaria. Artes que você pôs à mão nunca são trocadas.</div>
+            <div id="e-artes" style="margin-top:8px"></div>
+            ${salvoMsg ? `<div class="aviso-inline" style="margin-top:10px;padding:10px 12px;border-radius:10px;border:1px solid rgba(46,230,166,.45);background:rgba(46,230,166,.08)">${esc(salvoMsg)}</div>` : ''}
+            <div class="caixa-erros" id="e-erros"></div>
+            <div class="linha-acoes">
+              <button class="btn" id="e-preset" title="Capa 2D, logo PNG transparente, cartucho, caixa 3D e tela de prévia (mix) na região da ROM · banner fanart e vídeo completo mundiais · fundo do topo = banner. Preenche e já salva em: ${alvo === 'console' ? 'todos do console' : alvo === 'grupo' ? 'os marcados' : 'este jogo'}">⭐ Padrão Cartoonzine (1 clique)</button>
+              <button class="btn principal" id="e-salvar">${alvo === 'console' ? `Salvar para todos de ${esc(nomeConsole(atual))}` : alvo === 'grupo' ? `Salvar nos ${nSel} selecionados` : 'Salvar neste jogo'}</button>
+              <button class="btn fantasma" id="e-padrao" title="${alvo === 'console' ? 'Apaga o estilo deste console' : 'Tira o estilo próprio (volta a seguir o console)'}">${alvo === 'console' ? 'Voltar ao padrão' : 'Seguir o console'}</button>
+              <div class="espaco"></div>
+              <button class="btn ${lupa.on ? 'principal' : 'fantasma'}" id="e-lupa" title="Lupa: janela flutuante que mostra grande a arte em foco (passe o mouse ou use Tab) · tecla U">🔍 Lupa</button>
+              <button class="btn fantasma" id="e-fechar">Fechar</button>
+            </div>
+          </div>`;
+            ligar();
+            desenharArtes();
+        };
+        const appAtual = () => alvo === 'console' ? ((estilos[atual] || {}).app || {}) : alvo === 'jogo' ? (itemJogo || {}) : (itemGrupo || {});
+        const lerApp = () => {
+            const o = {};
+            $$('select[data-app]', fundo).forEach(x => { if (x.value !== '') o[x.dataset.app] = x.dataset.app === 'posFundo' ? +x.value : x.value; });
+            return o;
+        };
+        const mexerApp = (it, app) => {      // grupo / jogo: grava os ajustes no próprio jogo
+            for (const [k, v] of Object.entries(app)) {
+                if (k === 'fundoImagem') { if (v === 'banner') it.fundoImagem = 'banner'; else delete it.fundoImagem; }
+                else it[k] = v;
+            }
+        };
+        const lerSelects = () => {
+            const e = {};
+            for (const campo of Object.keys(C.ARTES_SS)) {
+                const v = $$(`select[data-campo="${campo}"]`, fundo).map(x => x.value).filter(Boolean);
+                if (v.length) e[campo] = v.slice(0, v.indexOf('-') >= 0 ? v.indexOf('-') + 1 : 3);
+            }
+            return e;
+        };
+        const itemDaTela = () => {      // como o robô veria o jogo de exemplo com o que está na tela
+            const base = Object.assign({}, itemJogo || {}, { console: atual });
+            if (alvo === 'console') return Object.assign(base, { _estiloArtes: Object.assign({}, C.ESTILOS_PADRAO[atual] || {}, lerSelects()), _artesFixas: base._artesFixas });
+            return Object.assign(base, { _estiloArtes: lerSelects() });
+        };
+        const estilosDaTela = () => alvo === 'console' ? Object.assign({}, estilos, { [atual]: {} }) : estilos;
+        // 🔍 LUPA (igual à do Link Edit): janela flutuante, arrasta pelo topo e redimensiona no canto; mostra grande a arte em foco
+        const GUARDA_LUPA_E = 'cz-lupa-estilo';
+        const lupa = (() => { try { return Object.assign({ on: false, x: 0, y: 0, w: 380, h: 520 }, JSON.parse(localStorage.getItem(GUARDA_LUPA_E) || '{}')); } catch (e) { return { on: false, x: 0, y: 0, w: 380, h: 520 }; } })();
+        const guardarLupaE = () => { try { localStorage.setItem(GUARDA_LUPA_E, JSON.stringify(lupa)); } catch (e) { /* */ } };
+        let lupaMidia = null;
+        const lupaJanela = () => {
+            let el = document.getElementById('cz-lupa-estilo');
+            if (el) return el;
+            el = document.createElement('div'); el.id = 'cz-lupa-estilo'; el.className = 'cz-lupa';
+            el.innerHTML = `<div class="cz-lupa-topo" title="Arraste para mover"><b>🔍 Lupa</b><div class="cz-lupa-modos"></div><button class="cz-lupa-x" title="Fechar (U)">✕</button></div>
+              <div class="cz-lupa-img"><img alt="" referrerpolicy="no-referrer"><video muted loop playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain" hidden></video><span class="cz-lupa-sem"></span></div>
+              <div class="cz-lupa-pe"><b class="cz-lupa-nome"></b><small class="cz-lupa-meta"></small></div>`;
+            document.body.appendChild(el);
+            const vw = window.innerWidth, vh = window.innerHeight;
+            if (!lupa.x && !lupa.y) { lupa.x = 24; lupa.y = 90; }
+            Object.assign(el.style, { left: Math.max(0, Math.min(vw - 160, lupa.x)) + 'px', top: Math.max(0, Math.min(vh - 80, lupa.y)) + 'px', width: lupa.w + 'px', height: lupa.h + 'px' });
+            el.querySelector('.cz-lupa-x').onclick = () => alternarLupaE(false);
+            const topo = el.querySelector('.cz-lupa-topo');
+            topo.addEventListener('pointerdown', (e) => {
+                if (e.target.closest('button')) return;
+                e.preventDefault();
+                const x0 = e.clientX - el.offsetLeft, y0 = e.clientY - el.offsetTop;
+                const mover = (ev) => { el.style.left = Math.max(0, Math.min(window.innerWidth - 80, ev.clientX - x0)) + 'px'; el.style.top = Math.max(0, Math.min(window.innerHeight - 40, ev.clientY - y0)) + 'px'; };
+                const fim = () => { window.removeEventListener('pointermove', mover); window.removeEventListener('pointerup', fim); lupa.x = el.offsetLeft; lupa.y = el.offsetTop; guardarLupaE(); };
+                window.addEventListener('pointermove', mover); window.addEventListener('pointerup', fim);
+            });
+            if (window.ResizeObserver) new ResizeObserver(() => { if (el.offsetWidth > 50) { lupa.w = el.offsetWidth; lupa.h = el.offsetHeight; guardarLupaE(); } }).observe(el);
+            return el;
+        };
+        const atualizarLupaE = (m, rotulo) => {
+            if (m !== undefined) lupaMidia = m ? { m, rotulo } : null;
+            if (!lupa.on) return;
+            const el = lupaJanela(), img = el.querySelector('img'), vid = el.querySelector('video'), sem = el.querySelector('.cz-lupa-sem');
+            if (!lupaMidia) { img.hidden = true; vid.hidden = true; vid.removeAttribute('src'); sem.textContent = jeuPrevia ? 'Passe o mouse numa arte' : 'Clique em 👁 Ver artes'; el.querySelector('.cz-lupa-nome').textContent = ''; el.querySelector('.cz-lupa-meta').textContent = ''; return; }
+            const md = lupaMidia.m;
+            sem.textContent = '';
+            if (/^video/.test(md.type)) {
+                img.hidden = true; vid.hidden = false;
+                if (vid.getAttribute('src') !== md.url) { vid.src = md.url; vid.play().catch(() => {}); }
+            } else {
+                vid.hidden = true; vid.pause(); vid.removeAttribute('src');
+                let u = md.url; try { const x = new URL(md.url); x.searchParams.set('maxwidth', '1280'); x.searchParams.set('maxheight', '1280'); u = x.toString(); } catch (e) { /* */ }
+                img.hidden = false; if (img.getAttribute('src') !== u) img.src = u;
+                img.onerror = () => { img.hidden = true; sem.textContent = 'a imagem não abriu'; };
+            }
+            el.querySelector('.cz-lupa-nome').textContent = lupaMidia.rotulo;
+            el.querySelector('.cz-lupa-meta').textContent = ((itemJogo && itemJogo.nome) || '') + (md.resolution ? ' · ' + md.resolution : '');
+        };
+        const alternarLupaE = (on) => {
+            lupa.on = on == null ? !lupa.on : on; guardarLupaE();
+            if (!lupa.on) { const el = document.getElementById('cz-lupa-estilo'); if (el) el.remove(); }
+            else atualizarLupaE();
+            const b = $('#e-lupa', fundo); if (b) { b.classList.toggle('principal', lupa.on); b.classList.toggle('fantasma', !lupa.on); }
+        };
+        const desenharArtes = () => {
+            const box = $('#e-artes', fundo);
+            if (!box || !jeuPrevia) { if (box) box.innerHTML = ''; return; }
+            const escolha = C.midiasDoJogo(jeuPrevia, estilosDaTela(), itemDaTela());
+            const fixas = (alvo === 'jogo' && itemJogo && itemJogo._artesFixas) || {};
+            const mini = (u, w, h) => { try { const x = new URL(u); x.searchParams.set('maxwidth', w); x.searchParams.set('maxheight', h); return x.toString(); } catch (er) { return u; } };
+            box.innerHTML = Object.entries(C.ARTES_SS).map(([campo, a]) => {
+                const ms = (jeuPrevia.medias || []).filter(m => a.tipos[m.type] && m.url);
+                if (!ms.length) return `<div class="rot" style="margin-top:10px">${esc(a.rotulo)}</div><div class="dica">nenhuma no ScreenScraper</div>`;
+                const alto = campo === 'capa' ? 120 : 70;
+                return `<div class="rot" style="margin-top:10px">${esc(a.rotulo)}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${ms.map((m, k) => {
+                    const ok = escolha[campo] && escolha[campo].url === m.url;
+                    const fx = fixas[campo] && ((fixas[campo].md5 && fixas[campo].md5 === m.md5) || (!fixas[campo].md5 && fixas[campo].tipo === m.type && (fixas[campo].regiao || 'wor') === (m.region || 'wor')));
+                    const img = /^video/.test(m.type) ? `<div style="height:${alto}px;width:100px;display:flex;align-items:center;justify-content:center;font-size:28px">▶</div>`
+                        : `<img src="${esc(mini(m.url, 300, 300))}" alt="" loading="lazy" referrerpolicy="no-referrer" style="height:${alto}px;max-width:220px;object-fit:contain;display:block">`;
+                    return `<button type="button" class="btn" data-arte="${esc(campo)}" data-k="${k}" title="${esc(a.tipos[m.type] + ' · ' + (C.REGIOES_SS[m.region || 'wor'] || m.region))}" style="padding:4px;flex-direction:column;height:auto;${ok ? 'outline:3px solid #22c55e;' : ''}">${img}<span style="font-size:11px">${fx ? '📌 ' : ''}${esc(a.tipos[m.type])} · ${esc(C.REGIOES_SS[m.region || 'wor'] || m.region || '')}</span></button>`;
+                }).join('')}</div>`;
+            }).join('');
+            $$('[data-arte]', box).forEach(b => {
+                const ver = () => { const campo = b.dataset.arte; const m = (jeuPrevia.medias || []).filter(x => C.ARTES_SS[campo].tipos[x.type] && x.url)[+b.dataset.k]; if (m) atualizarLupaE(m, C.ARTES_SS[campo].rotulo + ' · ' + b.title); };
+                b.addEventListener('mouseenter', ver); b.addEventListener('focus', ver);
+            });
+            $$('[data-arte]', box).forEach(b => b.onclick = () => {
+                const campo = b.dataset.arte;
+                const m = (jeuPrevia.medias || []).filter(x => C.ARTES_SS[campo].tipos[x.type] && x.url)[+b.dataset.k];
+                if (!m) return;
+                if (alvo === 'jogo' && itemJogo) {     // 📌 fixa a arte exata neste jogo (sem URL: tipo, região e md5)
+                    itemJogo._artesFixas = Object.assign({}, itemJogo._artesFixas || {}, { [campo]: { tipo: m.type, regiao: m.region || 'wor', md5: m.md5 || '' } });
+                    desenhar();
+                } else {
+                    const sel = $(`select[data-campo="${campo}"][data-n="0"]`, fundo);
+                    if (sel) { sel.value = m.type + ':' + (m.region || 'wor'); desenharArtes(); }
+                }
+            });
+        };
+        const carregarJogo = async (verArtes) => {
+            itemJogo = jogo ? await estado.repo.ler(jogo).catch(() => null) : null;
+            if (!verArtes) return;
+            const box = $('#e-artes', fundo), bt = $('#e-ver', fundo);
+            const ss = chaves().screenscraper;
+            if (!ss || !ss.dev) { box.innerHTML = '<div class="dica">Preencha o ScreenScraper em 🔑 Chaves (Dev ID, Dev password, usuário e senha) para ver as artes aqui.</div>'; return; }
+            if (bt) { bt.disabled = true; bt.textContent = 'Buscando…'; }
+            try {
+                const it = itemJogo || {};
+                jeuPrevia = it._ssId > 0 ? await C.jeuPorIdScreenScraper(it._ssId, ss, fetchExterno) : await C.buscarJogoScreenScraper(it.nome, ss, fetchExterno, atual);
+                if (!jeuPrevia) box.innerHTML = '<div class="dica">Esse jogo não foi encontrado no ScreenScraper. Tente outro.</div>';
+                else desenhar();
+            } catch (er) { box.innerHTML = `<div class="dica">Não deu: ${esc(er.message)}</div>`; }
+            finally { const b2 = $('#e-ver', fundo); if (b2) { b2.disabled = false; b2.textContent = '👁 Ver artes'; } }
+        };
+        const salvarEstilos = (msg, btn) => gravar([{ caminho: ARQ_ESTILOS, conteudo: JSON.stringify(estilos, null, 2) + '\n' }], msg, btn, { quieto: true });
+        const salvarItens = async (caminhos, mexer, msg, btn) => {
+            const mud = [];
+            for (const c of caminhos) { const it = c === jogo && itemJogo ? Object.assign({}, itemJogo) : await estado.repo.ler(c); mexer(it); mud.push({ caminho: c, conteudo: C.serializar(it) }); }
+            await gravar(mud, msg, btn, { quieto: true });
+        };
+        const filtradosGrupo = () => { const b = C.normText(buscaGrupo || ''); return jogosDoConsole().filter(i => !b || C.normText(i.nome || '').includes(b)); };
+        const desenharListaGrupo = () => {
+            const box = $('#e-g-lista', fundo);
+            if (!box) return;
+            const fs = filtradosGrupo();
+            box.innerHTML = fs.slice(0, 400).map(i => `<label style="display:flex;gap:8px;align-items:center;padding:3px 0;cursor:pointer"><input type="checkbox" data-g="${esc(i.caminho)}" ${grupoSel.has(i.caminho) ? 'checked' : ''}> ${esc(i.nome || i.caminho)}</label>`).join('')
+                + (fs.length > 400 ? `<div class="dica">… e mais ${fs.length - 400}: filtre pelo nome</div>` : '') + (!fs.length ? '<div class="dica">Nenhum jogo com esse nome.</div>' : '');
+            $$('[data-g]', box).forEach(cb => cb.onchange = () => { if (cb.checked) grupoSel.add(cb.dataset.g); else grupoSel.delete(cb.dataset.g); contarGrupo(); });
+        };
+        const contarGrupo = () => {
+            const n = selDoConsole().length;
+            $$('.e-nsel', fundo).forEach(x => { x.textContent = n; });
+            const bs = $('#e-salvar', fundo); if (bs && alvo === 'grupo') bs.textContent = `Salvar nos ${n} selecionados`;
+            const sj = $('#e-jogo', fundo);     // "ver artes" só entre os marcados
+            if (sj && alvo === 'grupo') { const l = listaJogos(); sj.innerHTML = l.slice(0, 600).map(i => `<option value="${esc(i.caminho)}" ${i.caminho === jogo ? 'selected' : ''}>${esc(i.nome || i.caminho)}</option>`).join(''); if (!l.some(i => i.caminho === jogo)) jogo = (l[0] || {}).caminho || ''; }
+        };
+        const ligar = () => {
+            $('#e-console', fundo).onchange = async ev => { atual = ev.target.value; jogo = ''; itemJogo = null; jeuPrevia = null; salvoMsg = ''; if (alvo === 'grupo' && !selDoConsole().length) alvo = 'console'; if (alvo === 'grupo') await carregarGrupo(); desenhar(); };
+            $$('[data-alvo]', fundo).forEach(b => b.onclick = async () => { alvo = b.dataset.alvo; salvoMsg = ''; jeuPrevia = null; if (alvo === 'grupo') await carregarGrupo(); if (alvo === 'jogo' && !itemJogo) await carregarJogo(false); desenhar(); });
+            const sj = $('#e-jogo', fundo);
+            if (sj) sj.onchange = async ev => { jogo = ev.target.value; jeuPrevia = null; await carregarJogo(false); desenhar(); };
+            const bv = $('#e-ver', fundo);
+            if (bv) bv.onclick = () => { if (!jogo) { const b = $('#e-artes', fundo); if (b) b.innerHTML = '<div class="dica">Marque pelo menos um jogo na lista acima.</div>'; return; } carregarJogo(true); };
+            $$('select[data-campo]', fundo).forEach(x => x.addEventListener('change', desenharArtes));
+            $$('[data-soltar]', fundo).forEach(b => b.onclick = () => { if (itemJogo && itemJogo._artesFixas) { delete itemJogo._artesFixas[b.dataset.soltar]; desenhar(); } });
+            $('#e-fechar', fundo).onclick = fechar;
+            $('#e-lupa', fundo).onclick = () => alternarLupaE();
+            $('#e-preset', fundo).onclick = () => {      // ⭐ preenche tudo com o padrão e salva no alvo escolhido
+                const P = C.PRESET_CARTOONZINE;
+                for (const campo of Object.keys(C.ARTES_SS)) {
+                    const v = P[campo] || [];
+                    $$(`select[data-campo="${campo}"]`, fundo).forEach((sel, n) => { sel.value = v[n] || ''; if (sel.value !== (v[n] || '')) sel.value = ''; });
+                }
+                $$('select[data-app]', fundo).forEach(sel => { const v = P.app[sel.dataset.app]; sel.value = v == null ? '' : String(v); });
+                desenharArtes();
+                $('#e-salvar', fundo).click();
+            };
+            const bg = $('#e-busca-g', fundo);
+            if (bg) {
+                bg.oninput = () => { buscaGrupo = bg.value; desenharListaGrupo(); };
+                $('#e-g-todos', fundo).onclick = () => { filtradosGrupo().forEach(i => grupoSel.add(i.caminho)); desenharListaGrupo(); contarGrupo(); };
+                $('#e-g-nenhum', fundo).onclick = () => { selDoConsole().forEach(c => grupoSel.delete(c)); desenharListaGrupo(); contarGrupo(); };
+                desenharListaGrupo();
+            }
+            const agora = new Date().toISOString();
+            $('#e-salvar', fundo).onclick = async ev => {
+                const btn = ev.currentTarget, e = lerSelects();
+                try {
+                    if (alvo === 'console') {
+                        const app = lerApp(), antes = estilos[atual] || {};
+                        const mudouArtes = JSON.stringify(Object.keys(C.ARTES_SS).map(k => e[k] || null)) !== JSON.stringify(Object.keys(C.ARTES_SS).map(k => antes[k] || null));
+                        estilos[atual] = Object.assign({ versao: mudouArtes || !antes.versao ? agora : antes.versao }, e, Object.keys(app).length ? { app } : {});
+                        await salvarEstilos(`Studio: estilo das artes de ${atual}`, btn);
+                        salvoMsg = `✅ Estilo de ${nomeConsole(atual)} salvo (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada (workflow ou 05:17).`;
+                    } else if (alvo === 'grupo') {
+                        const cs = selDoConsole();
+                        if (!cs.length) { salvoMsg = ''; const er = $('#e-erros', fundo); er.textContent = 'Marque pelo menos um jogo na lista do grupo.'; er.style.display = 'block'; return; }
+                        const app = lerApp();
+                        await salvarItens(cs, it => { if (Object.keys(e).length) it._estiloArtes = e; else delete it._estiloArtes; it._estiloArtesEm = agora; mexerApp(it, app); }, `Studio: estilo das artes em ${cs.length} jogos de ${atual}`, btn);
+                        itemGrupo = Object.assign({}, itemGrupo || {}, { _estiloArtes: e }); mexerApp(itemGrupo, app);
+                        salvoMsg = `✅ Estilo salvo nos ${cs.length} jogos selecionados (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada.`;
+                    } else {
+                        if (!jogo) return;
+                        const fixas = (itemJogo && itemJogo._artesFixas) || {}, appJ = lerApp();
+                        await salvarItens([jogo], it => {
+                            if (Object.keys(e).length) it._estiloArtes = e; else delete it._estiloArtes;
+                            if (Object.keys(fixas).length) it._artesFixas = fixas; else delete it._artesFixas;
+                            it._estiloArtesEm = agora;
+                            mexerApp(it, appJ);
+                        }, `Studio: artes escolhidas para ${(itemJogo && itemJogo.nome) || jogo}`, btn);
+                        itemJogo = await estado.repo.ler(jogo).catch(() => itemJogo);
+                        salvoMsg = `✅ Artes de ${(itemJogo && itemJogo.nome) || 'este jogo'} salvas (${new Date().toLocaleTimeString().slice(0, 5)}). O robô aplica na próxima rodada.`;
+                    }
+                    desenhar();
+                } catch (er) { /* gravar já avisou */ }
+            };
+            $('#e-padrao', fundo).onclick = async ev => {
+                const btn = ev.currentTarget, agora2 = new Date().toISOString();
+                try {
+                    if (alvo === 'console') {
+                        if (!estilos[atual]) { aviso('Este console já está no padrão.', ''); return; }
+                        delete estilos[atual];
+                        await salvarEstilos(`Studio: estilo das artes de ${atual} volta ao padrão`, btn);
+                    } else {
+                        const cs = alvo === 'grupo' ? selDoConsole() : [jogo].filter(Boolean);
+                        if (!cs.length) return;
+                        await salvarItens(cs, it => { delete it._estiloArtes; delete it._artesFixas; it._estiloArtesEm = agora2; }, `Studio: ${cs.length} jogos voltam a seguir o estilo do console`, btn);
+                        if (alvo === 'jogo') itemJogo = await estado.repo.ler(jogo).catch(() => null);
+                        if (alvo === 'grupo') itemGrupo = null;
+                    }
+                    salvoMsg = '✅ Pronto: voltou a seguir o ' + (alvo === 'console' ? 'padrão.' : 'estilo do console.');
+                    desenhar();
+                } catch (er) { /* gravar já avisou */ }
+            };
+        };
+        const fechar = () => { fundo.remove(); document.removeEventListener('keydown', teclas); const l = document.getElementById('cz-lupa-estilo'); if (l) l.remove(); };
+        const teclas = ev => {
+            if (ev.key === 'Escape') fechar();
+            else if ((ev.key === 'u' || ev.key === 'U') && !/^(INPUT|SELECT|TEXTAREA)$/.test((ev.target && ev.target.tagName) || '')) { ev.preventDefault(); alternarLupaE(); }
+        };
+        document.addEventListener('keydown', teclas);
+        fundo.addEventListener('mousedown', ev => { if (ev.target === fundo) fechar(); });
+        if (alvo === 'grupo') await carregarGrupo();
+        desenhar();
+        document.body.appendChild(fundo);
+        if (lupa.on) atualizarLupaE(null);
+    }
+
     function abrirMassa(col, caminhos) {
         if (!caminhos.length) return;
         const campos = camposMassa(col);
@@ -647,10 +1093,16 @@
             <h2 id="m-titulo">Mudar ${caminhos.length} ${caminhos.length === 1 ? 'item' : 'itens'} de uma vez</h2>
             <div class="caminho">${esc(col.nome)} · só o que você escolher muda; o resto de cada item fica como está</div>
             <form class="form" id="m-form" style="margin-top:16px" novalidate>
-              ${campos.map(c => `<div class="cheio"><label class="rot" for="m-${c.k}">${esc(c.rotulo)}</label>
+              ${campos.map(c => c.livre ? `<div class="cheio"><label class="rot" for="m-${c.k}">${esc(c.rotulo)}</label>
+                <input class="campo" id="m-${c.k}" data-k="${esc(c.k)}" list="m-${c.k}-l" placeholder="— não mudar — (digite ou escolha · (apagar) tira)"><datalist id="m-${c.k}-l"><option value="(apagar)">${c.opcoes.map(([v]) => `<option value="${esc(v)}">`).join('')}</datalist></div>` : `<div class="cheio"><label class="rot" for="m-${c.k}">${esc(c.rotulo)}</label>
                 <select class="campo" id="m-${c.k}" data-k="${esc(c.k)}"><option value="${NAO_MUDAR}">— não mudar —</option>${c.opcoes.map(([v, r]) => `<option value="${esc(v)}">${esc(r)}</option>`).join('')}</select></div>`).join('')}
               ${col.tipo === 'jogo' ? `<div class="cheio dica">Jogo web só é publicado com licença <b>livre</b>, <b>autorizada</b> ou <b>precisa-original</b>. Os que não puderem ficam como rascunho e aparecem no resumo.</div>` : ''}
             </form>
+            ${col.tipo === 'jogo' ? `<details class="m-fonte" style="margin-top:14px"><summary class="rot" style="cursor:pointer">🔗 Trocar a fonte dos links (outra coleção do archive.org)</summary>
+              <div class="dica" style="margin:6px 0 8px">Cole o link ou o nome da coleção nova. Cada jogo procura o arquivo de mesmo nome lá (com ou sem a região: USA/US, Europe/EU…). Capa, nome e dados ficam; só o link muda. Coleção com cadeado 🔒 é recusada.</div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap"><input class="campo" id="m-fonte" placeholder="https://archive.org/details/nova-colecao  ou  nova-colecao" style="flex:1;min-width:240px">
+              <button type="button" class="btn" id="m-fonte-ir">Procurar e trocar</button></div>
+              <div class="dica" id="m-fonte-res" style="margin-top:8px"></div></details>` : ''}
             <div class="caixa-erros" id="m-erros"></div>
             <div class="linha-acoes">
               <button class="btn principal" id="m-aplicar">Aplicar em ${caminhos.length}</button>
@@ -670,9 +1122,12 @@
         const selLic = $('#m-licenca', fundo), selSit = $('#m-_situacao', fundo);
         if (selLic) selLic.addEventListener('change', () => { if (['livre', 'autorizada', 'precisa-original'].includes(selLic.value) && selSit.value === NAO_MUDAR) selSit.value = 'publicar'; });
         $('select', fundo)?.focus();
+        const btFonte = $('#m-fonte-ir', fundo);
+        if (btFonte) btFonte.onclick = () => trocarFonteArchive(col, caminhos, fundo, fechar);
         $('#m-aplicar', fundo).onclick = async () => {
             const escolhas = {};
             $$('select[data-k]', fundo).forEach(s => { if (s.value !== NAO_MUDAR) escolhas[s.dataset.k] = s.value; });
+            $$('input[data-k]', fundo).forEach(s => { const v = s.value.trim(); if (v) escolhas[s.dataset.k] = v === '(apagar)' ? '' : v; });
             if (!Object.keys(escolhas).length) { $('#m-erros', fundo).innerHTML = 'Escolha pelo menos uma mudança.'; $('#m-erros', fundo).style.display = 'block'; return; }
             const btn = $('#m-aplicar', fundo);
             try {
@@ -699,6 +1154,43 @@
     }
 
     /** Aplica as escolhas e devolve as mudanças (sem gravar). Exposto para os testes. */
+    // 🔗 troca o link dos jogos selecionados pelo arquivo de mesmo nome em outra coleção do archive.org
+    async function trocarFonteArchive(col, caminhos, fundo, fechar) {
+        const ent = $('#m-fonte', fundo).value.trim(), res = $('#m-fonte-res', fundo), btn = $('#m-fonte-ir', fundo);
+        const id = C.idDoArchive(ent) || (/^[\w.-]+$/.test(ent) ? ent : '');
+        if (!id) { res.textContent = 'Cole o link ou o nome (identificador) da coleção do archive.org.'; return; }
+        btn.disabled = true; btn.textContent = 'Abrindo a coleção…';
+        try {
+            const r = await fetchExterno('https://archive.org/metadata/' + encodeURIComponent(id));
+            if (!r.ok) throw new Error('o archive.org respondeu ' + r.status);
+            const meta = await r.json();
+            if (!meta || !meta.metadata) throw new Error('"' + id + '" não existe no archive.org');
+            const pasta = C.pastaDoArchive(ent);
+            const rs = C.restricaoArchive(meta, pasta);
+            if (rs.restrito) throw new Error('🔒 essa coleção também é RESTRITA (pede login) — os jogos não abririam no app');
+            const brutos = [];
+            for (let i = 0; i < caminhos.length; i++) { btn.textContent = `Lendo ${i + 1}/${caminhos.length}…`; brutos.push(await estado.repo.ler(caminhos[i])); }
+            const pares = C.parearArquivosArchive(brutos, meta, id, { pasta });
+            const mudancas = [], sem = [];
+            let exatos = 0;
+            pares.forEach((p, i) => {
+                const b = brutos[i];
+                if (!p) { sem.push(b.nome || caminhos[i]); return; }
+                if ((b.links || [])[0] === p.link) return;
+                if (p.jeito === 'exato') exatos++;
+                const novo = Object.assign({}, b, { links: [p.link], _romArquivo: p.arquivo.split('/').pop() });
+                mudancas.push({ caminho: caminhos[i], conteudo: C.serializar(novo) });
+            });
+            if (!mudancas.length) { res.innerHTML = esc(`Nenhum jogo achou o arquivo nessa coleção (${sem.length} sem par).`); return; }
+            if (!confirm(`Achei ${mudancas.length} de ${caminhos.length} jogos na coleção "${id}" (${exatos} com o nome idêntico, ${mudancas.length - exatos} pelo nome sem a região).\n${sem.length ? sem.length + ' ficam com o link antigo.\n' : ''}\nTrocar os links agora?`)) { res.textContent = 'Cancelado.'; return; }
+            btn.textContent = 'Salvando…';
+            await gravar(mudancas, `Studio: ${mudancas.length} jogos em ${col.nome} trocaram de fonte (archive.org/${id})`, btn);
+            fechar(); estado.sel.clear(); estado.selecionando = false; desenharArea();
+            aviso(`🔗 ${mudancas.length} jogos com link novo${sem.length ? ` · ${sem.length} sem par na coleção nova (continuam com o link antigo)` : ''}.`, sem.length ? '' : 'ok');
+        } catch (e) { res.innerHTML = esc('Não deu: ' + e.message); }
+        finally { if (btn.isConnected) { btn.disabled = false; btn.textContent = 'Procurar e trocar'; } }
+    }
+
     async function aplicarMassa(col, caminhos, escolhas, progresso) {
         const lidos = new Array(caminhos.length);
         let feitos = 0, prox = 0;
@@ -770,6 +1262,7 @@
             case 'bool':
                 return `<div><label class="check"><input type="checkbox" id="${id}" data-k="${c.k}" ${valor ? 'checked' : ''}> ${esc(c.rotulo)}</label>${dica}</div>`;
             case 'escolha': {
+                if (c.opcoesDe === 'marcas') marcasEmUso();
                 const ops = c.opcoes ? c.opcoes.map(v => ({ v, r: v || '—' })) : C.opcoesDe(c.opcoesDe, estado.config, colecaoAtual());
                 if (c.livre) {
                     return `<div>${rot}<input class="campo" id="${id}" data-k="${c.k}" list="${id}-l" value="${esc(valor || '')}">
@@ -899,6 +1392,8 @@
               ${temps.map((t, ti) => `
                 <div class="temporada">
                   <header><b>Temporada <input class="campo" style="width:70px;display:inline-block;padding:4px 8px" type="number" value="${t.numero}" data-tnum="${ti}" aria-label="Número da temporada"></b>
+                    ${t.capa ? `<img src="${esc(t.capa)}" alt="" style="width:30px;height:44px;object-fit:cover;border-radius:4px;vertical-align:middle" onerror="this.style.display='none'">` : ''}
+                    <input class="campo" style="width:220px;display:inline-block;padding:4px 8px" value="${esc(t.capa || '')}" placeholder="🖼 Capa da temporada (opcional)" data-tcapa="${ti}" aria-label="Capa da temporada" title="Imagem vertical da temporada. Vazio = o ✨ Preencher automaticamente busca no TMDB; sem capa, o app usa a da série">
                     <button type="button" class="btn mini" data-addep="${ti}">+ Episódio</button>
                     <button type="button" class="btn mini perigo" data-deltemp="${ti}">Remover</button></header>
                   ${t.episodios.map((e, ei) => `
@@ -912,6 +1407,12 @@
               <div class="linha-acoes" style="margin-top:10px">
                 <button type="button" class="btn mini" id="add-temp">+ Temporada</button>
                 <button type="button" class="btn mini" id="colar-eps">📋 Colar vários episódios</button>
+                <button type="button" class="btn mini" id="pasta-eps" title="Link de uma PASTA do archive.org (…/download/item/Temporada 2/): vira uma temporada com todos os episódios dela">📂 Temporada por pasta (archive.org)</button>
+              </div>
+              <div id="pasta-box" hidden style="margin-top:10px">
+                <textarea class="campo" id="pasta-txt" rows="3" placeholder="Cole o link de cada pasta, um por linha. Ex.:&#10;https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2001/&#10;https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/"></textarea>
+                <div class="dica">Cada pasta vira uma temporada. O número sai do nome da pasta (Parte 02 → temporada 2, Temporada 3 → 3); sem número, entra depois da última. O link do item inteiro também serve: as pastas numeradas viram as temporadas.</div>
+                <div class="linha-acoes"><button type="button" class="btn mini principal" id="pasta-ok">Importar temporada(s)</button></div>
               </div>
               <div id="colar-box" hidden style="margin-top:10px">
                 <textarea class="campo" id="colar-txt" rows="5" placeholder="Cole links (um por linha), mensagens do @CZStreamBot ou 'Nome S01E03 | link'. Temporada/episódio saem do nome do arquivo; sem número, entram em ordem."></textarea>
@@ -919,6 +1420,7 @@
               </div>`;
             const sync = () => {
                 $$('[data-tnum]', box).forEach(i => { temps[+i.dataset.tnum].numero = parseInt(i.value, 10) || 1; });
+                $$('[data-tcapa]', box).forEach(i => { const v = i.value.trim(); if (v) temps[+i.dataset.tcapa].capa = v; else delete temps[+i.dataset.tcapa].capa; });
                 $$('[data-en]', box).forEach(i => { const [a, b] = i.dataset.en.split(':'); temps[a].episodios[b].numero = parseInt(i.value, 10) || 1; });
                 $$('[data-et]', box).forEach(i => { const [a, b] = i.dataset.et.split(':'); const v = i.value.trim(); if (v) temps[a].episodios[b].titulo = v; else delete temps[a].episodios[b].titulo; });
                 $$('[data-el]', box).forEach(i => { const [a, b] = i.dataset.el.split(':'); temps[a].episodios[b].links = i.value.split(/\s+/).filter(Boolean); });
@@ -937,6 +1439,31 @@
             $$('[data-delep]', box).forEach(b => b.onclick = () => { sync(); const [a, i] = b.dataset.delep.split(':'); temps[a].episodios.splice(i, 1); desenhar(); });
             $('#add-temp', box).onclick = () => { sync(); temps.push({ numero: temps.reduce((m, t) => Math.max(m, t.numero), 0) + 1, episodios: [] }); desenhar(); };
             $('#colar-eps', box).onclick = () => { $('#colar-box', box).hidden = false; $('#colar-txt', box).focus(); };
+            $('#pasta-eps', box).onclick = () => { $('#pasta-box', box).hidden = false; $('#pasta-txt', box).focus(); };
+            $('#pasta-ok', box).onclick = async () => {
+                sync();
+                const links = $('#pasta-txt', box).value.split(/\s*\n\s*/).map(x => x.trim()).filter(u => C.idDoArchive(u));
+                if (!links.length) { aviso('Cole o link de uma pasta do archive.org (…/download/<item>/<pasta>/).', 'ruim'); return; }
+                const bt = $('#pasta-ok', box); bt.disabled = true; bt.textContent = 'Importando…';
+                const feitos = [];
+                try {
+                    for (const u of links) {
+                        const pasta = C.pastaDoArchive(u);
+                        let tn = pasta ? C.temporadaDaPasta(pasta) : null;
+                        // pasta sem número: depois da última temporada (a mesma pasta de novo só completa: link repetido não entra)
+                        if (pasta && !tn) tn = temps.filter(t => t.episodios.length).reduce((m, t) => Math.max(m, t.numero), 0) + 1;
+                        const it = await C.importarArchive(u, fetchExterno, pasta ? { pasta, temporada: tn } : {});
+                        const novas = it.temporadas && it.temporadas.length ? it.temporadas
+                            : (it.links && it.links.length ? [{ numero: tn || 1, episodios: [{ numero: 1, links: it.links }] }] : []);
+                        if (!novas.length) { feitos.push(`${pasta || u}: nenhum vídeo`); continue; }
+                        temps = C.mesclarItem({ temporadas: temps }, { temporadas: novas }).temporadas;
+                        novas.forEach(t => feitos.push(`T${t.numero}: ${t.episodios.length} ep.`));
+                    }
+                    temps.sort((a, b) => a.numero - b.numero);
+                    aviso('Importado do archive.org — ' + feitos.join(' · ') + '. Confira antes de salvar.', 'ok');
+                    desenhar();
+                } catch (e) { aviso('Não deu para importar: ' + e.message, 'ruim'); bt.disabled = false; bt.textContent = 'Importar temporada(s)'; }
+            };
             $('#colar-ok', box).onclick = () => {
                 sync();
                 const entradas = C.lerTextoColado($('#colar-txt', box).value);
@@ -996,11 +1523,218 @@
         };
         return `
             <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
+              <button type="button" class="btn mini principal" id="ed-ss" title="Abre ao lado as artes do ScreenScraper deste jogo: clique numa e ela entra no campo na hora">🎨 ScreenScraper manual</button>
               <a class="btn mini" style="text-decoration:none" href="${esc(ssUrl)}" target="_blank" rel="noopener" title="Abre a página do jogo no ScreenScraper (faça login lá para baixar as imagens)">🔎 ${item._ssId > 0 ? 'Ver no ScreenScraper' : 'Procurar no ScreenScraper'}</a>
               <a class="btn mini fantasma" style="text-decoration:none" href="https://github.com/${esc(repo)}/releases/tag/midia-jogos" target="_blank" rel="noopener" title="Tudo que o robô baixou do ScreenScraper — e onde você pode anexar imagens suas">📦 Arquivos baixados</a>
             </div>
             ${artes.length ? `<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:flex-start">${artes.map(mini).join('')}</div>` : ''}
             <div class="dica" style="margin-top:8px">Para trocar uma arte: baixe a imagem no ScreenScraper, anexe em "Arquivos baixados" (✏️ Edit → arraste o arquivo → Update release), copie o link do arquivo e cole no campo abaixo. O robô nunca troca um link que você pôs à mão.</div>`;
+    }
+    /**
+     * 🎨 ScreenScraper manual (editor do jogo): painel ao lado com as artes do jogo no ScreenScraper.
+     * Clicou numa imagem → o Studio baixa, guarda no repositório (midia/jogos/…) e põe o link no campo NA HORA
+     * (como colar um link). O link do ScreenScraper (tem senha) nunca é salvo. Vídeo, ou se o download falhar:
+     * a arte fica 📌 fixada no jogo e o robô baixa na próxima rodada.
+     */
+    const CAMPO_DO_FORM = { capa: 'capa', logo: 'bannerLogo', banner: 'banner', previa: 'previa', cartucho: 'cartucho', caixa3d: 'caixa3d', video: 'video' };
+    async function abrirPainelSS(fundo, form, item, col, caminho) {
+        let painel = $('.gaveta-ss', fundo);
+        if (painel) { painel.remove(); return; }
+        painel = document.createElement('div');
+        painel.className = 'gaveta gaveta-ss';
+        painel.innerHTML = `<h2>🎨 ScreenScraper</h2><div class="caminho">${esc(item.nome || '')}</div><div class="dica" style="margin:8px 0">Clique numa arte: ela entra no campo <b>na hora</b>; a imagem (e o vídeo) é guardada junto quando você Salvar (1 commit só; o vídeo demora um pouco mais). Borda verde = escolhida.</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px"><button type="button" class="btn principal" id="ss-tudo" title="Escolhe sozinho capa, logo, banner, tela de prévia, cartucho, caixa 3D e vídeo pelo 🎨 Estilo das artes do console">⚡ Colocar tudo (pelo estilo)</button></div><div id="ss-corpo"><div class="dica">Buscando no ScreenScraper…</div></div>
+            <div class="linha-acoes"><button type="button" class="btn fantasma" id="ss-fechar">Fechar o painel</button></div>`;
+        fundo.insertBefore(painel, fundo.firstChild);
+        $('#ss-fechar', painel).onclick = () => painel.remove();
+        const corpo = $('#ss-corpo', painel);
+        const ss = chaves().screenscraper;
+        if (!ss || !ss.dev) { corpo.innerHTML = '<div class="dica">Preencha o ScreenScraper em 🔑 Chaves (Dev ID, Dev password, usuário e senha).</div>'; return; }
+        let jeu = null;
+        try { jeu = item._ssId > 0 ? await C.jeuPorIdScreenScraper(item._ssId, ss, fetchExterno) : await C.buscarJogoScreenScraper(item.nome, ss, fetchExterno, item.console); }
+        catch (e) { corpo.innerHTML = `<div class="dica">Não deu: ${esc(e.message)}</div>`; return; }
+        if (!jeu) { corpo.innerHTML = '<div class="dica">Esse jogo não foi achado no ScreenScraper pelo nome. Confira o nome ou use "Ver no ScreenScraper".</div>'; return; }
+        const valorCampo = (campo) => { const el = $(`[data-k="${CAMPO_DO_FORM[campo]}"]`, form); return el ? el.value : ''; };
+        const mini = (u, w, h) => { try { const x = new URL(u); x.searchParams.set('maxwidth', w); x.searchParams.set('maxheight', h); return x.toString(); } catch (er) { return u; } };
+        const desenhar = () => {
+            corpo.innerHTML = Object.entries(C.ARTES_SS).map(([campo, a]) => {
+                const ms = (jeu.medias || []).filter(m => a.tipos[m.type] && m.url);
+                const atualMd5 = item['_ssMd5_' + campo];
+                if (!ms.length) return `<div class="rot" style="margin-top:12px">${esc(a.rotulo)}</div><div class="dica">nenhuma no ScreenScraper</div>`;
+                const alto = campo === 'capa' || campo === 'cartucho' || campo === 'caixa3d' ? 120 : 70;
+                return `<div class="rot" style="margin-top:12px">${esc(a.rotulo)}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${ms.map((m, k) => {
+                    const ok = (pend[campo] && pend[campo].m === m) || (!pend[campo] && atualMd5 && m.md5 === atualMd5);
+                    const img = /^video/.test(m.type) ? `<div style="height:${alto}px;width:100px;display:flex;align-items:center;justify-content:center;font-size:28px">▶</div>`
+                        : `<img src="${esc(mini(m.url, 300, 300))}" alt="" loading="lazy" referrerpolicy="no-referrer" style="height:${alto}px;max-width:200px;object-fit:contain;display:block">`;
+                    return `<button type="button" class="btn" data-c="${campo}" data-k="${k}" style="padding:4px;flex-direction:column;height:auto;${ok ? 'outline:3px solid #22c55e;' : ''}">${img}<span style="font-size:11px">${esc(a.tipos[m.type])} · ${esc(C.REGIOES_SS[m.region || 'wor'] || m.region || '')}</span></button>`;
+                }).join('')}</div>`;
+            }).join('') + '<div id="ss-msg" class="dica" style="margin-top:12px"></div>';
+            $$('[data-c]', corpo).forEach(b => b.onclick = () => escolher(b));
+        };
+        const msg = (t) => { const el = $('#ss-msg', corpo); if (el) el.textContent = t; };
+        const fixar = (campo, m, motivo) => {
+            item._artesFixas = Object.assign({}, item._artesFixas || {}, { [campo]: { tipo: m.type, regiao: m.region || 'wor', md5: m.md5 || '' } });
+            item._estiloArtesEm = new Date().toISOString();
+            msg(`📌 ${C.ARTES_SS[campo].rotulo}: ${motivo} Ficou fixada no jogo — salve, e o robô baixa essa arte na próxima rodada.`);
+        };
+        // ⚡ RÁPIDO: o clique só põe o link no campo (na hora) e começa a baixar em segundo plano;
+        //    as imagens vão para o GitHub junto com o jogo quando você clica em Salvar (um commit só).
+        const pend = fundo._ssPend || (fundo._ssPend = {});          // campo → { url, arq, p (Promise do base64), m } — sobrevive a fechar/abrir o painel
+        const modoGit = estado.repo && estado.repo.modo === 'github';
+        const baseArq = (caminho || ('conteudo/' + col.id + '/' + C.slugify(item.nome || 'jogo') + '.json')).replace(/^conteudo\//, '').replace(/\.json$/, '');
+        const baixar = async (campo, m) => {
+            const tam = campo === 'banner' || campo === 'previa' ? [1920, 1080] : campo === 'logo' ? [800, 400] : [600, 900];
+            const r = await fetchExterno(mini(m.url, tam[0], tam[1]));
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            const blob = await r.blob();
+            if (blob.size < 1024) throw new Error('veio vazio');
+            if (blob.size > 45 * 1024 * 1024) throw new Error('vídeo grande demais para o navegador (' + Math.round(blob.size / 1048576) + ' MB)');
+            return new Promise((ok, falha) => { const fr = new FileReader(); fr.onload = () => ok(String(fr.result).split(',')[1]); fr.onerror = falha; fr.readAsDataURL(blob); });
+        };
+        const aplicar = (campo, m, silencioso) => {
+            const el = $(`[data-k="${CAMPO_DO_FORM[campo]}"]`, form);
+            if (!el || !modoGit) { fixar(campo, m, 'neste modo o Studio não guarda arquivos.'); return false; }
+            const ehVideo = /^video/.test(m.type);
+            const ext = ehVideo ? 'mp4' : /png/i.test(m.format || '') ? 'png' : /jpe?g/i.test(m.format || '') ? 'jpg' : /webp/i.test(m.format || '') ? 'webp' : 'png';
+            const arq = `midia/jogos/${baseArq}--${campo}-${String(m.md5 || Date.now()).slice(0, 6)}.${ext}`;
+            const [dono, nomeRepo] = String(estado.repo.repo).split('/');
+            // 🎬 vídeo: pelo GitHub Pages (entrega como vídeo de verdade; o raw manda como arquivo genérico)
+            const url = ehVideo ? `https://${dono}.github.io/${nomeRepo}/${arq.split('/').map(encodeURIComponent).join('/')}`
+                : `https://raw.githubusercontent.com/${estado.repo.repo}/${estado.repo.branch}/${arq.split('/').map(encodeURIComponent).join('/')}`;
+            const p = baixar(campo, m); p.catch(() => {});
+            pend[campo] = { url, arq, p, m };
+            el.value = url;
+            el.dispatchEvent(new Event('input', { bubbles: true }));
+            let pv = el.parentElement.querySelector('.previa-img');
+            if (ehVideo) { if (pv) pv.remove(); }
+            else {
+                if (!pv) { pv = document.createElement('img'); pv.className = 'previa-img'; pv.referrerPolicy = 'no-referrer'; el.insertAdjacentElement('afterend', pv); }
+                pv.src = mini(m.url, 600, 600);                   // prévia na hora (só na tela; o link com senha não é salvo)
+            }
+            const det = el.closest('details'); if (det) det.open = true;
+            item['_ssMd5_' + campo] = m.md5 || '';
+            if (item._artesFixas) delete item._artesFixas[campo];
+            if (!silencioso) msg(`✅ ${C.ARTES_SS[campo].rotulo} no campo. Vai para o GitHub junto quando você Salvar.`);
+            return true;
+        };
+        const escolher = (b) => {
+            const campo = b.dataset.c, m = (jeu.medias || []).filter(x => C.ARTES_SS[campo].tipos[x.type] && x.url)[+b.dataset.k];
+            if (!m) return;
+            aplicar(campo, m);
+            desenhar();
+        };
+        $('#ss-tudo', painel).onclick = async () => {
+            let estilos = {};
+            try { estilos = await estado.repo.ler('estilos-artes.json') || {}; } catch (e) { /* padrão */ }
+            const esc2 = C.midiasDoJogo(jeu, estilos, Object.assign({}, item, { console: item.console || (($('[data-k="console"]', form) || {}).value) }));
+            const feitos = [];
+            for (const campo of Object.keys(C.ARTES_SS)) {
+                const m = esc2[campo]; if (!m) continue;
+                const el = $(`[data-k="${CAMPO_DO_FORM[campo]}"]`, form);
+                if (el && el.value && !/screenscraper|steamgriddb|archive\.org\/services\/img|\/releases\/download\/midia-jogos/i.test(el.value) && !pend[campo]) continue;   // não troca o que você pôs à mão
+                if (aplicar(campo, m, true)) feitos.push(C.ARTES_SS[campo].rotulo);
+            }
+            desenhar();
+            msg(feitos.length ? `⚡ ${feitos.join(' · ')} — no jogo. Clique em Salvar.` : 'Nada novo: o jogo já tem as artes (ou o ScreenScraper não tem).');
+        };
+        // chamado pelo Salvar do editor: espera os downloads e devolve os arquivos para o mesmo commit
+        fundo._ssPendentes = async (novo) => {
+            const out = [];
+            for (const [campo, pd] of Object.entries(pend)) {
+                const k = CAMPO_DO_FORM[campo];
+                if (novo[k] !== pd.url) continue;                      // trocou de ideia (apagou/colou outro link)
+                try { out.push({ caminho: pd.arq, base64: await pd.p }); }
+                catch (e) {                                            // não baixou: fica fixada para o robô
+                    delete novo[k];
+                    novo._artesFixas = Object.assign({}, novo._artesFixas || {}, { [campo]: { tipo: pd.m.type, regiao: pd.m.region || 'wor', md5: pd.m.md5 || '' } });
+                    novo._estiloArtesEm = new Date().toISOString();
+                    aviso(`📌 ${C.ARTES_SS[campo].rotulo}: não deu para baixar aqui — o robô baixa na próxima rodada.`, '');
+                }
+            }
+            return out;
+        };
+        desenhar();
+    }
+    // ---------- 🎬 vídeos: ▶ testar e ⚠ "já existe" (Studio, Sidechain) ----------
+    let indiceObras = null;
+    async function obrasDoSidechain() {
+        if (indiceObras) return indiceObras;
+        try { indiceObras = await estado.repo.ler('listas/indice-obras.json'); } catch (e) { indiceObras = { tmdb: {}, nome: {} }; }
+        return indiceObras || (indiceObras = { tmdb: {}, nome: {} });
+    }
+    function chaveTmdb(t, col) {
+        const m = String(t || '').match(/(movie|tv)\D+(\d+)/i);
+        if (m) return m[1].toLowerCase() + ':' + m[2];
+        const d = String(t || '').match(/^\d+$/);
+        return d ? (/serie|anime|cartoon|desenho/i.test(col.id) ? 'tv:' : 'movie:') + d[0] : '';
+    }
+    function ligarVideoEditor(fundo, form, lerItem, col, caminho, salvarDesligado, fechar) {
+        // ▶ testador (o mesmo do Sidechain)
+        const det = $('#ed-teste', fundo), tela = $('#ed-teste-tela', fundo), lista = $('#ed-teste-links', fundo);
+        const T = window.CZLinkEdit && CZLinkEdit.testador;
+        const pintarLinks = () => {
+            const it = lerItem(), ls = (it.links || []).filter(Boolean);
+            if (!T) { lista.innerHTML = '<span class="dica">O testador vem do Link Edit (recarregue a página com Ctrl+F5).</span>'; return; }
+            if (!ls.length) { lista.innerHTML = '<span class="dica">Coloque o link do vídeo no campo de link para testar. (Série: teste pelos episódios no Link Edit.)</span>'; return; }
+            lista.innerHTML = ls.map((u, i) => { let h = ''; try { h = new URL(u).host; } catch (e) { h = u.slice(0, 30); } return `<button type="button" class="btn mini" data-tocar="${i}">▶ ${i === 0 ? 'principal' : 'reserva ' + i} · ${esc(h)}</button>`; }).join('');
+            $$('[data-tocar]', lista).forEach(b => b.onclick = () => {
+                if (!tela.firstElementChild) tela.innerHTML = T.html(it.nome || '');
+                T.tocar(tela.querySelector('.le-tv'), ls[+b.dataset.tocar], it.nome || '');
+            });
+        };
+        det.addEventListener('toggle', () => { if (det.open) pintarLinks(); else if (T) T.parar(tela); });
+        form.addEventListener('change', () => { if (det.open) pintarLinks(); });
+
+        // ⚠ já existe?
+        const caixa = $('#ed-dup', fundo);
+        let tempo = 0;
+        const checar = async () => {
+            const it = lerItem();
+            const nome = C.normText(it.nome || ''), ano = it.ano || '', kT = chaveTmdb(it.tmdb, col), links = new Set((it.links || []).filter(Boolean));
+            if (!nome && !kT && !links.size) { caixa.hidden = true; return; }
+            const noStudio = estado.indice.filter(r => r.caminho !== caminho && /^conteudo\//.test(r.caminho) && !/^conteudo\/lixeira\//.test(r.caminho) && (
+                (kT && r.tmdb && chaveTmdb(r.tmdb, { id: (r.caminho.split('/')[1] || '') }) === kT) ||
+                (nome && C.normText(r.nome || '') === nome && (!ano || !r.ano || String(r.ano) === String(ano))) ||
+                (links.size && (r.lks || []).some(l => links.has(l)))));
+            const ob = await obrasDoSidechain();
+            const sc = (kT && ob.tmdb[kT]) || (nome && (ob.nome[nome + '|' + ano] || (!ano && Object.keys(ob.nome).find(k => k.startsWith(nome + '|')) && ob.nome[Object.keys(ob.nome).find(k => k.startsWith(nome + '|'))])));
+            if (!noStudio.length && !sc) { caixa.hidden = true; return; }
+            const nomeCol = (c) => ((estado.config.colecoes || []).find(x => x.id === c.split('/')[1]) || {}).nome || c.split('/')[1];
+            caixa.hidden = false;
+            caixa.innerHTML = `<b>⚠ Esse vídeo já existe</b>
+              ${noStudio.slice(0, 4).map(r => `<div class="dup-linha">📚 ${esc(nomeCol(r.caminho))} › ${esc(r.nome || '')}${r.ano ? ' (' + esc(r.ano) + ')' : ''} <button type="button" class="btn mini" data-abrir="${esc(r.caminho)}">Abrir</button></div>`).join('')}
+              ${sc ? `<div class="dup-linha">🔗 Sidechain: ${esc(sc[0])}${sc[1] ? ' · grupo ' + esc(sc[1]) : ''}</div>` : ''}
+              <div class="dup-acoes">
+                ${noStudio.length && links.size ? `<button type="button" class="btn mini" id="dup-reserva" title="Não cria outro card: os links deste vão para o existente, desligados (reserva guardada no Studio; ligue no 🧬 Multi Copy quando precisar)">🧬 Guardar o link como reserva desligada em "${esc(noStudio[0].nome || '')}"</button>` : ''}
+                <button type="button" class="btn mini fantasma" id="dup-desligado" title="Salva este item como rascunho: fica no Studio, mas não vai para o app">💤 Salvar desligado (rascunho)</button>
+              </div>`;
+            $$('[data-abrir]', caixa).forEach(b => b.onclick = () => { fechar(); abrirEditorDe(b.dataset.abrir); });
+            const bR = $('#dup-reserva', caixa);
+            if (bR) bR.onclick = async () => {
+                bR.disabled = true;
+                try {
+                    const alvo = noStudio[0].caminho, ex = await estado.repo.ler(alvo);
+                    const ja = new Set([...(ex.links || []), ...(ex.linksDesativados || [])]);
+                    const novos = [...links].filter(l => !ja.has(l));
+                    if (!novos.length) { aviso('Esses links já estão no item existente.', ''); bR.disabled = false; return; }
+                    ex.linksDesativados = (ex.linksDesativados || []).concat(novos);
+                    await gravar([{ caminho: alvo, conteudo: C.serializar(ex) }], `Studio: ${novos.length} link(s) de reserva (desligados) em "${ex.nome || alvo}"`, bR);
+                    aviso(`🧬 ${novos.length} link(s) guardados como reserva desligada em "${ex.nome || ''}". Ligue no 🧬 Multi Copy quando precisar.`, 'ok');
+                    fechar();
+                } catch (e) { bR.disabled = false; }
+            };
+            $('#dup-desligado', caixa).onclick = () => salvarDesligado();
+        };
+        form.addEventListener('input', () => { clearTimeout(tempo); tempo = setTimeout(checar, 500); });
+        form.addEventListener('change', () => { clearTimeout(tempo); tempo = setTimeout(checar, 200); });
+        if (!caminho) setTimeout(checar, 300); else setTimeout(checar, 800);
+    }
+
+    // abre o editor de um item de QUALQUER coleção (troca para a coleção dele antes)
+    function abrirEditorDe(caminhoItem) {
+        const id = String(caminhoItem).split('/')[1];
+        if (id && id !== estado.col && estado.config.colecoes.some(c => c.id === id)) { estado.col = id; estado.aba = 'itens'; desenharApp(); }
+        abrirEditor(caminhoItem);
     }
     async function abrirEditor(caminho) {
         const col = colecaoAtual();
@@ -1021,6 +1755,9 @@
             <h2 id="ed-titulo">${caminho ? esc(item.nome || 'Editar') : 'Novo em ' + esc(col.nome)}</h2>
             <div class="caminho">${caminho ? esc(caminho) : 'o arquivo é criado ao salvar'}</div>
             ${col.tipo === 'jogo' ? barraJogo(item) : ''}
+            ${col.tipo === 'video' ? `<div id="ed-dup" class="ed-dup" hidden></div>
+            <details class="ed-teste" id="ed-teste" style="margin-top:12px"><summary class="rot" style="cursor:pointer">▶ Testar o vídeo</summary>
+              <div id="ed-teste-links" style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"></div><div id="ed-teste-tela"></div></details>` : ''}
             <div class="caixa-erros" id="ed-erros"></div>
             <form class="form" id="ed-form" style="margin-top:16px" novalidate>
               ${normais.map(c => campoHtml(c, item[c.k], 'f', item)).join('')}
@@ -1059,11 +1796,14 @@
         };
         $('#ed-json-box', fundo).addEventListener('toggle', atualizarJson);
 
-        const fechar = () => { fundo.remove(); document.removeEventListener('keydown', teclas); };
+        const fechar = () => { const tv = $('#ed-teste-tela', fundo); if (tv && window.CZLinkEdit && CZLinkEdit.testador) CZLinkEdit.testador.parar(tv); fundo.remove(); document.removeEventListener('keydown', teclas); };
         const teclas = ev => { if (ev.key === 'Escape') fechar(); };
         document.addEventListener('keydown', teclas);
         fundo.addEventListener('mousedown', ev => { if (ev.target === fundo) fechar(); });
         $('#ed-fechar', fundo).onclick = fechar;
+        const bSS = $('#ed-ss', fundo);
+        if (bSS) bSS.onclick = () => abrirPainelSS(fundo, form, item, col, caminho);
+        if (col.tipo === 'video') ligarVideoEditor(fundo, form, lerItem, col, caminho, () => salvar(true), fechar);
         $('input,textarea,select', form)?.focus();
 
         async function salvar(rascunho) {
@@ -1095,7 +1835,8 @@
                     }
                 }
             }
-            const mudancas = [];
+            const imgsSS = fundo._ssPendentes ? await fundo._ssPendentes(novo) : [];   // 🎨 imagens escolhidas no painel do ScreenScraper
+            const mudancas = imgsSS.slice();
             let destino = caminho;
             const sub = col.subpasta;
             if (!caminho || (sub && novo[sub] !== item[sub])) {
@@ -1123,7 +1864,8 @@
             b.disabled = true; b.textContent = 'Buscando…';
             try {
                 let atual = lerItem();
-                const arch = (atual.links || []).map(C.idDoArchive).find(Boolean) || atual.archive;
+                // o link inteiro (não só o id): link de PASTA do archive.org importa só os vídeos dela
+                const arch = (atual.links || []).find(u => C.idDoArchive(u)) || atual.archive;
                 const achados = [];
                 if (arch) {
                     const doArchive = await C.importarArchive(arch, fetchExterno, { torrent: !!col.torrent, livro: col.tipo === 'livro' });
@@ -1153,7 +1895,7 @@
         };
     }
 
-    async function gravar(mudancas, mensagem, botao) {
+    async function gravar(mudancas, mensagem, botao, op) {
         const txt = botao ? botao.textContent : '';
         if (botao) { botao.disabled = true; botao.textContent = 'Salvando…'; }
         try {
@@ -1166,8 +1908,7 @@
                     if (m.conteudo != null) estado.indice.push(C.resumoItem(m.caminho, JSON.parse(m.conteudo)));
                 }
             } else await recarregarIndice();
-            aviso(msg, 'ok');
-            desenharApp();
+            if (!(op && op.quieto)) { aviso(msg, 'ok'); desenharApp(); }
         } catch (e) {
             aviso('Não salvou: ' + e.message, 'ruim');
             throw e;
@@ -1194,12 +1935,53 @@
     };
 
     const colDoCaminho = c => estado.config.colecoes.find(x => x.id === String(c).split('/')[1]);
+
+    // ---------- 🔀 obras do SIDECHAIN na Vitrine ----------
+    // O que passa pelo Sidechain vai direto para o Cloud (listas/sc-*.json), sem virar item do Studio.
+    // O robô escreve um índice leve (listas/vitrine-sidechain.json) e aqui cada obra vira um item "virtual"
+    // com caminho sidechain/<coleção>/<chave>.json. Pôr no banner grava sidechain/destaques.json, e o robô
+    // marca destaque: true nessas obras na próxima rodada (os itens do Studio continuam do jeito de sempre).
+    const ARQ_DEST_SC = 'sidechain/destaques.json';
+    vit.sc = { estado: 'nada', itens: [], porCaminho: new Map(), em: '' };
+    const ehSC = c => String(c).startsWith('sidechain/');
+    const caminhoSC = (col, k) => 'sidechain/' + col + '/' + encodeURIComponent(k) + '.json';
+    async function carregarVitrineSC() {
+        if (vit.sc.estado !== 'nada') return;
+        vit.sc.estado = 'lendo';
+        try {
+            const [ind, dest] = await Promise.all([
+                estado.repo.ler('listas/vitrine-sidechain.json'),
+                estado.repo.ler(ARQ_DEST_SC).catch(() => ({ itens: [] }))
+            ]);
+            const ordem = new Map(((dest && dest.itens) || []).map(d => [caminhoSC(d.colecao, d.k), d.ordem || 1e6]));
+            const img = (x) => (x && x[0] === '~' ? (ind.img || 'https://image.tmdb.org/t/p/') + x.slice(1) : x) || undefined;
+            vit.sc.itens = (ind.itens || []).map(([k, col, nome, ano, im, temBanner, eps, capa, banner, pos, bgBanner]) => {
+                const caminho = caminhoSC(col, k), o = ordem.get(caminho);
+                // capa/banner separados e o fundo do topo (🖼️ Banner fixo) só vêm no índice novo do robô
+                return { caminho, nome, ano: ano || undefined, capa: img(capa) || img(im), banner: img(banner) || (temBanner ? img(im) : undefined), eps: eps || undefined,
+                    posFundo: pos == null ? undefined : pos, fundoImagem: bgBanner ? 'banner' : undefined,
+                    destaque: o ? true : undefined, destaqueOrdem: o && o < 1e6 ? o : undefined, _sc: { k, col } };
+            });
+            vit.sc.porCaminho = new Map(vit.sc.itens.map(i => [i.caminho, i]));
+            // destaque gravado de uma obra que sumiu das listas: continua na Vitrine (para dar para tirar)
+            for (const d of (dest && dest.itens) || []) {
+                const c = caminhoSC(d.colecao, d.k);
+                if (!vit.sc.porCaminho.has(c)) { const v = { caminho: c, nome: d.nome || d.k, destaque: true, destaqueOrdem: d.ordem, _sc: { k: d.k, col: d.colecao, sumiu: true } }; vit.sc.itens.push(v); vit.sc.porCaminho.set(c, v); }
+            }
+            vit.sc.em = ind.em || '';
+            vit.sc.estado = 'ok';
+        } catch (e) { vit.sc.estado = 'sem'; vit.sc.erro = e.message; }
+        if (estado.tela === 'vitrine' && !mudancasVitrine().length) { vit.lista = null; desenharVitrine(); }
+        else if (estado.tela === 'vitrine') desenharResultadosVitrine();
+    }
+    const indiceVit = () => vit.sc.itens.length ? estado.indice.concat(vit.sc.itens) : estado.indice;
+    const itemVit = c => vit.sc.porCaminho.get(c) || estado.indice.find(i => i.caminho === c);
     const colsVitrine = () => estado.config.colecoes.filter(c => TIPOS_VITRINE.includes(c.tipo));
     const naVitrine = i => { const c = colDoCaminho(i.caminho); return !!c && TIPOS_VITRINE.includes(c.tipo); };
     const ordemVitrine = (a, b) => (a.destaqueOrdem || 1e9) - (b.destaqueOrdem || 1e9) || String(a.nome).localeCompare(String(b.nome), 'pt', { numeric: true });
 
     function lerVitrineDoIndice() {
-        const dest = estado.indice.filter(i => i.destaque && naVitrine(i)).sort(ordemVitrine);
+        const dest = indiceVit().filter(i => i.destaque && naVitrine(i)).sort(ordemVitrine);
         vit.lista = dest.map(i => i.caminho);
         vit.base = new Map(dest.map(i => [i.caminho, i.destaqueOrdem || null]));
     }
@@ -1215,6 +1997,7 @@
     }
     const limparAjustes = () => { vit.ajustes = new Map(); vit.aberto = null; };
     function sairDaVitrineOk() {
+        if (window.CZBannerFixo) window.CZBannerFixo.sair();          // 🖼️ Banner fixo: grava o que ficou na fila
         const n = mudancasVitrine().length;
         if (!n || confirm(`A Vitrine tem ${n} mudança(s) não publicada(s). Sair mesmo assim?`)) { vit.lista = null; limparAjustes(); return true; }
         return false;
@@ -1226,6 +2009,7 @@
         $('#area').innerHTML = `
           <div id="vit-raiz">
             <div class="cab" id="vit-cab"></div>
+            ${abasVitrineHtml()}
             <div class="vit-duo">
             <section class="painel vit-bloco vit-previa-bloco">
               <div class="vit-previa-topo">
@@ -1249,7 +2033,7 @@
             <section class="painel vit-bloco vit-lista-bloco">
               <h2 class="vit-h">No banner agora</h2>
               <div class="vit-rolagem" id="vit-lista-box"></div>
-              <p class="dica vit-lista-dica">Arraste ou use ↑ ↓ para mudar a ordem. Destaques escritos à mão no DB legacy (no seu PC) não aparecem aqui, mas continuam no banner.</p>
+              <p class="dica vit-lista-dica">Arraste ou use ↑ ↓ para mudar a ordem. Destaques escritos à mão no DB legacy (no seu PC) não aparecem aqui, mas continuam no banner. Obras 🔀 do Sidechain entram no banner na próxima rodada do robô do Sidechain.</p>
             </section>
             </div>
             <section class="painel vit-bloco">
@@ -1260,14 +2044,21 @@
                   <option value="">Todas as coleções</option>
                   ${cols.map(c => `<option value="${esc(c.id)}" ${vit.col === c.id ? 'selected' : ''}>${esc(c.icone || '')} ${esc(c.nome)}</option>`).join('')}
                 </select>
+                <select class="campo" id="vit-origem" aria-label="De onde" title="Itens do Studio, obras do Sidechain (as que vão direto para o Cloud) ou os dois">
+                  <option value="" ${!vit.origem ? 'selected' : ''}>Studio + Sidechain</option>
+                  <option value="studio" ${vit.origem === 'studio' ? 'selected' : ''}>Só do Studio</option>
+                  <option value="sc" ${vit.origem === 'sc' ? 'selected' : ''}>🔀 Só do Sidechain</option>
+                </select>
                 <label class="check"><input type="checkbox" id="vit-sobanner" ${vit.soBanner ? 'checked' : ''}> só com imagem de banner</label>
               </div>
               <div id="vit-resultados"></div>
             </section>
           </div>`;
+        ligarAbasVitrine();
         const busca = $('#vit-busca');
         busca.addEventListener('input', () => { vit.busca = busca.value; vit.mostrar = PASSO_VITRINE; desenharResultadosVitrine(); });
         $('#vit-col').onchange = e => { vit.col = e.target.value; vit.mostrar = PASSO_VITRINE; desenharResultadosVitrine(); };
+        $('#vit-origem').onchange = e => { vit.origem = e.target.value; vit.mostrar = PASSO_VITRINE; desenharResultadosVitrine(); };
         $('#vit-sobanner').onchange = e => { vit.soBanner = e.target.checked; vit.mostrar = PASSO_VITRINE; desenharResultadosVitrine(); };
         $('#vp-mostrar').onclick = () => {
             vit.prev.mostrar = !vit.prev.mostrar; guardar.gravar('czs-vit-previa', vit.prev.mostrar);
@@ -1278,12 +2069,43 @@
         if (vit.prev.mostrar) criarTelaPrevia();
     }
 
+    // abas da Vitrine: 🎞️ Banner principal (a home) | 🖼️ Banner fixo (o fundo do topo das categorias)
+    vit.aba = guardar.ler('czs-vit-aba') === 'fixo' ? 'fixo' : 'principal';
+    const abasVitrineHtml = () => `<div class="vit-abas" role="tablist" aria-label="O que editar">
+        <button type="button" role="tab" class="vit-aba ${vit.aba === 'principal' ? 'on' : ''}" data-vaba="principal" aria-selected="${vit.aba === 'principal'}">🎞️ Banner principal</button>
+        <button type="button" role="tab" class="vit-aba ${vit.aba === 'fixo' ? 'on' : ''}" data-vaba="fixo" aria-selected="${vit.aba === 'fixo'}">🖼️ Banner fixo</button>
+      </div>`;
+    function ligarAbasVitrine() {
+        $$('[data-vaba]').forEach(b => b.onclick = () => {
+            const a = b.dataset.vaba; if (a === vit.aba) return;
+            if (vit.aba === 'fixo' && window.CZBannerFixo) window.CZBannerFixo.sair();
+            if (vit.aba === 'principal') removerTelaPrevia();
+            vit.aba = a; guardar.gravar('czs-vit-aba', a);
+            $('#area').innerHTML = '';
+            desenharVitrine();
+        });
+    }
+    const apiBannerFixo = () => ({
+        estado, C, esc, aviso, guardar, colDoCaminho, caminhoSC,
+        salvar: (mudancas, msg) => gravar(mudancas, msg, null, { quieto: true }),
+        lerSC: async () => { vit.sc.estado === 'nada' && await carregarVitrineSC(); return vit.sc; },
+        editarItem: (c) => { const col = colDoCaminho(c); if (col) { estado.col = col.id; abrirEditor(c); } }
+    });
     function desenharVitrine() {
+        if (vit.aba === 'fixo' && window.CZBannerFixo) {
+            if (!$('#bfx-raiz')) {
+                $('#area').innerHTML = `<div class="cab"><div><h1>🎬 Vitrine</h1><p class="dica" style="margin:4px 0 0">Banner da home e banner fixo das categorias · com a aparência real do app</p></div></div>${abasVitrineHtml()}<div id="bfx-raiz"></div>`;
+                ligarAbasVitrine();
+            }
+            window.CZBannerFixo.desenhar($('#bfx-raiz'), apiBannerFixo());
+            return;
+        }
         // sem mudanças pendentes, a lista sempre espelha o que está salvo (ex.: depois de editar um item)
         if (!vit.lista || !mudancasVitrine().length) lerVitrineDoIndice();
         if (!$('#vit-raiz')) montarVitrine();
         desenharCabVitrine();
-        const porCaminho = new Map(estado.indice.map(i => [i.caminho, i]));
+        carregarVitrineSC();
+        const porCaminho = new Map(indiceVit().map(i => [i.caminho, i]));
         if (vit.aberto && !vit.lista.includes(vit.aberto)) vit.aberto = null;
         const linha = (c, i) => {
             const it = porCaminho.get(c) || { caminho: c, nome: c.split('/').pop().replace(/\.json$/, '') };
@@ -1293,8 +2115,8 @@
                 <span class="vit-pos">${String(i + 1).padStart(2, '0')}</span>
                 ${partesLinha(c, it)}
                 <span class="vit-acoes">
-                  <button type="button" class="btn mini ${aberto ? 'principal' : 'fantasma'}" data-ajustar="${esc(c)}" title="Aparência no banner: imagem, logo, vídeo, skin e efeito" aria-expanded="${aberto}">🎛</button>
-                  <button type="button" class="btn mini fantasma" data-editar="${esc(c)}" title="Editar o item completo">✎</button>
+                  ${ehSC(c) ? `<span class="vit-sc-selo" title="Obra do Sidechain: vai para o banner na próxima rodada do robô do Sidechain. Imagem e dados vêm da lista (para mudar: Link Edit → Sidechain)">🔀 Sidechain</span>` : `<button type="button" class="btn mini ${aberto ? 'principal' : 'fantasma'}" data-ajustar="${esc(c)}" title="Aparência no banner: imagem, logo, vídeo, skin e efeito" aria-expanded="${aberto}">🎛</button>
+                  <button type="button" class="btn mini fantasma" data-editar="${esc(c)}" title="Editar o item completo">✎</button>`}
                   <button type="button" class="btn mini" data-sobe="${i}" ${i === 0 ? 'disabled' : ''} title="Subir" aria-label="Subir ${esc(it.nome)}">↑</button>
                   <button type="button" class="btn mini" data-desce="${i}" ${i === vit.lista.length - 1 ? 'disabled' : ''} title="Descer" aria-label="Descer ${esc(it.nome)}">↓</button>
                   <button type="button" class="btn mini perigo" data-tirar="${esc(c)}" title="Tirar do banner" aria-label="Tirar ${esc(it.nome)} do banner">✕</button>
@@ -1413,14 +2235,14 @@
         const temBanner = vit.originais.has(c) ? !!valorAjuste(c, 'banner') : !!it.banner;
         const img = (vit.originais.has(c) && valorAjuste(c, 'banner')) || it.banner || it.capa;
         const ajustado = vit.ajustes.has(c);
-        const meta = [esc(col.icone || '') + ' ' + esc(col.nome || ''), it.ano, it.console].filter(Boolean).join(' · ');
+        const meta = [esc(col.icone || '') + ' ' + esc(col.nome || ''), it.ano, it.console, it.eps && ehSC(c) ? it.eps + ' ep.' : ''].filter(Boolean).join(' · ') + (it._sc && it._sc.sumiu ? ' · <span class="vit-alerta">não está mais nas listas do Sidechain</span>' : '');
         return `<span class="vit-img">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : esc(col.icone || '🎬')}</span>
                 <span class="vit-txt"><b>${esc(it.nome)}</b><small>${meta}${!temBanner ? ' · <span class="vit-alerta">sem imagem de banner</span>' : ''}${!vit.base.has(c) ? ' · <span class="vit-novo">novo</span>' : ''}${ajustado ? ' · <span class="vit-ajustado">aparência alterada</span>' : ''}</small></span>`;
     }
     function atualizarPartesLinha(c) {
         const li = $(`.vit-linha[data-caminho="${CSS.escape(c)}"]`);
         if (!li) return;
-        const it = estado.indice.find(i => i.caminho === c) || { nome: c };
+        const it = itemVit(c) || { nome: c };
         const tmp = document.createElement('div');
         tmp.innerHTML = partesLinha(c, it);
         li.querySelector('.vit-img').replaceWith(tmp.children[0]);
@@ -1527,14 +2349,17 @@
         if (!box) return;
         const alvo = C.normText(vit.busca);
         const MAX = vit.mostrar || PASSO_VITRINE;
-        const achados = estado.indice
+        const achados = indiceVit()
             .filter(i => naVitrine(i) && !i.rascunho)
+            .filter(i => vit.origem !== 'studio' || !ehSC(i.caminho))
+            .filter(i => vit.origem !== 'sc' || ehSC(i.caminho))
             .filter(i => !vit.col || colDoCaminho(i.caminho).id === vit.col)
             .filter(i => !vit.soBanner || i.banner)
             .filter(i => !alvo || C.normText(i.nome).includes(alvo) || C.normText(i.caminho).includes(alvo))
             .sort((a, b) => String(a.nome).localeCompare(String(b.nome), 'pt', { numeric: true }));
         const naLista = new Set(vit.lista);
-        box.innerHTML = !achados.length ? `<div class="vazio" style="margin-top:12px">Nada encontrado${vit.busca ? ' para "' + esc(vit.busca) + '"' : ''}.</div>` : `
+        const stSC = vit.sc.estado === 'lendo' ? '<p class="dica">🔀 Lendo as obras do Sidechain…</p>' : vit.sc.estado === 'sem' ? '<p class="dica">🔀 Obras do Sidechain ainda não disponíveis (o robô do Sidechain cria listas/vitrine-sidechain.json na próxima rodada).</p>' : '';
+        box.innerHTML = stSC + (!achados.length ? `<div class="vazio" style="margin-top:12px">Nada encontrado${vit.busca ? ' para "' + esc(vit.busca) + '"' : ''}.</div>` : `
           <div class="grade vit-grade">${achados.slice(0, MAX).map(i => {
               const col = colDoCaminho(i.caminho) || {};
               const img = i.banner || i.capa;
@@ -1542,10 +2367,10 @@
               return `<button type="button" class="card largo vit-card ${on ? 'on' : ''}" data-alternar="${esc(i.caminho)}" aria-pressed="${on}" title="${on ? 'Tirar do banner' : 'Colocar no banner'}">
                 <span class="vit-marca" aria-hidden="true">${on ? '✓' : ''}</span>
                 <div class="img">${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : esc(col.icone || '🎬')}</div>
-                <div class="info"><div class="t">${esc(i.nome)}</div><div class="m">${esc([col.nome, i.ano].filter(Boolean).join(' · '))}${!i.banner ? ' · sem banner' : ''}</div></div>
+                <div class="info"><div class="t">${ehSC(i.caminho) ? '<span class="vit-sc-mini" title="Do Sidechain">🔀</span> ' : ''}${esc(i.nome)}</div><div class="m">${esc([col.nome, i.ano, i.eps && ehSC(i.caminho) ? i.eps + ' ep.' : ''].filter(Boolean).join(' · '))}${!i.banner ? ' · sem banner' : ''}</div></div>
               </button>`;
           }).join('')}</div>
-          ${achados.length > MAX ? `<p class="dica" id="vit-mais">Mostrando ${MAX} de ${achados.length} · role para carregar mais…</p>` : ''}`;
+          ${achados.length > MAX ? `<p class="dica" id="vit-mais">Mostrando ${MAX} de ${achados.length} · role para carregar mais…</p>` : ''}`);
         rolarParaMais($('#vit-mais', box), () => { vit.mostrar = MAX + PASSO_VITRINE; desenharResultadosVitrine(); }, 'vitrine');
         $$('[data-alternar]', box).forEach(b => b.onclick = () => {
             const c = b.dataset.alternar;
@@ -1561,10 +2386,11 @@
         if (!muds.length) return;
         const botao = $('#vit-publicar');
         botao.disabled = true; botao.textContent = 'Preparando…';
-        let mudancas;
+        let mudancas, mudsSC = [];
         try {
             // muda SÓ o destaque/ordem de cada arquivo; o resto do item fica exatamente como estava
-            mudancas = await Promise.all(muds.map(async m => {
+            mudsSC = muds.filter(m => ehSC(m.caminho));
+            mudancas = await Promise.all(muds.filter(m => !ehSC(m.caminho)).map(async m => {
                 const bruto = await estado.repo.ler(m.caminho);
                 const novo = Object.assign({}, bruto);
                 if (m.ordem) { novo.destaque = true; novo.destaqueOrdem = m.ordem; }
@@ -1572,6 +2398,14 @@
                 if (m.aj) for (const [k, v] of Object.entries(m.aj)) { if (v) novo[k] = v; else delete novo[k]; }
                 return { caminho: m.caminho, conteudo: C.serializar(novo) };
             }));
+            // 🔀 obras do Sidechain: um arquivo só com todas as que estão no banner (na ordem da lista)
+            if (mudsSC.length) {
+                const itens = vit.lista.map((c, i) => [c, i + 1]).filter(([c]) => ehSC(c)).map(([c, ordem]) => {
+                    const v = vit.sc.porCaminho.get(c) || {}; const sc = v._sc || {};
+                    return { colecao: sc.col, k: sc.k, nome: v.nome, ordem };
+                }).filter(d => d.colecao && d.k);
+                mudancas.push({ caminho: ARQ_DEST_SC, conteudo: JSON.stringify({ versao: 1, em: new Date().toISOString(), itens }, null, 1) + '\n' });
+            }
         } catch (e) {
             aviso('Não consegui ler os itens: ' + e.message, 'ruim');
             botao.disabled = false; botao.textContent = 'Publicar vitrine';
@@ -1582,7 +2416,14 @@
         try {
             vit.lista = null;                                         // depois de salvar, a lista volta a espelhar o índice
             vit.ajustes = new Map();
-            await gravar(mudancas, `Studio: vitrine do banner (${fica} ${fica === 1 ? 'destaque' : 'destaques'}, ${mudancas.length} ${mudancas.length === 1 ? 'item alterado' : 'itens alterados'})`, botao);
+            // as obras do Sidechain não estão no índice do Studio: atualiza o destaque delas aqui
+            const scAntes = vit.sc.itens.map(v => [v, v.destaque, v.destaqueOrdem]);
+            antes.forEach((c, i) => { const v = vit.sc.porCaminho.get(c); if (v) { v.destaque = true; v.destaqueOrdem = i + 1; } });
+            vit.sc.itens.forEach(v => { if (!antes.includes(v.caminho)) { v.destaque = undefined; v.destaqueOrdem = undefined; } });
+            try {
+                await gravar(mudancas, `Studio: vitrine do banner (${fica} ${fica === 1 ? 'destaque' : 'destaques'}, ${mudancas.length} ${mudancas.length === 1 ? 'item alterado' : 'itens alterados'})`, botao);
+            } catch (e) { scAntes.forEach(([v, d, o]) => { v.destaque = d; v.destaqueOrdem = o; }); throw e; }
+            if (mudsSC.length) aviso(`🔀 ${mudsSC.length} obra(s) do Sidechain: o banner muda no app depois da próxima rodada do robô do Sidechain (e do Cloud).`, 'ok');
         } catch (e) {
             vit.lista = antes; vit.ajustes = ajustesAntes; vit.aberto = abertoAntes;   // não salvou: tudo continua na tela
         }
@@ -1609,13 +2450,21 @@
             _jogo: col.tipo === 'jogo'
         });
     }
+    /** obra do Sidechain na prévia: só o que o índice leve traz (nome, ano, imagem) */
+    function itemSCParaApp(c, i) {
+        const v = vit.sc.porCaminho.get(c); if (!v) return null;
+        const col = colDoCaminho(c) || {};
+        return { id: 'sc:' + v._sc.k, slug: 'sc-' + i, title: v.nome, year: v.ano, cat: col.nome, thumb: v.capa, bannerThumb: v.banner || v.capa,
+            categoryType: col.tipo === 'canal24h' ? 'live' : (v.eps ? 'series' : 'vod'), serie: v.eps ? v.nome : undefined, destaque: true, destaqueOrdem: i + 1 };
+    }
     async function itensParaPrevia() {
         const lista = vit.lista.slice();
         const lidos = await Promise.all(lista.map(async c => {
+            if (ehSC(c)) return null;
             if (!vit.cache.has(c)) vit.cache.set(c, estado.repo.ler(c).catch(() => null));
             return vit.cache.get(c);
         }));
-        return lista.map((c, i) => (lidos[i] ? itemParaApp(c, comAjustes(c, lidos[i]), i) : null)).filter(Boolean);
+        return lista.map((c, i) => (ehSC(c) ? itemSCParaApp(c, i) : lidos[i] ? itemParaApp(c, comAjustes(c, lidos[i]), i) : null)).filter(Boolean);
     }
 
     function criarTelaPrevia() {
@@ -1629,13 +2478,10 @@
           <link href="https://fonts.googleapis.com/css2?family=Saira:wght@500;700;800;900&family=Saira+Condensed:ital,wght@1,900&family=Press+Start+2P&display=swap" rel="stylesheet">
           <style>
             html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000;color:#fff}
-            .nav{position:fixed;top:0;left:0;right:0;height:80px;z-index:50;display:flex;align-items:center;gap:56px;padding:0 40px;
-                 background:rgba(0,0,0,.8);backdrop-filter:blur(24px);border-bottom:1px solid rgba(255,255,255,.1);font-family:Saira,system-ui,sans-serif}
-            .nav b{font:900 italic 26px Saira,system-ui,sans-serif;letter-spacing:-.02em;text-transform:uppercase}.nav b span{color:#00C2D1}
-            .nav i{font-style:normal;font-size:11px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#9CA3AF}
-            .nav .z{display:flex;gap:28px}
           </style></head><body>
-          <div class="nav" aria-hidden="true"><b>CARTOON<span>ZINE</span></b><div class="z"><i>Cartoons</i><i>Animes</i><i>Desenhos 24H</i><i>Filmes</i><i>Séries</i><i>Games</i><i>IPTV</i><i>Rádio</i></div></div>
+          <div id="czn-box"></div>
+          <script src="${esc(new URL('vitrine/cz-navbar-sim.js', location.href).href)}"><\/script>
+          <script>try { document.getElementById('czn-box').innerHTML = CZNavbarSim.html(); } catch (e) {}<\/script>
           <div id="app"></div>
           <script>
             window.state = {}; window.DB = { videos: [], games: [] };
@@ -1717,14 +2563,19 @@
     // ==================================================================
     // Adição rápida
     // ==================================================================
-    const rapido = { texto: '', previa: null, arquivos: [] };
+    const rapido = { texto: '', previa: null, arquivos: [], existentes: guardar.ler('czs-existentes') || 'trocar' };   // jogos que já existem: trocar | pular | juntar
 
     function desenharRapido() {
         const col = colecaoAtual();
         const tipo = C.TIPOS[col.tipo];
-        const camposPadrao = { video: ['audio'], canal: ['pais', 'idioma', 'categoria'], radio: ['pais', 'idioma', 'cidade'], jogo: ['console'], canal24h: ['idioma'], livro: ['categoria', 'idioma', 'formato'] }[col.tipo] || [];
+        const camposPadrao = { video: ['audio', 'marca'], canal: ['pais', 'idioma', 'categoria'], radio: ['pais', 'idioma', 'cidade'], jogo: ['console', 'marca'], canal24h: ['idioma'], livro: ['categoria', 'idioma', 'formato', 'marca'] }[col.tipo] || [];
+        marcasEmUso();
         const padroes = tipo.campos.filter(c => camposPadrao.includes(c.k));
-        const salvos = guardar.ler('czs-padroes-' + col.id) || {};
+        const salvos = Object.assign({}, guardar.ler('czs-padroes-' + col.id) || {});
+        // 📚 com uma estante escolhida na lista, ela já vem como a estante dos itens colados
+        if (col.tipo === 'livro' && estado.estante && estado.estante !== '—') salvos.categoria = estado.estante;
+        if (col.tipo === 'livro' && estado.idiomaLivro && estado.idiomaLivro !== '—') salvos.idioma = estado.idiomaLivro;
+        if (estado.marca && estado.marca !== '—') salvos.marca = estado.marca;   // 🏷️ com uma marca no filtro, ela já vem nos itens colados
         $('#conteudo-aba').innerHTML = `
           <div class="painel rapido">
             <label class="rot" for="r-texto">Cole aqui</label>
@@ -1749,6 +2600,8 @@ https://archive.org/details/algum_desenho
               <div class="dica">Esses valores valem para todos os itens colados que não trouxerem o seu próprio.</div>` : ''}
             <div class="linha-acoes">
               ${col.tipo === 'video' ? `<label class="check"><input type="checkbox" id="r-wiki" ${salvos._wiki ? 'checked' : ''}> Buscar sinopse, capas e episódios ${chaves().tmdb ? '(TMDB' + (chaves().omdb ? ' + nota IMDb' : '') + ')' : '(Wikipedia — <a href="#" id="r-chaves">ponha a chave do TMDB</a> para mais)'}</label>` : '<input type="checkbox" id="r-wiki" hidden>'}
+              ${['livro', 'jogo', 'video'].includes(col.tipo) ? `<label class="check" title="Link de um item ou de uma PASTA do archive.org (…/download/item/pasta/): cada arquivo vira um item. Desmarcado: o item inteiro vira um só (no vídeo, uma série).">
+                <input type="checkbox" id="r-pasta" ${(salvos._pasta !== undefined ? salvos._pasta : col.tipo !== 'video') ? 'checked' : ''}> 📂 archive.org: cada arquivo da pasta vira um item (${col.tipo === 'livro' ? 'livros, gibis' : col.tipo === 'jogo' ? 'ROMs' : 'filmes'})</label>` : ''}
               <label class="check"><input type="checkbox" id="r-rasc" ${(salvos._rasc !== undefined ? salvos._rasc : col.tipo === 'jogo') ? 'checked' : ''}> Salvar tudo como <b>rascunho</b> (confira e publique depois — filtro "Só rascunhos")</label>
               ${col.tipo === 'jogo' && chaves().steamgrid ? `<label class="check"><input type="checkbox" id="r-artes" ${salvos._artes ? 'checked' : ''}> Buscar capas agora (SteamGridDB, mais lento)</label>` : ''}
               <div class="espaco"></div>
@@ -1788,15 +2641,58 @@ https://archive.org/details/algum_desenho
         const pad = lerCampos($('#conteudo-aba'), padroes.map(c => Object.assign({}, c)));
         const wiki = $('#r-wiki').checked;
         const rasc = $('#r-rasc').checked, artes = !!($('#r-artes') && $('#r-artes').checked), base = $('#r-base').value.trim();
-        guardar.gravar('czs-padroes-' + col.id, Object.assign({}, pad, { _wiki: wiki, _rasc: rasc, _artes: artes, _base: base }));
+        const cadaArquivo = !!($('#r-pasta') && $('#r-pasta').checked);
+        guardar.gravar('czs-padroes-' + col.id, Object.assign({}, pad, { _wiki: wiki, _rasc: rasc, _artes: artes, _base: base, _pasta: cadaArquivo }));
         const entradas = rapido.texto.trim() ? C.lerTextoColado(rapido.texto) : [];
         for (const a of rapido.arquivos) {
             try { entradas.push(...C.lerListaArquivo(a.nome, a.texto, { base })); }
             catch (e) { aviso(e.message, 'ruim'); }
         }
+        // link do archive.org colado no "Endereço base" (e nada na caixa de cima): entende como o link a importar
+        if (!entradas.length && !rapido.arquivos.length && C.idDoArchive(base)) {
+            entradas.push(...C.lerTextoColado(base));
+            rapido.texto = base; $('#r-texto').value = base; $('#r-base').value = '';
+            guardar.gravar('czs-padroes-' + col.id, Object.assign({}, guardar.ler('czs-padroes-' + col.id) || {}, { _base: '' }));
+            aviso('O link estava no "Endereço base" (que é só para listas com caminhos ./roms/…): passei para a caixa "Cole aqui".', 'ok');
+        }
         if (!entradas.length) { aviso('Não achei nenhum link no texto colado nem nos arquivos.', 'ruim'); return; }
-        let itens = C.agruparEntradas(entradas, { series: col.tipo === 'video' });
         btn.disabled = true;
+        // 📂 archive.org (item ou PASTA com vários arquivos): cada arquivo vira um item
+        if (cadaArquivo) {
+            const tipoArq = col.tipo === 'jogo' ? 'jogo' : col.tipo === 'livro' ? 'livro' : 'video';
+            const abertas = [];
+            for (let i = entradas.length - 1; i >= 0; i--) {
+                const e = entradas[i], u = (e.links || [])[0] || '';
+                if (!e.archive || !C.idDoArchive(u)) continue;
+                btn.textContent = 'Abrindo a pasta do archive.org…';
+                try {
+                    const its = await C.importarItensArchive(u, fetchExterno, { tipo: tipoArq });
+                    // 🔒 coleção com cadeado: no app os arquivos dão 401 (pedem login) e não abrem
+                    const rs = its.restricao || {};
+                    let fechada = rs.restrito;
+                    if (!fechada && its.length && tipoArq === 'jogo') {                // o archive.org nem sempre marca: testa 1 arquivo de verdade
+                        try {
+                            const l0 = (its[0].links || [])[0];
+                            const st = estado.repo && estado.repo.usaProxy
+                                ? ((await (await fetch('/api/checar-link?url=' + encodeURIComponent(l0))).json()).status)   // painel local: o servidor testa (só 1 byte)
+                                : (await fetch(l0, { headers: { Range: 'bytes=0-0' } })).status;
+                            if (st === 401 || st === 403) fechada = true;
+                        } catch (er) { /* sem teste: segue */ }
+                    }
+                    if (fechada) {
+                        entradas.splice(i, 1);
+                        aviso(`🔒 ${C.pastaDoArchive(u) || e.archive}: coleção RESTRITA no archive.org (os arquivos pedem login). No app os jogos não abririam (erro 401), então nada dela foi importado.`, 'ruim');
+                        continue;
+                    }
+                    if (rs.removidos) aviso(`🔒 ${rs.removidos} arquivo(s) com cadeado ficaram de fora (no app não abririam).`, '');
+                    if (!its.length) continue;                                     // nada do tipo: segue como antes (o item inteiro)
+                    entradas.splice(i, 1, ...its.slice(0, 3000));
+                    abertas.push(`${C.pastaDoArchive(u) || e.archive}: ${its.length} arquivo(s)${its.length > 3000 ? ' (os 3.000 primeiros)' : ''}`);
+                } catch (err) { aviso('archive.org: ' + err.message, 'ruim'); }
+            }
+            if (abertas.length) aviso('📂 ' + abertas.join(' · '), 'ok');
+        }
+        let itens = C.agruparEntradas(entradas, { series: col.tipo === 'video' });
         const linhas = [];
         for (let i = 0; i < itens.length; i++) {
             btn.textContent = `Analisando ${i + 1}/${itens.length}…`;
@@ -1855,9 +2751,20 @@ https://archive.org/details/algum_desenho
     }
     function acharExistente(col, item) {
         if (col.tipo === 'video') { const m = C.acharMesmoVideo(estado.indice, col, item); if (m) return Object.assign({ _mc: m.motivo }, m.r); }   // 🧬 mesmo TMDB/IMDb/link/nome
+        if (col.tipo === 'jogo') {   // 🎮 mesmo arquivo de ROM (mesmo nome, com ou sem a região) = o mesmo jogo, mesmo que o nome do card tenha mudado
+            const arq = item._romArquivo || (item.links || [])[0];
+            if (arq) {
+                const daCol = estado.indice.filter(i => i.caminho.startsWith('conteudo/' + col.id + '/') && (i.lks || []).length);
+                const k = C.chaveArquivoRom(arq), k2 = C.chaveArquivoRom(arq, true);
+                const exato = daCol.find(i => i.lks.some(l => C.chaveArquivoRom(l) === k));
+                if (exato) return exato;
+                const soltos = daCol.filter(i => i.lks.some(l => C.chaveArquivoRom(l, true) === k2));
+                if (soltos.length === 1) return soltos[0];
+            }
+        }
         const alvo = C.normText(item.nome);
         const sub = col.subpasta;
-        return estado.indice.find(i => i.caminho.startsWith('conteudo/' + col.id + '/') && C.normText(i.nome) === alvo &&
+        return estado.indice.find(i => i.caminho.startsWith('conteudo/' + col.id + '/') && C.normText(i.nome) === alvo && C.normText(i.versao || '') === C.normText(item.versao || '') &&
             (!sub || i.caminho.split('/')[2] === C.slugify(C.valorSubpasta(col, item) || 'outros'))) || null;
     }
 
@@ -1878,6 +2785,14 @@ https://archive.org/details/algum_desenho
               <div class="espaco"></div>
               <button class="btn principal" id="r-salvar" ${ok ? '' : 'disabled'}>Salvar ${ok} ${ok === 1 ? 'item' : 'itens'}</button>
             </div>
+            ${col.tipo === 'jogo' && linhas.some(l => l.incluir && l.existente) ? `<div class="linha-acoes" style="margin-top:8px">
+              <label class="rot" for="r-existentes">🧬 ${linhas.filter(l => l.incluir && l.existente).length} já existem no Studio:</label>
+              <select class="campo" id="r-existentes" style="max-width:420px">
+                <option value="trocar" ${rapido.existentes === 'trocar' ? 'selected' : ''}>🔗 Trocar o link pelo novo (mantém capa e dados)</option>
+                <option value="pular" ${rapido.existentes === 'pular' ? 'selected' : ''}>⏭ Ignorar (só adiciona os jogos que faltam)</option>
+                <option value="juntar" ${rapido.existentes === 'juntar' ? 'selected' : ''}>➕ Juntar como cópia (fica com os dois links)</option>
+              </select>
+              <span class="dica">Os que não existem entram como jogos novos.</span></div>` : ''}
             <div class="tabela-rolagem"><table class="tabela">
               <thead><tr><th style="width:36px"><span class="sr">Incluir</span></th><th>Nome</th><th>O que é</th><th>Destino</th></tr></thead>
               <tbody>${linhas.map((l, i) => `
@@ -1901,6 +2816,8 @@ https://archive.org/details/algum_desenho
             l.incluir = !l.erros.length;
             desenharPrevia(col);
         });
+        const rEx = $('#r-existentes');
+        if (rEx) rEx.onchange = () => { rapido.existentes = rEx.value; guardar.gravar('czs-existentes', rEx.value); };
         $('#r-salvar').onclick = () => salvarRapido(col);
     }
 
@@ -1914,14 +2831,22 @@ https://archive.org/details/algum_desenho
             const porCaminho = new Map(); // dois colados com o mesmo nome viram um só
             for (const l of escolhidos) {
                 const existente = l.existente || null;
+                if (existente && col.tipo === 'jogo' && rapido.existentes === 'pular') continue;   // ⏭ já tem: não mexe
                 if (existente) {
                     const atual = porCaminho.get(existente.caminho) || C.normalizarItem(await estado.repo.ler(existente.caminho), col);
                     // juntar com um item que já existe nunca o devolve para rascunho nem troca o nome dele
+                    if (col.tipo === 'jogo' && rapido.existentes !== 'juntar' && (l.item.links || []).length) {
+                        // 🔗 trocar a fonte: só o link (e o nome do arquivo da ROM) mudam; capa, nome, dados e rascunho ficam
+                        const novo = Object.assign({}, atual, { links: l.item.links.slice() });
+                        if (l.item._romArquivo) novo._romArquivo = l.item._romArquivo;
+                        porCaminho.set(existente.caminho, novo);
+                        continue;
+                    }
                     const extra = Object.assign({}, l.item); delete extra._rascunho; delete extra._nomeDoArquivo;
                     porCaminho.set(existente.caminho, C.mesclarItem(atual, extra));
                     continue;
                 }
-                const novoNoLote = [...porCaminho.entries()].find(([c, it]) => !ocupados.has(c) && C.normText(it.nome) === C.normText(l.item.nome) && C.caminhoItem(col, it).split('/').slice(0, -1).join('/') === C.caminhoItem(col, l.item).split('/').slice(0, -1).join('/'));
+                const novoNoLote = [...porCaminho.entries()].find(([c, it]) => !ocupados.has(c) && C.mesmoNomeEVersao(it, l.item) && C.caminhoItem(col, it).split('/').slice(0, -1).join('/') === C.caminhoItem(col, l.item).split('/').slice(0, -1).join('/'));
                 if (novoNoLote) { porCaminho.set(novoNoLote[0], C.mesclarItem(novoNoLote[1], l.item)); continue; }
                 const base = C.caminhoItem(col, l.item);
                 const pasta = base.slice(0, base.lastIndexOf('/') + 1);
@@ -1931,9 +2856,13 @@ https://archive.org/details/algum_desenho
             }
             for (const [caminho, item] of porCaminho) mudancas.push({ caminho, conteudo: C.serializar(item) });
             const emRasc = escolhidos.filter(l => l.item._rascunho && !l.existente).length;
+            if (!mudancas.length) { aviso('⏭ Nada novo: todos os jogos dessa lista já estão no Studio.', 'ok'); btn.disabled = false; btn.textContent = 'Salvar'; return; }
             await gravar(mudancas, `Studio: +${mudancas.length} em ${col.nome} (adição ${rapido.arquivos.length || mudancas.length > 30 ? 'em massa' : 'rápida'}${emRasc ? ', ' + emRasc + ' como rascunho' : ''})`, btn);
             const juntados = escolhidos.filter(l => l.existente).length;
-            if (juntados) aviso(`🧬 ${escolhidos.length - juntados} novos · ${juntados} já existiam e viraram cópia (1 card no app).`, 'ok');
+            if (juntados && col.tipo === 'jogo' && rapido.existentes === 'pular') aviso(`⏭ ${escolhidos.length - juntados} jogos novos adicionados · ${juntados} que já existiam foram ignorados.`, 'ok');
+            else if (juntados) aviso(col.tipo === 'jogo' && rapido.existentes !== 'juntar'
+                ? `🔗 ${escolhidos.length - juntados} jogos novos · ${juntados} já existiam e trocaram o link (capa e dados mantidos).`
+                : `🧬 ${escolhidos.length - juntados} novos · ${juntados} já existiam e viraram cópia (1 card no app).`, 'ok');
             rapido.previa = null; rapido.texto = ''; rapido.arquivos = [];
             estado.aba = 'itens';
             desenharArea();
@@ -2081,6 +3010,7 @@ https://archive.org/details/algum_desenho
     $('#btn-linkedit').addEventListener('click', () => { if (location.hash !== '#linkedit') location.hash = 'linkedit'; });
     $('#btn-multicopy').addEventListener('click', () => { if (location.hash !== '#multicopy') location.hash = 'multicopy'; });
     $('#btn-czcloud').addEventListener('click', () => { if (location.hash !== '#czcloud') location.hash = 'czcloud'; });
+    $('#btn-chatmestre').addEventListener('click', () => { if (location.hash !== '#chatmestre') location.hash = 'chatmestre'; });
     // volta para as coleções (de qualquer tela: Link Edit, Vitrine, Prateleira)
     const irParaColecoes = () => {
         if (!estado.repo || estado.tela === 'colecoes') return;
@@ -2104,7 +3034,7 @@ https://archive.org/details/algum_desenho
         guardar.apagar('czs-github');
         estado.repo = null;
         $('#status').textContent = 'desconectado'; $('#status').className = 'chip';
-        $('#btn-sair').hidden = true; $('#btn-publicacao').hidden = true; $('#btn-chaves').hidden = true; $('#btn-vitrine').hidden = true; $('#btn-prateleira').hidden = true; $('#btn-linkedit').hidden = true; $('#btn-multicopy').hidden = true; $('#btn-czcloud').hidden = true; $('#btn-colecoes').hidden = true;
+        $('#btn-sair').hidden = true; $('#btn-publicacao').hidden = true; $('#btn-chaves').hidden = true; $('#btn-vitrine').hidden = true; $('#btn-prateleira').hidden = true; $('#btn-linkedit').hidden = true; $('#btn-multicopy').hidden = true; $('#btn-czcloud').hidden = true; $('#btn-chatmestre').hidden = true; $('#btn-colecoes').hidden = true;
         vit.lista = null; limparAjustes();
         telaConectar();
     });

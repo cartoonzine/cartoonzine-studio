@@ -1,0 +1,35 @@
+{
+  "nome": "Jeopardy!",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Jeopardy!%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--jeopardy--capa-020634.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/21b6529de735e29783012ab4f9ce604d.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/75c301e0265be606b83c04b86e72afda.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--jeopardy--previa-4215ff.png",
+  "descricao": "Baseado em um programa televisivo americano, Jeopardy! coloca o jogador em um show de perguntas e respostas onde os acertos aumentam a quantidade de dinheiro que seu personagem vai ganhar, enquanto os erros diminuem. São sempre duas rodadas de perguntas com respostas curtas e até três pessoas podem competir em multiplayer para ver quem é o mais bem informado.",
+  "ano": 1992,
+  "generos": [
+    "Quiz"
+  ],
+  "versao": "EUA",
+  "console": "megadrive",
+  "jogadores": 3,
+  "fundoImagem": "banner",
+  "_romArquivo": "Jeopardy! (US).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 558,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "02063480ab2c5f651dbecf2048380c1b",
+  "_ssMd5_previa": "4215ff561597778db8c2ec9cc68a2321",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "0eb85f0984ccfdb9fb2e7f9d4976966c",
+  "_ssMd5_caixa3d": "8472e667dce5a1ad58333ec53e3348e4"
+}

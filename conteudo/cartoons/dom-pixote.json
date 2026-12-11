@@ -1,0 +1,436 @@
+{
+  "nome": "Dom Pixote",
+  "tmdb": "tv/967",
+  "imdb": "tt0051283",
+  "notaImdb": 6.6,
+  "notaTmdb": 6.8,
+  "popularidade": 14.9,
+  "duracao": 7,
+  "classificacao": "L",
+  "qualidade": "HD",
+  "votosImdb": 4001,
+  "capa": "https://image.tmdb.org/t/p/w500/evOoEGwt2iZhHyqRvNh1U6kAYAb.jpg",
+  "banner": "https://image.tmdb.org/t/p/w1280/1lTXCp8kMqBT5TQF3no2pjA3MZ2.jpg",
+  "previa": "https://image.tmdb.org/t/p/w1280/fSfZADqg2dYcPPbrLNEpUwxGQSc.jpg",
+  "descricao": "Dom Pixote é um cão de caça puro sangue, de muitos chapéus, que pode ser visto como um verdadeiro Dom Quixote de La Mancha canino, afinal de contas ele está sempre pronto para uma aventura, acreditando ser muito mais guerreiro do que realmente é. Seja domando leões, bancando o carteiro, capturando ladrões de banco, atuando como bombeiro ou laçando dinossauros, Dom Pixote nunca descansa no seu combate aos malfeitores. Ele fica firme até que sua missão esteja concluída, fazendo o impossível parecer fácil, indo de uma situação bizarra a outra com resultados hilários. Pelas suas andanças repletas de aventuras, Dom Pixote não deixa de cantarolar sua velha e boa musiquinha: “Oh querida, oh querida, oh querida Clementina!”",
+  "ano": 1958,
+  "generos": [
+    "Animação",
+    "Comédia",
+    "Kids"
+  ],
+  "marca": "Hanna-Barbera",
+  "audio": "Dublado",
+  "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 15,
+  "bannerLogo": "https://image.tmdb.org/t/p/w500/5yq6eebeq8MBx46R6SYvFSmRKQK.png",
+  "temporadas": [
+    {
+      "numero": 1,
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "01 Huckleberry Hound Meets Wee Willie",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/01%20Huckleberry%20Hound%20Meets%20Wee%20Willie.mp4"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "02 Lion-Hearted Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/02%20Lion-Hearted%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "03 Tricky Trapper",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/03%20Tricky%20Trapper.mp4"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "04 Sir Huckleberry Hound",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/04%20Sir%20Huckleberry%20Hound.mp4"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "05 Sheriff Huckleberry",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/05%20Sheriff%20Huckleberry.mp4"
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "06 Rustler Hustler Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/06%20Rustler%20Hustler%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "07 Freeway Patrol",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/07%20Freeway%20Patrol.mp4"
+          ]
+        },
+        {
+          "numero": 8,
+          "titulo": "08 Cock-a-doodle Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/08%20Cock-a-doodle%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 9,
+          "titulo": "09 Two Corny Crows",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/09%20Two%20Corny%20Crows.mp4"
+          ]
+        },
+        {
+          "numero": 10,
+          "titulo": "10 Fireman Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/10%20Fireman%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 11,
+          "titulo": "11 Dragon-Slayer Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/11%20Dragon-Slayer%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 12,
+          "titulo": "12 Hookey Daze",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/12%20Hookey%20Daze.mp4"
+          ]
+        },
+        {
+          "numero": 13,
+          "titulo": "13 Skeeter Trouble",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/13%20Skeeter%20Trouble.mp4"
+          ]
+        },
+        {
+          "numero": 14,
+          "titulo": "14 Sheep-Shape Sheepherder",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/14%20Sheep-Shape%20Sheepherder.mp4"
+          ]
+        },
+        {
+          "numero": 15,
+          "titulo": "15 Barbecue Hound",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/15%20Barbecue%20Hound.mp4"
+          ]
+        },
+        {
+          "numero": 16,
+          "titulo": "16 Hokum Smokum",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/16%20Hokum%20Smokum.mp4"
+          ]
+        },
+        {
+          "numero": 17,
+          "titulo": "17 Bird House Blues",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/17%20Bird%20House%20Blues.mp4"
+          ]
+        },
+        {
+          "numero": 18,
+          "titulo": "18 Postman Panic",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/18%20Postman%20Panic.mp4"
+          ]
+        },
+        {
+          "numero": 19,
+          "titulo": "19 Ski Champ Chump",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/19%20Ski%20Champ%20Chump.mp4"
+          ]
+        },
+        {
+          "numero": 20,
+          "titulo": "20 Lion Tamer Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/20%20Lion%20Tamer%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 21,
+          "titulo": "21 Little Red Riding Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/21%20Little%20Red%20Riding%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 22,
+          "titulo": "22 The Tough Little Termite",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/22%20The%20Tough%20Little%20Termite.mp4"
+          ]
+        },
+        {
+          "numero": 23,
+          "titulo": "23 Ten Pin Alley",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/23%20Ten%20Pin%20Alley.mp4"
+          ]
+        },
+        {
+          "numero": 24,
+          "titulo": "24 Grim Pilgrim",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/24%20Grim%20Pilgrim.mp4"
+          ]
+        },
+        {
+          "numero": 25,
+          "titulo": "25 Jolly Roger and Out",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/25%20Jolly%20Roger%20and%20Out.mp4"
+          ]
+        },
+        {
+          "numero": 26,
+          "titulo": "26 Somebody's Lion",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/26%20Somebody's%20Lion.mp4"
+          ]
+        },
+        {
+          "numero": 27,
+          "titulo": "27 A Bully Dog",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/27%20A%20Bully%20Dog.mp4"
+          ]
+        },
+        {
+          "numero": 28,
+          "titulo": "28 Nottingham and Yeggs",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/28%20Nottingham%20and%20Yeggs.mp4"
+          ]
+        },
+        {
+          "numero": 29,
+          "titulo": "29 Huck the Giant Killer",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/29%20Huck%20the%20Giant%20Killer.mp4"
+          ]
+        },
+        {
+          "numero": 30,
+          "titulo": "30 Cop and Saucer",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/30%20Cop%20and%20Saucer.mp4"
+          ]
+        },
+        {
+          "numero": 31,
+          "titulo": "31 Pony Boy Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/31%20Pony%20Boy%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 32,
+          "titulo": "32 Pet Vet",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/32%20Pet%20Vet.mp4"
+          ]
+        },
+        {
+          "numero": 33,
+          "titulo": "33 Piccadilly Dilly",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/33%20Piccadilly%20Dilly.mp4"
+          ]
+        },
+        {
+          "numero": 34,
+          "titulo": "34 Wiki Waki Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/34%20Wiki%20Waki%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 35,
+          "titulo": "35 Huck’s Hack",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/35%20Huck%E2%80%99s%20Hack.mp4"
+          ]
+        },
+        {
+          "numero": 36,
+          "titulo": "36 Spud Dud",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/36%20Spud%20Dud.mp4"
+          ]
+        },
+        {
+          "numero": 37,
+          "titulo": "37 Legion Bound Hound",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/37%20Legion%20Bound%20Hound.mp4"
+          ]
+        },
+        {
+          "numero": 38,
+          "titulo": "38 Science Friction",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/38%20Science%20Friction.mp4"
+          ]
+        },
+        {
+          "numero": 39,
+          "titulo": "39 Knight School",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/39%20Knight%20School.mp4"
+          ]
+        },
+        {
+          "numero": 40,
+          "titulo": "40 Nuts Over Mutts",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/40%20Nuts%20Over%20Mutts.mp4"
+          ]
+        },
+        {
+          "numero": 41,
+          "titulo": "41 Huck Hound’s Tale",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/41%20Huck%20Hound%E2%80%99s%20Tale.mp4"
+          ]
+        },
+        {
+          "numero": 42,
+          "titulo": "42 The Unmasked Avenger",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/42%20The%20Unmasked%20Avenger.mp4"
+          ]
+        },
+        {
+          "numero": 43,
+          "titulo": "43 Fast Gun Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/43%20Fast%20Gun%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 44,
+          "titulo": "44 Hillbilly Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/44%20Hillbilly%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 45,
+          "titulo": "45 Lawman Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/45%20Lawman%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 46,
+          "titulo": "46 Huck and Ladder",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/46%20Huck%20and%20Ladder.mp4"
+          ]
+        },
+        {
+          "numero": 47,
+          "titulo": "47 Astro-nut Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/47%20Astro-nut%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 48,
+          "titulo": "48 Cluck and Dagger",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/48%20Cluck%20and%20Dagger.mp4"
+          ]
+        },
+        {
+          "numero": 49,
+          "titulo": "49 Caveman Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/49%20Caveman%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 50,
+          "titulo": "50 Huck of the Irish",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/50%20Huck%20of%20the%20Irish.mp4"
+          ]
+        },
+        {
+          "numero": 51,
+          "titulo": "51 Jungle Bungle",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/51%20Jungle%20Bungle.mp4"
+          ]
+        },
+        {
+          "numero": 52,
+          "titulo": "52 Ben Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/52%20Ben%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 53,
+          "titulo": "53 Huck de Paree",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/53%20Huck%20de%20Paree.mp4"
+          ]
+        },
+        {
+          "numero": 54,
+          "titulo": "54 Bullfighter Huck",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/54%20Bullfighter%20Huck.mp4"
+          ]
+        },
+        {
+          "numero": 55,
+          "titulo": "55 Two for Tee Vee",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/55%20Two%20for%20Tee%20Vee.mp4"
+          ]
+        },
+        {
+          "numero": 56,
+          "titulo": "56 Bars and Stripes",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/56%20Bars%20and%20Stripes.mp4"
+          ]
+        },
+        {
+          "numero": 57,
+          "titulo": "57 The Scrubby Brush Man",
+          "links": [
+            "https://archive.org/download/dom-pixote-1958/57%20The%20Scrubby%20Brush%20Man.mp4"
+          ]
+        }
+      ]
+    }
+  ],
+  "_tmdbPorBusca": true,
+  "_completadoEm": "2026-12-06"
+}

@@ -691,7 +691,7 @@
     }
     /** Mudança feita à mão (no painel ou num envio do Sidechain): natureza e/ou campos do vídeo. */
     // ---------- 🖼 FICHA (igual ao "Novo" das Coleções): capa, banner, fundo do topo, sinopse, banner da home… ----------
-    const CAMPOS_FICHA_SC = ['capa', 'banner', 'previa', 'fundoImagem', 'posFundo', 'bannerOk', 'descricao', 'generos', 'classificacao', 'bannerLogo', 'bannerVideo', 'bannerSkin', 'bannerFx', 'destaque', 'imdb', 'notaImdb', 'votosImdb', 'tmdb', 'nota'];
+    const CAMPOS_FICHA_SC = ['selo', 'capa', 'banner', 'previa', 'fundoImagem', 'posFundo', 'bannerOk', 'descricao', 'generos', 'classificacao', 'bannerLogo', 'bannerVideo', 'bannerSkin', 'bannerFx', 'destaque', 'imdb', 'notaImdb', 'votosImdb', 'tmdb', 'nota'];
     /** junta a ficha nova na antiga: '' / null apaga o campo */
     function juntarFicha(antiga, nova) {
         const f = Object.assign({}, antiga || {});
@@ -874,6 +874,27 @@
     // ---------- 🔀 LISTA MISTA: rotas montadas pelos GRUPOS da lista (não item por item) ----------
     const SEM_GRUPO = '(sem grupo)';
     const grupoDe = (c) => String(c.grupo || '').trim() || SEM_GRUPO;
+    // ---------- 🏷️ SELO DA LISTA (subcategoria dentro da categoria: Doramas e Novelas ficam em Séries) ----------
+    //   envio.selo: '' / 'auto' = pelo nome do grupo · 'nenhum' = sem selo · outro texto = selo fixo da lista inteira
+    //   envio.selosGrupo: { grupo: 'Doramas' | 'nenhum' } acerta grupo por grupo (lista mista)
+    //   Sai no item como "subcat" — o motor de sinopse da Home e o Filtros+ do app leem esse campo.
+    const SELOS_AUTO = [
+        ['Novelinhas', /\bnovelinhas?\b|\bmini\s*-?(dramas?|novelas?|s[eé]ries?)\b|\bshort\s*-?dramas?\b|\bmicro\s*-?dramas?\b|\bvertica(l|is)\b/i],   // 📱 tela de celular, em pé
+        ['Doramas', /\bdoramas?\b|\b[kcjt]-?dramas?\b|\bdrama\s*(coreano|asi[aá]tico|chin[eê]s|japon[eê]s)/i],
+        ['Novelas', /\b(tele)?novelas?\b|\bsoap\b/i]
+    ];
+    const SELOS = SELOS_AUTO.map(x => x[0]);
+    function seloDoGrupo(g) { for (const [nome, re] of SELOS_AUTO) if (re.test(String(g || ''))) return nome; return ''; }
+    function seloDe(c, envio) {
+        const daFicha = (c && c.ficha && c.ficha.selo) || (c && c.fichaSerie && c.fichaSerie.selo);   // 🖼 Ficha manda por cima
+        if (daFicha) return daFicha === 'nenhum' ? '' : daFicha;
+        const porGrupo = envio && envio.selosGrupo && envio.selosGrupo[grupoDe(c)];
+        if (porGrupo) return porGrupo === 'nenhum' ? '' : porGrupo;
+        const fixo = String((envio && envio.selo) || '').trim();
+        if (fixo === 'nenhum') return '';
+        if (fixo && fixo !== 'auto') return fixo;
+        return seloDoGrupo(c.grupo);
+    }
     /** grupo → rota (a rota guarda os grupos dela) */
     function mapaGrupos(e) { const m = new Map(); (e.rotas || []).forEach(r => (r.grupos || []).forEach(g => m.set(g, r))); return m; }
     /**
@@ -927,6 +948,21 @@
     }
     /** Todos os links do envio (o principal + as outras listas que entram junto). */
     function linksDoEnvio(e) { return [...new Set([e.url].concat(e.listas || []).map(u => String(u || '').trim()).filter(u => /^https?:\/\//i.test(u)))]; }
+    /**
+     * Lista dividida em PARTES pela própria fonte (animes.json, animes-2.json, animes-3.json…): o nº de partes muda
+     * sozinho de uma rodada para outra (a fonte junta ou separa). → função n ⇒ link da parte n (2, 3…), ou null.
+     */
+    function parteAuto(e) {
+        const m = String((e && e.url) || '').trim().match(/^(https?:\/\/.*\/[^/?#]+?)\.(json|m3u8?)((?:\?[^#]*)?)$/i);
+        if (!m || /-\d+$/.test(m[1])) return null;
+        return (n) => m[1] + '-' + n + '.' + m[2] + m[3];
+    }
+    const PARTES_MAX = 40;
+    /** Links fixos do envio: o principal + as listas extras que NÃO são partes automáticas do principal. */
+    function linksFixosDoEnvio(e) {
+        const p = parteAuto(e), auto = new Set(); if (p) for (let n = 2; n <= PARTES_MAX; n++) auto.add(p(n));
+        return linksDoEnvio(e).filter(u => !auto.has(u));
+    }
     /** O item passa nos filtros do envio? (os mesmos das antigas Receitas: idioma, tipo, país, categoria, nome, confiança) */
     function passaFiltros(c, e) {
         const f = e.filtros || {};
@@ -1021,6 +1057,7 @@
             const viver = envio.soVivos != null ? envio.soVivos : null;
             for (const c of canais) {
                 aplicarAjustesEnvio(c, envio);                  // tipo, dados de vídeo e ficha que você arrumou no Sidechain
+                const selo = seloDe(c, envio); if (selo) c.selo = selo; else delete c.selo;   // 🏷️ Doramas / Novelas…
                 if (envio.tmdb) c.tmdbPref = { modo: envio.tmdbModo || 'falta', fundo: envio.tmdbFundo !== false, campos: Array.isArray(envio.tmdbCampos) ? envio.tmdbCampos : undefined }; else delete c.tmdbPref;
                 if (!passaFiltros(c, envio)) { rel.filtrados++; continue; }
                 const r = rotaDe(c, envio);
@@ -1433,6 +1470,14 @@
     }
     function gerarJSON(canais) { return JSON.stringify(objetosJSON(canais), null, 2) + '\n'; }
     /** os itens no formato do JSON do app (o gerarJSON é isto, com indentação) */
+    /** 🎬 Vitrine: a chave de uma OBRA na saída do Sidechain (série = todos os episódios; filme pelo TMDB, senão nome+ano).
+     *  É o que o Studio grava em sidechain/destaques.json e o robô procura para marcar destaque. */
+    function chaveVitrineSC(o) {
+        if (!o) return '';
+        if (o.serie) return 's|' + norm(o.serie);
+        if (o.tmdbId) return 'f|tmdb' + o.tmdbId;
+        return 'f|' + norm(o.title || o.name) + '|' + (o.year || '');
+    }
     function objetosJSON(canais) {
         return canais.map(c => {
             const o = { name: c.nome, url: c.url };
@@ -1445,6 +1490,8 @@
             if (c.epgShift) o.tvgShift = c.epgShift;
             if (c.pais) o.country = c.pais;
             if (c.idioma) o.language = c.idioma;
+            if (c.d) o.added = c.d;                             // 🆕 1ª vez na lista (Recém-adicionados)
+            if (c.selo) o.subcat = c.selo;                      // 🏷️ selo da lista (Doramas, Novelas…): fica em Séries com o selo
             if (c.headers && Object.keys(c.headers).length) o.headers = c.headers;
             if (ehVideo(c) && c.video) {                       // vídeo: os campos que o DB do Cartoonzine lê
                 const v = c.video;
@@ -1475,6 +1522,7 @@
                 if (pref && pref.fundo && o.bannerThumb) o.bgImg = 'banner';
                 // 🖼 ficha arrumada à mão (a da série vale para todos os episódios; a do item manda por cima)
                 const f = Object.assign({}, c.fichaSerie, c.ficha);
+                if (f.selo) { if (f.selo === 'nenhum') delete o.subcat; else o.subcat = f.selo; }   // 🏷️ selo escolhido na Ficha
                 if (f.capa) o.thumb = f.capa;
                 if (f.banner) o.bannerThumb = f.banner;
                 if (f.previa) o.previewThumb = f.previa;
@@ -1506,13 +1554,14 @@
     }
 
     return {
+        seloDe, seloDoGrupo, SELOS,
         IDIOMAS, definirIdioma, CATEGORIAS, DESTINOS_ESPECIAIS, usarCategorias, idiomaStudio, destinoPadrao, itemParaStudio, planejarImportacao, itemFinal, ehVOD, destinoVOD, planejarVOD, receitaPadrao, passaReceita, montarReceita, confianca, idReceita,
         arvoreSeries, mapaStudio, jaNaStudio, arrumarNome,
         chaveTMDB, pedidoTMDB, dadosDoTMDB, aplicarTMDB,
         NATUREZAS, dadosDaLista, analisarVideo, naturezaDe, ehVideo, colecaoVideo, detectarVideo, ajustarVideo, videoTexto,
         CAMPOS_FICHA_SC, juntarFicha, chaveSerie, aplicarAjustesEnvio, generosDe,
         SEM_GRUPO, grupoDe, mapaGrupos, sugerirGrupo, analisarGrupos, aplicarSugestoes, moverGrupo,
-        colecoesSidechain, envioPadrao, linksDoEnvio, passaFiltros, idEnvio, chaveSC, mesmoDestino, destinoTexto, passaRegra, rotaDe, itemNoDestino, saidaDe, montarSidechain, fonteDaSaida, sugerirRegras, marcarVistos, categoriaSugerida, definirCategoria, nomeEPG, chavesEPG, dataXMLTV, canaisXMLTV, programasXMLTV, acharNoGuia, ligarGuia, guiasDaLista, lerLista, lerM3U, lerJSON, lerTexto, ehStreamHLS, ehLinkDeCanal, linkDireto, nomeDoLink, canalDoLink, completar, limparNome, qualidadeDe, paisDe, idiomaDe, tipoDe, formatoDe, chaveDe, idDe,
-        agrupar, nota, filtrar, contar, gerarM3U, gerarJSON, objetosJSON, gerarTXT, canalComReservas, norm, TIPOS: TIPOS.map(t => t[0]).concat('Variados')
+        colecoesSidechain, envioPadrao, linksDoEnvio, parteAuto, linksFixosDoEnvio, PARTES_MAX, passaFiltros, idEnvio, chaveSC, mesmoDestino, destinoTexto, passaRegra, rotaDe, itemNoDestino, saidaDe, montarSidechain, fonteDaSaida, sugerirRegras, marcarVistos, categoriaSugerida, definirCategoria, nomeEPG, chavesEPG, dataXMLTV, canaisXMLTV, programasXMLTV, acharNoGuia, ligarGuia, guiasDaLista, lerLista, lerM3U, lerJSON, lerTexto, ehStreamHLS, ehLinkDeCanal, linkDireto, nomeDoLink, canalDoLink, completar, limparNome, qualidadeDe, paisDe, idiomaDe, tipoDe, formatoDe, chaveDe, idDe,
+        agrupar, nota, filtrar, contar, gerarM3U, gerarJSON, objetosJSON, chaveVitrineSC, gerarTXT, canalComReservas, norm, TIPOS: TIPOS.map(t => t[0]).concat('Variados')
     };
 });

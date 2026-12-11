@@ -1,0 +1,31 @@
+{
+  "nome": "Mega Slow Mole",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Mega%20Slow%20Mole%20(WR).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mega-slow-mole--capa-078367.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5fe610e9e7fda1d6acd79e80bea62882.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/bea81401ee2fc0a96932cb6db23dc6f5.png",
+  "descricao": "A playful platformer with surprising mechanics and a unique twist; as Slow Mole you can get a checkpoint on any screen, but only if you beat the timer. Each level requires speed and strategy.",
+  "ano": 2023,
+  "generos": [
+    "Plataforma"
+  ],
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Mega Slow Mole (WR).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 559934,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "078367607e7899707272a6966de89d70",
+  "_ssMd5_caixa3d": "a4d15489f30ec0a997ee440842742384"
+}

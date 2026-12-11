@@ -4,13 +4,16 @@
     "https://playstunts.com/"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/fed755b9ad66201934e3beb388ba4d85.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9fff1d00462ccc733e150e966cc45adc.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e0aea98a6dce0430c64d731cbb02b26e.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "Port para navegador · playstunts.com",
   "console": "web-dos",
   "licenca": "nao-verificada",
+  "fundoImagem": "banner",
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
-  "_completadoEm": "2026-11-25",
+  "_completadoEm": "2026-12-02",
   "_ssEm": "2026-11-11",
   "_ssId": 0
 }

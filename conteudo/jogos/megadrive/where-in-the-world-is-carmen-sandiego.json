@@ -1,0 +1,44 @@
+{
+  "nome": "Where in the World is Carmen Sandiego?",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Where%20in%20the%20World%20Is%20Carmen%20Sandiego%20(BR).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Where%20in%20the%20World%20Is%20Carmen%20Sandiego%20(US%20-%20EU).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--where-in-the-world-is-carmen-sandiego--capa-0ba297.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/305ec2f907e0fcbb74f06fef40c9a4ac.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/019665ab81a95464a25e2bf069f942f9.png",
+  "descricao": "Você começa como um detetive novato cujo trabalho é rastrear uma safra de ladrões que roubam os tesouros mais preciosos do mundo. Após cada briefing de tarefas, você receberá um prazo para capturar o ladrão que roubou o artefato usando dicas relacionadas ao seu conhecimento de geografia.\n\nRemake do original Onde no mundo está Carmen Sandiego ?. Apresenta gráficos VGA aprimorados, efeitos sonoros e suporte a joystick.",
+  "ano": 1992,
+  "generos": [
+    "Educacional"
+  ],
+  "versao": "Brasil",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Where in the World Is Carmen Sandiego (BR).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 110,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "0ba2975a03f6372e4e167c5f5f17d51f",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "afbe88878eda5d20e7d669854a374f48",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "br,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "a426f63725c7a744a4749abe67aebbf5",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--where-in-the-world-is-carmen-sandiego--cartucho-us-afbe88.png"
+  },
+  "_ssMd5_cartucho_us": "afbe88878eda5d20e7d669854a374f48",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--where-in-the-world-is-carmen-sandiego--caixa3d-us-29bd4a.png"
+  },
+  "_ssMd5_caixa3d_us": "29bd4ac9849670c7ab5ea9d96876ea24"
+}

@@ -28,5 +28,7 @@
   "bannerLogo": "https://image.tmdb.org/t/p/w500/472gmRu4Ippz34WJUSVlBkBPK5c.png",
   "bannerSkin": "cinema",
   "bannerFx": "crt",
-  "_tmdbPorBusca": true
+  "destaqueOrdem": 3,
+  "_tmdbPorBusca": true,
+  "_completadoEm": "2026-12-06"
 }

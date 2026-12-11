@@ -140,6 +140,7 @@
         catch (e) { erroDireto = erroDireto || e; if (/HTTP 404/.test(e.message)) throw e; }
         if (nuvem()) {
             const r = await fetch(urlNuvem('/lista', new URLSearchParams({ url })));
+            if (r.status === 413) { const j = await r.json().catch(() => ({})); throw new Error(j.erro || 'lista grande demais para o testador na nuvem'); }
             if (!r.ok) throw new Error('o testador na nuvem não conseguiu (HTTP ' + r.status + ')' + (r.status >= 500 ? ' — lista grande demais para o plano grátis? use o painel do PC' : ''));
             const j = await r.json(); if (j.erro) throw new Error(j.erro);
             return j.texto;
@@ -549,7 +550,7 @@
             ['Clique na caixinha', 'marca / desmarca'], ['Shift + clique', 'marca o trecho inteiro (caixinha ou linha)'], ['Ctrl + clique na linha', 'marca / desmarca sem abrir'],
             ['X', 'marca / desmarca o canal do visualizador'], ['Ctrl + A', 'marca todos os visíveis'], ['Esc', 'desmarca tudo (ou fecha a janela)'],
             ['Espaço', 'tocar e testar'], ['T', 'scan dos marcados (ou dos visíveis)'], ['→', 'canal pra lista nova'], ['Enter', 'marcados pra lista nova'],
-            ['Del', 'quarentena do canal'], ['Shift + Del', 'quarentena dos marcados'], ['L', 'logo do canal'], ['R', '✔ revisado (Sidechain: marca/desmarca o item ou os marcados)'], ['🗂 Cards: ← → ↑ ↓', 'anda de card em card (Shift marca o caminho) · Espaço/X marca a série inteira · Shift+clique marca o trecho · botão direito: menu · sem nada marcado, as letras agem no card em foco inteiro'], ['U', '🔍 lupa da capa (janela flutuante)'], ['I', 'idioma (do canal, ou de todos os marcados)'], ['C', 'categoria (do canal, ou dos marcados)'], ['G', 'guia de programação (do canal, ou dos marcados)'], ['B', 'Assets: logos e guias'], ['M · + −', 'som · volume'],
+            ['Del', 'quarentena do canal'], ['Shift + Del', 'quarentena dos marcados'], ['L', 'logo do canal'], ['R', '✔ revisado (Sidechain: marca/desmarca o item ou os marcados)'], ['O', '🗂 organizar na ficha da coleção (Sidechain: tira da lista principal; de novo devolve)'], ['🗂 Cards: ← → ↑ ↓', 'anda de card em card (Shift marca o caminho) · Espaço/X marca a série inteira · Shift+clique marca o trecho · botão direito: menu · sem nada marcado, as letras agem no card em foco inteiro'], ['U', '🔍 lupa da capa (janela flutuante)'], ['I', 'idioma (do canal, ou de todos os marcados)'], ['C', 'categoria (do canal, ou dos marcados)'], ['G', 'guia de programação (do canal, ou dos marcados)'], ['B', 'Assets: logos e guias'], ['M · + −', 'som · volume'],
             ['/', 'buscar'], ['Ctrl + S', 'salvar a lista nova'], ['Ctrl + Z', 'desfazer'], ['Botão direito · Menu · Shift+F10', 'menu com tudo o que dá para fazer com os marcados'], ['Y', 'tipo do item: canal, filme, episódio ou rádio'], ['V', 'dados de vídeo: série, temporada, episódio, ano, áudio, qualidade, coleção'], ['?', 'esta ajuda']];
         janela(`<h3>Atalhos do teclado</h3><div class="le-atalhos">${A.map(([k, t]) => `<kbd>${esc(k)}</kbd><span>${esc(t)}</span>`).join('')}</div>`);
     }
@@ -986,7 +987,7 @@
     // O "sidechain" abre a lista no próprio editor: marque itens e mande para outra coleção (ou ignore). Cada desvio
     // fica salvo pela chave do item; o robô (tools/sidechain.mjs, a cada 6 h) refaz as listas e publica para o Cloud.
     const ARQ_SC = 'sidechain/envios.json', ARQ_SC_ESTADO = 'sidechain/estado.json', GUARDA_SC_VISTO = 'czs-sidechain-visto';
-    const SC = { envios: null, estado: null, atual: null, sujo: false, modo: null, filtro: '', canais: new Map(), sugestoes: [] };
+    const SC = { envios: null, estado: null, atual: null, sujo: false, modo: null, filtro: '', ficha: '', canais: new Map(), sugestoes: [] };
     const colsSC = () => L.colecoesSidechain(S.config && S.config());
     const colSC = (id) => colsSC().find(c => c.id === id);
     const comPais = (col) => !!col && (col.tipo === 'canal' || col.tipo === 'radio');
@@ -1000,8 +1001,17 @@
     /** TMDB que o robô já buscou (arquivo à parte, lido só quando a Saída precisa) */
     async function lerTmdbRobo(forcar) {
         if (SC.tmdb && !forcar) return SC.tmdb;
-        try { SC.tmdb = (await S.ler('sidechain/tmdb.json')) || {}; } catch (x) { SC.tmdb = {}; }
-        return SC.tmdb;
+        if (SC._tmdbP && !forcar) return SC._tmdbP;              // já está lendo (o arquivo tem dezenas de MB): espera a mesma leitura
+        // o robô guarda o TMDB em 16 partes (sidechain/tmdb/tmdb-00.json … tmdb-15.json); as antigas usavam um arquivo só
+        SC._tmdbP = (async () => {
+            const nada = () => null;
+            const partes = await Promise.all(Array.from({ length: 16 }, (_, i) => S.ler('sidechain/tmdb/tmdb-' + String(i).padStart(2, '0') + '.json').catch(nada)));
+            const t = {};
+            if (partes.some(Boolean)) partes.forEach(p => { if (p) Object.assign(t, p); });
+            else { try { Object.assign(t, (await S.ler('sidechain/tmdb.json')) || {}); } catch (x) { /* ainda não tem */ } }
+            SC.tmdb = t; SC._tmdbP = null; return SC.tmdb;
+        })();
+        return SC._tmdbP;
     }
     async function lerSidechain(forcar) {
         if (!S.ler) { SC.envios = SC.envios || []; SC.estado = SC.estado || {}; return; }
@@ -1060,7 +1070,13 @@
         if (SC.canais.has(e.id) && !forcar && SC.canais.get(e.id).url === chave) return SC.canais.get(e.id).canais;
         const canais = [];
         // sem push(...lista): com centenas de milhares de itens estoura a pilha ("Maximum call stack size exceeded")
-        for (const u of L.linksDoEnvio(e)) for (const c of L.lerLista(await baixarTexto(u), e.nome).canais) canais.push(c);
+        for (const u of L.linksFixosDoEnvio(e)) for (const c of L.lerLista(await baixarTexto(u), e.nome).canais) canais.push(c);
+        // partes que a fonte tiver hoje (animes-2.json, -3…): lê até a 1ª que não existe — parte que sumiu não é erro
+        const parteDe = L.parteAuto(e);
+        if (parteDe) for (let n = 2; n <= L.PARTES_MAX; n++) {
+            let texto; try { texto = await baixarTexto(parteDe(n)); } catch (x) { if (/404/.test(x.message)) break; throw x; }
+            for (const c of L.lerLista(texto, e.nome).canais) canais.push(c);
+        }
         canais.forEach(c => L.aplicarAjustesEnvio(c, e));
         SC.canais.set(e.id, { url: chave, canais });
         return canais;
@@ -1125,6 +1141,10 @@
     const PASSOS_SC = ['Link', 'Que lista é?', 'Rotas', 'Conferir e salvar'];
     const COR_ROTA = { filmes: '#f59e0b', 'filmes-torrent': '#f97316', series: '#8b5cf6', animes: '#ec4899', cartoons: '#22d3ee', canais: '#10b981', 'desenhos-24h': '#14b8a6', radios: '#eab308', ignorar: '#64748b' };
     const numSC = (n) => Number(n || 0).toLocaleString('pt-BR');
+    // os números do Sidechain contam EPISÓDIOS; os cards mostram OBRAS (uma série = um card). Mostra os dois para não confundir.
+    const obraDe = (c) => (L.ehVideo(c) && L.chaveSerie(c)) || 'i:' + c.id;
+    const contarObras = (lista) => { const k = new Set(); for (const c of lista) k.add(obraDe(c)); return k.size; };
+    const rotuloObras = (ep, obras) => obras && obras < ep ? ` <small class="le-obras" title="${numSC(ep)} episódios/itens em ${numSC(obras)} obras (cada série é um card)">${numSC(obras)} obra${obras > 1 ? 's' : ''}</small>` : '';
     const chaveRota = (d) => d === 'ignorar' ? 'ignorar' : (d && d.colecao) || '';
     const corRota = (r) => COR_ROTA[chaveRota(r.destino)] || '#38bdf8';
     const nomeRota = (r, cols) => r.destino === 'ignorar' ? '🚫 Fica de fora' : L.destinoTexto(r.destino, cols);
@@ -1293,7 +1313,10 @@
     // ---------- 🧬 CÓPIAS entre listas (informativo: o robô já junta — a 1ª vira o item e as outras viram reserva) ----------
     async function lerCopiasSC(forcar) {
         if (SC.copias && !forcar) return SC.copias;
+        if (SC._copP && !forcar) return SC._copP;
+        let fim; SC._copP = new Promise(r => { fim = r; });
         try { SC.copias = (await S.ler('sidechain/copias.json')) || { colecoes: {} }; } catch (x) { SC.copias = { colecoes: {} }; }
+        SC._copP = null; setTimeout(() => fim(SC.copias), 0);
         SC.copiasMapa = {};
         for (const [col, arr] of Object.entries(SC.copias.colecoes || {})) { const m = SC.copiasMapa[col] = new Map(); arr.forEach(x => { m.set(x.k, x); m.set('n|' + normCP(x.nome), x); }); }
         return SC.copias;
@@ -1559,8 +1582,13 @@
         const e = SC.envios.find(x => x.id === SC.atual) || null;
         if (e && !SC.passo) SC.passo = e.url ? 4 : 1;
         const rolagem = [...document.querySelectorAll('.le-jan, .le-sc-gtab')].map(x => x.scrollTop);
-        if (e && SC.passo === 4 && (e.tmdb || e.tmdbPedidoEm) && !SC.tmdb) await lerTmdbRobo();
-        if ((SC.atual === '__copias' || (e && SC.passo === 4)) && !SC.copias) await lerCopiasSC();
+        // ⚡ tmdb.json e copias.json são grandes (dezenas de MB): antes a página esperava os dois para abrir.
+        // Agora só espera quando a Saída vai usar (lista já lida); senão lê em segundo plano e a página abre na hora.
+        const listaPronta = !!(e && SC.canais.has(e.id) && SC.canais.get(e.id).url === L.linksDoEnvio(e).join('\n'));
+        const precisaTmdb = !!(e && SC.passo === 4 && (e.tmdb || e.tmdbPedidoEm) && !SC.tmdb), precisaCop = !!(e && SC.passo === 4 && !SC.copias);
+        if (SC.atual === '__copias' && !SC.copias) { janela('<h3>🧬 Cópias entre listas</h3><p class="le-dica" style="padding:30px 0">⏳ Carregando o relatório de cópias…</p>', 'pagina'); await lerCopiasSC(); }
+        else if (listaPronta) { if (precisaTmdb) await lerTmdbRobo(); if (precisaCop) await lerCopiasSC(); }
+        else if (precisaTmdb || precisaCop) Promise.all([precisaTmdb ? lerTmdbRobo() : null, precisaCop ? lerCopiasSC() : null]).then(() => { SC.saidaVer = (SC.saidaVer || 0) + 1; });
         if (e) { const st = SC.estado.envios && SC.estado.envios[e.id]; if (st) { const v = vistoSC(); v[e.id] = st.em; try { localStorage.setItem(GUARDA_SC_VISTO, JSON.stringify(v)); } catch (x) { /* */ } } }
         const cols = colsSC();
         const st = e && SC.estado.envios ? SC.estado.envios[e.id] : null;
@@ -1608,6 +1636,11 @@
                   ${e.tipoLista === 'mista' ? '' : `<label title="Automático: o que chega de novo vai pelas regras, ou para o destino do envio. Revisar: o novo sem regra espera você decidir.">Novidades <select class="le-campo" id="le-sc-modo"><option value="auto" ${e.modo !== 'revisar' ? 'selected' : ''}>🤖 automático</option><option value="revisar" ${e.modo === 'revisar' ? 'selected' : ''}>✋ esperar eu revisar</option></select></label>`}
                   <label title="Canais, 24H e rádios são testados sempre (morto sai). Vídeos só se você pedir.">Testar links <select class="le-campo" id="le-sc-vivos"><option value="" ${e.soVivos == null ? 'selected' : ''}>automático</option><option value="1" ${e.soVivos === true ? 'selected' : ''}>sempre (morto sai)</option><option value="0" ${e.soVivos === false ? 'selected' : ''}>nunca</option></select></label>
                   <label><input type="checkbox" id="le-sc-ativo" ${e.ativo !== false ? 'checked' : ''}> ligado no robô</label>
+                  <label title="Selo dentro da categoria: o item continua em Séries (ou onde a rota mandar), mas o app sabe que é dorama/novela — aparece na aba Doramas do motor de sinopse e no filtro Coleção do Filtros+. Automático: pelo nome do grupo (DORAMA, K-DRAMA, NOVELAS…).">🏷️ Selo <select class="le-campo" id="le-sc-selo">${(() => {
+                      const v = e.selo || 'auto', ops = [['auto', '🤖 automático (pelo grupo)'], ['nenhum', 'nenhum']].concat(L.SELOS.map(x => [x, x]));
+                      if (!ops.some(o => o[0] === v)) ops.push([v, v]);
+                      return ops.map(([k, t]) => `<option value="${esc(k)}" ${k === v ? 'selected' : ''}>${esc(t)}</option>`).join('') + '<option value="__outro">outro…</option>';
+                  })()}</select></label>
                 </div>
                 <span class="le-sc-tmdbauto"><label title="Ao salvar o robô roda e busca capa, banner, logo PNG, sinopse, gênero e notas (TMDB e IMDb) dos filmes e séries — e repete para os que chegarem. Precisa do secret TMDB_TOKEN no GitHub (e OMDB_KEY para a nota do IMDb)."><input type="checkbox" id="le-sc-tmdb" ${e.tmdb ? 'checked' : ''}> 🔎 Completar pelo TMDB/IMDb ao salvar (automático)</label>
                     <select class="le-campo" id="le-sc-tmdbmodo"><option value="falta" ${e.tmdbModo !== 'tudo' ? 'selected' : ''}>🧩 só o que falta (mantém a thumb da lista)</option><option value="tudo" ${e.tmdbModo === 'tudo' ? 'selected' : ''}>🎬 tudo do TMDB</option></select>
@@ -1689,6 +1722,8 @@
             const md = j.querySelector('#le-sc-modo'); if (md) e.modo = md.value;
             const v = j.querySelector('#le-sc-vivos').value; e.soVivos = v === '' ? null : v === '1';
             e.ativo = j.querySelector('#le-sc-ativo').checked;
+            const sl = j.querySelector('#le-sc-selo');
+            if (sl) { let v = sl.value; if (v === '__outro') { v = (prompt('Nome do selo (ex.: Tokusatsu):', '') || '').trim() || 'auto'; if (v !== 'auto') { const o = document.createElement('option'); o.value = o.textContent = v; sl.insertBefore(o, sl.lastChild); } sl.value = v; } if (v === 'auto') delete e.selo; else e.selo = v; }
             SC.sujo = true;
         };
         j.addEventListener('click', async (ev) => {
@@ -1819,7 +1854,7 @@
         const id = 'sc-' + e.id;
         E.listas = [{ id, nome: '🔀 ' + e.nome + (grupo ? ' · ' + grupo : ''), formato: 'sidechain', epg: '', url: e.url }];
         E.canais = canais.map((c, i) => Object.assign(c, { lista: id, id: id + '-' + i }));
-        E.sel.clear(); E.foco = null; E.f.busca = ''; SC.filtro = '';
+        E.sel.clear(); E.foco = null; E.f.busca = ''; SC.filtro = ''; SC.ficha = '';
         const b = $('#le-busca'); if (b) b.value = '';
         desenharTudo(); pintarBarraSC();
         // continua de onde parou: o último item em foco desta lista/grupo
@@ -1832,13 +1867,61 @@
         const g = SC.modo.guarda, e = SC.modo.envio;
         pararVideo();
         E.listas = g.listas; E.canais = g.canais; E.sel = new Set(g.sel); E.foco = g.foco; E.f.busca = g.busca || '';
-        SC.modo = null; SC.filtro = '';
+        SC.modo = null; SC.filtro = ''; SC.ficha = '';
         const b = $('#le-busca'); if (b) b.value = E.f.busca;
         pintarBarraSC(); desenharTudo();
         if (voltarJanela) abrirSidechain(e.id);
     }
     function rotaSC(c) { return SC.modo ? L.rotaDe(c, SC.modo.envio) : null; }
+    // ---------- 🗂 FICHÁRIO: o que você já direcionou e "guardou na ficha" sai da lista principal ----------
+    // A ficha de um item é a coleção da rota ATUAL dele: trocou a rota, ele muda de ficha sozinho;
+    // ficou sem rota (esperando), volta para a lista principal. Gravado no envio (fichario: { chave: data }).
+    function fichaDe(c) { const r = rotaSC(c); if (!r || r.motivo === 'pendente' || !r.destino) return ''; return r.destino === 'ignorar' ? 'ignorar' : (r.destino.colecao || ''); }
+    // Automático: o item que VOCÊ direcionou (Enviar para / rota no card / 🚫 Ignorar / "Vai para") já entra na ficha.
+    // fichario[k] = data → guardado à mão · fichario[k] = 0 → você devolveu à lista principal (fica lá mesmo direcionado)
+    function naFicha(c) {
+        if (!SC.modo) return false;
+        const e = SC.modo.envio, k = L.chaveSC(c), v = e.fichario && e.fichario[k];
+        if (v === 0) return false;
+        const direcionado = !!(e.desvios && e.desvios[k]) || !!c.colecaoManual;
+        return (!!v || direcionado) && !!fichaDe(c);
+    }
+    const nomeFicha = (k) => { if (k === 'ignorar') return '🚫 Fora'; const c = colsSC().find(x => x.id === k); return c ? ((c.icone ? c.icone + ' ' : '') + c.nome) : k; };
+    const corFicha = (k) => COR_ROTA[k] || '#94a3b8';
+    function organizarNaFicha(lista, sim) {
+        const e = SC.modo && SC.modo.envio; if (!e) return;
+        const f = e.fichario = e.fichario || {}, rv = e.revisados = e.revisados || {}, hoje = new Date().toISOString().slice(0, 10);
+        const vao = sim ? lista.filter(c => fichaDe(c)) : lista;
+        if (sim && !vao.length) return S.aviso('Escolha a rota (para onde vai) antes de guardar na ficha.', 'ruim');
+        vao.forEach(c => { const k = L.chaveSC(c); if (sim) { f[k] = hoje; rv[k] = hoje; } else f[k] = 0; });
+        SC.sujo = true; E.sel.clear();
+        const fs = [...new Set(vao.map(fichaDe))];
+        S.aviso(sim ? `🗂 ${vao.length} guardado(s) na ficha ${fs.map(nomeFicha).join(', ')}${lista.length > vao.length ? ` · ${lista.length - vao.length} sem rota ficaram na lista` : ''}. Use 💾 Salvar progresso para guardar.`
+            : `↩ ${vao.length} voltaram para a lista principal.`, 'ok');
+        desenharTabela(); pintarBarraSC();
+    }
+    function pintarFichario() {
+        const el = $('#le-fichario'); if (!el) return;
+        if (!SC.modo) { el.hidden = true; el.innerHTML = ''; return; }
+        const n = new Map(), obras = new Map(), obrasPrincipal = new Set(); let principal = 0;
+        const rv = SC.modo.envio.revisados || {}, jaFeitos = [];      // ✔ revisados (de antes do fichário) que ainda estão na lista principal
+        E.canais.forEach(c => { if (naFicha(c)) { const k = fichaDe(c); n.set(k, (n.get(k) || 0) + 1); if (!obras.has(k)) obras.set(k, new Set()); obras.get(k).add(obraDe(c)); } else { principal++; obrasPrincipal.add(obraDe(c)); if (rv[L.chaveSC(c)] && fichaDe(c)) jaFeitos.push(c); } });
+        if (SC.ficha && SC.ficha !== '*' && !n.has(SC.ficha)) n.set(SC.ficha, 0);
+        const ordem = colsSC().map(c => c.id).concat('ignorar').filter(k => n.has(k)).concat([...n.keys()].filter(k => k !== 'ignorar' && !colsSC().some(c => c.id === k)));
+        const aba = (k, rot, num, cor, dica, nObras) => `<button class="le-ficha${SC.ficha === k ? ' on' : ''}" role="tab" aria-selected="${SC.ficha === k}" data-ficha="${esc(k)}" style="--fc:${cor}" title="${esc(dica)}">${rot} <b>${numSC(num)}</b>${rotuloObras(num, nObras)}</button>`;
+        el.hidden = false;
+        el.innerHTML = aba('', principal ? '📥 A organizar' : '✅ Tudo organizado', principal, '#e5e7eb', 'Lista principal: tudo que ainda não foi guardado numa ficha', obrasPrincipal.size)
+            + ordem.map(k => aba(k, esc(nomeFicha(k)), n.get(k), corFicha(k), 'Itens guardados na ficha ' + nomeFicha(k) + ' (botão direito → ↩ Devolver à lista principal)', (obras.get(k) || new Set()).size)).join('')
+            + aba('*', '∑ Tudo', E.canais.length, '#64748b', 'Todos os itens, organizados ou não')
+            + (principal || !n.size ? '' : '<span class="le-ficha-ok">🎉 lista principal vazia: tudo no lugar!</span>')
+            + (jaFeitos.length ? `<button class="le-bt le-ficha-rv" data-ficha-rv title="Os itens que você já tinha revisado (✔) e direcionado antes do fichário existir vão cada um para a ficha da sua rota">🗂 Guardar nas fichas os ${numSC(jaFeitos.length)} já revisados ✔</button>` : '')
+            + '<small class="le-dica">Botão direito nos marcados → 🗂 Organizar na ficha (ou tecla O)</small>';
+        el.onclick = (ev) => {
+            if (ev.target.closest('[data-ficha-rv]')) return organizarNaFicha(jaFeitos, true);
+            const b = ev.target.closest('[data-ficha]'); if (!b) return; SC.ficha = b.dataset.ficha; E.sel.clear(); const corpo = $('#le-corpo'); if (corpo) corpo.scrollTop = 0; const box = $('#le-cards'); if (box) box.scrollTop = 0; desenharTabela(); pintarFichario(); };
+    }
     function filtroSC(lista) {
+        if (SC.modo && SC.ficha !== '*') lista = lista.filter(c => SC.ficha ? (naFicha(c) && fichaDe(c) === SC.ficha) : !naFicha(c));
         if (!SC.modo || !SC.filtro) return lista;
         if (SC.filtro === 'revisar' || SC.filtro === 'revisados') { const rv = SC.modo.envio.revisados || {}; return lista.filter(c => SC.filtro === 'revisados' ? !!rv[L.chaveSC(c)] : !rv[L.chaveSC(c)]); }
         return lista.filter(c => { const r = rotaSC(c); return SC.filtro === 'novos' ? r.novo : SC.filtro === 'pendentes' ? r.motivo === 'pendente' : SC.filtro === 'desviados' ? (r.motivo === 'manual' || r.motivo === 'regra' || r.motivo === 'ignorar') : SC.filtro === 'padrao' ? (r.motivo === 'padrao' || r.motivo === 'rota' || r.motivo === 'sugestao') : true; });
@@ -1851,12 +1934,13 @@
         return `${rv ? `<b class="le-sc-rv" title="Revisado em ${esc(rv)}">✔</b>` : ''}${r.novo ? '<b class="le-sc-novo">NOVO</b>' : ''}<span class="le-sc-tag ${cls}" title="${r.motivo === 'regra' ? 'Por regra: ' + esc(r.regra.contem) : r.motivo === 'manual' ? 'Desviado por você' : r.motivo === 'padrao' ? 'Destino do envio' : r.motivo === 'rota' ? 'Rota do grupo "' + esc(L.grupoDe(c)) + '"' : r.motivo === 'sugestao' ? 'Sugestão (grupo novo)' : r.grupoNovo ? 'Grupo novo, sem rota: escolha no passo 3' : ''}">${esc(txt)}</span>`;
     }
     function pintarBarraSC() {
-        const el = $('#le-sc-barra'); if (!el) return;
+        const el = $('#le-sc-barra'); pintarFichario(); if (!el) return;
         if (!SC.modo) { el.hidden = true; el.innerHTML = ''; return; }
         const e = SC.modo.envio, cols = colsSC();
         const n = { novos: 0, pendentes: 0, desviados: 0 };
         n.revisar = 0; const rvs = e.revisados || {};
-        E.canais.forEach(c => { const r = rotaSC(c); if (!rvs[L.chaveSC(c)]) n.revisar++; if (r.novo) n.novos++; if (r.motivo === 'pendente') n.pendentes++; if (r.motivo === 'manual' || r.motivo === 'regra' || r.motivo === 'ignorar') n.desviados++; });
+        const ob = { novos: new Set(), pendentes: new Set(), desviados: new Set() };
+        E.canais.forEach(c => { const r = rotaSC(c); if (!rvs[L.chaveSC(c)]) n.revisar++; if (r.novo) { n.novos++; ob.novos.add(obraDe(c)); } if (r.motivo === 'pendente') { n.pendentes++; ob.pendentes.add(obraDe(c)); } if (r.motivo === 'manual' || r.motivo === 'regra' || r.motivo === 'ignorar') { n.desviados++; ob.desviados.add(obraDe(c)); } });
         const sug = L.sugerirRegras(E.canais, e).slice(0, 3);
         el.hidden = false;
         const gr = SC.modo.grupo;
@@ -1864,7 +1948,7 @@
         const cab = gr ? `grupo <b>${esc(gr)}</b> → <b>${esc(rotaGr ? (rotaGr.destino === 'ignorar' ? 'fica de fora' : L.destinoTexto(rotaGr.destino, cols)) : 'sem rota')}</b>`
             : e.tipoLista === 'mista' ? `<b>lista mista</b> · ${e.rotas.length} rotas por grupo` : `padrão → <b>${esc(L.destinoTexto(e.destino, cols))}</b>`;
         el.innerHTML = `<b>🔀 SIDECHAIN</b><span>${esc(e.nome)} · ${cab}</span>
-          <div class="le-chips">${[['', 'Todos'], ['novos', `🔔 Novos ${n.novos}`], ['pendentes', `⏳ Esperando ${n.pendentes}`], ['desviados', `Desviados ${n.desviados}`], ['padrao', e.tipoLista === 'mista' ? 'Pela rota' : 'No padrão'], ['revisar', `⬜ Falta revisar ${n.revisar}`], ['revisados', `✔ Revisados ${E.canais.length - n.revisar}`]].map(([k, t]) => `<button class="le-chip ${SC.filtro === k ? 'on' : ''}" data-sc-filtro="${k}">${t}</button>`).join('')}</div>
+          <div class="le-chips">${[['', 'Todos'], ['novos', `🔔 Novos ${n.novos}${rotuloObras(n.novos, ob.novos.size)}`], ['pendentes', `⏳ Esperando ${n.pendentes}${rotuloObras(n.pendentes, ob.pendentes.size)}`], ['desviados', `Desviados ${n.desviados}${rotuloObras(n.desviados, ob.desviados.size)}`], ['padrao', e.tipoLista === 'mista' ? 'Pela rota' : 'No padrão'], ['revisar', `⬜ Falta revisar ${n.revisar}`], ['revisados', `✔ Revisados ${E.canais.length - n.revisar}`]].map(([k, t]) => `<button class="le-chip ${SC.filtro === k ? 'on' : ''}" data-sc-filtro="${k}">${t}</button>`).join('')}</div>
           <button class="le-bt" id="le-sc-rev" title="Marca os itens marcados (caixinhas) como revisados: fica gravado e aparece ✔ na próxima vez (R)">✔ Revisados</button>
           <button class="le-bt" id="le-sc-desrev" title="Tira o ✔ dos itens marcados">⬜ Tirar ✔</button>
           <button class="le-bt" id="le-sc-gravar" title="Grava agora tudo o que você fez (rotas, revisados, ajustes) e continua aqui">💾 Salvar progresso${SC.sujo ? ' ●' : ''}</button>
@@ -1917,9 +2001,9 @@
     function desviarSC(marcados, d) {
         const e = SC.modo.envio;
         const hoje = new Date().toISOString().slice(0, 10); e.revisados = e.revisados || {};
-        marcados.forEach(c => { const k = L.chaveSC(c); if (d == null) delete e.desvios[k]; else { e.desvios[k] = d; e.revisados[k] = hoje; } });
+        marcados.forEach(c => { const k = L.chaveSC(c); if (d == null) delete e.desvios[k]; else { e.desvios[k] = d; e.revisados[k] = hoje; if (e.fichario && e.fichario[k] === 0) delete e.fichario[k]; } });
         SC.sujo = true; E.sel.clear();
-        S.aviso(d == null ? `${marcados.length} voltaram ao destino do envio.` : `${marcados.length} → ${L.destinoTexto(d, colsSC())}. Clique em ✓ Concluir e depois em 💾 Salvar.`, 'ok');
+        S.aviso(d == null ? `${marcados.length} voltaram ao destino do envio.` : `${marcados.length} → ${L.destinoTexto(d, colsSC())} 🗂 já na ficha ${nomeFicha(d === 'ignorar' ? 'ignorar' : d.colecao)}. Use 💾 Salvar progresso para guardar.`, 'ok');
         desenharTabela(); pintarBarraSC();
     }
 
@@ -2446,6 +2530,9 @@
 .le-chips{display:flex;flex-wrap:wrap;gap:6px}
 .le-chip{padding:5px 10px;border-radius:999px;background:#161b24;color:#cbd5e1;font-size:12px;font-weight:700;border:1px solid transparent}
 .le-chip small{color:#6b7480;font-weight:600;margin-left:4px}
+.le-obras{margin-left:5px;padding:1px 6px;border-radius:8px;background:rgba(255,255,255,.08);color:#cbd5e1!important;font-size:10.5px;font-weight:700}
+.le-filtros-ativos{display:flex;flex-direction:column;gap:6px;margin:0 0 10px;padding:8px 10px;border-radius:9px;background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.45);color:#fde68a;font-size:11.5px;line-height:1.35}
+.le-filtros-ativos .le-bt{align-self:flex-start;border-color:#fbbf24;color:#fde68a}
 .le-chip.on{background:#102a31;color:#67e8f9;border-color:#1f5560}.le-chip.on small{color:#67e8f9}
 .le-chip.rosa.on{background:#2a1020;color:#ff7ac0;border-color:#5a1f40}
 .le-meio{display:flex;flex-direction:column;min-width:0;min-height:0}
@@ -2575,6 +2662,8 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
 .le-serie-t{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:#cbd5e1;padding:3px 0 0 4px}.le-nm-prev{max-height:220px;overflow:auto;font-size:12px;display:flex;flex-direction:column;gap:3px}.le-nm-prev s{color:var(--s)}
 .le-tmdb{display:flex;gap:10px;margin:4px 0 2px;font-size:12px;color:#cbd5e1}.le-tmdb img{width:58px;height:86px;object-fit:cover;border-radius:6px;flex-shrink:0}.le-tmdb p{margin:3px 0 0;color:var(--s);line-height:1.4}.le-tmdb small{color:#fbbf24}
 .le-sc-mais{margin-top:6px;padding:8px 10px;border-radius:10px;background:#0d1016;border:1px solid #2a3140;font-size:12.5px}.le-sc-mais summary{cursor:pointer;font-weight:800;color:#cbd5e1}.le-sc-mais[open] summary{margin-bottom:6px}
+.le-marcar-tipo{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:7px 14px;background:#0b111a;border-bottom:1px solid #1f2937;font-size:12px}.le-marcar-tipo[hidden]{display:none}.le-marcar-tipo .le-chips{margin:0}.le-marcar-tipo .le-chip b{color:#22d3ee;margin-left:2px}.le-marcar-tipo .le-chip.on b{color:inherit}.le-marcar-tipo small{opacity:.8}
+.le-fichario{display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 6px;padding:8px 14px 0;border-bottom:2px solid #1f2937;background:#0a0f17}.le-fichario[hidden]{display:none}.le-ficha{--fc:#94a3b8;position:relative;padding:6px 12px 5px;border:1px solid #273244;border-bottom:none;border-radius:9px 9px 0 0;background:#111827;color:#9ca3af;font-size:12px;cursor:pointer;margin-bottom:-2px;box-shadow:inset 0 3px 0 var(--fc)}.le-ficha b{color:var(--fc);font-variant-numeric:tabular-nums;margin-left:3px}.le-ficha:hover{color:#e5e7eb;background:#162032}.le-ficha.on{background:#0d121b;color:#fff;border-color:var(--fc);border-bottom:2px solid #0d121b;box-shadow:inset 0 3px 0 var(--fc),0 -4px 14px color-mix(in srgb,var(--fc) 30%,transparent)}.le-ficha:focus-visible{outline:2px solid var(--fc);outline-offset:1px}.le-ficha-rv{margin:0 0 5px 8px;padding:4px 10px;font-size:11.5px;border-color:#4ade80;color:#bbf7d0}.le-ficha-ok{color:#4ade80;font-size:12px;font-weight:700;padding:0 6px 6px}.le-fichario .le-dica{margin-left:auto;padding-bottom:6px}
 .le-sc-barra{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:9px 14px;background:linear-gradient(90deg,#2a0b1c,#0b1d24);border-bottom:1px solid var(--r);font-size:12.5px}.le-sc-barra>b{color:#ff7ac0;letter-spacing:.12em}.le-sc-barra .le-chips{margin:0}
 .le-sc-sug{display:flex;flex-wrap:wrap;gap:6px;width:100%;align-items:center;font-size:12px}
 .le-sc-tag{margin-right:8px;font-size:11px;font-weight:800;padding:2px 7px;border-radius:99px;background:#102a31;color:#67e8f9;white-space:nowrap}.le-sc-tag.desv{background:#2a0b1c;color:#ff7ac0}.le-sc-tag.ign{background:#1c1c22;color:#9aa3ad;text-decoration:line-through}.le-sc-tag.pend{background:#2a2108;color:#fbbf24}.le-sc-tag.pad{opacity:.6}
@@ -2703,6 +2792,8 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
               </div>
               <div class="le-sc-barra" id="le-sc-barra" hidden></div>
               <div class="le-scan" id="le-scan-barra" hidden></div>
+              <div class="le-marcar-tipo" id="le-marcar-tipo" hidden></div>
+              <div class="le-fichario" id="le-fichario" role="tablist" aria-label="Fichário: itens organizados por coleção" hidden></div>
               <div class="le-cab" role="row"><button class="le-caixa" id="le-cab-todos" title="Marcar todos os visíveis (Ctrl+A)" aria-label="Marcar todos os visíveis"></button><span>Logo</span><span>Canal</span><span>Grupo</span><span>Idioma</span><span title="Guia de programação (EPG)">Guia</span><span>Status</span><span>Abre em</span></div>
               <div id="le-corpo" role="table" aria-label="Canais"><div id="le-alto" style="position:relative"></div></div>
               <div id="le-cards" class="le-cards" hidden></div>
@@ -2755,17 +2846,37 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
             return `<div class="le-lista"><div><b>${esc(l.nome)}</b><small>${esc(l.formato.toUpperCase())} · ${cs.length} canais · ${testados ? `<span style="color:#4ade80">${vivos} vivos</span>` : '<span style="color:#fbbf24">não testada</span>'}</small></div><button data-tirar-lista="${esc(l.id)}" title="Fechar a lista" aria-label="Fechar a lista ${esc(l.nome)}">✕</button></div>`;
         }).join('');
     }
+    // tudo o que está escondendo itens agora (lateral + busca), em palavras
+    const FILTRO_NOME = { soVivos: 'Só vivos', semLogo: 'Sem logo', semGuia: 'Sem guia', semCategoria: 'Sem categoria', duplicados: 'Duplicados', quarentena: 'Quarentena', naStudio: 'Já na Studio' };
+    const CAMPO_NOME = { naturezas: 'Tipo de item', generos: 'Gênero', grupos: 'Grupo', idiomas: 'Idioma', tipos: 'Tipo', paises: 'País', status: 'Status' };
+    function filtrosLigados() {
+        const a = [];
+        if (E.f.busca && E.f.busca.trim()) a.push('busca "' + E.f.busca.trim() + '"');
+        Object.keys(FILTRO_NOME).forEach(k => { if (E.f[k]) a.push(FILTRO_NOME[k]); });
+        Object.keys(CAMPO_NOME).forEach(k => { if (E.f[k] && E.f[k].size) a.push(CAMPO_NOME[k] + ': ' + [...E.f[k]].map(v => v === '?' ? 'sem info' : v).join(', ')); });
+        return a;
+    }
+    function limparFiltros() {
+        Object.keys(CAMPO_NOME).forEach(k => { if (E.f[k] && E.f[k].clear) E.f[k].clear(); });
+        Object.keys(FILTRO_NOME).forEach(k => { E.f[k] = false; });
+        E.f.busca = ''; const b = $('#le-busca'); if (b) b.value = '';
+        desenharFiltros(); desenharTabela();
+    }
     function desenharFiltros() {
         const el = $('#le-filtros'); if (!el) return;
         filtrados();
         const C = E.cont;
         const grupo = (rot, campo, mapa, rotulos = {}) => {
             const ops = [...mapa.entries()].sort((a, b) => b[1] - a[1]).slice(0, campo === 'grupos' ? 30 : campo === 'generos' ? 24 : 14);
+            // o que está LIGADO aparece sempre (antes um filtro fora dos primeiros da lista ficava ligado e invisível: não dava para desligar)
+            E.f[campo].forEach(k => { if (!ops.some(o => o[0] === k)) ops.push([k, mapa.get(k) || 0]); });
             if (ops.length < 2 && !E.f[campo].size) return '';
             return `<div style="margin-bottom:10px"><div class="le-dica" style="margin-bottom:5px">${esc(rot)}</div><div class="le-chips">${ops.map(([k, n]) => `<button class="le-chip ${E.f[campo].has(k) ? 'on' : ''}" data-f="${campo}" data-v="${esc(k)}">${esc(rotulos[k] || (k === '?' ? 'sem info' : k))}<small>${n}</small></button>`).join('')}</div></div>`;
         };
         const topo = (m, n) => { if (!m) return new Map(); const arr = [...m].sort((a, b) => b[1] - a[1]); const keep = arr.slice(0, n); arr.slice(n).forEach(x => { if (E.f.generos.has(x[0]) || E.f.grupos.has(x[0])) keep.push(x); }); return new Map(keep); };
+        const ativos = filtrosLigados();
         el.innerHTML = `
+          ${ativos.length ? `<div class="le-filtros-ativos"><span>🔎 <b>${ativos.length}</b> filtro${ativos.length > 1 ? 's' : ''} ligado${ativos.length > 1 ? 's' : ''}: ${esc(ativos.join(' · '))}</span><button class="le-bt" data-limpar-filtros title="Desliga todos os filtros e a busca (mostra a lista inteira)">✖ Limpar filtros</button></div>` : ''}
           <div class="le-chips" style="margin-bottom:10px">
             <button class="le-chip rosa ${E.f.soVivos ? 'on' : ''}" data-t="soVivos">Só vivos</button>
             <button class="le-chip ${E.f.semLogo ? 'on' : ''}" data-t="semLogo">Sem logo</button>
@@ -2889,9 +3000,34 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
     function contarSelCards() {
         const r = $('#le-rodape'); if (r) { const sel = r.querySelector('.le-cards-sel') || r.appendChild(Object.assign(document.createElement('span'), { className: 'le-cards-sel' })); sel.innerHTML = `<b>${E.sel.size}</b> marcados`; }
     }
+    // ---------- ☑ MARCAR POR TIPO: todos os filmes, todos os episódios (séries), canais… do que está na tela ----------
+    function pintarMarcarTipo() {
+        const el = $('#le-marcar-tipo'); if (!el) return;
+        if (!E.canais.length || !E.visiveis.length) { el.hidden = true; el.innerHTML = ''; return; }
+        const por = new Map();
+        for (const c of E.visiveis) { const k = c.natureza || 'canal'; if (!por.has(k)) por.set(k, []); por.get(k).push(c); }
+        const series = (lista) => new Set(lista.map(c => (c.video && c.video.serie) || c.nome)).size;
+        el.hidden = false;
+        el.innerHTML = `<span class="le-dica">☑ Marcar de uma vez:</span>`
+            + L.NATUREZAS.filter(([k]) => por.has(k)).map(([k, ic, nome]) => {
+                const l = por.get(k), todos = l.every(c => E.sel.has(c.id));
+                const rot = k === 'episodio' ? `${ic} Séries <b>${numSC(series(l))}</b> <small>(${numSC(l.length)} ep.)</small>` : `${ic} ${esc(nome.split(' /')[0])}s <b>${numSC(l.length)}</b>`;
+                return `<button class="le-chip${todos ? ' on' : ''}" data-marcar-tipo="${k}" title="${todos ? 'Desmarcar' : 'Marcar'} todos os itens deste tipo que estão na tela (respeita a busca, os filtros e a ficha aberta)">${rot}</button>`;
+            }).join('')
+            + (E.sel.size ? `<button class="le-chip" data-marcar-tipo="" title="Desmarcar tudo">✕ Desmarcar (${numSC(E.sel.size)})</button><small class="le-dica">${SC.modo ? 'Agora: rota num card, botão direito → coleção, ou "Enviar marcados para…"' : 'Agora: botão direito → 🎬 Vai para… ou ➜ Jogar na lista nova'}</small>` : '');
+        el.onclick = (ev) => {
+            const b = ev.target.closest('[data-marcar-tipo]'); if (!b) return;
+            const k = b.dataset.marcarTipo;
+            if (!k) E.sel.clear();
+            else { const l = E.visiveis.filter(c => (c.natureza || 'canal') === k), todos = l.every(c => E.sel.has(c.id)); l.forEach(c => { if (todos) E.sel.delete(c.id); else E.sel.add(c.id); }); }
+            desenharTabela(); if (SC.modo) pintarBarraSC(); if (vista.modo === 'cards') contarSelCards();
+            S.aviso(`${numSC(E.sel.size)} marcado(s).`, 'ok');
+        };
+    }
     function desenharTabela() {
         const corpo = $('#le-corpo'), alto = $('#le-alto'); if (!corpo || !alto) return;
         E.visiveis = filtrados();
+        pintarMarcarTipo();
         alto.style.height = E.visiveis.length * ALTURA_LINHA + 'px';
         pintarJanela();
         if (vista.modo === 'cards') desenharCards();
@@ -2905,7 +3041,8 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
         if (r) {
             const s = E.cont.status;
             const vivos = (s.get('vivo') || 0) + (s.get('lento') || 0) + (s.get('pede-ua') || 0);
-            r.innerHTML = `<span><b>${E.visiveis.length}</b> de ${E.canais.length} canais</span><span><b style="color:#4ade80">${vivos}</b> vivos</span><span><b style="color:#f87171">${(s.get('morto') || 0) + (s.get('bloqueado') || 0)}</b> com problema</span><span><b style="color:#a78bfa">${[...E.cont.chaves.values()].filter(n => n > 1).length}</b> canais com cópia</span><span><b style="color:#67e8f9">${E.sel.size}</b> selecionados</span>`;
+            const nObras = contarObras(E.visiveis), nAtivos = filtrosLigados().length;
+            r.innerHTML = `<span><b>${E.visiveis.length}</b> de ${E.canais.length} canais${nObras < E.visiveis.length ? ` · <b>${nObras}</b> obra${nObras > 1 ? 's' : ''}` : ''}${nAtivos ? ` · <b style="color:#fbbf24">${nAtivos} filtro${nAtivos > 1 ? 's' : ''} ligado${nAtivos > 1 ? 's' : ''}</b>` : ''}</span><span><b style="color:#4ade80">${vivos}</b> vivos</span><span><b style="color:#f87171">${(s.get('morto') || 0) + (s.get('bloqueado') || 0)}</b> com problema</span><span><b style="color:#a78bfa">${[...E.cont.chaves.values()].filter(n => n > 1).length}</b> canais com cópia</span><span><b style="color:#67e8f9">${E.sel.size}</b> selecionados</span>`;
         }
     }
     function pintarJanela() {
@@ -3250,6 +3387,7 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
           <div class="le-fs-grade">
             ${!ep ? `<label class="le-fs-campo"><span>Título</span><input class="le-campo" id="le-fs-titulo" value="${esc((c.video && c.video.titulo) || '')}" placeholder="${esc(c.nome)}"></label>
             <label class="le-fs-campo"><span>Ano</span><input class="le-campo" id="le-fs-ano" type="number" value="${esc((c.video && c.video.ano) || '')}" placeholder="—"></label>` : ''}
+            ${sel('selo', '🏷️ Selo', L.SELOS.concat(['nenhum']), '(o da lista: automático)')}
             <label class="le-fs-campo cheio"><span>TMDB da obra</span><input class="le-campo" data-fs="tmdb" value="${esc(v('tmdb') || '')}" placeholder="cole o link do TMDB ou ${ep ? 'tv' : 'movie'}/123 — vazio = automático"><small>diz exatamente qual obra é (o robô busca a capa, o banner e a sinopse dela) · use quando o nome é igual ao de outra produção</small></label>
             ${url('capa', 'Capa (imagem vertical)')}
             ${url('banner', 'Banner (imagem horizontal)')}
@@ -3406,6 +3544,10 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
         if (SC.modo) {
             const e = SC.modo.envio, cols = colsSC();
             itens.push(['🔀 Sidechain · ' + qual, null]);
+            const fichas = [...new Set(lista.map(fichaDe).filter(Boolean))], soltos = lista.filter(c => fichaDe(c) && !naFicha(c)), guardados = lista.filter(naFicha);
+            if (soltos.length) itens.push([`🗂 Organizar na ficha ${fichas.length === 1 ? '"' + nomeFicha(fichas[0]) + '"' : '(' + fichas.map(nomeFicha).join(' · ') + ')'} (O)`, () => organizarNaFicha(lista, true)]);
+            else if (!guardados.length) itens.push(['🗂 Organizar na ficha (escolha a rota antes)', null]);
+            if (guardados.length) itens.push([`↩ Devolver à lista principal${guardados.length > 1 ? ' (' + guardados.length + ')' : ''}`, () => organizarNaFicha(guardados, false)]);
             itens.push(['Enviar para… (país, idioma, categoria)', () => escolherDestinoSC(lista)]);
             cols.filter(c => !comPais(c)).forEach(c => { if (e.destino.colecao !== c.id) itens.push([`→ ${c.nome}`, () => desviarSC(lista, { colecao: c.id })]); });
             itens.push(['🚫 Ignorar', () => desviarSC(lista, 'ignorar')], ['↩ Voltar ao padrão (' + L.destinoTexto(e.destino, cols) + ')', () => desviarSC(lista, null)]);
@@ -3544,6 +3686,7 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
             if (t.dataset.logo) return abrirLogo(E.canais.find(c => c.id === t.dataset.logo));
             if (t.dataset.f) { const s = E.f[t.dataset.f]; s.has(t.dataset.v) ? s.delete(t.dataset.v) : s.add(t.dataset.v); desenharFiltros(); desenharTabela(); return; }
             if (t.dataset.t) { E.f[t.dataset.t] = !E.f[t.dataset.t]; desenharFiltros(); desenharTabela(); return; }
+            if (t.dataset.limparFiltros != null) return limparFiltros();
             if (t.dataset.subir) return moverNaNova(+t.dataset.subir, -1);
             if (t.dataset.descer) return moverNaNova(+t.dataset.descer, 1);
             if (t.dataset.tirar) return tirarDaNova(+t.dataset.tirar);
@@ -3600,6 +3743,7 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
             else if (!ctrl && k === 'f' && c && L.ehVideo(c)) { e.preventDefault(); abrirFichaItem(c); }
             else if (!ctrl && k === 'y' && (c || E.sel.size)) { e.preventDefault(); escolherNatureza(E.sel.size > 1 ? null : c); }
             else if (!ctrl && k === 'u') { e.preventDefault(); alternarLupa(); }
+            else if (!ctrl && k === 'o' && SC.modo && (c || E.sel.size)) { e.preventDefault(); const l = E.sel.size ? selecionados() : [c]; organizarNaFicha(l, !l.every(naFicha)); }
             else if (!ctrl && k === 'r' && SC.modo && (c || E.sel.size)) { e.preventDefault(); const l = E.sel.size ? selecionados() : [c]; const rv = SC.modo.envio.revisados || {}; marcarRevisados(l, !l.every(x => rv[L.chaveSC(x)])); }
             else if (!ctrl && k === 'm') { e.preventDefault(); $('#le-mudo').click(); }
             else if (!ctrl && (k === '+' || k === '=')) { e.preventDefault(); mudarSom({ vol: E.som.vol + 0.1 }); }
@@ -3616,5 +3760,11 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
         });
     }
 
-    window.CZLinkEdit = { desenhar, parar: pararVideo, _estado: E };
+    // ▶ testador de vídeo (o mesmo da 🖼 Ficha) para o editor das Coleções
+    const testador = {
+        html: (titulo) => telaHTML(titulo),
+        tocar: (box, url, titulo) => tocarEm(box, {}, url, titulo),
+        parar: (box) => pararFicha(box && box.querySelector('video'))
+    };
+    window.CZLinkEdit = { desenhar, parar: pararVideo, testador, _estado: E };
 })();

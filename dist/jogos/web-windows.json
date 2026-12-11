@@ -10,7 +10,9 @@
     "Suspense",
     "RPG"
    ],
+   "added": "2026-11-08",
    "destaque": true,
+   "destaqueOrdem": 2,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/9fa0bb67ba754c1b4e5921c3bc837ceb.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256978016/movie_max_vp9.webm?t=1698177291",
    "logo": "https://cdn2.steamgriddb.com/logo/9fa0bb67ba754c1b4e5921c3bc837ceb.png",
@@ -24,6 +26,7 @@
    "console": "web-windows",
    "players": 8,
    "core": "web",
+   "nomeBase": "Among Us",
    "aparelhos": [
     "tv",
     "pc"
@@ -42,6 +45,7 @@
     "Guerra"
    ],
    "destaque": true,
+   "destaqueOrdem": 4,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/4e714dc795dc50b932e2a837e3efc472.png",
    "logo": "https://cdn2.steamgriddb.com/logo/4e714dc795dc50b932e2a837e3efc472.png",
    "bgImg": "banner",
@@ -52,6 +56,7 @@
    "bannerThumb": "https://cdn.mos.cms.futurecdn.net/6shBTwxAoEknpGcKq3DQZ5.jpg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Call of Duty: Black Ops Zombies",
    "aparelhos": [
     "tv",
     "pc"
@@ -69,6 +74,7 @@
     "role-playing"
    ],
    "destaque": true,
+   "destaqueOrdem": 7,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/a15612aee1f0b2fdf1768df0d2688bd1.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256660296/movie_max.webm?t=1454099186",
    "logo": "https://cdn2.steamgriddb.com/logo/a15612aee1f0b2fdf1768df0d2688bd1.png",
@@ -82,6 +88,7 @@
    "console": "web-windows",
    "players": 8,
    "core": "web",
+   "nomeBase": "Stardew Valley",
    "aparelhos": [
     "tv",
     "pc"
@@ -89,33 +96,6 @@
    "web": true,
    "license": "livre",
    "controls": "gamepad"
-  },
-  {
-   "title": "Taiko no Tatsujin",
-   "desc": "Acompanhe os carismáticos e coloridos tambores irmãos, Don-chan e Katsu-chan, em um universo vibrante onde o ritmo musical é a alma de tudo. O objetivo do jogador é simples, mas desafiador: dominar a arte do tradicional tambor japonês (Taiko) acertando notas frenéticas ao som de um catálogo musical massivo. O repertório mistura clássicos dos videogames, aberturas de animes famosos, músicas Vocaloid, clássicos da música erudita e sucessos do J-Pop.",
-   "year": 2022,
-   "genre": [
-    "Musical",
-    "Ritmo"
-   ],
-   "destaque": true,
-   "bannerlogo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
-   "logo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
-   "bgImg": "banner",
-   "bgPosY": 0,
-   "studio": "jogos-web/web-windows/taiko-no-tatsujin",
-   "url": "https://cjdgrevival.com/",
-   "thumb": "https://store-images.s-microsoft.com/image/apps.29856.13744419880759751.76c7be28-be8f-493a-80e6-4c0af4541010.1d928aed-e13a-47f7-9951-da8a72fabb3a",
-   "bannerThumb": "https://cms-assets.xboxservices.com/assets/3b/47/3b473d87-7723-40fb-a75d-a39eb23a5dd9.png?n=XB_ww_TaikoDF_DLC_TMP_SuperHeroArt_3840x2160.png&q=90&o=f&w=480&h=270",
-   "console": "web-windows",
-   "players": 2,
-   "core": "web",
-   "aparelhos": [
-    "tv",
-    "pc"
-   ],
-   "web": true,
-   "license": "livre"
   },
   {
    "title": "Terraria",
@@ -127,6 +107,7 @@
     "construção e gerenciamento em mundo aberto ."
    ],
    "destaque": true,
+   "destaqueOrdem": 8,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/af922fd52975aee0083fb8e0ba9c1d64.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256785003/movie_max_vp9.webm?t=1589654781",
    "logo": "https://cdn2.steamgriddb.com/logo/af922fd52975aee0083fb8e0ba9c1d64.png",
@@ -141,6 +122,7 @@
    "console": "web-windows",
    "players": 4,
    "core": "web",
+   "nomeBase": "Terraria",
    "aparelhos": [
     "tv",
     "pc"
@@ -160,6 +142,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/6df9da662db7fb28873e3c33b06a5751.png",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "arco",
    "aparelhos": [
     "tv",
     "pc"
@@ -183,6 +166,7 @@
    "bannerThumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Astromenace_Gameplay.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Astromenace",
    "aparelhos": [
     "pc"
    ],
@@ -194,12 +178,14 @@
    "desc": "Port para navegador · ripleyxlr8.github.io",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/3bc34021d83bfb53cec7a5b12ea95753.png",
    "logo": "https://cdn2.steamgriddb.com/logo/3bc34021d83bfb53cec7a5b12ea95753.png",
+   "bgImg": "banner",
    "studio": "jogos-web/web-windows/atlantis-the-lost-tales",
    "url": "https://ripleyxlr8.github.io/atlantis-native/",
    "thumb": "https://cdn2.steamgriddb.com/grid/05d5b29c9a6391435c33e612801fd36a.png",
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/004cbc35eed8995456a63ec720fe63c7.jpg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Atlantis: The Lost Tales",
    "aparelhos": [
     "tv",
     "pc"
@@ -228,6 +214,7 @@
    "console": "web-windows",
    "players": 8,
    "core": "web",
+   "nomeBase": "Brawlhalla",
    "aparelhos": [
     "tv",
     "pc"
@@ -247,6 +234,7 @@
    "bannerThumb": "https://bunnyhop.lol/about/ghost.webp",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Bunny Hop lol",
    "aparelhos": [
     "tv",
     "pc"
@@ -265,12 +253,14 @@
    ],
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/13d429db192fbc7b5cabf9b936cf78e1.png",
    "logo": "https://cdn2.steamgriddb.com/logo/13d429db192fbc7b5cabf9b936cf78e1.png",
+   "bgImg": "banner",
    "studio": "jogos-web/web-windows/counter-strike-e-half-life-2",
    "url": "https://pixelsuft.github.io/hl/",
    "thumb": "https://cdn2.steamgriddb.com/grid/9e63bf4c221fde71b7a71661cc5816e1.jpg",
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/1be3614ec5d67a9fe3fd389516f369ea.png",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Counter Strike & Half Life (2)",
    "aparelhos": [
     "tv",
     "pc"
@@ -303,6 +293,7 @@
    "console": "web-windows",
    "players": 2,
    "core": "web",
+   "nomeBase": "Cuphead",
    "aparelhos": [
     "tv",
     "pc"
@@ -326,6 +317,7 @@
    "bannerThumb": "https://4kwallpapers.com/images/wallpapers/cyberpunk-2077-johnny-silverhand-character-v-xbox-series-x-2560x1440-1617.jpg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Cyberpunk 2077 - Browser",
    "aparelhos": [
     "tv",
     "pc"
@@ -342,6 +334,7 @@
     "Visual Novel",
     "Terror"
    ],
+   "added": "2026-11-09",
    "bannerlogo": "https://images.launchbox-app.com//3e063167-4a84-4009-9ea7-0859f0f12214.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256841082/movie_max_vp9.webm?t=1625791341",
    "logo": "https://cdn2.steamgriddb.com/logo/62b98e188905060143a433b1363b3266.png",
@@ -355,6 +348,7 @@
    "console": "web-windows",
    "players": 2,
    "core": "web",
+   "nomeBase": "Doki Doki Literature Club",
    "aparelhos": [
     "tv",
     "pc"
@@ -374,6 +368,7 @@
    "bannerThumb": "https://wallpaper.forfun.com/fetch/45/455c7479a00b47eb77b26cb238c4fcd5.jpeg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "GTA3Web",
    "aparelhos": [
     "tv",
     "pc"
@@ -403,6 +398,7 @@
    "console": "web-windows",
    "players": 2,
    "core": "web",
+   "nomeBase": "Hurrican",
    "aparelhos": [
     "tv",
     "pc"
@@ -430,6 +426,7 @@
    "bannerThumb": "https://www.lego.com/cdn/cs/aboutus/assets/bltb00f011e70e8b028/LEGO_Island_-_Project_Island.png",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Lego Island",
    "aparelhos": [
     "tv",
     "pc"
@@ -442,6 +439,7 @@
    "genre": [
     "Plataforma de aventura sandbox"
    ],
+   "added": "2026-11-14",
    "bannerlogo": "https://images.launchbox-app.com//e313fed4-ade9-46fb-965e-bd90c9158680.png",
    "logo": "https://cdn2.steamgriddb.com/logo/90915208c601cc8c86ad01250ee90c12.png",
    "bgImg": "banner",
@@ -454,6 +452,7 @@
    "console": "web-windows",
    "players": 1,
    "core": "web",
+   "nomeBase": "Minecraft Cow Tools",
    "aparelhos": [
     "tv",
     "pc"
@@ -478,6 +477,7 @@
    "previewThumb": "https://images.launchbox-app.com//b01c371a-c728-4136-ba15-9304485eda43.jpg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Minecraft Story Mode",
    "aparelhos": [
     "tv",
     "pc"
@@ -503,6 +503,7 @@
    "bannerThumb": "https://images.igdb.com/igdb/image/upload/t_720p/sc80i3.webp",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Neverball",
    "aparelhos": [
     "tv",
     "pc"
@@ -520,6 +521,7 @@
     "Plataforma",
     "Plataforma / Corre e Pula com rolagem"
    ],
+   "added": "2026-11-09",
    "bannerlogo": "https://images.launchbox-app.com//bdb3c23d-e5e6-4f00-9b3b-8e2e65332868.png",
    "logo": "https://cdn2.steamgriddb.com/logo/59353e05a88e9b4e71bc0b989a81d75a.png",
    "bgImg": "banner",
@@ -530,6 +532,34 @@
    "bannerThumb": "https://images.launchbox-app.com//b3453545-543e-442c-80ec-305fec9d845e.jpg",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "Sonic Mania Plus",
+   "aparelhos": [
+    "tv",
+    "pc"
+   ],
+   "web": true,
+   "license": "livre"
+  },
+  {
+   "title": "Taiko no Tatsujin",
+   "desc": "Acompanhe os carismáticos e coloridos tambores irmãos, Don-chan e Katsu-chan, em um universo vibrante onde o ritmo musical é a alma de tudo. O objetivo do jogador é simples, mas desafiador: dominar a arte do tradicional tambor japonês (Taiko) acertando notas frenéticas ao som de um catálogo musical massivo. O repertório mistura clássicos dos videogames, aberturas de animes famosos, músicas Vocaloid, clássicos da música erudita e sucessos do J-Pop.",
+   "year": 2022,
+   "genre": [
+    "Musical",
+    "Ritmo"
+   ],
+   "bannerlogo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/090eafc16f483e548c2417dadb193f8d.png",
+   "bgImg": "banner",
+   "bgPosY": 0,
+   "studio": "jogos-web/web-windows/taiko-no-tatsujin",
+   "url": "https://cjdgrevival.com/",
+   "thumb": "https://store-images.s-microsoft.com/image/apps.29856.13744419880759751.76c7be28-be8f-493a-80e6-4c0af4541010.1d928aed-e13a-47f7-9951-da8a72fabb3a",
+   "bannerThumb": "https://cms-assets.xboxservices.com/assets/3b/47/3b473d87-7723-40fb-a75d-a39eb23a5dd9.png?n=XB_ww_TaikoDF_DLC_TMP_SuperHeroArt_3840x2160.png&q=90&o=f&w=480&h=270",
+   "console": "web-windows",
+   "players": 2,
+   "core": "web",
+   "nomeBase": "Taiko no Tatsujin",
    "aparelhos": [
     "tv",
     "pc"
@@ -549,6 +579,7 @@
    "bannerThumb": "https://gaming-cdn.com/images/products/22895/orig/the-simpsons-hit-and-run-remake-pc-cover.jpg?v=1781086923",
    "console": "web-windows",
    "core": "web",
+   "nomeBase": "The Simpsons: Hit & Run",
    "aparelhos": [
     "tv",
     "pc"

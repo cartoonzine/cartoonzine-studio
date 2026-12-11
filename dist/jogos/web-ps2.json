@@ -11,7 +11,6 @@
     "Racing",
     "simulador de carro"
    ],
-   "destaque": true,
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--logo.png",
@@ -26,6 +25,7 @@
    "console": "web-ps2",
    "players": 2,
    "core": "web",
+   "nomeBase": "Gran Turismo 4",
    "aparelhos": [
     "tv",
     "pc"

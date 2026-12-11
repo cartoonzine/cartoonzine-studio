@@ -1,0 +1,44 @@
+{
+  "nome": "Time Killers",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Time%20Killers%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Time%20Killers%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--time-killers--capa-60cedd.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5d72aa81c615b3e31cbce199fd677a04.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/934cdec56d450281ac096f0755dac1f2.png",
+  "descricao": "Time Killers estreou nos arcades em 1992 e quatro anos depois ganhou uma versão para o Mega Drive. Na história, Vida e Morte sempre se enfrentaram, desde os períodos remotos da humanidade até o futuro. A Morte acabou derrotando muitos heróis nesse ínterim e, planejando uma vingança, resolveu congelar esses guerreiros para eles se enfrentarem em lutas de vida e morte. Você poderá escolher entre oito lutadores: bárbaro, viking, punk, cavaleiro, samurai, homem da caverna, uma jovem do futuro e um animal misterioso, com armas, socos, chutes e tudo mais em cenários que remetem à origem de cada lutador.",
+  "ano": 1996,
+  "generos": [
+    "Luta"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "Time Killers (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 572,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "60cedd138f9e855a5944f06cc1a0dd69",
+  "_ssCartEm": "2026-12-11",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "aacef6edbfc0fd16fe2be482f07886a9",
+  "_ssMd5_caixa3d": "f98c5ff9895ac0d4ea796168d4f9ac58",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--time-killers--cartucho-us-b64e82.png"
+  },
+  "_ssMd5_cartucho_us": "b64e82fa8662b43c0c8134e1953193f3",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--time-killers--caixa3d-us-886b56.png"
+  },
+  "_ssMd5_caixa3d_us": "886b5634cf45e8fb8cdab14cf3199780"
+}

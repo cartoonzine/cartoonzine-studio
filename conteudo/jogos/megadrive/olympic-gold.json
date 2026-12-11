@@ -1,0 +1,36 @@
+{
+  "nome": "Olympic Gold",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Olympic%20Gold%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Olympic%20Gold%20(JP%20-%20US%20-%20KR)%20(Rev-A).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Olympic%20Gold%20(JP%20-%20US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--olympic-gold--capa-29b923.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/650c398bdddf916e77d6e7b7f7ff3804.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/cd57e5dad5fb29f6f4fab87acdba961c.png",
+  "descricao": "Bem-vindo à Olimpíada de Barcelona de 1992 !! Esta é a sua chance de sentir todas as emoções de participar do maior evento esportivo do planeta! Você precisará de muita força e garra para receber a honra máxima: uma medalha de ouro olímpica. Qual é a sua especialidade? 100 metros rasos, arremesso de martelo, arco-e-flecha, salto com vara, nado livre, saltos ornamentais ou 110 metros com barreiras? Para quem é bom em todas estas categorias, há a Olimpíada Completa. Mas as opções não param por aí: você também pode escolher uma Mini-Olimpíada com as modalidades que proferir ou uma sessão de treinos para se aperfeiçoar. Tudo em grande estilo, com cerimônia de abertura e encerramento, entrega de medalhas com direito a hino e tudo mais... Boa sorte, campeão !!",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Poliesportivo"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 4,
+  "fundoImagem": "banner",
+  "_romArquivo": "Olympic Gold (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 300,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "29b923a3dee0df7e9634eec693ba3c75",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "b3384e8d3d6ee95a003a5c8080ce360d",
+  "_ssMd5_caixa3d": "9d42bca4ae2a6cef361fd2ef462a6d5f"
+}

@@ -1,0 +1,58 @@
+# 🎮 Robô dos jogos (ScreenScraper) — roda sozinho várias vezes por dia, só a parte dos jogos,
+# para a fila de artes andar rápido (a rodada diária do "Studio — gerar DBs" continua fazendo o resto).
+name: Robô dos jogos (ScreenScraper)
+
+on:
+  schedule:
+    - cron: "43 1,5,13,17,21 * * *"     # 22:43, 02:43, 10:43, 14:43 e 18:43 em Brasília (fora da rodada das 05:17)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: studio-build                  # mesma fila do build: nunca dois robôs mexendo ao mesmo tempo
+  cancel-in-progress: false
+
+jobs:
+  jogos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Artes e dados dos jogos (ScreenScraper)
+        continue-on-error: true
+        env:
+          SS_DEV_ID: ${{ secrets.SS_DEV_ID }}
+          SS_DEV_PASSWORD: ${{ secrets.SS_DEV_PASSWORD }}
+          SS_USER: ${{ secrets.SS_USER }}
+          SS_PASSWORD: ${{ secrets.SS_PASSWORD }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node tools/midia-jogos.mjs --limite 500 --minutos 35
+
+      - name: Gerar DBs
+        run: node tools/build.mjs
+
+      - name: Publicar se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git commit -m "robô dos jogos: artes do ScreenScraper"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1

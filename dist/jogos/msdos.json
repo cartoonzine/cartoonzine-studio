@@ -4,14 +4,17 @@
  "games": [
   {
    "title": "'Nam 1965-1975",
-   "desc": "'Nam 1965-1975 is a strategy game set during the Vietnam war. The player takes the role of both the President of the United States and the commander-in-chief, and the goal of the game is to prevent the South of Vietnam to fall in the hands of the Vietcong, managing its military resources and preventing the public opinion to reject the war. As President, the player has to manage the military resources, and as Commander in chief they can take direct decisions on the terrain, such as tactics or engaging enemies. \r\nThe game offers five different scenarios: Khe Sanh, Tet Offensive, 1975 offensive, Nixon and Johnson. The first three are some of the most decisive battles during the conflict, whereas choosing &quot;Nixon&quot; or &quot;Johnson&quot; changes the year (1964 or 1968) in which the player starts playing.",
+   "desc": "'Nam 1965-1975 is a strategy game set during the Vietnam war. The player takes the role of both the President of the United States and the commander-in-chief, and the goal of the game is to prevent the South of Vietnam to fall in the hands of the Vietcong, managing its military resources and preventing the public opinion to reject the war. As President, the player has to manage the military resources, and as Commander in chief they can take direct decisions on the terrain, such as tactics or engaging enemies. \nThe game offers five different scenarios: Khe Sanh, Tet Offensive, 1975 offensive, Nixon and Johnson. The first three are some of the most decisive battles during the conflict, whereas choosing &quot;Nixon&quot; or &quot;Johnson&quot; changes the year (1964 or 1968) in which the player starts playing.",
    "year": 1991,
    "genre": [
     "Strategy/Tactics"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nam-1965-1975--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nam-1965-1975--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nam-1965-1975--logo.png",
+   "bgImg": "banner",
+   "bgPosY": 43,
    "studio": "jogos/msdos/nam-1965-1975",
    "url": "https://archive.org/details/msdos_Nam_1965-1975_1991",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nam-1965-1975--capa.png",
@@ -19,20 +22,25 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nam-1965-1975--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "'Nam 1965-1975"
   },
   {
    "title": "3D Bomber",
    "desc": "A freeware 3D version of Bomberman. You play as one of the ''Bombermen'' (cute spacesuit wearing anime characters) and your goal is to blow up the other Bomberman before he gets you. You run around a 3D maze laying time delayed bombs as you go. Each time you kill your opponent you score a point and visa versa and the first player to reach 5 points wins the match. Many of the walls are destructible and some hide special power ups. The game is controlled by keyboard and can be played either in single player against the computer AI or multi player over modem or serial cable.",
    "year": 1998,
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--3d-bomber--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--3d-bomber--logo.png",
+   "bgImg": "banner",
+   "bgPosY": 57,
    "studio": "jogos/msdos/3d-bomber",
    "url": "https://archive.org/details/msdos_3D_Bomber_1998",
    "thumb": "https://archive.org/services/img/msdos_3D_Bomber_1998",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--3d-bomber--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "3D Bomber"
   },
   {
    "title": "4D Prince of Persia",
@@ -42,9 +50,11 @@
     "Plataforma",
     "Plataforma / Corre e Pula"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--4d-prince-of-persia--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--4d-prince-of-persia--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--4d-prince-of-persia--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/4d-prince-of-persia",
    "url": "https://archive.org/details/msdos_4D_Prince_of_Persia_1994",
    "thumb": "https://archive.org/services/img/msdos_4D_Prince_of_Persia_1994",
@@ -52,7 +62,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--4d-prince-of-persia--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "4D Prince of Persia"
   },
   {
    "title": "Alley Cat",
@@ -63,9 +74,11 @@
     "Arcade",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--alley-cat--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--alley-cat--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--alley-cat--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/alley-cat",
    "url": "https://archive.org/details/msdos_Alley_Cat_1984",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--alley-cat--capa.png",
@@ -73,7 +86,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--alley-cat--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Alley Cat"
   },
   {
    "title": "Back to the Future Part III",
@@ -83,16 +97,19 @@
     "Action",
     "Arcade"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--back-to-the-future-part-iii--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--back-to-the-future-part-iii--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--back-to-the-future-part-iii--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/back-to-the-future-part-iii",
    "url": "https://archive.org/details/msdos_Back_to_the_Future_Part_III_1991",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--back-to-the-future-part-iii--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--back-to-the-future-part-iii--banner.jpg",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--back-to-the-future-part-iii--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Back to the Future Part III"
   },
   {
    "title": "Batman Returns",
@@ -102,6 +119,7 @@
     "Action",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--batman-returns--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--batman-returns--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--batman-returns--logo.png",
@@ -115,7 +133,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--batman-returns--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Batman Returns"
   },
   {
    "title": "brix",
@@ -124,6 +143,7 @@
    "genre": [
     "Puzzle"
    ],
+   "added": "2026-11-04",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--brix--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--brix--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--brix--logo.png",
@@ -136,7 +156,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--brix--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "brix"
   },
   {
    "title": "Bubble Bobble",
@@ -147,9 +168,11 @@
     "Arcade",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--bubble-bobble--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--bubble-bobble--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--bubble-bobble--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/bubble-bobble",
    "url": "https://archive.org/details/msdos_Bubble_Bobble_1988",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--bubble-bobble--capa.png",
@@ -157,7 +180,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--bubble-bobble--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Bubble Bobble"
   },
   {
    "title": "Budokan The Martial Spirit",
@@ -168,9 +192,11 @@
     "Sports",
     "Martial Arts"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--budokan-the-martial-spirit--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--budokan-the-martial-spirit--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--budokan-the-martial-spirit--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/budokan-the-martial-spirit",
    "url": "https://archive.org/details/msdos_Budokan_The_Martial_Spirit_1989",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--budokan-the-martial-spirit--capa.png",
@@ -178,7 +204,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--budokan-the-martial-spirit--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Budokan The Martial Spirit"
   },
   {
    "title": "Bust-A-Move",
@@ -189,14 +216,17 @@
     "Arcade",
     "Tile Matching Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--bust-a-move--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--bust-a-move--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/bust-a-move",
    "url": "https://archive.org/details/msdos_Bust-A-Move_1997",
    "thumb": "https://archive.org/services/img/msdos_Bust-A-Move_1997",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--bust-a-move--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Bust-A-Move"
   },
   {
    "title": "Carmageddon Max Pack",
@@ -205,16 +235,19 @@
    "genre": [
     "Corrida, Pilotagem"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--carmageddon-max-pack--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--carmageddon-max-pack--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--carmageddon-max-pack--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/carmageddon-max-pack",
    "url": "https://archive.org/details/msdos_Carmageddon_Max_Pack_1998",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--carmageddon-max-pack--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--carmageddon-max-pack--banner.jpg",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--carmageddon-max-pack--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Carmageddon Max Pack"
   },
   {
    "title": "Castle of Dr. Brain",
@@ -223,9 +256,11 @@
    "genre": [
     "Adventure"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-of-dr-brain--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-of-dr-brain--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-of-dr-brain--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/castle-of-dr-brain",
    "url": "https://archive.org/details/msdos_Castle_of_Dr._Brain_1991",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-of-dr-brain--capa.png",
@@ -233,7 +268,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-of-dr-brain--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Castle of Dr. Brain"
   },
   {
    "title": "Castle Wolfenstein",
@@ -244,14 +280,17 @@
     "Shooter",
     "Stealth"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-wolfenstein--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-wolfenstein--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/castle-wolfenstein",
    "url": "https://archive.org/details/msdos_Castle_Wolfenstein_1984",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-wolfenstein--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-wolfenstein--banner.jpg",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Castle Wolfenstein"
   },
   {
    "title": "Centurion - Defender of Rome",
@@ -260,9 +299,11 @@
    "genre": [
     "Strategy/Tactics"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--centurion-defender-of-rome--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--centurion-defender-of-rome--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--centurion-defender-of-rome--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/centurion-defender-of-rome",
    "url": "https://archive.org/details/msdos_Centurion_-_Defender_of_Rome_1990",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--centurion-defender-of-rome--capa.png",
@@ -270,7 +311,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--centurion-defender-of-rome--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Centurion - Defender of Rome"
   },
   {
    "title": "Championship Manager 93-94",
@@ -280,15 +322,18 @@
     "Simulation",
     "Sports"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--championship-manager-93-94--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--championship-manager-93-94--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/championship-manager-93-94",
    "url": "https://archive.org/details/msdos_Championship_Manager_93-94_1993",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--championship-manager-93-94--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--championship-manager-93-94--banner.png",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Championship Manager 93-94"
   },
   {
    "title": "Cool World",
@@ -298,15 +343,18 @@
     "Action",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--cool-world--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--cool-world--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/cool-world",
    "url": "https://archive.org/details/msdos_Cool_World_1992",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--cool-world--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--cool-world--banner.jpg",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Cool World"
   },
   {
    "title": "Crosscountry Canada",
@@ -315,14 +363,17 @@
    "genre": [
     "Educacional"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--crosscountry-canada--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--crosscountry-canada--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/crosscountry-canada",
    "url": "https://archive.org/details/msdos_Crosscountry_Canada_1991",
    "thumb": "https://archive.org/services/img/msdos_Crosscountry_Canada_1991",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--crosscountry-canada--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Crosscountry Canada"
   },
   {
    "title": "Dangerous Dave in the Deserted Pirate's Hideout",
@@ -333,9 +384,11 @@
     "Platform",
     "Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-deserted-pirate-s-hideout--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-deserted-pirate-s-hideout--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-deserted-pirate-s-hideout--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/dangerous-dave-in-the-deserted-pirate-s-hideout",
    "url": "https://archive.org/details/msdos_Dangerous_Dave_in_the_Deserted_Pirates_Hideout_1990",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-deserted-pirate-s-hideout--capa.png",
@@ -343,7 +396,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-deserted-pirate-s-hideout--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Dangerous Dave in the Deserted Pirate's Hideout"
   },
   {
    "title": "Dangerous Dave in the Haunted Mansion",
@@ -353,9 +407,11 @@
     "Action",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-haunted-mansion--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-haunted-mansion--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-haunted-mansion--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/dangerous-dave-in-the-haunted-mansion",
    "url": "https://archive.org/details/msdos_Dangerous_Dave_in_the_Haunted_Mansion_1991",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-haunted-mansion--capa.png",
@@ -363,7 +419,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-haunted-mansion--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Dangerous Dave in the Haunted Mansion"
   },
   {
    "title": "Das Boot German U-Boat Simulation",
@@ -372,13 +429,15 @@
    "genre": [
     "Simulation"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/b831f1542ffea17ccdf5d39900c663a1.png",
    "logo": "https://cdn2.steamgriddb.com/logo/b831f1542ffea17ccdf5d39900c663a1.png",
    "studio": "jogos/msdos/das-boot-german-u-boat-simulation",
    "url": "https://archive.org/details/msdos_Das_Boot_German_U-Boat_Simulation_1990",
    "thumb": "https://archive.org/services/img/msdos_Das_Boot_German_U-Boat_Simulation_1990",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Das Boot German U-Boat Simulation"
   },
   {
    "title": "Deluxe Ski Jump",
@@ -388,16 +447,19 @@
     "Simulation",
     "Sports"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--deluxe-ski-jump--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--deluxe-ski-jump--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--deluxe-ski-jump--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/deluxe-ski-jump",
    "url": "https://archive.org/details/msdos_Deluxe_Ski_Jump_2000",
    "thumb": "https://archive.org/services/img/msdos_Deluxe_Ski_Jump_2000",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--deluxe-ski-jump--banner.png",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--deluxe-ski-jump--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Deluxe Ski Jump"
   },
   {
    "title": "Digger",
@@ -407,9 +469,11 @@
     "Action",
     "Arcade"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--digger--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--digger--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--digger--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/digger",
    "url": "https://archive.org/details/msdos_Digger_1983_1983",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--digger--capa.png",
@@ -417,7 +481,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--digger--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Digger"
   },
   {
    "title": "Disney's Aladdin",
@@ -427,9 +492,11 @@
     "Action",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--disney-s-aladdin--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--disney-s-aladdin--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--disney-s-aladdin--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/disney-s-aladdin",
    "url": "https://archive.org/details/msdos_Disneys_Aladdin_1994",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--disney-s-aladdin--capa.png",
@@ -437,7 +504,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--disney-s-aladdin--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Disney's Aladdin"
   },
   {
    "title": "Disney's Duck Tales - The Quest for Gold",
@@ -447,6 +515,7 @@
     "Action",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--disney-s-duck-tales-the-quest-for-gold--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--disney-s-duck-tales-the-quest-for-gold--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--disney-s-duck-tales-the-quest-for-gold--logo.png",
@@ -459,7 +528,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--disney-s-duck-tales-the-quest-for-gold--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Disney's Duck Tales - The Quest for Gold"
   },
   {
    "title": "Donkey Kong",
@@ -470,15 +540,18 @@
     "Arcade",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--donkey-kong--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--donkey-kong--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/donkey-kong",
    "url": "https://archive.org/details/msdos_Donkey_Kong_1983",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--donkey-kong--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--donkey-kong--banner.jpg",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Donkey Kong"
   },
   {
    "title": "DOOM",
@@ -488,9 +561,11 @@
     "Action",
     "Shooter"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--doom--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--doom--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--doom--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/doom",
    "url": "https://archive.org/details/msdos_DOOM_1993",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--doom--capa.png",
@@ -498,7 +573,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--doom--video.mp4",
    "console": "msdos",
    "players": 4,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "DOOM"
   },
   {
    "title": "Doom - The Roguelike",
@@ -507,16 +583,19 @@
    "genre": [
     "Jogos de RPG"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--doom-the-roguelike--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--doom-the-roguelike--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--doom-the-roguelike--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/doom-the-roguelike",
    "url": "https://archive.org/details/msdos_Doom_-_The_Roguelike_2005",
    "thumb": "https://archive.org/services/img/msdos_Doom_-_The_Roguelike_2005",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--doom-the-roguelike--banner.png",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--doom-the-roguelike--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Doom - The Roguelike"
   },
   {
    "title": "Double Dragon",
@@ -527,6 +606,7 @@
     "Arcade",
     "Beat 'em up / Brawler"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--double-dragon--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--double-dragon--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--double-dragon--logo.png",
@@ -538,7 +618,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--double-dragon--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Double Dragon"
   },
   {
    "title": "Dragon's Lair",
@@ -548,16 +629,19 @@
     "Action",
     "Timed Input"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dragon-s-lair--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dragon-s-lair--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dragon-s-lair--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/dragon-s-lair",
    "url": "https://archive.org/details/msdos_Dragons_Lair_1993_1993",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dragon-s-lair--capa.png",
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/857bdf528d4ad868c1d1801a6da01660.jpg",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dragon-s-lair--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Dragon's Lair"
   },
   {
    "title": "Dune 2 - The Building of a Dynasty",
@@ -567,14 +651,17 @@
     "Strategy/Tactics",
     "Real-time strategy"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/b236c744e94e72c48bb073c1e1fe4417.png",
    "logo": "https://cdn2.steamgriddb.com/logo/b236c744e94e72c48bb073c1e1fe4417.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/dune-2-the-building-of-a-dynasty",
    "url": "https://archive.org/details/msdos_Dune_2_-_The_Building_of_a_Dynasty_1992",
    "thumb": "https://archive.org/services/img/msdos_Dune_2_-_The_Building_of_a_Dynasty_1992",
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/9f369b3d166fd7623b321cfe91ca4c9f.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Dune 2 - The Building of a Dynasty"
   },
   {
    "title": "Empire Deluxe",
@@ -583,6 +670,7 @@
    "genre": [
     "Strategy/Tactics"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--empire-deluxe--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--empire-deluxe--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--empire-deluxe--logo.png",
@@ -591,7 +679,8 @@
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--empire-deluxe--capa.png",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--empire-deluxe--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Empire Deluxe"
   },
   {
    "title": "European Championship 1992",
@@ -600,16 +689,19 @@
    "genre": [
     "Sports"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--european-championship-1992--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--european-championship-1992--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--european-championship-1992--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/european-championship-1992",
    "url": "https://archive.org/details/msdos_European_Championship_1992_1992",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--european-championship-1992--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--european-championship-1992--banner.png",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--european-championship-1992--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "European Championship 1992"
   },
   {
    "title": "Executive Suite",
@@ -618,14 +710,17 @@
    "genre": [
     "Simulation"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--executive-suite--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--executive-suite--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/executive-suite",
    "url": "https://archive.org/details/msdos_Executive_Suite_1982",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--executive-suite--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--executive-suite--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Executive Suite"
   },
   {
    "title": "Ferrari Formula One",
@@ -636,14 +731,17 @@
     "Simulation",
     "Vehicle Simulator"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ferrari-formula-one--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ferrari-formula-one--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/ferrari-formula-one",
    "url": "https://archive.org/details/msdos_Ferrari_Formula_One_1989",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ferrari-formula-one--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ferrari-formula-one--banner.jpg",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Ferrari Formula One"
   },
   {
    "title": "Golden Axe",
@@ -653,9 +751,11 @@
     "Action",
     "Beat 'em up / Brawler"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--golden-axe--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--golden-axe--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--golden-axe--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/golden-axe",
    "url": "https://archive.org/details/msdos_Golden_Axe_1990",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--golden-axe--capa.png",
@@ -663,7 +763,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--golden-axe--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Golden Axe"
   },
   {
    "title": "Hugo 3",
@@ -672,14 +773,17 @@
    "genre": [
     "Plataforma"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--hugo-3--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--hugo-3--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/hugo-3",
    "url": "https://archive.org/details/msdos_Hugo_3_1995",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--hugo-3--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--hugo-3--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Hugo 3"
   },
   {
    "title": "Indiana Jones and The Last Crusade",
@@ -690,9 +794,11 @@
     "Graphic Adventure",
     "Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--indiana-jones-and-the-last-crusade--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--indiana-jones-and-the-last-crusade--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--indiana-jones-and-the-last-crusade--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/indiana-jones-and-the-last-crusade",
    "url": "https://archive.org/details/msdos_Indiana_Jones_and_The_Last_Crusade_1989",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--indiana-jones-and-the-last-crusade--capa.png",
@@ -700,7 +806,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--indiana-jones-and-the-last-crusade--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Indiana Jones and The Last Crusade"
   },
   {
    "title": "Jazz Jackrabbit",
@@ -711,9 +818,11 @@
     "Platform",
     "Shooter"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/jazz-jackrabbit",
    "url": "https://archive.org/details/msdos_Jazz_Jackrabbit_1994",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit--capa.png",
@@ -721,7 +830,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Jazz Jackrabbit"
   },
   {
    "title": "Jazz Jackrabbit - Holiday Hare 1995",
@@ -732,14 +842,17 @@
     "Platform",
     "Shooter"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit-holiday-hare-1995--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit-holiday-hare-1995--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/jazz-jackrabbit-holiday-hare-1995",
    "url": "https://archive.org/details/msdos_Jazz_Jackrabbit_-_Holiday_Hare_1995_1995",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit-holiday-hare-1995--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit-holiday-hare-1995--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Jazz Jackrabbit - Holiday Hare 1995"
   },
   {
    "title": "Karateka",
@@ -750,9 +863,11 @@
     "Beat 'em up / Brawler",
     "Martial Arts"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--karateka--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--karateka--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--karateka--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/karateka",
    "url": "https://archive.org/details/msdos_Karateka_1986",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--karateka--capa.png",
@@ -760,7 +875,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--karateka--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Karateka"
   },
   {
    "title": "Lode Runner",
@@ -771,9 +887,11 @@
     "Puzzle",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lode-runner--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lode-runner--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lode-runner--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/lode-runner",
    "url": "https://archive.org/details/msdos_Lode_Runner_1983_1983",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lode-runner--capa.png",
@@ -781,7 +899,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lode-runner--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Lode Runner"
   },
   {
    "title": "Lotus - The Ultimate Challenge",
@@ -791,9 +910,11 @@
     "Racing / Driving",
     "Arcade"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lotus-the-ultimate-challenge--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lotus-the-ultimate-challenge--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lotus-the-ultimate-challenge--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/lotus-the-ultimate-challenge",
    "url": "https://archive.org/details/msdos_Lotus_-_The_Ultimate_Challenge_1993",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lotus-the-ultimate-challenge--capa.png",
@@ -801,7 +922,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lotus-the-ultimate-challenge--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Lotus - The Ultimate Challenge"
   },
   {
    "title": "Maniac Mansion",
@@ -812,9 +934,11 @@
     "Graphic Adventure",
     "Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--maniac-mansion--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--maniac-mansion--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--maniac-mansion--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/maniac-mansion",
    "url": "https://archive.org/details/msdos_Maniac_Mansion_1987",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--maniac-mansion--capa.png",
@@ -822,21 +946,25 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--maniac-mansion--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Maniac Mansion"
   },
   {
    "title": "Mario Brothers VGA",
    "desc": "Mario Brothers VGA is an unofficial remake of the classic Mario Bros. game of the arcade in VGA 16 colors.You control Mario who has to flip turtles coming out from two pipes at the top of the screen. The goal of the game is to defeat these turtles and score points by flipping them from underneath, not jumping on them. All gameplay is on one single screen, there are no scrolling levels like regular Mario games.The registered version also allows a second player as Luigi.",
    "year": 1990,
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mario-brothers-vga--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mario-brothers-vga--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/mario-brothers-vga",
    "url": "https://archive.org/details/msdos_Mario_Brothers_VGA_1990",
    "thumb": "https://archive.org/services/img/msdos_Mario_Brothers_VGA_1990",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mario-brothers-vga--banner.png",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Mario Brothers VGA"
   },
   {
    "title": "Mario's Game Gallery",
@@ -846,9 +974,11 @@
     "Strategy/Tactics",
     "Board Game"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mario-s-game-gallery--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mario-s-game-gallery--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mario-s-game-gallery--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/mario-s-game-gallery",
    "url": "https://archive.org/details/msdos_Marios_Game_Gallery_1995",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mario-s-game-gallery--capa.png",
@@ -856,7 +986,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mario-s-game-gallery--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Mario's Game Gallery"
   },
   {
    "title": "Master of Orion",
@@ -867,9 +998,11 @@
     "4X",
     "Turn-based strategy"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--master-of-orion--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--master-of-orion--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--master-of-orion--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/master-of-orion",
    "url": "https://archive.org/details/msdos_Master_of_Orion_1993",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--master-of-orion--capa.png",
@@ -877,7 +1010,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--master-of-orion--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Master of Orion"
   },
   {
    "title": "Monkey Island 2 - LeChuck's Revenge",
@@ -888,9 +1022,11 @@
     "Graphic Adventure",
     "Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monkey-island-2-lechuck-s-revenge--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monkey-island-2-lechuck-s-revenge--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monkey-island-2-lechuck-s-revenge--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/monkey-island-2-lechuck-s-revenge",
    "url": "https://archive.org/details/msdos_Monkey_Island_2_-_LeChucks_Revenge_1991",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monkey-island-2-lechuck-s-revenge--capa.png",
@@ -898,7 +1034,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monkey-island-2-lechuck-s-revenge--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Monkey Island 2 - LeChuck's Revenge"
   },
   {
    "title": "Monopoly Deluxe",
@@ -908,16 +1045,19 @@
     "Strategy/Tactics",
     "Board Game"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monopoly-deluxe--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monopoly-deluxe--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monopoly-deluxe--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/monopoly-deluxe",
    "url": "https://archive.org/details/msdos_Monopoly_Deluxe_1992",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monopoly-deluxe--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monopoly-deluxe--banner.png",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monopoly-deluxe--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Monopoly Deluxe"
   },
   {
    "title": "Mortal Kombat",
@@ -928,9 +1068,11 @@
     "Fighting",
     "Martial Arts"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mortal-kombat--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mortal-kombat--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mortal-kombat--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/mortal-kombat",
    "url": "https://archive.org/details/msdos_Mortal_Kombat_1993",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mortal-kombat--capa.png",
@@ -938,7 +1080,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--mortal-kombat--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Mortal Kombat"
   },
   {
    "title": "Ms. Pac-Man",
@@ -948,9 +1091,11 @@
     "Action",
     "Arcade"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ms-pac-man--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ms-pac-man--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ms-pac-man--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/ms-pac-man",
    "url": "https://archive.org/details/msdos_Ms._Pac-Man_1983",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ms-pac-man--capa.png",
@@ -958,7 +1103,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ms-pac-man--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Ms. Pac-Man"
   },
   {
    "title": "Nuclear War",
@@ -967,14 +1113,17 @@
    "genre": [
     "Strategy/Tactics"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nuclear-war--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nuclear-war--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/nuclear-war",
    "url": "https://archive.org/details/msdos_Nuclear_War_1989",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nuclear-war--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nuclear-war--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Nuclear War"
   },
   {
    "title": "Number Munchers",
@@ -983,14 +1132,17 @@
    "genre": [
     "Educacional"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--number-munchers--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--number-munchers--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/number-munchers",
    "url": "https://archive.org/details/msdos_Number_Munchers_1990",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--number-munchers--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--number-munchers--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Number Munchers"
   },
   {
    "title": "Pac-Man",
@@ -1000,9 +1152,11 @@
     "Action",
     "Arcade"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--pac-man--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--pac-man--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--pac-man--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/pac-man",
    "url": "https://archive.org/details/msdos_Pac-Man_1983",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--pac-man--capa.png",
@@ -1010,7 +1164,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--pac-man--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Pac-Man"
   },
   {
    "title": "Paperboy 2",
@@ -1019,9 +1174,11 @@
    "genre": [
     "Action"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--paperboy-2--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--paperboy-2--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--paperboy-2--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/paperboy-2",
    "url": "https://archive.org/details/msdos_Paperboy_2_1991",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--paperboy-2--capa.png",
@@ -1029,7 +1186,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--paperboy-2--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Paperboy 2"
   },
   {
    "title": "PC Futbol 5.0",
@@ -1040,9 +1198,11 @@
     "Sports",
     "Strategy/Tactics"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--pc-futbol-5-0--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--pc-futbol-5-0--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--pc-futbol-5-0--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/pc-futbol-5-0",
    "url": "https://archive.org/details/msdos_PC_Futbol_5.0_1996",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--pc-futbol-5-0--capa.png",
@@ -1050,7 +1210,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--pc-futbol-5-0--video.mp4",
    "console": "msdos",
    "players": 16,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "PC Futbol 5.0"
   },
   {
    "title": "Prehistorik",
@@ -1060,9 +1221,11 @@
     "Action",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prehistorik--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prehistorik--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prehistorik--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/prehistorik",
    "url": "https://archive.org/details/msdos_Prehistorik_1991",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prehistorik--capa.png",
@@ -1070,7 +1233,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prehistorik--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Prehistorik"
   },
   {
    "title": "Prehistorik 2",
@@ -1080,9 +1244,11 @@
     "Action",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prehistorik-2--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prehistorik-2--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prehistorik-2--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/prehistorik-2",
    "url": "https://archive.org/details/msdos_Prehistorik_2_1993",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prehistorik-2--capa.png",
@@ -1090,7 +1256,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prehistorik-2--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Prehistorik 2"
   },
   {
    "title": "President Elect - 1988 Edition",
@@ -1100,14 +1267,17 @@
     "Simulation",
     "Strategy/Tactics"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--president-elect-1988-edition--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--president-elect-1988-edition--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/president-elect-1988-edition",
    "url": "https://archive.org/details/msdos_President_Elect_-_1988_Edition_1987",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--president-elect-1988-edition--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--president-elect-1988-edition--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "President Elect - 1988 Edition"
   },
   {
    "title": "Prince of Persia",
@@ -1118,9 +1288,11 @@
     "Platform",
     "Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prince-of-persia--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prince-of-persia--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prince-of-persia--logo.png",
+   "bgImg": "banner",
    "bgPosY": 53,
    "studio": "jogos/msdos/prince-of-persia",
    "url": "https://archive.org/details/msdos_Prince_of_Persia_1990",
@@ -1129,7 +1301,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--prince-of-persia--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Prince of Persia"
   },
   {
    "title": "Prince of Persia 2 - The Shadow & The Flame",
@@ -1140,14 +1313,17 @@
     "Platform",
     "Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/e43e3fdcf035dc0dbff52eb64da61f79.png",
    "logo": "https://cdn2.steamgriddb.com/logo/e43e3fdcf035dc0dbff52eb64da61f79.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/prince-of-persia-2-the-shadow-e-the-flame",
    "url": "https://archive.org/details/msdos_Prince_of_Persia_2_-_The_Shadow__The_Flame_1993",
    "thumb": "https://archive.org/services/img/msdos_Prince_of_Persia_2_-_The_Shadow__The_Flame_1993",
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/ab6cddd653e5a262cf9792179aafae7f.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Prince of Persia 2 - The Shadow & The Flame"
   },
   {
    "title": "Rayman",
@@ -1157,16 +1333,19 @@
     "Action",
     "Platform"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rayman--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rayman--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rayman--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/rayman",
    "url": "https://archive.org/details/msdos_Rayman_1995",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rayman--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rayman--banner.jpg",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rayman--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Rayman"
   },
   {
    "title": "Rogue",
@@ -1176,9 +1355,11 @@
     "Role-Playing (RPG)",
     "Roguelike"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rogue--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rogue--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rogue--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/rogue",
    "url": "https://archive.org/details/msdos_Rogue_1983",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rogue--capa.png",
@@ -1186,7 +1367,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--rogue--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Rogue"
   },
   {
    "title": "Scorched Earth",
@@ -1195,9 +1377,11 @@
    "genre": [
     "Estratégia"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--scorched-earth--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--scorched-earth--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--scorched-earth--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/scorched-earth",
    "url": "https://archive.org/details/msdos_Scorched_Earth_1991",
    "thumb": "https://archive.org/services/img/msdos_Scorched_Earth_1991",
@@ -1205,7 +1389,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--scorched-earth--video.mp4",
    "console": "msdos",
    "players": 10,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Scorched Earth"
   },
   {
    "title": "Sid Meier's Colonization",
@@ -1216,9 +1401,11 @@
     "Strategy/Tactics",
     "4X"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--sid-meier-s-colonization--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--sid-meier-s-colonization--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--sid-meier-s-colonization--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/sid-meier-s-colonization",
    "url": "https://archive.org/details/msdos_Sid_Meiers_Colonization_1994",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--sid-meier-s-colonization--capa.png",
@@ -1226,7 +1413,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--sid-meier-s-colonization--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Sid Meier's Colonization"
   },
   {
    "title": "SimAnt - The Electronic Ant Colony",
@@ -1235,9 +1423,11 @@
    "genre": [
     "Simulation"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simant-the-electronic-ant-colony--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simant-the-electronic-ant-colony--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simant-the-electronic-ant-colony--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/simant-the-electronic-ant-colony",
    "url": "https://archive.org/details/msdos_SimAnt_-_The_Electronic_Ant_Colony_1991",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simant-the-electronic-ant-colony--capa.png",
@@ -1245,7 +1435,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simant-the-electronic-ant-colony--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "SimAnt - The Electronic Ant Colony"
   },
   {
    "title": "SimCity",
@@ -1254,9 +1445,11 @@
    "genre": [
     "Simulation"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/simcity",
    "url": "https://archive.org/details/msdos_SimCity_1989",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity--capa.png",
@@ -1264,7 +1457,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "SimCity"
   },
   {
    "title": "SimCity Classic",
@@ -1274,16 +1468,19 @@
     "Simulação",
     "Construção e Gestão"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity-classic--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity-classic--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity-classic--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/simcity-classic",
    "url": "https://archive.org/details/msdos_SimCity_Classic_1994",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity-classic--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity-classic--banner.png",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simcity-classic--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "SimCity Classic"
   },
   {
    "title": "SimFarm",
@@ -1293,9 +1490,11 @@
     "Simulation",
     "Strategy"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simfarm--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simfarm--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simfarm--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/simfarm",
    "url": "https://archive.org/details/msdos_SimFarm_1993",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simfarm--capa.png",
@@ -1303,7 +1502,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simfarm--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "SimFarm"
   },
   {
    "title": "Ski or Die",
@@ -1313,9 +1513,11 @@
     "Sports",
     "Tricks / Stunts"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ski-or-die--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ski-or-die--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ski-or-die--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/ski-or-die",
    "url": "https://archive.org/details/msdos_Ski_or_Die_1990",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ski-or-die--capa.png",
@@ -1323,7 +1525,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ski-or-die--video.mp4",
    "console": "msdos",
    "players": 6,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Ski or Die"
   },
   {
    "title": "Star Wars",
@@ -1334,9 +1537,11 @@
     "Arcade",
     "Rail Shooter"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--star-wars--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--star-wars--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--star-wars--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/star-wars",
    "url": "https://archive.org/details/msdos_Star_Wars_1988",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--star-wars--capa.png",
@@ -1344,7 +1549,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--star-wars--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Star Wars"
   },
   {
    "title": "Stunt Driver",
@@ -1355,14 +1561,17 @@
     "Simulation",
     "Tricks / Stunts"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--stunt-driver--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--stunt-driver--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/stunt-driver",
    "url": "https://archive.org/details/msdos_Stunt_Driver_1990",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--stunt-driver--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--stunt-driver--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Stunt Driver"
   },
   {
    "title": "Stunts",
@@ -1373,9 +1582,11 @@
     "Tricks / Stunts",
     "Vehicle Simulator"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--stunts--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--stunts--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--stunts--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/stunts",
    "url": "https://archive.org/details/msdos_Stunts_1990",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--stunts--capa.png",
@@ -1383,20 +1594,24 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--stunts--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Stunts"
   },
   {
    "title": "Super Mario World DX",
    "desc": "Super Mario World DX is a Super Mario game released in 2002 by Roland Kuns from BB Software, which has good graphics and sound effects. In this game, you have only five levels available for playing and your main goal is to collect as many coins as possible, in order to get a higher score. In this DOS platform game, you have to defense against a big boss and destroy question blocks.",
    "year": 2002,
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--super-mario-world-dx--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--super-mario-world-dx--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/super-mario-world-dx",
    "url": "https://archive.org/details/msdos_Super_Mario_World_DX_2002",
    "thumb": "https://archive.org/services/img/msdos_Super_Mario_World_DX_2002",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--super-mario-world-dx--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Super Mario World DX"
   },
   {
    "title": "Super Solvers Gizmos and Gadgets",
@@ -1405,14 +1620,17 @@
    "genre": [
     "Action"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--super-solvers-gizmos-and-gadgets--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--super-solvers-gizmos-and-gadgets--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/super-solvers-gizmos-and-gadgets",
    "url": "https://archive.org/details/msdos_Super_Solvers_Gizmos_and_Gadgets_1993",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--super-solvers-gizmos-and-gadgets--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--super-solvers-gizmos-and-gadgets--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Super Solvers Gizmos and Gadgets"
   },
   {
    "title": "Test Drive III The Passion",
@@ -1423,13 +1641,15 @@
     "Simulation",
     "Vehicle Simulator"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/ebd01c23fb577ff6747ba88b6cce0cfa.png",
    "logo": "https://cdn2.steamgriddb.com/logo/ebd01c23fb577ff6747ba88b6cce0cfa.png",
    "studio": "jogos/msdos/test-drive-iii-the-passion",
    "url": "https://archive.org/details/msdos_Test_Drive_III_The_Passion_1990",
    "thumb": "https://archive.org/services/img/msdos_Test_Drive_III_The_Passion_1990",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Test Drive III The Passion"
   },
   {
    "title": "Tetris",
@@ -1440,24 +1660,29 @@
     "Puzzle",
     "Falling Block Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--tetris--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--tetris--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/tetris",
    "url": "https://archive.org/details/msdos_Tetris_1986",
    "thumb": "https://archive.org/services/img/msdos_Tetris_1986",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--tetris--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Tetris"
   },
   {
    "title": "The Elf's Christmas Adventure",
    "desc": "Jogo de MS-DOS (1992), de Bruce MacKay and Marlene Abriel. Do acervo do Internet Archive.",
    "year": 1992,
+   "added": "2026-11-05",
    "studio": "jogos/msdos/the-elf-s-christmas-adventure",
    "url": "https://archive.org/details/msdos_Elfs_Christmas_Adventure_The_1992",
    "thumb": "https://archive.org/services/img/msdos_Elfs_Christmas_Adventure_The_1992",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "The Elf's Christmas Adventure"
   },
   {
    "title": "The Games - Winter Challenge",
@@ -1467,11 +1692,13 @@
     "Action",
     "Sports"
    ],
+   "added": "2026-11-05",
    "studio": "jogos/msdos/the-games-winter-challenge",
    "url": "https://archive.org/details/msdos_The_Games_-_Winter_Challenge_1991",
    "thumb": "https://archive.org/services/img/msdos_The_Games_-_Winter_Challenge_1991",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "The Games - Winter Challenge"
   },
   {
    "title": "The Oregon Trail",
@@ -1480,9 +1707,11 @@
    "genre": [
     "Aventura"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/the-oregon-trail",
    "url": "https://archive.org/details/msdos_Oregon_Trail_The_1990",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail--capa.png",
@@ -1490,7 +1719,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "The Oregon Trail"
   },
   {
    "title": "The Oregon Trail Deluxe",
@@ -1499,14 +1729,17 @@
    "genre": [
     "Aventura"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail-deluxe--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail-deluxe--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/the-oregon-trail-deluxe",
    "url": "https://archive.org/details/msdos_Oregon_Trail_Deluxe_The_1992",
    "thumb": "https://archive.org/services/img/msdos_Oregon_Trail_Deluxe_The_1992",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail-deluxe--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "The Oregon Trail Deluxe"
   },
   {
    "title": "The Secret of Monkey Island",
@@ -1517,9 +1750,11 @@
     "Graphic Adventure",
     "Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-secret-of-monkey-island--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-secret-of-monkey-island--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-secret-of-monkey-island--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/the-secret-of-monkey-island",
    "url": "https://archive.org/details/msdos_Secret_of_Monkey_Island_The_1990",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-secret-of-monkey-island--capa.png",
@@ -1527,7 +1762,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-secret-of-monkey-island--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "The Secret of Monkey Island"
   },
   {
    "title": "Total Carnage",
@@ -1537,24 +1773,29 @@
     "Action",
     "Shooter"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--total-carnage--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--total-carnage--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/total-carnage",
    "url": "https://archive.org/details/msdos_Total_Carnage_1994",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--total-carnage--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--total-carnage--banner.jpg",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Total Carnage"
   },
   {
    "title": "VGA Miner",
    "desc": "Jogo de MS-DOS (1989). Do acervo do Internet Archive.",
    "year": 1989,
+   "added": "2026-11-05",
    "studio": "jogos/msdos/vga-miner",
    "url": "https://archive.org/details/msdos_VGA_Miner_1989",
    "thumb": "https://archive.org/services/img/msdos_VGA_Miner_1989",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "VGA Miner"
   },
   {
    "title": "Volfied",
@@ -1565,9 +1806,11 @@
     "Puzzle",
     "Arcade"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--volfied--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--volfied--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--volfied--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/volfied",
    "url": "https://archive.org/details/msdos_Volfied_1991",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--volfied--capa.png",
@@ -1575,7 +1818,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--volfied--video.mp4",
    "console": "msdos",
    "players": 2,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Volfied"
   },
   {
    "title": "Warlords II",
@@ -1586,14 +1830,17 @@
     "RPG",
     "Wargame"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--warlords-ii--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--warlords-ii--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/warlords-ii",
    "url": "https://archive.org/details/msdos_Warlords_II_1993",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--warlords-ii--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--warlords-ii--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Warlords II"
   },
   {
    "title": "Warlords II Deluxe",
@@ -1602,14 +1849,17 @@
    "genre": [
     "Estratégia"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--warlords-ii-deluxe--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--warlords-ii-deluxe--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/warlords-ii-deluxe",
    "url": "https://archive.org/details/msdos_Warlords_II_Deluxe_1995",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--warlords-ii-deluxe--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--warlords-ii-deluxe--banner.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Warlords II Deluxe"
   },
   {
    "title": "Where in the World is Carmen Sandiego",
@@ -1619,9 +1869,11 @@
     "Adventure",
     "Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--where-in-the-world-is-carmen-sandiego--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--where-in-the-world-is-carmen-sandiego--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--where-in-the-world-is-carmen-sandiego--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/where-in-the-world-is-carmen-sandiego",
    "url": "https://archive.org/details/msdos_Where_in_the_World_is_Carmen_Sandiego_1985",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--where-in-the-world-is-carmen-sandiego--capa.png",
@@ -1629,7 +1881,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--where-in-the-world-is-carmen-sandiego--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Where in the World is Carmen Sandiego"
   },
   {
    "title": "Where in the World is Carmen Sandiego Deluxe",
@@ -1639,14 +1892,17 @@
     "Adventure",
     "Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/019665ab81a95464a25e2bf069f942f9.png",
    "logo": "https://cdn2.steamgriddb.com/logo/019665ab81a95464a25e2bf069f942f9.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/where-in-the-world-is-carmen-sandiego-deluxe",
    "url": "https://archive.org/details/msdos_Where_in_the_World_is_Carmen_Sandiego_Deluxe_1990",
    "thumb": "https://archive.org/services/img/msdos_Where_in_the_World_is_Carmen_Sandiego_Deluxe_1990",
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/305ec2f907e0fcbb74f06fef40c9a4ac.png",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Where in the World is Carmen Sandiego Deluxe"
   },
   {
    "title": "Where in the World is Carmen Sandiego Enhanced",
@@ -1656,9 +1912,11 @@
     "Adventure",
     "Puzzle"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--where-in-the-world-is-carmen-sandiego-enhanced--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--where-in-the-world-is-carmen-sandiego-enhanced--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--where-in-the-world-is-carmen-sandiego-enhanced--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/where-in-the-world-is-carmen-sandiego-enhanced",
    "url": "https://archive.org/details/msdos_Where_in_the_World_is_Carmen_Sandiego_Enhanced_1989",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--where-in-the-world-is-carmen-sandiego-enhanced--capa.png",
@@ -1666,7 +1924,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--where-in-the-world-is-carmen-sandiego-enhanced--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Where in the World is Carmen Sandiego Enhanced"
   },
   {
    "title": "Wolfenstein 3D",
@@ -1676,9 +1935,11 @@
     "Action",
     "Shooter"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--wolfenstein-3d--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--wolfenstein-3d--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--wolfenstein-3d--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/wolfenstein-3d",
    "url": "https://archive.org/details/msdos_Wolfenstein_3D_1992",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--wolfenstein-3d--capa.png",
@@ -1686,7 +1947,8 @@
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--wolfenstein-3d--video.mp4",
    "console": "msdos",
    "players": 1,
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "Wolfenstein 3D"
   },
   {
    "title": "World Circuit",
@@ -1697,16 +1959,19 @@
     "Simulation",
     "Vehicle Simulator"
    ],
+   "added": "2026-11-05",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--world-circuit--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--world-circuit--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--world-circuit--logo.png",
+   "bgImg": "banner",
    "studio": "jogos/msdos/world-circuit",
    "url": "https://archive.org/details/msdos_World_Circuit_1992",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--world-circuit--capa.png",
    "bannerThumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--world-circuit--banner.png",
    "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--world-circuit--video.mp4",
    "console": "msdos",
-   "core": "dos"
+   "core": "dos",
+   "nomeBase": "World Circuit"
   }
  ]
 }

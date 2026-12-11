@@ -12,6 +12,7 @@
    ],
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/a5537a7ededd2ffe4de474cc615ef5be.png",
    "logo": "https://cdn2.steamgriddb.com/logo/a5537a7ededd2ffe4de474cc615ef5be.png",
+   "bgImg": "banner",
    "studio": "jogos-web/web-remakes/battle-city",
    "url": "https://battle-city.berrry.app",
    "thumb": "https://cdn2.steamgriddb.com/grid/9b06c290e92cdb39f68f6581921c56e9.png",
@@ -19,6 +20,7 @@
    "console": "web-remakes",
    "players": 2,
    "core": "web",
+   "nomeBase": "Battle City",
    "aparelhos": [
     "tv",
     "pc"
@@ -40,6 +42,7 @@
    "bannerThumb": "https://cartoonzine.github.io/cartoonzine-jogos/capas/freegemas-banner.jpg",
    "console": "web-remakes",
    "core": "web",
+   "nomeBase": "Freegemas",
    "aparelhos": [
     "tv",
     "pc"
@@ -64,6 +67,7 @@
    "bannerThumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlWsFTYEQ8bkNl-bTKTt1bUPfoVlxrILPC4yVNDUZY2g&s=10",
    "console": "web-remakes",
    "core": "web",
+   "nomeBase": "Maze of Galious",
    "aparelhos": [
     "tv",
     "pc"
@@ -88,6 +92,7 @@
    "bannerThumb": "https://cartoonzine.github.io/cartoonzine-jogos/capas/vectoroids-banner.jpg",
    "console": "web-remakes",
    "core": "web",
+   "nomeBase": "Vectoroids",
    "aparelhos": [
     "tv",
     "pc"
@@ -113,6 +118,7 @@
    "bannerThumb": "https://cartoonzine.github.io/cartoonzine-jogos/capas/xgalaga-banner.jpg",
    "console": "web-remakes",
    "core": "web",
+   "nomeBase": "XGalaga",
    "aparelhos": [
     "tv",
     "pc"

@@ -1,0 +1,531 @@
+{
+  "nome": "Pica Pau e seus amigos",
+  "notaImdb": 7,
+  "notaTmdb": 6.8,
+  "popularidade": 28.1,
+  "duracao": 7,
+  "classificacao": "L",
+  "qualidade": "HD",
+  "votosImdb": 8358,
+  "capa": "https://m.media-amazon.com/images/M/MV5BZjA2NTU5ZDQtNTNjMS00ZDgxLWE3MzUtZGViNjc2YTZhOTY5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+  "banner": "https://m.media-amazon.com/images/M/MV5BMzA2YjRiYzktYmNhNC00NTE2LWIxMmYtM2IyMWJkZTM4YjFhXkEyXkFqcGc@._V1_.jpg",
+  "previa": "https://m.media-amazon.com/images/M/MV5BNjc0MDljZDQtNjFkMS00YjU4LTg5MjctNjgwMmFlYTc3ZmVkXkEyXkFqcGc@._V1_.jpg",
+  "descricao": "Acompanhe as aventuras de um pássaro muito engraçado e sua turma!",
+  "ano": 1957,
+  "generos": [
+    "Animação",
+    "Comédia",
+    "Kids"
+  ],
+  "marca": "Walter Lantz",
+  "audio": "Dublado",
+  "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 41,
+  "bannerLogo": "https://image.tmdb.org/t/p/w500/cns7dHsouZO1p4daS6WQFIIA5a3.png",
+  "temporadas": [
+    {
+      "numero": 1,
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "Doc - Felino Matreiro HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Doc%20-%20Felino%20Matreiro%20(1960)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Doc - O doutor mascate HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Doc%20-%20O%20doutor%20mascate%20(1961)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Doc - Rato espacial HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Doc%20-%20Rato%20espacial%20(1959)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Hercules - Desastres de um jardineiro",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Hercules%20-%20Desastres%20de%20um%20jardineiro%20(1957).mp4"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Hercules - O Encanador de Sevilha",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Hercules%20-%20O%20Encanador%20de%20Sevilha.mp4"
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Leôncio - Concerto de bichinhos",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Le%C3%B4ncio%20-%20Concerto%20de%20bichinhos%20(1948).mp4"
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "Leoncio - The Overture To William Tell",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Leoncio%20-%20The%20Overture%20To%20William%20Tell%20-%201947.mp4"
+          ]
+        },
+        {
+          "numero": 8,
+          "titulo": "Maggie e Sam - festa de poleiro",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Maggie%20e%20Sam%20-%20%20festa%20de%20poleiro.mp4"
+          ]
+        },
+        {
+          "numero": 9,
+          "titulo": "Maggie e Sam - MISTURADA LOUCA",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Maggie%20e%20Sam%20-%20MISTURADA%20LOUCA%20-%201954.mp4"
+          ]
+        },
+        {
+          "numero": 10,
+          "titulo": "Maggie e Sam - O ovo do avestruz e eu",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Maggie%20e%20Sam%20-%20O%20ovo%20do%20avestruz%20e%20eu%20(1956).mp4"
+          ]
+        },
+        {
+          "numero": 11,
+          "titulo": "Oswald - 1930 - Hells Heels",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201930%20-%20Hells%20Heels.mp4"
+          ]
+        },
+        {
+          "numero": 12,
+          "titulo": "Oswald - 1930 - Spooks",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201930%20-%20Spooks.mp4"
+          ]
+        },
+        {
+          "numero": 13,
+          "titulo": "Oswald - 1932 - Carnival Capers",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201932%20-%20Carnival%20Capers.mp4"
+          ]
+        },
+        {
+          "numero": 14,
+          "titulo": "Oswald - 1932 - Grandma's Pet",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201932%20-%20Grandma's%20Pet.mp4"
+          ]
+        },
+        {
+          "numero": 15,
+          "titulo": "Oswald - 1933 - Confidence",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201933%20-%20Confidence.mp4"
+          ]
+        },
+        {
+          "numero": 16,
+          "titulo": "Oswald - 1933 - Five and Dime",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201933%20-%20Five%20and%20Dime.mp4"
+          ]
+        },
+        {
+          "numero": 17,
+          "titulo": "Oswald - 1933 - The Merry Old Soul",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201933%20-%20The%20Merry%20Old%20Soul.mp4"
+          ]
+        },
+        {
+          "numero": 18,
+          "titulo": "Oswald - 1934 - O desfile de Natal HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201934%20-%20O%20desfile%20de%20Natal%20(1934)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 19,
+          "titulo": "Oswald - 1934 - Wax Works",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201934%20-%20Wax%20Works.mp4"
+          ]
+        },
+        {
+          "numero": 20,
+          "titulo": "Oswald - 1935 - Springtime Serenade",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201935%20-%20Springtime%20Serenade.mp4"
+          ]
+        },
+        {
+          "numero": 21,
+          "titulo": "Oswald - 1936 - Puppet Show",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Oswald%20-%201936%20-%20Puppet%20Show.mp4"
+          ]
+        },
+        {
+          "numero": 22,
+          "titulo": "Pooch - 1933 - King Klunk",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Pooch%20-%201933%20-%20King%20Klunk.mp4"
+          ]
+        },
+        {
+          "numero": 23,
+          "titulo": "Pooch - 1933 - She Done Him Right",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Pooch%20-%201933%20-%20She%20Done%20Him%20Right.mp4"
+          ]
+        },
+        {
+          "numero": 24,
+          "titulo": "Turma do Pica Pau - Abou Ben Boogie - 1944 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica%20Pau%20-%20Abou%20Ben%20Boogie%20-%201944%20-%20%C3%81udio%20Original.mp4"
+          ]
+        },
+        {
+          "numero": 25,
+          "titulo": "Turma do Pica Pau - Boogie Woogie Man - 1943 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica%20Pau%20-%20Boogie%20Woogie%20Man%20-%201943%20-%20%C3%81udio%20Original.mp4"
+          ]
+        },
+        {
+          "numero": 26,
+          "titulo": "Turma do Pica Pau - Pigeon Patrol - 1942 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica%20Pau%20-%20Pigeon%20Patrol%20-%201942%20-%20%C3%81udio%20Original.mp4"
+          ]
+        },
+        {
+          "numero": 27,
+          "titulo": "Turma do Pica Pau - The Greatest Man in Siam - 1944 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica%20Pau%20-%20The%20Greatest%20Man%20in%20Siam%20-%201944%20-%20%C3%81udio%20Original.mp4"
+          ]
+        },
+        {
+          "numero": 28,
+          "titulo": "Turma do Pica-Pau - 21 a Day (Once a Month) - 1941 - audio original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%2021%20a%20Day%20(Once%20a%20Month)%20-%201941%20-%20audio%20original.mp4"
+          ]
+        },
+        {
+          "numero": 29,
+          "titulo": "Turma do Pica-Pau - A princesa adormecida HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20A%20princesa%20adormecida%20(1939)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 30,
+          "titulo": "Turma do Pica-Pau - A raposa e o coelho HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20A%20raposa%20e%20o%20coelho%20(1935)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 31,
+          "titulo": "Turma do Pica-Pau - A raposa e o coelho",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20A%20raposa%20e%20o%20coelho%20(1935).mp4"
+          ]
+        },
+        {
+          "numero": 32,
+          "titulo": "Turma do Pica-Pau - A tartaruga voadora HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20A%20tartaruga%20voadora%20(1953)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 33,
+          "titulo": "Turma do Pica-Pau - Anõezinhos felizes",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20An%C3%B5ezinhos%20felizes%20(1934).mp4"
+          ]
+        },
+        {
+          "numero": 34,
+          "titulo": "Turma do Pica-Pau - As aventuras do Pequeno Polegar HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20As%20aventuras%20do%20Pequeno%20Polegar%20(1940)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 35,
+          "titulo": "Turma do Pica-Pau - Boogie Woogie Bugle Boy of Company B - 1941 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Boogie%20Woogie%20Bugle%20Boy%20of%20Company%20B%20-%201941%20-%20%C3%81udio%20Original.mp4"
+          ]
+        },
+        {
+          "numero": 36,
+          "titulo": "Turma do Pica-Pau - Boogie Woogie na chuva HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Boogie%20Woogie%20na%20chuva%20(1942)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 37,
+          "titulo": "Turma do Pica-Pau - Cão em pele de lobo HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20C%C3%A3o%20em%20pele%20de%20lobo%20(1953)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 38,
+          "titulo": "Turma do Pica-Pau - Enterre este cão HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Enterre%20este%20c%C3%A3o%20(1954)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 39,
+          "titulo": "Turma do Pica-Pau - Fair Today - 1941 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Fair%20Today%20-%201941%20-%20%C3%81udio%20Original.mp4"
+          ]
+        },
+        {
+          "numero": 40,
+          "titulo": "Turma do Pica-Pau - Gatinhos malandros",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Gatinhos%20malandros%20(1940).mp4"
+          ]
+        },
+        {
+          "numero": 41,
+          "titulo": "Turma do Pica-Pau - Hollywood Bowl",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Hollywood%20Bowl%20-%201938%20.mp4"
+          ]
+        },
+        {
+          "numero": 42,
+          "titulo": "Turma do Pica-Pau - Hysterical High Spots in American History - 1941 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Hysterical%20High%20Spots%20in%20American%20History%20-%201941%20-%20%C3%81udio%20Original%20.mp4"
+          ]
+        },
+        {
+          "numero": 43,
+          "titulo": "Turma do Pica-Pau - Indiozinho Caçador",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Indiozinho%20Ca%C3%A7ador.mp4"
+          ]
+        },
+        {
+          "numero": 44,
+          "titulo": "Turma do Pica-Pau - Juke Box Jamboree",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Juke%20Box%20Jamboree%20-%201942.mp4"
+          ]
+        },
+        {
+          "numero": 45,
+          "titulo": "Turma do Pica-Pau - Mother Goose on the Loose - 1942 - Áudio Original",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Mother%20Goose%20on%20the%20Loose%20-%201942%20-%20%C3%81udio%20Original.mp4"
+          ]
+        },
+        {
+          "numero": 46,
+          "titulo": "Turma do Pica-Pau - No reino dos doces",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20No%20reino%20dos%20doces%20-%201935.mp4"
+          ]
+        },
+        {
+          "numero": 47,
+          "titulo": "Turma do Pica-Pau - O Campeonato Remasterizado",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20O%20Campeonato%20%20Remasterizado.mp4"
+          ]
+        },
+        {
+          "numero": 48,
+          "titulo": "Turma do Pica-Pau - O campeonato HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20O%20campeonato%20(1957)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 49,
+          "titulo": "Turma do Pica-Pau - O desfile de natal",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20O%20desfile%20de%20natal%20-%201934.mp4"
+          ]
+        },
+        {
+          "numero": 50,
+          "titulo": "Turma do Pica-Pau - O melhor amigo do homem HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20O%20melhor%20amigo%20do%20homem%20(1941)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 51,
+          "titulo": "Turma do Pica-Pau - O POMBO RECRUTA",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20O%20POMBO%20RECRUTA%20-%201956.mp4"
+          ]
+        },
+        {
+          "numero": 52,
+          "titulo": "Turma do Pica-Pau - O rato e o leão",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20O%20rato%20e%20o%20le%C3%A3o%20(1953).mp4"
+          ]
+        },
+        {
+          "numero": 53,
+          "titulo": "Turma do Pica-Pau - O rato espacial e a arma secreta HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20O%20rato%20espacial%20e%20a%20arma%20secreta%20(1960)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 54,
+          "titulo": "Turma do Pica-Pau - O rato espacial e a arma secreta",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20O%20rato%20espacial%20e%20a%20arma%20secreta%20(1960).mp4"
+          ]
+        },
+        {
+          "numero": 55,
+          "titulo": "Turma do Pica-Pau - O rei de polaro HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20O%20rei%20de%20polaro%20(1945)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 56,
+          "titulo": "Turma do Pica-Pau - O tocador de trombone HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20O%20tocador%20de%20trombone%20(1945)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 57,
+          "titulo": "Turma do Pica-Pau - Os artistas HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Os%20artistas%20(1954)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 58,
+          "titulo": "Turma do Pica-Pau - Peter Pun - Ovos Mexidos",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Peter%20Pun%20-%20Ovos%20Mexidos%20(1939).mp4"
+          ]
+        },
+        {
+          "numero": 59,
+          "titulo": "Turma do Pica-Pau - Piquenique dos duendes",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Piquenique%20dos%20duendes%20-%201948.mp4"
+          ]
+        },
+        {
+          "numero": 60,
+          "titulo": "Turma do Pica-Pau - Presuntos que nao foram cozidos",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Presuntos%20que%20nao%20foram%20cozidos%20-%201942.mp4"
+          ]
+        },
+        {
+          "numero": 61,
+          "titulo": "Turma do Pica-Pau - Pulga para dois HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Pulga%20para%20dois%20(1955)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 62,
+          "titulo": "Turma do Pica-Pau - Quem tem medo de assombracao",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Quem%20tem%20medo%20de%20assombracao%20-%201939.mp4"
+          ]
+        },
+        {
+          "numero": 63,
+          "titulo": "Turma do Pica-Pau - Ratinhos preguiçosos HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Ratinhos%20pregui%C3%A7osos%20(1935)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 64,
+          "titulo": "Turma do Pica-Pau - Sam e Simão - Médicos das selvas HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Sam%20e%20Sim%C3%A3o%20-%20M%C3%A9dicos%20das%20selvas%20(1960)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 65,
+          "titulo": "Turma do Pica-Pau - Sh-h-h-h-h-h",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Sh-h-h-h-h-h%20-%201955.mp4"
+          ]
+        },
+        {
+          "numero": 66,
+          "titulo": "Turma do Pica-Pau - Sinfonia balançada HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Sinfonia%20balan%C3%A7ada%20(1943)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 67,
+          "titulo": "Turma do Pica-Pau - Sioux Sincopado",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Sioux%20Sincopado%20(1940).mp4"
+          ]
+        },
+        {
+          "numero": 68,
+          "titulo": "Turma do Pica-Pau - Suingue da selva HD",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Turma%20do%20Pica-Pau%20-%20Suingue%20da%20selva%20(1944)%20HD.mp4"
+          ]
+        },
+        {
+          "numero": 69,
+          "titulo": "Urso Fatso - apetite violento",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Urso%20Fatso%20-%20apetite%20violento.mp4"
+          ]
+        },
+        {
+          "numero": 70,
+          "titulo": "Urso Fatso - Fatso é um Fracasso",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Urso%20Fatso%20-%20Fatso%20%C3%A9%20um%20Fracasso%20(1961).mp4"
+          ]
+        },
+        {
+          "numero": 71,
+          "titulo": "Urso Fatso - Papa Ovos",
+          "links": [
+            "https://archive.org/download/picapauesuaturma/A%20turma%20do%20pica-pau/Urso%20Fatso%20-%20Papa%20Ovos.mp4"
+          ]
+        }
+      ]
+    }
+  ],
+  "_completadoEm": "2026-12-11"
+}

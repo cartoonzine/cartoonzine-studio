@@ -1,0 +1,45 @@
+{
+  "nome": "Ultimate Mortal Kombat 3",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Ultimate%20Mortal%20Kombat%203%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Ultimate%20Mortal%20Kombat%203%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--ultimate-mortal-kombat-3--capa-908c87.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/c24cd76e1ce41366a4bbe8a49b02a028.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/8f1413c110295f3ea61b667558c6f9b8.png",
+  "descricao": "Os lutadores ficaram maiores, ganharam mais quadros de movimentação e estão ainda mais saguinários abusando dos novos combos, animalities e fatalities. A tela de seleção de personagens oferece 22 lutadores: 15 personagens de MK3 e mais Kitana, Scorpion, Jade e Reptile. Além de mais três camuflados nas interrogações da tela e 4 novos cenários. Novos modos de Jogo. Experiente desafiar 8 lutadores no Tournament Mode. Se conseguir ficar de pé, tente o combate 2 a 2 ou o Endurance Mode. A vitória ficou ainda mais difícil, agora você terá que subjulgar 2 chefões. Isto sem falar na possibilidade de você encontrar algum lutador escondido em seu caminho. Se o suspense e a agonia não matarem você, certamente alguém irá...",
+  "ano": 1996,
+  "generos": [
+    "Luta",
+    "Luta / Versus"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "Ultimate Mortal Kombat 3 (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 48,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "908c87debca8ae90d31c8c172acb72ed",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "d966704488523da9bad7a81898416853",
+  "_ssMd5_caixa3d": "a136e87cac0392f4eee9ae265f80a80e",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--ultimate-mortal-kombat-3--cartucho-us-fcc3a7.png"
+  },
+  "_ssMd5_cartucho_us": "fcc3a77a8aa71c9abdd9e395810118cb",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--ultimate-mortal-kombat-3--caixa3d-us-d44690.png"
+  },
+  "_ssMd5_caixa3d_us": "d44690602f5db5bd0284ef5db1377880"
+}

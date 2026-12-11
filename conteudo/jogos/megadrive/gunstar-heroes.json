@@ -1,0 +1,36 @@
+{
+  "nome": "Gunstar Heroes",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Gunstar%20Heroes%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Gunstar%20Heroes%20(JP).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Gunstar%20Heroes%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--gunstar-heroes--capa-f0e532.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8a50bae297807da9e97722a0b3fd8f27.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/776174b25a2867e6384f5cb3e00fd8c9.png",
+  "descricao": "A história começou há muito, muito tempo atrás... O famoso Professor White Gunstar tomou-se o maior herói do Planeta Gunstar 9. Naquela época, um poderoso robô conhecido como Golden Silver estava arrasando o planeta. Mas o Professor conseguiu retirar dele as quatro Pedras Místicas, e expulsá-lo para uma lua distante. Muitos anos se passaram e tudo estava calmo. Mas um ditador chamado Coronel Red, imaginando que a família Gunstar saberia onde estão as pedras, seqüestrou o filho mais velho, Green, e está forçando-o a ser obediente! É aí que você entra na história. Como o filho do Professor, você deve deter o Coronel e impedi-lo de trazer de volta o terror de Golden Siver. Não será nada fácil, a luta será contra andróides e armas poderosas. Chame seus amigos e lute pra valer! Gunstar 9 conta com você!",
+  "ano": 1993,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "Gunstar Heroes (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 89,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "f0e532f89c379ad03fd2a49e8c908577",
+  "_ssMd5_cartucho": "dc8f5082850dab5d69c577a7379bf25d",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_caixa3d": "aa7dcd9b75c34ce1cc10741e22d0ab01"
+}

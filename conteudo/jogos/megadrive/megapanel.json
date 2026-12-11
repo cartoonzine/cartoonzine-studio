@@ -1,0 +1,32 @@
+{
+  "nome": "Megapanel",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/MegaPanel%20(JP).md"
+  ],
+  "capa": "https://cdn2.steamgriddb.com/grid/28e39ec6aaa7bd05f3dded387eb43ca2.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/3135c2090e734b49e37cc2df4779d485.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/d23fdb285d1c8399f55940d0a98f8fdc.png",
+  "descricao": "Megapanel é um jogo de quebra-cabeça baseado em blocos como uma mistura de Tetris Attack e um quebra-cabeça deslizante tradicional. Blocos surgem a partir do fundo de um poço, e o jogador deve deslizá-los para criar uma linha ou coluna de três blocos da mesma cor. Isso faz com que o grupo seja limpo e, potencialmente, crie uma reação em cadeia. À medida que o jogo continua, o número de blocos que devem ser limpos para continuar, assim como a velocidade com que a pilha aumenta, aumentará.\r\n\r\nO jogo inclui três modos. O primeiro é o modo de treinamento, que explica o básico do jogo. Neste modo, um certo número de blocos deve ser limpo para completar o estágio. O segundo é um modo &quot;pin-up&quot; para um jogador, onde blocos a serem limpos revelam partes de uma imagem de uma linda garota de anime, com o objetivo de descobrir toda a imagem. O último é um modo versus dois jogadores, em que os jogadores competem para limpar seus blocos mais rapidamente, e podem enviar blocos de lixo para seus oponentes e preencher o campo deles.",
+  "ano": 1990,
+  "generos": [
+    "Quebra-cabeças"
+  ],
+  "versao": "Japão",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "MegaPanel (JP).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1113,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "4d4bc720b1e39c031aa54c2710d0d6f6",
+  "_ssMd5_caixa3d": "e97cef6e0b79d8ff58a19bdd3cee1911"
+}

@@ -19,6 +19,7 @@
    "console": "web-indie",
    "players": 1,
    "core": "web",
+   "nomeBase": "20 Minutes Till Dawn",
    "aparelhos": [
     "tv",
     "pc"
@@ -38,6 +39,7 @@
    "bannerThumb": "https://img.itch.zone/aW1hZ2UvMTY2NTcyNC8xODAxMzM4OS5wbmc=/original/gnMLyx.png",
    "console": "web-indie",
    "core": "web",
+   "nomeBase": "Ages of Conflict",
    "aparelhos": [
     "tv",
     "pc"
@@ -50,12 +52,14 @@
    "desc": "Port para navegador · gn-math.github.io",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/2e6d8d70bfa9f6e15b1ff9908216aebf.png",
    "logo": "https://cdn2.steamgriddb.com/logo/2e6d8d70bfa9f6e15b1ff9908216aebf.png",
+   "bgImg": "banner",
    "studio": "jogos-web/web-indie/amanda-the-adventurer",
    "url": "https://gn-math.github.io/web-port/amanda-the-adventurer/",
    "thumb": "https://cdn2.steamgriddb.com/grid/c1c0b89138dc2ca5eb6d0ffee4747854.png",
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/229442eceda4cc3d4dcaf1fed6e24800.png",
    "console": "web-indie",
    "core": "web",
+   "nomeBase": "Amanda The Adventurer",
    "aparelhos": [
     "tv",
     "pc"
@@ -74,6 +78,7 @@
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--among-us--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--among-us--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--among-us--logo.png",
+   "bgImg": "banner",
    "studio": "jogos-web/web-indie/among-us",
    "url": "https://wasm.rip/files/amongus/index.html",
    "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--among-us--capa.png",
@@ -83,6 +88,7 @@
    "console": "web-indie",
    "players": 1,
    "core": "web",
+   "nomeBase": "Among Us",
    "aparelhos": [
     "tv",
     "pc"
@@ -99,10 +105,12 @@
     "Tiro",
     "Guerra"
    ],
+   "added": "2026-11-05",
    "studio": "jogos-web/web-indie/bananabread",
    "url": "https://kripken.github.io/BananaBread/cube2/bb.html",
    "console": "web-indie",
    "core": "web",
+   "nomeBase": "BananaBread",
    "aparelhos": [
     "tv",
     "pc"
@@ -133,6 +141,7 @@
    "console": "web-indie",
    "players": 1,
    "core": "web",
+   "nomeBase": "Cave Story",
    "aparelhos": [
     "tv",
     "pc"
@@ -146,12 +155,14 @@
    "desc": "Port para navegador · joeheyming.github.io",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/6a3b6ffa5dbf8a5abcad2135e5bc77d9.png",
    "logo": "https://cdn2.steamgriddb.com/logo/6a3b6ffa5dbf8a5abcad2135e5bc77d9.png",
+   "bgImg": "banner",
    "studio": "jogos-web/web-indie/doom-joeheyming-classic-and-mods",
    "url": "https://joeheyming.github.io/doom/",
    "thumb": "https://cdn2.steamgriddb.com/grid/ef58f7ffe086514aa0164c7fc4f6cea8.png",
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/442465f5282183631234848d916ce365.png",
    "console": "web-indie",
    "core": "web",
+   "nomeBase": "Doom (joeheyming, classic and mods)",
    "aparelhos": [
     "tv",
     "pc"
@@ -170,6 +181,7 @@
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/b0d8489c8695e1b818f8144b6813e807.png",
    "console": "web-indie",
    "core": "web",
+   "nomeBase": "meteor 60 seconds",
    "aparelhos": [
     "tv",
     "pc"

@@ -1,0 +1,36 @@
+{
+  "nome": "TinHead",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Tinhead%20(US)%20(Ballistic).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Tinhead%20(US)%20(Spectrum%20HoloByte).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tinhead--capa-d9b39b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/adbda927009c48b0ef450c157b00d81c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/49cccdf660f1fa9e366d086da413e152.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tinhead--previa-cfd60e.png",
+  "descricao": "A Galáxia experimentava um período de paz até que o duende Grim Squidge resolveu aprontar e roubar todas as estrelas, colocando toda a Galáxia em perigo. Você controla o simpático Tinhead na missão de recuperar as estrelas. O jogador terá que ultrapassar os quatro mundos e 24 fases com grande ênfase na exploração e no recolhimento de power-ups especiais que aumentarão o seu poder de fogo. Você poderá atirar bolinhas explosivas nos inimigos e ficar ligado para encontrar fases bônus.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Tinhead (US) (Ballistic).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 648,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "d9b39b749e80ecc9b7c4837cef29c1c6",
+  "_ssMd5_previa": "cfd60e5b959cff7b7ccf37cb847fb340",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "0ab692f3616ba90456bdd712ea70c1f8",
+  "_ssMd5_caixa3d": "8728fe3cee3b68d73a12b9088a6c91bf"
+}

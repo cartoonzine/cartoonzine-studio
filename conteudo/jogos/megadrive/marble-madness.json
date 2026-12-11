@@ -1,0 +1,35 @@
+{
+  "nome": "Marble Madness",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Marble%20Madness%20(JP).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Marble%20Madness%20(US%20-%20EU).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--marble-madness--capa-7bf0ba.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/af014918c07f6d322fd757f24de6858a.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/71a58e8cb75904f24cde464161c3e766.png",
+  "descricao": "Um port do jogo de arcade. A idéia é enganosamente simples: Guie uma bola de gude por um caminho sem atingir nenhum obstáculo ou desviar do curso. O jogo é visto de uma perspectiva isométrica, o que torna mais difícil manter o foco na direção que a bola deve seguir. Há corredores apertados para seguir e inimigos para evitar. Existe um modo de 2 jogadores no qual os jogadores devem correr até o final; do contrário, você está correndo contra o relógio.",
+  "ano": 1991,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
+  "versao": "Japão",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "Marble Madness (JP).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 428,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "7bf0ba1edeac8912284d8098c0052780",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "6240400522eba23c64252f0f656621e7",
+  "_ssMd5_caixa3d": "ef8cfd9142b597c6131ace20e12f4a7e"
+}

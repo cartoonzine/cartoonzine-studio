@@ -74,13 +74,17 @@
         const r = await Promise.allSettled(tarefas);
         const falhou = r.find(x => x.status === 'rejected');
         if (falhou) E.erro = falhou.reason.message;
+        // token vencido ou sem acesso: mostra o campo para colar outro (antes só aparecia ao salvar/gerar)
+        const doToken = (e) => e && (e.status === 401 || e.status === 403 || /token/i.test(e.message || ''));
+        if (token() && (r.some(x => x.status === 'rejected' && doToken(x.reason)) || doToken(E.runsErroObj))) E.pedirToken = true;
     }
     async function carregarRuns() {
         try {
             E.runs = (await (await gh(`/actions/workflows/${WF}/runs?per_page=12`)).json()).workflow_runs || [];
             const rodando = E.runs.find(r => r.status !== 'completed');
             E.jobs = rodando ? (await (await gh(`/actions/runs/${rodando.id}/jobs`)).json()).jobs || [] : null;
-        } catch (e) { E.runs = E.runs || []; E.runsErro = e.message; }
+            E.runsErro = ''; E.runsErroObj = null;
+        } catch (e) { E.runs = E.runs || []; E.runsErro = e.message; E.runsErroObj = e; }
     }
     function vigiar() {
         clearTimeout(E.poll);
@@ -127,7 +131,7 @@
         vigiar();
     }
     function tokenHTML() {
-        return `<div class="cz-token"><b>🔑 Token do GitHub para o Cloud</b> <span class="dica">${token() ? 'o token atual não tem acesso ao ' + esc(repoNome()) + ' — cole outro abaixo' : 'para salvar e gerar o catálogo pelo Studio, cole um token (fine-grained) com acesso ao repositório ' + esc(repoNome()) + ': <b>Contents</b> (ler e gravar) e <b>Actions</b> (ler e gravar)'}. Ler funciona sem token.</span>
+        return `<div class="cz-token"><b>🔑 Token do GitHub para o Cloud</b> <span class="dica">${token() ? (/expirado|inválido/.test(E.erro + ' ' + (E.runsErro || '')) ? 'o token atual <b>venceu ou foi apagado</b> no GitHub — crie um novo e cole abaixo' : 'o token atual não tem acesso ao ' + esc(repoNome()) + ' — cole outro abaixo') : 'para salvar e gerar o catálogo pelo Studio, cole um token (fine-grained) com acesso ao repositório ' + esc(repoNome()) + ': <b>Contents</b> (ler e gravar) e <b>Actions</b> (ler e gravar)'}. Ler funciona sem token.</span>
           <div style="display:flex;gap:8px;margin-top:8px"><input class="campo" id="cz-token" type="password" placeholder="github_pat_…" style="flex:1"><button class="btn mini principal" data-token="1">Guardar</button>${S.guardar.ler(GUARDA_TOKEN) ? '<button class="btn mini" data-tirartoken="1">Tirar</button>' : ''}</div></div>`;
     }
 

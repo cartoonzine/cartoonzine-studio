@@ -1,0 +1,36 @@
+{
+  "nome": "Alisia Dragoon",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Alisia%20Dragoon%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Alisia%20Dragoon%20(JP)%20(Mega%20Drive%20Mini).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Alisia%20Dragoon%20(JP).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Alisia%20Dragoon%20(US)%20(Genesis%20Mini).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Alisia%20Dragoon%20(US).md"
+  ],
+  "capa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/alisia-dragoon--capa-1b0b09.png",
+  "banner": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/alisia-dragoon--banner-76cec4.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/2367a2216a3ec74c8c6dd02123836612.png",
+  "video": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/alisia-dragoon--video-3a194f.mp4",
+  "previa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/alisia-dragoon--previa-51dd69.png",
+  "descricao": "Quando era anda criança Alisia passou pelo pior período de sua vida: o assassinato de seu pai. Até hoje terríveis pesadelos permeiam as suas noites. O responsável por essa horrenda maldade foi o maléfico feiticeiro Baidour.\nNo dia da tragédia Alisia jurou: &quot;Baldour se arrependerá por ter causado tanto sofrimento&quot;. Entretanto, para que ela possa cumprir com a sua palavra terá que vencer batalhões de terríveis bárbaros, monstruosas centopéias venenosas e esquadrões de gnomos alados.\nContará somente com seus poderes mágicos e com uma das quatro criaturas amigas que ajudarão a protegê-la. Será que eia conseguirá destruir o casulo aonde Baldour descansa antes que ele acorde? Acreditamos que sim, pois ela é durona, guerreira e perigosa: ela é Alisia Dragoon!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Alisia Dragoon (EU).md",
+  "_ssEm": "2026-12-07",
+  "_ssRomEm": "2026-12-07",
+  "_ssId": 53,
+  "_ssPreviaEm": "2026-12-07",
+  "_completadoEm": "2026-12-07",
+  "_ssMd5_capa": "1b0b09447b80f45343f574515ca9d3e1",
+  "_ssMd5_previa": "51dd692f81c3d0861609bfcf99e43681",
+  "_ssMd5_banner": "76cec4465c55b80e36afce8779792235",
+  "_ssMd5_cartucho": "90937e7f4b9ef6f9392ad079dafdfb6b",
+  "_ssMd5_caixa3d": "eb0a10e102ee6fc7d0704fd6fe938271",
+  "_ssMd5_video": "3a194f156636e0f40839a4f136a8ecc1"
+}

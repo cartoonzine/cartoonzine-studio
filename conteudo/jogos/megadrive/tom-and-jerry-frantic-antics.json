@@ -1,0 +1,46 @@
+{
+  "nome": "Tom and Jerry : Frantic Antics",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Tom%20and%20Jerry%20-%20Frantic%20Antics%20(JP).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Tom%20and%20Jerry%20-%20Frantic%20Antics!%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tom-and-jerry-frantic-antics--capa-9996b9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/e1921233472d867fcb0a0116309f3776.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/77715582d1743a53e2fd79d5878cfc6f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tom-and-jerry-frantic-antics--previa-e96544.png",
+  "descricao": "Baseado no filme Tom & Jerry: O Filme, os arqui-inimigos Tom & Jerry precisaram unir forças para ajudar sua nova amiga, Robyn, a se reencontrar com seu pai escapando das garras do Capitão Kiddie e também da malvada Tia Figg. Nessa aventura de até dois jogadores, você percorrerá oito fases alternando o controle de Tom & Jerry. Com o gato, a nossa missão é recolher os peixes pelo cenário. É possível atacar com um ataque rolante ou acertar os inimigos com objetos que recolhemos nas fases. Já o ratinho Jerry precisa coletar os queijos e também contará com um ataque rolante e objetos para lançar nos inimigos.",
+  "ano": 1993,
+  "generos": [
+    "Aventura"
+  ],
+  "versao": "Japão",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "Tom and Jerry - Frantic Antics (JP).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 461,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "9996b9035f3500cbbd4e00f17266c7a9",
+  "_ssMd5_previa": "e96544b6340b5827146e74b035fb5645",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "9e1a7c18ebac71ceddc2163ed38100ed",
+  "_ssMd5_caixa3d": "9de147968a5fb624cd058b9fea276580",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "jp,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tom-and-jerry-frantic-antics--cartucho-us-e992d8.png"
+  },
+  "_ssMd5_cartucho_us": "e992d8bfd9b210952caf23e3615203d2",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tom-and-jerry-frantic-antics--caixa3d-us-7a0ea1.png"
+  },
+  "_ssMd5_caixa3d_us": "7a0ea1f0d5e104558f556bd7841dcc56"
+}

@@ -1,0 +1,50 @@
+{
+  "nome": "Disney's DuckTales",
+  "links": [
+    "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Platformers%20-%20Cygnus%20Destroyer%20(YouTube)/03%20DuckTales%20(USA).nes"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--disney-s-ducktales--capa-9c939f.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--disney-s-ducktales--video-020efd.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--disney-s-ducktales--previa-55c167.png",
+  "descricao": "Duck Tales é um jogo de plataforma tradicional em que o jogador assume o papel de ganancioso Tio Patinhas em busca de tesouros em todo o mundo. Ele conta com seus três sobrinhos e outros personagens de Duck Tales para ajudá-lo em sua busca por lugares inóspitos como a Floresta Amazônica, as Minas Africanas, o Himalaia, a Transilvânia (onde ele conhece o Pato Drácula) e até a Lua.\r\n\r\nCada um deles reserva o velho pato muitas aventuras, diferentes inimigos e quartos escondidos.\r\n\r\nO jogo apresenta uma jogabilidade de plataforma de rolagem lateral 2D muito semelhante ao Mega Man. Os gráficos são coloridos e caricaturais, a música lembra os jogadores da série de TV e os controles são muito simples.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
+  "console": "nes",
+  "jogadores": 1,
+  "_romArquivo": "03 DuckTales (USA).nes",
+  "_completadoEm": "2026-12-07",
+  "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
+  "_estiloArtes": {
+    "capa": [
+      "box-2D:us"
+    ],
+    "logo": [
+      "wheel-hd:us"
+    ],
+    "banner": [
+      "fanart:us"
+    ],
+    "video": [
+      "video:wor"
+    ],
+    "previa": [
+      "mixrbv2:us"
+    ]
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1263,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "9c939f59656b6c1e57df4c00f19cd5be",
+  "_ssMd5_video": "020efd04c508728ac5b05ace2759013a",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "55c167d3b50fa78722b43ff584d87125",
+  "_ssMd5_cartucho": "b197bcb3a6ff0cb7e3e371702b181328",
+  "_ssMd5_caixa3d": "e1fa974edd848f636856f8c5605b5cbf",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
+}

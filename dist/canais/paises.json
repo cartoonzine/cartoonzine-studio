@@ -5,15 +5,32 @@
    "codigo": "BR",
    "nome": "Brasil",
    "bandeira": "🇧🇷",
-   "total": 6,
+   "total": 50,
    "idiomas": [
     "Português"
    ],
    "categorias": {
-    "Filmes e Séries": 6
+    "Filmes e Séries": 42,
+    "Séries 24H": 2,
+    "Esportes": 1,
+    "Novela": 5
    },
    "json": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/br.json",
    "m3u": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/br.m3u"
+  },
+  {
+   "codigo": "MX",
+   "nome": "México",
+   "bandeira": "🇲🇽",
+   "total": 1,
+   "idiomas": [
+    "Espanhol"
+   ],
+   "categorias": {
+    "Novela": 1
+   },
+   "json": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/mx.json",
+   "m3u": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/mx.m3u"
   }
  ]
 }

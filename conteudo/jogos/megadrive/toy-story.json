@@ -1,0 +1,44 @@
+{
+  "nome": "Toy Story",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Toy%20Story%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Toy%20Story%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toy-story--capa-628f6b.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/4a378e98899ec97647c6553589f7b55e.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/d3fad7d3634dbfb61018813546edbccb.png",
+  "descricao": "Eles eram apenas brinquedos mas, desta vez, a brincadeira era pra valer! Salve Buzz Lightyear antes que o Sid mande o astronauta de brinquedo para o espaço.\nMonte no Tiranossauro Rex e afaste os brinquedos mutantes. Três perspectivas diferentes: guiando o Woody, dirigindo um carrinho de controle remoto e vendo o jogo pelos olhos do cowboy. Toda a fantasia dos desenhos Disney com personagens fantásticas em 3D. Trens elétricos, aviões, helicópteros, carros de controle remoto, soldadinhos e muitos outros brinquedos num jogo como você jamais viu.",
+  "ano": 1996,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Toy Story (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 74,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "628f6b943b5483763a57b809f1bec69c",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "e0544e45306a641462b8d797890b067f",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "bd4191cb812ba045aee232e27a1b477d",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toy-story--cartucho-us-188fca.png"
+  },
+  "_ssMd5_cartucho_us": "188fca082d64af91c48bbc469ba22d34",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toy-story--caixa3d-us-5ed6bc.png"
+  },
+  "_ssMd5_caixa3d_us": "5ed6bc8e5cf3ee0291f77927a73ece8f"
+}

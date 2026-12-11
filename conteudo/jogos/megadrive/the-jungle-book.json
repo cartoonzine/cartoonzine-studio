@@ -1,0 +1,45 @@
+{
+  "nome": "The Jungle Book",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Jungle%20Book%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Jungle%20Book%20(US).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Jungle%20Book%20(WR)%20(Disney%20Classic%20Games).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-jungle-book--capa-661e66.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/1fd604cb20dade015595c044171fc1e3.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e82e2055186ea868171d353798267144.png",
+  "descricao": "Baseado no famoso filme animado de Walt Disney, &quot;Mogli: O Menino Lobo&quot; é um jogo de plataforma onde você controla Mogli, o garoto que foi criado por animais selvagens nas profundezas das selvas. Seu objetivo é encontrar a aldeia humana para que você possa se juntar a seus parentes mais uma vez. Mogli é um indivíduo atlético e pode pular, correr, balançar em trepadeiras ou escalá-las sem problemas. A maioria dos animais que ele encontra, no entanto, são inexplicavelmente hostis, então ele deve se defender com uma variedade de armas, como bananas e bumerangues. Para completar cada nível, Mogli deve coletar um número de cristais (quantos - depende dos níveis de dificuldade) dentro de um limite de tempo. Uma bússola no canto da tela ajuda-o mostrando a direção em que está o cristal mais próximo.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "The Jungle Book (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 75,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "661e66eb6cfe91f1e43e4ba9dd03c2bf",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "1d1dc9cfae756f65de9ac994d20637aa",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "a9e927397e342f82b50549c0df6f10cb",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-jungle-book--cartucho-us-5a2f35.png"
+  },
+  "_ssMd5_cartucho_us": "5a2f35a8f88a66c9e666ebf76b70721a",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-jungle-book--caixa3d-us-53a709.png"
+  },
+  "_ssMd5_caixa3d_us": "53a709484be3882c6059c93f831ed657"
+}

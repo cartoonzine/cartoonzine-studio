@@ -1,7 +1,7 @@
 {
   "projeto": "Cartoonzine Studio",
   "versaoStudio": "1.1.0",
-  "geradoEm": "2026-11-25T18:43:19.064Z",
+  "geradoEm": "2026-12-11T06:25:30.266Z",
   "baseUrl": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/",
   "colecoes": [
     {
@@ -9,7 +9,7 @@
       "nome": "Cartoons",
       "tipo": "video",
       "app": "cartoonzine",
-      "publicados": 0,
+      "publicados": 22,
       "comErro": 0,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cartoons.json"
@@ -20,7 +20,7 @@
       "nome": "Animes",
       "tipo": "video",
       "app": "cartoonzine",
-      "publicados": 0,
+      "publicados": 7,
       "comErro": 0,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/animes.json"
@@ -43,7 +43,7 @@
       "nome": "YouToon",
       "tipo": "canal24h",
       "app": "cartoonzine",
-      "publicados": 1053,
+      "publicados": 1057,
       "comErro": 0,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youtoon.json",
@@ -59,7 +59,7 @@
       "nome": "Filmes",
       "tipo": "video",
       "app": "cartoonzine",
-      "publicados": 0,
+      "publicados": 1,
       "comErro": 0,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/filmes.json"
@@ -106,17 +106,20 @@
       "nome": "Canais (TVzine)",
       "tipo": "canal",
       "app": "tvzine",
-      "publicados": 6,
+      "publicados": 51,
       "comErro": 0,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais.json",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais.m3u",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/br.m3u",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/br.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/mx.m3u",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/pais/mx.json",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/canais/paises.json"
       ],
       "porPais": {
-        "BR": 6
+        "BR": 50,
+        "MX": 1
       }
     },
     {
@@ -124,7 +127,7 @@
       "nome": "Bookzine",
       "tipo": "livro",
       "app": "cartoonzine → views bookzine (biblioteca) e bookzine_leitor (leitor)",
-      "publicados": 0,
+      "publicados": 3754,
       "comErro": 0,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/bookzine.json",
@@ -136,7 +139,7 @@
       "nome": "Jogos Retrô",
       "tipo": "jogo",
       "app": "cartoonzine/emulator",
-      "publicados": 91,
+      "publicados": 1969,
       "comErro": 0,
       "arquivos": [
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/arcade.json",
@@ -186,13 +189,13 @@
       ],
       "porConsole": {
         "arcade": 0,
-        "nes": 0,
+        "nes": 1873,
         "snes": 0,
         "n64": 0,
         "nds": 0,
         "gbc": 0,
         "gba": 0,
-        "megadrive": 0,
+        "megadrive": 5,
         "mastersystem": 0,
         "gamegear": 0,
         "segacd": 0,

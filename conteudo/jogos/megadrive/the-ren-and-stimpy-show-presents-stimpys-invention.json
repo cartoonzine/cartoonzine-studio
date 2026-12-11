@@ -1,0 +1,42 @@
+{
+  "nome": "The Ren & Stimpy Show Presents : Stimpy's Invention",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Ren%20and%20Stimpy%20Show%20Presents%20-%20Stimpys%20Invention%20(EU)%20(Sega%20Channel).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Ren%20and%20Stimpy%20Show%20Presents%20-%20Stimpys%20Invention%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Ren%20and%20Stimpy%20Show%20Presents%20-%20Stimpys%20Invention%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-ren-e-stimpy-show-presents-stimpy-s-invention--capa-d6882e.png",
+  "descricao": "Uma dupla de enorme sucesso no Exterior está chegando ao Brasil para fazer muito barulho. Barulho de explosão! A última invenção de Stimpy, a máquina de mutações, explodiu destruindo toda a vizinhança. Agora estes dois atrapalhados precisam de sua ajuda para achar as peças desta catástrofe! A única forma de reparar os estragos é reconstruir a máquina e desligá-la pra sempre!\n\nVocê poderá ser Ren ou Stimpy, mas se você quiser se divertir para valer chame um amigo e forme um time. Vocês dois juntos poderão fazer coisas incríveis e ir a lugares que não conseguiriam chegar sozinhos. Passando pelos mais diferentes cenários e enfrentando os mais inusitados inimigos, a dupla Ren e Stimpy irá mostrar como tudo fica mais fácil quando se trabalha em conjunto!",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 2,
+  "_romArquivo": "The Ren and Stimpy Show Presents - Stimpys Invention (EU) (Sega Channel).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 521,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "d6882e526b7b55695d1f632f57faeefb",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "b0fb43edff85d371e40deaafdc368215",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "118a97ee2013982e258f4cf2efb23f0d",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-ren-e-stimpy-show-presents-stimpy-s-invention--cartucho-us-0d61a7.png"
+  },
+  "_ssMd5_cartucho_us": "0d61a7f649b7b65d5d98831b59e44297",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-ren-e-stimpy-show-presents-stimpy-s-invention--caixa3d-us-a4e898.png"
+  },
+  "_ssMd5_caixa3d_us": "a4e898eaeb3d3166bba4e3a0f0cdb6f6"
+}

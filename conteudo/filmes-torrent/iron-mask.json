@@ -18,13 +18,11 @@
   "descricao": "A swashbuckling Alexandre Dumas adventure featuring Douglas Fairbanks.\nYou can find more information regarding this film on its IMDb page.",
   "ano": 1929,
   "generos": [
-    "adventure",
-    "romance"
+    "Aventura",
+    "Romance"
   ],
-  "destaque": true,
   "bannerLogo": "https://image.tmdb.org/t/p/w500/2uwjZfzD4yVMeRfuVLkQtWAng4w.png",
-  "destaqueOrdem": 3,
   "_origem": "auto:Filmes em domínio público (Internet Archive · torrent)",
-  "_completadoEm": "2026-11-22",
+  "_completadoEm": "2026-12-06",
   "_tmdbPorBusca": true
 }

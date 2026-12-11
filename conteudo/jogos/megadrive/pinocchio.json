@@ -1,0 +1,35 @@
+{
+  "nome": "Pinocchio",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Pinocchio%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Pinocchio%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pinocchio--capa-de0c8f.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/b1211abafb24dcd0eea6ef6e8f4790a6.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3e22101dc25625f4c82a984ce2dd0353.png",
+  "descricao": "AJUDE PINÓQUIO A SE TORNAR UM MENINO DE VERDADE!\r\nCriado por Gepeto, Pinóquio foi trazido à vida pela magia da Fada Azul. Junte-se ao menino de madeira e seu inseparável amigo - o Grilo Falante - embarcando numa inesquecível aventura. Ajude-o a aprender as vantagens de falar sempre a verdade. Apenas sua coragem e seu desejo de se tornar um garoto de verdade poderão tornar seu sonho realidade.\r\n\r\n- Manobre uma montanha russa com percursos perigosíssimos na Ilha dos Prazeres.\r\n- Pule de balão em balão para conseguir escapar de seus inimigos.\r\n- Resgate Gepeto da barriga de uma baleia gigantesca.\r\n- Desbrave os mares para trazer seus amigos de volta sãos e salvos.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula com rolagem"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Pinocchio (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 189,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "de0c8f88915c1ce23d10941c80152da0",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "4d41f9032f5aaf0c87806595e2e7f67d",
+  "_ssMd5_caixa3d": "c63ccffa640566a40aa6b23df799b038"
+}

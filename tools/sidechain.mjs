@@ -39,7 +39,17 @@ const VEZES = 16;
 // o pesado NÃO vai para o git: a última versão boa de cada lista e os "vistos" ficam no cache do GitHub Actions
 // (sidechain/.cache, restaurado e salvo pelo workflow). O estado.json fica pequeno (o painel abre rápido).
 const CACHE = path.join(RAIZ, 'sidechain', '.cache');
-const ARQ_TMDB = path.join(RAIZ, 'sidechain', 'tmdb.json');
+const ARQ_TMDB = path.join(RAIZ, 'sidechain', 'tmdb.json');            // formato antigo (um arquivo só): só lido, para migrar
+// TMDB em 16 partes (sidechain/tmdb/tmdb-00.json … tmdb-15.json): um arquivo só já passava de 50 MB e,
+// crescendo, chegaria aos 100 MB que o GitHub recusa (o robô pararia de publicar). O painel lê as 16 juntas.
+const DIR_TMDB = path.join(RAIZ, 'sidechain', 'tmdb');
+const PARTES_TMDB = 16;
+const parteTmdb = (k) => { let h = 2166136261; for (let i = 0; i < k.length; i++) { h ^= k.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0) % PARTES_TMDB; };
+function lerTmdbGuardado() {
+    const t = Object.assign({}, lerJSON(ARQ_TMDB, {}));
+    try { for (const f of fs.readdirSync(DIR_TMDB)) if (/^tmdb-\d+\.json$/.test(f)) Object.assign(t, lerJSON(path.join(DIR_TMDB, f), {})); } catch (e) { /* ainda não existe */ }
+    return t;
+}
 // relógio: o workflow tem 45 min; o robô se organiza para terminar e gravar antes disso
 const INICIO = Date.now();
 const MINUTOS = parseFloat(args.minutos || process.env.SC_MINUTOS || '36');
@@ -63,7 +73,7 @@ estado.links = estado.links || {}; estado.envios = estado.envios || {};
 fs.mkdirSync(CACHE, { recursive: true });
 const ultimoDe = (u) => lerJSON(path.join(CACHE, 'ultimo-' + hashLink(u) + '.json'), null) || (estado.ultimo && estado.ultimo[u]) || [];
 const vistosCache = lerJSON(path.join(CACHE, 'vistos.json'), null) || estado.vistos || {};
-estado.tmdb = Object.assign({}, estado.tmdb || {}, lerJSON(ARQ_TMDB, {}));
+estado.tmdb = Object.assign({}, estado.tmdb || {}, lerTmdbGuardado());
 delete estado.ultimo; delete estado.vistos;
 const novoUltimo = {};
 // os "vistos" moram no estado do robô (o envios.json é só seu: o robô nunca grava nele)
@@ -77,9 +87,10 @@ async function emLotes(itens, n, fn) {
     await Promise.all(Array.from({ length: Math.min(n, itens.length) }, async () => { while (i < itens.length) { const k = i++; await fn(itens[k], k); } }));
 }
 // só o que importa do canal para guardar como "última versão boa" (o arquivo não pode crescer demais)
-const enxuto = (c) => { const o = {}; for (const k of ['nome', 'nomeOriginal', 'url', 'logo', 'grupo', 'tvgId', 'pais', 'idioma', 'tipo', 'qualidade', 'formato', 'chave', 'id', 'headers', 'epgGuia', 'tvgNome', 'lista']) if (c[k] != null && c[k] !== '' && !(k === 'headers' && !Object.keys(c[k]).length)) o[k] = c[k]; return o; };
+const enxuto = (c) => { const o = {}; for (const k of ['d', 'nome', 'nomeOriginal', 'url', 'logo', 'grupo', 'tvgId', 'pais', 'idioma', 'tipo', 'qualidade', 'formato', 'chave', 'id', 'headers', 'epgGuia', 'tvgNome', 'lista']) if (c[k] != null && c[k] !== '' && !(k === 'headers' && !Object.keys(c[k]).length)) o[k] = c[k]; return o; };
 
 const lotes = [];
+const linksAuto = {};      // partes automáticas achadas nesta rodada (por envio)
 let testados = 0;
 for (const envio of envios) {
     // cada link do envio (o principal + as outras listas) tem a SUA última versão boa
@@ -88,21 +99,48 @@ for (const envio of envios) {
     ults.forEach(l => l.forEach(c => { const k = c.chave || L.chaveDe(c); antes[envio.id][k] = { nome: c.nome, url: c.url }; }));
     let canais = [], mantido = false;
     const erros = [];
-    for (const u of L.linksDoEnvio(envio)) {
+    // links: os fixos e, depois, as PARTES que a fonte tiver hoje (animes-2.json, -3…) até a 1ª que não existe (404).
+    // A fonte junta/separa as partes sozinha: parte que sumiu não é erro (antes ficava "HTTP 404" e a versão velha
+    // dela continuava entrando, repetindo o que já veio no arquivo principal).
+    const fixos = L.linksFixosDoEnvio(envio), parteDe = L.parteAuto(envio);
+    let nParte = 1, totalAntes = 0, totalAgora = 0;
+    const proximo = () => fixos.length ? fixos.shift() : (parteDe && nParte < L.PARTES_MAX ? parteDe(++nParte) : null);
+    const ehParte = (u) => !!parteDe && !fixos.includes(u) && u !== envio.url;
+    linksAuto[envio.id] = [];
+    for (let u = proximo(); u; u = proximo()) {
+        const auto = ehParte(u);
+        if (auto && !ults.has(u)) ults.set(u, ultimoDe(u));
         const ult = ults.get(u) || [];
         let parte;
         try {
-            const { texto } = await baixarLista(u);
+            let texto;
+            try { ({ texto } = await baixarLista(u)); }
+            catch (e) { if (auto && /HTTP 404/.test(e.message)) break; throw e; }    // acabaram as partes
+            if (auto) linksAuto[envio.id].push(u);
             parte = L.lerLista(texto, envio.nome).canais;
             if (!parte.length) throw new Error('a lista veio vazia');
-            if (ult.length >= 20 && parte.length < ult.length * 0.5) throw new Error(`a lista encolheu de ${ult.length} para ${parte.length} itens de uma vez`);
-            novoUltimo[u] = parte.map(enxuto);
+            // com partes, a fonte pode passar itens de uma parte para outra: o encolhimento é conferido no total (abaixo)
+            if (!parteDe && ult.length >= 20 && parte.length < ult.length * 0.5) throw new Error(`a lista encolheu de ${ult.length} para ${parte.length} itens de uma vez`);
+            totalAntes += ult.length; totalAgora += parte.length;
+            // 🆕 quando o item apareceu na lista pela 1ª vez (d): herda da rodada anterior; o que é novo ganha a data de hoje.
+            // Lista vista pela 1ª vez (sem rodada anterior) não ganha data: tudo dela seria "novo" de uma vez.
+            { const antes = new Map(ult.map(x => [x.url, x.d])), hojeD = new Date().toISOString().slice(0, 10);
+              for (const c of parte) { const d = antes.has(c.url) ? antes.get(c.url) : (ult.length ? hojeD : undefined); if (d) c.d = d; } }
+            // a última versão boa vai direto para o cache (não fica segurando centenas de milhares de itens na memória)
+            if (!args.simular) fs.writeFileSync(path.join(CACHE, 'ultimo-' + hashLink(u) + '.json'), JSON.stringify(parte.map(enxuto)));
+            novoUltimo[u] = true;
         } catch (e) {
-            erros.push((L.linksDoEnvio(envio).length > 1 ? u.split('/').pop() + ': ' : '') + e.message);
+            erros.push((L.linksDoEnvio(envio).length > 1 || parteDe ? u.split('/').pop() + ': ' : '') + e.message);
             parte = ult.map(c => L.completar(Object.assign({}, c)));
             mantido = true;
         }
         for (const c of parte) canais.push(c);   // sem push(...parte): lista enorme estoura a pilha
+    }
+    if (parteDe && !mantido && totalAntes >= 20 && totalAgora < totalAntes * 0.5) {
+        // todas as partes juntas encolheram demais: fica a última versão boa de tudo (as partes que vieram antes)
+        erros.push(`a lista encolheu de ${totalAntes} para ${totalAgora} itens de uma vez`);
+        canais = []; mantido = true;
+        for (const [, l] of ults) for (const c of l) canais.push(L.completar(Object.assign({}, c)));
     }
     const erro = erros.join(' · ');
     console.log(`\n🔗 ${envio.nome} (${envio.id}) → ${envio.tipoLista === 'mista' ? 'lista mista (' + (envio.rotas || []).length + ' rotas por grupo)' : envio.destino && envio.destino.colecao ? L.destinoTexto(envio.destino, cols) : 'só lista avulsa'} · ${canais.length} itens${mantido ? ` · ⚠ usando a última versão boa (${erro})` : ''}`);
@@ -186,13 +224,56 @@ if (buscasTmdb) console.log(`\n🔎 TMDB: ${buscasTmdb} busca(s) nesta rodada`);
 console.log(`\n📦 montando as listas… (${passou()})`);
 const { saidas, relatorios, avulsas, reservasStudio, copias } = L.montarSidechain(lotes, config, { studio: mapaStudio });
 const fontes = [];
+// 🎬 Vitrine: as obras do Sidechain que você pôs no banner (Studio → Vitrine grava sidechain/destaques.json)
+const destaquesSC = new Map();          // colecao → Map(chave → ordem)
+for (const d of (lerJSON(path.join(RAIZ, 'sidechain', 'destaques.json'), {}) || {}).itens || []) {
+    if (!d || !d.colecao || !d.k) continue;
+    if (!destaquesSC.has(d.colecao)) destaquesSC.set(d.colecao, new Map());
+    destaquesSC.get(d.colecao).set(d.k, d.ordem || null);
+}
+// 🖼️ Banner fixo (Studio → Vitrine → Banner fixo): imagem e altura do fundo do topo de cada obra; vale mais que a ficha
+const fundosSC = (lerJSON(path.join(RAIZ, 'sidechain', 'fundos.json'), {}) || {}).itens || {};
+const vitrineSC = new Map();            // obra → linha do índice leve que a Vitrine do Studio lê (listas/vitrine-sidechain.json)
+const TMDB_IMG = 'https://image.tmdb.org/t/p/';
+let nDestaques = 0;
 // lista grande vira PARTES de até ~35 MB (o GitHub recusa arquivo de mais de 100 MB). Uma série nunca é partida ao meio.
 // JSON compacto, um item por linha (o git guarda só as linhas que mudaram). M3U só onde o Cloud usa (Desenhos 24H).
 const MAX_PARTE = parseFloat(args['mb-parte'] || '35') * 1e6;
-const arquivos = [];        // { chave, json, m3u? }
+// cada parte é gravada assim que fica pronta (antes todas ficavam juntas na memória até o fim → "heap out of memory")
+if (!args.simular) fs.mkdirSync(SAIDA, { recursive: true });
+const antigas = new Set((lerJSON(path.join(SAIDA, 'sidechain-fontes.json'), []) || []).map(f => String(f.url || '').split('/').pop().replace(/\.(json|m3u)$/, '')));
+const feitos = new Set();
+function gravarParte(chave, json, m3u) {
+    if (args.simular) return;
+    fs.writeFileSync(path.join(SAIDA, chave + '.json'), json);
+    if (m3u) fs.writeFileSync(path.join(SAIDA, chave + '.m3u'), m3u);
+    else fs.rmSync(path.join(SAIDA, chave + '.m3u'), { force: true });      // vídeo/canais: o Cloud lê o JSON
+    feitos.add(chave); antigas.delete(chave);
+}
 for (const s of saidas) {
     const col = cols.find(c => c.id === s.colecao);
-    const objs = L.objetosJSON(s.itens).map((o, i) => ({ o, i, txt: JSON.stringify(o), grupo: o.serie ? 's|' + o.serie : 'i|' + i }));
+    const dSC = destaquesSC.get(s.colecao);
+    const naVitrine = ['video', 'canal24h'].includes(col.tipo);
+    const objs = L.objetosJSON(s.itens).map((o, i) => {
+        const k = L.chaveVitrineSC(o);
+        if (dSC && dSC.has(k)) { o.destaque = true; if (dSC.get(k)) o.destaqueOrdem = dSC.get(k); nDestaques++; }
+        const fz = fundosSC[s.colecao + '|' + k];
+        if (fz) {
+            if (fz.fundoImagem === 'banner') o.bgImg = 'banner'; else delete o.bgImg;
+            const n = fz.posFundo === '' || fz.posFundo == null ? NaN : +fz.posFundo;
+            if (Number.isFinite(n)) o.bgPosY = Math.max(0, Math.min(100, Math.round(n))); else delete o.bgPosY;
+        }
+        if (naVitrine) {
+            const vk = s.colecao + '|' + k, img = o.bannerThumb || o.thumb || '';
+            const v = vitrineSC.get(vk);
+            const cur = (u) => String(u || '').replace(TMDB_IMG, '~');
+            if (v) { if (o.serie) v[6]++; if (!v[4] && img) { v[4] = cur(img); v[5] = o.bannerThumb ? 1 : 0; } if (!v[7] && o.thumb) v[7] = cur(o.thumb); if (!v[8] && o.bannerThumb) v[8] = cur(o.bannerThumb); }
+            // [chave, coleção, nome, ano, imagem (banner ou capa; "~" = TMDB), tem banner, episódios, capa, banner, altura do fundo, fundo = banner]
+            else vitrineSC.set(vk, [k, s.colecao, o.serie || o.title || o.name, o.year || 0, cur(img), o.bannerThumb ? 1 : 0, o.serie ? 1 : 0,
+                cur(o.thumb), cur(o.bannerThumb), Number.isFinite(+o.bgPosY) && o.bgPosY !== '' && o.bgPosY != null ? +o.bgPosY : null, o.bgImg === 'banner' ? 1 : 0]);
+        }
+        return { i, txt: JSON.stringify(o), grupo: o.serie ? 's|' + o.serie : 'i|' + i };     // o objeto em si não fica guardado (só o texto)
+    });
     const grupos = new Map(); objs.forEach(x => { if (!grupos.has(x.grupo)) grupos.set(x.grupo, []); grupos.get(x.grupo).push(x); });
     const partes = [[]]; let tam = 0;
     for (const g of grupos.values()) {
@@ -203,28 +284,23 @@ for (const s of saidas) {
     const usaM3U = (col.fonteCloud || {}).tipo === 'vod_m3u';
     partes.forEach((p, n) => {
         const sp = Object.assign({}, s, { chave: s.chave + (n ? '-' + (n + 1) : '') });
-        arquivos.push({ chave: sp.chave, json: '[\n' + p.map(x => x.txt).join(',\n') + '\n]\n', m3u: usaM3U ? L.gerarM3U(p.map(x => s.itens[x.i])) : null });
+        gravarParte(sp.chave, '[\n' + p.map(x => x.txt).join(',\n') + '\n]\n', usaM3U ? L.gerarM3U(p.map(x => s.itens[x.i])) : null);
         const f = L.fonteDaSaida(sp, col, linkPublico);
         if (partes.length > 1) f.nome += ` · parte ${n + 1}/${partes.length}`;
         fontes.push(f);
         console.log(`  📦 ${sp.chave}: ${p.length} itens${s.pais ? ' · país ' + s.pais : ''}${partes.length > 1 ? ` (parte ${n + 1}/${partes.length})` : ''}`);
     });
+    s.itens = null;          // já gravado: libera a memória (o resto do robô só usa a chave e o balanço da saída)
 }
 if (args.simular) { console.log('\n(simulação: nada foi gravado)'); process.exit(0); }
 
-fs.mkdirSync(SAIDA, { recursive: true });
-const antigas = new Set((lerJSON(path.join(SAIDA, 'sidechain-fontes.json'), []) || []).map(f => String(f.url || '').split('/').pop().replace(/\.(json|m3u)$/, '')));
-const feitos = new Set();
-for (const a of arquivos) {
-    fs.writeFileSync(path.join(SAIDA, a.chave + '.json'), a.json);
-    if (a.m3u) fs.writeFileSync(path.join(SAIDA, a.chave + '.m3u'), a.m3u);
-    else fs.rmSync(path.join(SAIDA, a.chave + '.m3u'), { force: true });      // vídeo/canais: o Cloud lê o JSON
-    feitos.add(a.chave); antigas.delete(a.chave);
-}
 // saída que ficou vazia (todo mundo foi desviado/ignorado) ou parte que sobrou: sai do Cloud
 for (const f of fs.readdirSync(SAIDA)) { const k = f.replace(/\.(json|m3u)$/, ''); if (/^sc-/.test(k) && !feitos.has(k)) antigas.add(k); }
 for (const k of antigas) if (/^sc-/.test(k)) { fs.rmSync(path.join(SAIDA, k + '.json'), { force: true }); fs.rmSync(path.join(SAIDA, k + '.m3u'), { force: true }); }
 fs.writeFileSync(path.join(SAIDA, 'sidechain-fontes.json'), JSON.stringify(fontes, null, 2) + '\n');
+// 🎬 índice leve das obras para a Vitrine do Studio (buscar e pôr no banner sem baixar as listas inteiras)
+fs.writeFileSync(path.join(SAIDA, 'vitrine-sidechain.json'), JSON.stringify({ v: 1, em: new Date().toISOString(), img: TMDB_IMG, itens: [...vitrineSC.values()] }) + '\n');
+if (destaquesSC.size) console.log(`  🎬 ${nDestaques} item(ns) marcados como destaque do banner (sidechain/destaques.json)`);
 // 🧬 o que já estava cadastrado na Studio não some: os links viram reserva do item de lá (o build da Studio junta)
 fs.writeFileSync(path.join(SAIDA, 'sc-reservas.json'), JSON.stringify(reservasStudio || {}, null, 1) + '\n');
 // 🧬 relatório de cópias (informativo): o painel mostra em Sidechain → 🧬 Cópias e nos cards da Saída
@@ -260,14 +336,22 @@ for (const { envio, canais, mantido } of lotes) {
     console.log(`  ✓ ${envio.nome}: ${Object.entries(rel.porDestino).map(([k, n]) => `${n} → ${k}`).join(' · ') || 'nada enviado'}${rel.novos.length ? ` · ${rel.novos.length} novos` : ''}${rel.pendentes.length ? ` · ${rel.pendentes.length} esperando revisão` : ''}`);
 }
 // última versão boa de cada link: no cache do Actions (links que nenhum envio usa mais saem)
-const usados = new Set((dados.envios || []).flatMap(e => L.linksDoEnvio(L.envioPadrao(e))));
-for (const [u, l] of Object.entries(novoUltimo)) fs.writeFileSync(path.join(CACHE, 'ultimo-' + hashLink(u) + '.json'), JSON.stringify(l));
+const usados = new Set((dados.envios || []).flatMap(e => {
+    const en = L.envioPadrao(e), p = L.parteAuto(en), r = L.linksDoEnvio(en);
+    if (p) for (let n = 2; n <= L.PARTES_MAX; n++) r.push(p(n));      // partes que vierem a existir (ou que voltarem)
+    return r;
+}));
 const vivos = new Set([...usados].map(u => 'ultimo-' + hashLink(u) + '.json'));
 for (const f of fs.readdirSync(CACHE)) if (/^ultimo-/.test(f) && !vivos.has(f)) fs.rmSync(path.join(CACHE, f), { force: true });
 for (const [k, g] of Object.entries(estado.tmdb)) if (Date.now() - (g.em || 0) > 60 * 86400e3) delete estado.tmdb[k];
-// TMDB: arquivo próprio, um título por linha (o git guarda só o que mudou; o painel lê só no passo 4)
-const tmdbOrd = Object.keys(estado.tmdb).sort();
-fs.writeFileSync(ARQ_TMDB, '{\n' + tmdbOrd.map(k => JSON.stringify(k) + ':' + JSON.stringify(estado.tmdb[k])).join(',\n') + '\n}\n');
+// TMDB: 16 arquivos, um título por linha (o git guarda só o que mudou; o painel lê só no passo 4)
+{
+    const partes = Array.from({ length: PARTES_TMDB }, () => []);
+    for (const k of Object.keys(estado.tmdb).sort()) partes[parteTmdb(k)].push(JSON.stringify(k) + ':' + JSON.stringify(estado.tmdb[k]));
+    fs.mkdirSync(DIR_TMDB, { recursive: true });
+    partes.forEach((p, i) => fs.writeFileSync(path.join(DIR_TMDB, 'tmdb-' + String(i).padStart(2, '0') + '.json'), '{\n' + p.join(',\n') + '\n}\n'));
+    fs.rmSync(ARQ_TMDB, { force: true });          // o arquivo único antigo já foi migrado para as partes
+}
 delete estado.tmdb;
 // links que nenhum envio usa há 30 dias saem do histórico; envios apagados saem do estado
 for (const [u, e] of Object.entries(estado.links)) if (Date.now() - (e.em || 0) > 30 * 86400e3) delete estado.links[u];

@@ -1,0 +1,35 @@
+{
+  "nome": "Monopoly",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Monopoly%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--monopoly--capa-c906ca.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fd4eeaf6abdc74d8c3a37fbfbb055cd9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b8321cc2ef02a2823b92d06f2ea3e298.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--monopoly--previa-020ad0.png",
+  "descricao": "Monopoly é uma adaptação do clássico jogo de tabuleiro conhecido no Brasil como Banco Imobiliário e esta versão eletrônica não economiza em cores e animações para manter o interesse dos jogadores: a cada jogada, uma mão lançando os dados é exibida no meio da tela e a movimentação das peças pelo tabuleiro também é totalmente animada. Leilões e trocas ocorrem em uma tela especial, mantendo as coisas organizadas. O jogador pode personalizar algumas características do jogo, como a quantia de dinheiro inicial, e caso não tenha amigos por perto, pode jogar contra sete rivais controlados pelo Mega Drive.",
+  "ano": 1992,
+  "generos": [
+    "Jogo de tabuleiro"
+  ],
+  "versao": "EUA",
+  "console": "megadrive",
+  "jogadores": 8,
+  "fundoImagem": "banner",
+  "_romArquivo": "Monopoly (US).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 443,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "c906cace2036b116671cd9508006ba5a",
+  "_ssMd5_previa": "020ad0a94802386146aed2f1f2c9d806",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "b42888f3b9c5f815fa58cbc2bc42d19a",
+  "_ssMd5_caixa3d": "3be9c4963ef5e05c1c0a579fbdcd36d5"
+}

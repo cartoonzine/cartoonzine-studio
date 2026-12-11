@@ -1,0 +1,37 @@
+{
+  "nome": "Jurassic Park",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Jurassic%20Park%20(EU)%20(Sega%20Channel).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Jurassic%20Park%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Jurassic%20Park%20(JP).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Jurassic%20Park%20(US)%20(Sega%20Channel).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Jurassic%20Park%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--jurassic-park--capa-2bf1f8.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/5491eccec6d3149b26600bb40de2643f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/48157b813b0981ec54be90b9c2da2e26.png",
+  "descricao": "O jogo para megadrive baseado no filme/livro Jurassic Park difere dos jogos feitos pela Ocean para outras plataformas. Basicamente, o Jurassic Park da Sega é um jogo de ação de rolagem lateral. Você pula de plataforma em plataforma, pega armas e itens de saúde e tenta chegar ao final do nível com todas as suas vidas intactas. Esta versão do Jurassic Park apresenta uma reviravolta interessante, no entanto. Você pode joga-lo como Dr. Grant ou como Velociraptor. A história e o design do nível são alterados com base em qual personagem você usa.",
+  "ano": 1993,
+  "generos": [
+    "Aventura"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Jurassic Park (EU) (Sega Channel).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 49,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "2bf1f86b2700f7dcc01fc4b36c8563b3",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "970f2c4af406d99d699b030f6bd53d73",
+  "_ssMd5_caixa3d": "4a7725a38e14840dba02162a94f66ef6"
+}

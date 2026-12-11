@@ -1,0 +1,44 @@
+{
+  "nome": "Thunder Fox",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Thunder%20Fox%20(JP).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Thunder%20Fox%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--thunder-fox--capa-887dbf.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/fe14a7ccf5c1288cb7fce6137da24cd2.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3fd44d4e09f4dbc2c7584bb4b2e866b9.png",
+  "descricao": "Poderosos terroristas conseguiram o controle do Governo Mundial, mas uma equipe de elite intitulada Anti Terrorism Team, composta por dois combatentes, Thunder e Fox, se encarregarão de acabar com essa festa. A jogabilidade envolve atirar facas nos inimigos, saltar e conseguir encontrar armas de fogo (com limite de munição). Você precisará avançar pelas fases encarando a tirania inimiga até o QG do líder da facção.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Japão",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Thunder Fox (JP).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 472,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "887dbf96a89522a7d0fc778266d7a1d1",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "afb1431ac5daf249692fed031f5c71f5",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "jp,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "dafd8982bfb5ea6ec7db00bf0e5ed93e",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--thunder-fox--cartucho-us-45729b.png"
+  },
+  "_ssMd5_cartucho_us": "45729baa3780fafce94aff88320600cb",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--thunder-fox--caixa3d-us-110468.png"
+  },
+  "_ssMd5_caixa3d_us": "1104684ed11d5bf9a9fe3fea0a9f26ad"
+}

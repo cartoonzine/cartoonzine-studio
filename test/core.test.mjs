@@ -662,3 +662,98 @@ test('🛡 TMDB achado pelo nome sai marcado (tmdbPorNome) para o Cloud desconfi
     const manual = C.aplicarDadosExternos({ nome: 'Shrek', tmdb: 'movie/808', links: ['http://a/s.mp4'] }, { tmdb: 'movie/808', porBusca: true });
     assert.ok(!manual._tmdbPorBusca);
 });
+
+test('capa da temporada: vai para o cloud em cada episódio (seasonThumb) e o merge não perde', () => {
+    const r = C.compilarColecao(col('cartoons'), [
+        { caminho: 'conteudo/cartoons/gforce.json', item: { nome: 'G-Force', temporadas: [
+            { numero: 1, capa: 'https://img/t1.jpg', episodios: [{ numero: 1, links: ['https://a.b/1.mp4'] }] },
+            { numero: 2, episodios: [{ numero: 1, links: ['https://a.b/2.mp4'] }] }] } }
+    ], config);
+    const j = JSON.parse(r.arquivos['cartoons.json']);
+    assert.equal(j.items[0].seasons[0].poster, 'https://img/t1.jpg');
+    assert.equal(j.items[0].seasons[0].episodes[0].seasonThumb, 'https://img/t1.jpg');
+    assert.equal(j.items[0].seasons[1].episodes[0].seasonThumb, undefined);
+    const m = C.mesclarItem({ temporadas: [{ numero: 1, capa: 'https://img/t1.jpg', episodios: [] }] }, { temporadas: [{ numero: 1, episodios: [{ numero: 1, links: ['x'] }] }, { numero: 2, capa: 'https://img/t2.jpg', episodios: [] }] });
+    assert.equal(m.temporadas[0].capa, 'https://img/t1.jpg');
+    assert.equal(m.temporadas[1].capa, 'https://img/t2.jpg');
+});
+
+test('archive.org: pastas numeradas viram temporadas; link de pasta importa só aquela temporada', () => {
+    const files = [];
+    for (const p of ['G-Force Parte 01', 'G-Force Parte 02', 'G-Force Parte 03']) for (let i = 1; i <= 3; i++) files.push({ name: `${p}/G-Force ${String(i).padStart(2, '0')}.mp4` });
+    const meta = { metadata: { identifier: 'gf', title: 'G-Force' }, files };
+    const inteiro = C.itemDoArchive(meta, 'gf');
+    assert.deepEqual(inteiro.temporadas.map(t => [t.numero, t.episodios.length]), [[1, 3], [2, 3], [3, 3]]);
+    assert.match(inteiro.temporadas[1].episodios[0].links[0], /G-Force%20Parte%2002\/G-Force%2001\.mp4$/);
+    const so2 = C.itemDoArchive(meta, 'gf', { pasta: 'G-Force Parte 02', temporada: 2 });
+    assert.deepEqual(so2.temporadas.map(t => [t.numero, t.episodios.length]), [[2, 3]]);
+    assert.equal(C.pastaDoArchive('https://archive.org/download/20230428_20230428_1814/G-Force%20Parte%2002/'), 'G-Force Parte 02');
+    assert.equal(C.pastaDoArchive('https://archive.org/download/x/a/video.mp4'), null);
+    assert.equal(C.temporadaDaPasta('Temporada 3'), 3);
+    // pastas sem número (Dublado / Legendado) não viram temporadas
+    const dl = C.itemDoArchive({ metadata: { identifier: 'd' }, files: [{ name: 'Dublado/Ep 1.mp4' }, { name: 'Legendado/Ep 1.mp4' }] }, 'd');
+    assert.equal(dl.temporadas.length, 1);
+});
+
+test('📂 archive.org: cada arquivo de uma pasta vira um item (livros, ROMs, filmes)', () => {
+    const o = (name) => ({ name, source: 'original' }), d = (name) => ({ name, source: 'derivative' });
+    const meta = { metadata: { identifier: 'gibis' }, files: [
+        o('Mônica 001.pdf'), d('Mônica 001.epub'), d('Mônica 001_text.pdf'), d('Mônica 001_jp2.zip'), d('Mônica 001_djvu.txt'),
+        o('Cascão 002.pdf'), o('Cascão 002.cbz'), o('Extras/Capa.jpg'),
+        o('Jogos/Super Mario World (USA).sfc'), o('Jogos/Sonic (World).md'), d('Jogos/Sonic (World)_archive.zip'),
+        o('Filmes/Popeye (1933).mp4'), d('Filmes/Popeye (1933).ia.mp4'), o('Filmes/Betty Boop.mp4')] };
+    const livros = C.itensDaPastaArchive(meta, 'gibis', { tipo: 'livro' });
+    assert.deepEqual(livros.map(l => l.nome), ['Cascão 002', 'Mônica 001']);
+    assert.equal(livros[0].links.length, 2);                        // PDF + CBZ de reserva
+    assert.match(livros[1].links[0], /M%C3%B4nica%20001\.pdf$/);
+    assert.match(livros[1].capa, /_jp2\.zip\/.*_0000\.jp2&ext=jpg/); // tem as páginas: capa = 1ª página
+    const roms = C.itensDaPastaArchive(meta, 'gibis', { tipo: 'jogo', pasta: 'Jogos' });
+    assert.equal(roms.length, 2);
+    const filmes = C.itensDaPastaArchive(meta, 'gibis', { tipo: 'video', pasta: 'Filmes' });
+    assert.equal(filmes.length, 2);
+    assert.equal(filmes.find(f => /Popeye/.test(f.nome)).ano, 1933);
+});
+
+test('🎮 versão da ROM: tradução, hack e região viram itens próprios e aparecem no app', () => {
+    assert.equal(C.versaoDaRom('Super Metroid (USA).sfc'), '');
+    assert.equal(C.versaoDaRom('Super Metroid (Brazil) [T-Por].sfc'), 'Tradução PT-BR');
+    assert.equal(C.versaoDaRom('Chrono Trigger (Japan) [T+Eng1.0 by Fulano].sfc'), 'Tradução Inglês');
+    assert.equal(C.versaoDaRom('Chrono Trigger (Japan).sfc'), 'Japão');
+    assert.equal(C.versaoDaRom('Sonic (USA, Europe) (Rev 1) [!].md'), '');
+    assert.equal(C.versaoDaRom('Super Mario World (Hack) Kaizo.sfc'), 'Hack');
+    assert.equal(C.versaoDaRom('Star Fox 2 (Japan) (Beta).sfc'), 'Japão · Beta');
+    const cfg = config, jogos = cfg.colecoes.find(c => c.id === 'jogos');
+    const a = C.prepararJogoEmMassa({ nome: 'x', links: ['https://a/Super%20Metroid%20(USA).sfc'] }, jogos, cfg).item;
+    const b = C.prepararJogoEmMassa({ nome: 'x', links: ['https://a/Super%20Metroid%20(Brazil)%20%5BT-Por%5D.sfc'] }, jogos, cfg).item;
+    assert.equal(a.nome, b.nome);
+    assert.ok(!C.mesmoNomeEVersao(a, b));                       // não junta: a tradução é outro item
+    assert.notEqual(C.caminhoItem(jogos, C.normalizarItem(a, jogos)), C.caminhoItem(jogos, C.normalizarItem(b, jogos)));
+    const o = C.paraCloud(C.normalizarItem(b, jogos), jogos, 'j', cfg);
+    assert.equal(o.title, 'Super Metroid (Tradução PT-BR)');
+    assert.equal(o.versao, 'Tradução PT-BR');
+});
+
+test('marca / universo: normaliza, entra no resumo e sai como brand para o app', () => {
+    const cfg = { colecoes: [] };
+    const col = { id: 'bookzine', tipo: 'livro' };
+    const it = C.normalizarItem({ nome: 'Magali 1', links: ['https://x/m.pdf'], marca: '  Turma da Mônica ' }, col);
+    assert.equal(it.marca, 'Turma da Mônica');
+    assert.equal(C.resumoItem('a.json', it).marca, 'Turma da Mônica');
+    assert.equal(C.paraCloud(it, col, 'k', cfg).brand, 'Turma da Mônica');
+    assert.ok(C.TIPOS.video.campos.some(c => c.k === 'marca') && C.TIPOS.jogo.campos.some(c => c.k === 'marca'));
+    assert.ok(C.opcoesDe('marcas', { _marcasEmUso: ['Bonelli'] }).some(o => o.v === 'Bonelli'));
+});
+
+test('gêneros padrão de filme: etiquetas do archive.org viram os gêneros de sempre', () => {
+    assert.deepEqual(C.generosPadrao(['Charlie Chaplin', 'Silents']), ['Comédia']);
+    assert.deepEqual(C.generosPadrao(['nosferatu vampire vampires murnau']), ['Terror']);
+    assert.deepEqual(C.generosPadrao(['Silent', 'Drama', 'History', 'War']), ['Drama', 'História', 'Guerra']);
+    assert.deepEqual(C.generosPadrao(['pdmovies', '1915', 'CC']), []);
+    assert.deepEqual(C.generosPadrao(['Tarzan', 'silent', 'jungle']), ['Aventura']);
+});
+
+test('data de entrada: "adicionado" sai como added para o app', () => {
+    const col = { id: 'filmes', tipo: 'video' };
+    const it = C.normalizarItem({ nome: 'X', links: ['https://x/y.mp4'], adicionado: '2026-12-05' }, col);
+    assert.equal(C.paraCloud(it, col, 'k', { colecoes: [] }).added, '2026-12-05');
+});

@@ -1,0 +1,51 @@
+{
+  "nome": "8 Eyes",
+  "links": [
+    "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/8%20Eyes%20(USA).nes",
+    "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/8%20Eyes%20(USA).nes",
+    "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/8%20Eyes%20(USA).nes"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--8-eyes--capa-06d734.png",
+  "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--8-eyes--video-bdf1eb.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--8-eyes--previa-505586.png",
+  "descricao": "8 Eyes narra as aventuras de Orin, o falcoeiro, que deve visitar oito casas em oito terras diferentes e derrotar seus oito guardiões, a fim de coletar oito joias chamadas olhos. É um jogo de ação / aventura de rolagem lateral onde o personagem principal pode atacar com uma espada de alcance um pouco limitado. No entanto, essa não é a ferramenta mais poderosa à sua disposição - Orin também tem seu fiel falcão que ele pode mandar atacar inimigos ou acionar alavancas. No modo single-player, o jogador controla tanto o falcoeiro quanto o falcão. No entanto, o jogo também oferece um modo cooperativo onde o primeiro jogador controla Orin e o segundo jogador controla seu falcão em um modo que oferece maior capacidade de voo.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
+  "versao": "EUA",
+  "console": "nes",
+  "jogadores": 2,
+  "_romArquivo": "8 Eyes (USA).nes",
+  "_estiloArtesEm": "2026-12-08T06:37:53.225Z",
+  "_estiloArtes": {
+    "capa": [
+      "box-2D:us"
+    ],
+    "logo": [
+      "wheel-hd:us"
+    ],
+    "banner": [
+      "fanart:us"
+    ],
+    "video": [
+      "video:wor"
+    ],
+    "previa": [
+      "mixrbv2:us"
+    ]
+  },
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 1556,
+  "_ssEstiloJogo": "2026-12-08T06:37:53.225Z",
+  "_ssMd5_capa": "06d73407af7dca34dfd7c61b2b2a95bd",
+  "_ssMd5_video": "bdf1eb56ed8285679efb75f38b24e84d",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_previa": "5055868565b875e7920169d03e78c21f",
+  "_ssMd5_cartucho": "88b144c5554cbaea4dfd5f36b7173e89",
+  "_ssMd5_caixa3d": "c4f06766a9904babd755956223b54582",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09"
+}

@@ -1,0 +1,50 @@
+{
+  "nome": "ToeJam & Earl in Panic on Funkotron",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/ToeJam%20and%20Earl%20in%20Panic%20on%20Funkotron%20(AS).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/ToeJam%20and%20Earl%20in%20Panic%20on%20Funkotron%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/ToeJam%20and%20Earl%20in%20Panic%20on%20Funkotron%20(US)%20(Sega%20Channel).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/ToeJam%20and%20Earl%20in%20Panic%20on%20Funkotron%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toejam-e-earl-in-panic-on-funkotron--capa-9d9637.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8d8ab22b5c1096d6806bece836a2d0b5.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/bdc8b08ca966b6626e1f186f03c9a060.png",
+  "descricao": "Meu nome é ToeJam, e vou contar o ocorrido\r\nA situação é brava, e eu agora estou perdido\r\nA nossa espaçonave colidiu com um planeta\r\nE a culpa foi do Earl, que no volante é picareta\r\n\r\nNo planeta Terra a gente não se adaptou\r\nEntão a nossa dupla fez a mala e viajou\r\nDe volta para casa na maior animação\r\nSem nem imaginar o tamanho da confusão\r\n\r\nOs terráqueos nos seguiram, e isso virou problema\r\nPegaram uma carona e nos deixaram em um dilema\r\nAgora o nosso planeta está mesmo condenado\r\nSe você não ajudar, ele será todo arrasado\r\n\r\nSão 17 fases, na maior correria\r\nÉ preciso jogar os jarros com muita pontaria\r\nAgora precisamos dos terráqueos nos livrar\r\nEstes são muito estranhos, e agora vão dançar\r\n\r\nFunkotron era mesmo um planeta legal\r\nAgora precisamos voltar tudo ao normal\r\nVocê virá conosco nesta dance-aventura\r\nCom ToeJam & Earl, o rap é uma loucura",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Japão",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "ToeJam and Earl in Panic on Funkotron (AS).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 271,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "9d96370616940f582f2386c2addf6e8d",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "4d6b95175fd9e436849401501e4aedc9",
+  "_ssMd5_caixa3d": "873154266263648364bd643d4f353a4e",
+  "_cartuchos": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toejam-e-earl-in-panic-on-funkotron--cartucho-eu-365a90.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toejam-e-earl-in-panic-on-funkotron--cartucho-us-574ab5.png"
+  },
+  "_ssMd5_cartucho_eu": "365a90d155c3ff48380863e16998118b",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_caixas3d": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toejam-e-earl-in-panic-on-funkotron--caixa3d-eu-a686d3.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toejam-e-earl-in-panic-on-funkotron--caixa3d-us-873154.png"
+  },
+  "_ssMd5_caixa3d_eu": "a686d31fd8640d11ce96850c93de37ae",
+  "_ssMd5_cartucho_us": "574ab56ba0e86bdee8efc3836469331d",
+  "_ssMd5_caixa3d_us": "873154266263648364bd643d4f353a4e"
+}

@@ -1,0 +1,31 @@
+{
+  "nome": "Dune : The Battle for Arrakis",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Dune%202%20-%20Kampf%20um%20den%20Wuestenplaneten%20(DE).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--dune-the-battle-for-arrakis--capa-c702b4.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9f369b3d166fd7623b321cfe91ca4c9f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b236c744e94e72c48bb073c1e1fe4417.png",
+  "descricao": "O jogo de estratégia em tempo real da Westwood Studios, Dune II, recebeu uma grande reformulação quando foi portado para o Sega Mega Drive. Enquanto o conceito básico permanece o mesmo, o jogo apresenta gráficos totalmente novos, controles simplificados, mudanças na árvore tecnológica e níveis completamente novos.\n\nComo no jogo original, o jogador controla as tropas de uma das três casas nobres, chamadas pelo imperador para minerar o Spice Melange no planeta Arrakis, também conhecido como Dune. Uma série de batalhas consecutivas devem ser vencidas fazendo mineração de especiaria, construção de uma base e construção de unidades para atacar o inimigo.\n\nOs controles baseados em menu bastante complexos do jogo original foram substituídos por um sistema de cursor sensível ao contexto, em que uma unidade reage de acordo com o que está abaixo do cursor - seja movendo-se para um destino ou atacando uma unidade inimiga, por exemplo.\n\nA árvore tecnológica foi simplificada: entre outras mudanças, as placas de concreto estão disponíveis apenas no tamanho 2x2, existe apenas um tipo de fábrica de veículos e as unidades avançadas não precisam mais de um centro de pesquisa IX.\n\nFinalmente, a progressão de níveis na versão de console é estritamente linear, já que não há escolha do próximo mapa a ser jogado como na versão original.",
+  "ano": 1994,
+  "generos": [
+    "Estratégia"
+  ],
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Dune 2 - Kampf um den Wuestenplaneten (DE).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 93,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "c702b4e47d190f68b88e215e09c4948d",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "27097767d83f5263a07832c159261990",
+  "_ssMd5_caixa3d": "aa76a5a361a21ca02f3a5740606c9088",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
+}

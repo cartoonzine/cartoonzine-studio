@@ -1,0 +1,32 @@
+{
+  "nome": "Metal Gear",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Metal%20Gear%20(WR).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--metal-gear--capa-bd9b59.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/d0761d981bce5c8706808bb62e20f3b9.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4ee8fc10f6bc212f5729276168ba9d12.png",
+  "descricao": "OPERAÇÃO INTRUDE! ENCONTRE E DESTRUA O METAL GEAR... OUTER HEAVEN é o nome de uma nação fortemente armada nas profundezas da África do Sul, onde a terrível arma chamada METAL GEAR está sendo desenvolvida. A missão de SOLID SNAKE, membro da unidade secreta &quot;FOX HOUND&quot;, é se infiltrar em OUTER HEAVEN e destruir o METAL GEAR. VAI EM FRENTE, SOLID SNAKE!\r\n\r\nBaseado em uma desmontagem completa e comentada do cartucho original do MSX2 por Manuel Pazos, este port para o SEGA Genesis foi feito para garantir a conversão mais perfeita possível. A jogabilidade permanece intacta, enquanto recursos adicionais foram integrados para oferecer a experiência definitiva de Metal Gear no SEGA Genesis.",
+  "ano": 2025,
+  "generos": [
+    "Tiro"
+  ],
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Metal Gear (WR).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 540506,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "bd9b59e7d76a0c0216e361ffc4457511",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "5f1dfcbe419f70b8ebfe275928cd24ac",
+  "_ssMd5_caixa3d": "23f8244c403a74c7c416d7d11cd75bc9"
+}

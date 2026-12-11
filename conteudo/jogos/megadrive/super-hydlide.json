@@ -1,0 +1,33 @@
+{
+  "nome": "Super Hydlide",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Hydlide%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Hydlide%20(JP).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Hydlide%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-hydlide--capa-6cefb7.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/92f656cdb250c2d473b96a9df0bcec38.png",
+  "descricao": "Originalmente lançado para o MSX, MSX2 e o NEC PC-88 no ano de 1987, o título recebeu uma versão para o Mega Drive em 1989, chegando aos Estados Unidos no ano seguinte. Sendo uma espécie de ?remake? de Hydlide 3 visando aproveitar as capacidades do Mega Drive, o jogo inova por incorporar um sistema de moralidade que é mostrado por uma barrinha. A medida que você mata monstros ruins, sua barra de bondade cresce, e matando os do bem, é o inverso, algo que afeta diretamente o gameplay.",
+  "ano": 1990,
+  "generos": [
+    "Jogos de RPG"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 1,
+  "_romArquivo": "Super Hydlide (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 222,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "6cefb7772be7709ca05cf9a0a4a15544",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "83d7966f81042e802dbabcef3673dea9",
+  "_ssMd5_caixa3d": "3b6c893cb9acc58fbe0caa7df7c3bc49"
+}

@@ -1,0 +1,36 @@
+{
+  "nome": "Pac-Mania",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Pac-Mania%20(US%20-%20EU).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pac-mania--capa-98fda7.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9ddaf0a81725e6a6eee4ee61d4949f90.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/a7fbb261e1cfe7a826dc0ac7854005d8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pac-mania--previa-f8a9a2.png",
+  "descricao": "Pac-Mania é uma variação do jogo Pac-Man. Você precisa guiar o Pac-Man em torno de um labirinto e comer todos os pontos no tabuleiro para prosseguir para a próxima rodada. Numerosos fantasmas multicoloridos também vagam pelo labirinto tentando impedi-lo. Se você comer um dos pellets de energia no labirinto, os fantasmas ficarão temporariamente azuis e fugirão de você. Pac-man pode ganhar pontuação bônus comendo os fantasmas quando eles estão nesse estado. O labirinto está agora em 3-D e é maior que a tela, que rolará para seguir a ação. Para ajudar a sair de lugares apertados, o Pac-Man agora tem a capacidade de pular. Mas tenha cuidado, porque alguns dos fantasmas aprenderam este truque também e você pode acabar numa colisão no ar!",
+  "ano": 1991,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
+  "versao": "EUA",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "Pac-Mania (US - EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 458,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "98fda7575761e54a05998228e99889e3",
+  "_ssMd5_previa": "f8a9a29e22924ebf53f65c35c832f59f",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "1370e24ab84bd87d841a6ee13320db85",
+  "_ssMd5_caixa3d": "edd81b3015458e60cb2fa6809ecbc969"
+}

@@ -1,0 +1,43 @@
+{
+  "nome": "Battletoads-Double Dragon 4 Players v0.9 NakeuD2007",
+  "links": [
+    "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20A-B/Battletoads-Double%20Dragon%204%20Players%20(Hack)%20v0.9%20NakeuD2007.nes"
+  ],
+  "versao": "Hack",
+  "console": "nes",
+  "_romArquivo": "Battletoads-Double Dragon 4 Players (Hack) v0.9 NakeuD2007.nes",
+  "_nomeDoArquivo": true,
+  "_estiloArtesEm": "2026-12-09T21:43:24.792Z",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 0,
+  "_estiloArtes": {
+    "capa": [
+      "box-2D"
+    ],
+    "logo": [
+      "wheel-hd",
+      "wheel"
+    ],
+    "banner": [
+      "fanart:wor",
+      "fanart"
+    ],
+    "previa": [
+      "mixrbv2",
+      "sstitle"
+    ],
+    "cartucho": [
+      "support-2D"
+    ],
+    "caixa3d": [
+      "box-3D"
+    ],
+    "video": [
+      "video:wor",
+      "video",
+      "video-normalized"
+    ]
+  },
+  "fundoImagem": "banner"
+}

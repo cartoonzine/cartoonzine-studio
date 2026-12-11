@@ -1,0 +1,424 @@
+{
+  "nome": "Tartaruga Touché",
+  "tmdb": "tv/302626",
+  "imdb": "tt11427632",
+  "notaImdb": 6.4,
+  "notaTmdb": 6,
+  "popularidade": 5.5,
+  "classificacao": "L",
+  "qualidade": "SD",
+  "votosImdb": 126,
+  "capa": "https://image.tmdb.org/t/p/w500/nR6gCI1twMVAvhAuMiks8xWO14S.jpg",
+  "banner": "https://image.tmdb.org/t/p/w1280/xhi8I8s3itzj55wbBZSYzvz4Y7b.jpg",
+  "descricao": "Touché, uma tartaruga espadachim e seu inseparável companheiro, o cachorro Dum Dum, lutam pela paz e pelos bons costumes em defesa dos fracos, inocentes e, é claro, das belas princesas!",
+  "ano": 1962,
+  "generos": [
+    "Animação"
+  ],
+  "marca": "Hanna-Barbera",
+  "audio": "Dublado",
+  "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 63,
+  "temporadas": [
+    {
+      "numero": 1,
+      "capa": "https://image.tmdb.org/t/p/w500/bnwHYP4MbN4tuMp8Xlnh15K1yAH.jpg",
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "Ep01 (Uma Baleia de História)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep01%20(Uma%20Baleia%20de%20Hist%C3%B3ria)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/icEHuBnppLTialo3V1B0WxXvm8z.jpg"
+        },
+        {
+          "numero": 2,
+          "titulo": "Ep02 (Herói Zero)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep02%20(Her%C3%B3i%20Zero)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/43E9HLZQ7ZQq2u96rdeUCjzPGtg.jpg"
+        },
+        {
+          "numero": 3,
+          "titulo": "Ep03 (Uma Planta do Barulho) (LEG)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep03%20(Uma%20Planta%20do%20Barulho)%20(LEG).mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/721rpAbZz19iTF9jgFN5Ja7GXBg.jpg"
+        },
+        {
+          "numero": 4,
+          "titulo": "Ep04 (O Míssil Desaparecido) (LEG)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep04%20(O%20M%C3%ADssil%20Desaparecido)%20(LEG).mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/tE4MvTWgvHRT2GKHLPPLMESGGO0.jpg"
+        },
+        {
+          "numero": 5,
+          "titulo": "Ep05 (A Serpente do Lago)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep05%20(A%20Serpente%20do%20Lago)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/htxAC7SakgvXlgKztnnIfMj7glm.jpg"
+        },
+        {
+          "numero": 6,
+          "titulo": "Ep06 (Você Me Enche os Bichos)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep06%20(Voc%C3%AA%20Me%20Enche%20os%20Bichos)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/egnu6sjpigVrarzh4wGQQJLLugW.jpg"
+        },
+        {
+          "numero": 7,
+          "titulo": "Ep07 (Montanha-Fantasma)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep07%20(Montanha-Fantasma)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/alHRh7jhiQDdcmI2EGbDD467eAu.jpg"
+        },
+        {
+          "numero": 8,
+          "titulo": "Ep08 (O Gigante de Duas Cabeças)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep08%20(O%20Gigante%20de%20Duas%20Cabe%C3%A7as)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/hb7tYWnnBkkXGCZavaHQ0qiWQsG.jpg"
+        },
+        {
+          "numero": 9,
+          "titulo": "Ep09 (O Perdedor Leva Tudo)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep09%20(O%20Perdedor%20Leva%20Tudo)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/cJCcABirriq1GSnDl20H14lFzf0.jpg"
+        },
+        {
+          "numero": 10,
+          "titulo": "Ep10 (Para Encrenca Precisa de Dois)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep10%20(Para%20Encrenca%20Precisa%20de%20Dois)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/ebrbQCzTTGdgEkDW8pGFBU0a9y1.jpg"
+        },
+        {
+          "numero": 11,
+          "titulo": "Ep11 (Os Senhores Robôs)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep11%20(Os%20Senhores%20Rob%C3%B4s)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/6PabNFjgQ5Hvzfj3GuDhStmOurm.jpg",
+          "descricao": "Um professor que contrata os serviços da Tartaruga Touché para capturar e conter a máquina  robótica desgovernada ."
+        },
+        {
+          "numero": 12,
+          "titulo": "Ep12 (Touché no Bastão)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep12%20(Touch%C3%A9%20no%20Bast%C3%A3o)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/jQFQGXCkwc0WibVyeRLWXu2Mc2p.jpg"
+        },
+        {
+          "numero": 13,
+          "titulo": "Ep13 (Billy, o Patife)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep13%20(Billy%2C%20o%20Patife)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/8gpUvTt1xuka8Xm350PnY2iIvR.jpg"
+        },
+        {
+          "numero": 14,
+          "titulo": "Ep14 (Dias de Cão)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep14%20(Dias%20de%20C%C3%A3o)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/qnKkMkSkN6DNNcRcd1CBZO9xyli.jpg"
+        },
+        {
+          "numero": 15,
+          "titulo": "Ep15 (Fúria das Formigas)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep15%20(F%C3%BAria%20das%20Formigas)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/52xv7tFhldj7WICsRG33z5aS121.jpg"
+        },
+        {
+          "numero": 16,
+          "titulo": "Ep16 (O Cavaleiro Negro) (LEG)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep16%20(O%20Cavaleiro%20Negro)%20(LEG).mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/gI2lFPObLM2O5AiGcJ2rmtBdKgo.jpg"
+        },
+        {
+          "numero": 17,
+          "titulo": "Ep17 (Arrastando um Dragão)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep17%20(Arrastando%20um%20Drag%C3%A3o)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/2uoQKKivL1GnZuRaQaR7qd3CsLg.jpg"
+        },
+        {
+          "numero": 18,
+          "titulo": "Ep18 (Susto no Satélite)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep18%20(Susto%20no%20Sat%C3%A9lite)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/7hfFdCRO3jqjLlyu9kG6HmTw1kA.jpg"
+        },
+        {
+          "numero": 19,
+          "titulo": "Ep19 (O Amigo das Ovelhas)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep19%20(O%20Amigo%20das%20Ovelhas)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/yW4UbfdlnU3IdXrCWxGHlokZwWM.jpg"
+        },
+        {
+          "numero": 20,
+          "titulo": "Ep20 (Feitiço no Alvo)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep20%20(Feiti%C3%A7o%20no%20Alvo)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/1s7ccQPQmOTth8dgIjt223gKkzZ.jpg"
+        },
+        {
+          "numero": 21,
+          "titulo": "Ep21 (Pegue o Gato Se Puder) (LEG)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep21%20(Pegue%20o%20Gato%20Se%20Puder)%20(LEG).mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/hgLauGPCcoTpXml88VXIGlUuFXM.jpg"
+        },
+        {
+          "numero": 22,
+          "titulo": "Ep22 (Mar para Dois)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep22%20(Mar%20para%20Dois)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/aLan0LvwA190ILYtY48LX8tXVm8.jpg"
+        },
+        {
+          "numero": 23,
+          "titulo": "Ep23 (Duelo ao Meio-Dia)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep23%20(Duelo%20ao%20Meio-Dia)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/xcsG8Jp0U805g0dUh5T2BxOIWcD.jpg"
+        },
+        {
+          "numero": 24,
+          "titulo": "Ep24 (Vovó Fora-da-Lei)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep24%20(Vov%C3%B3%20Fora-da-Lei)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/h8SFRoXvTKGRRUH5FXPFxJImEQc.jpg"
+        },
+        {
+          "numero": 25,
+          "titulo": "Ep25 (Controle de Duelo)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep25%20(Controle%20de%20Duelo)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/z5sPa0qrNQWWFaMvp39kfhISpLa.jpg"
+        },
+        {
+          "numero": 26,
+          "titulo": "Ep26 (Coelho Ligeiro)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep26%20(Coelho%20Ligeiro)%20%5BDual%20Audio%5D.mp4"
+          ],
+          "capa": "https://image.tmdb.org/t/p/w300/A9isBW2nwnPOJaFS9bmCBtMZByP.jpg"
+        },
+        {
+          "numero": 27,
+          "titulo": "Ep27 (Herói Polegar)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep27%20(Her%C3%B3i%20Polegar)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 28,
+          "titulo": "Ep28 (Gato Sequestrado)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep28%20(Gato%20Sequestrado)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 29,
+          "titulo": "Ep29 (Romeu, Touché e Julieta)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep29%20(Romeu%2C%20Touch%C3%A9%20e%20Julieta)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 30,
+          "titulo": "Ep30 (A Grande Mordida)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep30%20(A%20Grande%20Mordida)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 31,
+          "titulo": "Ep31 (O Feiticeiro do Disco Voador)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep31%20(O%20Feiticeiro%20do%20Disco%20Voador)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 32,
+          "titulo": "Ep32 (A Lâmpada de Aladim)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep32%20(A%20L%C3%A2mpada%20de%20Aladim)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 33,
+          "titulo": "Ep33 (Licença para Assombrar)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep33%20(Licen%C3%A7a%20para%20Assombrar)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 34,
+          "titulo": "Ep34 (O Fantasma Fajuto)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep34%20(O%20Fantasma%20Fajuto)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 35,
+          "titulo": "Ep35 (A Última Batalha de Touché)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep35%20(A%20%C3%9Altima%20Batalha%20de%20Touch%C3%A9)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 36,
+          "titulo": "Ep36 (Chefe Encrenca)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep36%20(Chefe%20Encrenca)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 37,
+          "titulo": "Ep37 (Que Loucura, Cara)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep37%20(Que%20Loucura%2C%20Cara)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 38,
+          "titulo": "Ep38 (Dum De Dum Dum)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep38%20(Dum%20De%20Dum%20Dum)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 39,
+          "titulo": "Ep39 (Até Tu, Touché)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep39%20(At%C3%A9%20Tu%2C%20Touch%C3%A9)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 40,
+          "titulo": "Ep40 (Façanha do Dragão)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep40%20(Fa%C3%A7anha%20do%20Drag%C3%A3o)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 41,
+          "titulo": "Ep41 (Chapeuzinho Malandro)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep41%20(Chapeuzinho%20Malandro)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 42,
+          "titulo": "Ep42 (Loucos por Grana)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep42%20(Loucos%20por%20Grana)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 43,
+          "titulo": "Ep43 (Guarde o Último Transe para Mim)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep43%20(Guarde%20o%20%C3%9Altimo%20Transe%20para%20Mim)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 44,
+          "titulo": "Ep44 (Waterloo para Dois)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep44%20(Waterloo%20para%20Dois)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 45,
+          "titulo": "Ep45 (Robin Malandro)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep45%20(Robin%20Malandro)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 46,
+          "titulo": "Ep46 (O Sapato Tem Que Continuar)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep46%20(O%20Sapato%20Tem%20Que%20Continuar)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 47,
+          "titulo": "Ep47 (Herói Charlatão)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep47%20(Her%C3%B3i%20Charlat%C3%A3o)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 48,
+          "titulo": "Ep48 (Ali Blablablá e os 40 Ladrões)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep48%20(Ali%20Blablabl%C3%A1%20e%20os%2040%20Ladr%C3%B5es)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 49,
+          "titulo": "Ep49 (De Outro Mundo)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep49%20(De%20Outro%20Mundo)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 50,
+          "titulo": "Ep50 (Herói de Casco)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep50%20(Her%C3%B3i%20de%20Casco)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 51,
+          "titulo": "Ep51 (Tartaruga Novata)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep51%20(Tartaruga%20Novata)%20%5BDual%20Audio%5D.mp4"
+          ]
+        },
+        {
+          "numero": 52,
+          "titulo": "Ep52 (Paz e Confusão)",
+          "links": [
+            "https://archive.org/download/tartaruga-touche_-hd-_remasterizado/Ep52%20(Paz%20e%20Confus%C3%A3o)%20%5BDual%20Audio%5D.mp4"
+          ]
+        }
+      ]
+    }
+  ],
+  "_tmdbPorBusca": true,
+  "_completadoEm": "2026-12-06"
+}

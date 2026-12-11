@@ -1,0 +1,36 @@
+{
+  "nome": "OutRunners",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/OutRunners%20(JP).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/OutRunners%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrunners--capa-b631da.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0447295cb25beec0b5b7e0b4be301aad.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/118d579a49f315ad23ee0ef10f564bdc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrunners--previa-b51edf.png",
+  "descricao": "OutRunners é uma sequencia do clássico de arcade OutRun. Ele coloca você atrás do volante de oito carros de corrida diferentes, com o objetivo de ser o primeiro em um torneio mundial de corridas cross-country. No final de cada fase você pode escolher entre diferentes rotas de ramificação que determinam qual será o seu próximo estágio, e assim as diferentes rotas determinam qual finalização você terá (se conseguir derrotar os outros jogadores). OutRunners coloca uma grande ênfase na jogabilidade competitiva com você sempre correndo contra outro carro, seja um IA ou controlado por um humano em um modo multijogador de tela dividida.",
+  "ano": 1994,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
+  "versao": "Japão",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "OutRunners (JP).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 470,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "b631daa8cc85dec90cd7b621f8cfcb1c",
+  "_ssMd5_previa": "b51edfce4df5ddf75f1539871f6dc208",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "2a95b9e84a727abc81db87621fee9ed5",
+  "_ssMd5_caixa3d": "87ae3cd2ff30dbc79ea9459e178a6789"
+}

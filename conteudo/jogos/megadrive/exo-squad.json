@@ -1,0 +1,32 @@
+{
+  "nome": "Exo Squad",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Exo%20Squad%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Exo%20Squad%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--exo-squad--capa-f0da4b.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/b8645aab12b6ba5e561fccefbf46cc0c.png",
+  "descricao": "ExoSquad é um jogo de ação para Mega drive da série animada de mesmo nome. Controle os membros de ExoSquad através de várias missões que seguem a história ou opte por um modo versus onde você enfrenta outro membro da unidade até vencer.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 2,
+  "_romArquivo": "Exo Squad (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 385,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssMd5_capa": "f0da4b6162e575a414954f8e44682dbf",
+  "_ssVideoEm": "2026-12-08",
+  "_ssMd5_cartucho": "361e9a5f231c18ad112a821cea2f230a",
+  "_ssMd5_caixa3d": "dfc6ae1f5d7e88576097661d13bbb713",
+  "_ssCartEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08",
+  "_ssMidiaOk": "2026-12-08"
+}

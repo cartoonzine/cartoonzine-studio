@@ -1,0 +1,45 @@
+{
+  "nome": "Virtua Fighter 2",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Fighter%202%20(KR).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Virtua%20Fighter%202%20(US%20-%20EU).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--virtua-fighter-2--capa-064f08.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f20c89ce6620e9bef06b8c5e3248457c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/4f0707d3501c6ff1532c927f43685768.png",
+  "descricao": "A grande sensação dos Arcades agora no Mega Drive.\r\nOs oito finalistas do torneio são: Akira Yuki e sua técnica do Hakkyoku Ken; Sarah e seu irmão Jacky Bryant, ambos dominadores do Sekken Do; Lau Shan e sua filha Pai especialistas em Kung Fu; Jeffrey McWild, mestre da violenta luta grega conhecida como Pancratium, o cruel mestre de luta romana Wolf Hawkfield e o ninja Kagemaru com sua técnica misteriosa...\r\n\r\n- Centenas de movimentos originais dos arcades.\r\n- Escolha entre 6 uniformes de luta diferentes para cada lutador.\r\n- Cores e cenários fascinantes mostra excelente qualidade gráfica do processador de 16 Bits do Mega Drive.",
+  "ano": 1997,
+  "generos": [
+    "Luta",
+    "Luta / Versus"
+  ],
+  "versao": "Coreia",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "Virtua Fighter 2 (KR).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 99,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "064f081194a55d8a11fa4b24d709256a",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "ef5ecb88e779d614205e9f2e66f3c24e",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "kr,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "8dba7cde04af8f3ac88f706deb310df0",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--virtua-fighter-2--cartucho-us-a14894.png"
+  },
+  "_ssMd5_cartucho_us": "a148941a9be172d768b7725502a10ed2",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--virtua-fighter-2--caixa3d-us-03fcdc.png"
+  },
+  "_ssMd5_caixa3d_us": "03fcdcc6b44a8e29d8d6b002decf0209"
+}

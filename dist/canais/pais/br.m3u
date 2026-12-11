@@ -1,4 +1,70 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="bangbang" tvg-name="Bang Bang" tvg-logo="https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Bang Bang
+http://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
+#EXTINF:-1 tvg-name="Bem-Vindo ao Waikiki" tvg-logo="https://nstatic.jtbc.co.kr/inc/images/ci_color@2x.png" tvg-country="BR" tvg-language="Português" group-title="Séries 24H",Bem-Vindo ao Waikiki
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=bem-vindoawaikiki_sll&channel_id=newid_233&mpf=7f1fabd1-39af1962-f5972f9f&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=39570ca2-77c32342-1202ea99-00b3b9ee&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE
+#EXTINF:-1 tvg-name="Carmed" tvg-logo="https://images.pluto.tv/channels/67f9602ee173fa5664fafae8/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Séries 24H",Carmed
+http://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8
+#EXTINF:-1 tvg-id="cazetv" tvg-name="CazeTV" tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/f02c5b206996309.Y3JvcCw4MTAsNjMzLDAsMA.png" tvg-country="BR" tvg-language="Português" group-title="Esportes",CazeTV
+https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8
+#EXTINF:-1 tvg-id="cindie" tvg-name="Cindie" tvg-logo="https://d1y2dphb29uhu6.cloudfront.net/c/433/images/cqYA0kmQKlUvEWe95h6O7g.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cindie
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:-1 tvg-name="Cine Cine Terror" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Cine Terror
+http://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+#EXTINF:-1 tvg-id="cineclassicos" tvg-name="Cine Classicos" tvg-logo="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Classicos
+http://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+#EXTINF:-1 tvg-name="Cine Comedia" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Comedia
+http://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
+#EXTINF:-1 tvg-name="Cine Comedia Romantica" tvg-logo="https://images.pluto.tv/channels/62545ed3dab4380007582f7c/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Comedia Romantica
+http://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
+#EXTINF:-1 tvg-name="Cine Crime" tvg-logo="https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Crime
+http://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
+#EXTINF:-1 tvg-name="Cine Drama" tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Drama
+http://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
+#EXTINF:-1 tvg-name="Cine Familia" tvg-logo="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Familia
+http://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
+#EXTINF:-1 tvg-name="Cine Ficção Cientifica" tvg-logo="https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Ficção Cientifica
+http://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
+#EXTINF:-1 tvg-name="Cine Inspiração" tvg-logo="https://images.pluto.tv/channels/5fa991b1f09e020007e78626/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Inspiração
+http://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
+#EXTINF:-1 tvg-name="Cine Romance" tvg-logo="https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Romance
+http://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
+#EXTINF:-1 tvg-id="cinesucessos" tvg-name="Cine Sucessos" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Cine Sucessos
+http://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
+#EXTINF:-1 tvg-name="Filmelier Esperança" tvg-logo="https://www.sofadigital.com/wp-content/uploads/2025/05/filmelier-esperanca.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Filmelier Esperança
+https://ribeirotv.ddns.net/ssai-api/global-adinsertion-api/hls/live/v2/d8c82ef3962a4866bbff81317936d8cf/playlist.m3u8
+#EXTINF:-1 tvg-name="Filmelier Paixão" tvg-logo="https://www.sofadigital.com/wp-content/uploads/2025/05/filmelier-paixao.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Filmelier Paixão
+https://ribeirotv.ddns.net/ssai-api/global-adinsertion-api/hls/live/v2/a7ca4eafcd6d46528c96254bc06836f5/playlist.m3u8
+#EXTINF:-1 tvg-name="Filmelier Vida Real" tvg-logo="https://www.sofadigital.com/wp-content/uploads/2025/05/filmelier-vidareal.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Filmelier Vida Real
+https://ribeirotv.ddns.net/ssai-api/global-adinsertion-api/hls/live/v2/565cfbea4dd84fe9af37cf67e9036de7/playlist.m3u8
+#EXTINF:-1 tvg-name="Filmes Ação" tvg-logo="https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Filmes Ação
+http://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
+#EXTINF:-1 tvg-name="Filmes Aventura" tvg-logo="https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Filmes Aventura
+http://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
+#EXTINF:-1 tvg-name="Filmes Nacionais" tvg-logo="https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Filmes Nacionais
+http://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
+#EXTINF:-1 tvg-name="Filmes Suspenses" tvg-logo="https://images.pluto.tv/channels/5f171d3442a0500007362f22/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Filmes Suspenses
+http://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
+#EXTINF:-1 tvg-id="helloclassic" tvg-name="Hello Classic" tvg-logo="https://hallo.tv.br/img/CLASSIC.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Hello Classic
+https://cdn-5.nxplay.com.br/HALLOCLASSIC/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="hellomovies" tvg-name="Hello Movies" tvg-logo="https://hallo.tv.br/img/MOVIES.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Hello Movies
+https://cdn-5.nxplay.com.br/HALLOMOVIES/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="helloseries" tvg-name="Hello Séries" tvg-logo="https://hallo.tv.br/img/SERIES.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Hello Séries
+https://cdn-5.nxplay.com.br/HALLOSERIES/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Jesus" tvg-logo="https://images.metroimg.com/2020/05/04210141/jesus_logo_record.jpg" tvg-country="BR" tvg-language="Português" group-title="Novela",Jesus
+https://ribeirotv.ddns.net/ffhls?url=https://ribeirotv.ddns.net/live-api/media-channel-api/ffalconLive/v1/693bd7bc2df9f443e2855c2d/1920x1080/video.m3u8
+#EXTINF:-1 tvg-name="Malhação Fast" tvg-logo="https://image.tmdb.org/t/p/original/dCp8dUhAGX4MaIVfjfkB75HD5O6.png" tvg-country="BR" tvg-language="Português" group-title="Novela",Malhação Fast
+https://amg00716-globo-amg00716c4-lg-br-9615.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg00716-globo-malhacao-lgbr/cb7d3e167b766f8dcec33f6c86a716a1d1503684573ad7633aa95ec672c31d5383eff791e71aea3d0abd248d2448314e5a79c311c07d13d3d772fe583c75127c879fbb7288841308e4d912237cb32e0359af5a13827751248eef4c59b707df086d9955ba0f2c50af8f4b9b041094ca53d75d01b19fbe1019e38e92ad776086ff1be7a7f12c188d2ef8e24d62a53575e5957a9df5d4d85341f07a45765f8180721cce27a6e098a7e03efc15eb370817117c96bf4992dc51b9e0eb03529f643a4a5102a8fbcbb01f4ee63d23569bae9fe8859e93215897e7099bcdb77115d2cb9e12d87d072f3aae/147/1920x1080_6046040/index.m3u8
+#EXTINF:-1 tvg-name="MovieSphere" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2112f7942be7a7bf3f4b41e082cee2b8.webp" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",MovieSphere
+https://amg00353-amg00353c29-plex-us-3205.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00353-lionsgatetvfast-moviespherebrazil-plexus/cb7d3e167b766f8dcec33f6c86a713a4d10f3482573adc356ca85e9221c81c5380b9a092e718ba6e5dbd40a33e40340d0136d41cc07c11dfb923f6056b3b5464e4fca27ad9871202a2bf56742cb7710e19f80a0cc0541362d5ec2d0d8716bc6d4a46bb5e200564cdf522d5122fb99c1ad72672debdaa346a2605468f2e05a7ff03f6e0e0594dc66cbfb10248854c14b1d30090cb19b887ca589851927ef917c89bf18ed70d8782c331b456b33258152378cad234c2cc5bef8fcf6b38992370452c6f8cd2fb74f38fe73d217ecabdad9d77fe09c78557f90a558821e88100ade811c73aa8f45aa8ed9ad2475330a7c521016dc0b7e7e2ff44ab8ee53e595d8bd305b932aba629354878685a199df8d91d87c25aa5b72cba84680834cfab88faf7bdaee0aa844690248592bac87d0a796a0a06894ab1da43ef698c28e69e48616b444afbce0e849e8f0a79226e969052d1241ebbf08297905b689d2e480ca828f2733141e0782c70ec26fcda1b698a2d05cc751ef34a3a8d47b3e978ade98bab5675e59ef443f96efdbc4587a555e73e6a2b77d9981b564b4872c7fd265c600ba46bd0939bb139597aaf9dabd9cf5c3f0b3c6d222f83f0e87d9ece8d692a1fcf572977675270b201c562cb0f590a4c9d4833cda9c35cb64740be894c79ff83317b9fd0ae856533aa/46/1920x1080_6046040/index.m3u8
+#EXTINF:-1 tvg-name="Netmovies" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Netmovies
+http://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
+#EXTINF:-1 tvg-name="Novelissima" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ce/Novelisima_logo.png" tvg-country="BR" tvg-language="Português" group-title="Novela",Novelissima
+https://ribeirotv.ddns.net/ssai-api/global-adinsertion-api/hls/live/v2/12d72d1a2d184982808da4e7dc859aed/manifest_abr/f3a6f1a4-1c62-4a81-9d57-507cd6e958ee/946cafd578f628eba5b742ec27dd1e98/0.m3u8
+#EXTINF:-1 tvg-name="Pluto Novelas" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Novela",Pluto Novelas
+http://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
+#EXTINF:-1 tvg-name="Romance Channel" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/b0497eae34efe1bcebdfeaa5c5756696.webp" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Romance Channel
+https://ribeirotv.ddns.net/ssai-api/global-adinsertion-api/hls/live/v2/3f5318807c544310b8a422251ea1afaa/playlist.m3u8
 #EXTINF:-1 tvg-name="RunTime" tvg-logo="https://raw.githubusercontent.com/mariosanthos/arquivos/main/runtime.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",RunTime
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153
 #EXTINF:-1 tvg-name="RunTime Ação" tvg-logo="https://raw.githubusercontent.com/mariosanthos/arquivos/main/runtime.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",RunTime Ação
@@ -9,5 +75,27 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553
 #EXTINF:-1 tvg-name="RunTime Crime" tvg-logo="https://raw.githubusercontent.com/mariosanthos/arquivos/main/runtime.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",RunTime Crime
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864
+#EXTINF:-1 tvg-name="Runtime Espanto" tvg-logo="https://img3.static-ottera.com/prod/run/linear_channel/thumbnails/widescreen/960x540/runtime_cinespanto_16x9_1.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Runtime Espanto
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865
+#EXTINF:-1 tvg-name="Runtime Familia" tvg-logo="https://ribeirotv.ddns.net/imagens/runtime/familia.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Runtime Familia
+https://run-rufb.otteravision.com/run/rufb/rufb.m3u8
 #EXTINF:-1 tvg-name="RunTime Romance" tvg-logo="https://raw.githubusercontent.com/mariosanthos/arquivos/main/runtime.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",RunTime Romance
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
+#EXTINF:-1 tvg-name="Runtime TV e Filmes" tvg-logo="https://ribeirotv.ddns.net/imagens/runtime/tvefilmes.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Runtime TV e Filmes
+https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8
+#EXTINF:-1 tvg-name="Series Comedia" tvg-logo="https://images.pluto.tv/channels/655e5bc94261ca000810cb17/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Series Comedia
+http://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8
+#EXTINF:-1 tvg-name="Sessão Trash" tvg-logo="https://images.plex.tv/photo?size=small-60&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fefb02a84-6b0e-4937-b7f1-dd9646f24b5f%2FTrashWhite_Logo_RDX.png" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Sessão Trash
+https://amg00711-zylo-amg00711c12-plex-us-8636.playouts.now.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 tvg-id="sonyemocoes" tvg-name="Sony Emoções" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a314b7e30030089dbb174ed79458610d.webp" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Sony Emoções
+https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Spark Luz TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRubqjLIxFjMf0yfgus9F9uTqiSegk8BniDeeS8FMK4-e6cEl0b9YrjTRs&s=10" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Spark Luz TV
+https://d25usgadhphvwi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sr15nxkp06uk9/playlist.m3u8?ROGERIOTORRES
+#EXTINF:-1 tvg-name="Tela Brasil TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPOpKZlNg92f0oSO3uNN5Z64FUa6Q-I9Xm0A&s" tvg-country="BR" tvg-language="Português" group-title="Novela",Tela Brasil TV
+https://stmv.webtvninjas.com.br/mailson6054/mailson6054/playlist.m3u8
+#EXTINF:-1 tvg-name="Terror Trash" tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/featuredImage.jpg" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Terror Trash
+http://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
+#EXTINF:-1 tvg-name="Top Mix TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c2756e6ae8adbd01291e9c5dda56f0e3.webp" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Top Mix TV
+https://video03.logicahost.com.br/filmestopmixtv/filmestopmixtv/chunklist.m3u8?ROGERIOTORRES
+#EXTINF:-1 tvg-name="Xumo TV" tvg-logo="https://image.xumo.com/v1/channels/channel/99992307/600x200.png?type=white_cropped" tvg-country="BR" tvg-language="Português" group-title="Filmes e Séries",Xumo TV
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992307&ads.xumo_streamId=99992307&ads.channelId=99992307&ads.csid=lgchannels_br_xumofreemoviesbrazil_ssai&ads.channelName=xumofreemoviesbrazil_br&ads.xumo_contentName=XumoFreeMoviesBrazil&ads.xumo_contentId=5&ads.xumo_providerName=XumoFreeMoviesBrazil&ads.xumo_providerId=5&ads.content_category=IAB1-7&ads.content_genre=Movies&ads.content_language=en&ads.content_rating=tv-ma&ads.coppa=0&ads.did=[IFA]&ads.is_lat=[LMT]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.appName=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_version=[APP_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_storeurl=[APP_STOREURL

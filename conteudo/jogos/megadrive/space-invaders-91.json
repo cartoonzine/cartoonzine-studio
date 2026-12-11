@@ -1,0 +1,36 @@
+{
+  "nome": "Space Invaders",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Space%20Invaders%2091%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--space-invaders--capa-9e6f4a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/30f3361bd6e97b8109893d55a8432556.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/13e73d85f52a07d0c3117bfbd00c93f4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--space-invaders--previa-c0b859.png",
+  "descricao": "Terríveis seres apareceram de repente sobre nosso pacífico planeta. São um novo tipo de invasores que não constam em nenhum dos relatórios das agências de informações. Tudo o que se sabe é que possuem una incrível velocidade e devastadores padrões de ataque. E o pior de tudo é que o campo de batalha não pára na Terra: estende-se até a Via Láctea e, de lá até os confins do Universo. É o momento de você carregar sua espaçonave com objetos de ataque e defesa e de utilizar toda a sua coragem e habilidade para enfrentar este grande desafio. Salvar o nosso planeta: esta é a sua missão ! Entretanto, para isto você não pode simplesmente confiar nos raios convencionas. Você precisará combiná-los com outros truques e com muita agilidade. Se você conseguir isto, vai estar pronto para qualquer coisa e ninguém no Universo conseguirá derrotá-lo !",
+  "ano": 1991,
+  "generos": [
+    "Tiro",
+    "Tiro / Estilo Space Invader"
+  ],
+  "versao": "EUA",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Space Invaders 91 (US).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-09",
+  "_ssEm": "2026-12-10",
+  "_ssRomEm": "2026-12-10",
+  "_ssId": 420,
+  "_ssRegiaoOk": "2026-12-10",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-10",
+  "_ssMd5_capa": "9e6f4a7e9aac8397c9d215b27cc0c12f",
+  "_ssCartEm": "2026-12-10",
+  "_ssPreviaEm": "2026-12-10",
+  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_cartucho": "0b68730064abc016a5cce626e0fd3183",
+  "_ssMd5_previa": "c0b859a1c8f1c58a6d86de8f46039591",
+  "_ssMd5_caixa3d": "1985d60a38ddae2c0f5e578440c87ef7"
+}

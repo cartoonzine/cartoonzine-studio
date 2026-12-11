@@ -1,0 +1,35 @@
+{
+  "nome": "Golden Axe",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Golden%20Axe%20(WR)%20(Rev-A).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Golden%20Axe%20(WR)%20(Rev-B)%20(Sega%20Smash%20Pack).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Golden%20Axe%20(WR).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--golden-axe--capa-ce71ef.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/362e95a098223bb09b80ff75afd0150f.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/dc1913d422398c25c5f0b81cab94cc87.png",
+  "descricao": "O jogo se passa na terra fictícia nomeada Yuria. um mundo de fantasia medieval no estilo Conan o Bárbaro.\r\n\r\nUma entidade maléfica conhecida como Death Adder capturou o rei e sua filha, mantendo os dois em cativeiro dentro de seu castelo. Death Adder também encontra o Golden Axe (Machado de Ouro), que é o símbolo de Yuria, com isso, ele ameaça destruir tanto o machado quanto a família real, a menos que o povo de Yuria o aceite como governante.\r\n\r\nEntão, três guerreiros partem em uma missão de salvar Yuria e vingar suas perdas pelas mãos de Death Adder. O primeiro é Gilius Thunderhead, das minas de Wolud, que teve seu irmão gêmeo assassinado pelos soldados de Death Adder. O segundo é o bárbaro Ax Battler, que procura vingança pelo assassinato de sua mãe. E no final, mas não menos importante, temos Tyris Flare, que teve seus pais assassinados pelo próprio Death Adder.\r\n\r\nOs guerreiros resgataram os habitantes da então saqueada Turtle Village (Vilarejo Tartaruga), que tem esse nome por se encontrar no casco de uma tartaruga gigante. Essa tartaruga leva os heróis através do mar e em seguida voaram para o castelo de Death Adder nas costas de uma águia gigante. Uma vez no castelo, os heróis derrotam Death Adder, que estava dominando o Golden Axe e salvam Yuria.",
+  "ano": 1990,
+  "generos": [
+    "Briga de rua"
+  ],
+  "versao": "Mundial",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "Golden Axe (WR) (Rev-A).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 28,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "ce71efd5301fa8758e85ad8032ac60b0",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "c0e5259d5a398bae7699418e0a0bfca7",
+  "_ssMd5_caixa3d": "f08754a03cb11ac49cc458a03c17493a"
+}

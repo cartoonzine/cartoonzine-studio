@@ -1,0 +1,44 @@
+{
+  "nome": "World of Illusion Starring Mickey Mouse and Donald Duck",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/World%20of%20Illusion%20Starring%20Mickey%20Mouse%20and%20Donald%20Duck%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/World%20of%20Illusion%20Starring%20Mickey%20Mouse%20and%20Donald%20Duck%20(US%20-%20KR).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-of-illusion-starring-mickey-mouse-and-donald-duck--capa-67f183.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8d06969939c8f260b8d1db5b900f7653.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/757c2fe3f0a1fec2853a77316b96f2e1.png",
+  "descricao": "CHAZAM!! Magicamente os personagens mas famosos do mundo Disney, Mickey Mouse e Donald Duck, foram transportados para um misterioso mundo, onde sonhos são realidade e o inesperado sempre acontece! Como fazer para achar o caminho de volta? Somente através da magia... transformando os inimigos com uma capa enfeitiçada, com pó mágico ou com uma varinha de condão!! Para explorar o Mundo da ilusão eles poderão pegar carona num tapete voador ou ficar submersos nas profundezas do oceano através de bolhas de ar!! E como aqui a amizade vem em primeiro lugar, somente trabalhando em equipe Mickey e Donald conseguirão voltar para casa. Aliás, por falar em amigos, sabem quem também está pro aqui? Minnie, Margarida, Pluto, Clarabela, Huguinho, Zezinho e Luisinho.. só falta você para completar esta turma tão especial!!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 2,
+  "fundoImagem": "banner",
+  "_romArquivo": "World of Illusion Starring Mickey Mouse and Donald Duck (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 46,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_capa": "67f183d136268471339547365a96bb63",
+  "_ssMd5_cartucho": "867f8da9db88d8a3c9a3a6aa5fe83b73",
+  "_ssMd5_caixa3d": "fdeb168229ccce6f80c08984d6458322",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-of-illusion-starring-mickey-mouse-and-donald-duck--cartucho-us-4c2923.png"
+  },
+  "_ssMd5_cartucho_us": "4c292349c16bfe22a056f14984777104",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-of-illusion-starring-mickey-mouse-and-donald-duck--caixa3d-us-175187.png"
+  },
+  "_ssMd5_caixa3d_us": "1751873c06dec4831f0470eb87236cdb"
+}

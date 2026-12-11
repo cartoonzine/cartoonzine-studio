@@ -1,0 +1,35 @@
+{
+  "nome": "Klax",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Klax%20(JP)%20(Namco).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Klax%20(US%20-%20EU)%20(Tengen).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--klax--capa-193657.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/cce4c4d7b34f965073ad5c8e70e090a1.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/2f861ba9e11c7e15810214b1d17c4802.png",
+  "descricao": "Um jogo de ação/quebra-cabeça, o objetivo é pegar as telhas coloridas que estão caindo e criar linhas, colunas ou diagonais de uma única cor. Cada nível requer um padrão diferente para ser feito, e as peças caem mais rápido, mais de uma vez, e em um número crescente de cores à medida que o jogo avança.",
+  "ano": 1991,
+  "generos": [
+    "Quebra-cabeças",
+    "Estratégia"
+  ],
+  "versao": "Japão",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Klax (JP) (Namco).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 479,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "1936578da8c02e4fd76ab666882aa6f2",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "d6b5766c52c8ef08f18f11a50a93cc28",
+  "_ssMd5_caixa3d": "8840eb61adc114a1ba7b4aa0c43e9570"
+}

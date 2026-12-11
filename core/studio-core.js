@@ -111,6 +111,24 @@
         const m = /archive\.org\/(?:details|download|embed)\/([^/?#\s]+)/i.exec(String(u || ''));
         return m ? decodeURIComponent(m[1]) : null;
     }
+    /**
+     * Pasta dentro do item do archive.org ("…/download/<id>/G-Force Parte 02/" → "G-Force Parte 02"), ou null.
+     * Link de ARQUIVO (termina em .mp4, .pdf…) não é pasta.
+     */
+    function pastaDoArchive(u) {
+        const m = /archive\.org\/(?:details|download)\/[^/?#\s]+\/([^?#]+)/i.exec(String(u || ''));
+        if (!m) return null;
+        let p; try { p = decodeURIComponent(m[1]); } catch (e) { p = m[1]; }
+        p = p.replace(/\/+$/, '');
+        if (!p || /\.[a-z0-9]{2,4}$/i.test(p)) return null;
+        return p;
+    }
+    /** Número da temporada pelo nome da pasta: "Temporada 2", "Season 03", "S02", "Parte 02", "Vol. 3" → 2/3; sem número → null */
+    function temporadaDaPasta(nome) {
+        const n = String(nome || '').split('/').pop();
+        const m = /(?:temporada|season|temp\.?|parte|part|vol(?:ume)?\.?|disco|disc|livro|book|s)\s*0*(\d{1,3})\b/i.exec(n) || /\b0*(\d{1,3})\s*$/.exec(n);
+        return m ? parseInt(m[1], 10) : null;
+    }
 
     // ------------------------------------------------------------------
     // Nome de arquivo -> título, ano, temporada, episódio
@@ -488,6 +506,56 @@
     }
     const EXT_ROM = /\.(zip|7z|nes|fds|unf|unif|sfc|smc|fig|swc|n64|z64|v64|nds|3ds|cia|gb|gbc|gba|md|gen|smd|bin|sms|gg|32x|a26|a52|a78|lnx|j64|jag|pce|ngp|ngc|ws|wsc|vb|vboy|col|d64|t64|prg|crt|adf|dsk|rom|mx1|mx2|iso|cso|pbp|chd|cue|img|ccd|mds|jsdos)$/i;
     /** "Legend of Zelda, The - A Link to the Past (USA) (Rev 1) [!].sfc" → "The Legend of Zelda - A Link to the Past" */
+    /**
+     * 🎮 O que diferencia uma ROM de outra do MESMO jogo (vira item próprio e aparece no app):
+     *   tradução ([T-Por], [T+Bra], PT-BR, Traduzido…) · hack ((Hack), [h1], Kaizo…) · região que não é a "padrão"
+     *   (Japan, Brazil, Europe, Korea…; USA/World não marcam) · Beta/Proto/Demo.
+     *   Rev 1, [!], (En,Fr,De) e afins não diferenciam (a mesma ROM corrigida/conferida: vira reserva).
+     * → "Tradução PT-BR" | "Japão" | "Hack" | "Japão · Beta" … ou '' (versão padrão)
+     */
+    const LINGUA_T = { por: 'PT-BR', bra: 'PT-BR', ptbr: 'PT-BR', 'pt-br': 'PT-BR', pt: 'PT-BR', br: 'PT-BR', spa: 'Espanhol', esp: 'Espanhol', es: 'Espanhol', eng: 'Inglês', en: 'Inglês',
+        fre: 'Francês', fra: 'Francês', fr: 'Francês', ger: 'Alemão', deu: 'Alemão', de: 'Alemão', ita: 'Italiano', it: 'Italiano', jap: 'Japonês', jpn: 'Japonês', rus: 'Russo', chi: 'Chinês', kor: 'Coreano' };
+    const REGIAO_ROM = { japan: 'Japão', brazil: 'Brasil', brasil: 'Brasil', europe: 'Europa', korea: 'Coreia', spain: 'Espanha', france: 'França', germany: 'Alemanha',
+        italy: 'Itália', china: 'China', asia: 'Ásia', taiwan: 'Taiwan', hong: 'Hong Kong', australia: 'Austrália', netherlands: 'Holanda', sweden: 'Suécia', russia: 'Rússia', portugal: 'Portugal', canada: null, usa: null, world: null };
+    function versaoDaRom(arquivo) {
+        let s = String(arquivo || '').replace(/^.*[\/]/, '');
+        try { s = decodeURIComponent(s); } catch (e) { /* */ }
+        s = s.replace(/\.(zip|7z|rar|gz)$/i, '').replace(/\.[a-z0-9]{1,5}$/i, '');
+        const tags = (s.match(/\(([^)]*)\)|\[([^\]]*)\]/g) || []).map(t => t.slice(1, -1).trim());
+        const partes = [];
+        // tradução: [T-Por], [T+Bra by Fulano], (Traducao PT-BR), "PT-BR" solto no nome
+        let trad = null;
+        for (const t of tags) {
+            const m = /^T[-+]\s*([A-Za-z-]+)/.exec(t);
+            if (m) { trad = LINGUA_T[m[1].toLowerCase()] || m[1]; break; }
+            if (/tradu[cç][aã]o|traduzido|translated|translation/i.test(t)) { const l = /(pt-?br|por|bra|spa|esp|eng|fre|ger|ita)/i.exec(t); trad = l ? LINGUA_T[l[1].toLowerCase().replace('-', '')] || LINGUA_T[l[1].toLowerCase()] || 'PT-BR' : 'PT-BR'; break; }
+            if (/^pt-?br$/i.test(t)) { trad = 'PT-BR'; break; }
+        }
+        if (!trad && /\bpt-?br\b/i.test(s.replace(/\([^)]*\)|\[[^\]]*\]/g, ''))) trad = 'PT-BR';
+        if (trad) partes.push('Tradução ' + trad);
+        // hack: (Hack), [Hack], [h], [h1], [h2C]…
+        if (tags.some(t => /^hack\b|\bhack$|^h\d*[a-z]?$/i.test(t))) partes.push('Hack');
+        // região (só quando não é tradução: a tradução já diz a língua)
+        if (!trad) {
+            const reg = tags.find(t => /^(usa|world|japan|brazil|brasil|europe|korea|spain|france|germany|italy|china|asia|taiwan|hong kong|australia|netherlands|sweden|russia|portugal|canada)(\s*,\s*[a-z ]+)*$/i.test(t));
+            if (reg) {
+                const lista = reg.split(/\s*,\s*/).map(x => x.toLowerCase().split(' ')[0]);
+                if (!lista.some(x => x === 'usa' || x === 'world')) { const nome = REGIAO_ROM[lista[0]]; if (nome) partes.push(nome); }
+            }
+        }
+        for (const t of tags) {
+            if (/^beta\b/i.test(t)) { partes.push('Beta'); break; }
+            if (/^proto/i.test(t)) { partes.push('Protótipo'); break; }
+            if (/^demo\b|^sample$/i.test(t)) { partes.push('Demo'); break; }
+        }
+        return [...new Set(partes)].join(' · ');
+    }
+
+    /** mesmo item? nome igual E a mesma versão (Super Metroid ≠ Super Metroid (Tradução PT-BR)) */
+    function mesmoNomeEVersao(a, b) {
+        return normText(a && a.nome) === normText(b && b.nome) && normText((a && a.versao) || '') === normText((b && b.versao) || '');
+    }
+
     function limparNomeRom(arquivo) {
         let s = String(arquivo || '').replace(/^.*[\\/]/, '');
         try { s = decodeURIComponent(s); } catch (e) { /* */ }
@@ -529,6 +597,8 @@
                 if (!item._nomeInformado) { it.nome = limparNomeRom(arquivo); it._nomeDoArquivo = true; }
                 // nome da lista no padrão No-Intro ("Super Metroid (USA)", "Contra [!]"): tira região, versão e marcas
                 else it.nome = String(it.nome || '').replace(/\s*\((USA|Europe|Japan|World|Brazil|Brasil|Korea|Asia|Spain|France|Germany|Italy|En|Ja|Fr|De|Es|It|Pt|Rev|Beta|Proto|Demo|Sample|Unl|v\d)[^)]*\)|\s*\[[^\]]*\]/gi, '').trim() || it.nome;
+                // 🎮 tradução, hack, região, beta… viram a VERSÃO do jogo: item próprio (não junta) e aparece no app
+                if (!it.versao) { const v = versaoDaRom(item._nomeInformado ? (item.nome + ' ' + arquivo) : arquivo); if (v) it.versao = v; }
             }
         }
         if (!it.console && /^mame_/.test(it.core || '') && ids.includes('arcade')) it.console = 'arcade';   // core do MAME = card Arcade
@@ -627,7 +697,9 @@
         if (opts.livro) return livroDoArchive(meta, id);
         const md = (meta && meta.metadata) || {};
         id = id || md.identifier;
-        const arquivos = ((meta && meta.files) || []).filter(f => f && RE_ARCHIVE_VIDEO.test(f.name || ''));
+        // só uma pasta do item (link de pasta: …/download/<id>/Temporada 2/)
+        const pasta = opts.pasta ? String(opts.pasta).replace(/^\/+|\/+$/g, '') : '';
+        const arquivos = ((meta && meta.files) || []).filter(f => f && RE_ARCHIVE_VIDEO.test(f.name || '') && (!pasta || f.name.startsWith(pasta + '/')));
         // Mesmo vídeo em vários formatos (original + derivados): fica o .mp4
         const porBase = new Map();
         const peso = n => (/\.mp4$/i.test(n) ? (/\.ia\.mp4$/i.test(n) ? 2 : 3) : /\.(mkv|webm)$/i.test(n) ? 1 : 0);
@@ -642,7 +714,7 @@
         const titulo = limparHtml(primeiro(md.title)) || id;
         const anoTxt = String(primeiro(md.year) || primeiro(md.date) || '');
         const mAno = /(1[89]\d{2}|20\d{2})/.exec(anoTxt);
-        const generos = lista(md.subject).slice(0, 4);
+        const generos = generosPadrao(lista(md.subject), primeiro(md.title));   // gêneros de sempre (não as etiquetas soltas do archive)
 
         const item = limparVazios({
             nome: analisarNome(titulo).nome || titulo,
@@ -659,15 +731,30 @@
                 return item;
             }
         }
-        if (videos.length <= 1) {
+        if (videos.length <= 1 && !(pasta && videos.length)) {
             if (videos[0]) item.links = [link(videos[0].name)];
             return item;
         }
+        // 📂 vídeos separados em PASTAS (ex.: "G-Force Parte 01/", "Parte 02/"…): cada pasta vira uma temporada,
+        // quando o nome do arquivo não diz a temporada. O número sai do nome da pasta (Parte 02 → 2) ou da ordem delas.
+        const pastaDe = (n) => (n.includes('/') ? n.slice(0, n.lastIndexOf('/')) : '');
+        const pastas = [...new Set(videos.map(v => pastaDe(v.name)))].sort((a, b) => a.localeCompare(b, 'pt', { numeric: true }));
+        const numPasta = new Map();
+        if (opts.temporada) pastas.forEach(p => numPasta.set(p, +opts.temporada));
+        // automático (link do item inteiro): só quando TODAS as pastas têm número (Parte 01, Temporada 2…);
+        // pastas como "Dublado/" e "Legendado/" não são temporadas
+        else if (pasta || (pastas.length > 1 && pastas.every(p => temporadaDaPasta(p)))) {
+            const usados = new Set();
+            pastas.forEach((p, i) => { let n = temporadaDaPasta(p); if (!n || usados.has(n)) n = i + 1; while (usados.has(n)) n++; usados.add(n); numPasta.set(p, n); });
+        }
+        const contPasta = new Map();
         const entradas = videos.map((v, i) => {
             const info = analisarNome(v.name.split('/').pop());
+            const p = pastaDe(v.name), k = (contPasta.get(p) || 0) + 1; contPasta.set(p, k);
+            const tPasta = numPasta.get(p);
             return {
-                temporada: info.temporada || 1,
-                episodio: info.episodio || i + 1,
+                temporada: opts.temporada ? +opts.temporada : (info.temporada || tPasta || 1),
+                episodio: info.episodio || (tPasta ? k : i + 1),
                 tituloEpisodio: info.tituloEpisodio || (info.serie ? undefined : (v.title || info.nome)),
                 links: [link(v.name)]
             };
@@ -738,8 +825,136 @@
         });
     }
 
+    /**
+     * 📂 Um item (ou uma PASTA) do archive.org com VÁRIOS arquivos → um item por arquivo (Adicionar rápido).
+     *   livro: PDF/EPUB/CBZ/CBR… (o mesmo livro em dois formatos vira 1 item com reserva; derivados do archive
+     *          como _text.pdf, _lcp.epub e _bw.pdf ficam de fora) · capa = 1ª página quando o archive tem as páginas
+     *   jogo:  ROMs (o console sai da extensão depois, no prepararJogoEmMassa)
+     *   video: cada vídeo vira um filme/desenho (o mesmo vídeo em vários formatos fica 1)
+     * → [{ nome, links, capa?, ano? }]  (vazio quando não há arquivos do tipo)
+     */
+    function itensDaPastaArchive(meta, id, opts = {}) {
+        id = id || (meta && meta.metadata && meta.metadata.identifier);
+        const pasta = opts.pasta ? String(opts.pasta).replace(/^\/+|\/+$/g, '') : '';
+        const todos = ((meta && meta.files) || []).filter(f => f && f.name && (!pasta || f.name.startsWith(pasta + '/')));
+        const nomes = new Set(todos.map(f => f.name));
+        const originais = todos.some(f => f.source) ? todos.filter(f => f.source === 'original') : todos;
+        const link = n => 'https://archive.org/download/' + encodeURIComponent(id) + '/' + n.split('/').map(encodeURIComponent).join('/');
+        const semExt = n => n.replace(/\.[a-z0-9]{2,5}$/i, '');
+        const bonito = n => semExt(n.split('/').pop()).replace(/[_]+/g, ' ').replace(/\s+/g, ' ').trim();
+        const ordem = (a, b) => a.localeCompare(b, 'pt', { numeric: true });
+        const tipo = opts.tipo || 'livro';
+        if (tipo === 'livro') {
+            const DERIVADO = /(_text\.pdf|_bw\.pdf|_lcp\.epub|_daisy\.zip|_djvu\.txt|_djvu\.xml|_chocr\.html\.gz|_hocr\.html|_jp2\.zip|_page_numbers\.json|_hocr_pageindex\.json\.gz|_hocr_searchtext\.txt\.gz)$/i;
+            const porBase = new Map();
+            for (const f of originais) {
+                if (DERIVADO.test(f.name)) continue;
+                const fmt = FORMATOS_LIVRO.findIndex(x => x.re.test(f.name)); if (fmt < 0) continue;
+                const b = semExt(f.name);
+                if (!porBase.has(b)) porBase.set(b, []);
+                porBase.get(b).push({ n: f.name, fmt });
+            }
+            return [...porBase.keys()].sort(ordem).map(b => {
+                const arqs = porBase.get(b).sort((x, y) => x.fmt - y.fmt);
+                const jp2 = b + '_jp2.zip', raiz = b.split('/').pop();
+                return limparVazios({
+                    nome: bonito(b),
+                    links: arqs.map(a => link(a.n)),
+                    capa: nomes.has(jp2) ? link(jp2) + '/' + encodeURIComponent(raiz + '_jp2') + '%2F' + encodeURIComponent(raiz + '_0000.jp2') + '&ext=jpg&scale=4' : undefined
+                });
+            });
+        }
+        if (tipo === 'jogo') {
+            return originais.filter(f => EXT_ROM.test(f.name) && !/_(jp2|archive)\.zip$/i.test(f.name)).map(f => f.name).sort(ordem)
+                .map(n => ({ nome: bonito(n), links: [link(n)] }));
+        }
+        if (tipo === 'video') {
+            const peso = n => (/\.mp4$/i.test(n) ? (/\.ia\.mp4$/i.test(n) ? 2 : 3) : /\.(mkv|webm)$/i.test(n) ? 1 : 0);
+            const porBase = new Map();
+            for (const f of todos.filter(f => RE_ARCHIVE_VIDEO.test(f.name))) {
+                const b = f.name.replace(/\.(ia\.)?[a-z0-9]+$/i, '').replace(/_512kb$/i, '').toLowerCase();
+                const at = porBase.get(b); if (!at || peso(f.name) > peso(at)) porBase.set(b, f.name);
+            }
+            // com o que o nome do arquivo diz (S01E02 etc.): episódios da mesma série ainda se juntam numa série só
+            return [...porBase.values()].sort(ordem).map(n => { const info = analisarNome(n.split('/').pop()); return Object.assign({}, info, { nome: info.nome || bonito(n), links: [link(n)] }); });
+        }
+        return [];
+    }
+    /**
+     * 🔒 Coleção restrita? Itens/arquivos com cadeado no archive.org só baixam com login: no app dá 401 e o jogo
+     * não abre. Olha o item (access-restricted-item / is_dark) e cada arquivo (private).
+     *   → { restrito: true se TUDO está fechado, privados: nº de arquivos com cadeado, total, privadosNomes: Set }
+     */
+    function restricaoArchive(meta, pasta) {
+        const md = (meta && meta.metadata) || {};
+        const p = pasta ? String(pasta).replace(/^\/+|\/+$/g, '') + '/' : '';
+        const files = ((meta && meta.files) || []).filter(f => f && f.name && (!p || f.name.startsWith(p)) && (!f.source || f.source === 'original'));
+        const fechado = (v) => v === true || String(v).toLowerCase() === 'true';
+        const itemFechado = fechado(md['access-restricted-item']) || fechado(meta && meta.is_dark);
+        const privadosNomes = new Set(files.filter(f => itemFechado || fechado(f.private)).map(f => f.name));
+        return { restrito: itemFechado || (files.length > 0 && privadosNomes.size === files.length), privados: privadosNomes.size, total: files.length, privadosNomes };
+    }
+    // chave para achar o MESMO arquivo em outra coleção: sem extensão, sem acento, só letras e números
+    function chaveArquivoRom(n, semRegiao) {
+        let t = String(n || '').split(/[?#]/)[0].replace(/^.*\//, '');
+        try { t = decodeURIComponent(t); } catch (e) { /* */ }
+        t = t.replace(/\.(zip|7z|rar|gz)$/i, '').replace(/\.[a-z0-9]{1,5}$/i, '');
+        if (semRegiao) t = t.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ');
+        return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+    }
+    /**
+     * 🔗 Trocar a fonte: para cada item (links / _romArquivo), acha o arquivo de mesmo nome na outra coleção.
+     * Primeiro o nome inteiro (com região); se não achar, o nome sem região quando só existe UM arquivo assim.
+     *   → lista do mesmo tamanho: { link, arquivo, jeito: 'exato' | 'sem região' } ou null
+     */
+    function parearArquivosArchive(itens, meta, id, opts = {}) {
+        const pasta = opts.pasta ? String(opts.pasta).replace(/^\/+|\/+$/g, '') + '/' : '';
+        const rest = restricaoArchive(meta, opts.pasta);
+        const files = ((meta && meta.files) || []).filter(f => f && f.name && (!pasta || f.name.startsWith(pasta)) && (!f.source || f.source === 'original')
+            && !rest.privadosNomes.has(f.name) && (EXT_ROM.test(f.name) || /\.(zip|7z|rar|gz)$/i.test(f.name)));
+        const exato = new Map(), solto = new Map();
+        for (const f of files) {
+            const k = chaveArquivoRom(f.name); if (k && !exato.has(k)) exato.set(k, f.name);
+            const k2 = chaveArquivoRom(f.name, true); if (k2) solto.set(k2, solto.has(k2) ? null : f.name);   // null = ambíguo
+        }
+        const link = n => 'https://archive.org/download/' + encodeURIComponent(id) + '/' + n.split('/').map(encodeURIComponent).join('/');
+        return itens.map(it => {
+            const arq = (it && (it._romArquivo || nomeDoLink((it.links || [])[0] || ''))) || '';
+            if (!arq) return null;
+            const a = exato.get(chaveArquivoRom(arq));
+            if (a) return { link: link(a), arquivo: a, jeito: 'exato' };
+            const b = solto.get(chaveArquivoRom(arq, true));
+            if (b) return { link: link(b), arquivo: b, jeito: 'sem região' };
+            return null;
+        });
+    }
+
+    async function importarItensArchive(link, fetchFn, opts = {}) {
+        const id = idDoArchive(link) || String(link).trim();
+        const f = fetchFn || (typeof fetch === 'function' ? fetch : null);
+        const r = await f('https://archive.org/metadata/' + encodeURIComponent(id));
+        if (!r.ok) throw new Error('Internet Archive respondeu ' + r.status + ' para ' + id);
+        const meta = await r.json();
+        if (!meta || !meta.metadata) throw new Error('Item "' + id + '" não existe no Internet Archive');
+        const pasta = pastaDoArchive(link);
+        const rest = restricaoArchive(meta, pasta);
+        let itens = itensDaPastaArchive(meta, id, Object.assign({ pasta }, opts));
+        // 🔒 arquivos com cadeado ficam de fora (no app dão 401); se TUDO estiver fechado, a lista vem vazia e avisa
+        if (rest.privados) {
+            const fora = new Set([...rest.privadosNomes].map(n => 'https://archive.org/download/' + encodeURIComponent(id) + '/' + n.split('/').map(encodeURIComponent).join('/')));
+            const antes = itens.length;
+            itens = itens.filter(it => !(it.links || []).some(l => fora.has(l)));
+            rest.removidos = antes - itens.length;
+        }
+        itens.restricao = rest;
+        return itens;
+    }
+
     async function importarArchive(idOuLink, fetchFn, opts) {
         const id = idDoArchive(idOuLink) || String(idOuLink).trim();
+        // link de PASTA (…/download/<id>/Temporada 2/): só os vídeos dela
+        const pasta = (opts && opts.pasta) || pastaDoArchive(idOuLink);
+        if (pasta && !(opts && opts.livro)) opts = Object.assign({}, opts, { pasta });
         const f = fetchFn || (typeof fetch === 'function' ? fetch : null);
         const r = await f('https://archive.org/metadata/' + encodeURIComponent(id));
         if (!r.ok) throw new Error('Internet Archive respondeu ' + r.status + ' para ' + id);
@@ -932,6 +1147,7 @@
                 const porNum = new Map(s.episodes.map(e => [e.episode_number, e]));
                 out.temporadasMeta.push({
                     numero: t.numero,
+                    capa: s.poster_path ? TMDB_IMG + 'w500' + s.poster_path : undefined,      // 🖼 capa da temporada
                     episodios: (t.episodios || []).map(e => {
                         const x = porNum.get(e.numero);
                         if (!x) return { numero: e.numero };
@@ -1011,7 +1227,7 @@
             out.temporadas = out.temporadas.map(t => {
                 const tm = temporadasMeta.find(x => x.numero === t.numero);
                 if (!tm) return t;
-                return Object.assign({}, t, {
+                return Object.assign({}, t, (!t.capa && tm.capa) ? { capa: tm.capa } : {}, {
                     episodios: t.episodios.map(e => {
                         const em = tm.episodios.find(x => x.numero === e.numero);
                         return em ? mesclarSemSobrescrever(e, em) : e;
@@ -1151,6 +1367,17 @@
         const jeu = j && j.response && j.response.jeu;
         return jeu && jeu.id ? jeu : null;
     }
+    /** Ficha completa pelo id do jogo no ScreenScraper (para a prévia do estilo das artes). */
+    async function jeuPorIdScreenScraper(id, ss, fetchFn) {
+        if (!id || !ss || !ss.dev) return null;
+        const f = fetchFn || ((...a) => fetch(...a));
+        const p = new URLSearchParams({ devid: ss.dev, devpassword: ss.devSenha || '', softname: ss.softname || 'cartoonzine', output: 'json', ssid: ss.user || '', sspassword: ss.senha || '', gameid: String(id) });
+        const r = await f('https://www.screenscraper.fr/api2/jeuInfos.php?' + p.toString());
+        if (!r.ok) { if (r.status === 404) return null; throw await erroScreenScraper(r); }
+        let j; try { j = await r.json(); } catch (e) { return null; }
+        const jeu = j && j.response && j.response.jeu;
+        return jeu && jeu.id ? jeu : null;
+    }
     /** O nome oficial na ficha do ScreenScraper (Brasil → mundo → EUA → resto) */
     function nomeScreenScraper(jeu) {
         const ns = (jeu && jeu.noms) || [];
@@ -1159,28 +1386,120 @@
     }
 
     /** Escolhe as mídias de uma ficha do ScreenScraper (URLs COM credenciais — só para baixar). */
-    function midiasScreenScraper(jeu) {
+    /**
+     * 🎨 ESTILO DAS ARTES por console (estilos-artes.json, editado no Studio → "🎨 Estilo das artes").
+     *   { "snes": { "versao": "2026-12-08T…", "capa": ["box-2D:jp", "box-3D:jp"], "logo": ["wheel-hd"], "banner": ["-"] } }
+     *   Cada campo é uma lista de preferências em ordem: "tipo:região" (região exata), "tipo" (qualquer região, na
+     *   ordem br, wor, us, eu, ss, jp) ou "-" (nunca pôr). Se nenhuma preferência existir no jogo, o robô NÃO põe
+     *   esse campo pelo ScreenScraper (fica o que já tem, ex.: a capa do SteamGridDB). Campo ausente = regra padrão.
+     */
+    const ARTES_SS = {
+        capa:   { rotulo: '📦 Capa', tipos: { 'box-2D': 'caixa 2D', 'box-3D': 'caixa 3D', 'support-2D': 'cartucho / disco' }, padrao: ['box-2D', 'box-3D'] },
+        logo:   { rotulo: '🔤 Logo', tipos: { 'wheel-hd': 'logo HD', 'wheel': 'logo', 'wheel-carbon': 'logo carbono', 'wheel-steel': 'logo metal' }, padrao: ['wheel-hd', 'wheel', 'wheel-carbon', 'wheel-steel'] },
+        banner: { rotulo: '🎞️ Banner (🎬 Vitrine e fundo do topo)', dica: 'a imagem grande do banner principal da Vitrine e do topo do jogo no app', tipos: { 'fanart': 'fanart', 'screenmarquee': 'marquee', 'sstitle': 'tela de título', 'ss': 'tela do jogo' }, padrao: ['fanart', 'screenmarquee'] },
+        previa: { rotulo: '🖼️ Imagem da tela de prévia', dica: 'aparece no banner antes do vídeo (snap) começar — ex.: a tela de título do jogo · vazio = usa o banner', tipos: { 'sstitle': 'tela de título', 'ss': 'tela do jogo', 'fanart': 'fanart', 'screenmarquee': 'marquee', 'mixrbv2': 'mix (caixa + telas)', 'box-2D': 'caixa 2D' }, padrao: ['sstitle', 'ss'] },
+        cartucho: { rotulo: '🕹️ Cartucho / disco', dica: 'aparece no emulador, ao lado da tela do jogo (padrão quando existe) · vem na região da ROM: versão Japão = cartucho japonês', tipos: { 'support-2D': 'cartucho / disco', 'support-texture': 'textura do cartucho' }, padrao: ['support-2D'] },
+        caixa3d: { rotulo: '📦 Caixa 3D', dica: 'opção no emulador (troca no Jaspion Painel) · na região da ROM', tipos: { 'box-3D': 'caixa 3D' }, padrao: ['box-3D'] },
+        video:  { rotulo: '🎬 Vídeo', tipos: { 'video-normalized': 'vídeo normalizado', 'video': 'vídeo completo' }, padrao: ['video-normalized', 'video'] },
+    };
+    // ⭐ Padrão Cartoonzine (básico): sem região escrita = região da ROM; "Mundial" onde a arte é a mesma para todos
+    const PRESET_CARTOONZINE = {
+        capa: ['box-2D'], logo: ['wheel-hd', 'wheel'], banner: ['fanart:wor', 'fanart'], previa: ['mixrbv2', 'sstitle'],
+        cartucho: ['support-2D'], caixa3d: ['box-3D'], video: ['video:wor', 'video', 'video-normalized'],
+        app: { fundoImagem: 'banner' }
+    };
+    const REGIOES_SS = { wor: 'Mundial', us: 'EUA', eu: 'Europa', jp: 'Japão', br: 'Brasil', ss: 'ScreenScraper' };
+    // padrão de fábrica: Super Nintendo usa a caixa japonesa (vertical, cabe no formato DVD); sem ela, fica a do SteamGridDB
+    const ESTILOS_PADRAO = { snes: { capa: ['box-2D:jp', 'box-3D:jp'] } };
+    function estiloDoConsole(estilos, consoleId) {
+        const e = Object.assign({}, ESTILOS_PADRAO[consoleId] || {}, (estilos && estilos[consoleId]) || {});
+        return e;
+    }
+    /** 🌎 Região da ROM (USA, Europe, Japan…) pelo nome do arquivo ou pela versão → código do ScreenScraper. */
+    function regiaoDaRom(item) {
+        const t = [item && item._romArquivo, item && item._nomeDoArquivo, item && item.versao, item && nomeDoLink(((item && item.links) || [])[0] || '')].filter(Boolean).join(' ');
+        const r = [[/\b(japan|japão|japao|jpn?)\b/i, 'jp'], [/\b(usa|us|eua|america)\b/i, 'us'], [/\b(europe|europa|eur?|pal|uk|germany|france|spain|italy)\b/i, 'eu'],
+            [/\b(brazil|brasil|br)\b/i, 'br'], [/\b(world|mundial)\b/i, 'wor'], [/\b(korea|kr)\b/i, 'kr'], [/\b(asia)\b/i, 'asi']];
+        const m = String(t).match(/\(([^)]*)\)/g) || [];
+        for (const parte of m.concat([(item && item.versao) || ''])) for (const [re, cod] of r) if (re.test(parte)) return cod;   // só o que está entre parênteses (e a versão): "Game of Us" não é EUA
+        return '';
+    }
+    const FAMILIA_REGIAO = { us: ['us', 'ame', 'cus'], eu: ['eu', 'uk', 'fr', 'de', 'sp', 'it', 'nl', 'se'], jp: ['jp'], br: ['br'], wor: ['wor', 'ss'], kr: ['kr', 'asi'], asi: ['asi'] };
+    /** a arte (região do ScreenScraper) serve para a ROM dessa região? (Europa aceita UK/França…) */
+    const combinaRegiao = (regMidia, r) => (FAMILIA_REGIAO[r] || [r]).includes(regMidia || 'wor');
+    /** região de UM link (pelo nome do arquivo: "(US)", "(Japan)"…) */
+    const regiaoDoLink = (url) => regiaoDaRom({ _romArquivo: nomeDoLink(String(url || '')) });
+    /** 🌎 regiões de todos os links do jogo, na ordem (um card com USA + Europa + Japão → ['us','eu','jp']) */
+    const regioesDosLinks = (item) => [...new Set(((item && item.links) || []).map(regiaoDoLink).filter(Boolean))];
+    const ROTULO_REGIAO = { jp: 'Japão', us: 'EUA', eu: 'Europa', br: 'Brasil', wor: 'Mundial', kr: 'Coreia', asi: 'Ásia' };
+    /** Região da ROM segundo o ScreenScraper (quando a ROM foi identificada pelo arquivo: jeu.rom). Aceita os formatos da API. */
+    function regiaoDoJeuSS(jeu) {
+        const rom = jeu && (jeu.rom || (Array.isArray(jeu.roms) && jeu.roms.length === 1 ? jeu.roms[0] : null));
+        if (!rom) return '';
+        let v = rom.romregions || rom.regions || rom.regionshortnames || rom.region || '';
+        if (v && typeof v === 'object' && !Array.isArray(v)) v = v.regions_shortname || v.shortname || v.regions_id || Object.values(v)[0] || '';
+        if (Array.isArray(v)) v = v.map(x => (x && typeof x === 'object') ? (x.shortname || x.regions_shortname || x.text || '') : x).join(',');
+        const primeira = String(v || '').toLowerCase().split(/[,;|\s]+/).filter(Boolean)[0] || '';
+        const mapa = { us: 'us', usa: 'us', eu: 'eu', fr: 'eu', de: 'eu', uk: 'eu', es: 'eu', it: 'eu', jp: 'jp', br: 'br', wor: 'wor', ss: 'wor', kr: 'kr', asi: 'asi' };
+        return mapa[primeira] || '';
+    }
+    function mapaRegioes(principal, extras, item) {
+        const m = Object.assign({}, extras || {});
+        const r0 = regiaoDaRom(item);
+        if (principal && r0 && !m[r0]) m[r0] = principal;
+        return Object.keys(m).length > 1 ? m : undefined;     // só vale a pena com 2 regiões ou mais
+    }
+    function midiasScreenScraper(jeu, estilo, regiaoRom) {
+        if (typeof estilo === 'string') estilo = estiloDoConsole(null, estilo);
+        estilo = estilo || {};
         const medias = (jeu && jeu.medias) || [];
-        const ordemRegiao = ['br', 'wor', 'us', 'eu', 'ss', 'jp'];
-        const achar = (tipos) => {
-            for (const t of tipos) {
-                const ms = medias.filter(m => (m.type || '') === t && m.url);
-                if (!ms.length) continue;
-                ms.sort((a, b) => {
-                    const ra = ordemRegiao.indexOf(a.region || 'wor'), rb = ordemRegiao.indexOf(b.region || 'wor');
-                    return (ra < 0 ? 99 : ra) - (rb < 0 ? 99 : rb);
-                });
-                return ms[0];
+        // região da ROM primeiro (com as "irmãs": Europa também aceita caixa UK/França/Alemanha…), depois a ordem padrão
+        const FAMILIA = FAMILIA_REGIAO;
+        const ordemRegiao = [...new Set((regiaoRom ? FAMILIA[regiaoRom] || [regiaoRom] : []).concat(['br', 'wor', 'us', 'eu', 'ss', 'jp']))];
+        const umTipo = (t, reg) => {
+            const ms = medias.filter(m => (m.type || '') === t && m.url && (!reg || (m.region || 'wor') === reg));
+            ms.sort((a, b) => {
+                const ra = ordemRegiao.indexOf(a.region || 'wor'), rb = ordemRegiao.indexOf(b.region || 'wor');
+                return (ra < 0 ? 99 : ra) - (rb < 0 ? 99 : rb);
+            });
+            return ms[0] || null;
+        };
+        const achar = (campo) => {
+            const prefs = Array.isArray(estilo[campo]) && estilo[campo].length ? estilo[campo] : ARTES_SS[campo].padrao;
+            for (const p of prefs) {
+                if (p === '-') return null;
+                const [t, reg] = String(p).split(':');
+                const m = umTipo(t, reg);
+                if (m) return m;
             }
             return null;
         };
-        return {
-            capa: achar(['box-2D', 'box-3D']),
-            logo: achar(['wheel-hd', 'wheel', 'wheel-carbon', 'wheel-steel']),
-            banner: achar(['fanart', 'screenmarquee']),
-            video: achar(['video-normalized', 'video']),
-            previa: achar(['sstitle', 'ss'])          // tela de título (ou uma tela do jogo) para antes do vídeo
-        };
+        const out = {};
+        for (const campo of Object.keys(ARTES_SS)) out[campo] = achar(campo);
+        return out;
+    }
+
+    /**
+     * 🎨 Artes de UM jogo: estilo do console + estilo do jogo/grupo (item._estiloArtes) + artes fixadas no jogo
+     * (item._artesFixas = { capa: { tipo, regiao, md5 } } — escolhida pela miniatura; sem URL nenhuma).
+     */
+    function estiloDoJogo(estilos, item) {
+        return Object.assign({}, estiloDoConsole(estilos, item && item.console), (item && item._estiloArtes) || {});
+    }
+    function midiasDoJogo(jeu, estilos, item) {
+        // 🌎 TODAS as artes na região da ROM (versão EUA → caixa, logo e cartucho americanos; Japão → japoneses…).
+        //    Opção do estilo com região escrita (ex.: "caixa 2D · Japão" no Super Nintendo) continua valendo por cima.
+        const reg = regiaoDaRom(item) || (item && item._regiaoSS) || '';
+        const m = midiasScreenScraper(jeu, estiloDoJogo(estilos, item), reg);
+        const fixas = (item && item._artesFixas) || {};
+        const medias = (jeu && jeu.medias) || [];
+        for (const [campo, fx] of Object.entries(fixas)) {
+            if (!fx || !(campo in m)) continue;
+            const achada = (fx.md5 && medias.find(x => x.url && x.md5 && x.md5 === fx.md5))
+                || medias.find(x => x.url && x.type === fx.tipo && (x.region || 'wor') === (fx.regiao || 'wor'));
+            if (achada) m[campo] = achada;
+        }
+        return m;
     }
 
     /** Dados de texto de uma ficha do ScreenScraper (sem URLs): sinopse, ano, gêneros, jogadores. */
@@ -1244,7 +1563,8 @@
                 if (a) {
                     out = aplicarDadosExternos(out, a);
                     const eps = (a.temporadasMeta || []).reduce((n, t) => n + t.episodios.filter(e => e.titulo || e.descricao || e.capa).length, 0);
-                    achados.push('TMDB: ' + a.tituloTMDB + (eps ? ` (${eps} episódios)` : ''));
+                    const capasT = (a.temporadasMeta || []).filter(t => t.capa).length;
+                    achados.push('TMDB: ' + a.tituloTMDB + (eps ? ` (${eps} episódios)` : '') + (capasT ? ` · ${capasT} capa(s) de temporada` : ''));
                     if (a.porBusca) avisos.push('Achado pelo nome no TMDB — confira se é a obra certa (ou cole o link do TMDB/IMDb).');
                 } else avisos.push('Não achei no TMDB.');
             } catch (e) { avisos.push(e.message); }
@@ -1461,8 +1781,13 @@
         { k: 'posFundo', rotulo: 'Posição da imagem no fundo do topo', tipo: 'posicao', de: 'capa', dica: 'no app a imagem vira o fundo do topo da tela, cortada na horizontal: arraste a imagem (ou use a barra) até mostrar a melhor parte · vazio = centro' },
         { k: 'descricao', rotulo: 'Sinopse', tipo: 'textarea' },
         { k: 'ano', rotulo: 'Ano', tipo: 'numero' },
-        { k: 'generos', rotulo: 'Gêneros', tipo: 'lista', dica: 'separados por vírgula' }
+        { k: 'generos', rotulo: 'Gêneros', tipo: 'lista', dica: 'separados por vírgula' },
+        { k: 'marca', rotulo: 'Marca / universo', tipo: 'escolha', opcoesDe: 'marcas', livre: true, dica: 'de quem é a coleção: Turma da Mônica, DC Comics, Marvel Comics, Disney, Nintendo… vira filtro no app (a coleção completa, além dos gêneros)' },
+        { k: 'subcat', rotulo: '🏷️ Selo', tipo: 'escolha', opcoes: ['', 'Doramas', 'Novelas', 'Novelinhas'], livre: true, dica: 'subcategoria: continua na coleção (ex.: Séries), mas aparece na aba Doramas/Novelas do motor de sinopse e no filtro Coleção do app' }
     ];
+    // sugestões do campo "Marca / universo" (dá para digitar outra; as que já estão em uso também aparecem)
+    const MARCAS = ['Turma da Mônica', 'DC Comics', 'Marvel Comics', 'Disney', 'Pixar', 'DreamWorks', 'Warner Bros.', 'Hanna-Barbera', 'Looney Tunes', 'Cartoon Network', 'Nickelodeon',
+        'Studio Ghibli', 'Toei Animation', 'Image Comics', 'Dark Horse', 'Bonelli (Tex)', 'Asterix', 'Tintim', 'Nintendo', 'Sega', 'Capcom', 'Konami', 'SNK', 'Namco'];
 
     const TIPOS = {
         video: {
@@ -1547,12 +1872,15 @@
             campos: [
                 { k: 'nome', rotulo: 'Nome do jogo', tipo: 'texto', obrigatorio: true },
                 { k: 'console', rotulo: 'Console', tipo: 'escolha', opcoesDe: 'consoles', obrigatorio: true },
+                { k: 'versao', rotulo: 'Versão', tipo: 'texto', dica: 'o que diferencia esta ROM de outra do mesmo jogo: Tradução PT-BR, Japão, Hack, Beta… Aparece no app ao lado do nome. Vazio = versão padrão (o Adicionar rápido preenche pelo nome do arquivo)' },
                 { k: 'links', rotulo: 'Link da ROM', tipo: 'links', obrigatorio: true, dica: 'nos consoles Web Games: o link da página onde o jogo roda (https://…/index.html)' },
                 ...CAMPOS_COMUNS_MIDIA,
                 { k: 'jogadores', rotulo: 'Jogadores', tipo: 'numero' },
                 { k: 'destaque', rotulo: 'Destaque no banner da home', tipo: 'bool' },
                 { k: 'soPC', rotulo: 'Só PC (não aparece na TV)', tipo: 'bool', dica: 'marque nos jogos pesados ou que precisam de mouse/teclado' },
                 { k: 'video', rotulo: 'Vídeo (snap)', tipo: 'url', avancado: true, dica: 'preenchido pelo ScreenScraper; vira a prévia do jogo no banner' },
+                { k: 'cartucho', rotulo: 'Cartucho / disco (emulador)', tipo: 'url', imagem: true, avancado: true, dica: 'preenchido pelo ScreenScraper na região da ROM; aparece no emulador ao lado da tela do jogo' },
+                { k: 'caixa3d', rotulo: 'Caixa 3D (emulador)', tipo: 'url', imagem: true, avancado: true, dica: 'preenchida pelo ScreenScraper na região da ROM; opção no emulador' },
                 { k: 'previa', rotulo: 'Imagem da tela de prévia', tipo: 'url', imagem: true, avancado: true, dica: 'aparece no banner antes do vídeo (snap) começar — ex.: a tela de título do jogo · vazio = usa o banner' },
                 { k: 'core', rotulo: 'Core do emulador', tipo: 'texto', avancado: true, dica: 'opcional; vazio = o core do console (studio.config.json → consoles → core). Arcade: fbneo (padrão), mame2003, mame2003_plus, fbalpha2012_cps1, fbalpha2012_cps2 ou mame_capcom (MAME 0.289, jogos da Capcom; ROMs da versão 0.289) — todos ficam no card Arcade. Nos Jogos Web é sempre "web"' },
                 { k: 'chd', rotulo: 'Disco do jogo (CHD) — MAME', tipo: 'texto', avancado: true, dica: 'só arcade MAME com disco (CPS3, Konami 573, Naomi GD-ROM…): link(s) do .chd, separados por espaço, com o nome EXATO do MAME (ex.: …/sfiii/cap-sf3-3.chd). O jogo baixa o disco junto com o .zip · mesma versão do MAME dos cores (0.289)' },
@@ -1616,7 +1944,7 @@
         if (ano) out.ano = ano;
         const gen = lista(b.generos || b.genero || b.genre || b.estilos);
         if (gen.length) out.generos = gen;
-        for (const k of ['audio', 'cidade', 'idioma', 'categoria', 'tvgId', 'epg', 'userAgent', 'referer', 'core', 'archive', 'autor', 'editora', 'formato', 'serie', 'engine', 'teclas', 'comandoDos']) {
+        for (const k of ['marca', 'subcat', 'adicionado', 'audio', 'cidade', 'idioma', 'categoria', 'tvgId', 'epg', 'userAgent', 'referer', 'core', 'archive', 'autor', 'editora', 'formato', 'serie', 'engine', 'teclas', 'comandoDos', 'versao']) {
             if (b[k] !== undefined && b[k] !== '') out[k] = String(b[k]).trim();
         }
         if (b.chd) { const d = discosChd(b.chd); if (d.length) out.chd = d.join(' '); }   // MAME: discos (CHD)
@@ -1648,6 +1976,7 @@
         if (tipo === 'video' && Array.isArray(b.temporadas) && b.temporadas.length) {
             out.temporadas = b.temporadas.map((t, i) => ({
                 numero: inteiro(t.numero ?? t.temporada ?? t.season) || i + 1,
+                ...(t.capa || t.poster ? { capa: String(t.capa || t.poster).trim() } : {}),     // 🖼 capa da temporada (opcional)
                 episodios: (t.episodios || t.episodes || []).map((e, j) => limparVazios({
                     numero: inteiro(e.numero ?? e.episodio ?? e.episode) || j + 1,
                     titulo: e.titulo || e.title ? String(e.titulo || e.title).trim() : undefined,
@@ -1720,7 +2049,7 @@
             const v = valorSubpasta(colecao, item);
             pasta += '/' + (v ? slugify(v) : 'outros');
         }
-        return pasta + '/' + (slug || slugify(item.nome)) + '.json';
+        return pasta + '/' + (slug || slugify(item.nome + (item.versao ? ' ' + item.versao : ''))) + '.json';
     }
 
     function colecaoDoCaminho(config, caminho) {
@@ -1780,6 +2109,9 @@
             desc: item.descricao,
             year: item.ano,
             genre: item.generos,
+            subcat: item.subcat || undefined,               // 🏷️ selo (Doramas, Novelas…): fica na coleção com o selo
+            brand: item.marca,                             // marca / universo (Turma da Mônica, DC, Marvel…): filtro no app
+            added: item.adicionado,                        // 🆕 quando entrou no catálogo (AAAA-MM-DD): ordem "Recém-adicionados" no app
             destaque: item.destaque || undefined,
             destaqueOrdem: item.destaque ? item.destaqueOrdem : undefined,
             bannerlogo: item.bannerLogo, preview: item.bannerVideo,
@@ -1804,11 +2136,13 @@
                     audios: audiosDo(item), qualidadeMax: item.qualidade || qualidadeDoItem(item)
                 });
                 if (item.temporadas && item.temporadas.length) {
-                    o.seasons = item.temporadas.map(t => ({
+                    o.seasons = item.temporadas.map(t => limparVazios({
                         season: t.numero,
+                        poster: t.capa,
+                        // a capa da temporada vai em cada episódio (o Cloud passa campos extras adiante): o app troca a capa ao trocar de temporada
                         episodes: t.episodios.map(e => limparVazios({
                             episode: e.numero, title: e.titulo, url: (e.links || [])[0],
-                            thumb: e.capa, overview: e.descricao,
+                            thumb: e.capa, overview: e.descricao, seasonThumb: t.capa,
                             reservas: (e.links || []).slice(1)
                         }))
                     }));
@@ -1849,6 +2183,12 @@
                     logo: item.logo, video: item.video, preview: item.bannerVideo || item.video, previewThumb: item.previa,
                     bannerlogo: item.bannerLogo || item.logo,   // o banner do app usa "bannerlogo" no lugar do nome do jogo   // logo + vídeo snap (ScreenScraper) para o banner
                     console: item.console, players: item.jogadores, core: item.core || coreDoConsole(item.console, config),
+                    cart: item.cartucho, box3d: item.caixa3d,                                   // 🕹️ emulador: cartucho e caixa 3D (região da ROM)
+                    // 🌎 um card com várias regiões (links USA/Europa/Japão): o cartucho e a caixa 3D de CADA região
+                    carts: mapaRegioes(item.cartucho, item._cartuchos, item), box3ds: mapaRegioes(item.caixa3d, item._caixas3d, item),
+                    nomeBase: item.nome, regiao: regiaoDaRom(item) || undefined,                // versões do mesmo jogo (o emulador troca entre elas)
+                    // 🎮 versão (tradução, hack, região…): no título, para o app já mostrar sem mudar nada; e em campo próprio
+                    title: item.versao ? `${item.nome} (${item.versao})` : item.nome, versao: item.versao || undefined,
                     dosrun: item.comandoDos,                                                    // MS-DOS: programa do jogo dentro do zip
                     chd: discosChd(item.chd).length ? discosChd(item.chd) : undefined,          // MAME: discos do jogo (o cartucho baixa junto)
                     aparelhos: item.soPC ? ['pc'] : undefined                               // "Só PC": a TV não mostra
@@ -1899,6 +2239,24 @@
      * @returns {{arquivos: Object<string,string>, fontes: object[], relatorio: object}}
      *          arquivos: caminho relativo em dist/ -> conteúdo
      */
+    /**
+     * ⚙️ Ajustes de imagem do app por console (🎨 Estilo das artes → "No app"): fundo do topo, altura da imagem,
+     * skin e efeito do banner. Só preenche o que o jogo NÃO tem (o que foi posto no jogo ou no grupo vale mais).
+     * config._estilosArtes = estilos-artes.json (lerConfig põe; no painel, o Studio põe).
+     */
+    const AJUSTES_APP = ['fundoImagem', 'posFundo', 'bannerSkin', 'bannerFx'];
+    function aplicarEstiloApp(item, colecao, config) {
+        if (!colecao || colecao.tipo !== 'jogo' || !config || !config._estilosArtes || !item.console) return item;
+        const app = (config._estilosArtes[item.console] || {}).app;
+        if (!app) return item;
+        const out = Object.assign({}, item);
+        if (app.fundoImagem === 'banner' && !out.fundoImagem && out.banner) out.fundoImagem = 'banner';
+        if (Number.isFinite(app.posFundo) && out.posFundo == null) out.posFundo = app.posFundo;
+        if (app.bannerSkin && !out.bannerSkin && SKINS_BANNER.includes(app.bannerSkin)) out.bannerSkin = app.bannerSkin;
+        if (app.bannerFx && !out.bannerFx && FX_BANNER.includes(app.bannerFx)) out.bannerFx = app.bannerFx;
+        return out;
+    }
+
     function compilarColecao(colecao, entradas, config) {
         const arquivos = {};
         const fontes = [];
@@ -1909,7 +2267,7 @@
 
         for (const { caminho, item: bruto } of entradas) {
             rel.total++;
-            const item = normalizarItem(bruto, colecao);
+            const item = aplicarEstiloApp(normalizarItem(bruto, colecao), colecao, config);
             const { erros, avisos } = validarItem(item, colecao, config);
             avisos.forEach(a => rel.avisos.push({ caminho, msg: a }));
             if (erros.length) { erros.forEach(e => rel.erros.push({ caminho, msg: e })); continue; }
@@ -2064,12 +2422,44 @@
     }
 
     /** Opções de campos "escolha" que vêm da config. */
+    // 🎭 GÊNEROS PADRÃO DE FILME: as etiquetas soltas do archive.org ("Silent", "Charlie Chaplin", "pdmovies",
+    // "nosferatu vampire"…) viram os gêneros de sempre (Drama, Comédia, Terror, Suspense, Ação…). O que não for
+    // gênero sai. Usado ao importar do archive.org e para limpar os filmes antigos.
+    const GENEROS_FILME = [
+        ['Comédia', /\b(comed(y|ia)|slapstick|chaplin|keaton|arbuckle|laurel|hardy|harold lloyd|three stooges|tres patetas)/],
+        ['Terror', /\b(horror|terror|vampir|nosferatu|dracula|frankenstein|witch|bruxa|haxan|monster|monstro|zomb|lobisomem|werewolf|mummy|mumia)/],
+        ['Suspense', /\b(thriller|suspense|noir|hitchcock)/],
+        ['Mistério', /\b(myster|misterio|sherlock)/],
+        ['Crime', /\b(crime|criminal|policial|gangster|detective|detetive|mafia)/],
+        ['Faroeste', /\b(western|faroeste|cowboy|bang.bang|train.?robbery)/],
+        ['Guerra', /\b(war|guerra|battle|batalha)\b/],
+        ['Documentário', /\b(documentar|newsreel|cinejornal)/],
+        ['Biografia', /\b(biograph|biografia|lincoln)/],
+        ['História', /\b(history|historia|historico|historical)/],
+        ['Ficção científica', /\b(sci.?fi|science.fiction|ficcao cientifica|space|espacial|alien)/],
+        ['Fantasia', /\b(fantas(y|ia)|alice in wonderland|wizard of oz|magico de oz|fairy|conto de fadas|magic|magia)/],
+        ['Aventura', /\b(adventure|aventura|tarzan|robin hood|jungle|selva|pirat|fairbanks|swashbuckl)/],
+        ['Ação', /\b(action|acao)\b/],
+        ['Romance', /\b(romance|romantic|romantico|love story)/],
+        ['Musical', /\b(music|musical)/],
+        ['Animação', /\b(animat|animacao|cartoon|desenho)/],
+        ['Família', /\b(family|familia|christmas|natal|infantil|children)/],
+        ['Drama', /\b(drama|dickens|griffith|clansman|melodrama)/]
+    ];
+    function generosPadrao(etiquetas, titulo) {
+        const r = [];
+        const txts = lista(etiquetas).map(t => semAcento(String(t)).toLowerCase());
+        if (titulo) txts.push(semAcento(String(titulo)).toLowerCase());
+        for (const t of txts) for (const [nome, re] of GENEROS_FILME) if (re.test(t) && !r.includes(nome)) r.push(nome);
+        return r.slice(0, 3);
+    }
     function opcoesDe(nome, config, colecao) {
         if (nome === 'paises') return Object.entries(PAISES).map(([v, r]) => ({ v, r: r + ' (' + v + ')' }));
         if (nome === 'idiomas') return IDIOMAS.map(v => ({ v, r: v }));
         if (nome === 'consoles') return (colecao ? consolesDaColecao(colecao, config) : todosConsoles(config)).map(c => ({ v: c.id, r: c.nome }));
         if (nome === 'categoriasCanais') return (config.categoriasCanais || []).map(v => ({ v, r: v }));
         if (nome === 'categoriasLivros') return (config.categoriasLivros || []).map(v => ({ v, r: v }));
+        if (nome === 'marcas') return [...new Set([...(config._marcasEmUso || []), ...(config.marcas || []), ...MARCAS])].sort((a, b) => a.localeCompare(b, 'pt')).map(v => ({ v, r: v }));
         return [];
     }
 
@@ -2093,10 +2483,11 @@
         out.links = unicos([].concat(existente.links || [], novo.links || []));
         if (!out.links.length) delete out.links;
         if (novo.temporadas && novo.temporadas.length) {
-            const temps = (existente.temporadas || []).map(t => ({ numero: t.numero, episodios: t.episodios.map(e => Object.assign({}, e)) }));
+            const temps = (existente.temporadas || []).map(t => Object.assign({ numero: t.numero }, t.capa ? { capa: t.capa } : {}, { episodios: t.episodios.map(e => Object.assign({}, e)) }));
             for (const tn of novo.temporadas) {
                 let t = temps.find(x => x.numero === tn.numero);
                 if (!t) { t = { numero: tn.numero, episodios: [] }; temps.push(t); }
+                if (!t.capa && tn.capa) t.capa = tn.capa;
                 for (const en of tn.episodios) {
                     const e = t.episodios.find(x => x.numero === en.numero);
                     if (e) {
@@ -2123,7 +2514,7 @@
             destaqueOrdem: item.destaque ? item.destaqueOrdem : undefined,
             nota: item.notaImdb,
             eps: contarEpisodios(item) || undefined,
-            pais: item.pais, console: item.console, categoria: item.categoria, tmdb: item.tmdb,
+            marca: item.marca, pais: item.pais, idioma: item.idioma, console: item.console, versao: item.versao, categoria: item.categoria, tmdb: item.tmdb,
             licenca: item.licenca,
             links: (item.links || []).length > 1 ? item.links.length : undefined,     // cópias (aba Cópias)
             lks: (item.links || []).length ? item.links.slice(0, 30) : undefined,     // 🧬 Multi Copy: o mesmo link em dois itens = o mesmo vídeo
@@ -2131,6 +2522,8 @@
             imdb: item.imdb,
             soPC: item.soPC ? true : undefined,
             bannerOk: item.bannerOk ? true : undefined,
+            fundoImagem: item.fundoImagem === 'banner' ? 'banner' : undefined,
+            posFundo: item.posFundo,
             rascunho: item._rascunho ? true : undefined,
             auto: item._origem ? true : undefined
         });
@@ -2267,13 +2660,14 @@
     }
 
     return {
-        VERSAO, TIPOS, PAISES, IDIOMAS, mesclarItem, gruposMultiCopy, acharMesmoVideo, aplicarReservasSC, contarEpisodios, resumoItem,
+        VERSAO, TIPOS, PAISES, IDIOMAS, MARCAS, generosPadrao, GENEROS_FILME, mesclarItem, gruposMultiCopy, acharMesmoVideo, aplicarReservasSC, contarEpisodios, resumoItem,
         slugify, normText, semAcento, limparHtml, lista,
         linkValido, nomeDoLink, idDoArchive, ehLinkDePaginaDoBot,
         qualidadeDoTexto, audiosDo, ordenarCopias, CRITERIOS_COPIAS, CLASSIFICACOES, QUALIDADES, analisarNome, lerM3U, lerTextoColado, agruparEntradas, gerarM3U, discosChd,
         lerListaArquivo, consoleDoNomeSistema, consoleDaExtensao, limparNomeRom, prepararJogoEmMassa, buscarJogoPorRomScreenScraper, nomeScreenScraper,
-        itemDoArchive, importarArchive, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
-        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, midiasScreenScraper, dadosScreenScraper, aplicarDadosExternos, completarItem,
+        versaoDaRom, mesmoNomeEVersao,
+        itemDoArchive, importarArchive, pastaDoArchive, temporadaDaPasta, itensDaPastaArchive, importarItensArchive, restricaoArchive, parearArquivosArchive, chaveArquivoRom, buscarWikipedia, livroDoArchive, formatoDoLink, valorSubpasta,
+        refDoLink, normTmdb, normImdb, buscarTMDB, escolherResultadoTMDB, logoDoTMDB, buscarNotaIMDb, buscarLogoSteamGrid, buscarArtesSteamGrid, buscarScreenScraper, buscarJogoScreenScraper, jeuPorIdScreenScraper, midiasScreenScraper, ARTES_SS, REGIOES_SS, ESTILOS_PADRAO, PRESET_CARTOONZINE, estiloDoConsole, regiaoDaRom, regiaoDoJeuSS, regiaoDoLink, regioesDosLinks, combinaRegiao, ROTULO_REGIAO, aplicarEstiloApp, AJUSTES_APP, SKINS_BANNER, FX_BANNER, estiloDoJogo, midiasDoJogo, dadosScreenScraper, aplicarDadosExternos, completarItem,
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,

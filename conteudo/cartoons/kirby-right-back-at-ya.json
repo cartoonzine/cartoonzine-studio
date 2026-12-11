@@ -1,0 +1,470 @@
+{
+  "nome": "Kirby Right Back at Ya!",
+  "tmdb": "movie/1224015",
+  "imdb": "tt0338621",
+  "notaImdb": 7,
+  "classificacao": "L",
+  "qualidade": "HD",
+  "votosImdb": 2580,
+  "capa": "https://image.tmdb.org/t/p/w500/j2fsyr5UObD4LKIHiXsGCmJ5nmV.jpg",
+  "banner": "https://image.tmdb.org/t/p/original/zEZkBumL75CeVpMupSZLjYG4xVK.jpg",
+  "previa": "https://m.media-amazon.com/images/M/MV5BODhlY2VjZjUtZGU5My00MTU0LTk5ZDItZWE4NjhjMzdmNTQ0XkEyXkFqcGc@._V1_.jpg",
+  "descricao": "This is a very popular DVD with three episodes of the beloved Kirby character! Episodes includes \"Kirby Comes to Cappy Town\", \"A Blockbuster Battle\", and \"Kirby's Dule Role\".",
+  "ano": 2001,
+  "generos": [
+    "Animação"
+  ],
+  "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 100,
+  "temporadas": [
+    {
+      "numero": 1,
+      "episodios": [
+        {
+          "numero": 1,
+          "titulo": "001 - Kirby Chega à Cappy Town",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/001%20-%20Kirby%20Chega%20%C3%A0%20Cappy%20Town.mp4"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "002 - A Batalha Bem-Sucedida",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/002%20-%20A%20Batalha%20Bem-Sucedida.mp4"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "003 - O Duelo de Kirby",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/003%20-%20O%20Duelo%20de%20Kirby.mp4"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "004 - Uma Noite Escura e Turbulenta",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/004%20-%20Uma%20Noite%20Escura%20e%20Turbulenta.mp4"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "007 - A Chocante Aventura de Kirby",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/007%20-%20A%20Chocante%20Aventura%20de%20Kirby.mp4"
+          ]
+        },
+        {
+          "numero": 6,
+          "titulo": "008 - A Aventura Curiosa do Sr. Curió",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/008%20-%20A%20Aventura%20Curiosa%20do%20Sr.%20Curi%C3%B3.mp4"
+          ]
+        },
+        {
+          "numero": 7,
+          "titulo": "009 - O Fator Fofa",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/009%20-%20O%20Fator%20Fofa.mp4"
+          ]
+        },
+        {
+          "numero": 8,
+          "titulo": "010 - Saudações para o Chefe",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/010%20-%20Sauda%C3%A7%C3%B5es%20para%20o%20Chefe.mp4"
+          ]
+        },
+        {
+          "numero": 9,
+          "titulo": "011 - O Grande Teste de Sabor",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/011%20-%20O%20Grande%20Teste%20de%20Sabor.mp4"
+          ]
+        },
+        {
+          "numero": 10,
+          "titulo": "012 - O Esquadrão de Escargoon",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/012%20-%20O%20Esquadr%C3%A3o%20de%20Escargoon.mp4"
+          ]
+        },
+        {
+          "numero": 11,
+          "titulo": "013 - Ano-Novo em Cappy Town",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/013%20-%20Ano-Novo%20em%20Cappy%20Town.mp4"
+          ]
+        },
+        {
+          "numero": 12,
+          "titulo": "014 - O Caso do Travesseiro",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/014%20-%20O%20Caso%20do%20Travesseiro.mp4"
+          ]
+        },
+        {
+          "numero": 13,
+          "titulo": "015 - O Animalzinho de Kirby",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/015%20-%20O%20Animalzinho%20de%20Kirby.mp4"
+          ]
+        },
+        {
+          "numero": 14,
+          "titulo": "016 - Um Peixe Chamado Kine",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/016%20-%20Um%20Peixe%20Chamado%20Kine.mp4"
+          ]
+        },
+        {
+          "numero": 15,
+          "titulo": "017 - Em Busca do Anel",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/017%20-%20Em%20Busca%20do%20Anel.mp4"
+          ]
+        },
+        {
+          "numero": 16,
+          "titulo": "018 - Flor do Poder",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/018%20-%20Flor%20do%20Poder.mp4"
+          ]
+        },
+        {
+          "numero": 17,
+          "titulo": "019 - O Duelo de Kirby e o Filho",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/019%20-%20O%20Duelo%20de%20Kirby%20e%20o%20Filho.mp4"
+          ]
+        },
+        {
+          "numero": 18,
+          "titulo": "020 - A Neve de Dedede",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/020%20-%20A%20Neve%20de%20Dedede.mp4"
+          ]
+        },
+        {
+          "numero": 19,
+          "titulo": "021 - O Disfarce da Princesa",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/021%20-%20O%20Disfarce%20da%20Princesa.mp4"
+          ]
+        },
+        {
+          "numero": 20,
+          "titulo": "032 - Um Desastre Dentário",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/032%20-%20Um%20Desastre%20Dent%C3%A1rio.mp4"
+          ]
+        },
+        {
+          "numero": 21,
+          "titulo": "045 - Táticas Horripilantes - Primeira Parte",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/045%20-%20T%C3%A1ticas%20Horripilantes%20-%20Primeira%20Parte.mp4"
+          ]
+        },
+        {
+          "numero": 22,
+          "titulo": "046 - Táticas Horripilantes - Segunda Parte",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/046%20-%20T%C3%A1ticas%20Horripilantes%20-%20Segunda%20Parte.mp4"
+          ]
+        },
+        {
+          "numero": 23,
+          "titulo": "056 - Bichinhos do Dedede",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/056%20-%20Bichinhos%20do%20Dedede.mp4"
+          ]
+        },
+        {
+          "numero": 24,
+          "titulo": "057 - Uma Batalha Meio Assada",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/057%20-%20Uma%20Batalha%20Meio%20Assada.mp4"
+          ]
+        },
+        {
+          "numero": 25,
+          "titulo": "058 - Elementar, Caro eNeMeE",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/058%20-%20Elementar%2C%20Caro%20eNeMeE.mp4"
+          ]
+        },
+        {
+          "numero": 26,
+          "titulo": "059 - Milhões por uma Refeição",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/059%20-%20Milh%C3%B5es%20por%20uma%20Refei%C3%A7%C3%A3o.mp4"
+          ]
+        },
+        {
+          "numero": 27,
+          "titulo": "060 - Em Busca da Espada",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/060%20-%20Em%20Busca%20da%20Espada.mp4"
+          ]
+        },
+        {
+          "numero": 28,
+          "titulo": "061 - Fanático por Boa Saúde",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/061%20-%20Fan%C3%A1tico%20por%20Boa%20Sa%C3%BAde.mp4"
+          ]
+        },
+        {
+          "numero": 29,
+          "titulo": "062 - Mabel Vira a Mesa",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/062%20-%20Mabel%20Vira%20a%20Mesa.mp4"
+          ]
+        },
+        {
+          "numero": 30,
+          "titulo": "063 - Alguma Coisa para Espirrar",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/063%20-%20Alguma%20Coisa%20para%20Espirrar.mp4"
+          ]
+        },
+        {
+          "numero": 31,
+          "titulo": "064 - O Teste de Kirby",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/064%20-%20O%20Teste%20de%20Kirby.mp4"
+          ]
+        },
+        {
+          "numero": 32,
+          "titulo": "065 - A Volta de Joe",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/065%20-%20A%20Volta%20de%20Joe.mp4"
+          ]
+        },
+        {
+          "numero": 33,
+          "titulo": "066 - O Fator Frio",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/066%20-%20O%20Fator%20Frio.mp4"
+          ]
+        },
+        {
+          "numero": 34,
+          "titulo": "067 - A Escola Ilegal",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/067%20-%20A%20Escola%20Ilegal.mp4"
+          ]
+        },
+        {
+          "numero": 35,
+          "titulo": "068 - Entregas Complicadas",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/068%20-%20Entregas%20Complicadas.mp4"
+          ]
+        },
+        {
+          "numero": 36,
+          "titulo": "069 - Trilha na Floresta",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/069%20-%20Trilha%20na%20Floresta.mp4"
+          ]
+        },
+        {
+          "numero": 37,
+          "titulo": "070 - Papagaio de Pirata",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/070%20-%20Papagaio%20de%20Pirata.mp4"
+          ]
+        },
+        {
+          "numero": 38,
+          "titulo": "071 - Baleia da Pesada",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/071%20-%20Baleia%20da%20Pesada.mp4"
+          ]
+        },
+        {
+          "numero": 39,
+          "titulo": "072 - Waddle Dees vão ao Trabalho",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/072%20-%20Waddle%20Dees%20v%C3%A3o%20ao%20Trabalho.mp4"
+          ]
+        },
+        {
+          "numero": 40,
+          "titulo": "073 - Peixe Crú do Dedede",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/073%20-%20Peixe%20Cr%C3%BA%20do%20Dedede.mp4"
+          ]
+        },
+        {
+          "numero": 41,
+          "titulo": "074 - Terror de Lagarta",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/074%20-%20Terror%20de%20Lagarta.mp4"
+          ]
+        },
+        {
+          "numero": 42,
+          "titulo": "075 - Fósseis Vivos - Primeira Parte",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/075%20-%20F%C3%B3sseis%20Vivos%20-%20Primeira%20Parte.mp4"
+          ]
+        },
+        {
+          "numero": 43,
+          "titulo": "076 - Fósseis Vivos - Segunda Parte",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/076%20-%20F%C3%B3sseis%20Vivos%20-%20Segunda%20Parte.mp4"
+          ]
+        },
+        {
+          "numero": 44,
+          "titulo": "077 - O Museu do Dedede",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/077%20-%20O%20Museu%20do%20Dedede.mp4"
+          ]
+        },
+        {
+          "numero": 45,
+          "titulo": "078 - Escar-dróide",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/078%20-%20Escar-dr%C3%B3ide.mp4"
+          ]
+        },
+        {
+          "numero": 46,
+          "titulo": "079 - Aprendiz de Guerreiro",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/079%20-%20Aprendiz%20de%20Guerreiro.mp4"
+          ]
+        },
+        {
+          "numero": 47,
+          "titulo": "080 - A Poção de Energia",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/080%20-%20A%20Po%C3%A7%C3%A3o%20de%20Energia.mp4"
+          ]
+        },
+        {
+          "numero": 48,
+          "titulo": "081 - Golpe Sujo",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/081%20-%20Golpe%20Sujo.mp4"
+          ]
+        },
+        {
+          "numero": 49,
+          "titulo": "082 - Cozinhando Encrenca",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/082%20-%20Cozinhando%20Encrenca.mp4"
+          ]
+        },
+        {
+          "numero": 50,
+          "titulo": "083 - O Falso Professor",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/083%20-%20O%20Falso%20Professor.mp4"
+          ]
+        },
+        {
+          "numero": 51,
+          "titulo": "084 - A Revolta das Múmias",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/084%20-%20A%20Revolta%20das%20M%C3%BAmias.mp4"
+          ]
+        },
+        {
+          "numero": 52,
+          "titulo": "087 - Operação Limpeza",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/087%20-%20Opera%C3%A7%C3%A3o%20Limpeza.mp4"
+          ]
+        },
+        {
+          "numero": 53,
+          "titulo": "088 - A Concha",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/088%20-%20A%20Concha.mp4"
+          ]
+        },
+        {
+          "numero": 54,
+          "titulo": "090 - Nascido para ser Rápido - Primeira Parte",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/090%20-%20Nascido%20para%20ser%20R%C3%A1pido%20-%20Primeira%20Parte.mp4"
+          ]
+        },
+        {
+          "numero": 55,
+          "titulo": "091 - Nascido para ser Rápido - Segunda Parte",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/091%20-%20Nascido%20para%20ser%20R%C3%A1pido%20-%20Segunda%20Parte.mp4"
+          ]
+        },
+        {
+          "numero": 56,
+          "titulo": "092 - Briga de Famintos",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/092%20-%20Briga%20de%20Famintos.mp4"
+          ]
+        },
+        {
+          "numero": 57,
+          "titulo": "094 - Criatura Covarde",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/094%20-%20Criatura%20Covarde.mp4"
+          ]
+        },
+        {
+          "numero": 58,
+          "titulo": "095 - O Sapo Selvagem",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/095%20-%20O%20Sapo%20Selvagem.mp4"
+          ]
+        },
+        {
+          "numero": 59,
+          "titulo": "096 - Máquinas Voadoras - Primeira Parte",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/096%20-%20M%C3%A1quinas%20Voadoras%20-%20Primeira%20Parte.mp4"
+          ]
+        },
+        {
+          "numero": 60,
+          "titulo": "097 - Máquinas Voadoras - Segunda Parte",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/097%20-%20M%C3%A1quinas%20Voadoras%20-%20Segunda%20Parte.mp4"
+          ]
+        },
+        {
+          "numero": 61,
+          "titulo": "098 - O Fim de Cappy Town",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/098%20-%20O%20Fim%20de%20Cappy%20Town.mp4"
+          ]
+        },
+        {
+          "numero": 62,
+          "titulo": "099 - Kirby Combate",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/099%20-%20Kirby%20Combate.mp4"
+          ]
+        },
+        {
+          "numero": 63,
+          "titulo": "100 - Lutar até o Fim",
+          "links": [
+            "https://archive.org/download/kirby-pt-br-dvd/100%20-%20Lutar%20at%C3%A9%20o%20Fim.mp4"
+          ]
+        }
+      ]
+    }
+  ],
+  "_tmdbPorBusca": true,
+  "_completadoEm": "2026-12-06"
+}

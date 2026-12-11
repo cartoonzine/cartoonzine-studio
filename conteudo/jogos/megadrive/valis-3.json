@@ -1,0 +1,45 @@
+{
+  "nome": "Valis III",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Valis%203%20(US)%20(BR).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Valis%203%20(JP).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Valis%203%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--valis-iii--capa-ca719a.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/0654b2f2190e07eb8799f7174eb01be3.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/56dfff50a8534dfa8c6d4dc3d905f8b1.png",
+  "descricao": "Valis III saiu inicialmente para PC Engine CD e foi portado para o Mega Drive no ano seguinte. Você segue no controle de Yuko Ahso, uma estudante do nosso mundo que precisa proteger o Mundo dos Sonhos. A missão agora é contra o Dark King Glames, que com sua espada Lethus vai desafiar Yuko e Valis pela soberania do mundo. A irmã gêmea de Yuko, a jovem Valna, é a nova rainha do Mundo dos Sonhos e junto a Cham, uma guerreira que nasceu em Dark Kingdom, precisarão superar fases de ação, cada uma com suas forças, com poderes especiais e power-ups encontrados pelo caminho, para trazer o equilíbrio de volta.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Valis 3 (US) (BR).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 412,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "ca719a5be093746e3b25318a4b0525d1",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "a797e77638f19d36648e6e81256fbb89",
+  "_ssMd5_caixa3d": "07daa75049778f78672e2ccf50b2ba11",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "jp,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--valis-iii--cartucho-jp-27a228.png"
+  },
+  "_ssMd5_cartucho_jp": "27a2285de83c50dda4ccf9b97d836862",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--valis-iii--caixa3d-jp-1ec818.png"
+  },
+  "_ssMd5_caixa3d_jp": "1ec8187bbc88fa6eeb68d3d506a7e237"
+}

@@ -1,0 +1,36 @@
+{
+  "nome": "OutRun 2019",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/OutRun%202019%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/OutRun%202019%20(JP).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/OutRun%202019%20(US).md"
+  ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrun-2019--capa-946f64.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/9ebd41e6cbc1e14780805f6fc0d65867.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/54eaab91a094a64b34a6a5ef6b804073.png",
+  "descricao": "Desenvolvido inicialmente como um projeto de Sega CD, essa versão de OutRun retirou os cenários paradisíacos, que deram lugar ao cinza do asfalto em um ambiente futurista no &quot;longínquo&quot; ano de 2019. A jogabilidade se mantém fiel à versão original, cujo objetivo é correr contra o tempo, mas agora em corridas ao redor do mundo. No total, são quatro etapas com 25 rotas disponíveis para o jogador escolher e agora essa escolha pode chegar a até três caminhos distintos. Fique ligado nas rampas que aparecem nas corridas, pois, caso o jogador consiga utilizar bem seu impulso, poderá acessar partes secretas do circuito.",
+  "ano": 1993,
+  "generos": [
+    "Corrida, Pilotagem",
+    "Corrida em 3ª pessoa"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "OutRun 2019 (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-08",
+  "_ssEm": "2026-12-09",
+  "_ssRomEm": "2026-12-09",
+  "_ssId": 182,
+  "_ssRegiaoOk": "2026-12-09",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-09",
+  "_ssMd5_capa": "946f64981ca38d68b5c5433dcb51580f",
+  "_ssCartEm": "2026-12-09",
+  "_ssPreviaEm": "2026-12-09",
+  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_cartucho": "ee1e50524e2aa2723124ac0e49183d92",
+  "_ssMd5_caixa3d": "de3626ef3a911184cf1a3b9b0cdbda64"
+}

@@ -1,0 +1,29 @@
+{
+  "nome": "Cool Spot",
+  "links": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Cool%20Spot%20(EU).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Cool%20Spot%20(JP%20-%20KR).md",
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Cool%20Spot%20(US).md"
+  ],
+  "capa": "https://cdn2.steamgriddb.com/grid/091079d1b3a9ba6ebd800051147f6010.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/a754755f2a61296cf1dd3bf588312c18.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/3d36c07721a0a5a96436d6c536a132ec.png",
+  "descricao": "Cool Spot é um colorido jogo de plataforma 2D que apresenta o mascote da 7-Up como protagonista principal. O objetivo do jogo é bastante simples e direto. O personagem do jogador tem que coletar um número suficiente de pontos legais em cada fase, a fim de encontrar e resgatar seus amigos não legais Spot capturados e completar o jogo.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Europa",
+  "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
+  "_romArquivo": "Cool Spot (EU).md",
+  "_rascunho": true,
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-08",
+  "_ssRomEm": "2026-12-08",
+  "_ssId": 104,
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-08",
+  "_ssPreviaEm": "2026-12-08"
+}
