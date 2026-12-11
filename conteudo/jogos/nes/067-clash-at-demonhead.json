@@ -1,11 +1,34 @@
 {
-  "nome": "067 Clash at Demonhead",
+  "nome": "Clash at Demonhead",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/067%20Clash%20at%20Demonhead%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--clash-at-demonhead--capa-a87c79.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--clash-at-demonhead--banner-b1e67a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--clash-at-demonhead--logo-b9f267.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--clash-at-demonhead--previa-c3364e.png",
+  "descricao": "O professor Plum e seus projetos para o &quot;dispositivo do dia do juízo final&quot;, DEAD END, foram adotados pelos diabólicos LAWBREAKERS - um grupo sinistro dedicado à destruição da humanidade. É apenas uma questão de tempo até que o dispositivo seja montado e a contagem regressiva final comece.\r\nComo o sargento Billy &quot;Big Bang&quot; Blitz da Brigada de Assalto Especial para Emergências Reais (S.A.B.R.E), sua missão é frustrar o plano LAWBREAKERS. Para fazer isso, você deve encontrar o caminho mais curto para o cume da montanha Demonhead, onde o professor está sendo mantido. Salve o professor e salve o mundo da destruição total.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "067 Clash at Demonhead (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1796,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "a87c79f147b2e9a8cb7bbf1671168b9f",
+  "_ssMd5_logo": "b9f267fe9d1f7707492e8284e751cf8d",
+  "_ssMd5_previa": "c3364ef3c8f9e811e02637103959d2cd",
+  "_ssMd5_banner": "b1e67ac63119e05ded2265548a003356",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "03cb7bfbaf88fdb987de22b2be876af3",
+  "_ssMd5_caixa3d": "da6feda70eaa5cd49fc4152244d9f58f"
 }

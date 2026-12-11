@@ -1,11 +1,35 @@
 {
-  "nome": "077 S.C.A.T. - Special Cybernetic Attack Team",
+  "nome": "S.C.A.T. : Special Cybernetic Attack Team",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/077%20S.C.A.T.%20-%20Special%20Cybernetic%20Attack%20Team%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--s-c-a-t-special-cybernetic-attack-team--capa-4636e7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--s-c-a-t-special-cybernetic-attack-team--banner-c8e115.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--s-c-a-t-special-cybernetic-attack-team--logo-9fad48.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--s-c-a-t-special-cybernetic-attack-team--previa-520e30.png",
+  "descricao": "Em uma versão humorística dos filmes do dia do julgamento da ficção científica dos anos 80, você interpreta Arnold ou Sigourney em uma missão para salvar o mundo. O ano é 2029 e uma invasão alienígena, liderada pelo Comandante Supremo Vile Malmort, ameaça a Terra.\r\n\r\nOs heróis estão equipados com um jet pack e dois canhões orbitais. Eles podem ser configurados para disparar em uma direção ou em um padrão fixo. Você pode voar em todas as direções e usar power-ups para obter novos tipos de armas ou para restaurar a saúde. Apenas sete vidas por missão são fornecidas, mas há uma quantidade ilimitada de continuações.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "077 S.C.A.T. - Special Cybernetic Attack Team (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1988,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_logo": "9fad48d2dba8d9c4235809bf7b599406",
+  "_ssMd5_capa": "4636e76e3ab77e163155c39b0b11a5b9",
+  "_ssMd5_banner": "c8e1158a768a460c0d4132dda250b786",
+  "_ssMd5_previa": "520e30fe82aa741ae39a26fd55fe4fee",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "44f53de57c059637d1d1846d5d3affec",
+  "_ssMd5_caixa3d": "446ed2e549684e177c0d52e7acdad395"
 }

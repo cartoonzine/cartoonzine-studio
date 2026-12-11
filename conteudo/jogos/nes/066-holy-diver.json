@@ -1,11 +1,34 @@
 {
-  "nome": "066 Holy Diver",
+  "nome": "Holy Diver",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/066%20Holy%20Diver%20%5BT%2BEng_Monaco%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--holy-diver--capa-4b5d9b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--holy-diver--banner-1c7aac.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--holy-diver--logo-62fb07.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--holy-diver--previa-9d6048.png",
+  "descricao": "O jogo leva o mesmo nome do álbum de estreia de Dio e o personagem principal é uma interpretação do cantor e frontman da banda Ronnie James Dio. O jogo utiliza temas bastante presentes na música de Dio, além de imagens semelhantes ao clipe de Holy Diver. Além disso, no final do jogo, podemos ver que existem outras referências musicais, como King Crimson, Slayer, Emperor ou Zakk W. e Randy R. (Zakk Wylde e Randy Rhoads, foram guitarristas do Ozzy Osbourne.)\n\nEmbora Holy Diver tenha sido desenvolvido por Irem, ele se parece muito com um jogo da Konami. É bastante semelhante a Castlevania e um dos níveis usa texturas que lembram as de Contra.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "066 Holy Diver [T+Eng_Monaco].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 18712,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "4b5d9b14be05ad49707fb4bece6731fa",
+  "_ssMd5_logo": "62fb0771a27c94d293bf94af68d5a1bd",
+  "_ssMd5_previa": "9d604866cf5d0f6ac765a4f0ac22af59",
+  "_ssMd5_banner": "1c7aac83ceb4f1acd88615f76e589163",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "4e6dce560cc626c1c93b58383dc69ff2",
+  "_ssMd5_caixa3d": "ea764d46a325f5814fab886b314050d7"
 }

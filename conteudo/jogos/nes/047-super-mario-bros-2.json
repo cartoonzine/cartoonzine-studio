@@ -1,11 +1,35 @@
 {
-  "nome": "047 Super Mario Bros. 2",
+  "nome": "Super Mario Bros. 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/047%20Super%20Mario%20Bros.%202%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros-2--capa-5f923d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros-2--banner-5327fe.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros-2--logo-9c4c70.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros-2--previa-97379a.png",
+  "descricao": "Uma noite, Mario tem um sonho estranho, onde ele abre uma porta para outro mundo cheio de criaturas ainda mais estranhas e aterra então as de sua última aventura contra Bowser. Surpreendentemente, no dia seguinte, Mario, Luigi, Toad e a princesa tropeçam em uma caverna, o que leva ao mundo que estava no sonho de Mario.\r\n\r\nSubcon, a terra dos sonhos, está sob um feitiço maligno graças a Wart, então Mario e sua turma precisam salvar o dia. Novas criaturas para derrotar e muitas surpresas desagradáveis ​​aguardam.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "047 Super Mario Bros. 2 (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1248,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "5f923d686d08b79e73042f0e4b215740",
+  "_ssMd5_logo": "9c4c70b20d6133f204fdaff4430a5017",
+  "_ssMd5_banner": "5327fe32fb6be4920222dbc472693ac2",
+  "_ssMd5_previa": "97379a78a1f6bc409cd7a8be9ced0ae3",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "50388e3a4ab9839a7bb732e518629e2f",
+  "_ssMd5_caixa3d": "61fe76964c6cb12b5d2f5d5ed0006247"
 }

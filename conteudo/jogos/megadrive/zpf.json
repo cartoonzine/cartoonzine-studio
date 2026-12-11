@@ -3,10 +3,28 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/ZPF%20(WR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zpf--capa-aac726.png",
   "logo": "https://cdn2.steamgriddb.com/logo/ab73e8e90a58d05b058a8e6027121ff9.png",
+  "descricao": "Enter the thrilling world of ZPF, a mesmerizing shoot 'em-up game designed exclusively for the SEGA MegaDrive. Uncover secrets, master the engaging scoring system and experience the thrill of classic arcade action in this love letter to 90s shooters. Are you ready to blast off into a 16-bit adventure?\r\n\r\nZPF is a new horizontal shoot 'em up (SHMUP) adventure for Sega. The game blends elements from fantasy, sci-fi and horror genres. Experience the thrill of arcade action, vibrant 16-bit visuals and a pulse-pounding soundtrack.\r\n\r\n* 16 Bits of Wicked Mid and End Stage Bosses\r\n* Engaging Scoring System\r\n* 3 Playable Characters\r\n* Secrets Galore",
+  "ano": 2025,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "ZPF (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 549089,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "aac72657780cf8b99d67f261b65134d5",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "51ba234444d5e0291165fabab0b4423c",
+  "_ssMd5_caixa3d": "484eac0224bea573beeade2a500519e1"
 }

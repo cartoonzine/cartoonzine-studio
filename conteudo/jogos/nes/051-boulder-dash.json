@@ -1,11 +1,34 @@
 {
-  "nome": "051 Boulder Dash",
+  "nome": "Boulder Dash",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/051%20Boulder%20Dash%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--boulder-dash--capa-4714f1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--boulder-dash--banner-cddab2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--boulder-dash--logo-dc140a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--boulder-dash--previa-b639bf.png",
+  "descricao": "Você é Rockford e precisa vasculhar cavernas infestadas de monstros em busca de diamantes. Em cada nível, você deve coletar um certo número desses diamantes, a fim de abrir um portal para a próxima etapa. Os inimigos podem ser esmagados por pedras que caem, que são liberadas quando o solo abaixo deles é removido ou empurrado para um terreno vazio, mas tenha cuidado, pois elas também podem esmagá-lo. Em níveis posteriores, a dificuldade é aumentada por muitos elementos do quebra-cabeça e prazos mais curtos.",
+  "ano": 1990,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "051 Boulder Dash (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1357,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "4714f173cce1f146754a3fb6f86706c8",
+  "_ssMd5_logo": "dc140a127697f5c39a0300a2f1314feb",
+  "_ssMd5_previa": "b639bf53f84e9b7d9cec09e976d4b5cb",
+  "_ssMd5_banner": "cddab22aeaea090af96cd1e3be9bcf2a",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "e951ab61b681f35e82680d0fd95bf72c",
+  "_ssMd5_caixa3d": "b9cd11aa99376a05a71734802ecd2566"
 }

@@ -1,11 +1,34 @@
 {
-  "nome": "069 Willow",
+  "nome": "Willow",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/069%20Willow%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--willow--capa-1ced29.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--willow--banner-6e23af.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--willow--logo-44b5ba.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--willow--previa-1734d8.png",
+  "descricao": "Willow is an action RPG based on the movie with the same name. The player assumes the role of Willow, the chosen one who must restore human form to the benevolent sorceress Fin Raziel and destroy the evil sorceress, Bavmorda. While the game follows the movie's plot somewhat most of the time, it also expands on it and introduces characters, races and enemies not found in the movie.",
+  "ano": 1989,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "069 Willow (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1479,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "1ced2901d97ca407d8e4f347d7587537",
+  "_ssMd5_logo": "44b5baed484f894fa24c78a528990cf6",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_banner": "6e23af39b3d976f3171aa77f338c7cab",
+  "_ssMd5_previa": "1734d8cb774fc7330c02d852b71c71bf",
+  "_ssMd5_cartucho": "bf0d35b559f394f88516918de1dee783",
+  "_ssMd5_caixa3d": "308a3a987fb5def5104cac44693feb4b"
 }

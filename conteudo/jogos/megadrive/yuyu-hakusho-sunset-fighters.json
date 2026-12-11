@@ -1,13 +1,29 @@
 {
-  "nome": "YuYu Hakusho - Sunset Fighters",
+  "nome": "YuYu Hakusho : Sunset Fighters",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/YuYu%20Hakusho%20-%20Sunset%20Fighters%20(BR).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/5e9aca993ff33a3cf9feba584bcc6464.png",
+  "descricao": "Yu Yu Hakusho Makyō Tōitsusen, conhecido no Brasil como “Sunset Fighters”, é um jogo de luta 2D lançado para o Mega Drive baseado no anime Yu Yu Hakusho. O jogo se destaca pelas batalhas rápidas e intensas, permitindo até quatro personagens lutando ao mesmo tempo na mesma arena, algo inovador para a época.\r\n\r\nCada personagem possui golpes físicos, ataques espirituais e habilidades únicas inspiradas no anime, com lutadores como Yusuke, Hiei, Kurama e Toguro. O jogo conta com modos versus, batalhas em equipe e torneios, além de cenários amplos e ótima trilha sonora.\r\n\r\nAté hoje é considerado um dos melhores jogos de luta do Mega Drive e um clássico entre os fãs de anime e jogos retrô.",
+  "ano": 1999,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Brasil",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "YuYu Hakusho - Sunset Fighters (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 362,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_cartucho": "37bf3d43f31d414770af022cd7e280b7",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "f1d91529d14b6ec9212b91742247c386"
 }

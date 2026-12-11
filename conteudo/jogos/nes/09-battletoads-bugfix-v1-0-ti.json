@@ -7,7 +7,11 @@
   "banner": "https://cdn2.steamgriddb.com/hero/8fe6833df81e224e08ce9be4abfa89a0.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/19eaedf0b1e5bdc01b47ecb005081a63.png",
   "console": "nes",
+  "fundoImagem": "banner",
   "_romArquivo": "09 Battletoads (U) Bugfix v1.0 Ti.nes",
   "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 0
 }

@@ -1,11 +1,34 @@
 {
-  "nome": "074 Gremlins 2 - The New Batch",
+  "nome": "Gremlins 2 : The New Batch",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/074%20Gremlins%202%20-%20The%20New%20Batch%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gremlins-2-the-new-batch--capa-b326a8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gremlins-2-the-new-batch--banner-437c64.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gremlins-2-the-new-batch--logo-ad766d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gremlins-2-the-new-batch--previa-3aa3f3.png",
+  "descricao": "Como Gizmo, você deve chegar ao Gremlin Control Center para acabar com eles. Este é um jogo de ação isométrico diferente do título Elite. Você pode ganhar itens como arco e flecha e fósforos após cada nível para ajudar. A loja do Sr. Wing também contém muitas guloseimas, então cuidado com a porta que aparece magicamente. Os riscos incluem aranhas, fios eletrificados, riscos montados no solo e um chefe no final de cada nível.",
+  "ano": 1990,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "074 Gremlins 2 - The New Batch (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1300,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "b326a8d464aca2fcb2c4c5eed1a40bde",
+  "_ssMd5_logo": "ad766db300c77f62b70064597b54f286",
+  "_ssMd5_banner": "437c64a817b50c90094634c105e561d3",
+  "_ssMd5_previa": "3aa3f39a4f5e1f718d46fef5da046a21",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "8c6b900b5663e0252f3360a665bd6f18",
+  "_ssMd5_caixa3d": "e1eac7be2c77a611b0d7d66af85bec74"
 }

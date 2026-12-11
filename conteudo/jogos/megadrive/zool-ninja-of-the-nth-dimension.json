@@ -1,16 +1,44 @@
 {
-  "nome": "Zool - Ninja of the Nth Dimension",
+  "nome": "Zool : Ninja of the “Nth” Dimension",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zool%20-%20Ninja%20of%20the%20Nth%20Dimension%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zool%20-%20Ninja%20of%20the%20Nth%20Dimension%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/bf308d5f9825dd785eb773a14b9f17c5.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zool-ninja-of-the-nth-dimension--capa-a1a775.png",
   "banner": "https://cdn2.steamgriddb.com/hero/89a26a363b87a87ac6a94277e841b7f4.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e72f549e59cd75ee9cf71230947471d8.png",
+  "descricao": "Seu nome é Zool. Ele é um ninja da dimensão 2345. Neste jogo de plataforma, você pode correr, pular, escalar paredes e atirar nos inimigos. Nos níveis também estão alguns power-ups para o Zool. Há corações que recuperam vida, bombas inteligentes, escudos, habilidades de salto mais poderosas e um gêmeo do Zool. Este gêmeo faz todos os seus movimentos alguns segundos depois de você. Nas opções você pode alterar a dificuldade, a velocidade do jogo, os continues e a música de fundo (Rock ou Funk).",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Zool - Ninja of the Nth Dimension (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 346,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "a1a7758e0ce9a37467c3239934701a7e",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "2415a6801d6641027b92fe054b1b1c0c",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "e45d3c289d0150bd0a5891bbbea4cc5a",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zool-ninja-of-the-nth-dimension--cartucho-us-8cc810.png"
+  },
+  "_ssMd5_cartucho_us": "8cc810d396a9df870fea77c6d8da46ad",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zool-ninja-of-the-nth-dimension--caixa3d-us-56befa.png"
+  },
+  "_ssMd5_caixa3d_us": "56befa48a185537c8dea7bcf0d3d3091"
 }

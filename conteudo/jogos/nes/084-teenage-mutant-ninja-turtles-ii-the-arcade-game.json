@@ -1,11 +1,34 @@
 {
-  "nome": "084 Teenage Mutant Ninja Turtles II - The Arcade Game",
+  "nome": "Teenage Mutant Ninja Turtles II : The Arcade Game",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/084%20Teenage%20Mutant%20Ninja%20Turtles%20II%20-%20The%20Arcade%20Game%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--teenage-mutant-ninja-turtles-ii-the-arcade-game--capa-61bce3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--teenage-mutant-ninja-turtles-ii-the-arcade-game--banner-959f55.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--teenage-mutant-ninja-turtles-ii-the-arcade-game--logo-59f8c0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--teenage-mutant-ninja-turtles-ii-the-arcade-game--previa-edcfab.png",
+  "descricao": "April O'Neil, a amiga repórter das Tartarugas Ninja, é sequestrada pelo vilão Destruidor e seus dois capangas, Bebop e Rocksteady. As quatro tartarugas ninjas: Rafael, Michelangelo, Donatello e Leonardo abrem caminho por hordas de soldados de infantaria para resgatar April. Eles enfrentam inimigos conhecidos, como o cientista louco Baxter Stockman, o general Traag de Dimension X e o cérebro alienígena do mal Krang, até o confronto final com o próprio Destruidor.\r\n\r\nTeenage Mutant Ninja Turtles: The Arcade Game é portado do popular jogo de arcade feito pela Konami durante o auge da popularidade da série de desenhos animados. Dependendo da versão do jogo, até dois, três ou quatro jogadores podem participar da ação. O jogo parece como um Double Dragon simplificado. Enquanto a maioria dos inimigos padrão do Foot Soldier são facilmente despachados, alguns atacam com facas ou armas de raios e, portanto, são mais perigosos. No final de cada nível, os jogadores encontram um chefe (ou, em certos casos, dois chefes trabalhando em conjunto, como Bebop e Rocksteady).",
+  "ano": 1990,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "084 Teenage Mutant Ninja Turtles II - The Arcade Game (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1296,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "61bce3a51d8a3ef6fef4994af017845e",
+  "_ssMd5_logo": "59f8c04bf2b6ed7626312da6dfe2b7e8",
+  "_ssMd5_previa": "edcfab461bf5592584034c1a4aa846d3",
+  "_ssMd5_banner": "959f55b39678301737e531ca560ed93e",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "a3fd589ee0027e14485e7511849beb78",
+  "_ssMd5_caixa3d": "cb907df6c955d2a06a41c5cb7064f242"
 }

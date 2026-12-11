@@ -3,13 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/WWF%20Royal%20Rumble%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1c0e506be5c77b19edc01428d0a5d752.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--wwf-royal-rumble--capa-abda24.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f3836388d3b8805f3672383c3559a912.png",
   "logo": "https://cdn2.steamgriddb.com/logo/912128f324fd3ea3f5d9cb517b4d9001.png",
+  "descricao": "Baseado no programa televisivo WWF Royal Rumble, você vai encarnar os maiores lutadores de luta livre do mundo e vai precisar subir no ringue para manter sua hegemonia. Até dois jogadores poderão disputar simultaneamente lutas em duplas ou no modo versus. São dez níveis de dificuldade e diversos modos de jogo para escolher. A jogabilidade envolve chutes, socos e golpes de wrestling com o uso das cordas e agarrões, sendo possível usar objetos fora do ringue no combate. A missão é finalizar o adversário, obrigando o juiz a bater três vezes no ringue para encerrar a luta.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Combate"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "WWF Royal Rumble (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 454,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "abda2406ae0ba2350deb765b58bf7d11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "bc7fdc4317acbf383bc389fda55d52e4",
+  "_ssMd5_caixa3d": "2951b0a1eed515e553e4b461b1105ef7"
 }

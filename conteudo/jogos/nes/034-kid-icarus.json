@@ -1,11 +1,34 @@
 {
-  "nome": "034 Kid Icarus",
+  "nome": "Kid Icarus",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/034%20Kid%20Icarus%20(USA%2C%20Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-icarus--capa-c4fea7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-icarus--banner-2b3a93.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-icarus--logo-e0f502.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-icarus--previa-616c8b.png",
+  "descricao": "Longe, na pacífica Terra dos Anjos, vivia um jovem guerreiro anjo chamado Pit, que recebeu a tarefa de derrotar a monstruosa Medusa, que deseja destruir a Terra dos Anjos e todas as pessoas, e ela começou sequestrando Palutena, a Princesa dos Anjos. Terra.\r\n\r\nYoung Pit deve resgatar a princesa e restaurar a paz na Terra dos Anjos. Ele viajará das cavernas profundas do submundo ao palácio de Medusa no céu em sua jornada, e monstros mortais o atacarão a cada passo do caminho. Mas ele tem o poder dos deuses ao seu lado! Um poderoso arco e flecha, Water of Life e Angel Feathers ajudarão Pit em sua missão de destruir Medusa e salvar a princesa!",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "034 Kid Icarus (USA, Europe).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1276,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "c4fea75d1010bac8d1208314ef72feb2",
+  "_ssMd5_logo": "e0f502390aa406985d2e94ff919321c8",
+  "_ssMd5_previa": "616c8b49f78f3f022929fc612e5b707d",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_banner": "2b3a933d3d725cd1910dab2555330e4b",
+  "_ssMd5_cartucho": "7c76eff59ff2b83f97ebbde216aa867f",
+  "_ssMd5_caixa3d": "ae64d80512ba21061f96efeb7244f2d4"
 }

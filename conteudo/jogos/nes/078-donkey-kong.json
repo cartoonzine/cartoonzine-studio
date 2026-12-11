@@ -1,10 +1,34 @@
 {
-  "nome": "078 Donkey Kong",
+  "nome": "Donkey Kong",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/078%20Donkey%20Kong%20(U)%20(PRG1)%20%5B!%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong--capa-867202.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong--banner-4ae444.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong--logo-299727.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong--previa-c4a2ae.png",
+  "descricao": "Donkey Kong não foi apenas o primeiro grande sucesso da Nintendo, mas marcou a introdução de dois de seus mascotes mais populares: Mario (originalmente &quot;Jumpman&quot;) e Donkey Kong.\r\n\r\nDonkey Kong é um jogo de ação de plataforma onde Mario escala quatro diferentes níveis industriais em uma tentativa de salvar a donzela em perigo, Pauline, do grande macaco antes que o tempo se esgote.\r\n\r\nAo longo do caminho, Mario deve se esquivar de um fluxo constante de barris, bolas de fogo &quot;vivas&quot; e molas. Embora não seja tão poderoso como em outros jogos futuros, Mario pode encontrar um martelo que lhe permite, por um período limitado de tempo, destruir os barris e bolas de fogo. Além disso, Mario também pode encontrar o chapéu, a bolsa e o guarda-chuva de Pauline para pontos adicionais.\r\n\r\nDonkey Kong também é notável por ser uma das primeiras narrativas completas em forma de videogame, contadas através de cenas simples que avançam a história.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Mundial",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "078 Donkey Kong (U) (PRG1) [!].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1306,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "8672027effc60b6fd1e12e57d51a4882",
+  "_ssMd5_logo": "299727d09486fbc0e8c4dce6e61ddeca",
+  "_ssMd5_banner": "4ae444bf1c76d37d73c87f81d4a54787",
+  "_ssMd5_previa": "c4a2ae814c45eebf1efad44841b65d90",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "3040a44114cba84e795ee3b1736b18d0",
+  "_ssMd5_caixa3d": "8b3ef798f6a168bcd8c7f786a200713a"
 }

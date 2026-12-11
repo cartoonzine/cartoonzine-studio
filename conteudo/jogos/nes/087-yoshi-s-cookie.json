@@ -1,13 +1,34 @@
 {
-  "nome": "087 Yoshi's Cookie",
+  "nome": "Yoshi's Cookie",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/087%20Yoshi's%20Cookie%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a99278378b3916de6fb4a82db127c84b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/f024cb7f6d25f950416a23b64a6b0b72.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--yoshi-s-cookie--capa-f13691.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--yoshi-s-cookie--banner-7ec905.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--yoshi-s-cookie--logo-3a29a4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--yoshi-s-cookie--previa-527901.png",
+  "descricao": "O Yoshi's Cookie é um jogo de quebra-cabeça rápido que pode ser apreciado por todos, pois é fácil de jogar, mas difícil de completar. Para jogar, você move os cookies colocados aleatoriamente em linhas e colunas de cookies com padrões semelhantes. Quando você monta com êxito uma linha ou coluna dos mesmos cookies, a linha desaparece e você pode começar em uma nova linha ou coluna. O cookie &quot;Yoshi&quot; é muito especial nos jogos de 1 e 2 jogadores. Como o Yoshi Cookie é a chave para os dois jogos, você deve usá-lo com sabedoria.",
+  "ano": 1993,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "087 Yoshi's Cookie (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1334,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "f13691ca897d31c75d6c157def399b35",
+  "_ssMd5_logo": "3a29a4086e766f38fbc21ea7ebd56793",
+  "_ssMd5_banner": "7ec90533bd20096f77beff4ed7a15427",
+  "_ssMd5_previa": "527901c5f73ef84c0fbc9de248a1e21a",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "2020edca1c89bf803a4f7edcc1670b66",
+  "_ssMd5_caixa3d": "96f525077bf5d1057529821295287925"
 }

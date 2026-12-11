@@ -3,13 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zany%20Golf%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f9eb1f741cfeff5a436fb1bfbaae48d7.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zany-golf--capa-497900.png",
   "banner": "https://cdn2.steamgriddb.com/hero/c4452e685133c1f4bb3b7057a7d0d9e9.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/6d4ebfdb52db429afb2fd8292bde3281.png",
+  "descricao": "O golfe é conhecido por ser um esporte de muita concentração, punhos fortes e boa mira. Pois Zany Golf requer tudo isso e mais uma boa dose de humor! Faça a sua bola passar por entre as pás de um moinho em movimento. Recolha os ingredientes de um sanduíche com suas tacadas. Acerte a entrada de um castelo no alto da colina. E cuidado, pois em uma certa altura você terá que lançar a bola de um formigueiro! Não fique fora desta. Se você já conhece este incrível esporte, eis a oportunidade de praticá-lo de uma maneira bem diferente. Se não conhece, será divertido iniciar-se em Zany Golf!",
+  "ano": 1990,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Zany Golf (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1242,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "497900f84f199a2df38e63678102c3e7",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "12f468169816bf5ea702f5655ca978db",
+  "_ssMd5_caixa3d": "76f69265b1741fa8624bb769742b1fcf"
 }

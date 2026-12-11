@@ -1,12 +1,33 @@
 {
-  "nome": "Wrestleball",
+  "nome": "Powerball",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wrestleball%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--powerball--capa-53696b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--powerball--previa-5fe483.png",
+  "descricao": "Powerball é um jogo para Mega Drive lançado em 1991 pela Namco Hometek. Ele foi relançado para o Virtual Console na América do Norte por um custo de 800 Wii Points[1]. Esta versão é virtualmente idêntica à versão original.",
+  "ano": 1991,
+  "generos": [
+    "Esporte",
+    "Esporte / Rugby"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Wrestleball (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 544,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "53696b3889c0e9a6b86b40e7ba72215f",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "5fe48301b37b210097e1268918a9d79b",
+  "_ssMd5_cartucho": "f952bc3ed12ce81108d1516b72263d93",
+  "_ssMd5_caixa3d": "88f5ab80556d399b30b8467e57149e01"
 }

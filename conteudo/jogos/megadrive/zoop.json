@@ -4,13 +4,41 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zoop%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zoop%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/88ed13b263de9903031411b6cdfbad80.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zoop--capa-a701ca.png",
   "banner": "https://cdn2.steamgriddb.com/hero/c751f1edd12f09b3cefe86cd7d2e6e76.png",
   "logo": "https://cdn2.steamgriddb.com/logo/cf5ec7112629523c2f4222bdbbee7340.png",
+  "descricao": "Zoop vai exigir do jogador raciocínio rápido e agilidade nos dedos. Você controla uma seta dentro de um quadrado no centro da tela. As peças começarão a vir em sua direção pelas quatro extremidades da tela, mas elas possuem coloração diferente e você só poderá acertar aquelas que estiverem com a mesma cor que você. É possível acertar peças para mudar a sua cor e, assim, planejar rapidamente o próximo ataque para impedir que elas invadam o seu espaço.",
+  "ano": 1995,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Zoop (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 502,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "a701ca05f83ef1e402c3d72fe4069042",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "eb3f093102c2acdd3f3aa32384576eeb",
+  "_ssMd5_caixa3d": "28ae615136f87f8b6f7e95d624899387",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zoop--cartucho-us-b9f97e.png"
+  },
+  "_ssMd5_cartucho_us": "b9f97e02ef3ff6fb3171639fbf3e80d9",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zoop--caixa3d-us-f8efd9.png"
+  },
+  "_ssMd5_caixa3d_us": "f8efd9f3501a9aa6cf4ff99c8c799afe"
 }

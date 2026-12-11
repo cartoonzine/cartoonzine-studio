@@ -1,11 +1,34 @@
 {
-  "nome": "036 Joy Mech Fight",
+  "nome": "Joy Mech Fight",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/036%20Joy%20Mech%20Fight%20(J)%20%5BT%2BEng100%25_AlanMidas%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--joy-mech-fight--capa-109b7a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--joy-mech-fight--banner-d60f67.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--joy-mech-fight--logo-a64e29.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--joy-mech-fight--previa-21803c.png",
+  "descricao": "O cientista maligno Warunachi hackeou todos os robôs pacíficos do Japão e agora planeja lançar um ataque para dominar o mundo como nunca antes visto. Felizmente, seu antigo parceiro, Dr. Eamon, conseguiu salvar um robô do controle e o programou para derrotar os outros robôs e frustrar os planos do terrível Dr. Warunachi.\r\n\r\nJoy Mecha Fight é um jogo de luta 2D de um contra um, em que você controla um robô e tenta derrotar o oponente com ataques básicos e especiais, acionados por movimentos específicos no controle. Cada robô é composto por seis segmentos flutuantes: cabeça, torso e membros, que ficam suspensos formando um formato humanoide básico.\r\n\r\nO jogo oferece modos história, luta instantânea e Versus. No modo história, você começa com o robô Sukapon e, à medida que derrota outros robôs, eles se tornam disponíveis para seleção, com todos os movimentos explicados em tutoriais antes da luta, caso o jogador deseje.",
+  "ano": 1993,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "036 Joy Mech Fight (J) [T+Eng100%_AlanMidas].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 18791,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "109b7a7cad8b6b9021913e412d2e0029",
+  "_ssMd5_previa": "21803ce9b55e55a366c19c9589cd19ee",
+  "_ssMd5_banner": "d60f67dd39e95eccaa57ea55027c19c2",
+  "_ssMd5_logo": "a64e2939e49aa2ac2bf4dbcf71bc0535",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "59bfe8f30c9cf08a54fdc4004f96b758",
+  "_ssMd5_caixa3d": "02ea53484fcf16cfc5328ced45e44571"
 }

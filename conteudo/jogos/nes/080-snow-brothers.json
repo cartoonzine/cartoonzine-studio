@@ -1,11 +1,34 @@
 {
-  "nome": "080 Snow Brothers",
+  "nome": "Snow Brothers",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/080%20Snow%20Brothers%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--snow-brothers--capa-59e078.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--snow-brothers--banner-72bfef.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--snow-brothers--logo-b98a5e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--snow-brothers--previa-7c1efc.png",
+  "descricao": "Nick e Tom são dois príncipes vivendo o sonho com duas lindas princesas. Quando de repente o maligno rei Scorch congela o príncipe Nick e Tom e sequestra as princesas. Agora Nick e Tom se encontram com habilidades que lidam com neve e gelo. Esses dois irmãos da neve precisarão caçar o maligno rei Scorch e resgatar as princesas.\r\n\r\nSnow Bros. é um jogo de plataforma de tela fixa, onde os jogadores devem derrotar todos os inimigos em cada nível (tela), 50 no total. Os Snow Bros usam a neve como arma, jogando-a nos inimigos para atordoá-los. Quando muita neve é jogada em um inimigo, ela fica coberta de rajadas e incapaz de se mover. Estes podem ser enrolados em bolas de neve gigantes e empurrados ou chutados contra outros inimigos. Se deixados sozinhos, os inimigos eventualmente descongelam e ficam com raiva do jogador. As bolas de neve cheias do inimigo são uma arma muito mais forte que o punhado regular de neve e são a única arma eficaz que Nick e Tom têm contra os chefes.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "080 Snow Brothers (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1719,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "59e078252a2bfebef6b7b2ab8a146db2",
+  "_ssMd5_logo": "b98a5ee35f78c56eeba51b8812f85015",
+  "_ssMd5_banner": "72bfef5eac5cda3abaa06fc493a20af1",
+  "_ssMd5_previa": "7c1efcc6924a762acc2fcd907bf96f6a",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "f0669ad57c04d41833523acde15080e6",
+  "_ssMd5_caixa3d": "7f4e49cf0353fffacdb4ac742d4afb6a"
 }

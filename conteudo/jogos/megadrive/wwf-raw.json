@@ -1,15 +1,34 @@
 {
-  "nome": "WWF RAW",
+  "nome": "WWF Raw",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/WWF%20RAW%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/cc0a8e1f821ce046a92093c6a7b2e1b6.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--wwf-raw--capa-3ef7ad.png",
   "banner": "https://cdn2.steamgriddb.com/hero/186d8b0f2a6dda05159eeb269c72c49e.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/d9b320207265bfe1bc49728cf81bb9b0.png",
+  "descricao": "As maiores estrelas da luta livre americana estão presentes nessa versão especial. Você poderá subir ao ringue e lutar contra outros três amigos em disputas frenéticas. O jogador consegue aplicar socos, chutes e se movimentar no ringue usando as cordas para aplicar golpes especiais usando todo o tipo de artifício dentro e fora do tablado. Fora do ringue tem diversos objetos que podem ser usados como arma, assim como no programa de TV. O jogo conta com atributos de todos os 24 lutadores pertencentes à organização e traz também diversas movimentações de finalização inéditas.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Combate"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "WWF RAW (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 399,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "3ef7ad009ddce00e8a8cbbcd9b556823",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "00466968b416368484c9fc1479dd4db0",
+  "_ssMd5_caixa3d": "aae4f6ca64b739696ce47f2d5c975a7c"
 }

@@ -1,11 +1,34 @@
 {
-  "nome": "048 Teenage Mutant Ninja Turtles III - The Manhattan Project",
+  "nome": "Teenage Mutant Ninja Turtles III : The Manhattan Project",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/048%20Teenage%20Mutant%20Ninja%20Turtles%20III%20-%20The%20Manhattan%20Project%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--teenage-mutant-ninja-turtles-iii-the-manhattan-project--capa-85f449.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--teenage-mutant-ninja-turtles-iii-the-manhattan-project--banner-edb60b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--teenage-mutant-ninja-turtles-iii-the-manhattan-project--logo-c4d094.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--teenage-mutant-ninja-turtles-iii-the-manhattan-project--previa-fdfaf4.png",
+  "descricao": "Este foi o último jogo de Tartarugas Ninja para a NES. Ele seguiu o aclamado Turtles II mais de um ano depois e, ao contrário de seu antecessor, não tem um equivalente no Arcade.\r\n\r\nO terceiro jogo da série é basicamente o mesmo que o segundo. A história e os estágios são diferentes, é claro, mas isso realmente não importa. Escolha sua tartaruga favorita e mate o maior número possível de soldados do Foot Clan, lute contra os chefes e alcance Shredder em um jogo no estilo Double Dragon.\r\n\r\nOs gráficos e jogabilidade foram melhorados. E, se a escolha da tartaruga dependesse apenas do gosto pessoal no segundo jogo (como eram iguais, em cores diferentes), nesse terceiro episódio, eles ganharam movimentos especiais individuais.",
+  "ano": 1992,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "048 Teenage Mutant Ninja Turtles III - The Manhattan Project (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1347,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "85f4497c14b0a44bd48b9248a215eb04",
+  "_ssMd5_logo": "c4d0943408569aa7e74613b879c3c626",
+  "_ssMd5_banner": "edb60b122219c016dc50c81d1f650d1d",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "fdfaf4bbf0d1f3d0c509de6a1c755c5e",
+  "_ssMd5_cartucho": "70d819dfcac6d848868773b98ff5d702",
+  "_ssMd5_caixa3d": "506b77b305a149d6209e5d75aac0b27c"
 }

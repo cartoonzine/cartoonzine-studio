@@ -1,14 +1,34 @@
 {
-  "nome": "09 Adventure Island II",
+  "nome": "Adventure Island II",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Platformers%20-%20Cygnus%20Destroyer%20(YouTube)/09%20Adventure%20Island%20II%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/af6ff3739e3b2d2d06a3ef48f50eb386.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/8fe6833df81e224e08ce9be4abfa89a0.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/19eaedf0b1e5bdc01b47ecb005081a63.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--adventure-island-ii--capa-3e4237.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--adventure-island-ii--banner-ba8cf4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--adventure-island-ii--logo-14a2d1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--adventure-island-ii--previa-1106cb.png",
+  "descricao": "Em Adventure Island II, o jogador assume o papel de Master Higgins, que tem que salvar sua garota de alienígenas que também querem dominar a Terra. Os elementos básicos do jogo são os mesmos do seu antecessor: Master Higgins percorre os níveis enquanto luta contra vários inimigos. Ser atingido uma vez resulta em sua morte, a menos que ele esteja carregando um dos vários power-ups, por ex. armas ou um skate que melhora sua velocidade. Ele também precisa coletar comida para encher a barra de fome que vai diminuindo durante o jogo. Quando chega a zero, o herói morre.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "09 Adventure Island II (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1436,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "3e4237c756694ca065fe502382e6f077",
+  "_ssMd5_logo": "14a2d13f975f110fcf1824a868ce9f09",
+  "_ssMd5_banner": "ba8cf4eefefc85360337c53a56610d45",
+  "_ssMd5_previa": "1106cb42148c861113d7fd3ef3bb779b",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "e7ec0e5c376488ff20d51e3cbb5681cf",
+  "_ssMd5_caixa3d": "ad20e173c858b52a6c8d6b5fd0da8258"
 }

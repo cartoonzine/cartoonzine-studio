@@ -1,12 +1,34 @@
 {
-  "nome": "027 StarTropics",
+  "nome": "StarTropics",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/027%20StarTropics%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/449d2a48910b131dfe0b249afb2051ff.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--startropics--capa-485d2d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--startropics--banner-4ed2f1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--startropics--logo-d02506.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--startropics--previa-cf2fd9.png",
+  "descricao": "No StarTropics, você faz o papel de Michael Jones. O tio de Mike (Dr. Jones, um famoso arqueólogo) está em C-Island procurando por algumas ruínas perdidas e convidou Mike a visitá-lo. No entanto, logo após chegar à ilha, Mike descobre com o chefe Coralcola que o Dr. Jones foi sequestrado recentemente! Agora, cabe a Mike localizar o Dr. Jones e descobrir por que ele foi sequestrado. StarTropics é uma combinação de um jogo de aventura e ação jogado do ponto de vista aéreo. Começando com apenas um ioiô da ilha, Mike precisará procurar o Dr. Jones na ilha. Os aldeões podem oferecer algumas pistas, existem muitos inimigos perigosos a serem derrotados e, ao longo do caminho, há uma variedade de novas armas e outros itens a serem encontrados, que ajudarão Mike em sua missão. O cartucho usa um backup de bateria para permitir que os jogos sejam salvos.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "027 StarTropics (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1539,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "485d2de3438d4cff39e518ff4de1c161",
+  "_ssMd5_logo": "d02506f49bbd32142a0af3ae01cb096e",
+  "_ssMd5_previa": "cf2fd90eb296bee2192dd0248455c15d",
+  "_ssMd5_banner": "4ed2f1845696d00ad4c7b43fbf2483ba",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "d2460a6706dd718f4a1dffc1fdb0eae0",
+  "_ssMd5_caixa3d": "8df555054ee03e25bd7e6c4c9713fb86"
 }

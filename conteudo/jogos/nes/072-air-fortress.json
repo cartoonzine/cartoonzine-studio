@@ -1,11 +1,35 @@
 {
-  "nome": "072 Air Fortress",
+  "nome": "Air Fortress",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/072%20Air%20Fortress%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--air-fortress--capa-6a095a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--air-fortress--banner-623bc0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--air-fortress--logo-d8beb9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--air-fortress--previa-1ef5f2.png",
+  "descricao": "A Federação de Poderes Intergalácticos está ameaçada por gigantescas naves espaciais da fortaleza que subitamente apareceram e destruíram a civilização próxima. Quando as táticas de defesa convencionais falham, a Federação procura encontrar uma pessoa especialmente selecionada, Hal Bailman, e equipá-lo com um &quot;Navio de Luz&quot; especial. Sua missão será voar pelas defesas das oito fortalezas aéreas conhecidas e atracar na câmara. Então ele deve viajar pela fortaleza apenas com um traje espacial para encontrar e destruir o núcleo central. Uma vez que o núcleo central é destruído, Hal deve encontrar rapidamente o navio de emergência e escapar antes que a fortaleza exploda.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "072 Air Fortress (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1427,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "6a095aba60dd170483b88298e4caf794",
+  "_ssMd5_logo": "d8beb9ab746bf80444feb267ff4aa4bc",
+  "_ssMd5_banner": "623bc03dda383039b5efa4beb6fec97f",
+  "_ssMd5_previa": "1ef5f2a873351415ebf8975cc150fa9e",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "0ab436c85414b02c924b1b696617f7fc",
+  "_ssMd5_caixa3d": "48a1616a85f6cdfe39c951084932a805"
 }

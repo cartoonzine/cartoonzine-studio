@@ -1,11 +1,34 @@
 {
-  "nome": "075 Shadowgate",
+  "nome": "Shadowgate",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/075%20Shadowgate%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--shadowgate--capa-983b7e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--shadowgate--banner-558c88.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--shadowgate--logo-9502a8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--shadowgate--previa-f43da9.png",
+  "descricao": "Usando a mesma interface gráfica que Deja Vu, Shadowgate é um jogo de aventura ambientado em um mundo de fantasia. Os jogadores tomam o papel de um aventureiro enviado ao antigo castelo de Shadowgate em uma missão para encontrar um artefato místico conhecido como Cajado das Eras e impedem o malvado Lorde Warlock de convocar um terrível demônio conhecido como Behemoth. No entanto, Shadowgate ficou infestado com os servos demoníacos do Lorde Warlock, sem mencionar as armadilhas ainda funcionais do castelo.",
+  "ano": 1989,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "075 Shadowgate (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1292,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "983b7ef9c318c1f0ab1f933db91d07c7",
+  "_ssMd5_logo": "9502a80f2e3d63a9730a7202ef6d0c15",
+  "_ssMd5_previa": "f43da9b67bef91a51cd6c5ccfe67e52c",
+  "_ssMd5_banner": "558c88dc452aeb89c98f9f4c88c76fcd",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "cbdede4e3fec2570b06a040ba79a190d",
+  "_ssMd5_caixa3d": "d1b0024fa87da63931c9701cb7cb8f37"
 }

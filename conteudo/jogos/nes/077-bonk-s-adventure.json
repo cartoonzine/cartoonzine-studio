@@ -1,11 +1,34 @@
 {
-  "nome": "077 Bonk's Adventure",
+  "nome": "Bonk's Adventure",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/077%20Bonk's%20Adventure%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--bonk-s-adventure--capa-682ce1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--bonk-s-adventure--banner-ade494.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--bonk-s-adventure--logo-307663.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--bonk-s-adventure--previa-d94663.png",
+  "descricao": "Jogo de plataforma pré-histórico onde você está no controle de um bebê e tem que guiá-lo através dos níveis, evitando todo tipo de coisas estranhas.\n\nO jogo é muito parecido com qualquer outro jogo de plataforma que você já jogou, mas possui características próprias, como a capacidade de escalar paredes verticais com os dentes e fazer um mergulho na cabeça de um salto. Os power-ups vêm na forma de pedaços de carne e proporcionam velocidade e invulnerabilidade extras nas fases posteriores.\n\nSe você já jogou chuck rock, sabe o que esperar disso, um jogo de plataforma padrão com um tema pré-histórico.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "077 Bonk's Adventure (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1781,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "682ce12bcfff0624845125c859768f97",
+  "_ssMd5_logo": "307663124301c6016187f1f32b428623",
+  "_ssMd5_banner": "ade4943061b614c3889cadd75b890939",
+  "_ssMd5_previa": "d94663ddf9889cf9fbab15b11844eb03",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "2eb841c1f7b39af08ef746e48716f218",
+  "_ssMd5_caixa3d": "f6eb8b7d8cc6629239c1890af5d7933e"
 }

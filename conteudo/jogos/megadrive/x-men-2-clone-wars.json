@@ -1,16 +1,33 @@
 {
-  "nome": "X-Men 2 - Clone Wars",
+  "nome": "X-Men 2 : Clone Wars",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/X-Men%202%20-%20Clone%20Wars%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/069d8406c177865d545b9a143bb23abb.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--x-men-2-clone-wars--capa-a2724c.png",
   "banner": "https://cdn2.steamgriddb.com/hero/53f5040ad7f51d37a525e86c91241235.png",
   "logo": "https://cdn2.steamgriddb.com/logo/8bb30d678ae46c02570c83038ef64980.png",
+  "descricao": "O mal veio do espaço. Um vírus tecnológico alienígena - o Phalanx - invadiu a Terra e pretende dominá-la. Mas antes de tudo, precisa eliminar os X-Men, os únicos capazes de detê-lo. Phalanx é tão perigoso e perverso que criou clones dos X-Men a partir de amostras genéticas do DNA desses heróis. Desta vez, os X-Men terão que enfrentar seus piores inimigos: eles mesmos! Escolha entre: Ciclope e seus raios ópticos; Wolverine e seu incrível esqueleto e garras de adamantium; Fera e sua agilidade e força descomunal; Gambit e suas cartas explosivas e muitos outros. E pela primeira vez, você poderá jogar como o Magneto que juntou-se aos X-Men para destruir Phalanx. Mostre que você também pode fazer parte dos X-Men.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "X-Men 2 - Clone Wars (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 59,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "a2724c0d4e567292c0777fbe0cf2427b",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "11bfbbe9e7bfb759807f39b035e35bbd",
+  "_ssMd5_caixa3d": "902ba4ad8e5a94639368d145287f860c"
 }

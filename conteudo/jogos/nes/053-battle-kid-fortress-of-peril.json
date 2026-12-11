@@ -1,10 +1,34 @@
 {
-  "nome": "053 Battle Kid - Fortress of Peril",
+  "nome": "Battle Kid : Fortress Of Peril",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/053%20Battle%20Kid%20-%20Fortress%20of%20Peril%20(PD).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--battle-kid-fortress-of-peril--capa-faa5dc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--battle-kid-fortress-of-peril--banner-15c562.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--battle-kid-fortress-of-peril--logo-248fb5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--battle-kid-fortress-of-peril--previa-d6392f.png",
+  "descricao": "Battle Kid é um homebrew desenvolvido pela Sivak Games que mistura os conceitos de I Wanna Be The Guy (para o design do herói e sua arma e para a mecânica de Die and Retry) e Mega Man (para as lutas de cada chefe). O herói morre assim que é atingido, mas há intermináveis ​​&quot;continuações&quot;. Existem 500 quartos, 30 tipos de inimigos diferentes e várias opções de dificuldade.",
+  "ano": 2010,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "053 Battle Kid - Fortress of Peril (PD).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 143218,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "faa5dc3e02e7f1ef4ad5ab7336a9dc71",
+  "_ssMd5_logo": "248fb5089122993358b6ba3b60cf679b",
+  "_ssMd5_banner": "15c56274964a5bde2ff1b8ffcf866c99",
+  "_ssMd5_previa": "d6392fa8a8c3b29ac39e9c9899978bb4",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "930b79884c6c32a5cf56474cfedb9e63",
+  "_ssMd5_caixa3d": "ba6bfd717d5172b00fac87ada1876b1e"
 }

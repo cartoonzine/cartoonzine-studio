@@ -1,11 +1,34 @@
 {
-  "nome": "029 Ufouria - The Saga",
+  "nome": "U-four-ia - The Saga",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/029%20Ufouria%20-%20The%20Saga%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--u-four-ia-the-saga--capa-75ba5f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--u-four-ia-the-saga--banner-c6521e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--u-four-ia-the-saga--logo-2d4a5d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--u-four-ia-the-saga--previa-093845.png",
+  "descricao": "Ufouria é um videogame de aventura de plataforma (rolagem lateral). Você começa a jogar como Hebereke (Bop Louie nas regiões PAL), um pinguim (embora na versão PAL ele seja mais humanóide e se pareça com o Marshmallow Stay-Puft), e deve explorar o mundo em que você e três outros amigos caíram. Ao encontrar os novos personagens, você deve combatê-los para recuperá-los. Depois de recuperar todos os outros três personagens, você estará procurando por Temple Keys, que o levará de volta ao seu mundo natal, Ufouria.",
+  "ano": 1992,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "029 Ufouria - The Saga (Europe).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1600,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "75ba5f5397c048c6c398fd25e4eb949e",
+  "_ssMd5_logo": "2d4a5d53c8c68a44dff691ff676a7418",
+  "_ssMd5_banner": "c6521e8e5c3b1dde2e6352d220ac93a4",
+  "_ssMd5_previa": "09384552d7f4cf0d3c1e1007295c508f",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "c5e6566fb36be3809c477884478ef965",
+  "_ssMd5_caixa3d": "2e09013097e70279638377e0ccfe0b23"
 }

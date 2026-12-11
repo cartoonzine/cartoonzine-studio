@@ -1,10 +1,34 @@
 {
-  "nome": "076 Super Mario World",
+  "nome": "Super Mario World",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/076%20Super%20Mario%20World%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-world--capa-a8de96.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-world--banner-d9e632.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-world--logo-b4c56e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-world--previa-672924.png",
+  "descricao": "Super Mario World é um port bootleg do título de lançamento SNES de mesmo nome, desenvolvido pela Hummer Team e lançado em 1995. Este é um dos exemplos mais conhecidos de portos piratas para o NES, pois comparativamente consegue reter a maioria dos elementos que definiram o SNES original sem sacrificar muita qualidade.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Ásia",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "076 Super Mario World (Unl).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 124553,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "a8de96d7e7c2b5703469e075aba39407",
+  "_ssMd5_logo": "b4c56e5c70dda34013bf554f59706d1c",
+  "_ssMd5_banner": "d9e632e2b1edfc973a23fe5ea313c983",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "672924cf9428b9a4046e2ac80e4dcb20",
+  "_ssMd5_cartucho": "dc7f61f15cbfd9a4741c3aa5ae3c2e75",
+  "_ssMd5_caixa3d": "992aeec8ffd82bff3548f2ed1957f45d"
 }

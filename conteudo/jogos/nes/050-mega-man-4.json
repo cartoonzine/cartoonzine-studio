@@ -1,11 +1,35 @@
 {
-  "nome": "050 Mega Man 4",
+  "nome": "Mega Man 4",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/050%20Mega%20Man%204%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man-4--capa-1f4390.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man-4--banner-4fab3a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man-4--logo-9aee68.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man-4--previa-4659b6.png",
+  "descricao": "Em Mega Man 4, o Dr. Wily é declarado como tendo sido morto pela explosão de Gamma. Um ano se passa e Mega, Roll e Dr. Light estão vivendo em paz. Mas logo a paz é quebrada por uma nova ameaça.\r\n\r\nUm suposto colega do Dr. Light, o misterioso Dr. Cossack, enviou oito de seus próprios Robot Masters para encontrar Mega Man, a quem Cossack culpa pelo seqüestro de sua filha. Mega Man, na esperança de limpar seu nome, sai em busca do Dr. Cossack, desta vez armado com uma arma nova e poderosa: o Mega Buster !\r\n\r\nMega Man agora deve lutar contra os novos Robots Masters e encontrar a filha de Cossack antes que seja tarde demais!\r\n\r\nOriginalmente para o NES, o Mega Man 4 também foi lançado para o PSX no Japão como a quarta edição da série Rockman Complete Works.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "050 Mega Man 4 (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1317,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "1f43904cc367654846bea0eda0795eb9",
+  "_ssMd5_logo": "9aee68793387f81968015b72ec85ccd2",
+  "_ssMd5_banner": "4fab3a2ffc447ffb5c333cb703552879",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "4659b6d0d6d7e88137cd6aefea26e75e",
+  "_ssMd5_cartucho": "799668c306327f95367212cc4984d5c0",
+  "_ssMd5_caixa3d": "15452b503741f69e031e13ced38fc987"
 }

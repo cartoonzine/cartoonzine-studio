@@ -1,11 +1,35 @@
 {
-  "nome": "061 Jackal",
+  "nome": "Jackal",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/061%20Jackal%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--jackal--capa-c441b9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--jackal--banner-28745f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--jackal--logo-3ffd5b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--jackal--previa-278399.png",
+  "descricao": "O exército inimigo capturou muitas de suas forças. Ser detido em P.O.W. acampamentos, esses soldados estão efetivamente fora da guerra ... a menos que algum tipo de operação de resgate possa ser montada. As Forças Pesadas são muito lentas e visíveis para serem úteis, mas talvez algo menor e mais leve possa chegar onde forças maiores falhariam. Um pequeno jipe, talvez dois, tripulado por cerca de 4 pessoas ... mínimo o suficiente para não representar muita perda e ainda assim adequado o suficiente para ajudar no resgate. Mas é claro que, se esses bravos homens quiserem ter sucesso E voltarem vivos; eles precisam lutar como animais ... eles precisam lutar como chacais ...",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "061 Jackal (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1550,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_logo": "3ffd5b5a96f17b882d697eb1709c04b1",
+  "_ssMd5_capa": "c441b97a3313b3c336f28a0575aceeb2",
+  "_ssMd5_previa": "278399f313c983c7df00190f6612c0ec",
+  "_ssMd5_banner": "28745fdfb3cf7c8914a699f1617bbf13",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "b2d69697d22da78f059258670c64129d",
+  "_ssMd5_caixa3d": "bc1e98e7f6d966f90191bb364c783198"
 }

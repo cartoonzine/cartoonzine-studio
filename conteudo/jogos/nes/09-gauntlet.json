@@ -1,15 +1,36 @@
 {
-  "nome": "09 Gauntlet",
+  "nome": "Gauntlet",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20GameFAQs.com/09%20Gauntlet%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20GameFAQs.com/09%20Gauntlet%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/af6ff3739e3b2d2d06a3ef48f50eb386.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/8fe6833df81e224e08ce9be4abfa89a0.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/19eaedf0b1e5bdc01b47ecb005081a63.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--gauntlet--capa-706519.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gauntlet--banner-88ba59.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--gauntlet--logo-7a2693.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gauntlet--previa-f81387.png",
+  "descricao": "Gauntlet, o hit de arcade original, é um jogo de luta onde você escolhe um personagem e deixa rasgar as hordas de inimigos que o atacam no caminho até o final do nível. Um ou dois jogadores devem percorrer 100 níveis de caos e magia.\r\n\r\nEle apresentava uma escolha de quatro personagens para jogar, cada um com armas diferentes. Thor, o Guerreiro, tem um machado de batalha, Thyra, a Valquíria, tem uma espada de perto, o Questor, o Elfo, tem seu arco de longo alcance, e Merlin, o Mago, tem raios mágicos.",
+  "ano": 1988,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "09 Gauntlet (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1412,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "7065190a1dc9c2d0b9181b0a23dd637b",
+  "_ssMd5_logo": "7a269390f6d1ccf7178b893296b57da6",
+  "_ssMd5_previa": "f81387e97276fe2353ce6274bb30e3d8",
+  "_ssMd5_banner": "88ba59b9c4dfee4ff355df90718318b4",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "03caa5a5124ccc0d31ea809b4893d26a",
+  "_ssMd5_caixa3d": "8666c7455790cf0bb8e64f6012e3c7e3"
 }

@@ -6,11 +6,28 @@
   "capa": "https://cdn2.steamgriddb.com/grid/aa0c1c360585020e8fb2d9f34fa25e7b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/32b76454dacaf2a380fe63eaa61d1ed1.png",
   "logo": "https://cdn2.steamgriddb.com/logo/bc42458049cdc2a24f25bb3af5f53c57.png",
+  "descricao": "O primeiro Xenon lançado em 1988 para os computadores europeus colocou a nave Megablaster num confronto contra os Xenites, no chamado &quot;Conflito Galáctico&quot;. Os Xenites voltaram nessa continuação colocando quatro poderosas bombas em áreas determinadas. Eles fundiram um grande animal desses locais junto às bombas, sendo necessário destruir ambos para evitar uma destruição maior. A ação acontece em cinco fases divididas em duas seções. A progressão é vertical e você possui uma barra de energia com três vidas. Você deve atirar nos inimigos para recolher dinheiro e comprar os power-ups especiais em lojas.",
+  "ano": 1992,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Xenon 2 - Megablast (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 306,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "3b5e2b257caa444306e4ef0a5eab1ea5",
+  "_ssMd5_caixa3d": "b941238c7afdb4fc63a5e1bed3b84f3b"
 }

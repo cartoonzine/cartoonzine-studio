@@ -1,11 +1,34 @@
 {
-  "nome": "068 Hi no Tori - Houou Hen - Gaou no Bouken",
+  "nome": "Hi No Tori - Gaou No Bouken",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/068%20Hi%20no%20Tori%20-%20Houou%20Hen%20-%20Gaou%20no%20Bouken%20%5BT%2BEng_S.Crusaders%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--hi-no-tori-gaou-no-bouken--capa-09da1c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--hi-no-tori-gaou-no-bouken--banner-ab210f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--hi-no-tori-gaou-no-bouken--logo-6fc4cd.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--hi-no-tori-gaou-no-bouken--previa-5a8d32.png",
+  "descricao": "Hi No Tori é um jogo de plataforma no Nes. Seu objetivo é evoluir em todos os níveis, da esquerda para a direita. Você pode atirar em seus inimigos, que depois se transformam em cubos, que você pode pegar e colocar na sua frente a qualquer momento para subir neles, fazer escadas, passar por cima de inimigos, se segurar em queda livre, etc.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "068 Hi no Tori - Houou Hen - Gaou no Bouken [T+Eng_S.Crusaders].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 71406,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "09da1c7f486727d73f8157ee2fa03c58",
+  "_ssMd5_logo": "6fc4cd15ca0c41464366570c94ecc10d",
+  "_ssMd5_banner": "ab210f7c049b6dd13640324ba3d27cc2",
+  "_ssMd5_previa": "5a8d329b9c8a649d2a8917296a812f34",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "d24c1ce595a6363bfa4f15efddf3fcb2",
+  "_ssMd5_caixa3d": "c60aca37d6d257f3ccf9e9924ff181f1"
 }

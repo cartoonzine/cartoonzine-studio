@@ -1,11 +1,35 @@
 {
-  "nome": "047 Gradius II",
+  "nome": "Gradius 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/047%20Gradius%20II%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gradius-2--capa-2698c1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gradius-2--banner-5b7867.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gradius-2--logo-e89a11.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gradius-2--previa-8e6401.png",
+  "descricao": "Gradius II é uma sequela de Gradius e Life Force, e é um shooter espacial horizontal composto por 7 níveis.\r\nComo seu antecessor, você pode coletar energia dos inimigos e escolher quais usar quando. Desta vez, este sistema foi aprimorado porque você pode escolher entre 4 seqüências de inicialização diferentes, permitindo o uso de diferentes tipos de armas contra seus inimigos. Há também a possibilidade de ganhar opções, que são bolas de fogo misteriosas que seguem sua nave espacial de perto e imitam todos os seus movimentos (incluindo tiros). Enquanto você só pode ter 2 deles em Gradius, agora você pode ter até 4 deles",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "047 Gradius II (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1662,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "2698c10c78f648353ee0132a36606c65",
+  "_ssMd5_logo": "e89a1155a16d8887b93d66f98f140460",
+  "_ssMd5_previa": "8e64016c06d87eed035758cdec84f177",
+  "_ssMd5_banner": "5b7867de3c4feb370c17a7ea33b7ea7a",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "837d4edc898d04eed84d4cad382b64e6",
+  "_ssMd5_caixa3d": "e0fa7612d11546886f801ebb9c06598a"
 }

@@ -1,11 +1,35 @@
 {
-  "nome": "090 Deja Vu",
+  "nome": "Déjà Vu",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/090%20Deja%20Vu%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--deja-vu--capa-796cd1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--deja-vu--banner-f8fecf.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--deja-vu--logo-726619.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--deja-vu--previa-9e025a.png",
+  "descricao": "Deja Vu foi o primeiro jogo produzido pela ICOM, os produtores de famosos adventures como Shadowgate e Uninvited. Suporta uso de mouse e possui uma interface com múltiplas janelas e gráficos em bitmap, numa época em que os adventures de texto de ficção eram a norma.\r\n\r\nEm Deja Vu seu personagem acorda dentro de um banheiro de um bar, sem lembrar de quem é ou o que está fazendo naquele lugar. Para piorar as coisas, logo dá as caras no andar de cima, com um corpo com três marcas de tiro. Logo percebe uma arma em seu próprio bolso com três projetis faltando. A partir daí você tem que descobrir o que aconteceu e quem você é antes que você se transforme num vegetal descerebrado. Como se já não bastasse, os policiais estão atrás de você para ter uma conversinha.\r\n\r\nEm 1991 um remake deste jogo foi lançado para Windows 3.x, trazendo melhorias no gráficos etc.",
+  "ano": 1990,
+  "generos": [
+    "Aventura",
+    "Aventura / Point and Click"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "090 Deja Vu (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1990,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "796cd15c82761bb07a9b9ccdf4d49b14",
+  "_ssMd5_logo": "7266191fc4e42692c5f617ce896756bb",
+  "_ssMd5_banner": "f8fecf4c81872e06272fe443da9407e1",
+  "_ssMd5_previa": "9e025aea8f3b576a563134e4d9bbaae3",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "03e61124ffd5730096660972a9ee6278",
+  "_ssMd5_caixa3d": "2052d3de930518585530e662982f2887"
 }

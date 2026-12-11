@@ -1,12 +1,30 @@
 {
-  "nome": "Zou! Zou! Zou! Rescue Daisakusen",
+  "nome": "Rolo to the Rescue",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zou!%20Zou!%20Zou!%20Rescue%20Daisakusen%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rolo-to-the-rescue--capa-74e839.png",
+  "descricao": "Esta é a história de Rolo... um pequeno elefantinho que foi capturado pelo Circo de McSmile's. Tirado de sua mãe ainda bebé ele foi obrigado a fazer truques no picadeiro. Mas, um dia ele felizmente conseguiu escapar. E pelo caminho Roto foi encontrando muitos outros animais enjaulados. Lembrando de como é triste ficar aprisionado, Rolo resolve ajudar seus amigos. Mas mesmo para um elefante, isso não é uma tarefa simples: Rolo terá que recuperar as chaves das jaulas, que é claro estão nas mãos do perverso McSmiley. Sua busca se dará por entre florestas, desertos, canyons e pelo mundo do circo. Por mais de 60 níveis com cavernas secretas e passagens subterrâneas Rolo irá provar que sua coragem, inteligência e garra são do tamanho de um elefante!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Zou! Zou! Zou! Rescue Daisakusen (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 226,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "74e839c218763858a688dea5db31cb23",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "43cb4939f960df9ea19b97be3a071c54",
+  "_ssMd5_caixa3d": "3c14404424d5ead717f48778dc897aaf"
 }

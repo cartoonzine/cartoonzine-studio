@@ -1,12 +1,29 @@
 {
-  "nome": "XDR - X-Dazedly-Ray",
+  "nome": "Xdr - X Dazedly Ray",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/XDR%20-%20X-Dazedly-Ray%20(JP).md"
   ],
+  "descricao": "Lançado exclusivamente no território japonês, XDR: X-Dazedly-Ray coloca o planeta Sephiroth em perigo. Anos atrás, um perigoso senhor da guerra chamado Guardia foi banido do planeta devido à sua violência extrema. Ele voltou com um exército poderoso e dominou facilmente as forças de defesa, restando à nave XDR o caminho da vitória. A progressão acontece em ação horizontal e é possível disparar tiros com o botão A, mísseis com o botão B e controlar a propulsão da nave com o botão C. É possível recolher power-ups pelo caminho para melhorar seu poder de ataque nessa guerra contra o exército de Guardia.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "XDR - X-Dazedly-Ray (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1237,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "6c39ca76f70d0df758ded612dbdf7356",
+  "_ssMd5_caixa3d": "9d985f907fe8f57beeb431b456bcf021"
 }

@@ -98,18 +98,27 @@
    "versao": "USA"
   },
   {
-   "title": "XenoCrisis",
+   "title": "Xeno Crisis (Mundial)",
+   "desc": "Xeno Crisis é um shooter de arena em que um ou dois jogadores assumem o controle de fuzileiros navais endurecidos pela batalha embarcando em uma missão mortal para enfrentar uma ameaça alienígena e voltar para casa vivos! Corra e abra caminho através de milhares de adversários enquanto explora o posto avançado de pesquisa devastado, procurando por sobreviventes e, finalmente enfrentando a origem da extinção do posto avançado.\r\n\r\nO Posto Avançado 88 está dividido em 7 áreas distintas, cada uma sendo gerada aleatoriamente a cada jogo, significando que sua estratégia deve se desenvolver rapidamente se quiser ter sucesso em sua missão. Colete chapas de identificação dos inimigos derrotados para melhorar seu equipamento entre as áreas e procure por armas especiais que lhe darão uma vantagem momentânea.",
+   "year": 2019,
+   "genre": [
+    "Tiro",
+    "Tiro / Run and Gun"
+   ],
    "added": "2026-12-07",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/899e0b68a9c29f71e128a380cbb0c64e.png",
    "logo": "https://cdn2.steamgriddb.com/logo/899e0b68a9c29f71e128a380cbb0c64e.png",
    "bgImg": "banner",
    "studio": "jogos/megadrive/xenocrisis",
    "url": "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/XenoCrisis%20(WR).md",
-   "thumb": "https://cdn2.steamgriddb.com/grid/3d7c240be8fba05e7e1c40d52c4eb4be.png",
+   "thumb": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--xeno-crisis--capa-97ffa1.png",
    "bannerThumb": "https://cdn2.steamgriddb.com/hero/bf9cc8633560b3d6545b3653b3fbdd14.png",
    "console": "megadrive",
+   "players": 2,
    "core": "segaMD",
-   "nomeBase": "XenoCrisis"
+   "nomeBase": "Xeno Crisis",
+   "regiao": "wor",
+   "versao": "Mundial"
   },
   {
    "title": "Yu Yu Hakusho Gaiden (Japão)",

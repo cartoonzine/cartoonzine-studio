@@ -1,13 +1,34 @@
 {
-  "nome": "10. Hokuto no Ken",
+  "nome": "Hokuto No Ken",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Underrated%20Action%20Platformers%20-%208bitcity/10.%20Hokuto%20no%20Ken%20%5BT%2BEng_S.Crusaders%5D.nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/80c6087eeba291970207a494a2fd0231.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/923a757e02cc0b6bfb8dc0bca186f7de.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--hokuto-no-ken--capa-6e6d27.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--hokuto-no-ken--banner-4a42ef.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--hokuto-no-ken--logo-a3ae3b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--hokuto-no-ken--previa-e746b1.png",
+  "descricao": "Este é um Beat-'Em-Up de rolagem lateral, baseado no anime de mesmo nome. Você controla Kenshirou, o personagem principal da série, tentando resgatar sua namorada Julia. Avançando da direita para a esquerda, você notará várias portas nas quais poderá entrar. Em algumas dessas portas, você verá a imagem de Julia que indicará o caminho correto para você. Além de entrar nas portas, você estará ocupado golpeando e chutando inimigos punk que o atacam de perto ou com projéteis. O jogo apresenta animação sangrenta pela morte de seus inimigos: suas cabeças são arrancadas dos corpos e explodem.",
+  "ano": 1986,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "10. Hokuto no Ken [T+Eng_S.Crusaders].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 18707,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "6e6d272e5706a728b688c9404356da35",
+  "_ssMd5_logo": "a3ae3b26c433c4b936cc2ce47a2208ea",
+  "_ssMd5_previa": "e746b1c07ce1e325f2e7fc0f84d67d0c",
+  "_ssMd5_banner": "4a42effb9bab2834d475aba752df697e",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "3a76a2f099bd2ec59c197f40e359ae84",
+  "_ssMd5_caixa3d": "5a27b916b9e36572f495ab19b874d3f5"
 }

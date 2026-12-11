@@ -1,11 +1,34 @@
 {
-  "nome": "073 Mechanized Attack",
+  "nome": "Mechanized Attack",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/073%20Mechanized%20Attack%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mechanized-attack--capa-5c00ec.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mechanized-attack--banner-06cb06.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mechanized-attack--logo-f9b380.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mechanized-attack--previa-53fed4.png",
+  "descricao": "A princípio, parecia apenas mais uma revolução. Mas surgiram relatos de que as forças rebeldes são apoiadas por uma variedade incomum de armas de alta tecnologia - e que os soldados rebeldes podem realmente ser uma nova e temível raça de robôs de combate! Se essa revolução der certo, a segurança do mundo inteiro poderá ser ameaçada ... E é aí que você entra. Você deve tentar se infiltrar na base da ilha das forças rebeldes. Mas antes mesmo de chegar à costa, você terá que enfrentar canhoneiras, homens-sapo, helicópteros e destróieres inimigos. Se você chegar à ilha, você a encontrará patrulhada por soldados inimigos armados com metralhadoras, punhais e granadas; cães de ataque vicioso; e sondas letais transportadas pelo ar, programadas para destruir intrusos à vista. Outros perigos desconhecidos também estão à espera. Mas se você conseguir chegar ao quartel-general dos rebeldes, enfrentará a ameaça mais terrível de todas - ninguém conseguiu voltar para revelar sua natureza! Você estará equipado com um arsenal completo - uma pistola de assalto, lança-foguetes e granadas - para fornecer um sistema de ataque totalmente mecanizado. Você não tem um minuto a perder - é hora de lançar seu ATAQUE MECANIZADO!",
+  "ano": 1990,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "073 Mechanized Attack (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1914,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "5c00ec070f2556cea136998b16faec11",
+  "_ssMd5_logo": "f9b3802a4ddde52478bbd39a19d03624",
+  "_ssMd5_previa": "53fed46815f7fcf9585a5d9e3b16386b",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_banner": "06cb06b39583c9bf836b26e01a2e7799",
+  "_ssMd5_cartucho": "e2a0371f0bea67ef85b91cf16d1c085d",
+  "_ssMd5_caixa3d": "eccfa8daf1b04772fd847379273aa61b"
 }

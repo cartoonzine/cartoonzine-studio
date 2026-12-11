@@ -1,11 +1,36 @@
 {
-  "nome": "060 Castlevania",
+  "nome": "Castlevania",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/060%20Castlevania%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--castlevania--capa-33f78d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--castlevania--banner-c08e72.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--castlevania--logo-73ccf9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--castlevania--previa-61202d.png",
+  "descricao": "A cada cem anos, o vampiro sombrio conhecido como Drácula ressuscita e aterroriza a terra. Um caçador de vampiros chamado Simon Belmont bravamente se aventura na mansão do Conde para derrotá-lo. Ao longo do caminho ele terá que derrotar esqueletos, morcegos, homens-peixe, cabeças de medusa e outras criaturas do mal.\r\n\r\nCastlevania é um jogo de ação de plataforma de rolagem lateral. O jogador que assume o papel de Simon Belmont é capaz de pular e chicotear. Poderes podem ser obtidos derrotando inimigos ou destruindo velas que aparecem no castelo. Um desses power-ups aumenta o poder e o comprimento do chicote de Simon. Diferentes armas podem ser coletadas, que consomem corações quando usadas, esses corações também podem ser coletados de monstros e velas. Além disso, algumas paredes esconderão segredos como o peru restaurador de saúde ou as habilidades de tiro duplo e triplo para as armas que Simon coletou. No final de cada seção do castelo existe um chefe, que deve ser derrotado. A progressão através do castelo eventualmente leva a um confronto com o próprio Conde Drácula.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Aventura",
+    "Plataforma / Corre e Pula com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "060 Castlevania (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1268,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "33f78de7d24d57bbf96a9fac32d66522",
+  "_ssMd5_logo": "73ccf923891c11bfaad9a8225334ee77",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_banner": "c08e7287ec2cbf40c09ba610c43b9919",
+  "_ssMd5_previa": "61202de4585ae1e4d767ca19a134858d",
+  "_ssMd5_cartucho": "7c80108e4c894fa30669b9bc860bd3f2",
+  "_ssMd5_caixa3d": "826822df3155b3cc7de7b0664b1b9996"
 }

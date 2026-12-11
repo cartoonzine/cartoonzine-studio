@@ -1,15 +1,34 @@
 {
-  "nome": "Ys - Wanderers from Ys",
+  "nome": "Ys III",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ys%20-%20Wanderers%20from%20Ys%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4e2b695e165365b19acbc179eb3c05a9.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--ys-iii--capa-561448.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f05b89782a7449f1242cf971dfee5724.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/f321d1828715ef2d889efb20b8c706b0.png",
+  "descricao": "A história segue com o herói Adol, que salvou o reino de Ys anteriormente e partiu junto a seu amigo Dogi. A região de Kenai está sendo arrastada para a destruição graças a demônios poderosíssimos. A cidade natal de Dogi fica nos arredores, motivando os heróis a irem investigar o ocorrido. A ação acontece em progressão lateral com batalhas em tempo real. Você consegue saltar com o botão C e usar sua espada com o botão B, sendo necessário explorar as cidades e conversar com as pessoas em busca de itens. É possível gerenciar quatro estatísticas: HP (energia), EXP (nível), RP (poder do anel) e GOLD (o seu dinheiro).",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG",
+    "RPG de Ação"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ys - Wanderers from Ys (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 155,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_capa": "561448c74135d7f124f4e0f420ecbc02",
+  "_ssMd5_cartucho": "0700a93bf7e034972b4b977931735e35",
+  "_ssMd5_caixa3d": "0b2f39e9a583896f32f7d2ba10f2756b"
 }

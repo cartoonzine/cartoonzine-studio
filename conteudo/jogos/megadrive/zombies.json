@@ -1,12 +1,32 @@
 {
-  "nome": "Zombies",
+  "nome": "Zombies Ate My Neighbors",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zombies%20(EU).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zombies-ate-my-neighbors--capa-112557.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zombies-ate-my-neighbors--previa-f7fd32.png",
+  "descricao": "No início do jogo, o jogador deve escolher entre os dois personagens adolescentes, Zeke e Julie, ou dois no caso de um jogo multiplayer. Eles navegam por uma variedade de locais, como vizinhanças sub urbanas, shoppings, pirâmides e outros locais, destruindo vários monstros comuns em filmes de terror, como zumbis, vampiros, lobisomens, bebês gigantes e bonecos assassinos. Em cada um dos 48 níveis, incluindo sete níveis bônus, o objetivo do jogador é salvar os seus vizinhos que sobreviveram, ao ponto que uma porta irá se abrir quando todos os vizinhos no mapa forem salvos. Mas, caso o jogador não se apresse, os monstros irão matar os vizinhos ao mero toque, sendo que é somente necessário salvar ao menos um vizinho por estágio. O jogo termina caso o jogador perca todas as suas vidas ou caso todos os vizinhos daquele estágio morram. Cada estágio tem um máximo de dez vizinhos.",
+  "ano": 1993,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Zombies (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 87,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_capa": "1125579f326c522584d2983ed1f3ebb0",
+  "_ssMd5_previa": "f7fd328b7dd16cddcb0617ad26d85879",
+  "_ssMd5_cartucho": "1d9ca03875502ccc701167dadda1ec68",
+  "_ssMd5_caixa3d": "fd7b3d705b9057ffb7a0bfa4b344f477"
 }

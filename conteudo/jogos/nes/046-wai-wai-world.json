@@ -1,11 +1,34 @@
 {
-  "nome": "046 Wai Wai World",
+  "nome": "Wai Wai World",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/046%20Wai%20Wai%20World%20(J)%20%5BT%2BEng3.0_Demiforce%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wai-wai-world--capa-0a450c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wai-wai-world--banner-ec20ec.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wai-wai-world--logo-d475d0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wai-wai-world--previa-6e0f66.png",
+  "descricao": "O jogador começa o jogo como Konami Man e pode alternar entre Konami Man e Konami Lady. Se dois jogadores estão jogando, então um está jogando Konami Man e o outro é Konami Lady. Ambos os jogadores não podem mudar de personagem até que salvem pelo menos um personagem de um dos seis níveis. O jogador tem que jogar através de seis níveis diferentes selecionáveis ​​que ocorrem em diferentes jogos da Konami e registrar o personagem em destaque desse jogo com uma tecla que o jogador pode então jogar. Cada personagem tem habilidades diferentes para começar, bem como aquelas que podem eventualmente ganhar. O jogador se aventura por esses seis primeiros níveis de uma forma não linear com a jogabilidade.",
+  "ano": 1988,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "046 Wai Wai World (J) [T+Eng3.0_Demiforce].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 18913,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "0a450c574274867ecac64ba5925b70f0",
+  "_ssMd5_logo": "d475d03f4956a432a5e9adab960abc74",
+  "_ssMd5_banner": "ec20ec71ab93cb482288b10b58a1c082",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "6e0f6664b27b555b1871511da665f35b",
+  "_ssMd5_cartucho": "603b4ba1bf88070cda6fd922af4651f9",
+  "_ssMd5_caixa3d": "5631580a7e9f3640fdb8ad64a63ebbac"
 }

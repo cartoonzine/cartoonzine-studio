@@ -1,11 +1,34 @@
 {
-  "nome": "039 Moon Crystal",
+  "nome": "Moon Crystal",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/039%20Moon%20Crystal%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--moon-crystal--capa-cbcdb7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--moon-crystal--banner-40df5c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--moon-crystal--logo-25f9db.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--moon-crystal--previa-4af2cf.png",
+  "descricao": "Moon Crystal é um excelente jogo de plataforma lançado para o Nintendo NES em 1992 no qual você joga como um jovem chamado Ricky que vai em busca de seu pai cientista sequestrado pela conta Crimson. O último o força a usar o poder do cristal da lua para ressuscitar os mortos e, assim, conquistar o mundo. Você terá que passar por um total de 7 níveis para tentar encontrar seu pai e salvar o mundo ao mesmo tempo. Você começa a aventura com uma faca simples que pode melhorar encontrando itens no caminho. Graficamente, Moon Crystal empurra os limites do NES tanto pelas animações como pela sua jogabilidade.",
+  "ano": 1992,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "039 Moon Crystal (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 18817,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "cbcdb74a441a05387f2b30e957d375a7",
+  "_ssMd5_logo": "25f9dbe70ce133369644ac8592ae2a51",
+  "_ssMd5_banner": "40df5c1aa5d88039f18fe4fe94088af2",
+  "_ssMd5_previa": "4af2cf5180f4a630374f8170ea59e8be",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "ae6e925874df2a0a95e836ec64e76bf9",
+  "_ssMd5_caixa3d": "c42d6178a544474d246654f2c2f061cb"
 }

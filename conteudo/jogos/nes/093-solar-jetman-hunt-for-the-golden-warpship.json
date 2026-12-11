@@ -1,11 +1,34 @@
 {
-  "nome": "093 Solar Jetman - Hunt for the Golden Warpship",
+  "nome": "Solar Jetman : Hunt for the Golden Warpship",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/093%20Solar%20Jetman%20-%20Hunt%20for%20the%20Golden%20Warpship%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--solar-jetman-hunt-for-the-golden-warpship--capa-f46a42.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--solar-jetman-hunt-for-the-golden-warpship--banner-7460a7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--solar-jetman-hunt-for-the-golden-warpship--logo-907ed1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--solar-jetman-hunt-for-the-golden-warpship--previa-af9c01.png",
+  "descricao": "O navio de guerra de ouro já foi o navio mais poderoso da frota galáctica. Mas o navio foi capturado por alienígenas e suas partes espalhadas por doze mundos diferentes. Em cada mundo, alienígenas mortais, armadilhas, buracos negros e forças gravitacionais extremas protegem as partes. Agora cabe ao Solar Jetman pousar em cada um dos mundos e recuperar todas as partes para que o navio de guerra de ouro possa ser remontado.\r\n\r\nNo início de cada mundo, Solar Jetman começa na nave mãe e explora usando um jetpod. Quando uma parte do navio de guerra de ouro ou qualquer outra coisa de uso é localizada, o jetpod pode ser usado para transportá-lo de volta à nave-mãe. A nave-mãe passará para o próximo mundo quando todas as partes do mundo atual forem recuperadas. Se o jetpod sofrer muito dano, o Solar Jetman deverá retornar à nave-mãe para reparos antes de continuar a missão.",
+  "ano": 1990,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "093 Solar Jetman - Hunt for the Golden Warpship (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1459,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "f46a42a9c21113b16f4243ededc414b8",
+  "_ssMd5_logo": "907ed182f280e261c89903ff4581fe49",
+  "_ssMd5_previa": "af9c01aeb54440770154560d8e34148b",
+  "_ssMd5_banner": "7460a7f92b2e0c7b746c9766ba21d2d3",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "01c5326d96010902bff2a375c9e7f50c",
+  "_ssMd5_caixa3d": "57db70bbb2fc28c5282d88dfb8351065"
 }

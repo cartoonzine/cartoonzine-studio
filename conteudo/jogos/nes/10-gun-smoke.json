@@ -1,11 +1,35 @@
 {
-  "nome": "10. Gun.Smoke",
+  "nome": "Gun.Smoke",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Auto-Scrolling%20Shmups%20-%20GameFaqs.com/10.%20Gun.Smoke%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gun-smoke--capa-745c3b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gun-smoke--banner-b7c36c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gun-smoke--logo-9c5649.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gun-smoke--previa-b25cd9.png",
+  "descricao": "Gun.Smoke é um atirador de rolagem de cima para baixo que lança o jogador como um atirador solitário, para salvar a cidade da corrida do ouro de Hicksville de um grupo temível de bandidos conhecido como Wingates. Cada nível tem um inimigo alvo específico, embora seus capangas também devam ser eliminados.\r\n\r\nEmbora em grande parte ocorra a pé, a jogabilidade se assemelha ao Comando, com sua ação de cima para baixo. A tela rola a uma velocidade constante, e os inimigos chegam até você pelas bordas, para serem atingidos ou evitados. Você pode pegar vários power-ups ao longo do caminho. Encontrar um cavalo permitirá que você seja atingido duas vezes antes de morrer, em vez de apenas uma vez. Há cenas nas quais você flutua no rio e usa os trilhos de uma linha ferroviária.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "10. Gun.Smoke (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1431,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "745c3b982623207dfcb5f05959afa685",
+  "_ssMd5_logo": "9c564987e8e74cac987e10942f722159",
+  "_ssMd5_previa": "b25cd99d2a0979e4d83df1b28942ada2",
+  "_ssMd5_banner": "b7c36c79186211965dbad630eb2f6d4c",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "7e62a38ec45f9e0846efa66b4a2a1bc3",
+  "_ssMd5_caixa3d": "98677a3bcd7546ebf4327b4ad1a4c25a"
 }

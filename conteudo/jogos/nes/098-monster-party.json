@@ -1,11 +1,34 @@
 {
-  "nome": "098 Monster Party",
+  "nome": "Monster Party",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/098%20Monster%20Party%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--monster-party--capa-7b2447.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--monster-party--banner-219ff9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--monster-party--logo-500c92.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--monster-party--previa-9a1bbd.png",
+  "descricao": "Você é um garoto com um taco de beisebol chamado Mark. No caminho de casa para um jogo de beisebol, você encontra um monstro chamado Bert. Bert precisa de sua ajuda para salvar seu planeta dos monstros do mal. Você aprende como se fundir com Bert e se tornar uma gárgula de luta contra monstros. Você passará a maior parte do jogo atacando bandidos balançando seu bastão contra eles ou disparando seu tiro.\n\nEsta é uma aventura de rolagem lateral, parecida com Super Mario Bros., mas com monstros e caveiras. O jogo em si é famoso por suas citações estranhas.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "098 Monster Party (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1894,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "7b244735967ee494e9116d58a154319c",
+  "_ssMd5_logo": "500c92bcc879527c66e9fe4e5524ad2e",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "9a1bbdf58fe9941b0d82f4aeb6380b67",
+  "_ssMd5_banner": "219ff9e6fcf290e862006a7ffe3ba42a",
+  "_ssMd5_cartucho": "ae7b09bdd553d4c0e4bfce8079cdeac2",
+  "_ssMd5_caixa3d": "3a71c58e89772c643bab90218fbe0091"
 }

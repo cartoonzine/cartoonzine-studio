@@ -1,11 +1,34 @@
 {
-  "nome": "066 Micro Machines",
+  "nome": "Micro Machines",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/066%20Micro%20Machines%20(USA)%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--micro-machines--capa-9d198d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--micro-machines--banner-12d577.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--micro-machines--logo-35e959.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--micro-machines--previa-a2a8dd.png",
+  "descricao": "Escolha o seu veículo e pronto! Sinta o poder, sinta a tração - excelente! Carros esportivos de alto desempenho, carros de corrida de Fórmula 1, barcos a motor, caminhões-monstro de combate e rodas turbo. Absolutamente brilhante!!",
+  "ano": 1991,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "066 Micro Machines (USA) (Unl).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1545,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "9d198d9dbb3ba0322170165f3feb95d7",
+  "_ssMd5_logo": "35e9594c74fdb54b3f831e2f37e66376",
+  "_ssMd5_previa": "a2a8ddc9ab3e2c0fcd7249619ef19339",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_banner": "12d577c938a415abe28be83903045010",
+  "_ssMd5_cartucho": "fb68292d1ddf52b3568c67647aab2be2",
+  "_ssMd5_caixa3d": "43671e6f9ffc79e7ad663fa284f7384e"
 }

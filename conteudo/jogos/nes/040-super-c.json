@@ -1,11 +1,35 @@
 {
-  "nome": "040 Super C",
+  "nome": "Super C",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/040%20Super%20C%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-c--capa-fd88c7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-c--banner-880c3b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-c--logo-5f6333.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-c--previa-cfda0f.png",
+  "descricao": "Super C ou Super Contra é um jogo eletrônico lançado pela Konami em 1988 como sequência do jogo Contra. Foi lançado originalmente para arcade. Foi elaborado para ser jogado por um ou dois jogadores simultaneamente.\nAssim como no primeiro jogo, contamos com os personagens Bill(Player 1) e Lance(Player 2) . Contando com 5 fases(8 na versão de NES), o formato side-scorlling do primeiro jogo continua presente, mas as fases frontais foram reformuladas e se tornaram fases de visão aérea, permitindo ao jogador se mover em oito direções distintas.\n\nContamos com as mesmas cinco armas e três power-ups do primeiro jogo: M(Machine-Gun),L(Laser Gun), F(Fire Gun), S(Spread), B(Barrier), R(Rapid Fire) e o logo da Red Falcon, que elimina todos os inimigos presentes na tela. Nessa versão, ao pegar dois power-ups iguais, o segundo agirá como o Rapid Fire, aumentando o potencial destrutivo da arma equipada.",
+  "ano": 1990,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "040 Super C (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1513,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "fd88c76dd763c213122ed396f1dc6b7f",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "cfda0f9c56025d1da489b20db0117853",
+  "_ssMd5_cartucho": "0148afea81ed52173028e383b5f8585a",
+  "_ssMd5_logo": "5f6333d53b9f4d52e77d47d0cce38373",
+  "_ssMd5_caixa3d": "b4dfd28cb74a62758ab5b9a6560a9d89",
+  "_ssMd5_banner": "880c3b96f8b2b92a967175a75eead25e"
 }

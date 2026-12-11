@@ -1,11 +1,34 @@
 {
-  "nome": "044 Blaster Master",
+  "nome": "Blaster Master",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/044%20Blaster%20Master%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--blaster-master--capa-1899c5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--blaster-master--banner-8b0ece.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--blaster-master--logo-d2fcb0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--blaster-master--previa-6be3f8.png",
+  "descricao": "Em busca de seu sapo Fred que fugiu, caiu em um buraco no quintal e se tornou radioativo, Jason encontra-se no centro do planeta. Lá ele encontra um tanque de batalha totalmente funcional chamado SOPHIA THE 3RD, e vai se aventurar pelo subsolo. Agora sua missão é encontrar novas armas e partes adicionais para melhorar SOPHIA que, por sua vez, permitirão que ele explore mais áreas, derrotando os mais variados mutantes e seu líder, Plutonium Boss, até que finalmente encontre seu sapo mutante.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "044 Blaster Master (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1474,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "1899c593cd9cb9a2f6f2f846f74f8755",
+  "_ssMd5_logo": "d2fcb02cde5e5fa0970009715ca37959",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_banner": "8b0ece72dd98fdfceed5515ecc5676ee",
+  "_ssMd5_previa": "6be3f83f312a8483ec9a345feedd9e61",
+  "_ssMd5_cartucho": "0fbeab9fb505f3032ab79e2a998febf0",
+  "_ssMd5_caixa3d": "6bf75370a252c101fc36fd63c05367f9"
 }

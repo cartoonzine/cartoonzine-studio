@@ -1,11 +1,35 @@
 {
-  "nome": "054 Mega Man 5",
+  "nome": "Mega Man 5",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/054%20Mega%20Man%205%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man-5--capa-0e0e5d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man-5--banner-b7157a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man-5--logo-5931e4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man-5--previa-c11364.png",
+  "descricao": "Mega Man 5 se passa durante o século XXI (20XX), dois meses após os acontecimentos de Mega Man 4, com o cientista louco Dr. Wily mais uma vez tentando dominar o mundo. Proto Man, irmão de Mega Man um dia aliado, lidera um exército de robôs em uma série de ataques destrutivos ao redor do mundo. Em sua ânsia de enfraquecer os defensores da Terra, Proto Man seqüestra seu próprio criador, o gênio científico Dr. Light. Mega Man não tem escolha a não ser deter-lo, e para isso terá de enfrentar um novo grupo de oito poderosos Robot Masters.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "054 Mega Man 5 (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1305,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "0e0e5d7e83224bee8671d213452b7cdf",
+  "_ssMd5_logo": "5931e4a1550925b410e39b6cc7193ba4",
+  "_ssMd5_previa": "c11364d4ccb3111ba830b28efd3dae9a",
+  "_ssMd5_banner": "b7157ad3072964053f8d67534b741996",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "3fd169f77d0df6be3fca847cd87a7d9e",
+  "_ssMd5_caixa3d": "dfcde0bac89ed3138b3c2333a24c02ec"
 }

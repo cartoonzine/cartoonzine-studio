@@ -1,11 +1,34 @@
 {
-  "nome": "038 Sweet Home",
+  "nome": "Sweet Home",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/038%20Sweet%20Home%20(J)%20%5BT%2BEng1.00_Gaijin%2BSuicidal%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--sweet-home--capa-a8d345.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--sweet-home--banner-a03708.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--sweet-home--logo-19c142.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--sweet-home--previa-3932b0.png",
+  "descricao": "&quot;Sweet Home&quot; segue as façanhas de cinco membros de um grupo de investigação: Kazuo, Akiko, Taro, Asuka e Emi. O famoso pintor Mamiya Ichirou viveu muitos anos em uma mansão isolada, e há rumores de que há alguns afrescos valiosos para encontrar lá dentro. Nossos investigadores decidem tirar algumas fotos dos afrescos. No entanto, ao entrar na mansão, uma figura fantasmagórica de Mamiya aparece e ameaça-os. Depois disso, eles se encontram presos na mansão. Os heróis devem agora encontrar uma saída, sem esquecer os afrescos para os quais vieram e o destino de um grupo de investigação anterior que desapareceu em circunstâncias misteriosas.\r\n\r\n&quot;Sweet Home&quot; é talvez o primeiro exemplo conhecido de gênero survival horror, criado pela mesma empresa que mais tarde fez o famoso Resident Evil. No entanto, &quot;Sweet Home&quot; também é um RPG estilo console: personagens lutam contra monstros aleatórios em batalhas por turnos, equipam várias armas e sobem de nível. Você pode (e deve) formar equipes diferentes dos cinco personagens disponíveis, tanto para batalhas quanto para resolver quebra-cabeças. Cada personagem tem sua própria habilidade baseada em itens: Taro pode tirar fotos, Emi pode destravar quase qualquer porta, Kazuo tem um isqueiro, Akiko usa um aspirador para remover poeira e outros obstáculos, e Asuka tem kits médicos.\r\n\r\nO jogo nunca foi lançado fora do Japão.",
+  "ano": 1989,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "038 Sweet Home (J) [T+Eng1.00_Gaijin+Suicidal].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1993,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "a8d3458d006e5d250940174c63e44712",
+  "_ssMd5_logo": "19c142ff624389161888df2982303577",
+  "_ssMd5_banner": "a03708d64deb1253c5a6f64f368b1b3e",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "3932b031c25e5b9c2ef4c151285be412",
+  "_ssMd5_cartucho": "19ace6150eb9c68087fad8e61d6db9e3",
+  "_ssMd5_caixa3d": "381fc47fa8885b5d73bdbbea1361f68e"
 }

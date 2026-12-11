@@ -1,11 +1,34 @@
 {
-  "nome": "054 Shadow of the Ninja",
+  "nome": "Shadow of the Ninja",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/054%20Shadow%20of%20the%20Ninja%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--shadow-of-the-ninja--capa-6119c3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--shadow-of-the-ninja--banner-cbbcf7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--shadow-of-the-ninja--logo-160760.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--shadow-of-the-ninja--previa-b9993e.png",
+  "descricao": "Depois de perder um confronto contra Super Commandos Mad Dog e Scorpion, os sucos de destruição escorrem da língua cravada do vil alienígena - Red Falcon. Agora, ele está voltando mais forte do que nunca, com um plano sinistro que inclui fazer com que seus guerreiros intergalácticos penetrem nos cérebros do Exército dos EUA. Para apoiar suas forças disfarçadas de destruição, ele recrutou Jagger Froid, um alienígena demente da Galáxia do Buraco Negro. Ele também foi transferido para o Mecanismo Destructoide Babula com seu feixe de morte. Com um terror torrencial prestes a chover sobre a civilização, a única esperança da Terra está com você, Scorpion, e seu amigo, o Dogster. E se suas armas de fogo, lasers, lança-chamas e mega-conchas não conseguirem destruir os oito níveis de terror do Red Falcon, incluindo campos de lava radioativos, tudo acabará, exceto pelos gritos, gritos e gritos de um mundo em desintegração!",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "054 Shadow of the Ninja (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1302,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "6119c347977611fee70760eefcd8cef5",
+  "_ssMd5_logo": "160760d9275dd72f35582465d09d02aa",
+  "_ssMd5_banner": "cbbcf7435952c3e7253df2b16894d94a",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "b9993e29a65435d5e222cacd2ec5c9a3",
+  "_ssMd5_cartucho": "9616633d9e14b4e1588d7c702f7aafdb",
+  "_ssMd5_caixa3d": "8bdcc7370d8af158315d1a93cb30510c"
 }

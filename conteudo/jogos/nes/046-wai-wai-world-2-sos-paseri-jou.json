@@ -1,11 +1,34 @@
 {
-  "nome": "046 Wai Wai World 2 - SOS!! Paseri Jou",
+  "nome": "Wai Wai World 2 - Sos!! Paseri Jou",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/046%20Wai%20Wai%20World%202%20-%20SOS!!%20Paseri%20Jou%20(J)%20%5BT%2BEng1.01_Vice%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wai-wai-world-2-sos-paseri-jou--capa-5c340d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wai-wai-world-2-sos-paseri-jou--banner-08f03d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wai-wai-world-2-sos-paseri-jou--logo-17462c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wai-wai-world-2-sos-paseri-jou--previa-a1e5a6.png",
+  "descricao": "Wai Wai World 2: SOS!! Parsley Jō, lit. &quot;Wai Wai World 2: SOS!! Parsley Castle é um jogo de plataforma lançado em 1991 para Famicom exclusivamente no Japão, pela Konami. Ele é a sequência direta de Konami Wai Wai World e traz vários personagens da Konami como elenco.\r\n\r\nO jogador começa o jogo escolhendo um dos quatro grupos de personagens, cada um composto por três personagens diferentes da Konami. A maioria dos níveis são paródias de diversos estágios de jogos da Konami. A jogabilidade é principalmente semelhante a um jogo de plataforma direto, parecido com Contra. Nesses níveis, o jogador começa com o personagem principal, Rickle (ou Rikkuru), que, ao coletar um power-up especial, pode se transformar temporariamente em um dos três personagens escolhidos no início do jogo. Também existem níveis de tiro no espaço, direção e quebra-cabeças. Após certos níveis, o jogador pode escolher caminhos diferentes, que consistem em estágios variados.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "046 Wai Wai World 2 - SOS!! Paseri Jou (J) [T+Eng1.01_Vice].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 71564,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "5c340d180ac9ff6962c2bead7f90754b",
+  "_ssMd5_logo": "17462c751f84a78228ae3b52d609bd42",
+  "_ssMd5_banner": "08f03dbbf006a59b24f9175b98df9b64",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "a1e5a6c7e1ac5f3a82dccf6976f84dbe",
+  "_ssMd5_cartucho": "26887afd832608bca6d090b663da43a1",
+  "_ssMd5_caixa3d": "f9fe859c7a2c87a382d8c2a3865786c0"
 }

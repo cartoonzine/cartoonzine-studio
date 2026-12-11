@@ -5,12 +5,33 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/2%20PlayChoice-10%20Arcade/1942%20(PC10).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/1942%20(Japan%2C%20USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3e8574f965c16188849878fc2be32f32.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/f21aa9a67ef524410f718cff368a6ff2.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/19209a8a5875fd49630803a69dc7bbcb.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1942--capa-51d98e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1942--banner-4a9aed.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1942--logo-b43e3e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1942--previa-4f033a.png",
+  "descricao": "Uma conversão do jogo de arcade, 1942 é um shooter de rolagem vertical para um ou dois jogadores. O ano é 1942 e você é um ousado piloto de caça &quot;Super Ace&quot;. Você começa e termina cada um dos vários níveis em um porta-aviões e, em seguida, decola para a batalha sobre terra e mar. Depois de destruir certas formações de aviões inimigos, você pode coletar diferentes power-ups para aumentar seu poder de fogo e suas chances de sobrevivência.",
+  "ano": 1986,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1942 (Japan, USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1461,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "51d98e89c66bc8aa81f83ed64548b90b",
+  "_ssMd5_logo": "b43e3e555e9bffeaaa241b4d8a85ad71",
+  "_ssMd5_banner": "4a9aedf2fb43a67297da7e46867537e6",
+  "_ssMd5_previa": "4f033ad84cc7181fd2f5ea8a1eef3e4b",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "128b75236f62b35d54b782f3b727af1f",
+  "_ssMd5_caixa3d": "5b269695dff51fc14c0406c1dacaeb84"
 }

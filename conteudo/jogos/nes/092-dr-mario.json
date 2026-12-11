@@ -1,11 +1,35 @@
 {
-  "nome": "092 Dr. Mario",
+  "nome": "Dr. Mario",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/092%20Dr.%20Mario%20(Japan%2C%20USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dr-mario--capa-654205.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dr-mario--banner-6cea2c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dr-mario--logo-41cb2c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dr-mario--previa-9189e8.png",
+  "descricao": "Neste jogo no estilo Tetris, você joga como Dr. Mario, que deve soltar comprimidos de cores diferentes nos vírus para removê-los da garrafa. Cada comprimido é dividido em dois, com cada lado de uma cor diferente. Combine essa cor com a cor do vírus e ela será removida do frasco.\r\n\r\nIncluído no jogo estão o modo normal, um contra-relógio e um modo de batalha para dois jogadores para ver quem pode remover o maior número de vírus.",
+  "ano": 1990,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Queda"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "092 Dr. Mario (Japan, USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1340,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "654205d9b9201dc75b51fc658ed0b128",
+  "_ssMd5_logo": "41cb2cbbb4690dbc98934de651ea1441",
+  "_ssMd5_banner": "6cea2c896009a536c920a2cf39754531",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "9189e8ef24c9b34ab939d48853a15bf8",
+  "_ssMd5_cartucho": "35038f954fe5bf3177aa720ea4a1f30b",
+  "_ssMd5_caixa3d": "c8ff4785f26fc70a59529321a4ca93d2"
 }

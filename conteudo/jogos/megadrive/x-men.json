@@ -4,14 +4,41 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/X-Men%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/X-Men%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/abac2e160023bcce4ff4ed0ed446138f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--x-men--capa-6cc38f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ad84a0f16b417e91bb6f070d5b76a999.png",
   "logo": "https://cdn2.steamgriddb.com/logo/ec1e28295c9fe4e013bbc4c45e2ed0ea.png",
+  "descricao": "Há! Há! Há! A sarcástica risada de Magneto está ecoando através do ar. Este ser inescrupuloso acaba de lançar para Terra um transmissor contendo o vírus de computador mais letal de todos os tempos. Seu alvo: o computador principal da Sala do Perigo. Seu objetivo: destruir os X-Men!! Você sozinho, ou juntamente com um amigo, deverá escolher um dos cinco X-Men para enfrentar esta difícil missão. Para que você não desista antes de começar, aí vão algumas notícias animadoras: é possível mudar de super-herói durante o combate e também convocar outros cinco X-Men para dar assistência na retaguarda. Melhorou? Esperamos que sim, pois neste exato momento o vírus de Magneto está corrompendo rapidamente o computador da Sala de Perigo. Será que os X-Men conseguirão derrotar os exércitos do louco, mas competente, inimigo? Não espere o próximo capitulo, defina logo o final desta trágica novela!",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "X-Men (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 220,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "6cc38ff4f393d74804701e2d96b5d356",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "e894845348531f688612d0a73c0b94e3",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "bcd2980efbeb1f0dafd82aa5f81f2ce7",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--x-men--cartucho-us-cc633f.png"
+  },
+  "_ssMd5_cartucho_us": "cc633ffedcaa7d711a12f47b070d99ce",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--x-men--caixa3d-us-c1e1a6.png"
+  },
+  "_ssMd5_caixa3d_us": "c1e1a61d0e0cdfbd9475199cbcae78b7"
 }

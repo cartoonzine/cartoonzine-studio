@@ -1,11 +1,35 @@
 {
-  "nome": "069 Final Fantasy",
+  "nome": "Final Fantasy",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/069%20Final%20Fantasy%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--final-fantasy--capa-98adb5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--final-fantasy--banner-f72f5c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--final-fantasy--logo-4d3b99.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--final-fantasy--previa-6208e5.png",
+  "descricao": "Final Fantasy de Hironobu Sakaguchi ... o primeiro de uma das mais longas séries de RPG conhecidas pela humanidade. Final Fantasy é o jogo para o console NES que começou tudo.\r\n\r\nO mundo está velado na escuridão. Os ventos não sopram, os mares são tempestuosos e a terra apodrece. Tudo o que as pessoas podem esperar é que a antiga profecia seja finalmente cumprida. &quot;Quando o mundo estiver velado na escuridão, quatro guerreiros virão ...&quot; E, de fato, eles vêm - os quatro personagens que você escolheu anteriormente. Sua primeira missão é libertar uma princesa do mal Garland, e então a verdadeira jornada começa ...",
+  "ano": 1990,
+  "generos": [
+    "Jogos de RPG",
+    "RPG Japonês"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "069 Final Fantasy (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1252,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "98adb5c2820da3201b53993d135abd8b",
+  "_ssMd5_logo": "4d3b99cc5c9ab384e9f88e624237f1f7",
+  "_ssMd5_banner": "f72f5cb7b9050536bff385b45dbc0b76",
+  "_ssMd5_previa": "6208e50b4ea51c2041241f277307e0a9",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "5d2e2eabc3ce9e8989baa5f985e0ca0b",
+  "_ssMd5_caixa3d": "3528509498d4110a665870e13527d115"
 }

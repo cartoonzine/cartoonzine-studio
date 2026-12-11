@@ -1,11 +1,34 @@
 {
-  "nome": "069 Star Trek - The Next Generation",
+  "nome": "Star Trek : The Next Generation",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/069%20Star%20Trek%20-%20The%20Next%20Generation%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--star-trek-the-next-generation--capa-6873ec.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--star-trek-the-next-generation--banner-1a545d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--star-trek-the-next-generation--logo-b31d07.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--star-trek-the-next-generation--previa-e4b2d4.png",
+  "descricao": "Os cadetes da Academia da Frota Estelar devem passar algumas de suas aulas no simulador de nave estelar. Este ano é uma simulação dos EUA Empreendimento. Substituindo Jean-Luc Picard, os cadetes assumem o papel de capitão e precisam acessar diferentes membros da tripulação (funções do navio) para concluir uma série de missões com roteiro.\n\nStar Trek: The Next Generation é dividido em uma série de missões. Os jogadores começarão na tela principal da ponte e de lá poderão acessar a Navegação, Tática, Operações, Engenharia, Sistemas de Transporte e Controle de Missão. Às vezes, mini-jogos são usados para concluir certas funções da nave (como redirecionar o poder para os escudos).",
+  "ano": 1993,
+  "generos": [
+    "Simulação"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "069 Star Trek - The Next Generation (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1858,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "6873ec689545d9d5a50a182e5d7697b1",
+  "_ssMd5_logo": "b31d07dd376127a4b625827fe6067b72",
+  "_ssMd5_previa": "e4b2d4cfce6eb8258de475e900fb62e4",
+  "_ssMd5_banner": "1a545de377338024b5940c77d178166e",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "11b30239acef0df7835f9644b7b79a53",
+  "_ssMd5_caixa3d": "4127923d6f1f46fdc8b0179dcc7e4f62"
 }

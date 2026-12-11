@@ -1,11 +1,35 @@
 {
-  "nome": "032 Guerrilla War",
+  "nome": "Guerrilla War",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/032%20Guerrilla%20War%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--guerrilla-war--capa-aa81dc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--guerrilla-war--banner-d77cb9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--guerrilla-war--logo-8fdcdc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--guerrilla-war--previa-462c4f.png",
+  "descricao": "Seu pequeno país insular está lutando contra a dominação cruel de um ditador maligno. Dois jogadores podem unir forças como guerrilheiros para lutar contra o exército do ditador, resgatar os prisioneiros e trazer a libertação!\r\n\r\nGuerrilla War segue as aventuras de dois soldados rebeldes enquanto eles atacam uma ilha caribenha para libertá-la do governo de um ditador tirânico. Ao longo do caminho, os jogadores derrotam hordas de soldados inimigos sem nome enquanto tentam resgatar reféns (com grandes deduções de pontuação para qualquer refém morto no fogo cruzado).",
+  "ano": 1989,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "032 Guerrilla War (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1935,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "aa81dcd816f010685aa19e06bdd55836",
+  "_ssMd5_logo": "8fdcdc15bed8ac3d7771504ea426e8e7",
+  "_ssMd5_previa": "462c4f9c076d305e2290acdb8af2cdbe",
+  "_ssMd5_banner": "d77cb9d6e6f1d011531b49388b51e12c",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "5d57df3eb76f72c93c045076a63718c9",
+  "_ssMd5_caixa3d": "786cad0bc012a581d97ebb6ce40a980a"
 }

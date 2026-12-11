@@ -1,11 +1,34 @@
 {
-  "nome": "10 Monster in My Pocket",
+  "nome": "Monster in My Pocket",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Platformers%20-%20Cygnus%20Destroyer%20(YouTube)/10%20Monster%20in%20My%20Pocket%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--monster-in-my-pocket--capa-386ac8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--monster-in-my-pocket--banner-711e07.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--monster-in-my-pocket--logo-75ede7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--monster-in-my-pocket--previa-37a927.png",
+  "descricao": "O malvado Warlock quer dominar o mundo! Ele chama seus companheiros monstros para se juntarem a ele, mas vários recusam - e depois de lançar um feitiço de encolhimento que sai pela culatra e encolhe todos os monstros ao seu redor, transportando-os para diferentes casas em Los Angeles.\r\n\r\nWarlock não permitiu que sua diminuição de tamanho atrapalhasse a dominação mundial, então cabe ao Vampiro e ao Monstro pará-lo! Ao longo do caminho, os dois personagens terão que lutar contra os capangas de Warlock pelas ruas, esgotos, uma área de construção e até mesmo um jardim japonês.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "10 Monster in My Pocket (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1994,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "386ac87e4bf381bdc5afd8228deb3e8b",
+  "_ssMd5_logo": "75ede7b56c80e3d6a344d606c8a60042",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "37a92712f75c4edea23d84d1cf1df586",
+  "_ssMd5_cartucho": "573ec256e012db95a0135c2a7665891a",
+  "_ssMd5_banner": "711e07646005762118c9ff98e5d4ebb1",
+  "_ssMd5_caixa3d": "d529ea7a43fa4a0a346072681946730e"
 }

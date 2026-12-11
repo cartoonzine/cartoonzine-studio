@@ -1,5 +1,5 @@
 {
-  "nome": "Yu Yu Hakusho - Makyou Toitsusen",
+  "nome": "YuYu Hakusho : Sunset Fighters",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Yu%20Yu%20Hakusho%20-%20Makyou%20Toitsusen%20(JP)%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Yu%20Yu%20Hakusho%20-%20Makyou%20Toitsusen%20(JP).md"
@@ -7,10 +7,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/074aa50f66fd648c6a713c1650787591.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6c2119de0d8802aaee66ab24d2cb3291.png",
   "logo": "https://cdn2.steamgriddb.com/logo/44efd80da76ff5ec9aa218021a96f6a0.png",
+  "descricao": "Yu Yu Hakusho Makyō Tōitsusen, conhecido no Brasil como “Sunset Fighters”, é um jogo de luta 2D lançado para o Mega Drive baseado no anime Yu Yu Hakusho. O jogo se destaca pelas batalhas rápidas e intensas, permitindo até quatro personagens lutando ao mesmo tempo na mesma arena, algo inovador para a época.\r\n\r\nCada personagem possui golpes físicos, ataques espirituais e habilidades únicas inspiradas no anime, com lutadores como Yusuke, Hiei, Kurama e Toguro. O jogo conta com modos versus, batalhas em equipe e torneios, além de cenários amplos e ótima trilha sonora.\r\n\r\nAté hoje é considerado um dos melhores jogos de luta do Mega Drive e um clássico entre os fãs de anime e jogos retrô.",
+  "ano": 1999,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Yu Yu Hakusho - Makyou Toitsusen (JP) (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 362,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "c4df84440525ff840990453e6cca4e08",
+  "_ssMd5_caixa3d": "525221f0384facd5ee8e842913c2ca54"
 }

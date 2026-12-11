@@ -3,12 +3,33 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20A-B/1942%20Cold%20Winter%20(1942%20Hack).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3e8574f965c16188849878fc2be32f32.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/f21aa9a67ef524410f718cff368a6ff2.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/19209a8a5875fd49630803a69dc7bbcb.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1942-cold-winter--capa-10d85a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1942-cold-winter--banner-4053c9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1942-cold-winter--logo-e07fce.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1942-cold-winter--previa-17d533.png",
+  "descricao": "Hack do clássico shooter vertical multi-plataforma, 1942. Segundo o autor: &quot;Neste hack eu mudei os níveis, paleta, a quantidade de vidas (25 vidas), a quantidade de rolagens (25) e logotipo do jogo.&quot; -Guyver (X.B.M.)",
+  "ano": 2011,
+  "generos": [
+    "Tiro",
+    "Tiro / Vertical"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1942 Cold Winter (1942 Hack).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 154884,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "10d85a7343bf71af684c3e0e1540431b",
+  "_ssMd5_logo": "e07fcef731734261c0bd551934dc5382",
+  "_ssMd5_banner": "4053c9f013512fcd794c0b0794f15291",
+  "_ssMd5_previa": "17d533f2ce347bdac0a8478caae6786d",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "062aa9d14ff9a9bf1bacf1b8d8d354a4",
+  "_ssMd5_caixa3d": "a386abf5da5cf1e24a37ecbb7d9f1795"
 }

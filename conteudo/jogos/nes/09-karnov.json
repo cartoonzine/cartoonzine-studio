@@ -1,13 +1,34 @@
 {
-  "nome": "09. Karnov",
+  "nome": "Karnov",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Underrated%20Action%20Platformers%20-%208bitcity/09.%20Karnov%20(U)%20%5B!%5D.nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/af6ff3739e3b2d2d06a3ef48f50eb386.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/8fe6833df81e224e08ce9be4abfa89a0.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/19eaedf0b1e5bdc01b47ecb005081a63.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--karnov--capa-6c72e1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--karnov--banner-a0fe34.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--karnov--logo-07b737.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--karnov--previa-7067e9.png",
+  "descricao": "Karnov é um jogo de ação lançado no NES que coloca você no lugar de Jinborov Karnovski, um gigante que trabalha em um circo, que procura um tesouro perdido. Você terá que passar por nove níveis para alcançar a meta enquanto destrói os inimigos que estão no seu caminho usando seus punhos e seu poder, que é capaz de cuspir fogo.\nA versão americana é mais fácil (ilimitada e ilimitada) e foi cortada de suas cenas.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "09. Karnov (U) [!].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1801,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "6c72e1b1b92e099893771c0d23696ae3",
+  "_ssMd5_logo": "07b737df43b7432075dec7a7eef80959",
+  "_ssMd5_previa": "7067e9a1dea3314e989d89903066e577",
+  "_ssMd5_banner": "a0fe34a29fa72214cbc82075c8a3033b",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "9e4ee94e6fe1424bac27df88f4bfa32d",
+  "_ssMd5_caixa3d": "29461c6bfb0a256ead246e5007117e89"
 }

@@ -1,11 +1,34 @@
 {
-  "nome": "048 Rainbow Islands",
+  "nome": "Rainbow Islands",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/048%20Rainbow%20Islands%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--rainbow-islands--capa-e73481.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--rainbow-islands--banner-269b27.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--rainbow-islands--logo-62c1ba.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--rainbow-islands--previa-1c9395.png",
+  "descricao": "Na sequência de Bubble Bobble, Rainbow Islands vê Bub e Bob (no modo 2 jogadores), que agora são meninos curiosamente pequenos em vez de dinossauros, tentando livrar as Ilhas Rainbow de bandidos.\n\nUsando o poder de lançar arco-íris, prendendo qualquer coisa por baixo, os meninos devem subir verticalmente 4 níveis em cada ilha, com um chefe grande e ruim no final de cada um.\n\nAo prender bestas sob o arco-íris e pular sobre elas para quebrá-las, você pode coletar sete gemas de cores diferentes, e também há power-ups para velocidade extra e arco-íris.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "048 Rainbow Islands (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1555,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "e73481c381dd98e776017a399cf39953",
+  "_ssMd5_logo": "62c1bae7fa2e293f73dce0f74715b5bb",
+  "_ssMd5_previa": "1c93959b0808a45dfbf73d8bf8252272",
+  "_ssMd5_banner": "269b27839dbc218c5a6c6857e21895e2",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "621a2aef94ea74eda3dcd1c3c8705715",
+  "_ssMd5_caixa3d": "4361db10d8035e05d45e16c152451e76"
 }

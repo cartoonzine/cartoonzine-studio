@@ -1,11 +1,35 @@
 {
-  "nome": "091 Heavy Barrel",
+  "nome": "Heavy Barrel",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/091%20Heavy%20Barrel%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--heavy-barrel--capa-5afb1e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--heavy-barrel--banner-0742ee.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--heavy-barrel--logo-9d4304.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--heavy-barrel--previa-7d3101.png",
+  "descricao": "Heavy Barrel é um shooter com uma visão de cima para baixo semelhante aos guerreiros de comando e ikari. Terroristas tomaram o complexo de controle subterrâneo de um local de mísseis nucleares. Cabe ao jogador se infiltrar na instalação e eliminar o líder do exército terrorista antes que eles possam lançar os mísseis. Para parar os terroristas, você precisará da poderosa arma Heavy Barrel. O problema é que a arma ainda está na instalação. Antes da queda da fortaleza, a arma foi desmontada e trancada em seis armários diferentes. Para derrotar os terroristas, você deve coletar todas as chaves e remontar a arma. O jogo suporta modo coperativo para dois jogadores.",
+  "ano": 1990,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "091 Heavy Barrel (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1836,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "5afb1e8596aa352c05a9a297a3ac9847",
+  "_ssMd5_logo": "9d430400f633ce77c5ccdfaac8cb058e",
+  "_ssMd5_previa": "7d3101eb5171fc12fa3d2751f50d549c",
+  "_ssMd5_banner": "0742ee1a2c71ee994db26d801807d663",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "e327cd938a80fdf0f81afbef1824f747",
+  "_ssMd5_caixa3d": "f7cba08de9eaa25b97d715bd1f697896"
 }

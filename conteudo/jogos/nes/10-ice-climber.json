@@ -1,14 +1,36 @@
 {
-  "nome": "10 Ice Climber",
+  "nome": "Ice Climber",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Co-Op%20Games%20-%20CousinGaming.com/10%20Ice%20Climber%20(USA%2C%20Europe).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Top%2010%20Co-Op%20Games%20-%20CousinGaming.com/10%20Ice%20Climber%20(USA%2C%20Europe).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/80c6087eeba291970207a494a2fd0231.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/923a757e02cc0b6bfb8dc0bca186f7de.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--ice-climber--capa-cf6a6d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--ice-climber--banner-5a6dc0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--ice-climber--logo-e41faf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--ice-climber--previa-adeafb.png",
+  "descricao": "No Ice Climber, um ou dois jogadores precisam subir no topo de 32 montanhas diferentes. Cada montanha é dividida em oito níveis de plataformas, juntamente com um estágio de bônus no topo. Tentando impedi-lo de progredir para cima, existem diferentes criaturas, que variam de ursos polares a condores, além de paisagens traiçoeiras com pingentes caindo, plataformas móveis e pisos gelados. Para ajudar, sua única arma é um martelo que pode ser usado para nocautear os inimigos, além de quebrar tijolos nas plataformas, para dar a você espaço para saltar para o próximo nível. Quando você finalmente chegar ao topo, é hora de passar para o próximo nível mais difícil.",
+  "ano": 1985,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "10 Ice Climber (USA, Europe).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1356,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "cf6a6d16ebe66b4c8575728ffdae0286",
+  "_ssMd5_logo": "e41fafc7c29aecd059fc0b0b2bdedd06",
+  "_ssMd5_banner": "5a6dc036312d2777f8ae8556057711fd",
+  "_ssMd5_previa": "adeafb5174bea23e05c2b3f2795235ef",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "38fd92c134a2084c56e037c4469ccaa3",
+  "_ssMd5_caixa3d": "6c344a92c890b9ea82b0080fcff1b8a5"
 }

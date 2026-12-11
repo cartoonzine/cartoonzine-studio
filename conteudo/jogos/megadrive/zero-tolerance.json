@@ -5,13 +5,42 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zero%20Tolerance%20(US%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zero%20Tolerance%20(WR)%20(GOG).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b2206a277cdeb7501e9fb0cc2644617a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zero-tolerance--capa-9936f3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/4680faf66bc397d64b4c6f483a145307.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/6789a028871524be3a84e0c3490b4177.png",
+  "descricao": "Sua adrenalina está em forma?\r\nMATAR OU MORRER?\r\n\r\nPare, pense, e atire, certo? ERRADO! Em Zero Tolerance, primeiro atire, e nem pense em parar! Prepare-se para uma aventura incrível em um cenário tridimensional com perspectiva de 360º!\r\nAliens e humanos invadiram a sua base, e você não vai gostar de saber qual é o objetivo deles... eles querem a sua cabeça (ou o que sobrar dela!). Como evitar este trágico fim para um oficial tão corajoso? Acabe com eles antes.\r\n\r\nDestrua os inimigos com pistolas, metralhadoras, granadas, e muitas surpresas!\r\nPerspectiva subjetiva! Você não vai somente jogar Zero Tolerance. Você vai sobreviver a este jogo!",
+  "ano": 1994,
+  "generos": [
+    "Tiro",
+    "Tiro / Tiro em 1ª pessoa"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Zero Tolerance (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 361,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "9936f3242fc088c508a7b15c888ef5ec",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "3fd01c4a5cad7d409f8b85ba690ec8d2",
+  "_ssMd5_caixa3d": "6bcad8a23edd08110466e0a5c01d2a95",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zero-tolerance--cartucho-us-06cfeb.png"
+  },
+  "_ssMd5_cartucho_us": "06cfeb5936c3d869249ad8e50ebdc0ca",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zero-tolerance--caixa3d-us-5aef07.png"
+  },
+  "_ssMd5_caixa3d_us": "5aef0772dbff22db7c66a367bce5d231"
 }

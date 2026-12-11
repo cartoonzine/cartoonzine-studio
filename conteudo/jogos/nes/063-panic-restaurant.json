@@ -1,11 +1,34 @@
 {
-  "nome": "063 Panic Restaurant",
+  "nome": "Panic Restaurant",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/063%20Panic%20Restaurant%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--panic-restaurant--capa-433ea6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--panic-restaurant--banner-cac879.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--panic-restaurant--logo-078ab7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--panic-restaurant--previa-5f106c.png",
+  "descricao": "Panic Restaurant é um jogo de plataforma side-scrolling onde você joga como chef Cookie. O chef rival Ohdove assumiu o comando de seu restaurante e cabe a Cookie recuperá-lo.\r\n\r\nÉ um jogo de plataforma bastante básico. Você corre e pula, e os inimigos são colocados ao redor para tentar impedi-lo. Todo o jogo, planos de fundo, inimigos e chefes, tem como tema comida. Você encontra coisas como salsichas, fornos de microondas, cebolas e hambúrgueres no caminho pelo restaurante. Para sua ajuda, você sempre tem uma frigideira para derrotar os inimigos, e também pode encontrar outros itens, como uma colher e pratos para jogar nos inimigos.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "063 Panic Restaurant (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1992,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "433ea658a5a8438763a9df551718477b",
+  "_ssMd5_logo": "078ab7897db7ad8d9338957cff553496",
+  "_ssMd5_banner": "cac879e45d52103cffe0b2a941c7742b",
+  "_ssMd5_previa": "5f106c83034a76a87a281477cc4972ab",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "fa5f7b0dd19cac440b2e30082afe2fe1",
+  "_ssMd5_caixa3d": "d50da0ba779172783ff8038479ddabfc"
 }

@@ -1,16 +1,34 @@
 {
-  "nome": "WWF WrestleMania - The Arcade Game",
+  "nome": "WWF WrestleMania : The Arcade Game",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/WWF%20WrestleMania%20-%20The%20Arcade%20Game%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/73238969e4d494a864d5bc6313ac524e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--wwf-wrestlemania-the-arcade-game--capa-96fc3d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2a203bc569c35d34808e9db183902878.png",
   "logo": "https://cdn2.steamgriddb.com/logo/9365fb9878ff5dc9163492bc951d5d84.png",
+  "descricao": "A PANCADARIA VAI ROLAR SOLTA ! Soou o gongo! Suba no ringue e comece a quebrar a cara de seus adversários. Você participará de um campeonato com nada menos do que os 8 maiores astros da luta livre mundial, cada um com grande variedade de golpes capazes de esmagar os mais temidos desafiantes, literalmente! E os golpes baixos? Eles também são permitidos e vão levar os torcedores ao delírio, e os lutadores ao hospital. Escolha o modo head-to-head para enfrentar seus amigos ou inimigos. No modo cooperative você e mais um jogador combinam forças para derrotar o Mega Drive. Cada personagem conta com uma série de movimentos especiais e combos devastadores para fazer picadinho de seus oponentes.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Combate"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "WWF WrestleMania - The Arcade Game (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 463,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "96fc3dcf122af38ca1329a344316af9e",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "882856f4171b462940e95a68fefbe535",
+  "_ssMd5_caixa3d": "c012515eeda2b42baaa7d8a0c6e7ac4b"
 }

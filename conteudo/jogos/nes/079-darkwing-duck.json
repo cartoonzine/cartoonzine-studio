@@ -1,11 +1,34 @@
 {
-  "nome": "079 Darkwing Duck",
+  "nome": "Disney's Darkwing Duck",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/079%20Darkwing%20Duck%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-darkwing-duck--capa-682a2c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-darkwing-duck--banner-ad95b7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-darkwing-duck--logo-3d6f98.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-darkwing-duck--previa-80f922.png",
+  "descricao": "Vamos viver perigosamente!\r\nOs senhores do crime estão prontos para atacar novamente!\r\nF.O.W.L (Forfaiture Obscure Double Véreuse de Larcins), uma misteriosa organização criminosa, elaborou um plano para assumir o controle da charmosa cidade de Bourg-les-Canards. Seis de seus mais abomináveis ​​acólitos incendiaram a cidade. Apenas Mystermask (Darkwing), o pato imprudente, pode levá-los ao tribunal!\r\nJunte-se a Mystermask enquanto ele explora a floresta para frustrar o plano maligno de Moudugenou. Procure nos armazéns nas docas para encontrar MegaVolt e colocar um fim em suas ações. Cace os 6 criminosos astutos de F.O.W.L. e esteja pronto quando Mystermask lançar sua ofensiva contra o sinistro Steelbeak e sua fortaleza voadora!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "079 Darkwing Duck (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 71344,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "682a2cdc73fb8be92ba1c88b092fe229",
+  "_ssMd5_logo": "3d6f9889a7a8139f71a1cb844601851d",
+  "_ssMd5_banner": "ad95b739f1922bd31113dfc13628546d",
+  "_ssMd5_previa": "80f922ed0bec2b23a03ab2651cddad34",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "57d4745e105f019288765b489566cf50",
+  "_ssMd5_caixa3d": "bf4ed1b73a5e93d4287ab1e9969a3ab6"
 }

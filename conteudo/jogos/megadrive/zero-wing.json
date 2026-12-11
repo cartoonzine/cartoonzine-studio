@@ -7,10 +7,38 @@
   "capa": "https://cdn2.steamgriddb.com/grid/79f0a7bb9f4e7eefe98a4a8bb8d56551.png",
   "banner": "https://cdn2.steamgriddb.com/hero/8d3f4655fc114e84d9460e6a4f2f868c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/1e5c24bd1950b7adc646c06e8feb5b27.png",
+  "descricao": "Vindo diretamente dos arcades para o Mega Drive, você precisa comandar uma resistência aos piratas espaciais liderados pelo tirano Cats. A ação acontece em progressão horizontal com a possibilidade de atirar nos inimigos com os botões A e C e de sugá-los com o botão B para conseguir lançá-los contra seus aliados. É possível obter cinco tipos de power-ups após derrotar seus inimigos. Como curiosidade, a tradução do jogo para o inglês foi tão ruim que o primeiro grande meme dos video games surgiu de uma fala de Cats: &quot;ALL YOUR BASE ARE BELONG TO US&quot; (&quot;TODA SUA BASE SÃO PERTENCE A NÓS&quot;).",
+  "ano": 1992,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Zero Wing (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 326,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_cartucho": "0c0628a2497d662bbc86b52b3bc66f42",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_caixa3d": "4e185646167517bbad357c7b29b8263d",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,jp",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zero-wing--cartucho-jp-4a4534.png"
+  },
+  "_ssMd5_cartucho_jp": "4a4534a1b1f42d26bb698f0bbbfbdd67",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zero-wing--caixa3d-jp-0fca0e.png"
+  },
+  "_ssMd5_caixa3d_jp": "0fca0e245b7c81653565ed1e07baaa19"
 }

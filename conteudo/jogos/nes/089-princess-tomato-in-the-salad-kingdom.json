@@ -1,11 +1,34 @@
 {
-  "nome": "089 Princess Tomato in the Salad Kingdom",
+  "nome": "Princess Tomato in the Salad Kingdom",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/089%20Princess%20Tomato%20in%20the%20Salad%20Kingdom%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--princess-tomato-in-the-salad-kingdom--capa-6964d5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--princess-tomato-in-the-salad-kingdom--banner-829d15.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--princess-tomato-in-the-salad-kingdom--logo-2a6395.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--princess-tomato-in-the-salad-kingdom--previa-418623.png",
+  "descricao": "Muitas estações de cultivo atrás, o Reino das Saladas era uma terra pacífica. Mas um dia, o ministro Abóbora traiu o rei Brócolis sequestrando a princesa Tomate e roubando o emblema real de nabo, e os levou para seu castelo nas montanhas de abobrinha. Ele enviou suas fazendas cruéis para aterrorizar o Reino das Saladas. Pouco tempo depois, o rei morreu, incapaz de se recuperar da perda de sua linda filha. Mas ele prometeu a você, o valente Sir Pepino, a mão da princesa e todo o reino, se você salvar o lindo tomate das garras do malvado Abóbora.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "089 Princess Tomato in the Salad Kingdom (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1776,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "6964d5198834da8b2eb6bff663e7f9d0",
+  "_ssMd5_logo": "2a63955eff8e57684c096151bf6c22d3",
+  "_ssMd5_banner": "829d158faf8bda8343911ef2c83c19a0",
+  "_ssMd5_previa": "4186234e9a40654099c014b8fe0c2c52",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "c4a1d5f1a1d342708a1662210bd600d9",
+  "_ssMd5_caixa3d": "9ad53dc05a122a599df5805441d16ce2"
 }

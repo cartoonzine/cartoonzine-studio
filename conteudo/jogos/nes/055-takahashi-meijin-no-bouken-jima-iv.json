@@ -1,11 +1,34 @@
 {
-  "nome": "055 Takahashi Meijin no Bouken Jima IV",
+  "nome": "Takahashi Meijin No Bouken-jima 4",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/055%20Takahashi%20Meijin%20no%20Bouken%20Jima%20IV%20(J)%20%5BT%2BEng1.0_Demiforce%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--takahashi-meijin-no-bouken-jima-4--capa-db1da8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--takahashi-meijin-no-bouken-jima-4--banner-e34cf1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--takahashi-meijin-no-bouken-jima-4--logo-cef471.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--takahashi-meijin-no-bouken-jima-4--previa-9d8fc8.png",
+  "descricao": "Takahashi Meijin no B?ken Jima IV (Adventure Island IV) é um jogo de plataforma lançado em 1994 pela Hudson Soft para Family Computer, trata-se do 4º e último jogo da franquia Adventure Island. Diferencia-se dos anteriores por se passar em uma unica ilha e por conter senhas para voltar a jogar de onde se parou. O objetivo do jogo é resgatar seus 5 amigos dinossauros e na fase 6 sua namorada tina.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "055 Takahashi Meijin no Bouken Jima IV (J) [T+Eng1.0_Demiforce].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 71535,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "db1da8dad7c96f9093f952d96b33c15b",
+  "_ssMd5_logo": "cef471eac067676b3ab9074bd00aa24a",
+  "_ssMd5_banner": "e34cf1b3112d3f5c3cb9e60ccd5112e2",
+  "_ssMd5_previa": "9d8fc87ed05e929550a7dff8136d56b6",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "51755a4c86ed16fbd213e07ce613382c",
+  "_ssMd5_caixa3d": "8b36f6eae5d7e523ca38f700b9c2a030"
 }

@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/WWF%20Super%20WrestleMania%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/abdf990467c881601e963a68459a92a6.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--wwf-super-wrestlemania--capa-7e378b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/5a5c186d53a866426043cad5be6d4ad9.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/64cac348e977e01e1cf2e1d7eb38fe8c.png",
+  "descricao": "A primeira incursão do lendário WWF no Mega Drive foi essa versão Super WrestleMania, na qual o jogador pode escolher entre oito astros da luta livre americana. É possível encarar os modos One-on-One, Tag Team, 4-on-4 e o Ultimate Tournament. Você pode desferir socos, chutes e usar as cordas para obter impulso e conseguir novos golpes. Tome cuidado ao sair do ringue, pois a contagem regressiva vai começar, mas é possível seguir a pancadaria pelo lado de fora. Até dois jogadores poderão entrar no ringue para ver quem é o melhor.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Combate"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "WWF Super WrestleMania (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 405,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "7e378b6fb002bc4274bc1b29586898a6",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "4bd8235c73bc0a77c26a8d347374034e",
+  "_ssMd5_caixa3d": "b118a05c51fe0fc56e938ee646692ca4"
 }

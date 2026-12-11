@@ -1,12 +1,28 @@
 {
-  "nome": "Xump 2 - Back to Space",
+  "nome": "Xump 2 : Back to Space",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Xump%202%20-%20Back%20to%20Space%20(WR).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/f63dbc3aadd5797895fa5a1b1abebd16.png",
+  "descricao": "Help Misuki clean up deserted space fields. Her compatriot Holger lent out his headbot Xump to aid the mission.\r\n\r\nClear all dissolving tiles on single-screen levels by stepping on them on at a time. Some fields contain mines and need extra care in cleaning. Mines can be detonated when passing by or disarmed when Xump occupies that location for a short duration.\r\n\r\nThe mission briefing sounds easier said than done!",
+  "ano": 2020,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Xump 2 - Back to Space (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 540512,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "b67c997de74116767280eeeb36dfbfb6",
+  "_ssMd5_caixa3d": "e893b5fa63d482a898d62aae776a5b3b"
 }

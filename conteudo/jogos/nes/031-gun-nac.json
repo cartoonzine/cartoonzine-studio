@@ -1,11 +1,35 @@
 {
-  "nome": "031 Gun Nac",
+  "nome": "Gun Nac",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/031%20Gun%20Nac%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gun-nac--capa-32db93.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gun-nac--banner-3a4e5d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gun-nac--logo-3104ae.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gun-nac--previa-407443.png",
+  "descricao": "Um caça estelar da Federação Galáctica é enviado para destruir uma armada alienígena (liderada por coelhos robóticos gigantes desta vez - um tema incomumente caprichoso, de acordo com o Parodius contemporâneo) que ameaça colapsar o sol do seu sistema em uma supernova.\n\nGun-Nac é um atirador de cima para baixo no qual o jogador controla o caça estelar da Federação. Poderes e mecânica de gênero são como se poderia esperar de um &quot;shmup&quot;. agora com dinheiro colecionável que permite comprar armas e bombas diferentes para complementar sua arma principal padrão no mercado de armas entre níveis. Armas direcionais, acessórios e até quatro tipos de bombas também podem ser compradas para aumentar suas chances de sobrevivência, auxiliadas pelo controle do jogador sobre a velocidade com que sua nave se move pelos níveis. Apenas um jogador.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "031 Gun Nac (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1715,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "32db931d8e0e004b055b7f507a7f9a69",
+  "_ssMd5_logo": "3104ae1ca658b1eb6871f1109ad96c6f",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_banner": "3a4e5d7b946994afe9c82d813005d3a6",
+  "_ssMd5_previa": "407443ad9a3feb55a700b680cfcaa3b5",
+  "_ssMd5_cartucho": "678e803c9c1641d2fbe6cf456e038976",
+  "_ssMd5_caixa3d": "05b39024d01a3e86b150559a845ae6d4"
 }

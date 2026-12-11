@@ -1,11 +1,35 @@
 {
-  "nome": "076 Zombie Nation",
+  "nome": "Zombie Nation",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/076%20Zombie%20Nation%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--zombie-nation--capa-c84ede.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--zombie-nation--banner-35c916.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--zombie-nation--logo-c4f9d2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--zombie-nation--previa-27881d.png",
+  "descricao": "Em 1999, um objeto misterioso colide com o deserto e uma criatura misteriosa, Darc Seed aparece. Usando poderes magnéticos, ele logo transforma o povo dos Estados Unidos em zumbis e exerce influência sobre várias armas e objetos. Entre as armas que Darc Seed reivindica, está a lendária espada samurai, Shura. Quando o grande chefe do samurai, Namakubi, ouve isso, ele parte para os Estados Unidos para derrotar Darc Seed e recuperar a espada.\r\n\r\nO que torna isso tão incomum, porém, é que &quot;a grande cabeça do samurai&quot; deve ser tomada literalmente e Namakubi, portanto, é uma cabeça gigante e sem corpo. Sua principal arma é a capacidade de disparar projéteis de seus olhos e bombas de sua boca, que ele dispara contra vários inimigos, objetos e edifícios. Além disso, se um refém de zumbi cair pela janela, ele pode resgatá-lo para aumentar lentamente seus ataques.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "076 Zombie Nation (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1504,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "c84ede7f8a1158d20385dca2da201481",
+  "_ssMd5_logo": "c4f9d2cc7112746f34b09462d7e7f03c",
+  "_ssMd5_banner": "35c916a92774c37702c7db470f33b708",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "27881d7e614191e5ccd1c38b8a901394",
+  "_ssMd5_cartucho": "86125dfe4cf2f61fcd781936f24aa41d",
+  "_ssMd5_caixa3d": "8a5bdc02d730d5f8ce91f7f0ae580bb7"
 }

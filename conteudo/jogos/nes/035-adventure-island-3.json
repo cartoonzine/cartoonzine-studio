@@ -1,11 +1,34 @@
 {
-  "nome": "035 Adventure Island 3",
+  "nome": "Adventure Island 3",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/035%20Adventure%20Island%203%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--adventure-island-3--capa-191b67.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--adventure-island-3--banner-e7b82f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--adventure-island-3--logo-57f70a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--adventure-island-3--previa-c11238.png",
+  "descricao": "A namorada de Master Higgins é mais uma vez seqüestrada por alienígenas e você tem que resgatá-la, atravessando os mais variados níveis. \r\n\r\nA jogabilidade e o design não mudaram muito desde Adventure Island II. Existe um mapa do mundo, você pode escolher itens antes de começar um nível, os níveis são bem curtos (ao contrário de Adventure Island, onde cada grande nível continha várias etapas).\r\n\r\nViaje em vários tipos de dinossauros, jogue bumerangues em caracóis, pássaros, cobras e crânios, colecione uvas e maçãs, pule pedras e, é claro, cavalgue seu velho e fiel skate.",
+  "ano": 1996,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "035 Adventure Island 3 (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-07"
+  "_completadoEm": "2026-12-07",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1521,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssMd5_capa": "191b676d21d891646fe23550c79d9677",
+  "_ssMd5_logo": "57f70afa311fcc2f412c82847ca1a405",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "c11238ec49c388702eee149ce743e8a0",
+  "_ssMd5_banner": "e7b82fa8f75280b31788dad997f7b433",
+  "_ssMd5_caixa3d": "0dfd4775ba0fb3d2808df6ab6f5e5635",
+  "_ssMd5_cartucho": "9354e5cb76910564fe0aa50ee01877be"
 }
