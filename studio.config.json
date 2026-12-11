@@ -33,7 +33,7 @@
       "tipo": "canal24h",
       "app": "cartoonzine",
       "icone": "📺",
-      "fonteCloud": { "nome": "Desenhos 24 Horas", "tipo": "vod_m3u", "prefixoId": "LIV_KID", "targetCategory": "Desenhos 24H", "agruparSeries": false }
+      "fonteCloud": { "nome": "Desenhos 24 Horas", "tipo": "vod_m3u", "prefixoId": "LIV_KID", "targetCategory": "CZPlus", "agruparSeries": false }
     },
     {
       "id": "youtoon",
@@ -41,11 +41,11 @@
       "tipo": "canal24h",
       "app": "cartoonzine",
       "icone": "▶️",
-      "_comentario": "Canais de desenhos do YouTube (aba YouToon do Desenhos 24H). Link: youtube.com/channel/UC…/live (live 24h), youtube.com/channel/UC… (vídeos do canal), playlist ou vídeo. Uma lista por idioma (veja idiomasYouToon): cada canal fica em conteudo/youtoon/<idioma>/ e cada idioma vira um arquivo e uma fonte no cloud. Sem idioma = Português.",
+      "_comentario": "Canais de desenhos do YouTube (aba YouToon do CZ+). Link: youtube.com/channel/UC…/live (live 24h), youtube.com/channel/UC… (vídeos do canal), playlist ou vídeo. Uma lista por idioma (veja idiomasYouToon): cada canal fica em conteudo/youtoon/<idioma>/ e cada idioma vira um arquivo e uma fonte no cloud. Sem idioma = Português.",
       "subpasta": "idioma",
       "padroes": { "idioma": "Português" },
       "listasPorIdioma": "idiomasYouToon",
-      "fonteCloud": { "nome": "YouToon", "tipo": "vod_json", "categoryType": "live", "prefixoId": "YTN_BR", "targetCategory": "Desenhos 24H" }
+      "fonteCloud": { "nome": "YouToon", "tipo": "vod_json", "categoryType": "live", "prefixoId": "YTN_BR", "targetCategory": "CZPlus" }
     },
     {
       "id": "youcine",
