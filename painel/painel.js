@@ -463,7 +463,7 @@
             .filter(i => !estado.marca || (estado.marca === '—' ? !i.marca : i.marca === estado.marca))
             .filter(i => !estado.idiomaCZ || !ehColecaoCZ(col) || idiomaCZDe(col, i) === estado.idiomaCZ)
             .filter(i => !estado.estante || col.tipo !== 'livro' || (estado.estante === '—' ? !i.categoria : C.traduzirCategoria(i.categoria || '') === estado.estante || i.categoria === estado.estante))
-            .filter(i => f === 'todos' || (f === 'rascunhos' ? i.rascunho : f === 'publicados' ? !i.rascunho : f === 'semlicenca' ? semLicenca(i) : f === 'sopc' ? !!i.soPC : f.startsWith('console:') ? i.console === f.slice(8) : true))
+            .filter(i => f === 'todos' || (f === 'rascunhos' ? i.rascunho : f === 'publicados' ? !i.rascunho : f === 'semlicenca' ? semLicenca(i) : f === 'sopc' ? !!i.soPC : f.startsWith('console:') ? i.console === f.slice(8) : f.startsWith('pubconsole:') ? !i.rascunho && i.console === f.slice(11) : true))
             .sort((a, b) => String(a.nome).localeCompare(String(b.nome), 'pt', { numeric: true }));
     }
 
@@ -589,7 +589,8 @@
         const consolesUsados = col.tipo === 'jogo' ? [...new Set(itensDaColecao(col.id).map(i => i.console).filter(Boolean))] : [];
         const opcoesFiltro = [['todos', 'Todos'], ['rascunhos', 'Só rascunhos'], ['publicados', 'Só publicados']]
             .concat(col.tipo === 'jogo' ? [['semlicenca', 'Sem licença conferida'], ['sopc', 'Só PC']] : [])
-            .concat(consolesUsados.map(c => ['console:' + c, 'Console: ' + (consoles.get(c) || c)]));
+            .concat(consolesUsados.map(c => ['console:' + c, 'Console: ' + (consoles.get(c) || c)]))
+            .concat(consolesUsados.map(c => ['pubconsole:' + c, 'Só publicados: ' + (consoles.get(c) || c)]));   // ✅ publicados de um console
         $('#conteudo-aba').innerHTML = `
           ${barraPaises(col)}
           ${barraIdiomasLivro(col)}
@@ -781,7 +782,7 @@
         const daCol = estado.indice.filter(i => i.caminho.startsWith('conteudo/' + col.id + '/'));
         const conta = id => daCol.filter(i => i.console === id).length;
         const usados = consoles.filter(c => conta(c.id)).sort((a, b) => conta(b.id) - conta(a.id));
-        const filtroAtual = String(estado.filtro || '').startsWith('console:') ? estado.filtro.slice(8) : '';
+        const filtroAtual = String(estado.filtro || '').startsWith('console:') ? estado.filtro.slice(8) : String(estado.filtro || '').startsWith('pubconsole:') ? estado.filtro.slice(11) : '';
         let atual = (usados.find(c => c.id === filtroAtual) || usados[0] || {}).id;
         if (!atual) { aviso('Nenhum jogo com console definido nesta coleção.', 'ruim'); return; }
         const nomeConsole = id => (consoles.find(c => c.id === id) || {}).nome || id;
