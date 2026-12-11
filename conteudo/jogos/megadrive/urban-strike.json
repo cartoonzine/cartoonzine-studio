@@ -3,14 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Urban%20Strike%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6ac8e08e6bccd54722a88a3fa3b17f9e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--urban-strike--capa-d24c74.png",
   "banner": "https://cdn2.steamgriddb.com/hero/3b0cc7bcc871da67259a21b278670614.png",
   "logo": "https://cdn2.steamgriddb.com/logo/aee642bc38526fe569ff9c579320eb79.png",
+  "descricao": "Uma organização política pretende atacar os Estados Unidos e você precisará estar a postos para resolver qualquer problema. A jogabilidade envolve ultrapassar dez fases divididas em 40 missões, que abrangem desde resgate a pessoas até ataques a bases inimigas. A ação acontece também em terra com veículos especiais e a pé, assim como continua oferecendo ataques aéreos com os poderosos helicópteros de combate.",
+  "ano": 1994,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Urban Strike (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 229,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "d24c74950ad979910993d9c63eed81ef",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "802c4dabdc0ef8c2fdd6d7c1ab7b6b52",
+  "_ssMd5_caixa3d": "33b6cb706becceb240bd1cf7f5730479"
 }

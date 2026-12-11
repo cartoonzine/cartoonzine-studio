@@ -4,14 +4,42 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Terminator%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Terminator%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5f3643f581a3e70e277dcfcdd94f0872.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-terminator--capa-8c71f3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/53e6b88d8f4ecf68bd9d713dabfda2aa.png",
   "logo": "https://cdn2.steamgriddb.com/logo/1ecbc83e61c925b0de07287ef815d7fc.png",
+  "descricao": "O jogo licenciado Terminator para os consoles Sega era um jogo de plataforma bastante normal. No entanto, os seis níveis do jogo espelham a história do filme O Exterminador do Futuro bem de perto quando você assume o papel de Kyle Reese e sua missão de salvar Sarah Connor da eliminação.Como o jogo acompanha o filme estritamente, a primeira missão que envolve explodir o computador da SkyNet e escapar com o tempo é uma das mais difíceis e algo que a maioria dos jogadores lembra com amor ou ódio.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "The Terminator (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 116,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "8c71f30ffd00f769eef8035f400caa38",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "869ee4e58c2f0836781868d80de769b1",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "14d01204824f9b9164c91b10ed4e05d4",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-terminator--cartucho-us-c9915f.png"
+  },
+  "_ssMd5_cartucho_us": "c9915fa1bf44c98d6b64c8af7f1e3539",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-terminator--caixa3d-us-b9158e.png"
+  },
+  "_ssMd5_caixa3d_us": "b9158e023262f3c2d083756527477048"
 }

@@ -3,8 +3,11 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zoom!%20(WR).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/c22be77905b41fa05013dda4e6bf90fe.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/615231cf31bd9c2ec9bb9c7acdb5f626.png",
   "console": "megadrive",
   "_romArquivo": "Zoom! (WR).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-11"
 }

@@ -6,11 +6,28 @@
   "capa": "https://cdn2.steamgriddb.com/grid/804f3ce74ef2f047184a1ee9cf7c85fb.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/1506c055e487079a81c6c7407c0fdc76.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/6a1b7b799de3b005babc07cf7f4e5a4f.png",
+  "descricao": "Lançado exclusivamente nos mercados japonês e europeu, Twin Hawk iniciou sua trajetória nos arcades em 1989 e ganhou uma conversão para Mega Drive no ano seguinte. A história coloca você em uma missão dramática junto à sua equipe de elite pela soberania de seu país. A ação de jogo acontece em progressão vertical por quatro grandes fases. Você poderá atirar com tiros normais e conseguirá recolher três tipos de power-ups durante o percurso. O botão B chama a sua equipe para um ataque em conjunto ou para lançar uma poderosa bomba, você decide.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Twin Hawk (JP - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 474,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "8f3252e126d6b83e45f7b88190abf28e",
+  "_ssMd5_caixa3d": "09b0a002bbdaa068ecd94e16f70e189f"
 }

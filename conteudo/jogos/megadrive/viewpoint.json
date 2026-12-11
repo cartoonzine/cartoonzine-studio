@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Viewpoint%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/99f6dfa7771dbc7b55cdbf256e57d8a0.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--viewpoint--capa-10f94b.png",
   "banner": "https://cdn2.steamgriddb.com/hero/285e161ff08d9968c62e1c7a5b46a291.png",
   "logo": "https://cdn2.steamgriddb.com/logo/472a2564e184fd7fc2d118d3d74e7261.png",
+  "descricao": "Vindo diretamente dos arcades, Viewpoint recebeu uma conversão especial para o Mega Drive. A ação segue o jogo original e coloca você no comando de uma nave especial através de um confronto contra forças hostis em perspectiva isométrica. É possível se movimentar pela tela de jogo, sendo necessário atirar nos inimigos para avançar. O jogador consegue carregar os tiros para maior dano e lançar bombas pressionando os botões A + C.",
+  "ano": 1994,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Diagonal"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Viewpoint (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 564,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "10f94b2ddcedabacb49d6b69104caab3",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "8cb1a2df76d97e51be0312aea688f2c9",
+  "_ssMd5_caixa3d": "66e6b572e9ca1b57e2dc99ef67591f57"
 }

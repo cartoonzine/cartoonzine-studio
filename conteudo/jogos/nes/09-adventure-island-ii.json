@@ -3,8 +3,12 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20Platformers%20-%20Cygnus%20Destroyer%20(YouTube)/09%20Adventure%20Island%20II%20(USA).nes"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/af6ff3739e3b2d2d06a3ef48f50eb386.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8fe6833df81e224e08ce9be4abfa89a0.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/19eaedf0b1e5bdc01b47ecb005081a63.png",
   "versao": "EUA",
   "console": "nes",
   "_romArquivo": "09 Adventure Island II (USA).nes",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_completadoEm": "2026-12-11"
 }

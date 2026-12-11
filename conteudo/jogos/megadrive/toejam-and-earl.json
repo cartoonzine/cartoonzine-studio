@@ -1,17 +1,44 @@
 {
-  "nome": "ToeJam and Earl",
+  "nome": "ToeJam & Earl",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/ToeJam%20and%20Earl%20(JP%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/ToeJam%20and%20Earl%20(US%20-%20EU%20-%20KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1364fc4edc3403ce6cea364687b063d5.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toejam-e-earl--capa-b67e99.png",
   "banner": "https://cdn2.steamgriddb.com/hero/8d8ab22b5c1096d6806bece836a2d0b5.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/bdc8b08ca966b6626e1f186f03c9a060.png",
+  "descricao": "Toejam e Earl são dois alienígenas do planeta Funkotron. Um dia, eles estão cruzando sua galáxia no passeio doce da nave espacial. Infelizmente, Earl não estava prestando atenção suficiente para onde ele estava dirigindo e bateu a nave em um asteróide. A nave acidentada aterrissou no planeta mais bizarro da galáxia: a Terra.\r\nToejam e Earl devem viajar de nível para nível na Terra e coletar as 10 peças dispersas da nave. Mas os vários Earthlings, como Nerd Herds, Hamsters gigantes, Phantom Ice Cream Trucks e o Bogeyman vão dificultar isso.\r\nOs itens de poder que TJ e E podem pegar vêm sob a forma de presentes embrulhados. Você nunca sabe realmente o que é um poder até você abri-lo. Além disso, os níveis aleatórios e os locais dos itens tornam-no um jogo diferente a cada vez.\r\nO jogo possui uma divisão de tela dinâmica - tela que une o modo de 2 jogadores.\r\nOs jogadores começam o jogo um perto do outro. Se alguém se afastar do outro, a tela se divide verticalmente para permitir que cada jogador se mova livremente. Quando os jogadores estão novamente próximos, as telas se juntam para se tornar uma única tela.\r\nJogo incrível e obrigatório para todos os fãs do Mega Drive/Genesis.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "ToeJam and Earl (JP - EU) (Rev-A).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 113,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "b67e990fc79d0ebc841fd7dd4b397957",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "547ffa531855a10f93fa9b2cbf41e999",
+  "_ssMd5_caixa3d": "6e5c53741057e94f5efe19b65654ff5a",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "jp,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toejam-e-earl--cartucho-us-d4e84f.png"
+  },
+  "_ssMd5_cartucho_us": "d4e84f2274e4ec864deb2fbe73e14057",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toejam-e-earl--caixa3d-us-4ebaa8.png"
+  },
+  "_ssMd5_caixa3d_us": "4ebaa878f7824c67a8af304544f3a8d8"
 }

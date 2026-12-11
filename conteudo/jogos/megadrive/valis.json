@@ -4,14 +4,32 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Valis%20(US)%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Valis%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/36dd0df1360a36af1484c2512c4a166c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--valis--capa-d745d9.png",
   "banner": "https://cdn2.steamgriddb.com/hero/0654b2f2190e07eb8799f7174eb01be3.png",
   "logo": "https://cdn2.steamgriddb.com/logo/56dfff50a8534dfa8c6d4dc3d905f8b1.png",
+  "descricao": "Yuko Ahso foi outrora uma estudante comum do ensino secundário. Ou pelo menos a sua vida era vulgar. O seu amigo Reiko namorou com um Rei das Trevas chamado Rogles, e desapareceu. Imediatamente, monstros atacaram-na. Ela pensava que ia morrer de certeza, mas uma espada mística chamada Valis apareceu perante ela. Usando a espada, Yuko defendeu-se contra os monstros, e foi transportada para uma terra estranha, onde lhe foi dito que era a guerreira escolhida de Valis e que tinha de derrotar Rogles, ou tanto o mundo humano como o mundo dos sonhos seriam atirados para o caos.\r\nValis: The Fantasm Soldier é um jogo de plataforma de scrolling lateral. Yuko pode saltar e atacar inimigos com a sua espada Valis, que pode ser melhorada e utilizada como arma à distância, recolhendo power-ups encontrados nos níveis. Ela também pode encontrar e usar itens que lhe dão ataques poderosos ou invencibilidade temporária.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG",
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Valis (US) (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 585,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "d745d99c638e2d8f16b93b2b071e61d8",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "361bb2b9449f6449a8639a54a5d54889",
+  "_ssMd5_caixa3d": "9923701a7b282a6777ef55eaad9f67bb"
 }

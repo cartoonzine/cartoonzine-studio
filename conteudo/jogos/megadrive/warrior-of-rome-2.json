@@ -1,14 +1,31 @@
 {
-  "nome": "Warrior of Rome 2",
+  "nome": "Warrior of Rome II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Warrior%20of%20Rome%202%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5b0485a53252cb74296fa3b647382f52.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--warrior-of-rome-ii--capa-07f7d4.png",
   "logo": "https://cdn2.steamgriddb.com/logo/ff8e103e8991969dbaabb759895d6f24.png",
+  "descricao": "Warrior of Rome II é um jogo de estratégia em tempo real semelhante ao Populous, no qual o jogador controla o Exército Romano. O jogador controla um número de unidades individuais em cada mapa, que pode ser direcionado de várias maneiras, como aproximar e atacar um alvo em particular, construir ou demolir estruturas, ou formar ou desmembrar unidades.\r\n\r\nO cenário single-player começa com César recebendo ordens de Roma para reprimir uma revolta na Ásia. Há também um modo de batalha livre para um ou dois jogadores que possui várias dezenas de mapas para escolher. Uma característica única do jogo é o sistema de menus altamente configurável. O jogador pode mover, redimensionar, reorganizar e fechar qualquer uma das diferentes janelas de informações como achar melhor.",
+  "ano": 1992,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Warrior of Rome 2 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1225,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "07f7d4f2ed2c1cd3494cc7abddc89c1d",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "2faa8da4218971dcf6f80198ce0426e3",
+  "_ssMd5_caixa3d": "79d57255b7d5f0f32f8e27be34743296"
 }

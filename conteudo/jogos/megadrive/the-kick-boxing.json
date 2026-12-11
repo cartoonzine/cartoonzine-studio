@@ -1,12 +1,31 @@
 {
-  "nome": "The Kick Boxing",
+  "nome": "Best of the Best : Championship Karate",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Kick%20Boxing%20(JP%20-%20KR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--best-of-the-best-championship-karate--capa-97f2eb.png",
+  "descricao": "Best of the Best Championship Karate é um realista jogo de luta. Depois de escolher seu lutador por seus parâmetros (força, vigor e resistência), você pode escolher entre 55 movimentos diferentes. Depois você pode treinar seu lutador em uma academia antes das lutas reais. Para dominar o jogo, é preciso alternar treinamentos e lutas, pois o treinamento melhora vigor, força e resistência. Tenha cuidado, perder uma luta reduz esses parâmetros, então você precisa estar pronto antes de entrar no ringue!",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Boxe"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "The Kick Boxing (JP - KR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 480,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "97f2eb468fc554e5a66bfc75825e92ed",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "174d78e346fb393c7d346fa5f76001a1",
+  "_ssMd5_caixa3d": "e795c96327e4ad83de5a719cea74b71b"
 }

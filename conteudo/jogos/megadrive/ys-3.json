@@ -3,9 +3,13 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ys%203%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/4e2b695e165365b19acbc179eb3c05a9.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/f05b89782a7449f1242cf971dfee5724.jpg",
+  "logo": "https://cdn2.steamgriddb.com/logo/f321d1828715ef2d889efb20b8c706b0.png",
   "versao": "EUA",
   "console": "megadrive",
   "_romArquivo": "Ys 3 (US).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-11"
 }

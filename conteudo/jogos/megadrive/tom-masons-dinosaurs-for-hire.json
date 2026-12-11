@@ -1,16 +1,35 @@
 {
-  "nome": "Tom Masons Dinosaurs for Hire",
+  "nome": "Tom Mason's Dinosaurs for Hire",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tom%20Masons%20Dinosaurs%20for%20Hire%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b249bc1736c7b63b1d5abad05dee73b2.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tom-mason-s-dinosaurs-for-hire--capa-54fe44.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1543843a4723ed2ab08e18053ae6dc5b.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/d82c8d1619ad8176d665453cfb2e55f0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tom-mason-s-dinosaurs-for-hire--previa-d7410c.png",
+  "descricao": "Os dinossauros estão de volta! E estes terríveis monstros pré-históricos estão prontos para atacar com suas enormes presas afiadas... Mentira! Esta história de presas, ataques e mordidas é coisa do passado!\r\nDinossauro moderno é diferente: usa as mais fantásticas armas para acabar com as feras pré-históricas e ninjas criados por um ditador maluco. Estes simpáticos dinos não estão nem aí para monstros gigantescos ou situações de perigo. Eles querem pólvora!\r\n\r\nEsta será sua nova gangue:\r\n\r\nArchie, o Tiranossauro Rex, é o líder dos dinossauros e tem uma única idéia na cabeça: eliminar.\r\nLorenzo é um Tricerátope surfista, que vai fazer muito barulho com sua arma calibre 50.\r\nPor último, mas não menos destruidor, Reese, o Estegossauro, disposto a explodir os inimigos com o seu canhão.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Tom Masons Dinosaurs for Hire (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 577,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "54fe440ed0c86b0449f65cd016e7a20f",
+  "_ssMd5_previa": "d7410c596c1f474e1df10936724a0f81",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "87129a8dadf383a601be132feeaeb2b7",
+  "_ssMd5_caixa3d": "c410b2cc316542bc85130616642610cc"
 }

@@ -1,14 +1,34 @@
 {
-  "nome": "The Magic School Bus - Space Exploration Game",
+  "nome": "Scholastic's The Magic School Bus : Space Exploration Game",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Magic%20School%20Bus%20-%20Space%20Exploration%20Game%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0af736a8e1bbc2a63cf19afc23a42356.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--scholastic-s-the-magic-school-bus-space-exploration-game--capa-8b7d28.png",
   "logo": "https://cdn2.steamgriddb.com/logo/a1351003cfbd7043b59eaf743861c884.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--scholastic-s-the-magic-school-bus-space-exploration-game--previa-4e8112.png",
+  "descricao": "Neste jogo da série educativa Magic School Bus, seus professores o convidam a explorar os infinitos mistérios do sistema solar. Mas nada de aulas chatas no quadro negro, você vai viajar de verdade pelo espaço sideral.\nA primeira missão é viajar até a lua. No comando de uma espaçonave com visão em primeira pessoa, você cruzará o espaço atirando em asteroides e batendo fotos. Depois, com visão externa à nave, você deve pousar na superfície lunar. Missão cumprida? Ainda não: chegou a hora de deixar a nave e explorar a lua no típico estilo plataforma. Cada planeta apresenta visual e minigames diferentes.",
+  "ano": 1995,
+  "generos": [
+    "Educacional",
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "The Magic School Bus - Space Exploration Game (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 378,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "8b7d288b3311f7816ee69b067fdb7dcc",
+  "_ssMd5_previa": "4e8112e6bd527a0ff14d085d333d0ef7",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "4beba649419b8a69c7720e540685cbf6",
+  "_ssMd5_caixa3d": "dfc8801ca972fa3a3946796930622810"
 }

@@ -4,10 +4,27 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Top%20Pro%20Golf%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/cb1db4f757a347b89d35a325ed682d63.png",
+  "descricao": "Lançado exclusivamente no mercado japonês, Top Pro Golf coloca o jogador nos campos de golfe ao redor do Japão para disputar diversos torneios e campeonatos. São quatro modos de jogo: Stroke, Match, Handy e Tournament, sendo possível salvar seu progresso com passwords. São 15 jogadores à disposição para disputar as partidas. Você consegue escolher a profundidade dos lançamentos e precisará ficar atento à barra de energia para não &quot;espirrar o taco&quot; e lançar a bolinha num banco de areia.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Top Pro Golf (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1211,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "e56d5a35960a13cf07c06b1aa1d5ea29",
+  "_ssMd5_caixa3d": "9f67b78f622ac87c77c3e3bf47aebd7c"
 }

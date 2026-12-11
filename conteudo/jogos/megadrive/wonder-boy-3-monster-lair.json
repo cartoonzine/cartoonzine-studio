@@ -6,11 +6,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/eaf735ae4f6a1ec5aeb1f1bf20d67dca.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f0dc93c88adb92bda4c16ff5ad2b3346.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b88764f1c889943b3800a04d001e29c0.png",
+  "descricao": "Wonder Boy III: Monster Lair é um jogo completamente diferente da maioria dos jogos da série Wonder Boy. Você é um cara de cabelos verdes que deve atacar os invasores que tentam coletar armas e usá-las para destruir a terra. O jogo começa como um simples jogo de plataforma, mas é justamente quando Wonder Boy entra no crânio mais adiante que o jogo é transformado em shoot'em up, então basicamente a jogabilidade consiste em cenas de ação e de shooter.\n\nNas cenas de ação, sua vitalidade diminui à medida que você se aproxima do crânio, mas isso pode ser restaurado com a coleta de frutas. Uma grande variedade de armas pode ser escolhida, e isso não apenas permite que você use as armas por um período limitado de tempo, mas elas também aumentam sua vitalidade.\n\nNas cenas de tiro, você monta seu amigo cor-de-rosa enquanto faz o seu caminho através da cena. Aqui, sua vitalidade permanece estática, a menos que você seja atingido por um inimigo que esteja passando. Como de costume, há um chefe esperando por você no final que você deve derrotar. Cada chefe muda de cor para mostrar quanto dano foi causado a ela. Você tem que derrotar alguns chefes em dois estágios.\n\nSe a sua vitalidade ficar baixa em cada cena, você perderá uma vida. Você também pode escolher que a Wonder Girl se junte a você, pois dois jogadores podem jogar o jogo.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Wonder Boy 3 - Monster Lair (JP - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 202,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "9519a14a5f59dd12f9006bb8ed753619",
+  "_ssMd5_caixa3d": "2dd4f1715a30e3c6cccdb847224068dc"
 }

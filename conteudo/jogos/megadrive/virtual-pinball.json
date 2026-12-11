@@ -3,12 +3,29 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Virtual%20Pinball%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b046c5817fc9f984b014686b4180b7f9.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--virtual-pinball--capa-e96ce0.png",
   "logo": "https://cdn2.steamgriddb.com/logo/884efae1dceb401bc4a760488c051f3f.png",
+  "descricao": "Em Virtual Pinball, você consegue jogar o seu passatempo favorito em uma das 29 mesas já criadas pelos desenvolvedores ou personalizar ao seu gosto. O jogador ainda consegue definir a trilha sonora da partida, a velocidade da bolinha e a tela de fundo da mesa, salvando-a em dez slots dedicados na bateria interna do cartucho. Até quatro jogadores poderão disputar as partidas em rodadas alternadas, com mesas multi-level e diversos bônus especias.",
+  "ano": 1993,
+  "generos": [
+    "Pinball"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Virtual Pinball (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 704,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "e96ce0c9ab37d86052fa16cde9cb1cb8",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "a357c311c96b014722a5fe3019bb1852",
+  "_ssMd5_caixa3d": "40059af1c16c751c0ed0662ec4997b64"
 }

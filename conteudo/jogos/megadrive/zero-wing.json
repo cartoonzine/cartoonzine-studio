@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zero%20Wing%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zero%20Wing%20(JP).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/79f0a7bb9f4e7eefe98a4a8bb8d56551.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/8d3f4655fc114e84d9460e6a4f2f868c.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/1e5c24bd1950b7adc646c06e8feb5b27.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Zero Wing (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-11"
 }

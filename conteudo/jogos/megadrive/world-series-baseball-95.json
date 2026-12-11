@@ -1,13 +1,33 @@
 {
-  "nome": "World Series Baseball 95",
+  "nome": "World Series Baseball '95",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Series%20Baseball%2095%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/fa751ca3406de2bd13b1a764f02413e2.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-series-baseball-95--capa-a9dd87.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-series-baseball-95--previa-ee18aa.png",
+  "descricao": "A Sega voltou a campo e colocou no mercado a temporada 94 da franquia World Series Baseball. O jogo traz a atualização dos 700 jogadores da Major League Baseball com estatísticas e atributos de jogo. Novos efeitos sonoros fazem parte do pacote, com um modo especial que conta a história dos 50 maiores times de todos os tempos da MLB e suas lendas em campo. Encare os modos League, All-Stars, Playoffs e World Series com jogadores lendários da liga americana de basebol.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "World Series Baseball 95 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1234,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "a9dd878763b6fc62a7711b1f289b1de6",
+  "_ssMd5_previa": "ee18aaf0b3d92b2d3fb497053ba5ca2a",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "5be8c9e785bdce940b571d462655c280",
+  "_ssMd5_caixa3d": "e6bee466747b6c858162e58862490fa4"
 }

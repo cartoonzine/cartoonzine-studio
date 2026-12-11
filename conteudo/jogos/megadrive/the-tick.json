@@ -3,14 +3,33 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Tick%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0ff34d9868b475ca433c7f8f4e0d8234.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-tick--capa-e97143.png",
   "banner": "https://cdn2.steamgriddb.com/hero/bc83c3fff37bd10f5ccdb3916b18f54e.png",
   "logo": "https://cdn2.steamgriddb.com/logo/af4d3ce5d7a2e6955130f2b2720d0873.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-tick--previa-7811c6.png",
+  "descricao": "Baseado na série animada e nos quadrinhos de mesmo nome, você controla um herói que precisa avançar pela tela recheada de inimigos ninjas. A ação envolve saltar com o botão A, dar socos e uma poderosa sequência com o botão B e também chutes com botão C. É possível pedir auxílio pressionando os botões B e C, mas não abuse, pois este recurso é limitado. Você precisará ultrapassar mais de 40 fases com velhos conhecidos no confronto.",
+  "ano": 1994,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "The Tick (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 652,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "e9714323cb9f9199ae292143b4059ea6",
+  "_ssMd5_previa": "7811c61a3c24c66fe6f3cc98531bfad9",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "d6bdf133d912e2c2d771e2ddf5194977",
+  "_ssMd5_caixa3d": "1f7621d8aa2e248f4bbe853a2f551430"
 }

@@ -1,5 +1,5 @@
 {
-  "nome": "The Smurfs",
+  "nome": "Schtroumpfs, Les",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Smurfs%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Smurfs%20(EU).md"
@@ -7,11 +7,37 @@
   "capa": "https://cdn2.steamgriddb.com/grid/a3d66b960ccbd5bac6179ff3cfe2ab08.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e3cfe7e0a4271a14d3dad39253b15f1d.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5f5e194f53a1954f7b842d439bfb80ff.png",
+  "descricao": "Em um simpático jogo de plataforma 2D, o jogador controla um Smurf que vai atrás de seus companheiros sequestrados por Gargamel. Os sprites e fases são extremamente variados e bem coloridos, dando a impressão de se estar jogando no desenho animado. Com uma jogabilidade simples, mas acessível, o jogo tem poucas mudanças para cada plataforma, sendo que a versão de Super Nintendo e Mega Drive escondem fases bônus e a surpreendente possibilidade de entrar na vila dos Smurfs logo no início do jogo.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Brasil",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "The Smurfs (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 56,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "8f9a33cc4c573419f1ee208696665583",
+  "_ssMd5_caixa3d": "27ddda6358b8f599b02e814e1a0c77cd",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "br,eu",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_cartuchos": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--schtroumpfs-les--cartucho-eu-8f9a33.png"
+  },
+  "_ssMd5_cartucho_eu": "8f9a33cc4c573419f1ee208696665583",
+  "_caixas3d": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--schtroumpfs-les--caixa3d-eu-27ddda.png"
+  },
+  "_ssMd5_caixa3d_eu": "27ddda6358b8f599b02e814e1a0c77cd"
 }

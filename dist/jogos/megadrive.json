@@ -58,6 +58,11 @@
   },
   {
    "title": "Virtua Racing (USA)",
+   "desc": "A Fórmula 1 acaba de ganhar mais um equipamento de última geração: o microchip SVP, criado para maximizar as possibilidades de efeitos especiais. Com toda esta tecnologia em suas mãos, você terá mais de 9.000 polígonos por segundo, e uma velocidade 12 vezes maior do que um cartucho normal. A perfeita sensação de tridimensionalidade e velocidade real!! Ideal para treinamentos de um piloto profissional. Como você!",
+   "year": 1994,
+   "genre": [
+    "Corrida, Pilotagem"
+   ],
    "added": "2026-12-07",
    "bannerlogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--logo-b32247.png",
    "preview": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/virtua-racing--video-647661.mp4",
@@ -75,7 +80,16 @@
    "video": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/virtua-racing--video-647661.mp4",
    "previewThumb": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--previa-c8de45.png",
    "console": "megadrive",
+   "players": 2,
    "core": "segaMD",
+   "carts": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--virtua-racing--cartucho-us-c46523.png",
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--virtua-racing--cartucho-jp-600cf3.png"
+   },
+   "box3ds": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--virtua-racing--caixa3d-us-cfa00d.png",
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--virtua-racing--caixa3d-jp-d56404.png"
+   },
    "nomeBase": "Virtua Racing",
    "regiao": "eu",
    "versao": "USA"
@@ -103,6 +117,7 @@
    ],
    "added": "2026-12-07",
    "bannerlogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--logo-f39db4.png",
+   "logo": "https://cdn2.steamgriddb.com/logo/3f56a7eb56c0b4598fc22a65a4035bf5.png",
    "bgImg": "banner",
    "studio": "jogos/megadrive/yu-yu-hakusho-gaiden",
    "url": "https://archive.org/download/CentralArquivista-Mega-Drive/Yu%20Yu%20Hakusho%20-%20Gaiden%20(JP).md",

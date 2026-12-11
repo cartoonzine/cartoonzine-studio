@@ -1,13 +1,32 @@
 {
-  "nome": "Toys - Let the Toy Wars begin!",
+  "nome": "Toys",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Toys%20-%20Let%20the%20Toy%20Wars%20begin!%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e5590e93916983116aaace75a4ab49d0.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toys--capa-7a5c86.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--toys--previa-634457.png",
+  "descricao": "Baseado no filme de comédia &quot;A Revolta dos Brinquedos&quot;, Toys conta a história da Fábrica de Brinquedos Zevo. O local era um lugar feliz e tranquilo que só criava brinquedos inocentes, mas desde quando o maligno General Zevo tomou conta, sua intenção foi criar armas militares em forma de brinquedos para controlar o mundo. Você encarna o sobrinho do General, Leslie Zevo, que junto a outros brinquedos irão criar uma resistência para salvar a reputação da fábrica. A ação é vista pelo jogador em perspectiva isométrica, com movimentação por toda a área da fase. Você consegue atirar nos inimigos e ganhar power-ups para melhorar e diversificar suas armas.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Toys - Let the Toy Wars begin! (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1214,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "7a5c863429428574e5c661e10c77634f",
+  "_ssMd5_previa": "634457b83a41e4405e6625cbb4020052",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "7cdc7b2ce34965332c2d08a3c4baa1db",
+  "_ssMd5_caixa3d": "6b0b72d1c375cc3ad7d1928cd80e7c36"
 }

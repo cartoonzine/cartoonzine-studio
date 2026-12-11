@@ -1,13 +1,33 @@
 {
-  "nome": "Unnecessary Roughness 95",
+  "nome": "Unnecessary Roughness '95",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Unnecessary%20Roughness%2095%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a9809a117eca4ed6eb251c4b0159226d.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--unnecessary-roughness-95--capa-da082e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--unnecessary-roughness-95--previa-f2c6f8.png",
+  "descricao": "O UR95 é o seu jogo de futebol mediano que apresenta jogadas únicas contra o computador ou um amigo e temporadas completas, incluindo playoffs e Super Bowls.\n\nA principal atração para o jogo, no entanto, é a opção &quot;Conjunto de Construção&quot;, que permite que você crie tudo para o seu próprio time, para o seu manual e torneios. Você pode até mesmo fazer o logotipo da sua própria equipe e importar / exportar suas criações para trocar com seus amigos.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Unnecessary Roughness 95 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 676,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "da082e1beed6fe404551118cd36da1d4",
+  "_ssMd5_previa": "f2c6f8fb26f09fc0cb41a1b43e44a426",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "e524b887f5eba6701815ae9e2fc5bd35",
+  "_ssMd5_caixa3d": "660709f3af4420431e9ed12958aa3550"
 }

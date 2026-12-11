@@ -1,17 +1,44 @@
 {
-  "nome": "Tiny Toon Adventures - Busters Hidden Treasure",
+  "nome": "Tiny Toon Adventures : Buster's Hidden Treasure",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tiny%20Toon%20Adventures%20-%20Busters%20Hidden%20Treasure%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tiny%20Toon%20Adventures%20-%20Busters%20Hidden%20Treasure%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ada1538d267b5b0b9d68a3222c8c8bb5.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tiny-toon-adventures-buster-s-hidden-treasure--capa-650eae.png",
   "banner": "https://cdn2.steamgriddb.com/hero/bec2ed3bd6ae12e2fef54a00b37201e6.png",
   "logo": "https://cdn2.steamgriddb.com/logo/13154dc363019a7ea7cdf791f89909c1.png",
+  "descricao": "Além dos desenhos animados mais divertidos da televisão, a turminha de ACME City resolveu aprontar nos video games. Tudo começou quando Perninha resolveu arrumar o porão da Looniversidade ACME, e de repente encontrou um mapa do tesouro. Mas o terrível Valentino atacou novamente! Roubou o mapa, e ainda por cima conseguiu um capacete especial para forçar a turma a procurar o tesouro. Você acha que é só isso? Não, Valentino desta vez foi ainda mais longe. Sequestrou Lilica e suas amigas, para manter o nosso amigo bem ocupado. É, desta vez o Perninha está em apuros. Mas apuros bem divertidos! Serão 33 fases emocionantes, e a ilha onde está o tesouro tem perigos diferentes a cada centímetro! Ainda bem que o Perninha pode contar com Godo Dodo... e com você! Ou você vai deixar seu amigo sozinho neste ACME problema?",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Tiny Toon Adventures - Busters Hidden Treasure (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 79,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "650eaed92c7634e79867bcbb1282687d",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "a0ba5b0ce3899c335cff5927df79f378",
+  "_ssMd5_caixa3d": "1c1f4c4bdef9b8abc8f65a0a9266a813",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tiny-toon-adventures-buster-s-hidden-treasure--cartucho-us-e9d480.png"
+  },
+  "_ssMd5_cartucho_us": "e9d480b9f3587337ff94b4e5715179ab",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tiny-toon-adventures-buster-s-hidden-treasure--caixa3d-us-450194.png"
+  },
+  "_ssMd5_caixa3d_us": "450194fda8c7a2f7a90ceeb14e812a4d"
 }

@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Vapor%20Trail%20(Pyron%20-%20Color%20Hack)%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ba373e50f55b677a6dc910832d01e9b7.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--vapor-trail--capa-fb6d0c.png",
   "banner": "https://cdn2.steamgriddb.com/hero/c4b244a966e26c6a213b3979dd1fc1c7.png",
   "logo": "https://cdn2.steamgriddb.com/logo/ca936d70b26ac2f9c68a65575d7fa7eb.png",
+  "descricao": "Lançado originalmente nos arcades em 1987 pela Data East, Vapor Trail chegou ao Mega Drive em 1991. Em 1999, um grupo extremista intitulado DAGGER conseguiu neutralizar todos os satélites do mundo. A ameaça visa tomar o controle de todos os governos, caso contrário, diversas explosões atômicas destruirão o mundo. O governo americano decide convocar as Forças Especiais e a operação VAPOR TRAIL vai começar. A progressão de jogo é vertical e o jogador poderá recolher power-ups pelo caminho que aumentarão seu poder de fogo. O confronto acontece em seis fases e você poderá escolher entre duas naves para a ação.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Hack",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Vapor Trail (Pyron - Color Hack) (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1221,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_capa": "fb6d0cb0af735a7d8a4c4590ddc4772d",
+  "_ssMd5_cartucho": "3b81f9a87946ba2411ff2192a9b5dfa8",
+  "_ssMd5_caixa3d": "a7510317c42bc2af869182265d582db0"
 }

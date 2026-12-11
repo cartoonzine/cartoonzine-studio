@@ -4,13 +4,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Truxton%20(WR)%20(Arcade%20Audio)%20(Genesis%20Mini%202).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Truxton%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/26b71f405538e2ab05ab1da874dcf165.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--truxton--capa-9170b8.png",
   "banner": "https://cdn2.steamgriddb.com/hero/b9f7cdf776489fef1cc6068b9b9f7dbd.png",
   "logo": "https://cdn2.steamgriddb.com/logo/cd3695fb409b3ce6dc60ca44b08983ac.png",
+  "descricao": "3,2,1, fogo! Vá de encontro ao ataque inimigo com sua super nave. Antes que os terríveis Gidans dominem seu planeta, faça-os explodir no espaço. Você é o único piloto que tem garra para isso, e que pode mostrar o verdadeiro poder da destruição. Os Gidans já tomaram parte de seu planeta e, posicionados estrategicamente com uma fortaleza voadora, tanques e armas explosivas, estão a caminho de Borogo. Enfrente-os cara a cara com sua Super Fighter, a mais poderosa nave de combata do Universo. Use seu incrível raio Truxton para. desintegrá-los e com seus tiros ultra rápidos não dê a mínima chance aos inimigos. E quando realmente não houver mais possibilidade de escapar do campo de força dos Gidans, surpreenda-os com seu devastador tiro circular. São 5 batalhas dificílimas, mas lembre-se de que você pode salvar o planeta para sempre.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Truxton (WR) (Arcade Audio) (Genesis Mini 2).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 299,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "9170b8a6b2278f33eaac80c29ab58b5f",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "2edf10d331027edb219171e316da93ed",
+  "_ssMd5_caixa3d": "595db60c25054512f43fcaf6429f824f"
 }

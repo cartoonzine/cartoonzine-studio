@@ -1,17 +1,44 @@
 {
-  "nome": "The Teenage Mutant Ninja Turtles - Tournament Fighters",
+  "nome": "Teenage Mutant Ninja Turtles : Tournament Fighters",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Teenage%20Mutant%20Ninja%20Turtles%20-%20Tournament%20Fighters%20(JP)%20(Cowabunga%20Collection).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Teenage%20Mutant%20Ninja%20Turtles%20-%20Tournament%20Fighters%20(US)%20(Cowabunga%20Collection).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/db0a956cfd25f254a9361f90f63eaf7b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--teenage-mutant-ninja-turtles-tournament-fighters--capa-bcda7d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/016b591af37eb0bb85eb9fb633b2a4b3.png",
   "logo": "https://cdn2.steamgriddb.com/logo/4aa6ee65ccaaa8371719b72dab6a1cb9.png",
+  "descricao": "Baseado nos quadrinhos e na série animada, a Konami não perdeu tempo e levou as Tartarugas Ninja para combates um contra um no melhor estilo Street Fighter II. A jogabilidade foi inspirada nos jogos de luta contemporâneos tanto nos botões como nos movimentos dos golpes especiais: temos um botão de soco, um de chute e um de provocação. São oito lutadores à disposição: Leonardo, Donatello, Raphael, Michelangelo, Casey Jones, Ray Fillet, April O'Neil e Sisyphus, com três lutadores não selecionáveis, Triceraton, Krang's Android e Karai.",
+  "ano": 1993,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "The Teenage Mutant Ninja Turtles - Tournament Fighters (JP) (Cowabunga Collection).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 122,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "bcda7deeb62a87f4f6c483c84ddd8e0d",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "5b3971d809c1304a1d4a956376117f4f",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "jp,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "29a8af36fd85389d216a685d35d3a757",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--teenage-mutant-ninja-turtles-tournament-fighters--cartucho-us-08d819.png"
+  },
+  "_ssMd5_cartucho_us": "08d819e01b9b2200ba4e725562c236be",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--teenage-mutant-ninja-turtles-tournament-fighters--caixa3d-us-e14429.png"
+  },
+  "_ssMd5_caixa3d_us": "e1442920b04c8c69cdfd66020c9c91bf"
 }

@@ -6,11 +6,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/1eeaa435415ae19ae9b8890d09263159.png",
   "banner": "https://cdn2.steamgriddb.com/hero/bb55408ead5dcb75a28618dbc998a0a9.png",
   "logo": "https://cdn2.steamgriddb.com/logo/ec721811e61b2ea5fa515964ceb95067.png",
+  "descricao": "Nos primórdios da criação, gigantes e deuses travavam batalhas para definir a soberania. Os gigantes resolveram criar quatro poderosas criaturas que acabaram saindo do controle. No presente, Conde Brahzen decide invadir o Reino de Gitane e para isso precisaria reviver o espirito de Roshufa (uma das criaturas). O Rei descobriu essa intenção e mandou Leon em uma jornada para conseguir o espirito antes do invasor. A jogabilidade acontece em progressão vertical e você precisa atirar contra a horda de inimigos. É possível ativar um poderoso escudo e também recolher valiosos itens pelo caminho.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Undead Line (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1219,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "c36039f7a1900d670a932bd4ce28f0ee",
+  "_ssMd5_caixa3d": "0716124af506355b70f3515992437b84"
 }

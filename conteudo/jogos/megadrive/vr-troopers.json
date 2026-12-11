@@ -3,14 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/VR%20Troopers%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/cc13f06cb5bf2e6ca5dc6a4b9a98cae3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--vr-troopers--capa-9b77e9.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1e904ffe891f70b9d14548acdc9ef179.png",
   "logo": "https://cdn2.steamgriddb.com/logo/769406a9e8282a334e370a852f841937.png",
+  "descricao": "Recém saídos da série de grande sucesso na TV, este grupo de super heróis promete repetir a dose também no Mega Drive. Dos mesmos criadores de Power Rangers, os VR Troopers são a última esperança do Universo. Neste episódio, nossos três heróis caíram numa perigosa armadilha. Eles estão presos num mundo de realidade virtual dos video games construído pelo diabólico Grimlord. Desta vez, os VR Troopers terão que se superar para conseguir sair desta emboscada. Porém, eles poderão contar com a ajuda de um novo e poderoso aliado: você.",
+  "ano": 1995,
+  "generos": [
+    "Luta"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "VR Troopers (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1222,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "9b77e9cff4c15aec9a88de3083fda962",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "3bca6a27ccb1bfff4e4d86c8bdfb0b84",
+  "_ssMd5_caixa3d": "a286cc1800c61da4607f44ea297cc9e0"
 }

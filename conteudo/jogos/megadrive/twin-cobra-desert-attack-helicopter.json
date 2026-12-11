@@ -1,16 +1,36 @@
 {
-  "nome": "Twin Cobra - Desert Attack Helicopter",
+  "nome": "Desert Attack Helicopter",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Twin%20Cobra%20-%20Desert%20Attack%20Helicopter%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0eceb6779c88ce0564d49f4cde5fdddd.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--desert-attack-helicopter--capa-11084a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f907f2eee70c5b831f520f1546e8cf07.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/860465608dc1bb5eec2f1a135e2d8800.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--desert-attack-helicopter--previa-83bdde.png",
+  "descricao": "Você é um experiente e renomado piloto de helicóptero que se ofereceu como voluntário para esta missão. Na época nem sabia quão importante e arriscada ela seria, mas agora, ao invés do medo, sente apenas muita vontade de decolar e voltar com a glória de ter cumprido sua missão.\r\nVocê terá que penetrar no território inimigo de Kanban, neutralizando as forças do exercito que pretende expandir seu domínio.\r\n\r\nSobrevoará o deserto e o mar, detonando bombas e atirando contra tudo e todos.\r\n\r\nEles têm o número: centenas de tanques, bases militares etc... Você tem a coragem e gosto pelo perigo. Vamos lá, pois cada minuto pode ser vital para Kanban e os territórios vizinhos",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Twin Cobra - Desert Attack Helicopter (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 437,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_capa": "11084a78eea8a3a747f410400e630dca",
+  "_ssMd5_cartucho": "c49b1b071fc1e219c4250c49f88cc108",
+  "_ssMd5_previa": "83bddef24c3f4d91fcc547f24477bf8b",
+  "_ssMd5_caixa3d": "99c7ed0d49ecb3592d9ecc12e42b8f5b"
 }

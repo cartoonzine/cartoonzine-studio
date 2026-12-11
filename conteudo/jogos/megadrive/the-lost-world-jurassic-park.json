@@ -1,17 +1,36 @@
 {
-  "nome": "The Lost World - Jurassic Park",
+  "nome": "The Lost World : Jurassic Park",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/The%20Lost%20World%20-%20Jurassic%20Park%20(US%20-%20EU)%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Lost%20World%20-%20Jurassic%20Park%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/45605c7a6be3394394827efa08a9799b.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-lost-world-jurassic-park--capa-78a8ff.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2b99581c579d192b4b78c4a879b6e2e1.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/d56fac4fc074379769b86e77e00422dc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-lost-world-jurassic-park--previa-172b02.png",
+  "descricao": "Lançado em setembro de 1997 para o Mega Drive, The Lost World: Jurassic Park foi o último lançamento para Mega Drive pela Sega e colocou o jogador na pele de um caçador de recompensas que precisa &quot;limpar&quot; o parque das criaturas pré-históricas. A ação envolve confrontar os animais em perspectiva isométrica, mas ela varia em alguns pontos determinados da jornada. Serão ao todo três fases grandes para exploração, com quatro cenários distintos.",
+  "ano": 1997,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "The Lost World - Jurassic Park (US - EU) (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 107,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "78a8ffb40b58ec9026a7482419197266",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "172b021bc24801358aa621bef2502314",
+  "_ssMd5_cartucho": "acc4d325fea9da30838eba754b40be41",
+  "_ssMd5_caixa3d": "c31727f09d1fe628a80742c8759f0ed0"
 }

@@ -1,15 +1,43 @@
 {
-  "nome": "World Championship Soccer 2",
+  "nome": "World Championship Soccer II",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Championship%20Soccer%202%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Championship%20Soccer%202%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9370206e56d0fb5025c1983ca99e90cc.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-championship-soccer-ii--capa-a3dcfd.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0619979e7654990b34ea465061724a4b.png",
+  "descricao": "Com o advento de mais uma Copa do Mundo, agora nos Estados Unidos, a Sega resolveu reviver sua franquia esportiva e colocou 32 seleções para disputar o campeonato mundial. A visão de jogo foi alterada e agora você está mais pertinho dos atletas, com uma câmera frontal. A simplicidade dos movimentos e das jogadas continua e até quatro jogadores poderão disputar partidas com muita adrenalina. É possível rememorar as Copas de 1986 e 1990 em opções especiais do jogo.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "World Championship Soccer 2 (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 657,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "a3dcfd3b4947c9965de4409cd5058d24",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "9167dae9486cb5d9d63ced7fd875a72b",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "867550cfd79a17996f9088f3c0ff2d57",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-championship-soccer-ii--cartucho-us-eaba6a.png"
+  },
+  "_ssMd5_cartucho_us": "eaba6a13528a4d0082d0c288380d08c8",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-championship-soccer-ii--caixa3d-us-55bdfd.png"
+  },
+  "_ssMd5_caixa3d_us": "55bdfd274e49d1622c1778ed19f504bf"
 }

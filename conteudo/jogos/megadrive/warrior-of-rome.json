@@ -3,12 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Warrior%20of%20Rome%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6ee6fea1e2974ac027b0adf59be71239.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--warrior-of-rome--capa-70c0ad.png",
   "logo": "https://cdn2.steamgriddb.com/logo/23541c796bb077a724b57b258d3ac216.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--warrior-of-rome--previa-dc0aef.png",
+  "descricao": "Warrior of Rome, também conhecido como Ambition of Caesar or Caesar no Yabou é um videogame de estratégia de guerra em tempo real para o Mega Drive, feito pela Micronet em 1991. O jogo é ambientado nas legiões romanas de Júlio César. Teve uma continuação conhecida como Warrior of Rome II.",
+  "ano": 1991,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Warrior of Rome (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 685,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "70c0adca3eed84621057e4d8a8b58126",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "dc0aef87a24b11712313aa70b1b24b30",
+  "_ssMd5_cartucho": "428dc37b927e53e6023c5426055a66ab",
+  "_ssMd5_caixa3d": "feaf1514544cfa64661853f099ee43ce"
 }

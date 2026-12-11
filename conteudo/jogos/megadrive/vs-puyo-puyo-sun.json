@@ -7,11 +7,34 @@
   "capa": "https://cdn2.steamgriddb.com/grid/636ebb1eb679afa1e81ca5a0319c98df.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d14f8f9ce0bf5c6178362602b426c35c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/8ddaf4651465bdb1ec65b2cd52c4009c.png",
+  "descricao": "A simplified port of Puyo Puyo Sun, released as a bonus game for the SEGA Genesis Mini 2, known outside North America as the Mega Drive Mini 2. This port released in October 2022 only features the multiplayer modes of the game. Notably, this version of the game includes the basic Sun rules, plus two additional variants: Fusion Sun and Fading Sun, which change up how the Sun Puyo interact on the field.",
+  "ano": 2022,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Queda"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "VS Puyo Puyo Sun (JP) (Mega Drive Mini 2).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 481703,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_cartucho": "91a3a2d63441179bdae558cbfd528174",
+  "_ssCartEm": "2026-12-11",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "jp,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "aefe08969bab3c5c2ce26849bfba1716",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--vs-puyo-puyo-sun--cartucho-us-91a3a2.png"
+  },
+  "_ssMd5_cartucho_us": "91a3a2d63441179bdae558cbfd528174"
 }

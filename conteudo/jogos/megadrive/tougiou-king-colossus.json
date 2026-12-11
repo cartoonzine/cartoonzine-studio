@@ -1,14 +1,30 @@
 {
-  "nome": "Tougiou King Colossus",
+  "nome": "Tougi Ou King Colossus",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tougiou%20King%20Colossus%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/8e489417638f6078f835b734c0add25c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/0c60f72407c67943088c077f3300018f.png",
+  "descricao": "Lançado exclusivamente em território japonês e recebendo uma tradução para o inglês por fãs (entre os anos de 2005 e 2006), Tougi ou: King of Colossus possui uma jogabilidade similar à série The Legend of Zelda, com ênfase em exploração e combate. Você ficou encarregado de proteger uma poderosa espada que estava dentro da caverna, mas o ladrão Zakkar aproveitou sua distração para tomar o bem. Agora, o jogador precisará recuperar a arma explorando locais cheios de inimigos e segredos. Equipe suas melhores armas, armaduras e lance as magias mais fortes para ter êxito em sua missão.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Tougiou King Colossus (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1212,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "3426c859d0369c92af02ff53896e9a24",
+  "_ssMd5_caixa3d": "281377d3ecfeec47298c1cec9e818cc0"
 }

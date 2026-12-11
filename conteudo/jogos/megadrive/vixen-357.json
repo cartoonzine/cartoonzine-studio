@@ -5,10 +5,27 @@
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/905fb01b3e06a01b46a77c6e4a8299d4.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/77e55f7c62c8e7460b9b3327d58665cb.png",
+  "descricao": "Vixen 357 foi desenvolvido pela NCS e lançado exclusivamente no mercado japonês pela Masaya em 1992. O jogo abrange o gênero estratégia, com posicionamento de mechas e pontos dos atributos dos robôs. A história traz eventos no futuro, onde uma batalha interestelar vai acontecer entre a Terra e invasores do espaço. Os personagens possuem um elo e, caso um deles morra no confronto, o fim da aventura poderá acontecer. As batalhas ocorrem em turnos e o jogador precisa posicionar seus mechas dentro da ação de combate.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG",
+    "RPG Táctico"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Vixen 357 (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 705,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_cartucho": "191dd487d2dac92061f2c4ab5456fb2a",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "4e75e285a47cc08627c9ce41dd29f982"
 }

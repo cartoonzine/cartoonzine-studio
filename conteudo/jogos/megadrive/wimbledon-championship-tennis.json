@@ -4,13 +4,37 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wimbledon%20Championship%20Tennis%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wimbledon%20Championship%20Tennis%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8c0694d21db32efd40d11a6489c841e8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--wimbledon-championship-tennis--capa-42e9c6.png",
   "banner": "https://cdn2.steamgriddb.com/hero/c52ba9db910f2812582e20a2a3471ff2.png",
+  "descricao": "Pense em um campeonato de tênis. Qualquer um, escolha o que vier primeiro à sua cabeça. Garantimos: você pensou em Wimbledon. Por que Wimbledon é sinônimo de tênis, e do melhor tênis do mundo! Agora chegou sua vez de participar deste torneio! Wimbledon Championship Tennis traz para você a chance de jogar com 24 jogadores e jogadas de primeira linha, com habilidade e estilo próprios. Escolha entre jogos de simples ou duplas, amistosos ou o próprio campeonato! Além de jogar no tipo de quadra que preferir, você terá muitos efeitos especiais com a bola, e gráficos perfeitos! Para jogar você não precisa ser um campeão, são dez níveis diferentes de habilidade, possibilitando jogos sempre disputados. Aproveite esta chance, Wimbledon é só para os melhores!",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Tênis"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "Wimbledon Championship Tennis (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 368,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "42e9c6ba34256021e3f472a40d1f5cf6",
+  "_ssCartEm": "2026-12-11",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "jp,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "ffea99e110ed6e40055b56b02ad534bd",
+  "_ssMd5_caixa3d": "dfbf9b786307773667f41bf2b1d6f663",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--wimbledon-championship-tennis--caixa3d-us-a859a1.png"
+  },
+  "_ssMd5_caixa3d_us": "a859a1101113f1d1d73d4c9f8159010c"
 }

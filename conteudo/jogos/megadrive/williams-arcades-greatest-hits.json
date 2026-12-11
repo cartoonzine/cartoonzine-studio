@@ -1,16 +1,35 @@
 {
-  "nome": "Williams Arcades Greatest Hits",
+  "nome": "Williams Arcade's Greatest Hits",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Williams%20Arcades%20Greatest%20Hits%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/18fa8efb89195daa919b82ae63b796be.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--williams-arcade-s-greatest-hits--capa-178024.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2c31ee4b5fa75ec6690dfb4ea3e5e652.png",
   "logo": "https://cdn2.steamgriddb.com/logo/ee1db97a3997cdd575a42d2930402069.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--williams-arcade-s-greatest-hits--previa-ef731e.png",
+  "descricao": "Os grandes sucessos dos fliperamas estão de volta! Mais uma vez você terá a chance de jogar Defender e pilotar sua nave especial por territórios alienígenas. E se não estiver satisfeito, tem ainda mais em Defender II que traz novos vilões e características não encontradas na versão original. Em Joust, desafie gladiadores numa luta onde o prêmio será sua própria vida. Ou tente derrotar uma força mutante de robôs para salvar a última família remanescente de humanos em Robotron: 2004. Se ainda encontrar forças, escolha Sinistar e encare um clássico das batalhas especiais dos arcades.",
+  "ano": 1996,
+  "generos": [
+    "Compilação"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Williams Arcades Greatest Hits (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1115,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "1780249743a006db4839319a046bda6a",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_previa": "ef731e599f63817beb398781c50ed578",
+  "_ssMd5_cartucho": "c8f89158cfb27b04c2d45bad1038f14b",
+  "_ssMd5_caixa3d": "7c2c9bd90385766f4b5521e0529e7bf8"
 }

@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Whip%20Rush%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f5bd1d20c71c155fa0dee20eb9b68e90.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--whip-rush--capa-06fe90.png",
   "banner": "https://cdn2.steamgriddb.com/hero/c7174932af2267d7d971139731f3e154.png",
   "logo": "https://cdn2.steamgriddb.com/logo/6d08a73a3d259364297f62a85f0622e6.png",
+  "descricao": "No ano 2222, o nosso planeta enfrentará o problema da superpopulação e a solução para isso será buscar novos planetas que possam prover a vida. Cinco anos depois, a tripulação anuncia a descoberta do planeta Voltegas, mas uma nave alienígena aparece e resolve atacar. A jogabilidade acontece em progressão horizontal e você controla a nave Whip Rush, que precisa sair pela galáxia para resgatar a nave desaparecida. Com o botão B você atira nos inimigos, com o botão A você controla o propulsor da nave. É possível coletar power-ups para aumentar o poder de fogo.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Whip Rush (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1228,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "06fe900758f333449c4fc5f89a363c40",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "971a54c9a974d800e0c0b86cb50cb902",
+  "_ssMd5_caixa3d": "4a8c2600892e97167c4b8a71ef1e94c1"
 }

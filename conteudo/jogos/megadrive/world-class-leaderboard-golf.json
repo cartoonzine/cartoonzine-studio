@@ -3,12 +3,30 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Class%20Leaderboard%20Golf%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/746c24ee5920aa797dc3f500d149dbc4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-class-leaderboard-golf--capa-3c0398.png",
   "logo": "https://cdn2.steamgriddb.com/logo/17a6801ea0db68ae2eea064215430cd3.png",
+  "descricao": "Para os amantes do golfe, World Class Leader Board vai colocar o jogador dentro dos campos espalhados pelos Estados Unidos, desde a Flórida até o Texas. Serão 12 tipos diferentes de competições nas quais será necessário verificar a velocidade do vento, as condições do terreno e o tipo de taco sugerido para o jogo. Vozes e efeitos sonoros foram digitalizados para maior realismo da partida.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "World Class Leaderboard Golf (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 654,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_capa": "3c03983bd3e66858eafdc1d9c6c9d489",
+  "_ssMd5_cartucho": "6f0e90c5e40187064b7066edb78c2487",
+  "_ssMd5_caixa3d": "b0c7ae3763bf7f7ec7368b2f386a9b8c"
 }

@@ -5,14 +5,44 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Pirates%20of%20Dark%20Water%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Pirates%20of%20Dark%20Water%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/961a9c07ee0940b788d0d941d7966271.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-pirates-of-dark-water--capa-c4e263.png",
   "banner": "https://cdn2.steamgriddb.com/hero/b3d8835898ba14ecce2e029ee99c6ab5.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/8417990ede5b8e7dc3295d4dd63e4062.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-pirates-of-dark-water--previa-b05828.png",
+  "descricao": "A série animada Os Piratas de Águas Sombrias foi ao ar nos Estados Unidos entre 1991 e 1993, com 21 episódios. O desenho foi produzido pelos estúdios Hanna-Barbara, e acabou dando origem ao jogo. A história mostra os piratas das águas sombrias dominando o local e você, jogador, precisando ultrapassar as fases para impedir o êxito do mal. Você pode escolher entre três personagens: Ren, o jovem herdeiro do trono, a jovem Lula e o caçador de tesouros Ioz.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "The Pirates of Dark Water (US - EU) (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 332,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "c4e263acddba83595b7c515322815ec5",
+  "_ssMd5_previa": "b0582836a75ad35d57bf30bbda060664",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "b1efb68d66d428e76a66b7cb6b2047a1",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "d8038afa7f3b3dd111334cbe2851f542",
+  "_cartuchos": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-pirates-of-dark-water--cartucho-eu-b52473.png"
+  },
+  "_ssMd5_cartucho_eu": "b52473993b7750ee055da4db5dd8cfd4",
+  "_caixas3d": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-pirates-of-dark-water--caixa3d-eu-ff8f37.png"
+  },
+  "_ssMd5_caixa3d_eu": "ff8f37c8a2cbd1b312e49e1c509460fa"
 }

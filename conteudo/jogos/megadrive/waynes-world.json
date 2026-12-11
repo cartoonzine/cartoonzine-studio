@@ -1,16 +1,35 @@
 {
-  "nome": "Waynes World",
+  "nome": "Wayne's World",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Waynes%20World%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9273b43463f17a71163048d2b89dcf25.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--wayne-s-world--capa-268b98.png",
   "banner": "https://cdn2.steamgriddb.com/hero/a1e40991567fe8c7efcf77120fdb71cd.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/1528b3f81a1b755fe1f1cb860db36aad.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--wayne-s-world--previa-cd1b96.png",
+  "descricao": "Baseado nas aventuras da dupla nos cinemas com o filme &quot;Quanto Mais Idiota Melhor&quot;, no jogo você encarna o amalucado Wayne Campbell em uma missão de resgate de seu inseparável companheiro, Garth, que foi sequestrado pelo gelatinoso Zantar. Você precisará encarar quatro fases inspiradas no filme. A jogabilidade envolve saltar e atacar com a sua guitarra em batalhas contra inimigos do meio musical através das plataformas com diversos obstáculos e armadilhas.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Waynes World (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 592,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "268b9811f3e3dc189300d27c32e43beb",
+  "_ssMd5_previa": "cd1b969f3c31968c40ede2bd53e7b4b9",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "874ab4696bfd65959819155c2935bad3",
+  "_ssMd5_caixa3d": "5016a783a6e72f3f34670ceb693a6f08"
 }

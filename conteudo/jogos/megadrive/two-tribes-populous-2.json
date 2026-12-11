@@ -1,12 +1,28 @@
 {
-  "nome": "Two Tribes - Populous 2",
+  "nome": "Populous 2 - Two Tribes",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Two%20Tribes%20-%20Populous%202%20(EU).md"
   ],
+  "descricao": "Populous II continua o gênero &quot;God Game&quot;, pioneiro do clássico Populous da Bullfrog. Em PII, você é um imortal não comprovado que deve lutar contra um panteão inteiro de deuses gregos, cada um com sua própria estratégia e ataques, e, finalmente, entrar em um confronto com o próprio Zeus. A mecânica de jogo é semelhante à Populous, mas a PII apresenta uma ampla gama de feitiços, sons digitalizados e gráficos de alta resolução para dar um efeito extra aos efeitos da magia. Multiplayer é suportado via link serial e dial-up.",
+  "ano": 1992,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Two Tribes - Populous 2 (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 323,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_cartucho": "c4824deef332843822491f93b6d2d41d",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "02db24a5e2586498a43af5ce988465dd"
 }

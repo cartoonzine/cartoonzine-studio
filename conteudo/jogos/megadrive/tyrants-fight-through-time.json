@@ -1,14 +1,31 @@
 {
-  "nome": "Tyrants - Fight Through Time",
+  "nome": "Tyrants : Fight through Time",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tyrants%20-%20Fight%20Through%20Time%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/229e6dd7b04cefd30f12308d016db1a1.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tyrants-fight-through-time--capa-01b4e4.png",
   "logo": "https://cdn2.steamgriddb.com/logo/7ae0829bda65f9668f28a02316d7f40b.png",
+  "descricao": "Tyrants é um dos poucos jogos de estratégia em tempo real do Mega Drive. Essa conversão do original lançado para computadores Amiga traz dez fases, começando por um estágio bem básico e evoluindo até a complexa batalha final.\r\nVocê pode escolher entre quatro personagens para comandar seus exércitos. Como de costume no gênero, você deve construir prédios para aumentar seu poder e designar tropas para combater inimigos. Estão disponíveis 100 soldados por fase, mas os que você não usar são somados ao limite na missão seguinte. É possível até aliar-se a outros exércitos para derrotar um inimigo em comum.",
+  "ano": 1993,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Tyrants - Fight Through Time (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 211,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "01b4e44c2de63f7cd33999c0f2bdcd1c",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "f2b23026652e0e5012207f6db827b3b9",
+  "_ssMd5_caixa3d": "1eda2f3f7c057ebedac95b3d72d3c2d4"
 }

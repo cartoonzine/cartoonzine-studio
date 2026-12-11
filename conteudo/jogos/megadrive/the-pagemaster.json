@@ -4,14 +4,41 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Pagemaster%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Pagemaster%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/de38b9116626d59b361994e00875feb8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-pagemaster--capa-143738.png",
   "banner": "https://cdn2.steamgriddb.com/hero/8a91157161fc4306d68471c4773a41dd.png",
   "logo": "https://cdn2.steamgriddb.com/logo/af1fe82173715488900ae3f31567b4ab.png",
+  "descricao": "Pagemaster é um jogo de plataforma inspirado no filme Pagemaster - O Mestre da Fantasia, com Macaulay Culkin. Guie seu personagem através de uma seleção de níveis baseados em livros temáticos, que vão desde os mundos Horror até Aventura e Fantasia. Você pode usar magia e pisar em inimigos até a morte saltando sobre suas cabeças. Inimigos incluem morcegos, livros voadores, mãos gigantes, fantasmas, piratas e muitos mais.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "The Pagemaster (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 373,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "143738b94dc9a29f351b1ade5f50124e",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "15ac12ac1e7da506888a58d39b255caf",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "6316b17344392486c63542bda476d4a2",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-pagemaster--cartucho-us-85cfa9.png"
+  },
+  "_ssMd5_cartucho_us": "85cfa9b8e6484cd047552dd0f9692f12",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-pagemaster--caixa3d-us-07f424.png"
+  },
+  "_ssMd5_caixa3d_us": "07f4249362939d7783e6b35b60b11e67"
 }

@@ -3,12 +3,29 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Lawnmower%20Man%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9d569d22779b450dfb99af8858747ac9.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-lawnmower-man--capa-a9e027.png",
   "logo": "https://cdn2.steamgriddb.com/logo/cf71d95216a7e8f6f32b4a319940d9b0.png",
+  "descricao": "O brilhante cientista Dr. Angelo possui uma pesquisa secreta conhecida como &quot;The Shop&quot;. Para testar seus experimentos, o cientista usa o jardineiro Jobe de cobaia. Jobe se torna CyberJobe e acaba se transformando em uma ameaça a toda humanidade. A ação envolve encarar diversos quebra-cabeças e também confrontar vespas gigantes e agentes de segurança. Você alternará entre o mundo real e o virtual encontrando novos locais para exploração.",
+  "ano": 1994,
+  "generos": [
+    "Luta"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "The Lawnmower Man (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 647,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "a9e027f9c1f90e9de8c65987413f491a",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "fe9fa93672e88d4673bb015b49ef0a99",
+  "_ssMd5_caixa3d": "7fe3b85b155efb448b5eecbf0a99ed22"
 }

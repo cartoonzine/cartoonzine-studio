@@ -4,13 +4,40 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Two%20Crude%20Dudes%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Two%20Crude%20Dudes%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d157edfcdbd27e7362befd4b551e4c99.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--two-crude-dudes--capa-41b7bb.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6decb45ee2fdf2b300637381ee1dbb70.jpg",
+  "descricao": "Há vinte anos, a cidade de Nova Iorque sofria um poderoso ataque nuclear. No presente, um cientista resolve colocar suas mutações nas ruas, mas dois cruéis lutadores de rua não deixarão que a invasão tenha êxito. A jogabilidade envolve progredir lateralmente na tela e confrontar os inimigos: você poderá desferir socos e chutes, saltar e agarrar objetos para arremessar contra os inimigos e facilitar a batalha. Serão seis fases de muita ação onde os jogadores precisarão vencer todos os inimigos para avançar ao próximo estágio.",
+  "ano": 1992,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Two Crude Dudes (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 382,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "41b7bbfcc0475256a5ba0e2ceea7aea6",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "eab29ba59ce9f1816a6c942420f99efc",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "16a2c6dea5889e51edff74c0f5850f65",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--two-crude-dudes--cartucho-us-c2063d.png"
+  },
+  "_ssMd5_cartucho_us": "c2063de8d8c539142c8f600ca5cccc7a",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--two-crude-dudes--caixa3d-us-419758.png"
+  },
+  "_ssMd5_caixa3d_us": "419758629f92c63bf82dc221f2b4ca1a"
 }

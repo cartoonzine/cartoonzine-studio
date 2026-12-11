@@ -3,10 +3,27 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ultimate%20Soccer%20(EU).md"
   ],
+  "descricao": "A versão de Mega Drive do jogo Ultimate Soccer é uma adaptação do jogo Striker lançado para o Amiga em 1992. A jogabilidade coloca você em um campo com orientação vertical com a possibilidade de escolher entre 64 seleções nacionais de todos os continentes, com diversas opções de jogo e a possibilidade de encarar uma partida com até oito jogadores. Uma curiosidade interessante é a aparição de Sonic no menu dos modos de jogo.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 8,
   "_romArquivo": "Ultimate Soccer (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 413,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "f9589b897d054d31863df01574bd86b2",
+  "_ssMd5_caixa3d": "41f2fad6a2aa570aeaa9cf76bfb01636"
 }

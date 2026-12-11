@@ -6,11 +6,27 @@
   "capa": "https://cdn2.steamgriddb.com/grid/68283d8c2c3b6f9440ba7207af489c4e.jpg",
   "banner": "https://cdn2.steamgriddb.com/hero/1b68701d9f3edfdc0135e0cd3f236f07.png",
   "logo": "https://cdn2.steamgriddb.com/logo/1996a22474064a8fefda6b29a77112ff.png",
+  "descricao": "Vindo diretamente da placa de arcade System 16 da Sega em 1989, a versão de Mega Drive chegou ao mercado dois anos depois. Wrestle War coloca no ringue diversos lutadores de luta-livre, muitos deles inspirados em lutadores reais, como o grandalhão Hulk Hogan. Os personagens estão bem grandes e a luta acontece dentro e fora do ringue. Ao medir forças, uma barra de &quot;power&quot; vai determinar o vencedor do braço de ferro. A missão envolve socar, chutar e aplicar diversos golpes característicos deste esporte, até chegar à disputa do título.",
+  "ano": 1991,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Wrestle War (JP - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 680,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "afe6e5b5c27b4f8428db10bce3903915",
+  "_ssMd5_caixa3d": "fc9b1b1bde915bb9b40020ecadcb0c08"
 }

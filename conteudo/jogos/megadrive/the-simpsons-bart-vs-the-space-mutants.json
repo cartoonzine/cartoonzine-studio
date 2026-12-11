@@ -1,17 +1,34 @@
 {
-  "nome": "The Simpsons - Bart vs. the Space Mutants",
+  "nome": "The Simpsons : Bart vs. the Space Mutants",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Simpsons%20-%20Bart%20vs.%20the%20Space%20Mutants%20(US%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Simpsons%20-%20Bart%20vs.%20the%20Space%20Mutants%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4aff075630a02bbed130800cdbb9cf47.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-simpsons-bart-vs-the-space-mutants--capa-a5e90e.png",
   "banner": "https://cdn2.steamgriddb.com/hero/f4819b0f91ac06547f4e4af7490b94ee.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e7b51e38cc1234fff284d2dbaa301e3b.png",
+  "descricao": "Olá, simples mortais! Aqui fala Bart Simpson. Espero que ninguém por perto esteja ouvindo, pois tenho um importante segredo a revelar: mutantes do espaço estão invadindo Springfield! Como? Sentem-se para não cair: eles estão se apoderando de corpos humanos!! E este sortudo que vos fala é o único que pode vê-los, graças aos meus poderosos óculos Raio-X!!\nComo você pode perceber, a minha missão é detê-los. E como não tenho uma boa reputação (não sei por quê!) preciso comprovar o que estou falando. Farei isto pegando itens nos mais diferentes lugares de Springfield: pelas ruas, no Shopping, no parque, no Museu de História Natural e - ufa! - numa usina nuclear!\n\nEu vou precisar de reflexos rápidos para conseguir ser bem sucedido. Felizmente poderei contar com vários objetos (muito estranhos), como: latas de spray, pistola de dardos, estilingue... Mas acho que isto não vai ser suficiente, pois preciso de uma mente brilhante para saber como usá-los! Conto com você para me ajudar! Precisamos salvar a Terra, cara!!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "The Simpsons - Bart vs. the Space Mutants (US - EU) (Rev-A).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 149,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "a5e90e9b0f50e33e4457e71367cd48d7",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "b40b63ad30fa772029b5c310fe5eb350",
+  "_ssMd5_caixa3d": "3e222c63cda29c541c6a5d9181c4d1d4"
 }

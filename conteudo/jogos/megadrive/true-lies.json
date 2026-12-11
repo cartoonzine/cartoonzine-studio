@@ -3,13 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/True%20Lies%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/be7b65312b6d0225c6faf55a85b7f29f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--true-lies--capa-839cf2.png",
   "banner": "https://cdn2.steamgriddb.com/hero/518fe206be008d8f98488ba515188a69.png",
   "logo": "https://cdn2.steamgriddb.com/logo/5f5cd9ea9febcc6d1041ef00c2307620.png",
+  "descricao": "Neste jogo de tiro, Arnie enfrenta os terroristas usando uma variedade de armas em todos os locais do filme de mesmo nome. Em cada local, você tem uma missão, como recuperar dados ou capturar um terrorista. Isso geralmente envolve a busca de seu objetivo, ao mesmo tempo em que despacha os inimigos e tenta minimizar as baixas civis. A ênfase está na ação e nas armas, em particular as favoritas de Arnold: o lança-chamas e o uzi. Ele também tem um teste de mergulho para ajudá-lo a evitar as balas dos inimigos e voltar com as armas em punho.",
+  "ano": 1995,
+  "generos": [
+    "Tiro"
+  ],
+  "versao": "Mundial",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "True Lies (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 193,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "839cf2a062f7dbe2dbeb5a8f17e960da",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "8ad75e3fde352f92761f45a39255dd08",
+  "_ssMd5_caixa3d": "3f3627d67001ed4f63ab717a74b64ef1"
 }

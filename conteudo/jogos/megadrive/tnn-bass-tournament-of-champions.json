@@ -3,11 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/TNN%20Bass%20Tournament%20of%20Champions%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f440218de58aa4a526172142c066cf71.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tnn-bass-tournament-of-champions--capa-c00ceb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tnn-bass-tournament-of-champions--previa-3c41d7.png",
+  "descricao": "Lançado exclusivamente no mercado americano, TNN Bass Tournament of Champions vai colocar você no maior campeonato de pescas do mundo. O jogador precisará de muita habilidade e paciência para conseguir pescar o peixe mais bonito. Ao todos são seis grandes lagos com diversos pontos para pesca e a possibilidade de escolher as iscas e os melhores equipamentos. No total, serão três torneios especiais para você disputar e se sagrar o grande campeão.",
+  "ano": 1994,
+  "generos": [
+    "Caça e Pesca",
+    "Pesca"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "TNN Bass Tournament of Champions (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1209,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "c00ceb81b8bcd01f4333343a6e99163f",
+  "_ssMd5_previa": "3c41d79292ead849abd360f495621f53",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "20d356bc20fec3845b847a2995f10bce",
+  "_ssMd5_caixa3d": "7088404f40793541fdea767244c2f9e0"
 }

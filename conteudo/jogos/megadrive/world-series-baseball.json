@@ -3,11 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/World%20Series%20Baseball%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1dd1516d2823cd158d5333f1e2d201d7.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-series-baseball--capa-2850d5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--world-series-baseball--previa-ed6dec.png",
+  "descricao": "O MELHOR DO BASEBALL MUNDIAL!! Todos os 28 times da Major League em torneios com 13, 26, 52 e 162 jogos. As 6 novas divisões do baseball norte-americano!\nCenários incríveis: os verdadeiros estádios americanos, e lotados! 700 jogadores, incluindo as grandes estrelas com passes que valem milhões! Estrelas? É para lá que a bola vai no treinamento de rebatidas e no desafio do Home Run Derby. Mande a bola para a galera! Bateria incluída: seus campeonatos e recordes gravados para fazer história! Comentários digitalizados sobre todas as jogadas.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "World Series Baseball (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 715,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "2850d57e3199eb5bd34a829805176462",
+  "_ssMd5_previa": "ed6dec345ca09f95d5e654d160fc2e14",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "7985c5755bb79d29a64ffdf35a00d568",
+  "_ssMd5_caixa3d": "923cce6dc2a7fcd8d63e027228cfddda"
 }

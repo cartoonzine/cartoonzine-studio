@@ -4,9 +4,13 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zool%20-%20Ninja%20of%20the%20Nth%20Dimension%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zool%20-%20Ninja%20of%20the%20Nth%20Dimension%20(US).md"
   ],
+  "capa": "https://cdn2.steamgriddb.com/grid/bf308d5f9825dd785eb773a14b9f17c5.png",
+  "banner": "https://cdn2.steamgriddb.com/hero/89a26a363b87a87ac6a94277e841b7f4.png",
+  "logo": "https://cdn2.steamgriddb.com/logo/e72f549e59cd75ee9cf71230947471d8.png",
   "versao": "Europa",
   "console": "megadrive",
   "_romArquivo": "Zool - Ninja of the Nth Dimension (EU).md",
   "_nomeDoArquivo": true,
-  "_rascunho": true
+  "_rascunho": true,
+  "_completadoEm": "2026-12-11"
 }

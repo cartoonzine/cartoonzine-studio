@@ -1,17 +1,44 @@
 {
-  "nome": "Tiny Toon Adventures - ACME All-Stars",
+  "nome": "Tiny Toon Adventures : Acme All-Stars",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tiny%20Toon%20Adventures%20-%20ACME%20All-Stars%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tiny%20Toon%20Adventures%20-%20ACME%20All-Stars%20(US%20-%20KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c85f80a5c99ab17cf27256651c21a667.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tiny-toon-adventures-acme-all-stars--capa-755249.png",
   "banner": "https://cdn2.steamgriddb.com/hero/63b86b88a630f503d6508ebea2945200.png",
   "logo": "https://cdn2.steamgriddb.com/logo/7e25dde4a60b2f3c7425e5df88815c30.png",
+  "descricao": "Prepare-se para a batalha esportiva do século! Se praticar futebol, basquete, boliche, corrida de obstáculos e outros esportes já era divertido, imagine tudo isto com jogadores muito especiais. É verdade. Desta vez toda turma da ACME city resolveu malhar. Perninha, Lilica, Presuntinho, Pluck e todos os outros já estão no aquecimento. Você poderá escolher entre 14 Tiny Toons para escalar seu time. Cada um contando com movimentos looney especiais. Gráficos e sons incríveis farão você se sentir dentro dos desenhos animados e maior sucesso da TV. Não perca este ACME desafio.",
+  "ano": 1994,
+  "generos": [
+    "Esporte"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "Tiny Toon Adventures - ACME All-Stars (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 217,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "7552499ba64dbd695fd2e6b906088a84",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "d69af194159307f279f2baeb6ba7960b",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "eb567883c31bd2d77886e865d5d097c0",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tiny-toon-adventures-acme-all-stars--cartucho-us-bb75a9.png"
+  },
+  "_ssMd5_cartucho_us": "bb75a9cfa9366402f034f4ff1fb89f16",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tiny-toon-adventures-acme-all-stars--caixa3d-us-975c94.png"
+  },
+  "_ssMd5_caixa3d_us": "975c94cf44ff707cc0abbb42a4936a18"
 }

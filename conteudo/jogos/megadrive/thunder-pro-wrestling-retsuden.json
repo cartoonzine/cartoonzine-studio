@@ -1,13 +1,30 @@
 {
-  "nome": "Thunder Pro Wrestling Retsuden",
+  "nome": "Thunder Pro Wrestling",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Thunder%20Pro%20Wrestling%20Retsuden%20(JP).md"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/2f19d9aa2413f3265b58d130ca4865ea.png",
+  "descricao": "Thunder Pro Wrestling Retsuden coloca o jogador nos ringues da luta livre. A ação é vista em perspectiva isométrica, com quatro opções de luta: World Championship, Exciting, Elimination e Handicap. A princípio, são quatro lutadores que você pode escolher para entrar no ringue. Para desferir os golpes é necessário fazer as sequências no direcional e pressionar os botões de ação. Você tem dez minutos para resolver a luta e, caso jogue o inimigo pra fora, a contagem se iniciará.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Luta Livre"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "Thunder Pro Wrestling Retsuden (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 665,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "7a9c39c0e8b310e53c68b2791e3af280",
+  "_ssMd5_caixa3d": "73fcfaab0693c61c3fa852d92c37351b"
 }

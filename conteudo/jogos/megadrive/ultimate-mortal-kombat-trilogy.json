@@ -1,15 +1,33 @@
 {
-  "nome": "Ultimate Mortal Kombat - Trilogy",
+  "nome": "Ultimate Mortal Kombat Trilogy",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Ultimate%20Mortal%20Kombat%20-%20Trilogy%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3f7a914460fad5d7f4d12116609d1244.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--ultimate-mortal-kombat-trilogy--capa-3fdc99.png",
   "banner": "https://cdn2.steamgriddb.com/hero/372698f82451dd6d0b1bed58821f1722.png",
   "logo": "https://cdn2.steamgriddb.com/logo/15f56f7eff93f7da60818c98ff009fb2.png",
+  "descricao": "Este é um hack de KABAL_MK do Ultimate Mortal Kombat 3 para o Sega Mega Drive. Ele adiciona quase todos os personagens jogáveis das versões de Mega Drive do Mortal Kombat 1, 2 e 3, incluindo a ausente Sheeva, e também adiciona novos planos de fundo, especiais, combos, finalizações e amostras de áudio que faltavam.",
+  "ano": 2014,
+  "generos": [
+    "Luta",
+    "Luta / 2D"
+  ],
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "Ultimate Mortal Kombat - Trilogy (WR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 143945,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "3fdc999f3d6500693bef9cbf6d2bd718",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "c7cc68e15461c90c40d6c2638e081d2e",
+  "_ssMd5_caixa3d": "88cae249ef04ae1016387dcd5e1eb5fd"
 }

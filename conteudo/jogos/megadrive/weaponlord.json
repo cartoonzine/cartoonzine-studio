@@ -3,14 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/WeaponLord%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9936487fa1fa5f3b79cf4760fd2f8447.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--weaponlord--capa-2dc78d.png",
   "banner": "https://cdn2.steamgriddb.com/hero/088ed8611f5cac7c746cc31383547313.png",
   "logo": "https://cdn2.steamgriddb.com/logo/649eef70df6f4fb3280504c2b6d9ec0a.png",
+  "descricao": "Um campo de batalha bárbaro. Sete guerreiros diferentes, cada um com uma arma única em uma aventura onde eles vão se colidir e entrar em conflito neste jogo de luta da Namco. Seu maior inimigo é o misterioso Lorde Demoníaco. Um parente precoce da popular série Soul Calibur, a principal reivindicação da fama deste jogo é o jogo de armas. Bloqueio e combos estão presentes junto com &quot;frenesi&quot; especiais de combos de ataque e morte aumentados. Os fundos são todos desenhados à mão e meticulosamente detalhados. Cada personagem carrega seu próprio enredo com eles entre arenas, selvas e montanhas de fogo em uma missão para se opor ao Lorde Demoníaco.",
+  "ano": 1995,
+  "generos": [
+    "Luta"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "WeaponLord (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 429,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "2dc78d5cd89fbb8162c2a1fd7b5fbef6",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "3ccc98bec4385b8d9ab0a62a1715e03d",
+  "_ssMd5_caixa3d": "10dd3b87f2b63124932813aacef7f5c2"
 }

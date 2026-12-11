@@ -3,11 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tony%20La%20Russa%20Baseball%20(US%20-%20AU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3149bb5a239f0fc466e0c35f08bb302f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tony-la-russa-baseball--capa-3f209e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tony-la-russa-baseball--previa-f72af9.png",
+  "descricao": "Com uma proposta diferente das rivais, a Electronic Arts apostou na experiência e vivência em campo de jogo do diretor técnico Tony La Russa (na época à frente do time Oakland Athletics) para desenvolver uma inteligência artificial que desafiasse os jogadores veteranos. A proposta é colocar você no gerenciamento da partida, buscando definir as melhores estratégias de jogo. A Electronic Arts caprichou nas cenas animadas, passando o real sentimento de estar dentro e ao mesmo tempo fora do jogo.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 2,
   "_romArquivo": "Tony La Russa Baseball (US - AU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 1210,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "3f209eba847fb2ca386490cfa277f806",
+  "_ssMd5_previa": "f72af9fb3f6550783adfe2c82d513f01",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "f8f955ef8bd7ce649d36b2629f686d8d",
+  "_ssMd5_caixa3d": "629daca6984f664dbec658dd67b12b39"
 }

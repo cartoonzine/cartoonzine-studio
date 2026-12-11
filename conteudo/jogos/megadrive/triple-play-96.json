@@ -3,11 +3,31 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Triple%20Play%2096%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/41b367ef3451203256e88a0dc017ce81.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--triple-play-96--capa-e7388e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--triple-play-96--previa-90ef38.png",
+  "descricao": "Lançado exclusivamente para o Mega Drive, a versão Triple Play 96 traz a licença da MLBPA (Major League Baseball Players' Association) para incluir todos os jogadores referentes à temporada de 1995 do esporte. Todos os 28 estádios estarão presentes com suas características individuais. A Electronic Arts construiu um sistema com mais de 2500 animações que envolvem as principais jogadas do esporte e que aumentarão a imersão do jogador na ação de jogo.",
+  "ano": 1995,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 4,
   "_romArquivo": "Triple Play 96 (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 725,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "e7388e3a67ffbd38e57d4d2f69b8a36d",
+  "_ssMd5_previa": "90ef389202ff9dacfc28727a1a1bab4a",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "b306fc0ae3a9ee7a52f1f365d8f127ce",
+  "_ssMd5_caixa3d": "2c47f4fe87a9b59b78c2300927b6e0c7"
 }

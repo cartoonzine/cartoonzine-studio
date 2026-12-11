@@ -5,14 +5,31 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Vectorman%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Vectorman%20(US)%20(Genesis%20Mini).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d14c453c305c50a1647ccedf88ec0268.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--vectorman--capa-18913f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/29e11dc359bad383e1243f730bdbe032.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/d958e1f17d03638bba20ad39b2fb989e.png",
+  "descricao": "O futuro da raça humana parece perdido após os drones de manutenção acidentalmente substituírem a cabeça do líder orbot por uma bomba atômica recondicionada. Todos os orbots na Terra foram imediatamente sobjulgados, através de receptores de televisão, a parar de fazer a limpeza do planeta e começar a fabricar armas para uma emboscada iminente aos humanos que retornam. Apenas um orbot, um piloto de embarcação de lodo que estava fora do raio de comunicação, não foi afetado pela dominação do mal. Você! Você é este piloto: VectorMan! A única esperança de toda a humanidade está em destruir os vilões WarHead: Você deve encontrá-los ao seguir traços vindo de receptores de televisão a redor da Terra, e então confrontá-los em uma batalha que irá decidir o destino da humanidade e do próprio planeta Terra!",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Vectorman (US - EU) (Sega Smash Pack 2).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 140,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "18913fc8d8b0078e350eeeaca4c467a7",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "c2af9a155b9550b6f97131c3d4f5275c",
+  "_ssMd5_caixa3d": "8e212d4c428e513c16428b9dab2f7369"
 }

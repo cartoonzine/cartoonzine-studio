@@ -1,17 +1,45 @@
 {
-  "nome": "Winter Olympics",
+  "nome": "Winter Olympic Games : Lillehammer '94",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Winter%20Olympics%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Winter%20Olympics%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/69a8bc6c5211274d3cd7cf6f44842a29.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--winter-olympic-games-lillehammer-94--capa-ebe0c4.png",
   "banner": "https://cdn2.steamgriddb.com/hero/82193c37f5be47e484c300e675e2fd37.png",
   "logo": "https://cdn2.steamgriddb.com/logo/9101ee80be38812226d31d9dd6b4f70b.png",
+  "descricao": "Esta é a licença oficial do torneio dos Jogos Olímpicos de Inverno de 1994 em Lillehammer, Noruega. Você pode praticar em qualquer modalidade antes do torneio. O jogo oferece dois modos: Olimpíadas Completas e Mini Olimpíadas, que variam no número de eventos.\r\nInclui 5 modalidades esportivas diferentes: biatlo, esqui alpino (descida, slalom, slalom gigante e Super-G), salto de esqui (90 m, 120 m), bobsleigh (bobsleigh para 2/4 homens, luge para 1/2 homens) e patinação no gelo (eliminação, perseguição, contra o relógio). Os eventos utilizam gráficos 3D.",
+  "ano": 1994,
+  "generos": [
+    "Esporte",
+    "Esporte / Poliesportivo"
+  ],
   "versao": "Europa",
   "console": "megadrive",
+  "jogadores": 4,
   "fundoImagem": "banner",
   "_romArquivo": "Winter Olympics (EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 444,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "ebe0c49dde32dd0cd7664d2406e30cf5",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "0c6136217631244a04443f17c14eaea7",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "eu,jp",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "c56df0f38c2ef644c1d9abdff1c7098c",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--winter-olympic-games-lillehammer-94--cartucho-jp-ab0f4f.png"
+  },
+  "_ssMd5_cartucho_jp": "ab0f4fb18d9ceeade1728f886188eab2",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--winter-olympic-games-lillehammer-94--caixa3d-jp-436f57.png"
+  },
+  "_ssMd5_caixa3d_jp": "436f573073c5fdb038d7ec078100d4c4"
 }

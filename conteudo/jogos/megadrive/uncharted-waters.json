@@ -3,14 +3,33 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Uncharted%20Waters%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a4e5884c945983db4c9fa72e030e2a3b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--uncharted-waters--capa-2b02de.png",
   "banner": "https://cdn2.steamgriddb.com/hero/d3bc387894c78ab0d27bac6be81b244a.png",
   "logo": "https://cdn2.steamgriddb.com/logo/63d196328512c582293ce6c845521bb6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--uncharted-waters--previa-018ae4.png",
+  "descricao": "Prepare as velas e ajuste a bússola! A glória dos mares está chamando!\r\n\r\nHá 100 anos, a tradicional família Franco caiu em desgraça quando seu líder sumiu no oceano buscando o lendário Reino de Preste João. Agora, no auge das Grandes Navegações de Portugal, o jovem Leon Franco quer limpar o nome da família e virar uma lenda dos mares!\r\n\r\nMas a motivação do garoto não é só a glória: ele quer conquistar o coração da bela Christiana, disputada nada menos que pelo herdeiro do trono! Com a carteira cheia e o primeiro navio garantido, Leon junta-se ao velho parceiro de seu pai como imediato e parte pra briga.\r\n\r\nDesbrave águas desconhecidas, acumule fortunas, encare piratas e mostre quem manda nos sete mares!\r\n\r\nVeredicto: RPG de navegação de alta qualidade, com enredo envolvente, romance e muita exploração. Um prato cheio para os estrategistas de plantão!",
+  "ano": 1992,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Uncharted Waters (US).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 415,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "2b02deed98c9dbd205d00fbf678c19a2",
+  "_ssMd5_previa": "018ae4a92ef5684250fc4e84f1831011",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "99b07436f54e3788cd9d2e4e3e5bb19d",
+  "_ssMd5_caixa3d": "5166fd8351bee75db0fca69ab793d8e7"
 }

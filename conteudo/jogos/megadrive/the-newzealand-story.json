@@ -1,12 +1,28 @@
 {
-  "nome": "The NewZealand Story",
+  "nome": "Newzealand Story, The",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20NewZealand%20Story%20(JP).md"
   ],
+  "descricao": "Você é um simpático quiuí, uma ave proveniente da Oceania. Por não conseguirem voar, uma grande ninhada dessas aves acabou sendo sequestrada por uma morsa má. Uma das avezinhas consegue escapar e será a responsável por atravessar as fases em busca de seus amiguinhos. O jogo acontece no melhor estilo plataforma e você poderá atirar flechas e precisará se preocupar em não ser atingido de nenhuma forma. Você poderá recolher frutas e usar os balões que os inimigos deixam para se locomover durante as fases. A missão será resgatar um quiuí preso a cada fase.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "megadrive",
+  "jogadores": 1,
   "_romArquivo": "The NewZealand Story (JP).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 520,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_cartucho": "8645b6038bd0f6c8dca3f3664ddca50c",
+  "_ssMd5_caixa3d": "e38b51ba39d899f431019e8992864ce8"
 }

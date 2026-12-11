@@ -3,14 +3,32 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Theme%20Park%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/fd7a409cb2730ccab3a4587e109be5b7.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--theme-park--capa-7b8063.png",
   "banner": "https://cdn2.steamgriddb.com/hero/9bda7c6fe28e932019d80a352cafb764.png",
   "logo": "https://cdn2.steamgriddb.com/logo/b0d8489c8695e1b818f8144b6813e807.png",
+  "descricao": "Theme Park iniciou a jornada dos simuladores de parques de diversões. Você que tem o sonho de gerenciar seu próprio mundo do divertimento pode iniciar seus trabalhos aqui. O jogador recebe um lote de terra e precisa planejar a construção do parque com toda a infraestrutura para receber um grande público. Os visitantes são exigentes e manter o bom funcionamento dos brinquedos é essencial para não ir à falência.",
+  "ano": 1995,
+  "generos": [
+    "Simulação",
+    "Construção e Gestão"
+  ],
   "versao": "EUA",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Theme Park (US - EU).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 25,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssCartEm": "2026-12-11",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_capa": "7b806384629cbdcc5ca471245e50f34c",
+  "_ssMd5_cartucho": "7ca009a355d0dbb6d16bac77b56984ed",
+  "_ssMd5_caixa3d": "13e6d0799f829087b37bf66e3b52f1de"
 }

@@ -1,17 +1,40 @@
 {
-  "nome": "Where in Time Is Carmen Sandiego",
+  "nome": "Where in Time is Carmen Sandiego?",
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Where%20in%20Time%20Is%20Carmen%20Sandiego%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Where%20in%20Time%20Is%20Carmen%20Sandiego%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2c1d028821a059875f8a05ce689c75c5.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--where-in-time-is-carmen-sandiego--capa-52e56c.png",
   "banner": "https://cdn2.steamgriddb.com/hero/49aba9da6d34e4e11e67a317032a45e3.png",
   "logo": "https://cdn2.steamgriddb.com/logo/2b2109d3890eb16106c5862a7993846d.png",
+  "descricao": "Resolva os maiores crimes de todos os tempos. Procura-se...Carmen Sandiego, a líder da maior organização criminal do mundo, está de volta prestes a realizar o maior golpe de sua carreira. Ela confiscou uma máquina do tempo e está planejando roubar os mais valiosos tesouros enquanto viaja através da história. Sua missão é deslocar-se através do tempo em busca desta perigosa vilã e de sua gangue. Tudo isso à bordo da Chronoskimmer 325i, uma máquina que pode levar você a qualquer parte do mundo, em qualquer época e em uma pequena fração de segundos. Prepare-se para encarar a perseguição que pode mudar o passado, o presente e o futuro da humanidade.\n\n7 fases desafiadoras. Centenas de casos para serem resolvidos. Informações e detalhes precisos e atualizados. Todos os textos do jogo traduzidos para o português.",
+  "ano": 1992,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Brasil",
   "console": "megadrive",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Where in Time Is Carmen Sandiego (BR).md",
-  "_nomeDoArquivo": true,
   "_rascunho": true,
-  "_completadoEm": "2026-12-10"
+  "_completadoEm": "2026-12-10",
+  "_ssEm": "2026-12-11",
+  "_ssRomEm": "2026-12-11",
+  "_ssId": 276,
+  "_ssRegiaoOk": "2026-12-11",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-11",
+  "_ssMd5_capa": "52e56ce8f3e270203ebf46ecc9b1b519",
+  "_ssCartEm": "2026-12-11",
+  "_ssMd5_cartucho": "b0a70664167f49a4f3543462fdc170f0",
+  "_ssCartsEm": "2026-12-11",
+  "_ssCartsRegs": "br,us",
+  "_ssPreviaEm": "2026-12-11",
+  "_ssMidiaOk": "2026-12-11",
+  "_ssMd5_caixa3d": "bc9cffd3eacf0098513374b2ceb325da",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--where-in-time-is-carmen-sandiego--caixa3d-us-bc9cff.png"
+  },
+  "_ssMd5_caixa3d_us": "bc9cffd3eacf0098513374b2ceb325da"
 }
