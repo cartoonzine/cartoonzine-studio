@@ -258,7 +258,7 @@
     // Estado
     // ==================================================================
     const estado = { repo: null, config: null, indice: [], col: null, aba: 'itens', busca: '', tela: 'colecoes',
-        filtro: 'todos', pais: '', estante: '', idiomaLivro: '', marca: '', selecionando: false, sel: new Set(), ultimoSel: -1 };
+        filtro: 'todos', pais: '', estante: '', idiomaLivro: '', idiomaCZ: '', marca: '', selecionando: false, sel: new Set(), ultimoSel: -1 };
 
     const colecaoAtual = () => estado.config.colecoes.find(c => c.id === estado.col) || estado.config.colecoes[0];
     const itensDaColecao = id => estado.indice.filter(i => i.caminho.startsWith('conteudo/' + id + '/'));
@@ -360,7 +360,7 @@
         </div>`;
         $$('.colecao').forEach(b => b.addEventListener('click', () => {
             if (estado.tela === 'vitrine' && !sairDaVitrineOk()) return;
-            estado.col = b.dataset.col; estado.busca = ''; estado.filtro = 'todos'; estado.pais = ''; estado.estante = ''; estado.idiomaLivro = ''; estado.marca = ''; estado.mostrar = PASSO_LISTA; estado.selecionando = false; estado.sel.clear(); guardar.gravar('czs-col', estado.col);
+            estado.col = b.dataset.col; estado.busca = ''; estado.filtro = 'todos'; estado.pais = ''; estado.estante = ''; estado.idiomaLivro = ''; estado.idiomaCZ = guardar.ler('czs-idioma-' + b.dataset.col) || ''; estado.marca = ''; estado.mostrar = PASSO_LISTA; estado.selecionando = false; estado.sel.clear(); guardar.gravar('czs-col', estado.col);
             if (estado.tela !== 'colecoes') { estado.tela = 'colecoes'; history.replaceState(null, '', location.pathname + location.search); }
             desenharApp();
         }));
@@ -461,6 +461,7 @@
             .filter(i => !estado.pais || !temPaises(col) || (estado.pais === '—' ? !i.pais : i.pais === estado.pais))
             .filter(i => !estado.idiomaLivro || col.tipo !== 'livro' || (estado.idiomaLivro === '—' ? !i.idioma : i.idioma === estado.idiomaLivro))
             .filter(i => !estado.marca || (estado.marca === '—' ? !i.marca : i.marca === estado.marca))
+            .filter(i => !estado.idiomaCZ || !ehColecaoCZ(col) || idiomaCZDe(col, i) === estado.idiomaCZ)
             .filter(i => !estado.estante || col.tipo !== 'livro' || (estado.estante === '—' ? !i.categoria : C.traduzirCategoria(i.categoria || '') === estado.estante || i.categoria === estado.estante))
             .filter(i => f === 'todos' || (f === 'rascunhos' ? i.rascunho : f === 'publicados' ? !i.rascunho : f === 'semlicenca' ? semLicenca(i) : f === 'sopc' ? !!i.soPC : f.startsWith('console:') ? i.console === f.slice(8) : true))
             .sort((a, b) => String(a.nome).localeCompare(String(b.nome), 'pt', { numeric: true }));
@@ -550,6 +551,30 @@
           </div>`;
     }
 
+    // ➕ CZ+ (YouToon, Desenhos 24H, YouCine, Cine IA): cada idioma tem a SUA lista no app, então a coleção
+    //    trabalha um idioma por vez — a barra filtra, e "+ Novo" / "⚡ Adicionar rápido" já vêm no idioma escolhido.
+    const ehColecaoCZ = col => !!col && col.tipo === 'canal24h';
+    const BANDEIRA_IDIOMA = { 'Português': '🇧🇷', 'Português (Portugal)': '🇵🇹', 'Espanhol': '🌎', 'Inglês': '🌐', 'Francês': '🇫🇷', 'Italiano': '🇮🇹', 'Alemão': '🇩🇪', 'Japonês': '🇯🇵' };
+    const idiomaCZDe = (col, i) => i.idioma || (col.padroes && col.padroes.idioma) || 'Português';
+    function idiomasCZ(col) {
+        const daLista = col.listasPorIdioma ? (estado.config[col.listasPorIdioma] || []).map(l => l.nome) : [];
+        return daLista.length ? daLista : ['Português', 'Espanhol', 'Inglês', 'Português (Portugal)'];
+    }
+    function barraIdiomasCZ(col) {
+        if (!ehColecaoCZ(col)) return '';
+        const todos = itensDaColecao(col.id), conta = new Map();
+        todos.forEach(i => { const k = idiomaCZDe(col, i); conta.set(k, (conta.get(k) || 0) + 1); });
+        const base = idiomasCZ(col), extras = [...conta.keys()].filter(k => !base.includes(k));
+        if (estado.idiomaCZ && !base.includes(estado.idiomaCZ) && !conta.has(estado.idiomaCZ)) estado.idiomaCZ = '';
+        const chip = (k, rot) => `<button class="chip-pais${estado.idiomaCZ === k ? ' on' : ''}${k && !conta.get(k) ? ' vazio' : ''}" data-idioma-cz="${esc(k)}">${esc(rot)} <small>${k ? conta.get(k) || 0 : todos.length}</small></button>`;
+        const lista = col.listasPorIdioma && estado.idiomaCZ ? (estado.config[col.listasPorIdioma] || []).find(l => l.nome === estado.idiomaCZ) : null;
+        return `<div class="barra-paises barra-idiomas-cz" role="tablist" aria-label="Idioma da lista">
+            ${chip('', '🌐 Todos os idiomas')}
+            ${base.concat(extras).map(k => chip(k, (BANDEIRA_IDIOMA[k] || '🗣️') + ' ' + k)).join('')}
+            ${estado.idiomaCZ ? `<span class="idioma-cz-dica">Trabalhando em <b>${esc(estado.idiomaCZ)}</b>${lista ? ' · lista ' + esc(col.id + '/' + C.slugify(lista.codigo) + '.json') : ''} · o que você adicionar já entra neste idioma</span>` : ''}
+          </div>`;
+    }
+
     function desenharLista() {
         const col = colecaoAtual();
         const largo = col.tipo === 'canal' || col.tipo === 'radio' || col.tipo === 'canal24h';
@@ -568,6 +593,7 @@
         $('#conteudo-aba').innerHTML = `
           ${barraPaises(col)}
           ${barraIdiomasLivro(col)}
+          ${barraIdiomasCZ(col)}
           ${barraEstantes(col)}
           <div class="barra-lista">
             <input class="busca" type="search" placeholder="Buscar em ${esc(col.nome)}…" value="${esc(estado.busca)}" aria-label="Buscar">
@@ -610,6 +636,7 @@
             const nova = $('.busca'); nova.focus(); nova.setSelectionRange(pos, pos);
         });
         $$('[data-pais]').forEach(b => b.addEventListener('click', () => { estado.pais = b.dataset.pais; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
+        $$('[data-idioma-cz]').forEach(b => b.addEventListener('click', () => { estado.idiomaCZ = b.dataset.idiomaCz; guardar.gravar('czs-idioma-' + col.id, estado.idiomaCZ); estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; estado.sel.clear(); desenharLista(); }));
         $$('[data-idioma-livro]').forEach(b => b.addEventListener('click', () => { estado.idiomaLivro = b.dataset.idiomaLivro; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
         $$('[data-estante]').forEach(b => b.addEventListener('click', () => { estado.estante = b.dataset.estante; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
         const outroPais = $('#pais-outro');
@@ -1742,6 +1769,7 @@
         let item = {};
         // novo canal dentro da aba de um país: já vem com o país (e o idioma de lá)
         if (!caminho && temPaises(col) && estado.pais && estado.pais !== '—') item = { pais: estado.pais, idioma: IDIOMA_DO_PAIS[estado.pais] };
+        if (!caminho && ehColecaoCZ(col) && estado.idiomaCZ) item = Object.assign({}, item, { idioma: estado.idiomaCZ });   // ➕ CZ+: no idioma da barra
         if (caminho) {
             try { item = C.normalizarItem(await estado.repo.ler(caminho), col); }
             catch (e) { aviso(e.message, 'ruim'); return; }
@@ -2575,6 +2603,7 @@
         // 📚 com uma estante escolhida na lista, ela já vem como a estante dos itens colados
         if (col.tipo === 'livro' && estado.estante && estado.estante !== '—') salvos.categoria = estado.estante;
         if (col.tipo === 'livro' && estado.idiomaLivro && estado.idiomaLivro !== '—') salvos.idioma = estado.idiomaLivro;
+        if (ehColecaoCZ(col) && estado.idiomaCZ) salvos.idioma = estado.idiomaCZ;   // ➕ CZ+: os itens colados entram no idioma da barra
         if (estado.marca && estado.marca !== '—') salvos.marca = estado.marca;   // 🏷️ com uma marca no filtro, ela já vem nos itens colados
         $('#conteudo-aba').innerHTML = `
           <div class="painel rapido">

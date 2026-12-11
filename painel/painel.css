@@ -903,3 +903,9 @@ select.le-card-rota.misto { color: #fbbf24; border-color: #a16207; }
 .ed-dup { margin-top: 12px; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255, 196, 0, .45); background: rgba(255, 196, 0, .08); font-size: 13.5px; }
 .ed-dup .dup-linha { display: flex; align-items: center; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
 .ed-dup .dup-acoes { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+
+/* ➕ CZ+: barra de idiomas das coleções de canal 24h (YouToon, Desenhos 24H, YouCine, Cine IA) */
+.barra-idiomas-cz { align-items: center; }
+.barra-idiomas-cz .chip-pais.vazio { opacity: .5; }
+.idioma-cz-dica { flex-basis: 100%; font-size: 12.5px; color: var(--suave); padding: 2px 4px; }
+.idioma-cz-dica b { color: #22d3ee; }
