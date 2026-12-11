@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T06:25:30.266Z",
+  "geradoEm": "2026-12-11T06:35:24.812Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -42,6 +42,32 @@
         "es": 247,
         "en": 515,
         "pt-PT": 39
+      }
+    },
+    {
+      "colecao": "youcine",
+      "total": 0,
+      "publicados": 0,
+      "erros": [],
+      "avisos": [],
+      "porIdioma": {
+        "pt-BR": 0,
+        "es": 0,
+        "en": 0,
+        "pt-PT": 0
+      }
+    },
+    {
+      "colecao": "cineia",
+      "total": 0,
+      "publicados": 0,
+      "erros": [],
+      "avisos": [],
+      "porIdioma": {
+        "pt-BR": 0,
+        "es": 0,
+        "en": 0,
+        "pt-PT": 0
       }
     },
     {

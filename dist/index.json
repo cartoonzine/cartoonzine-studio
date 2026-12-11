@@ -1,7 +1,7 @@
 {
   "projeto": "Cartoonzine Studio",
   "versaoStudio": "1.1.0",
-  "geradoEm": "2026-12-11T06:25:30.266Z",
+  "geradoEm": "2026-12-11T06:35:24.812Z",
   "baseUrl": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/",
   "colecoes": [
     {
@@ -52,6 +52,38 @@
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youtoon/en.json",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youtoon/pt-pt.json",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youtoon/idiomas.json"
+      ]
+    },
+    {
+      "id": "youcine",
+      "nome": "YouCine",
+      "tipo": "canal24h",
+      "app": "cartoonzine",
+      "publicados": 0,
+      "comErro": 0,
+      "arquivos": [
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youcine.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youcine/pt-br.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youcine/es.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youcine/en.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youcine/pt-pt.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youcine/idiomas.json"
+      ]
+    },
+    {
+      "id": "cineia",
+      "nome": "Cine IA",
+      "tipo": "canal24h",
+      "app": "cartoonzine",
+      "publicados": 0,
+      "comErro": 0,
+      "arquivos": [
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cineia.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cineia/pt-br.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cineia/es.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cineia/en.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cineia/pt-pt.json",
+        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cineia/idiomas.json"
       ]
     },
     {

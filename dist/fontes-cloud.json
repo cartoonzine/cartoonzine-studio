@@ -65,6 +65,86 @@
     "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youtoon/pt-pt.json"
   },
   {
+    "_colecao": "youcine",
+    "nome": "YouCine · Português",
+    "tipo": "vod_json",
+    "categoryType": "live",
+    "prefixoId": "YTC_BR",
+    "targetCategory": "YouCine",
+    "idioma": "pt-BR",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youcine/pt-br.json"
+  },
+  {
+    "_colecao": "youcine",
+    "nome": "YouCine · Espanhol",
+    "tipo": "vod_json",
+    "categoryType": "live",
+    "prefixoId": "YTC_ES",
+    "targetCategory": "YouCine",
+    "idioma": "es",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youcine/es.json"
+  },
+  {
+    "_colecao": "youcine",
+    "nome": "YouCine · Inglês",
+    "tipo": "vod_json",
+    "categoryType": "live",
+    "prefixoId": "YTC_EN",
+    "targetCategory": "YouCine",
+    "idioma": "en",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youcine/en.json"
+  },
+  {
+    "_colecao": "youcine",
+    "nome": "YouCine · Português (Portugal)",
+    "tipo": "vod_json",
+    "categoryType": "live",
+    "prefixoId": "YTC_PT",
+    "targetCategory": "YouCine",
+    "idioma": "pt-PT",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youcine/pt-pt.json"
+  },
+  {
+    "_colecao": "cineia",
+    "nome": "Cine IA · Português",
+    "tipo": "vod_json",
+    "categoryType": "live",
+    "prefixoId": "YIA_BR",
+    "targetCategory": "Cine IA",
+    "idioma": "pt-BR",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cineia/pt-br.json"
+  },
+  {
+    "_colecao": "cineia",
+    "nome": "Cine IA · Espanhol",
+    "tipo": "vod_json",
+    "categoryType": "live",
+    "prefixoId": "YIA_ES",
+    "targetCategory": "Cine IA",
+    "idioma": "es",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cineia/es.json"
+  },
+  {
+    "_colecao": "cineia",
+    "nome": "Cine IA · Inglês",
+    "tipo": "vod_json",
+    "categoryType": "live",
+    "prefixoId": "YIA_EN",
+    "targetCategory": "Cine IA",
+    "idioma": "en",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cineia/en.json"
+  },
+  {
+    "_colecao": "cineia",
+    "nome": "Cine IA · Português (Portugal)",
+    "tipo": "vod_json",
+    "categoryType": "live",
+    "prefixoId": "YIA_PT",
+    "targetCategory": "Cine IA",
+    "idioma": "pt-PT",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/cineia/pt-pt.json"
+  },
+  {
     "_colecao": "filmes",
     "nome": "Filmes (Studio)",
     "tipo": "vod_json",
