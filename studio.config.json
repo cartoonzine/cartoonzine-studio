@@ -48,6 +48,30 @@
       "fonteCloud": { "nome": "YouToon", "tipo": "vod_json", "categoryType": "live", "prefixoId": "YTN_BR", "targetCategory": "Desenhos 24H" }
     },
     {
+      "id": "youcine",
+      "nome": "YouCine",
+      "tipo": "canal24h",
+      "app": "cartoonzine",
+      "icone": "🎬",
+      "_comentario": "Filmes e séries do YouTube (aba YouCine do CZ+, canais 301+). Mesmos links do YouToon (canal UC…, /live, playlist ou vídeo). No campo Gêneros escreva a categoria: Filmes, Séries, Longas de Animação ou Séries Infantis. Uma lista por idioma (idiomasYouCine).",
+      "subpasta": "idioma",
+      "padroes": { "idioma": "Português" },
+      "listasPorIdioma": "idiomasYouCine",
+      "fonteCloud": { "nome": "YouCine", "tipo": "vod_json", "categoryType": "live", "prefixoId": "YTC_BR", "targetCategory": "YouCine" }
+    },
+    {
+      "id": "cineia",
+      "nome": "Cine IA",
+      "tipo": "canal24h",
+      "app": "cartoonzine",
+      "icone": "✨",
+      "_comentario": "Curtas, séries e filmes feitos com IA no YouTube (aba Cine IA do CZ+, canais 401+, com selo IA). Mesmos links do YouToon. No campo Gêneros escreva a categoria: Curtas, Séries ou Filmes. Uma lista por idioma (idiomasCineIA).",
+      "subpasta": "idioma",
+      "padroes": { "idioma": "Português" },
+      "listasPorIdioma": "idiomasCineIA",
+      "fonteCloud": { "nome": "Cine IA", "tipo": "vod_json", "categoryType": "live", "prefixoId": "YIA_BR", "targetCategory": "Cine IA" }
+    },
+    {
       "id": "filmes",
       "nome": "Filmes",
       "tipo": "video",
@@ -127,6 +151,18 @@
     { "nome": "Espanhol",             "codigo": "es",    "prefixoId": "YTN_ES" },
     { "nome": "Inglês",               "codigo": "en",    "prefixoId": "YTN_EN" },
     { "nome": "Português (Portugal)", "codigo": "pt-PT", "prefixoId": "YTN_PT" }
+  ],
+  "idiomasYouCine": [
+    { "nome": "Português",            "codigo": "pt-BR", "prefixoId": "YTC_BR" },
+    { "nome": "Espanhol",             "codigo": "es",    "prefixoId": "YTC_ES" },
+    { "nome": "Inglês",               "codigo": "en",    "prefixoId": "YTC_EN" },
+    { "nome": "Português (Portugal)", "codigo": "pt-PT", "prefixoId": "YTC_PT" }
+  ],
+  "idiomasCineIA": [
+    { "nome": "Português",            "codigo": "pt-BR", "prefixoId": "YIA_BR" },
+    { "nome": "Espanhol",             "codigo": "es",    "prefixoId": "YIA_ES" },
+    { "nome": "Inglês",               "codigo": "en",    "prefixoId": "YIA_EN" },
+    { "nome": "Português (Portugal)", "codigo": "pt-PT", "prefixoId": "YIA_PT" }
   ],
 
   "_comentarioLivros": "Bookzine: cada ESTANTE (categoriasLivros) é um card no hub do app e uma tela de lista; as CATEGORIAS dela (categoriasPorEstante) viram as fileiras e o filtro Cat// — escreva-as no campo Gêneros do livro. Os grupos (gruposLivros) são as fileiras do hub. Nomes antigos continuam valendo no app: Gibis e HQs → Quadrinhos, Poesia → Poesia e Cordel, Contos e Fábulas → Contos, Fábulas e Lendas, Bíblias e Textos Sagrados → Bíblias e Religião, Ciência → Ciência e Tecnologia, Dicionários e Enciclopédias, Arte e Música, Culinária, Outros (iguais).",
