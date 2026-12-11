@@ -258,7 +258,7 @@
     // Estado
     // ==================================================================
     const estado = { repo: null, config: null, indice: [], col: null, aba: 'itens', busca: '', tela: 'colecoes',
-        filtro: 'todos', pais: '', estante: '', idiomaLivro: '', idiomaCZ: '', marca: '', selecionando: false, sel: new Set(), ultimoSel: -1 };
+        filtro: 'todos', pais: '', estante: '', idiomaLivro: '', idiomaCZ: '', audioV: '', marca: '', selecionando: false, sel: new Set(), ultimoSel: -1 };
 
     const colecaoAtual = () => estado.config.colecoes.find(c => c.id === estado.col) || estado.config.colecoes[0];
     const itensDaColecao = id => estado.indice.filter(i => i.caminho.startsWith('conteudo/' + id + '/'));
@@ -360,7 +360,7 @@
         </div>`;
         $$('.colecao').forEach(b => b.addEventListener('click', () => {
             if (estado.tela === 'vitrine' && !sairDaVitrineOk()) return;
-            estado.col = b.dataset.col; estado.busca = ''; estado.filtro = 'todos'; estado.pais = ''; estado.estante = ''; estado.idiomaLivro = ''; estado.idiomaCZ = guardar.ler('czs-idioma-' + b.dataset.col) || ''; estado.marca = ''; estado.mostrar = PASSO_LISTA; estado.selecionando = false; estado.sel.clear(); guardar.gravar('czs-col', estado.col);
+            estado.col = b.dataset.col; estado.busca = ''; estado.filtro = 'todos'; estado.pais = ''; estado.estante = ''; estado.idiomaLivro = ''; estado.audioV = guardar.ler('czs-audio-' + b.dataset.col) || ''; estado.idiomaCZ = guardar.ler('czs-idioma-' + b.dataset.col) || ''; estado.marca = ''; estado.mostrar = PASSO_LISTA; estado.selecionando = false; estado.sel.clear(); guardar.gravar('czs-col', estado.col);
             if (estado.tela !== 'colecoes') { estado.tela = 'colecoes'; history.replaceState(null, '', location.pathname + location.search); }
             desenharApp();
         }));
@@ -461,6 +461,7 @@
             .filter(i => !estado.pais || !temPaises(col) || (estado.pais === '—' ? !i.pais : i.pais === estado.pais))
             .filter(i => !estado.idiomaLivro || col.tipo !== 'livro' || (estado.idiomaLivro === '—' ? !i.idioma : i.idioma === estado.idiomaLivro))
             .filter(i => !estado.marca || (estado.marca === '—' ? !i.marca : i.marca === estado.marca))
+            .filter(i => !estado.audioV || col.tipo !== 'video' || (estado.audioV === '—' ? !i.audio : i.audio === estado.audioV))
             .filter(i => !estado.idiomaCZ || !ehColecaoCZ(col) || idiomaCZDe(col, i) === estado.idiomaCZ)
             .filter(i => !estado.estante || col.tipo !== 'livro' || (estado.estante === '—' ? !i.categoria : C.traduzirCategoria(i.categoria || '') === estado.estante || i.categoria === estado.estante))
             .filter(i => f === 'todos' || (f === 'rascunhos' ? i.rascunho : f === 'publicados' ? !i.rascunho : f === 'semlicenca' ? semLicenca(i) : f === 'sopc' ? !!i.soPC : f.startsWith('console:') ? i.console === f.slice(8) : true))
@@ -575,6 +576,21 @@
           </div>`;
     }
 
+    // 🗣️ catálogo (Cartoons, Animes, Filmes, Séries, Filmes Torrent…): o "idioma" do vídeo é o ÁUDIO dele.
+    //    A barra filtra para a manutenção (ex.: achar o que ainda não tem áudio marcado) e + Novo / ⚡ Adicionar rápido
+    //    já vêm com o áudio escolhido. O app continua com um card só por obra.
+    const AUDIOS_V = [['Dublado', '🇧🇷 Dublado'], ['Legendado', '💬 Legendado'], ['Dual Áudio', '🔀 Dual Áudio'], ['Original', '🎬 Original']];
+    function barraAudio(col) {
+        if (!col || col.tipo !== 'video') return '';
+        const todos = itensDaColecao(col.id), conta = new Map();
+        todos.forEach(i => { const k = i.audio || '—'; conta.set(k, (conta.get(k) || 0) + 1); });
+        const chip = (k, rot) => `<button class="chip-pais${estado.audioV === k ? ' on' : ''}${k && !conta.get(k) ? ' vazio' : ''}" data-audio-v="${esc(k)}">${esc(rot)} <small>${k ? conta.get(k) || 0 : todos.length}</small></button>`;
+        return `<div class="barra-paises barra-idiomas-cz" role="tablist" aria-label="Áudio">
+            ${chip('', '🗣️ Todos os áudios')}${AUDIOS_V.map(([k, r]) => chip(k, r)).join('')}${conta.get('—') ? chip('—', '❔ Sem áudio marcado') : ''}
+            ${estado.audioV && estado.audioV !== '—' ? `<span class="idioma-cz-dica">Trabalhando em <b>${esc(estado.audioV)}</b> · o que você adicionar já entra com este áudio</span>` : ''}
+          </div>`;
+    }
+
     function desenharLista() {
         const col = colecaoAtual();
         const largo = col.tipo === 'canal' || col.tipo === 'radio' || col.tipo === 'canal24h';
@@ -593,6 +609,7 @@
         $('#conteudo-aba').innerHTML = `
           ${barraPaises(col)}
           ${barraIdiomasLivro(col)}
+          ${barraAudio(col)}
           ${barraIdiomasCZ(col)}
           ${barraEstantes(col)}
           <div class="barra-lista">
@@ -637,6 +654,7 @@
         });
         $$('[data-pais]').forEach(b => b.addEventListener('click', () => { estado.pais = b.dataset.pais; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
         $$('[data-idioma-cz]').forEach(b => b.addEventListener('click', () => { estado.idiomaCZ = b.dataset.idiomaCz; guardar.gravar('czs-idioma-' + col.id, estado.idiomaCZ); estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; estado.sel.clear(); desenharLista(); }));
+        $$('[data-audio-v]').forEach(b => b.addEventListener('click', () => { estado.audioV = b.dataset.audioV; guardar.gravar('czs-audio-' + col.id, estado.audioV); estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; estado.sel.clear(); desenharLista(); }));
         $$('[data-idioma-livro]').forEach(b => b.addEventListener('click', () => { estado.idiomaLivro = b.dataset.idiomaLivro; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
         $$('[data-estante]').forEach(b => b.addEventListener('click', () => { estado.estante = b.dataset.estante; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
         const outroPais = $('#pais-outro');
@@ -1769,6 +1787,7 @@
         let item = {};
         // novo canal dentro da aba de um país: já vem com o país (e o idioma de lá)
         if (!caminho && temPaises(col) && estado.pais && estado.pais !== '—') item = { pais: estado.pais, idioma: IDIOMA_DO_PAIS[estado.pais] };
+        if (!caminho && col.tipo === 'video' && estado.audioV && estado.audioV !== '—') item = Object.assign({}, item, { audio: estado.audioV });   // 🗣️ no áudio da barra
         if (!caminho && ehColecaoCZ(col) && estado.idiomaCZ) item = Object.assign({}, item, { idioma: estado.idiomaCZ });   // ➕ CZ+: no idioma da barra
         if (caminho) {
             try { item = C.normalizarItem(await estado.repo.ler(caminho), col); }
@@ -2604,6 +2623,7 @@
         if (col.tipo === 'livro' && estado.estante && estado.estante !== '—') salvos.categoria = estado.estante;
         if (col.tipo === 'livro' && estado.idiomaLivro && estado.idiomaLivro !== '—') salvos.idioma = estado.idiomaLivro;
         if (ehColecaoCZ(col) && estado.idiomaCZ) salvos.idioma = estado.idiomaCZ;   // ➕ CZ+: os itens colados entram no idioma da barra
+        if (col.tipo === 'video' && estado.audioV && estado.audioV !== '—') salvos.audio = estado.audioV;   // 🗣️ itens colados com o áudio da barra
         if (estado.marca && estado.marca !== '—') salvos.marca = estado.marca;   // 🏷️ com uma marca no filtro, ela já vem nos itens colados
         $('#conteudo-aba').innerHTML = `
           <div class="painel rapido">
