@@ -90,6 +90,12 @@ export function build({ raiz = RAIZ, saida, log = console.log } = {}) {
     }
 
     fs.writeFileSync(path.join(novo, 'fontes-cloud.json'), JSON.stringify(todasFontes, null, 2) + '\n');
+    // 🎛️ cards de jogos no app (aparelhos / ligado): ajustes do painel + quantos jogos publicados cada card tem
+    let ajustesCards = {};
+    try { ajustesCards = JSON.parse(fs.readFileSync(path.join(raiz, 'cards-jogos.json'), 'utf8')) || {}; } catch (e) { /* sem ajustes: tudo ligado */ }
+    const contagensCards = {};
+    for (const r of relatorio.colecoes) Object.assign(contagensCards, r.porConsole || {});
+    fs.writeFileSync(path.join(novo, 'cards-jogos.json'), JSON.stringify(Core.cardsJogosPublicar(config, ajustesCards, contagensCards), null, 1) + '\n');
     fs.writeFileSync(path.join(novo, 'index.json'), JSON.stringify(index, null, 2) + '\n');
     fs.writeFileSync(path.join(novo, 'indice-painel.json'), JSON.stringify(indicePainel));
     fs.writeFileSync(path.join(novo, 'relatorio.json'), JSON.stringify(relatorio, null, 2) + '\n');

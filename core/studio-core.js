@@ -2380,6 +2380,25 @@
      * Sistema novo da seção Jogos Web: monta a linha certa (id web-…, prefixo único) e devolve
      * { sistema, config } com a config já com ele. Erro se o nome/id já existir.
      */
+    // 🎛️ CARDS DE JOGOS NO APP: em quais aparelhos cada card (console retrô ou sistema web) aparece, ou desligado
+    //    de vez. Os ajustes ficam em cards-jogos.json (raiz do repositório, fora do build) e o app lê a versão
+    //    publicada em dist/cards-jogos.json (com nome, origem e quantos jogos publicados cada card tem).
+    const APARELHOS_APP = ['tv', 'tvbox', 'pc', 'celular'];
+    function cardsJogosPublicar(config, ajustes, contagens) {
+        ajustes = ajustes || {}; contagens = contagens || {};
+        const out = { versao: 1, atualizado: new Date().toISOString(), aparelhos: APARELHOS_APP.slice(),
+            esconderVaziosWeb: ajustes.esconderVaziosWeb !== false, cards: {} };
+        const um = (c, origem) => {
+            const a = (ajustes.cards || {})[c.id] || {};
+            const ap = Array.isArray(a.aparelhos) ? a.aparelhos.filter(x => APARELHOS_APP.includes(x)) : APARELHOS_APP.slice();
+            out.cards[c.id] = limparVazios({ nome: c.nome, origem, publicados: contagens[c.id] || 0, ligado: a.ligado !== false, aparelhos: ap, motivo: a.motivo || undefined });
+        };
+        (config.consoles || []).forEach(c => um(c, 'retro'));
+        (config.consolesWeb || []).forEach(c => um(c, 'web'));
+        // ids que saíram do config mas ainda têm card fixo no app (ex.: web-windows → agora dentro do PC)
+        Object.entries(ajustes.cards || {}).forEach(([id, a]) => { if (!out.cards[id]) out.cards[id] = limparVazios({ nome: a.nome || id, origem: /^web-/.test(id) ? 'web' : 'retro', publicados: 0, ligado: a.ligado !== false, aparelhos: Array.isArray(a.aparelhos) ? a.aparelhos : APARELHOS_APP.slice(), motivo: a.motivo }); });
+        return out;
+    }
     function novoSistemaWeb(config, { nome, grupo, id, prefixoId } = {}) {
         const n = String(nome || '').trim();
         if (!n) throw new Error('Escreva o nome do sistema');
@@ -2671,6 +2690,6 @@
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,
-        consoleWeb, aparelhosDoConsole, consolesDaColecao, todosConsoles, novoSistemaWeb, inserirSistemaNoTexto, sistemaWebDoNome, lerCatalogoWebPorts, LICENCAS_WEB, ENGINES_WEB, CONTROLES_WEB, PESOS_WEB
+        consoleWeb, aparelhosDoConsole, consolesDaColecao, todosConsoles, APARELHOS_APP, cardsJogosPublicar, novoSistemaWeb, inserirSistemaNoTexto, sistemaWebDoNome, lerCatalogoWebPorts, LICENCAS_WEB, ENGINES_WEB, CONTROLES_WEB, PESOS_WEB
     };
 });

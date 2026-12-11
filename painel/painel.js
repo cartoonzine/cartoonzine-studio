@@ -617,6 +617,7 @@
             <input class="busca" type="search" placeholder="Buscar em ${esc(col.nome)}…" value="${esc(estado.busca)}" aria-label="Buscar">
             ${total ? `<select class="campo filtro-lista" aria-label="Filtrar">${opcoesFiltro.map(([v, r]) => `<option value="${esc(v)}" ${estado.filtro === v ? 'selected' : ''}>${esc(r)}</option>`).join('')}</select>
             ${filtroMarcas(col)}
+            ${col.tipo === 'jogo' ? `<button class="btn" id="btn-cards-app" title="Em quais aparelhos (Smart TV, TV Box, PC, celular) cada card de console/sistema aparece no app — ou desligar o card de vez">🎛️ Cards no app</button>` : ''}
             ${col.tipo === 'jogo' && total ? `<button class="btn" id="btn-estilo" title="Escolha o estilo das artes do ScreenScraper para cada console (capa japonesa, logo HD…). O robô segue nas próximas rodadas.">🎨 Estilo das artes</button>` : ''}
             <button class="btn ${estado.selecionando ? 'ativo-sel' : ''}" id="btn-selecionar" title="Escolha vários itens para mudar todos de uma vez (licença, console, publicar…)">☑ ${estado.selecionando ? 'Selecionando' : 'Selecionar vários'}</button>` : ''}
           </div>
@@ -655,6 +656,7 @@
         });
         $$('[data-pais]').forEach(b => b.addEventListener('click', () => { estado.pais = b.dataset.pais; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
         $$('[data-idioma-cz]').forEach(b => b.addEventListener('click', () => { estado.idiomaCZ = b.dataset.idiomaCz; guardar.gravar('czs-idioma-' + col.id, estado.idiomaCZ); estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; estado.sel.clear(); desenharLista(); }));
+        const bCards = $('#btn-cards-app'); if (bCards) bCards.onclick = () => abrirCardsApp(col);
         $$('[data-audio-v]').forEach(b => b.addEventListener('click', () => { estado.audioV = b.dataset.audioV; guardar.gravar('czs-audio-' + col.id, estado.audioV); estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; estado.sel.clear(); desenharLista(); }));
         $$('[data-idioma-livro]').forEach(b => b.addEventListener('click', () => { estado.idiomaLivro = b.dataset.idiomaLivro; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
         $$('[data-estante]').forEach(b => b.addEventListener('click', () => { estado.estante = b.dataset.estante; estado.mostrar = PASSO_LISTA; estado.ultimoSel = -1; desenharLista(); }));
@@ -696,6 +698,103 @@
     //   Grava uma linha em consolesWeb no studio.config.json (sem mexer no resto do arquivo).
     //   O cloud lê os sistemas que o Studio publica e o hub do app cria o card pelo catálogo.
     // ==================================================================
+    // ==================================================================
+    // 🎛️ CARDS NO APP — em quais aparelhos cada card de jogos aparece (ou desligado de vez).
+    //   Grava cards-jogos.json (ajustes) e dist/cards-jogos.json (o que o app lê): vale na hora, sem build.
+    // ==================================================================
+    const NOMES_APARELHO = { tv: '📺 Smart TV', tvbox: '📦 TV Box', pc: '🖥️ PC', celular: '📱 Celular' };
+    async function abrirCardsApp(colAtual) {
+        let ajustes = {};
+        try { const t = await estado.repo.lerTexto('cards-jogos.json'); if (t) ajustes = JSON.parse(t); } catch (e) { /* ainda não existe */ }
+        ajustes.cards = ajustes.cards || {};
+        const cfg = estado.config;
+        const contar = () => {
+            const n = {};
+            cfg.colecoes.filter(c => c.tipo === 'jogo').forEach(c => itensDaColecao(c.id).forEach(i => { if (i.console && !i.rascunho) n[i.console] = (n[i.console] || 0) + 1; }));
+            return n;
+        };
+        const contagens = contar();
+        const retro = (cfg.consoles || []).map(c => Object.assign({ origem: 'retro' }, c));
+        const web = (cfg.consolesWeb || []).map(c => Object.assign({ origem: 'web' }, c));
+        let aba = colAtual && colAtual.consoles === 'consolesWeb' ? 'web' : 'retro';
+        const A = C.APARELHOS_APP;
+        const de = id => { const a = ajustes.cards[id] || {}; return { ligado: a.ligado !== false, aparelhos: Array.isArray(a.aparelhos) ? a.aparelhos : A.slice(), motivo: a.motivo || '' }; };
+        const fundo = document.createElement('div');
+        fundo.className = 'fundo-modal';
+        const linhas = () => {
+            const lista = aba === 'retro' ? retro : aba === 'web' ? web : retro.concat(web).filter(c => !de(c.id).ligado || de(c.id).aparelhos.length < A.length);
+            if (!lista.length) return '<div class="vazio">Nenhum card desligado ou limitado.</div>';
+            return lista.map(c => {
+                const d = de(c.id), n = contagens[c.id] || 0;
+                const vazioWeb = c.origem === 'web' && !n && ajustes.esconderVaziosWeb !== false;
+                return `<div class="ca-linha${d.ligado ? '' : ' off'}" data-id="${esc(c.id)}">
+                    <div class="ca-nome"><b>${esc(c.nome)}</b><small>${n} publicado${n === 1 ? '' : 's'}${vazioWeb ? ' · escondido (sem jogos)' : ''}</small></div>
+                    ${A.map(a => `<button class="ca-ap${d.aparelhos.includes(a) ? ' on' : ''}" data-ap="${a}" title="${esc(NOMES_APARELHO[a])}">${esc(NOMES_APARELHO[a])}</button>`).join('')}
+                    <button class="ca-liga${d.ligado ? ' on' : ''}" data-liga="1">${d.ligado ? '⏻ Ligado' : '⏻ Desligado'}</button>
+                    <input class="campo ca-motivo" data-motivo="1" placeholder="motivo (em teste, sem jogos, não roda…)" value="${esc(d.motivo)}" list="ca-motivos">
+                  </div>`;
+            }).join('');
+        };
+        const desenhar = () => {
+            fundo.innerHTML = `
+              <div class="gaveta gaveta-larga" role="dialog" aria-modal="true" aria-labelledby="ca-titulo">
+                <h2 id="ca-titulo">🎛️ Cards de jogos no app</h2>
+                <div class="caminho">em quais aparelhos cada card aparece · desligado some de todos · vale na hora, sem esperar o build</div>
+                <div class="ca-abas">
+                  <button class="chip-pais${aba === 'retro' ? ' on' : ''}" data-aba="retro">🕹️ Jogos retrô (${retro.length})</button>
+                  <button class="chip-pais${aba === 'web' ? ' on' : ''}" data-aba="web">🌐 Jogos web (${web.length})</button>
+                  <button class="chip-pais${aba === 'off' ? ' on' : ''}" data-aba="off">⛔ Desligados ou limitados</button>
+                  <label class="ca-vazios"><input type="checkbox" id="ca-vazios" ${ajustes.esconderVaziosWeb !== false ? 'checked' : ''}> esconder sistemas web sem nenhum jogo publicado</label>
+                </div>
+                <datalist id="ca-motivos"><option value="em teste"><option value="sem jogos"><option value="não roda neste aparelho"><option value="pesado demais"><option value="manutenção"></datalist>
+                <div class="ca-lista">${linhas()}</div>
+                <div class="caixa-erros" id="ca-erros"></div>
+                <div class="linha-acoes">
+                  <button class="btn principal" id="ca-salvar">Salvar e publicar</button>
+                  <div class="espaco"></div>
+                  <button class="btn fantasma" id="ca-fechar">Fechar</button>
+                </div>
+              </div>`;
+            $('#ca-fechar', fundo).onclick = fechar;
+            $$('[data-aba]', fundo).forEach(b => b.onclick = () => { aba = b.dataset.aba; desenhar(); });
+            $('#ca-vazios', fundo).onchange = e => { ajustes.esconderVaziosWeb = e.target.checked; desenhar(); };
+            $$('.ca-linha', fundo).forEach(l => {
+                const id = l.dataset.id, cur = () => (ajustes.cards[id] = Object.assign(de(id), ajustes.cards[id] ? { nome: ajustes.cards[id].nome } : {}));
+                $$('[data-ap]', l).forEach(b => b.onclick = () => { const c = cur(); const a = b.dataset.ap; c.aparelhos = c.aparelhos.includes(a) ? c.aparelhos.filter(x => x !== a) : A.filter(x => x === a || c.aparelhos.includes(x)); desenhar(); });
+                $('[data-liga]', l).onclick = () => { const c = cur(); c.ligado = !c.ligado; desenhar(); };
+                $('[data-motivo]', l).oninput = e => { cur().motivo = e.target.value; };
+            });
+            $('#ca-salvar', fundo).onclick = salvar;
+        };
+        async function salvar() {
+            const btn = $('#ca-salvar', fundo);
+            try {
+                btn.disabled = true; btn.textContent = 'Publicando…';
+                // só guarda o que foge do padrão (ligado em todos os aparelhos, sem motivo)
+                const limpo = {};
+                Object.entries(ajustes.cards).forEach(([id, a]) => {
+                    const padrao = a.ligado !== false && (!a.aparelhos || a.aparelhos.length === A.length) && !a.motivo;
+                    if (!padrao) limpo[id] = Object.assign(a.nome ? { nome: a.nome } : {}, a.ligado === false ? { ligado: false } : {}, a.aparelhos && a.aparelhos.length < A.length ? { aparelhos: a.aparelhos } : {}, a.motivo ? { motivo: a.motivo } : {});
+                });
+                const arq = { _comentario: 'Cards de jogos no app (Studio → Jogos → 🎛️ Cards no app). Aparelhos: tv (Smart TV), tvbox (TV Box / Android TV), pc, celular. Card sem linha aqui = ligado em todos. O app lê dist/cards-jogos.json.',
+                    esconderVaziosWeb: ajustes.esconderVaziosWeb !== false, cards: limpo };
+                const publicado = C.cardsJogosPublicar(cfg, arq, contar());
+                await estado.repo.salvar([
+                    { caminho: 'cards-jogos.json', conteudo: JSON.stringify(arq, null, 2) + '\n' },
+                    { caminho: 'dist/cards-jogos.json', conteudo: JSON.stringify(publicado, null, 1) + '\n' }
+                ], 'Studio: cards de jogos no app (aparelhos / ligado)');
+                aviso('🎛️ Cards de jogos publicados — o app segue em poucos minutos.', 'ok');
+                fechar();
+            } catch (e) { $('#ca-erros', fundo).textContent = 'Não deu para salvar: ' + e.message; btn.disabled = false; btn.textContent = 'Salvar e publicar'; }
+        }
+        const fechar = () => { fundo.remove(); document.removeEventListener('keydown', teclas); };
+        const teclas = ev => { if (ev.key === 'Escape') fechar(); };
+        document.addEventListener('keydown', teclas);
+        fundo.addEventListener('mousedown', ev => { if (ev.target === fundo) fechar(); });
+        document.body.appendChild(fundo);
+        desenhar();
+    }
+
     function abrirNovoSistema() {
         const grupos = [...new Set((estado.config.consolesWeb || []).map(c => c.grupo).filter(Boolean))];
         const fundo = document.createElement('div');
