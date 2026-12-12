@@ -3,10 +3,12 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/XenoCrisis%20(WR).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--xeno-crisis--capa-97ffa1.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/bf9cc8633560b3d6545b3653b3fbdd14.png",
+  "capa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/xenocrisis--capa-97ffa1.png",
+  "banner": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/xenocrisis--banner-68a351.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/899e0b68a9c29f71e128a380cbb0c64e.png",
-  "descricao": "Xeno Crisis é um shooter de arena em que um ou dois jogadores assumem o controle de fuzileiros navais endurecidos pela batalha embarcando em uma missão mortal para enfrentar uma ameaça alienígena e voltar para casa vivos! Corra e abra caminho através de milhares de adversários enquanto explora o posto avançado de pesquisa devastado, procurando por sobreviventes e, finalmente enfrentando a origem da extinção do posto avançado.\r\n\r\nO Posto Avançado 88 está dividido em 7 áreas distintas, cada uma sendo gerada aleatoriamente a cada jogo, significando que sua estratégia deve se desenvolver rapidamente se quiser ter sucesso em sua missão. Colete chapas de identificação dos inimigos derrotados para melhorar seu equipamento entre as áreas e procure por armas especiais que lhe darão uma vantagem momentânea.",
+  "video": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/xenocrisis--video-c7c5ad.mp4",
+  "previa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/xenocrisis--previa-4e649d.png",
+  "descricao": "Xeno Crisis é um shooter de arena em que um ou dois jogadores assumem o controle de fuzileiros navais endurecidos pela batalha embarcando em uma missão mortal para enfrentar uma ameaça alienígena e voltar para casa vivos! Corra e abra caminho através de milhares de adversários enquanto explora o posto avançado de pesquisa devastado, procurando por sobreviventes e, finalmente enfrentando a origem da extinção do posto avançado.\n\nO Posto Avançado 88 está dividido em 7 áreas distintas, cada uma sendo gerada aleatoriamente a cada jogo, significando que sua estratégia deve se desenvolver rapidamente se quiser ter sucesso em sua missão. Colete chapas de identificação dos inimigos derrotados para melhorar seu equipamento entre as áreas e procure por armas especiais que lhe darão uma vantagem momentânea.",
   "ano": 2019,
   "generos": [
     "Tiro",
@@ -16,6 +18,9 @@
   "console": "megadrive",
   "jogadores": 2,
   "fundoImagem": "banner",
+  "bannerOk": true,
+  "posFundo": 39,
+  "bannerLogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/xenocrisis--logo-f88571.png",
   "_romArquivo": "XenoCrisis (WR).md",
   "_completadoEm": "2026-12-10",
   "_ssEm": "2026-12-11",
@@ -29,5 +34,9 @@
   "_ssPreviaEm": "2026-12-11",
   "_ssMidiaOk": "2026-12-11",
   "_ssMd5_cartucho": "b78a80c7b90025f61e47bc5fd4ca50e4",
-  "_ssMd5_caixa3d": "326c3cc64de0569b34ce00287ff49466"
+  "_ssMd5_caixa3d": "326c3cc64de0569b34ce00287ff49466",
+  "_ssMd5_logo": "f885718db06350d4d1a2a82dc2279710",
+  "_ssMd5_banner": "68a3516f23a5870a9f313557821161a8",
+  "_ssMd5_previa": "4e649da223e92854342258ed52da1771",
+  "_ssMd5_video": "c7c5adaee6ac38e14e488aa9e34989c3"
 }
