@@ -1,0 +1,902 @@
+{
+ "versao": 1,
+ "atualizado": "2026-12-11T17:02:24.826Z",
+ "aparelhos": [
+  "tv",
+  "tvbox",
+  "pc",
+  "celular"
+ ],
+ "esconderVaziosWeb": true,
+ "cards": {
+  "arcade": {
+   "nome": "Arcade",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "nes": {
+   "nome": "Nintendo (NES)",
+   "origem": "retro",
+   "publicados": 1873,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "snes": {
+   "nome": "Super Nintendo",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "n64": {
+   "nome": "Nintendo 64",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "nds": {
+   "nome": "Nintendo DS",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "gbc": {
+   "nome": "Game Boy Color",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "gba": {
+   "nome": "Game Boy Advance",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "megadrive": {
+   "nome": "Mega Drive",
+   "origem": "retro",
+   "publicados": 5,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "mastersystem": {
+   "nome": "Master System",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "gamegear": {
+   "nome": "Game Gear",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "segacd": {
+   "nome": "Sega CD",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "sega32x": {
+   "nome": "Sega 32X",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "saturn": {
+   "nome": "Sega Saturn",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "atari2600": {
+   "nome": "Atari 2600",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "pcengine": {
+   "nome": "PC Engine",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "pcenginecd": {
+   "nome": "PC Engine CD",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "ngp": {
+   "nome": "Neo Geo Pocket",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "neogeocd": {
+   "nome": "Neo Geo CD",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "neogeo": {
+   "nome": "Neo Geo",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "msx": {
+   "nome": "MSX",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "odyssey2": {
+   "nome": "Odyssey 2",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "colecovision": {
+   "nome": "ColecoVision",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "amiga": {
+   "nome": "Amiga",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "msdos": {
+   "nome": "MS-DOS",
+   "origem": "retro",
+   "publicados": 91,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "pcclassics": {
+   "nome": "PC Classics",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "flash": {
+   "nome": "Flash Player",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "ps1": {
+   "nome": "PlayStation 1",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "3do": {
+   "nome": "3DO",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "gb": {
+   "nome": "Game Boy",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "vb": {
+   "nome": "Virtual Boy",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "atari5200": {
+   "nome": "Atari 5200",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "atari7800": {
+   "nome": "Atari 7800",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "jaguar": {
+   "nome": "Atari Jaguar",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "lynx": {
+   "nome": "Atari Lynx",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "wonderswan": {
+   "nome": "WonderSwan",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "pcfx": {
+   "nome": "PC-FX",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "c64": {
+   "nome": "Commodore 64",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "c128": {
+   "nome": "Commodore 128",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "pet": {
+   "nome": "Commodore PET",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "plus4": {
+   "nome": "Commodore Plus/4",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "vic20": {
+   "nome": "Commodore VIC-20",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "psp": {
+   "nome": "PSP",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "3ds": {
+   "nome": "Nintendo 3DS",
+   "origem": "retro",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-fangames": {
+   "nome": "Fangames",
+   "origem": "web",
+   "publicados": 1,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-indie": {
+   "nome": "Indie",
+   "origem": "web",
+   "publicados": 8,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-remakes": {
+   "nome": "Remakes",
+   "origem": "web",
+   "publicados": 5,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-pc": {
+   "nome": "PC",
+   "origem": "web",
+   "publicados": 24,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-n64": {
+   "nome": "Nintendo 64 (Web)",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-gamecube": {
+   "nome": "GameCube",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-wii": {
+   "nome": "Wii",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-switch": {
+   "nome": "Nintendo Switch",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-dreamcast": {
+   "nome": "Dreamcast",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-dos": {
+   "nome": "DOS (Web)",
+   "origem": "web",
+   "publicados": 7,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-xbox360": {
+   "nome": "Xbox 360",
+   "origem": "web",
+   "publicados": 2,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-xboxone": {
+   "nome": "Xbox One",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-xboxseries": {
+   "nome": "Xbox Series X|S",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-xbox": {
+   "nome": "Xbox",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-ps1": {
+   "nome": "PlayStation (Web)",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-ps2": {
+   "nome": "PlayStation 2",
+   "origem": "web",
+   "publicados": 1,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-psp": {
+   "nome": "PSP",
+   "origem": "web",
+   "publicados": 1,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-ps4": {
+   "nome": "PlayStation 4",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-ps3": {
+   "nome": "PlayStation 3",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-android": {
+   "nome": "Android",
+   "origem": "web",
+   "publicados": 1,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-ios": {
+   "nome": "iOS",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-arcade": {
+   "nome": "Arcade (Web)",
+   "origem": "web",
+   "publicados": 4,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-navegador": {
+   "nome": "Navegador (Web browser)",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-java": {
+   "nome": "Java",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-mobile": {
+   "nome": "Mobile",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-tabletop": {
+   "nome": "Tabletop",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-macos": {
+   "nome": "macOS",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-zxspectrum": {
+   "nome": "ZX Spectrum",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-neogeo": {
+   "nome": "Neo Geo (Web)",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-outros": {
+   "nome": "Sem categoria (Web)",
+   "origem": "web",
+   "publicados": 1,
+   "ligado": true,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ]
+  },
+  "web-windows": {
+   "nome": "Windows",
+   "origem": "web",
+   "publicados": 0,
+   "ligado": false,
+   "aparelhos": [
+    "tv",
+    "tvbox",
+    "pc",
+    "celular"
+   ],
+   "motivo": "agora dentro do card PC"
+  }
+ }
+}

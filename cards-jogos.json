@@ -1,0 +1,7 @@
+{
+  "_comentario": "Cards de jogos no app (Studio → Jogos → 🎛️ Cards no app). Aparelhos: tv (Smart TV), tvbox (TV Box / Android TV), pc, celular. Card sem linha aqui = ligado em todos. O app lê dist/cards-jogos.json.",
+  "esconderVaziosWeb": true,
+  "cards": {
+    "web-windows": { "nome": "Windows", "ligado": false, "motivo": "agora dentro do card PC" }
+  }
+}
