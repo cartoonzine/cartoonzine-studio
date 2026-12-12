@@ -1,10 +1,34 @@
 {
-  "nome": "1989-01 WWF Wrestlemania",
+  "nome": "WWF WrestleMania",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-01%20WWF%20Wrestlemania%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--wwf-wrestlemania--capa-6db78a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--wwf-wrestlemania--banner-7854f5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--wwf-wrestlemania--logo-8a6477.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--wwf-wrestlemania--previa-3ce3db.png",
+  "descricao": "A WWF Wrestlemania é a primeira incursão da WWF (agora WWE) no Nintendo Entertainment System. Este jogo coloca você nas botas das maiores estrelas da época, como Andre The Giant, Hulk Hogan e Randy Savage. Cada um dos seis lutadores tem suas próprias forças e habilidades especiais.\r\n\r\nVocê escolhe entre várias maneiras diferentes de jogar, incluindo a ação do torneio, onde escolhe o lutador de sua escolha e depois luta contra os outros cinco em partidas programadas. Se você tem de dois a seis jogadores, pode ir para a melhor ação do torneio. O lutador com mais vitórias no final do torneio é o campeão e pode usar o cobiçado título do Campeonato da WWF em ouro maciço.",
+  "ano": 1989,
+  "generos": [
+    "Esporte",
+    "Esporte / Combate"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 6,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-01 WWF Wrestlemania (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1488,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "6db78a948aae075c597d8b6b3639773e",
+  "_ssMd5_logo": "8a64778387017c79aabfa0913200e1a5",
+  "_ssMd5_previa": "3ce3dbf1a08966377e34ba38f4f90c8f",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "7854f5470612bbcb48709d731112c0c8",
+  "_ssMd5_cartucho": "fbed4150fdc133695d5a6fc8a52eec72",
+  "_ssMd5_caixa3d": "f30cb39e3e9924d2873420c07cb73645"
 }

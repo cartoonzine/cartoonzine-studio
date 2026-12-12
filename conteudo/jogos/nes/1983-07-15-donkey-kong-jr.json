@@ -1,14 +1,34 @@
 {
-  "nome": "1983-07-15 Donkey Kong Jr.",
+  "nome": "Donkey Kong Jr.",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201983%20-%201984/1983-07-15%20Donkey%20Kong%20Jr.%20(JU)%20(PRG1)%20%5B!%5D.nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/559b7f0bb5a842bcdabbb5f3335aaff1.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/1290b7ac9cd8f98430f4aca228e40a34.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/5361418db9123e67aebc5a9bfee3ccb3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-jr--capa-30a967.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-jr--banner-a6afe9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-jr--logo-e272ca.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-jr--previa-c059f1.png",
+  "descricao": "Neste jogo, que é uma continuação direta de Donkey Kong, Mario interpreta o vilão, tendo capturado Donkey Kong e o colocado em uma jaula. Como Donkey Kong Jr., os jogadores terão que percorrer quatro diferentes níveis (Vines, Springboard, Chains e Mario's Hideout) na tentativa de encontrar chaves para libertar o pai do pequeno macaco.\r\n\r\nAo longo do caminho, Mario enviará Snapjaws, pássaros roxos e faíscas elétricas em uma tentativa de parar o resgate. Junior pode se defender jogando frutas encontradas pelo caminho nas cabeças de seus inimigos. Quanto mais inimigos um pedaço de fruta acertar em uma seqüência de queda, mais pontos serão ganhos.\r\n\r\nJúnior também pode evitar inimigos com mais facilidade, agarrando duas correntes ou cordas de cada vez para escapar mais rapidamente, ou saltando sobre seus inimigos. No entanto, qualquer queda alta ou na água em certos níveis significará a perder uma vida.\r\n\r\nQuando todos os quatro níveis forem superados, os níveis recomeçarão em uma dificuldade maior.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Mundial",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1983-07-15 Donkey Kong Jr. (JU) (PRG1) [!].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1351,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "30a967272030cafd5f7f178620233269",
+  "_ssMd5_logo": "e272ca464c7ec0c3a82635d6b6346792",
+  "_ssMd5_previa": "c059f182c05006d7addd04912329df5f",
+  "_ssMd5_banner": "a6afe9a4dcdb7f8c0f6bbdb5b6fc2d76",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "e84b8c9f25ad1bb77b98d977f67e273b",
+  "_ssMd5_caixa3d": "5b9a08b8f413622c4d3765782e98ea41"
 }

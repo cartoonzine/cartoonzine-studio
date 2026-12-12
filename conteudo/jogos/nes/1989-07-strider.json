@@ -1,10 +1,34 @@
 {
-  "nome": "1989-07 Strider",
+  "nome": "Strider",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-07%20Strider%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--strider--capa-b0ae37.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--strider--banner-73bbfb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--strider--logo-d2ce63.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--strider--previa-2a0579.png",
+  "descricao": "Os Striders são uma organização global de especialistas em infiltração que trabalham para combater a vilania e manter o mundo seguro. Da sua estação espacial orbital, o Dragão Azul, eles conseguem chegar rapidamente a qualquer lugar do mundo.\r\n\r\nHiryu é um dos melhores atacantes. O vice-diretor Matic recebe a tarefa de encontrar outro atacante capturado, Kain. Mas, em vez de montar um resgate, Hiryu é informado de que sua tarefa é matar Kain. Hiryu questiona essas ordens e viaja para o último local conhecido de Kain para tentar encontrá-lo ...",
+  "ano": 1989,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-07 Strider (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1515,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "b0ae37d7c9ec02a4d31ab553337297eb",
+  "_ssMd5_logo": "d2ce632b4aaf60ec4bd42b14e82b9eaf",
+  "_ssMd5_previa": "2a05792c2851b5e3ef9cc14b179d4108",
+  "_ssMd5_banner": "73bbfbfa8f411ccd399fd3646ca7f4d4",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "85e8c9d3c414b0adc4174e572f3464bb",
+  "_ssMd5_caixa3d": "edf3fc2f0430b3e7ac0901c371520ee4"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "1989-09 Who Framed Roger Rabbit",
+  "nome": "Who Framed Roger Rabbit",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-09%20Who%20Framed%20Roger%20Rabbit%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--who-framed-roger-rabbit--capa-f0e215.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--who-framed-roger-rabbit--banner-1aa82c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--who-framed-roger-rabbit--logo-15af35.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--who-framed-roger-rabbit--previa-071751.png",
+  "descricao": "Roger Rabbit foi acusado pelo assassinato de Marvin Acme, chefe da Acme Corporation. A vontade de Acme afirma que, após sua morte, Toon Town ficaria sob os Toons, mas a vontade não pode ser encontrada em lugar algum. Você tem que encontrar a vontade e salvar sua esposa, Jessica, do juiz Doom e suas doninhas. O jogo se passa em Hollywood, 1947, onde Toons estão vivos. Existem 4 níveis no jogo, 2 dos quais são níveis de direção (níveis 1 e 3). Roger e Benny, o táxi, têm que vencer as doninhas até o destino, enquanto esquivam-se de carros, bondes e o mergulho do juiz Doom, que está espalhado na estrada. Existem pick-ups para ajudá-lo no seu caminho. O nível 2 é o clube de tinta e tinta. A vontade está em uma das mesas. Roger tem que pegar todos os pedaços de papel que os garçons pinguins largam, evitando o álcool e o gorila. No nível 4, você está no armazém de Judge Dooms tentando salvar sua esposa Jessica do caminhão basculante. Você precisa usar mordaças para progredir e fazer as doninhas rirem até a morte, literalmente!",
+  "ano": 1989,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-09 Who Framed Roger Rabbit (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1657,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "f0e215ffec03ae4f96abbc7c0b456cfd",
+  "_ssMd5_logo": "15af35330a1ffe7fda3bd33078bbbca5",
+  "_ssMd5_banner": "1aa82c5484d355cbef5c74c03e3b3ed1",
+  "_ssMd5_previa": "0717515a70ea7dd2db8e26566c8a5df3",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "a9936829e072cf70277dde6dda81efae",
+  "_ssMd5_caixa3d": "954644f522c08d58d5fdcd059269d2a7"
 }

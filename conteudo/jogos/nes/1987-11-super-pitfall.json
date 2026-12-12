@@ -1,12 +1,34 @@
 {
-  "nome": "1987-11 Super Pitfall",
+  "nome": "Super Pitfall",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-11%20Super%20Pitfall%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-pitfall--capa-ba11e9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-pitfall--banner-7ed8bf.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-pitfall--logo-78e2cb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-pitfall--previa-bbc3e4.png",
+  "descricao": "Pitfall Harry volta a se aventurar nesta sequência “Super” de Pitfall! e Pitfall II: Cavernas Perdidas. A missão de Harry: recuperar o famoso Raj Diamond, e também resgatar sua sobrinha Rhonda e seu leal companheiro, Quickclaw.\n\nAgora armado com uma arma, Harry deve navegar por cerca de 270 telas de plataformas de ação de 8 bits. Itens valiosos serão coletados ao longo do caminho para ajudar sua missão, mas cuidado: os perigos também são abundantes, de cobras e aranhas a pedras que caem e lava fervente!",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-11 Super Pitfall (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1778,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ba11e9763b0756de591066e59397d538",
+  "_ssMd5_logo": "78e2cb8c7e2ee70ea54f23fbb78d9b0a",
+  "_ssMd5_previa": "bbc3e40e46657fe46de634a4d25ce90a",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "7ed8bfe7c38d067c6762484725530510",
+  "_ssMd5_cartucho": "00e26d3772d87e7f843b25f12d19f0eb",
+  "_ssMd5_caixa3d": "8aa540824971ba726f9b425f52855b94"
 }

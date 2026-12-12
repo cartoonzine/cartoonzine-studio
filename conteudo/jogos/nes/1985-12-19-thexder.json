@@ -1,11 +1,35 @@
 {
-  "nome": "1985-12-19 Thexder",
+  "nome": "Thexder",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-12-19%20Thexder%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--thexder--capa-d30109.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--thexder--banner-9c3ab7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--thexder--logo-be1a5e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--thexder--previa-1666d4.png",
+  "descricao": "Thexder, um atirador/plataforma japonês, apresenta muitos níveis e vários inimigos cuja dificuldade aumenta progressivamente. Pilota um robô ao estilo Battletech que pode mudar de um robô para um jacto em qualquer altura. A sua arma visa automaticamente, mas consome uma quantidade fixa de energia recarregável, por isso se ficar sem energia terá de esperar alguns segundos antes de poder disparar novamente. O seu robô também tem um escudo que pode ser activado para o proteger de danos, mas isto dura apenas alguns segundos e consome alguma da sua energia vital.",
+  "ano": 1985,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-12-19 Thexder (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 434333,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "d30109b3f1731ac075180262b55a43ee",
+  "_ssMd5_logo": "be1a5ed63cddbd9cc351dab4aac7c251",
+  "_ssMd5_previa": "1666d4d0ce1875c4496e96dfeb5d7d91",
+  "_ssMd5_banner": "9c3ab79979e24d3edbbf0911679b7959",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "404fd28ca03f0ef4d9472039052f088d",
+  "_ssMd5_caixa3d": "fdc8c2abf38d4a1494dbc873b58b6105"
 }

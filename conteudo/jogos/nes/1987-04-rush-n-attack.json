@@ -1,12 +1,35 @@
 {
-  "nome": "1987-04 Rush'n Attack",
+  "nome": "Rush'n Attack",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-04%20Rush'n%20Attack%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--rush-n-attack--capa-dccecd.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--rush-n-attack--banner-32effc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--rush-n-attack--logo-78357a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--rush-n-attack--previa-ed3487.png",
+  "descricao": "Preparado para uma pequena guerra de guerrilha? Você pediu por isso. Você está atrás das linhas inimigas, armado apenas com uma faca e uma missão: libertar dezenas de prisioneiros de guerra escondidos em um acampamento isolado e bem blindado. Se você for bom, poderá escolher as guerrilhas inimigas fortemente armadas, uma a uma, e pegar suas bazucas e granadas de mão. Se você for ótimo, jogará as armas contra eles, para afastar um bando de cães de ataque, uma frota de helicópteros e um batalhão inteiro de guardas. Mas cometa um erro, e tudo acabou. Para você, nossos prisioneiros de guerra ... o futuro do mundo livre!",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-04 Rush'n Attack (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1369,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "dccecd130dbb82887aa24c498deeefc6",
+  "_ssMd5_logo": "78357afd05d15f8884313f014fe69c67",
+  "_ssMd5_previa": "ed348754bd06e3765c9228212d4d7350",
+  "_ssMd5_banner": "32effce678d343de6328c3596722d463",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "2ce8adc253afe7df5d7d3ad500828114",
+  "_ssMd5_caixa3d": "b89a9191fa477a360b557fabcedf7cab"
 }

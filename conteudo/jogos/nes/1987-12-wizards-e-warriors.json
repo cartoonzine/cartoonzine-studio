@@ -1,12 +1,34 @@
 {
-  "nome": "1987-12 Wizards & Warriors",
+  "nome": "Wizards & Warriors",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-12%20Wizards%20%26%20Warriors%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wizards-e-warriors--capa-665678.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wizards-e-warriors--banner-b2c19d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wizards-e-warriors--logo-55544e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wizards-e-warriors--previa-5466c8.png",
+  "descricao": "Você é Kuros, um poderoso cavaleiro que entra na floresta de Elrond.\r\nA lenda diz que um mago poderoso chamado Malkil ficou completamente louco durante seus anos e transformou sua poderosa magia para o lado sombrio.\r\nMalkil tem sua base no castelo IronSpire, onde ele aprisionou uma jovem e bela princesa. Cabe a Kuros salvar a princesa de uma vez por todas.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-12 Wizards & Warriors (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1390,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "66567877404455fc93277725c5630cf6",
+  "_ssMd5_logo": "55544e6ad8df4e517796b9c90a6d9d46",
+  "_ssMd5_banner": "b2c19de1bfff37a35ac77477fa188bdc",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "5466c8f1e55dceb0fd77b64a28bb84fd",
+  "_ssMd5_cartucho": "20575f4d478954adfd989212867aeb4e",
+  "_ssMd5_caixa3d": "b3571a4217e1bb0c3cf8b4bf33eab3c1"
 }

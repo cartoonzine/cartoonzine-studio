@@ -1,15 +1,34 @@
 {
-  "nome": "1986-05-27 Dragon Quest",
+  "nome": "Dragon Warrior",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-05-27%20Dragon%20Quest%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dragon-warrior--capa-891573.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dragon-warrior--banner-f2980b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dragon-warrior--logo-08d21f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dragon-warrior--previa-17548b.png",
+  "descricao": "Dragon Quest (ou Dragon Warrior nos EUA) no NES é o primeiro episódio da famosa série de jogos de RPG de Yuji Horii e Akira Toriyama. Ele relata as aventuras da linhagem Roto, Bola de Luz e Dragão. Monstros e outros seres místicos viviam sob o controle benevolente da Bola de Luz. Paz e bem-estar pareciam emanar deste objeto mágico e graças a ele o povo de Alefgard foi capaz de aproveitar a vida. Mas no reino de Alefgard, um homem não estava satisfeito. Este solitário viveu em cavernas nas montanhas longe da civilização. Um dia, enquanto explorava uma masmorra subterrânea, ele esbarrou em um dragão que estava dormindo pacificamente. Graças a sorte ou magia, este homem foi capaz de controlar o dragão e, posteriormente, outras criaturas. Graças a essa façanha, o homem foi apelidado de &quot;DragonLord&quot;. Para provar seu poder, Dragonlord atacou o Castelo Tantegel e roubou a Bola de Luz, destruindo os sonhos do povo de Alefgard. Um jovem guerreiro, descendente de Roto, prometeu a Lorik, o rei de Alefgard, encontrar a Bola. Depois de uma boa refeição, ele parte para sua maior busca.",
+  "ano": 1989,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-05-27 Dragon Quest (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18650,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_logo": "08d21f5d070eb202acd428c3f3e35eba",
+  "_ssMd5_capa": "891573bda9a6516ccec84bf8a6eae554",
+  "_ssMd5_previa": "17548b7fdc3947552aa5593abca12543",
+  "_ssMd5_banner": "f2980b95ac8ae50d312e0848b17a0b3e",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "81301c34cebc9745838a333674cf72a0",
+  "_ssMd5_caixa3d": "6dcb1f367f2b4885b1144325fc1c26ff"
 }

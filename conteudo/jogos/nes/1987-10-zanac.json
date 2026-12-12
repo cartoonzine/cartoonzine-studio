@@ -1,13 +1,35 @@
 {
-  "nome": "1987-10 Zanac",
+  "nome": "Zanac",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-10%20Zanac%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/92a134192cecc155f3995e34df2c31c4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b87a37e4ab51fce53ac6166ac64d6b5f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--zanac--capa-695741.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--zanac--banner-8c00ac.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--zanac--logo-deadf2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--zanac--previa-3b5bb4.png",
+  "descricao": "ZANAC A.I. é um jogo de tiro 2D neles. Você está pilotando o modelo de caça ZANAC, um navio construído pela 256 Riot Fleet como a última esperança do homem contra a aniquilação total. A bordo, existem armas especiais para ajudá-lo a abrir caminho através de doze telas de criaturas inimigas e destruir a base do sistema. Zanac é dividido em 12 &quot;áreas&quot;, que parecem planetas. Os vários locais variam de desertos a selvas e de oceanos a zonas industriais, apresentando muitos tipos diferentes de inimigos.\r\n\r\nO programa exclusivo de inteligência artificial de Zanac pode intensificar a ação com base no seu nível de habilidade. Quanto melhor você for, mais poderoso &quot;O Sistema&quot;. Exemplos do A.I. (mas não limitado a) neste jogo: os inimigos geralmente aparecem aleatoriamente com seu comportamento com base em fatores como a posição do seu navio na tela, o local em que você morreu pela última vez; a velocidade de tiro dos inimigos e chefes também varia.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-10 Zanac (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1721,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "6957418475f3135059d6ab0d9debf3b3",
+  "_ssMd5_logo": "deadf25937b0405ed4d612e787fc654f",
+  "_ssMd5_banner": "8c00aced7288902464fa69b004bb5b24",
+  "_ssMd5_previa": "3b5bb46e22a92fe788fa9173b7979f99",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "1c4fac48ef0e03dfc8575d46466da20a",
+  "_ssMd5_caixa3d": "cef92fb156b140486dd0ec2d85e7e27d"
 }

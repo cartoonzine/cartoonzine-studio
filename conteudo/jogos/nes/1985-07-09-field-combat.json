@@ -1,10 +1,34 @@
 {
-  "nome": "1985-07-09 Field Combat",
+  "nome": "Field Combat",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-07-09%20Field%20Combat%20(J).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--field-combat--capa-94b40b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--field-combat--banner-676e86.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--field-combat--logo-00cb18.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--field-combat--previa-31363c.png",
+  "descricao": "Os jogadores recebem o papel de comandante de campo das forças de cor azul que estão em uma batalha contra as forças de cor vermelha. Os jogadores assumem o controle do Genesis, uma nave em forma de disco voador, que pode disparar mísseis, capturar unidades inimigas com um trato",
+  "ano": 1985,
+  "generos": [
+    "Tiro"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-07-09 Field Combat (J).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1947,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "94b40b6b06b250e121ca5eedb2e7ad9d",
+  "_ssMd5_logo": "00cb18288af9a787b65bfe98d3baef4f",
+  "_ssMd5_banner": "676e8621e6c8bbff5f924ea7e6718782",
+  "_ssMd5_previa": "31363ccbe79e6da06de2049eaabed77f",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "055d313dc2f768c5c7e5737b5f4f6916",
+  "_ssMd5_caixa3d": "8dacbd87d61b249e12c3e4fd82a241d0"
 }

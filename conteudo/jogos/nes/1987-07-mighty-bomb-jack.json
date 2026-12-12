@@ -1,12 +1,34 @@
 {
-  "nome": "1987-07 Mighty Bomb Jack",
+  "nome": "Mighty Bomb Jack",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-07%20Mighty%20Bomb%20Jack%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mighty-bomb-jack--capa-4cc94e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mighty-bomb-jack--banner-154ceb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mighty-bomb-jack--logo-9aef0e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mighty-bomb-jack--previa-4f40f8.png",
+  "descricao": "A sequência do Bomb Jack original, Mighty Bombjack, traz a rolagem lateral para a série e a aproxima de um jogo de plataforma, em vez da aparência de arcada / quebra-cabeça do primeiro.\r\n\r\nMais uma vez você joga como o super-herói com fome de bomba. Colete as bombas para ganhar pontos e evite ser tocado pelos diferentes monstros que aparecem em caixotes e coisas do gênero.\r\n\r\nO jogo agora apresenta novos cenários, como nuvens e florestas, bem como os cenários usuais de esfinge e pirâmides do título original.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-07 Mighty Bomb Jack (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1542,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "4cc94ea63916d0c7647ecb4c5e4c42f4",
+  "_ssMd5_logo": "9aef0e8d8d64aaa94b49c051d06d3899",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "4f40f8cf5954bdc2c06009e34590edbb",
+  "_ssMd5_banner": "154cebb3186096a6a83b13b1bc505b86",
+  "_ssMd5_cartucho": "91b13981a653bc444278920659d3698e",
+  "_ssMd5_caixa3d": "0f13a523c35dac9096ca2b79a3d4f8cf"
 }

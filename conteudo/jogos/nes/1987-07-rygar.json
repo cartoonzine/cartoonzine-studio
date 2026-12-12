@@ -1,12 +1,35 @@
 {
-  "nome": "1987-07 Rygar",
+  "nome": "Rygar",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-07%20Rygar%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--rygar--capa-d5b1ee.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--rygar--banner-89cf1b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--rygar--logo-c18b91.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--rygar--previa-383890.png",
+  "descricao": "Um herói chegou para derrotar as forças do mal na terra de Argool, e você é esse herói. Você tem o que é preciso? Este jogo foi uma das primeiras aventuras a atingir o NES e o aspecto notável além disso foram os vários pontos de vista que o jogo oferece. Quando você está em uma zona de ação, o jogo é um jogo de ação com rolagem lateral; no entanto, quando você estiver viajando entre zonas, o jogo terá uma visão aérea que também pode levar a situações de combate.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-07 Rygar (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1391,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "d5b1ee3c24437cdbe1f5072eb801cac2",
+  "_ssMd5_logo": "c18b91e3cf7f33b184a0897b0f7601f5",
+  "_ssMd5_banner": "89cf1b1e7aba8c5ba664864da572a7b6",
+  "_ssMd5_previa": "383890121a1758012ecfd840f0399a53",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "323ae04155e829acefa26e1a581a3492",
+  "_ssMd5_caixa3d": "4227d3cc79d0150eee837dbbf26bdcb1"
 }

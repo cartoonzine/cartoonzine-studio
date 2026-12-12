@@ -1,10 +1,33 @@
 {
-  "nome": "1988-12 Superman",
+  "nome": "Superman",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-12%20Superman%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--superman--capa-5f590e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--superman--banner-ae396b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--superman--logo-080d84.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--superman--previa-b7e91f.png",
+  "descricao": "Neste Jump'n Run, você assume o papel de Homem de Aço e deve libertar Metropolis de criminosos em várias missões.\r\n\r\nVocê começa o jogo como Clark Kent, mas contanto que tenha energia suficiente, você pode se transformar em Super-Homem. Além de pular e socar, Superman também pode usar super poderes diferentes, como Heat Vision, X-Ray Vision (torna certos inimigos visíveis), dois tipos de Super Breaths (um que congela certos inimigos) e Super Flight, que o leva a diferentes locais .",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-12 Superman (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1394,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "5f590e90d764269d8aa64af20c3aa651",
+  "_ssMd5_logo": "080d84bcb7fb3cbd1a944c01a9f87653",
+  "_ssMd5_previa": "b7e91fdb68f1aec618b5112a84b15ec0",
+  "_ssMd5_banner": "ae396b7c0086cfab009964663d9751b3",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "2e338226eb3433fe4cb27a0daf37390e",
+  "_ssMd5_caixa3d": "0d79be3e2dcd0cc17196048cb9d88cb5"
 }

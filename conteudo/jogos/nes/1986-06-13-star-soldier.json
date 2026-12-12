@@ -1,15 +1,35 @@
 {
-  "nome": "1986-06-13 Star Soldier",
+  "nome": "Star Soldier",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-06-13%20Star%20Soldier%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-soldier--capa-d63a72.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-soldier--banner-17e8a3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-soldier--logo-aea0a5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-soldier--previa-c94979.jpg",
+  "descricao": "Starbrain, um supercomputador gigante programado para destruição, está ameaçando o Império Galáctico. Como um soldado estelar hábil e experiente, você precisa pilotar o César na estação espacial que Starbrain ocupou. A estação espacial é fortemente vigiada por naves inimigas e estranhas criaturas robóticas. Você poderá encontrar armas diferentes ao longo do caminho para ligar o César e aumentar as chances de uma missão bem-sucedida. Star Soldier é um shooter de rolagem vertical no estilo arcade para um jogador.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-06-13 Star Soldier (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1591,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "d63a72f33735a84f360fd24f1ca5a483",
+  "_ssMd5_logo": "aea0a5cdf8d342d487feb8a63f7779fc",
+  "_ssMd5_banner": "17e8a31f55888a9ae203d54b1276b952",
+  "_ssMd5_previa": "c949798cf5c9532d88c3e71fe4a45fae",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "1a21a20e88f93002fb55f28388f390bf",
+  "_ssMd5_caixa3d": "f92a46ab4fb2cd97dc3ea94d182d0fcd"
 }

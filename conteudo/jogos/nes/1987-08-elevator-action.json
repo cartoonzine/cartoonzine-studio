@@ -1,12 +1,35 @@
 {
-  "nome": "1987-08 Elevator Action",
+  "nome": "Elevator Action",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-08%20Elevator%20Action%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--elevator-action--capa-3fe3d7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--elevator-action--banner-82f0d1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--elevator-action--logo-9e0c01.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--elevator-action--previa-cc1459.png",
+  "descricao": "Você é o agente 17 (codinome: &quot;Otto&quot;). Sua missão é proteger todos os documentos extremamente secretos de um prédio de segurança e fugir no carro de fuga, localizado no porão do prédio.\r\n\r\nOs espiões inimigos estão espalhados pelo edifício de 30 andares e eles têm apenas uma missão: executar o Agente 17 a todo custo. Existem várias maneiras pelas quais o Agente 17 pode matá-los:\r\n\r\n1. Atirando neles com a arma dele.\r\n2. Chutando-os pulando sobre eles.\r\n3. Atire uma luz no teto enquanto estiver no elevador, colocando a luz em um deles.\r\n4. Esmagando-os com um elevador.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-08 Elevator Action (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1643,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "3fe3d72fd7ce74c67451c21fa8fd9d1b",
+  "_ssMd5_logo": "9e0c011e82884c4ca65fa5b6bec609ea",
+  "_ssMd5_banner": "82f0d11e653c8488c50f6bf98fb8f5d5",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "cc145969dc49ce77079a6404a28f6c8f",
+  "_ssMd5_cartucho": "f66b46f54c37598bda67b0d8e27b2b13",
+  "_ssMd5_caixa3d": "a62562a04bcdfaff5d524a2ca7239954"
 }

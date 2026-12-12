@@ -1,11 +1,35 @@
 {
-  "nome": "1985-06-25 Star Force",
+  "nome": "Star Force",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-06-25%20Star%20Force%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--star-force--capa-f463c5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--star-force--banner-a007a1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--star-force--logo-67e3d2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--star-force--previa-0c3b39.png",
+  "descricao": "Você é um piloto de nave espacial atirando em naves inimigas e alvos terrestres. Pegue os símbolos de letras especiais para bônus e power-ups adicionais. Os níveis ou áreas são nomeados após a letra do alfabeto grego e o chefe final no final de cada área deve ser derrotado antes que você possa continuar para a próxima área.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-06-25 Star Force (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18870,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "f463c552516b734464c49086f712c548",
+  "_ssMd5_logo": "67e3d2427bf46e0d2e255457a72d3539",
+  "_ssMd5_banner": "a007a1fce82595c791e0ecdc42a74e8a",
+  "_ssMd5_previa": "0c3b3914f1140afa6cb854879fe6b48a",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "658e595ec5594fd4cbba68f5c4627bed",
+  "_ssMd5_caixa3d": "10af32fd1de25c9011ed3ad58afde46c"
 }

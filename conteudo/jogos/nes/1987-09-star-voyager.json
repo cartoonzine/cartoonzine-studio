@@ -1,12 +1,34 @@
 {
-  "nome": "1987-09 Star Voyager",
+  "nome": "Star Voyager",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-09%20Star%20Voyager%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-voyager--capa-a5ab42.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-voyager--banner-41a663.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-voyager--logo-bd05f1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-voyager--previa-3ff8b8.png",
+  "descricao": "CosmoStation Noah, localizado em Spiral Galaxy IX, está sob cerco por Molok Wardrivers. Agora é a hora do piloto do RH119 se defender dos Molok Wardrivers e salvar o CosmoStation.\r\n\r\nA jogabilidade do Star Voyager exige que o jogador se aventure por vários setores da galáxia em busca de diferentes frotas alienígenas para que possam ser derrotados. Postos de combustível são colocados esporadicamente e ajudam se o combustível estiver acabando. Existem vários planetas diferentes que estão vazios ou têm pessoas que podem atualizar o equipamento do jogador para lutar contra as frotas inimigas. Essas atualizações incluem o super laser, escudos aprimorados e motores que aumentam a capacidade de dobra da nave. Warping é uma parte vital do jogo. Se os jogadores não se empenharem em diferentes setores com sabedoria, eles podem acabar perdidos, correr para setores perigosos, como o buraco negro ou o campo de asteróides, ou ficar sem combustível. O jogo termina se os navios inimigos destruirem o CosmoStation Noah.",
+  "ano": 1987,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-09 Star Voyager (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18871,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "a5ab4200866f1043a7660173cc04e120",
+  "_ssMd5_logo": "bd05f1db62ac240eb6cf40b2de81b695",
+  "_ssMd5_banner": "41a663c1b4fe2d842355f5bc47802569",
+  "_ssMd5_previa": "3ff8b8782fd4732a066c25d69a4a1ea7",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "3fea303fde7497606747d2bb8265accb",
+  "_ssMd5_caixa3d": "6e3700168d640b31ddf28ca3d275d70e"
 }

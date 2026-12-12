@@ -1,12 +1,35 @@
 {
-  "nome": "1987-09 Stinger",
+  "nome": "Stinger",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-09%20Stinger%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--stinger--capa-b0f531.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--stinger--banner-2769e7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--stinger--logo-73a678.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--stinger--previa-cc3afc.png",
+  "descricao": "Salve o professor Cinnamon! Quando alienígenas do planeta Attackon sequestram o inventor durante a invasão da Terra, dois jatos TwinBee Stinger (armados com luvas de boxe) são liberados para resgatar a Canela antes que os alienígenas transformem a Terra em uma bola gigante de algodão doce!\r\n\r\nNeste jogo de rolagem vertical e horizontal, destrua criaturas incomuns e chefes ainda mais bizarros, enquanto coleciona power-ups e super armas. Ao disparar repetidamente sinos que saem das nuvens, esses sinos mudam de cor, cada cor dando uma habilidade diferente. Ser abatido libera um fantasma de Stinger, que pode ser lembrado para recuperar os poderes do jato.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 3,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-09 Stinger (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1875,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "b0f5318ff353d2322506e0e514537c79",
+  "_ssMd5_logo": "73a6781aa1670827fadb238547da1300",
+  "_ssMd5_banner": "2769e713b2517c8f42386caae3e1fe6d",
+  "_ssMd5_previa": "cc3afcd4094e4694fbcc0c21116e7a11",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "b55de7e68e5b17f56accaa9227465613",
+  "_ssMd5_caixa3d": "de7bd4db3c7b921af171fb27f6ba3289"
 }

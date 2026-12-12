@@ -1,10 +1,33 @@
 {
-  "nome": "Advanced Dungeons & Dragons - Pool of Radiance",
+  "nome": "Pool of Radiance",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Advanced%20Dungeons%20%26%20Dragons%20-%20Pool%20of%20Radiance%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pool-of-radiance--capa-87b3ae.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pool-of-radiance--banner-10783a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pool-of-radiance--logo-137ac0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pool-of-radiance--previa-919b5e.png",
+  "descricao": "Localizado na costa norte de Moonsea em Forgotten Realms, Phlan já foi uma cidade comercial florescente. No entanto, ultimamente, monstros começaram a se estabelecer nela, transformando gradualmente distritos inteiros em ruínas. Apenas New Phlan permaneceu sob controle humano, mas seus habitantes têm medo de se aventurar nas áreas infestadas de monstros. A fim de limpar o rio Barren nas proximidades e reconstruir Phlan, as autoridades locais espalharam rumores sobre supostas riquezas escondidas em algum lugar da cidade. Um grupo de aventureiros, atraídos por essas notícias, navega em direção a Phlan e aceita a missão.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Advanced Dungeons & Dragons - Pool of Radiance (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1640,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "87b3ae33146d05445dc029de27ad380b",
+  "_ssMd5_logo": "137ac0b6f3562aea97339244429392d2",
+  "_ssMd5_previa": "919b5e08b21e6273ab7a220faebf9e7f",
+  "_ssMd5_banner": "10783ad4f5929fd5d76e61b4d0167082",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "eababe0c0de363084c532eb6d66b6efe",
+  "_ssMd5_caixa3d": "be128d0013983683ca59f144a7a5adff"
 }

@@ -1,12 +1,35 @@
 {
-  "nome": "1987-12 Mega Man",
+  "nome": "Mega Man",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-12%20Mega%20Man%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man--capa-ac59b9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man--banner-1f57e3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man--logo-1dd94b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mega-man--previa-734c9f.png",
+  "descricao": "Na futura cidade de Monsteropolis, o uso do trabalho robótico ajudou a civilização a crescer mais do que nunca. Na vanguarda dessa tecnologia está o Dr. Light e seu assistente Dr. Wily, que são contratados para construir seis robôs para lidar com uma variedade de tarefas específicas. Eles são chamados Bombman, Gutsman, Iceman, Cutman, Elecman e Fireman em referência às suas funções principais individuais. O Dr. Wily, no entanto, tem planos maiores e opta por assumir o controle dos robôs e permitir a destruição em uma tentativa de controle mundial. Dr. Light luta de volta com a melhor ferramenta que ele tem, um robô humano experimental, Mega Man, que foi testado para realizar tarefas de limpeza. Agora, devidamente armado, cabe a Mega Man enfrentar os robôs rebeldes, lutar contra o castelo do dr. Wily e acabar com essa loucura.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-12 Mega Man (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1274,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ac59b9f789943de85a8e939182b87e52",
+  "_ssMd5_logo": "1dd94b0f339b2785ad9fe316b05a3565",
+  "_ssMd5_banner": "1f57e30836c821de717c9d1c3548c451",
+  "_ssMd5_previa": "734c9f38a2fdf929d51d710c538a22e4",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "d9af9eff7b8ac501f65acb362727e90e",
+  "_ssMd5_caixa3d": "3c70bcf102882891509f14c2c0a15216"
 }

@@ -1,10 +1,34 @@
 {
-  "nome": "AEW Wrestling v1.0",
+  "nome": "Pro Wrestling",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20A-B/AEW%20Wrestling%20(Pro%20Wrestling%20Hack)%20v1.0.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pro-wrestling--capa-bb55e4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pro-wrestling--banner-2d5118.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pro-wrestling--logo-f0da32.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pro-wrestling--previa-a85e4f.png",
+  "descricao": "Pro Wrestling é um jogo de ação e luta para um ou dois jogadores. Ao usar diferentes combinações de controles, você pode executar uma grande variedade de movimentos para tentar vencer o seu oponente em uma partida de 5 minutos. Na versão para um jogador, você precisa lutar até chegar ao primeiro lugar (mas o jogo terminará se você ficar abaixo do 6º lugar). Existem sete lutadores diferentes para lutar antes que você possa ser declarado campeão da Video Wrestling Association!",
+  "ano": 1987,
+  "generos": [
+    "Esporte",
+    "Esporte / Luta Livre"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "AEW Wrestling (Pro Wrestling Hack) v1.0.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1540,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "bb55e40df0861e428dd3738fd13aafc2",
+  "_ssMd5_logo": "f0da32f99720039f4e6311f282317d6f",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "2d51185b43ac7766670570001491b1c0",
+  "_ssMd5_previa": "a85e4f1003b52dba20a9b5639371b849",
+  "_ssMd5_cartucho": "b41b7387fefc4e1975b9575a34400b63",
+  "_ssMd5_caixa3d": "0a6fab0f2f0350f6d0ee1c4b59ed3b2e"
 }

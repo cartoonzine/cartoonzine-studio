@@ -1,15 +1,35 @@
 {
-  "nome": "1986-06-03 Super Mario Brothers 2",
+  "nome": "Super Mario Brothers 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%20Disk%20System%201986/1986-06-03%20Super%20Mario%20Brothers%202%20(Japan).fds"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-mario-brothers-2--capa-0a0bf2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-mario-brothers-2--banner-22af40.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-mario-brothers-2--logo-724f42.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-mario-brothers-2--previa-8e8b45.png",
+  "descricao": "Originally released in Japan as Super Mario Bros.® 2, this game has previously made only brief cameo appearances in the Western hemisphere. Mario fans will appreciate the familiar look and feel of the game, while finding that its updated game play creates an entirely new challenge. No longer content just to wear different-colored overalls, Mario and Luigi also possess different skill sets (Mario can stop quicker, while Luigi can jump higher). In addition to the classic enemies already known to fans worldwide, there are also Poison Mushrooms, backward Warp Zones, and the occasional wind gust (which can help or hinder your progress) to take into account. And if that?s somehow not enough, expert players can go looking for the game?s secret worlds. So get ready to put your Mario skills to the ultimate test, and save the Princess again. Just don?t be surprised if she?s in another castle!",
+  "ano": 1986,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-06-03 Super Mario Brothers 2 (Japan).fds",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 88256,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "0a0bf24b70ec4704024816ef9b72bde5",
+  "_ssMd5_logo": "724f42474c4a7b6f55bb6fff66de22b2",
+  "_ssMd5_banner": "22af40b436b8b6916213b300d7b5694d",
+  "_ssMd5_previa": "8e8b4594a2879fa2ca2cd29961c2c01a",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "27449fc1917b33a6e6564a4ef8984c62",
+  "_ssMd5_caixa3d": "c7d69f8b2a10f33f253cbaec3e4796de"
 }

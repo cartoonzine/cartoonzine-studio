@@ -1,10 +1,33 @@
 {
-  "nome": "1989-09 Bad Street Brawler",
+  "nome": "Bad Street Brawler",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-09%20Bad%20Street%20Brawler%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bad-street-brawler--capa-fc1543.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bad-street-brawler--banner-3cd188.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bad-street-brawler--logo-bb4f6b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--bad-street-brawler--previa-e7e55e.png",
+  "descricao": "Side-scroller em que você pode bater em pessoas inocentes. Embora pareça estranho, o jogo é apenas isso: andar pela rua como um aspirante a lutador e espancar avós, cegos, gorilas e outros transeuntes. Mas tente não ser espancado enquanto a avó tenta lhe dar um pouco de seu próprio remédio, sacudindo a bolsa em você.\n\nChutes e socos são seus movimentos básicos no início, mas conforme o jogo avança e você avança de nível, novos movimentos e ataques se tornam disponíveis e novas pessoas para bater também. Foi um caos público muito antes de nomes como Grand Theft Auto.",
+  "ano": 1989,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-09 Bad Street Brawler (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18578,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "fc15430d832308933d8ec0283d1a87d9",
+  "_ssMd5_logo": "bb4f6bd15214d40a3af13ea446259eb8",
+  "_ssMd5_banner": "3cd188bdc90d3486fbf309c7ebe70126",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "e7e55ed9f485a4ada9e2bcaa29b92538",
+  "_ssMd5_cartucho": "4b4e61d44e2b801c1a07cc2510527593",
+  "_ssMd5_caixa3d": "0af5bd0ea0193e7ca12def74f953c159"
 }

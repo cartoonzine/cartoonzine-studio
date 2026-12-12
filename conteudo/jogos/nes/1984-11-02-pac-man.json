@@ -1,11 +1,35 @@
 {
-  "nome": "1984-11-02 Pac-Man",
+  "nome": "Pac-Man",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201983%20-%201984/1984-11-02%20Pac-Man%20(USA)%20(Namco).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--pac-man--capa-5a3a2b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--pac-man--banner-abb6fc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--pac-man--logo-5d1d07.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--pac-man--previa-c52be2.png",
+  "descricao": "Um dos jogos mais populares e influentes da década de 1980, Pac-Man estrelou um pequeno comedor de pontos amarelo que trabalha para limpar um labirinto de vários pontos e frutas que habitam o tabuleiro.\r\n\r\nO objetivo do Pac-Man é continuamente desafiado por quatro fantasmas: o fantasma azul tímido Bashful (Inky), o fantasma vermelho posterior Shadow (Blinky), o fantasma rápido rosa Speedy (Pinky) e o esquecido fantasma laranja Pokey (Clyde). Um toque de qualquer um desses fantasmas significa uma perda de vida do Pac-Man.",
+  "ano": 1993,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1984-11-02 Pac-Man (USA) (Namco).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1327,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "5a3a2b08b68ac1170a53ad7120d8fac8",
+  "_ssMd5_logo": "5d1d07b36df9a80c9bfc6a44423fd08e",
+  "_ssMd5_banner": "abb6fcf67f0e59260322cc2f0360d30d",
+  "_ssMd5_previa": "c52be2575ff3f942acacc19d0fad4566",
+  "_ssMd5_cartucho": "08a710d6c707124a625eb003bb584072",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_caixa3d": "4533c2978c8a635c8dafa8e02be19b13"
 }

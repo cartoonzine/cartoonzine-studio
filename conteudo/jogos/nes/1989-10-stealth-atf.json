@@ -1,10 +1,34 @@
 {
-  "nome": "1989-10 Stealth ATF",
+  "nome": "Stealth ATF",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-10%20Stealth%20ATF%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--stealth-atf--capa-6b3c3d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--stealth-atf--banner-35cbdc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--stealth-atf--logo-62f338.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--stealth-atf--previa-9f6c92.png",
+  "descricao": "Stealth ATF é um simulador de vôo no qual você pilota um F-117A, também conhecido como Nighthawk, em várias missões.\r\n\r\nNo início e no fim de cada missão, você deve decolar e pousar seu avião respectivamente, de uma vista lateral. Se você falhar em pousar depois de completar os objetivos alvo, você não terá sucesso na missão e, portanto, terá que repeti-la.\r\n\r\nSua visão durante o vôo é de dentro da cabine e a jogabilidade oferece total liberdade de movimento durante o vôo. Seu terreno é infinito e seus inimigos reaparecerão em seu radar sempre que voarem fora de alcance. Você voa em diferentes locais, como Oriente Médio, Alasca, Pacífico, etc. Durante o vôo, você também pode desligar a música e tocar apenas os sons do vôo.",
+  "ano": 1989,
+  "generos": [
+    "Tiro",
+    "Tiro / Avião em 1ª pessoa"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-10 Stealth ATF (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18872,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "6b3c3dbabec7659ad955caee8bb23556",
+  "_ssMd5_logo": "62f3382277c659395211ce6949a0ccf3",
+  "_ssMd5_previa": "9f6c92cd550d88c40f7acf127440a6d1",
+  "_ssMd5_banner": "35cbdcb5b6f3f1d6f5a462e2a69265ed",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "045b49d9b797afb13bcdc5829fc7219d",
+  "_ssMd5_caixa3d": "2085e2708431f1cb07173de17cf2f136"
 }

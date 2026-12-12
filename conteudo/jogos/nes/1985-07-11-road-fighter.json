@@ -1,11 +1,34 @@
 {
-  "nome": "1985-07-11 Road Fighter",
+  "nome": "Road Fighter",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-07-11%20Road%20Fighter%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--road-fighter--capa-a70c99.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--road-fighter--banner-999691.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--road-fighter--logo-542172.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--road-fighter--previa-0a616c.png",
+  "descricao": "Entre no calor ardente da competição, enquanto se dirige para a glória que o espera na linha de chegada! Você vai precisar de todo o seu talento para se envolver nessa luta na estrada em ritmo acelerado. Você dirige uma máquina de corrida a velocidades de 400 km / h. Quando você começa, o som do seu motor ruge pela tranquila área residencial. Você entrou no mundo difícil das corridas. É um comício agitado, enquanto seu rival tenta bloquear o seu caminho para a vitória. É uma corrida de tempo e combustível limitados. Você encontrará manchas de óleo na estrada e grandes reboques de trator bloqueando seu caminho. Somente sua habilidade de dirigir pode levá-lo a esses obstáculos. Se você der uma volta, corte imediatamente o volante na direção oposta. Conseguir um carro de bônus ao longo do caminho reabastece seu suprimento de combustível. Boa sorte em sua corrida através da ponte, ao longo da estrada costeira e ao redor do curso íngreme e estreito da montanha!",
+  "ano": 1992,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-07-11 Road Fighter (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1718,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "a70c99a188c88a473d8c820d85d39341",
+  "_ssMd5_logo": "5421729fb2b595abe91d9d4394e00427",
+  "_ssMd5_previa": "0a616c8fa14ff6d90b6c681014fa0d24",
+  "_ssMd5_banner": "9996913737e4e4a8bb085ba78ab64296",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "cf1b83b0f05585b3bc3060a0c41b924a",
+  "_ssMd5_caixa3d": "bfd92cfb1e6174174f0c5d8df49acf7a"
 }

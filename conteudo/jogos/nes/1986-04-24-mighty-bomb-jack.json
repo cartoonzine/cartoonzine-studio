@@ -1,15 +1,34 @@
 {
-  "nome": "1986-04-24 Mighty Bomb Jack",
+  "nome": "Mighty Bomb Jack",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-04-24%20Mighty%20Bomb%20Jack%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mighty-bomb-jack--capa-3b4b38.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mighty-bomb-jack--banner-154ceb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mighty-bomb-jack--logo-5539b8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mighty-bomb-jack--previa-4f40f8.png",
+  "descricao": "A sequência do Bomb Jack original, Mighty Bombjack, traz a rolagem lateral para a série e a aproxima de um jogo de plataforma, em vez da aparência de arcada / quebra-cabeça do primeiro.\r\n\r\nMais uma vez você joga como o super-herói com fome de bomba. Colete as bombas para ganhar pontos e evite ser tocado pelos diferentes monstros que aparecem em caixotes e coisas do gênero.\r\n\r\nO jogo agora apresenta novos cenários, como nuvens e florestas, bem como os cenários usuais de esfinge e pirâmides do título original.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-04-24 Mighty Bomb Jack (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1542,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "3b4b384580d072a8d164ea9479dc3116",
+  "_ssMd5_logo": "5539b863719cd087ee29b56757eb082a",
+  "_ssMd5_banner": "154cebb3186096a6a83b13b1bc505b86",
+  "_ssMd5_previa": "4f40f8cf5954bdc2c06009e34590edbb",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "babb3ee0c02890216a81d67e21ff585f",
+  "_ssMd5_caixa3d": "cd5efd9125231c769170c71672c0b66f"
 }

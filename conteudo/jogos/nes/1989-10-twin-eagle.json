@@ -1,10 +1,34 @@
 {
-  "nome": "1989-10 Twin Eagle",
+  "nome": "Twin Eagle",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-10%20Twin%20Eagle%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--twin-eagle--capa-a3c79a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--twin-eagle--banner-eb20ce.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--twin-eagle--logo-1b07e1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--twin-eagle--previa-f89dda.png",
+  "descricao": "Twin Eagle é um jogo de tiro estilo arcade com rolagem vertical. Você controla um helicóptero e precisa ganhar pontos atirando ou bombardeando os vários (e numerosos!) Inimigos que encontrará. Aviões, helicópteros, tanques, armas antiaéreas, soldados de infantaria e muito mais tentarão encerrar abruptamente a sua missão! Ocasionalmente, você pode encontrar reféns quando um prédio é destruído; tente resgatar o máximo de reféns que puder para ganhar pontos extras. Seu helicóptero tem a capacidade de coletar armas extras. Depois de destruir certos inimigos, um power up será deixado para trás, o que pode dar a você um dos quatro tipos diferentes de poder de fogo (a metralhadora normal, canhão, fogo bidirecional ou mísseis). Outros power-ups que podem ser encontrados incluem bombas (que podem ser usadas para destruir tudo na tela), velocidade extra e poder de arma (aumenta as capacidades de qualquer tipo de arma que você tenha atualmente).",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-10 Twin Eagle (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18906,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "a3c79a98ca81a9010e073caeb7eec3f8",
+  "_ssMd5_logo": "1b07e1ca84554fbc9142778182f357f6",
+  "_ssMd5_previa": "f89dda135a62aacd17c8e7188d9d847b",
+  "_ssMd5_banner": "eb20ce3cdc56f59a95450d25403d55b7",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "a246b7b5ed8fbaee8653af733a5d5d13",
+  "_ssMd5_caixa3d": "997930e8de8a437bba45a73160d7c745"
 }

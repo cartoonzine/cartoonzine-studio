@@ -1,13 +1,34 @@
 {
-  "nome": "1988-05 Rambo",
+  "nome": "Rambo",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-05%20Rambo%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--rambo--capa-dccb1d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--rambo--banner-720c9d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--rambo--logo-542874.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--rambo--previa-3857f4.png",
+  "descricao": "John Rambo é uma solda das Forças Especiais que atualmente passa algum tempo na prisão militar, até o coronel Trautman decidir que Rambo é a solda ideal para ser enviada em uma missão especial. A missão de Rambo é simples, vá ao Vietnã e fotografe o campo de prisioneiros de guerra lá. Ele também é ordenado a não envolver o inimigo ou resgatar nenhum prisioneiro de guerra. No Vietnã, Rambo conhece seu contato, Co, e ela prepara a passagem para o campo de prisioneiros de guerra. Durante a missão, Rambo não pode simplesmente fotografar o campo de prisioneiros de guerra quando tiver uma ampla oportunidade de resgatar um prisioneiro de guerra no campo. Então, Rambo, desobedecendo suas ordens, tenta resgatar um prisioneiro de guerra, que é quando tudo começa a dar errado.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-05 Rambo (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1293,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "dccb1db857c871171a215fc3ab791fa6",
+  "_ssMd5_logo": "5428749559fd132d47ccc281cea45770",
+  "_ssMd5_previa": "3857f41f4dd0956bea6bcd14c6132be4",
+  "_ssMd5_banner": "720c9d36e77fa618861ae78a4906e742",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "99927af0ada07980670f3c6704a8ebc9",
+  "_ssMd5_caixa3d": "13aa59fd78ba9c0c0394a66401912296"
 }

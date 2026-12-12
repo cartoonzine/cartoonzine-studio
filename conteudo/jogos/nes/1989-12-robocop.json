@@ -1,10 +1,34 @@
 {
-  "nome": "1989-12 RoboCop",
+  "nome": "RoboCop",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-12%20RoboCop%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--robocop--capa-b6c0e0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--robocop--banner-d23e95.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--robocop--logo-6bfd36.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--robocop--previa-2ab930.png",
+  "descricao": "O patrulheiro Alex Murphy foi morto nas ruas de Detroit. A principal corporação de lá, a Omni Consumer Products (OCP), viu uma oportunidade de vender um novo tipo de policial para a cidade em dificuldades. Eles pegaram o que restava de Murphy, o envolveram em uma armadura de titânio, limparam sua memória e criaram o RoboCop. Agora cabe ao RoboCop limpar as ruas de Detroit e eliminar o responsável por seu assassinato, Clarence Boddicker. Mas parece que Clarence pode não ser o chefão da cidade ...",
+  "ano": 1989,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-12 RoboCop (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1325,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "b6c0e07f0e2b497cd7145ff7ee89aa28",
+  "_ssMd5_logo": "6bfd36f9f7863918093901704436af25",
+  "_ssMd5_banner": "d23e950155cb35e2613ea88623629d30",
+  "_ssMd5_previa": "2ab930129480fa4500a64907093eb038",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "4ab9db8a26e497cec6da0fb04223420e",
+  "_ssMd5_caixa3d": "ee06756f83f42187a65f532dbbe6d118"
 }

@@ -1,15 +1,34 @@
 {
-  "nome": "1986-12-26 Crazy Climber",
+  "nome": "Crazy Climber",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-12-26%20Crazy%20Climber%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--crazy-climber--capa-b49ba3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--crazy-climber--banner-e859cc.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--crazy-climber--logo-81a3de.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--crazy-climber--previa-7d6e21.png",
+  "descricao": "você é um alpinista louco e precisa chegar ao topo da torre.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-12-26 Crazy Climber (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18629,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "b49ba3d2489aba2fc9a730b193206287",
+  "_ssMd5_logo": "81a3de0bd3806b2ef25469743b421251",
+  "_ssMd5_banner": "e859cc418a24c9dbec0471b013eeb854",
+  "_ssMd5_previa": "7d6e21a73d5d496855c823e4b70adb4f",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "c8bc858e79401130121234ee4e8d1943",
+  "_ssMd5_caixa3d": "85fdf5b7487ddf27beab3bd2534d29c9"
 }

@@ -1,10 +1,34 @@
 {
-  "nome": "1989-09 King's Knight",
+  "nome": "King's Knight",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-09%20King's%20Knight%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--king-s-knight--capa-51d5e7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--king-s-knight--banner-c882d1.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--king-s-knight--logo-2f8bf2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--king-s-knight--previa-3f3a6a.png",
+  "descricao": "King's Knight é um shooter de cima para baixo com tema de fantasia, onde quatro heróis precisam se unir para derrotar um dragão e resgatar uma princesa em desespero. Foi um dos primeiros jogos publicados pela Square Soft (agora metade da Square Enix). O King's Knight é uma variação do Knightmare da Konami, que vendeu muito bem.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-09 King's Knight (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1755,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "51d5e7ae2e9b2989680c94e1a0770093",
+  "_ssMd5_logo": "2f8bf2c1c535f21a359c8eaeda2af05f",
+  "_ssMd5_previa": "3f3a6a46a15a8e169b451892aee2e4ed",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "b408bf00f0162b086f43c912c61e084f",
+  "_ssMd5_banner": "c882d1989edd287d7c7ef36f55859bd3",
+  "_ssMd5_caixa3d": "832f61bccb5e62af7558c891f2201e2b"
 }

@@ -1,11 +1,34 @@
 {
-  "nome": "1985-08-13 Gyromite",
+  "nome": "Gyromite",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-08-13%20Gyromite%20(Robot%20Gyro)%20(World).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gyromite--capa-75b2fa.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gyromite--banner-3c87d0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gyromite--logo-7eddba.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gyromite--previa-0b5205.png",
+  "descricao": "Em Gyromite, você precisa ajudar um cientista louco a desativar toda a dinamite em seu laboratório antes que o tempo acabe! ROB, o robô o ajudará neste jogo movendo os pilares vermelho e azul, bloqueando o caminho. Apenas para o caso de não ter chegado ao laboratório, não deixe de prestar atenção nos Smicks mortais que andam tentando impedir o sucesso de sua missão. Se você encontrar um rabanete, pegue-o e alimente-o com os Smicks para poder passar por eles com segurança. Há também uma segunda variação de jogo, na qual você precisa abrir caminho para um cientista louco sonâmbulo, para que ele possa chegar em casa com segurança.",
+  "ano": 1985,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Mundial",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-08-13 Gyromite (Robot Gyro) (World).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1450,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "75b2fa0ad6043210e689e7d03039e136",
+  "_ssMd5_logo": "7eddba400d5a9117e067d660e8517dca",
+  "_ssMd5_banner": "3c87d0101ecb151064208bb3961ec317",
+  "_ssMd5_previa": "0b5205ca2ed85fad5a23433de08acae6",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "b34d2e50e1c68143c81d437c10375905",
+  "_ssMd5_caixa3d": "a6f9b2df5485da2c984f49d536fcfab7"
 }

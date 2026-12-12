@@ -1,13 +1,35 @@
 {
-  "nome": "1988-10 Joust",
+  "nome": "Joust",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-10%20Joust%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joust--capa-7b0f95.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joust--banner-b839e0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joust--logo-22fb03.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joust--previa-f6b43e.png",
+  "descricao": "Em Joust, os jogadores assumem o controle de um cavaleiro com uma lança que monta seu avestruz voador (ou cegonha, para o Jogador 2) para batalhar contra cavaleiros do mal controlados por computador que montam no topo de abutres. Os jogadores devem bater as asas de seu corcel para atingir o inimigo de um ponto mais alto da batalha para destruir o abutre e seu cavaleiro. Depois que o inimigo é atingido, um ovo cai em uma das plataformas abaixo. Os cavaleiros heróicos devem destruir os ovos antes de eclodirem e liberar novos e cada vez mais difíceis cavaleiros. Os três pontos fortes dos cavaleiros inimigos são Bounder (cavaleiro vermelho), Hunter (cavaleiro branco) e Shadow Lord (cavaleiro azul). Esses cavaleiros inimigos não são o único desafio a ser encontrado no jogo. Os jogadores também devem enfrentar plataformas em ruínas, trolls de lava que tentam puxar cavaleiros para o fogo e o temido pterodátilo &quot;imbatível&quot; (?). O jogo era novo por ser um dos poucos jogos simultâneos para dois jogadores no fliperama.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-10 Joust (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1706,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "7b0f951928a297059ee6d4ac830a4013",
+  "_ssMd5_logo": "22fb03ee1a5dde8b5bcbf085c325864e",
+  "_ssMd5_previa": "f6b43e1c30c0b519ec4d9a76703b47a0",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "b839e0b23637b67e1f38b12137c058c6",
+  "_ssMd5_cartucho": "2c7a6941a97afd90b4a42ca236ae5ec9",
+  "_ssMd5_caixa3d": "83201954938398a9928fb44ba70957ed"
 }

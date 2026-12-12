@@ -1,10 +1,34 @@
 {
-  "nome": "1989-04 Fist of the North Star",
+  "nome": "Fist of the North Star",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-04%20Fist%20of%20the%20North%20Star%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--fist-of-the-north-star--capa-02c913.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--fist-of-the-north-star--banner-1e6fea.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--fist-of-the-north-star--logo-7ee7fd.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--fist-of-the-north-star--previa-04679d.png",
+  "descricao": "Este é um jogo de plataforma &quot;beat -'em-up&quot; baseado na série animé Hokuto no Ken. Kenshirou, o personagem principal, tem que salvar as pessoas do maligno Imperador Céu. O jogo em si, no entanto, não apresenta nenhuma história, mas muita ação de plataforma. Você tem que correr rapidamente pelos níveis (há um limite de tempo), socando e chutando seus inimigos, fazendo com que eles voem ou explodam, ocasionalmente encontrando um chefe, visitando áreas secretas atrás de portas e coletando vários power-ups.\r\n\r\nEste é de fato o segundo jogo da série; o primeiro nunca foi lançado fora do Japão.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-04 Fist of the North Star (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1598,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "02c9131db1aaf4a0e0482e3e682e13f7",
+  "_ssMd5_logo": "7ee7fda1cec58654d4900d835a9347db",
+  "_ssMd5_banner": "1e6feabfa27d45da12cbaaf6a359da8b",
+  "_ssMd5_previa": "04679dc2af7c014eecc8a0ef4eba7e73",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "6beda0569f256ee69ef07e1ad9cc4af8",
+  "_ssMd5_caixa3d": "9374822539e844fa212d6964509aeef1"
 }

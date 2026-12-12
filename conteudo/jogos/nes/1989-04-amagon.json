@@ -1,10 +1,34 @@
 {
-  "nome": "1989-04 Amagon",
+  "nome": "Amagon",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-04%20Amagon%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--amagon--capa-a4b1dc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--amagon--banner-366cf1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--amagon--logo-0c7717.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--amagon--previa-27edea.png",
+  "descricao": "Amagon, o fuzileiro naval mais condecorado, recebeu uma missão de seu comandante para investigar uma estranha ilha do Pacífico Sul, infestada de monstros, da qual nenhum homem jamais retornou vivo. Com uma metralhadora como sua única arma, ele decolou de avião e aterrissou na beira da praia da ilha.\nAmagon, com sua habilidade única de se transformar no imenso Megagon, começa sua missão de se tornar o primeiro a conquistar a ilha. Veja e experimente as incríveis aventuras de nosso herói, Amagon! Seu navio de resgate está esperando do outro lado da ilha. Boa sorte!",
+  "ano": 1989,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-04 Amagon (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1666,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "a4b1dc1d9c095ff7a80361085cf28119",
+  "_ssMd5_logo": "0c77177fec8b15b6f9f1b2ba54d23f6b",
+  "_ssMd5_previa": "27edeaff7fb0d1f02969675fab5fba95",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "366cf1af264f185d1f1f4e09c59563b0",
+  "_ssMd5_cartucho": "1dbabd4932b1ea5a4365acf04f376294",
+  "_ssMd5_caixa3d": "dae0ad62b002bf94ccfa4dcf54eb2193"
 }

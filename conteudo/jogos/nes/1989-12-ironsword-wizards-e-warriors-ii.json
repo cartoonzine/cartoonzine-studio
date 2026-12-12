@@ -1,10 +1,33 @@
 {
-  "nome": "1989-12 IronSword - Wizards & Warriors II",
+  "nome": "IronSword : Wizards & Warriors II",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-12%20IronSword%20-%20Wizards%20%26%20Warriors%20II%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ironsword-wizards-e-warriors-ii--capa-3f79c4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ironsword-wizards-e-warriors-ii--banner-ffed12.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ironsword-wizards-e-warriors-ii--logo-9b9011.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ironsword-wizards-e-warriors-ii--previa-f0a8e2.png",
+  "descricao": "A terra dos sindarin convoca você, Kuros. Desta vez, o malvado Mago Malkil desencadeou sua fúria na forma dos quatro elementais: Terra, Vento, Água e Fogo. Para conquistá-los e derrotar o Mago, você deve reconstruir a IronSword, a única arma que Malkil teme. Você viajará por cavernas escuras e terrenos acidentados, descobrindo tesouros escondidos e feitiços mágicos à medida que avança. Boa sorte, Kuros. Você está prestes a enfrentar o que nenhum guerreiro enfrentou antes!",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-12 IronSword - Wizards & Warriors II (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1363,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "3f79c464565dbc24ec731cbb26756444",
+  "_ssMd5_logo": "9b90113b01f7f07000be00217f15c91c",
+  "_ssMd5_banner": "ffed12931c5d0aa89cdf56a3d71de376",
+  "_ssMd5_previa": "f0a8e2c141e5358f94d6297ba3c27cb5",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "2332f93c338b6fb34076189e4f2d98d0",
+  "_ssMd5_caixa3d": "4ceb890d0a7ab5d6de595394079f3b87"
 }

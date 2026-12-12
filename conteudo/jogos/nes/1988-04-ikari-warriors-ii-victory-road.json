@@ -1,13 +1,35 @@
 {
-  "nome": "1988-04 Ikari Warriors II - Victory Road",
+  "nome": "Ikari Warriors II : Victory Road",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-04%20Ikari%20Warriors%20II%20-%20Victory%20Road%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ikari-warriors-ii-victory-road--capa-142802.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ikari-warriors-ii-victory-road--banner-5533b1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ikari-warriors-ii-victory-road--logo-917d66.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ikari-warriors-ii-victory-road--previa-3012ca.png",
+  "descricao": "A história retoma directamente no final dos Guerreiros Ikari. Felicitados pelo General Kawasaki por o terem salvo, Paul e Vince (também chamado Ralf e Clark) regressam à sua terra natal num avião fretado pelo general. Uma misteriosa tempestade aparece e eles são lançados milhares de anos para o futuro (ou outra dimensão!). São saudados por uma criatura alienígena que lhes diz que o maléfico Zang Zip (Zangelt) tomou conta deste mundo.\r\nPara os ajudar a regressar a casa, usar as suas antigas armas de fogo e as novas para derrotar cada vez mais inimigos como os homens verdes ciclopes, os animais com cabeça de pedra e os malvados Zangelt.",
+  "ano": 1988,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-04 Ikari Warriors II - Victory Road (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1772,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "1428021e6fedbc68fe75f38dcbfec836",
+  "_ssMd5_logo": "917d665e6ffd9cb8c5d2b1f4a477ab7f",
+  "_ssMd5_banner": "5533b1b3a7cb7e1d4ba290f744bc0789",
+  "_ssMd5_previa": "3012cac2b94670b01d105edb99e42fe9",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "4d7df88f7d06bd319399b3247e6c0ccc",
+  "_ssMd5_caixa3d": "efbefd6cb47d1424c53fd3d247fe9a7f"
 }

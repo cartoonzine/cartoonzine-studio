@@ -20,7 +20,7 @@
     "nome": "Desenhos 24 Horas",
     "tipo": "vod_m3u",
     "prefixoId": "LIV_KID",
-    "targetCategory": "Desenhos 24H",
+    "targetCategory": "CZPlus",
     "agruparSeries": false,
     "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/desenhos-24h.m3u"
   },
@@ -30,7 +30,7 @@
     "tipo": "vod_json",
     "categoryType": "live",
     "prefixoId": "YTN_BR",
-    "targetCategory": "Desenhos 24H",
+    "targetCategory": "CZPlus",
     "idioma": "pt-BR",
     "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youtoon/pt-br.json"
   },
@@ -40,7 +40,7 @@
     "tipo": "vod_json",
     "categoryType": "live",
     "prefixoId": "YTN_ES",
-    "targetCategory": "Desenhos 24H",
+    "targetCategory": "CZPlus",
     "idioma": "es",
     "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youtoon/es.json"
   },
@@ -50,7 +50,7 @@
     "tipo": "vod_json",
     "categoryType": "live",
     "prefixoId": "YTN_EN",
-    "targetCategory": "Desenhos 24H",
+    "targetCategory": "CZPlus",
     "idioma": "en",
     "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youtoon/en.json"
   },
@@ -60,7 +60,7 @@
     "tipo": "vod_json",
     "categoryType": "live",
     "prefixoId": "YTN_PT",
-    "targetCategory": "Desenhos 24H",
+    "targetCategory": "CZPlus",
     "idioma": "pt-PT",
     "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/youtoon/pt-pt.json"
   },
@@ -688,17 +688,6 @@
     "grupo": "Microsoft",
     "web": true,
     "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/web-dos.json"
-  },
-  {
-    "_colecao": "jogos-web",
-    "nome": "Windows",
-    "tipo": "emulator_json",
-    "prefixoId": "WIN",
-    "console": "web-windows",
-    "targetCategory": "Windows",
-    "grupo": "Microsoft",
-    "web": true,
-    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/web-windows.json"
   },
   {
     "_colecao": "jogos-web",

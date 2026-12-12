@@ -1,13 +1,34 @@
 {
-  "nome": "1987-10 Rad Racer",
+  "nome": "Rad Racer",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-10%20Rad%20Racer%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/92a134192cecc155f3995e34df2c31c4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b87a37e4ab51fce53ac6166ac64d6b5f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--rad-racer--capa-2c2336.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--rad-racer--banner-cf8d63.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--rad-racer--logo-56c977.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--rad-racer--previa-445551.png",
+  "descricao": "Rad Racer é um jogo de corrida 3D estilo arcade. O objetivo do jogo é correr para a meta dentro do prazo determinado. Ao longo de cada curso, existem vários pontos de verificação que aumentarão a quantidade de tempo que você tem para chegar ao destino final. Existem oito estágios diferentes, com estradas cada vez mais difíceis, mudanças nas condições climáticas e uma variedade de oponentes que tendem a atrapalhar. Incluído no jogo está um par opcional de óculos 3D vermelho-azul, que pode ser usado para dar ao jogo uma aparência ainda mais 3D.",
+  "ano": 1987,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-10 Rad Racer (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1441,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "2c2336815fd620966e5214611a6d7f93",
+  "_ssMd5_logo": "56c97758a9543919a231c819a3160e05",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "cf8d634a59180fa23346cf25a19b60a0",
+  "_ssMd5_previa": "445551f826b33f95b6d71d006382b561",
+  "_ssMd5_cartucho": "06b588e87c19d1fcda3f47c04fcaa899",
+  "_ssMd5_caixa3d": "ceb22ddf7653242c3bee9d36c3e99b2c"
 }

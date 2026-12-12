@@ -1,11 +1,35 @@
 {
-  "nome": "1984-11-08 Xevious - The Avenger",
+  "nome": "Xevious : The Avenger",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201983%20-%201984/1984-11-08%20Xevious%20-%20The%20Avenger%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--xevious-the-avenger--capa-7f2952.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--xevious-the-avenger--banner-8ddb7f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--xevious-the-avenger--logo-a123da.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--xevious-the-avenger--previa-a268e5.png",
+  "descricao": "É descoberto que os alienígenas reais na terra são seres humanos, e os implacáveis ​​Xevions querem seu planeta de volta; mas sem nós. Nossa única defesa é o protótipo do avião de combate Solvalou. Com este avião, podemos combater os mortais Domogram Rovers; as frotas de patrulha toróide e os esquadrões da morte de Zoshi.\r\n\r\nXevious é um jogo de tiro com rolagem vertical, baseado no co-op de 1982 com o mesmo nome. Foi inovador por ter sido o primeiro atirador de rolagem vertical a apresentar ataques de dois níveis; terra e ar.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1984-11-08 Xevious - The Avenger (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1578,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "7f2952593e22a8f87eebc9affeecabff",
+  "_ssMd5_logo": "a123da4a48367a2b2ac907995249719c",
+  "_ssMd5_banner": "8ddb7fddd5ca9f2446bce70b04c06430",
+  "_ssMd5_previa": "a268e535bda6e417101a2961b5e5a31f",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "1c1a22a88851d1df653b705cecd44243",
+  "_ssMd5_caixa3d": "402f31b95906e2f8cdbedd2d1c97437b"
 }

@@ -1,9 +1,35 @@
 {
-  "nome": "1989-05 Operation Wolf",
+  "nome": "Operation Wolf",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-05%20Operation%20Wolf%20(U)%20%5B!%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--operation-wolf--capa-ac5ad6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--operation-wolf--banner-be75cc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--operation-wolf--logo-d033c9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--operation-wolf--previa-99a963.png",
+  "descricao": "Você foi recrutado para a Operação Lobo, uma tentativa desesperada de resgatar prisioneiros do inimigo. Através de uma série de missões, você enfrentará uma variedade de inimigos, de soldados a ninjas, barcos-patrulha a helicópteros e muito mais. Você pode carregar o dia?\r\n\r\nOperation Wolf é uma conversão de arcada do jogo por Taito. É essencialmente um &quot;rail-shooter&quot; de bitmap, onde você basicamente segura a arma e dispara em quase tudo que se move, enquanto conserva sua munição e granadas. Atire munição / granadas e itens de cura na tela para &quot;pegá-los&quot;. Sua metralhadora principal pode matar tudo se você acertar o suficiente, mas você também pode usar o lançador de granadas para alvos realmente mortais, como helicópteros ou carros blindados. Você pode coletar uma metralhadora que permitirá disparar mais rápido por alguns segundos.",
+  "ano": 1989,
+  "generos": [
+    "Tiro com Lightgun",
+    "Tiro",
+    "Tiro / Tiro em 1ª pessoa"
+  ],
+  "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-05 Operation Wolf (U) [!].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1551,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ac5ad6546d3fc59595b3b44c0d64ada2",
+  "_ssMd5_logo": "d033c9717ed21d6e877385242f28a131",
+  "_ssMd5_banner": "be75cce78a7469cab4a5b61d36439178",
+  "_ssMd5_previa": "99a963c710bd225668551dc4d97bd788",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "c9c4454c34ad6795e800975ff082a896",
+  "_ssMd5_caixa3d": "fd77937c6b0d072ee2beb334c14486f3"
 }

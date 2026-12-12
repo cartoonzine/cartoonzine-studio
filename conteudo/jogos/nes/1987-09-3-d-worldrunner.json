@@ -1,12 +1,35 @@
 {
-  "nome": "1987-09 3-D WorldRunner",
+  "nome": "3-D WorldRunner",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-09%203-D%20WorldRunner%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--3-d-worldrunner--capa-b94a7c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--3-d-worldrunner--banner-1145c1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--3-d-worldrunner--logo-facc74.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--3-d-worldrunner--previa-31c165.png",
+  "descricao": "Em algum lugar em um lugar conhecido como Sistema Solar #517, o malvado Grax e sua horda de Serpentbeasts estão aterrorizando os povos dos oito mundos. É necessário um herói que possa correr e saltar. Saltar entre mundos, na verdade. Esse herói é o WorldRunner.\r\n\r\n3-D WorldRunner é um jogo de terceira pessoa. Sua única habilidade é a capacidade de pular. Salte buracos, inimigos e em cima de colunas. Itens bônus são encontrados no ar, em cima de colunas e no chão. Além disso, o jogo é visível em 3-D com um par de óculos 3-D (incluídos na caixa original).",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-09 3-D WorldRunner (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18548,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_logo": "facc7420ecad8d151cb37b7914777990",
+  "_ssMd5_capa": "b94a7ca8f4148b8b15df3a2059ac227a",
+  "_ssMd5_previa": "31c1656b94d2c6f636409a0a6f9672fb",
+  "_ssMd5_banner": "1145c164929f58e2247bd57c53ec6551",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "b645c020ab470d8ef4ed50f512c305cf",
+  "_ssMd5_caixa3d": "611b28731ff88eb6d5b0f93744a6041e"
 }

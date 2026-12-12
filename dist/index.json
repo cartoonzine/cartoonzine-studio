@@ -1,7 +1,7 @@
 {
   "projeto": "Cartoonzine Studio",
   "versaoStudio": "1.1.0",
-  "geradoEm": "2026-12-11T07:24:24.664Z",
+  "geradoEm": "2026-12-12T07:22:37.630Z",
   "baseUrl": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/",
   "colecoes": [
     {
@@ -283,7 +283,6 @@
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/web-switch.json",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/web-dreamcast.json",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/web-dos.json",
-        "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/web-windows.json",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/web-xbox360.json",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/web-xboxone.json",
         "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/dist/jogos/web-xboxseries.json",
@@ -310,14 +309,13 @@
         "web-fangames": 1,
         "web-indie": 8,
         "web-remakes": 5,
-        "web-pc": 2,
+        "web-pc": 24,
         "web-n64": 0,
         "web-gamecube": 0,
         "web-wii": 0,
         "web-switch": 0,
         "web-dreamcast": 0,
         "web-dos": 7,
-        "web-windows": 22,
         "web-xbox360": 2,
         "web-xboxone": 0,
         "web-xboxseries": 0,

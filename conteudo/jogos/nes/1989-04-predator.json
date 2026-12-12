@@ -1,10 +1,33 @@
 {
-  "nome": "1989-04 Predator",
+  "nome": "Predator",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-04%20Predator%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--predator--capa-bb407f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--predator--banner-6021fb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--predator--logo-758545.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--predator--previa-3bc99a.png",
+  "descricao": "Predator: Soon The Hunt Will Begin é um jogo de ação adaptado do filme com o mesmo nome, mas não se apresenta exatamente no mesmo palco, já que o nosso herói começa apenas após a morte de seu esquadrão. A progressão é realizada horizontalmente em níveis em que salta, corre e atira em muitos inimigos, enquanto o Predator faz algumas aparições.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-04 Predator (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1497,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "bb407f8f6a8076bb5556544e0cc62f25",
+  "_ssMd5_logo": "7585458e9d85252b998f12f6e152a172",
+  "_ssMd5_previa": "3bc99ac1d0eb8bb516693ef4bcdc8bf7",
+  "_ssMd5_banner": "6021fb9758705d36fba8eab8f86ffc1c",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "5be282233eb7cca8b8b64ea050a73636",
+  "_ssMd5_caixa3d": "19d6906baac774f5d568e9432cf175a0"
 }

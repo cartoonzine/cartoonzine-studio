@@ -1,15 +1,35 @@
 {
-  "nome": "1986-06-26 Choplifter",
+  "nome": "Choplifter",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-06-26%20Choplifter%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--choplifter--capa-ba6ff0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--choplifter--banner-b1d5fa.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--choplifter--logo-71664b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--choplifter--previa-b495c1.png",
+  "descricao": "Choplifter é um jogo de ação / arcade de rolagem lateral que coloca você no controle de um helicóptero de ataque. Sua missão: chegar atrás das linhas inimigas e resgatar até 16 reféns por nível. Tenha cuidado, entretanto, porque os tanques e aviões inimigos tentarão pará-lo - e eles não irão parar de atirar enquanto você resgata os reféns! Lançado originalmente para o Apple II, o Choplifter foi posteriormente transportado para máquinas de arcade e vários consoles de videogame. Muitas imitações e homenagens se seguirão.",
+  "ano": 1986,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-06-26 Choplifter (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18619,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ba6ff046f6d0f3cfd310559291e7ab8c",
+  "_ssMd5_logo": "71664bddaf95e3de9331464275bcc4d1",
+  "_ssMd5_banner": "b1d5fab027040c96f3963e20f4be5b3c",
+  "_ssMd5_previa": "b495c1df501e8fea87938e4e047103d3",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "91c86c025a6cc27fe549a925d472b2e9",
+  "_ssMd5_caixa3d": "7c762e31721b611a43b03f4db8a4cbce"
 }

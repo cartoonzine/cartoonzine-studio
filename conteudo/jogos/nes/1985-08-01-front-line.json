@@ -1,11 +1,35 @@
 {
-  "nome": "1985-08-01 Front Line",
+  "nome": "Front Line",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-08-01%20Front%20Line%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--front-line--capa-e5cb85.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--front-line--banner-ea3c2c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--front-line--logo-658056.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--front-line--previa-bd5321.png",
+  "descricao": "Front Line é jogo de arcade com uma temática de guerra, onde o jogador controla um soldado armado que tem o poder de atirar e lançar granadas contra seus inimigos. Ao decorrer do jogo é possível pilotar tanques de guerra e aumentar seu poder de fogo.",
+  "ano": 1985,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-08-01 Front Line (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1869,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "e5cb85f1a649797f5135f8e3fc7ffce4",
+  "_ssMd5_logo": "6580561def2ac8153f7e17443fbc483a",
+  "_ssMd5_previa": "bd53210f86435325e904491eb034f15c",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "ea3c2c28bfb135070eba56b442913432",
+  "_ssMd5_cartucho": "952953b1e69c9adea519f8e2da19ce57",
+  "_ssMd5_caixa3d": "463f46c70db7e916e54f24f6787e28cf"
 }

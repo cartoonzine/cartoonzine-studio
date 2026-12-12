@@ -1,13 +1,34 @@
 {
-  "nome": "1988-07 Iron Tank - The Invasion of Normandy",
+  "nome": "Iron Tank : The Invasion of Normandy",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-07%20Iron%20Tank%20-%20The%20Invasion%20of%20Normandy%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--iron-tank-the-invasion-of-normandy--capa-9f9e60.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--iron-tank-the-invasion-of-normandy--banner-1c8c2b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--iron-tank-the-invasion-of-normandy--logo-a37bab.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--iron-tank-the-invasion-of-normandy--previa-2a1c20.png",
+  "descricao": "Em 1944, as Forças Unidas estão preparando seu ataque final na costa da Normandia. A missão é romper as linhas de frente e destruir a sede do inimigo. Para liderar a invasão, eles escolheram Paul da Unidade de Comando 88, também conhecida como Serpente de Ferro. Para ter sucesso em sua missão, Paul precisará de todo o poder de fogo do mais poderoso veículo de combate, o Iron Tank. O tanque de ferro é jogado de uma visão aérea com uma tela de rolagem. Você precisa controlar o Iron Tank e suas armas e power-ups variados para resgatar reféns e derrotar as forças inimigas.",
+  "ano": 1988,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-07 Iron Tank - The Invasion of Normandy (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1610,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "9f9e603e0e011f0262fd6a2a96b8c624",
+  "_ssMd5_logo": "a37babc1a2a79ba6393f989f8ad89457",
+  "_ssMd5_previa": "2a1c2022dd25298142a457190a9bdbec",
+  "_ssMd5_banner": "1c8c2b417fb12f68f4459d9500308f28",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "ef0b1635d083a7cd1016991c37adac7f",
+  "_ssMd5_caixa3d": "530d7289b9e89fd0b24d9ee3d66a2d65"
 }

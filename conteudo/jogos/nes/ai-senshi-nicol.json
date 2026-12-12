@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Ai%20Senshi%20Nicol%20(Japan)%20%5Bb%5D.fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ai-senshi-nicol--capa-cf0cdf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ai-senshi-nicol--banner-cc9abb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ai-senshi-nicol--logo-48201e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ai-senshi-nicol--previa-754659.png",
+  "descricao": "Ajude o inventor corajoso Nicol resgatar sua namorada raptada Stella de um Demon Bull King do planeta Dairass neste jogo de ação suspensa. Controle Nicol através de 7 continentes como ele recupera 3 peças em cada nível a sua invenção de transportador dimensional que o Demon King roubou e envolto em diamantes. Você vai explodir em vários asseclas e evitar terreno traiçoeiro ao explorar vários andares de cada continente procurando os diamantes para ser re-unido com Stella e derrotar o malvado Demon King!",
+  "ano": 1987,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ai Senshi Nicol (Japan) [b].fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 71309,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "cf0cdfe7748108d42918923ded0e1d65",
+  "_ssMd5_logo": "48201ecb76c2c668ab336bb4bcb1dbca",
+  "_ssMd5_previa": "7546591ff6319be76fd2dd7ab305a24d",
+  "_ssMd5_banner": "cc9abb16e8c94744276681e8da9158ce",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "eeb032ba1f82753e841bc56ce7a549e5",
+  "_ssMd5_caixa3d": "f28e0d8e8436ca5606f1c56eab52fef9"
 }

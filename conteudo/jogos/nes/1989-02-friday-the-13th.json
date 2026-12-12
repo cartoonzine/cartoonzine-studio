@@ -1,10 +1,33 @@
 {
-  "nome": "1989-02 Friday the 13th",
+  "nome": "Friday the 13th",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-02%20Friday%20the%2013th%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--friday-the-13th--capa-3a5741.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--friday-the-13th--banner-0ff00a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--friday-the-13th--logo-a02063.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--friday-the-13th--previa-8b0e18.png",
+  "descricao": "Baseado na popular franquia de filmes, Sexta-feira 13 o lança como um dos seis conselheiros do campo (três meninas ou três meninos) no infame Camp Crystal Lake, e você tem a tarefa de destruir Jason Voorhees de uma vez por todas.\r\n\r\nPara chegar a Jason, você deve correr por um acampamento, matando fantasmas zumbis e coletando armas, até ouvir um som de alarme. Quando esse alarme dispara, significa que Jason entrou em uma cabine e você deve encontrá-lo.\r\n\r\nPara economizar tempo, você pode alternar entre os seis conselheiros, dependendo de onde estiver. Depois que você entra na casa em que Jason está, o jogo muda para um labirinto em estilo 3D em que você tem que machucar Jason com os itens que você coletou. Depois que ele estiver danificado o suficiente, ele fugirá, apenas para tocar outro alarme mais tarde e entrar em outra casa.",
+  "ano": 1989,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-02 Friday the 13th (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1456,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "3a57415c2ddb53483ef1c040a308e268",
+  "_ssMd5_logo": "a020639baf99222030d18432f2f598d0",
+  "_ssMd5_banner": "0ff00ad7154e760cd8c2c33ced4c4638",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "8b0e181dbef23a3d0f57ff3bcf01f90d",
+  "_ssMd5_cartucho": "e3750da63239356195b0a9f797bd5f14",
+  "_ssMd5_caixa3d": "dd9850d331e27828e12df3c03eea3972"
 }

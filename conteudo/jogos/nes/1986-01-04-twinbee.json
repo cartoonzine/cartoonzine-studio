@@ -1,15 +1,35 @@
 {
-  "nome": "1986-01-04 TwinBee",
+  "nome": "Twinbee",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-01-04%20TwinBee%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--twinbee--capa-fd63f5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--twinbee--banner-56cc8f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--twinbee--logo-28c11e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--twinbee--previa-e691c2.png",
+  "descricao": "TwinBee é um atirador de rolagem vertical. Os jogadores controlam naves espaciais semelhantes a desenhos animados com braços antropomórficos, o jogador um sendo TwinBee e o jogador dois sendo WinBee. As naves espaciais podem ser movidas em todas as 8 direções, com um botão para atirar regularmente em inimigos voadores e um botão para lançar bombas terrestres.",
+  "ano": 1986,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-01-04 TwinBee (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18905,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "fd63f5d7fdf196d64b3abf3180530e5f",
+  "_ssMd5_logo": "28c11eb851aaef5eccc9c476b000c07f",
+  "_ssMd5_previa": "e691c25f86fd5b64a55eb9595ee7a6fc",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "56cc8ff62573307424d35e3628f27e6f",
+  "_ssMd5_cartucho": "e3514c932500926687343a5869e25559",
+  "_ssMd5_caixa3d": "4d15fb3b9229013c79a6774a6e576c4b"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Advanced Dungeons & Dragons - Hillsfar",
+  "nome": "Hillsfar",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Advanced%20Dungeons%20%26%20Dragons%20-%20Hillsfar%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--hillsfar--capa-1d55ba.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--hillsfar--banner-5b0134.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--hillsfar--logo-63a131.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--hillsfar--previa-8ce3b4.png",
+  "descricao": "Hillsfar (ou Advanced Dungeons & Dragons: Hillsfar) é um videogame RPG desenvolvido pela Westwood Studios e publicado pela Strategic Simulations em 1989 no MS-DOS, Amiga, Atari ST e Commodore 64, em seguida, portado para NES em novembro de 1993. Oferecendo missões gerado aleatoriamente, o jogo é baseado nas regras de Dungeons and Dragons e acontece no universo dos Reinos Esquecidos. No total, Strategic Simulations vendeu mais de 100.000 cópias do jogo.\n\nOs jogadores têm a opção de criar seus próprios heróis, escolher personagens pré-desenhados ou importar seus personagens de outras Simulações Estratégicas, jogos Inc (por exemplo, Pool of Radiance ou Curse of the Azure Bonds). Ao criar um herói, o jogador pode escolher sua raça (anão, humano, elfo ou gnomo), sua classe (sacerdote, guerreiro, mágico ou ladrão) e seu alinhamento. As características do novo personagem (sua força, sua inteligência, seu carisma), são atribuídas aleatoriamente.\n\nO jogo se passa na cidade fictícia de Hillsfar.",
+  "ano": 1993,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Advanced Dungeons & Dragons - Hillsfar (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18705,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "1d55ba4d438f57029b02c7882b522de7",
+  "_ssMd5_logo": "63a13195cc3ac5c15d30d9c0c76deb6d",
+  "_ssMd5_banner": "5b013424b46a281feeef40d3e0e6ab1d",
+  "_ssMd5_previa": "8ce3b42aee59dd025140d71d205c8374",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "8ca7de42e69e25d6b46c6d0b3ba66a0f",
+  "_ssMd5_caixa3d": "d0372616f742afafcf4fc6793a87c0fc"
 }

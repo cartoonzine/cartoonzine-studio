@@ -1,10 +1,34 @@
 {
-  "nome": "1988-12 Paperboy",
+  "nome": "Paperboy",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-12%20Paperboy%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--paperboy--capa-5a8eb2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--paperboy--banner-8e7a11.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--paperboy--logo-ee86a3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--paperboy--previa-a229dc.png",
+  "descricao": "Suba em sua bicicleta para um passeio de roda livre pelas avenidas de subúrbios não tão típicos. Há papéis a serem entregues, ladrões a serem frustrados e fama e fortuna a serem conquistadas enquanto você enfrenta as ruas cruéis. Evite motocicletas, triciclos, tráfego, pneus, grades, meio-fio, cães, skatistas, dançarinos, bandidos e outros perigos ao entregar aos seus clientes. Ganhe pontos de bônus atingindo alvos ao longo da pista de obstáculos no final do seu percurso. Com excelente animação e efeitos sonoros, o Paperboy traz para casa todas as emoções, derramamentos, desafios e emoções que você amou nos fliperamas.",
+  "ano": 1988,
+  "generos": [
+    "Esporte",
+    "Esporte / Ciclismo"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-12 Paperboy (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1362,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "5a8eb2a986f840a5b9d585f559ca246e",
+  "_ssMd5_logo": "ee86a38c6b6ed0d1a5a602d291641cee",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "a229dc804513abfd1e85e238d8331ed5",
+  "_ssMd5_cartucho": "10ba392774abf139ed55a081b9763049",
+  "_ssMd5_caixa3d": "3902830e08ad15bae8082bea7c847a35",
+  "_ssMd5_banner": "8e7a11549fc027b9410b35f56d578d25"
 }

@@ -1,11 +1,35 @@
 {
-  "nome": "Abadox - The Deadly Inner War",
+  "nome": "Abadox : The Deadly Inner War",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Abadox%20-%20The%20Deadly%20Inner%20War%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Best%20Shoot%20'em%20Ups%20-%20Retro-Sanctuary.com/Abadox%20-%20The%20Deadly%20Inner%20War%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--abadox-the-deadly-inner-war--capa-06f793.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--abadox-the-deadly-inner-war--banner-a506d5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--abadox-the-deadly-inner-war--logo-e75c43.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--abadox-the-deadly-inner-war--previa-7f0abd.png",
+  "descricao": "Em algum lugar na galáxia, uma enorme criatura espacial alienígena conhecida como Parasitis viaja entre reinos digerindo sua oração. A vítima mais recente é o planeta Abadox, que agora é consumido pela entidade alienígena. No entanto, a fim de digerir este planeta, Parasitis teve que assumir a forma do próprio planeta. A Frota Estelar de Abadox, o World Live Force (WAF) usa esse tempo para lançar um ataque total contra a forma de vida alienígena, da qual você é um único soldado.\r\nAbadox é um shooter de deslocamento lateral. Você deve atirar contra vários inimigos que cruzam a tela e também destroem seus chefes. Um botão controla o seu disparo e outro controla a sua capacidade de escudo.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Abadox - The Deadly Inner War (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18553,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "06f793f1552b0cb4a2ad1ccf77c0a72f",
+  "_ssMd5_logo": "e75c4303033c0cb2e8e839e6c2635f3f",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "7f0abd1abc7abe521566708e002d4c3d",
+  "_ssMd5_banner": "a506d5c2cb52477db7e16c45059ab380",
+  "_ssMd5_cartucho": "29d0f5b42e33a2ae689699c34d8065ad",
+  "_ssMd5_caixa3d": "eb32b4f9aeea5452f9dd494bb2c5f7cf"
 }

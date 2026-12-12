@@ -1,10 +1,33 @@
 {
-  "nome": "1989-02 Gyruss",
+  "nome": "Gyruss",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-02%20Gyruss%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--gyruss--capa-8e108e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--gyruss--banner-be2f7b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--gyruss--logo-37d3cd.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--gyruss--previa-6d9ab6.png",
+  "descricao": "Todo o sistema solar está sendo atacado pelos Gyrusianos cruéis, e cabe a você salvar o dia! Você precisará pilotar sua nave espacial para cada um dos nove planetas e depois limpar três estágios de inimigos para livrar aquele planeta dos giros. Você inicia o jogo com um único cânone e pode ganhar um duplo cânon após filmar um satélite de inicialização. Depois de limpar cada planeta, há outro estágio de bônus onde armas e pontos de bônus adicionais podem ser coletados. Gyruss é um atirador de ação arcade, no entanto, em vez de pilotar sua nave espacial horizontal ou verticalmente, você se move em um círculo ao redor do perímetro da tela. A versão NES de Gyruss adiciona à versão original do arcade músicas adicionais, armas adicionais, novos inimigos e um grande chefe no final de cada nível.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-02 Gyruss (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1615,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "8e108edd9d63c7f51561e2dde5e512b2",
+  "_ssMd5_logo": "37d3cdf7721b47d8d6c814bb698d057e",
+  "_ssMd5_previa": "6d9ab614c873b20cff3934545474e822",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "be2f7b1ffcc33c58b132fab209c6053b",
+  "_ssMd5_cartucho": "b047910d9f3f75a1851bfbc6609b8edd",
+  "_ssMd5_caixa3d": "c1246705406e2c10cdd583706a3b61b9"
 }

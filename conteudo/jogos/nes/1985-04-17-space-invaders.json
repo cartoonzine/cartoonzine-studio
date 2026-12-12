@@ -1,11 +1,36 @@
 {
-  "nome": "1985-04-17 Space Invaders",
+  "nome": "Space Invaders",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-04-17%20Space%20Invaders%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--space-invaders--capa-60b71a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--space-invaders--banner-e41abc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--space-invaders--logo-712b55.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--space-invaders--previa-a9c3eb.png",
+  "descricao": "A Terra está sendo atacada por fileiras de alienígenas que lançam bombas, e você precisa defendê-la! As fileiras de alienígenas começam na parte superior da tela e você controla um canhão de laser na parte inferior da tela. Seu objetivo é ganhar pontos atirando nos alienígenas antes que eles possam pousar. Os alienígenas marcham para frente e para trás, e cada vez que o fim da tela é alcançado, eles caem uma fileira mais perto do fundo. Atire em todos eles e você passa para o próximo nível (mais difícil), mas se apenas um deles cair, o jogo acaba. De vez em quando, um disco voador passa ao longo da parte superior da tela; atire nisto para ganhar pontos extras. Logo acima do seu cânone de laser estão três escudos; eles podem ser usados ​​para se esconder das bombas dos alienígenas, mas também bloquearão seus próprios tiros. Você começa o jogo com um número limitado de canhões de laser e, se todos eles forem bombardeados, o jogo termina.",
+  "ano": 1985,
+  "generos": [
+    "Tiro",
+    "Shoot'em Up",
+    "Tiro / Estilo Space Invader"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-04-17 Space Invaders (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18867,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "60b71a3daf193c29531fc69d13c52a58",
+  "_ssMd5_logo": "712b55e6fd9d17a1d9eefddc72874ca1",
+  "_ssMd5_banner": "e41abcf8b4b8b9a4e743e44ae0f5cc7d",
+  "_ssMd5_previa": "a9c3ebab3ead4a59fe092708dd7b1f5e",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "d51cecc74f7e97be58ec572161f38da9",
+  "_ssMd5_caixa3d": "c02c1fdbf820edf412c56ff7a225cc07"
 }

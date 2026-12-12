@@ -1,11 +1,35 @@
 {
-  "nome": "1985-04-17 Championship Lode Runner",
+  "nome": "Championship Lode Runner",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-04-17%20Championship%20Lode%20Runner%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--championship-lode-runner--capa-68577a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--championship-lode-runner--banner-d98607.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--championship-lode-runner--logo-7a35fc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--championship-lode-runner--previa-def80a.png",
+  "descricao": "Uma continuação do Lode Runner original, com jogabilidade idêntica. Este pacote continha 50 dos níveis mais desafiadores já projetados e era destinado apenas a jogadores experientes. Não incluía o editor de níveis, você tinha que jogar os níveis em ordem, mas uma opção de salvar o jogo foi fornecida (embora você tenha perdido uma vida toda vez que restaurou).",
+  "ano": 1985,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-04-17 Championship Lode Runner (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1965,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "68577a6b9359db008fa3de7567f8d692",
+  "_ssMd5_logo": "7a35fc4e21ce66ef59d68b6153f31151",
+  "_ssMd5_previa": "def80a1b0250fb5ad2cb485cdb52e43d",
+  "_ssMd5_banner": "d98607c79f81a7a3bf2700a5ed381eb5",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "ff408d86ab6267c441ae6419d8db31da",
+  "_ssMd5_caixa3d": "0091949fed072232af65d2ac16211c52"
 }

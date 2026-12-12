@@ -1,13 +1,35 @@
 {
-  "nome": "1988-07 Defender II",
+  "nome": "Defender II",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-07%20Defender%20II%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--defender-ii--capa-a2e08b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--defender-ii--banner-96ab25.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--defender-ii--logo-89276a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--defender-ii--previa-414d0d.png",
+  "descricao": "Esta sequência adiciona novas naves inimigas à frota alienígena, como bombeiros, Yllabian Space Guppies (observe que Yllabian é baseado em &quot;Yllab&quot;, a palavra &quot;Bally&quot; soletrada para trás, uma cutucada amigável no então concorrente da Williams, Bally Midway), Dínamos e zumbidos espaciais. O navio Defender agora está equipado com um dispositivo de camuflagem Inviso, que torna o navio invulnerável quando ativado, mas tem uma carga limitada. Um portal estelar transportará a nave para qualquer humanóide com problemas. Agora existem dois estágios especiais, o Firebomber Showdown e o Yllabian Dogfight, que ocorrem a cada quinta e décima onda. Como no primeiro jogo, se todos os humanos forem capturados, o planeta explode e transforma todos os pousadores em mutantes.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-07 Defender II (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1262,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "a2e08be10e371732812c592a1a0428d0",
+  "_ssMd5_logo": "89276a4023bd270973ec2d3d387509a7",
+  "_ssMd5_banner": "96ab2576db005ccadbb3e952f84e691c",
+  "_ssMd5_previa": "414d0d1a1a4790837d36981223f3196a",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "5da7c858a8b7c109be9da0f41ad6ac9c",
+  "_ssMd5_caixa3d": "5d56a5ee28577116e45bdbb5552cc963"
 }

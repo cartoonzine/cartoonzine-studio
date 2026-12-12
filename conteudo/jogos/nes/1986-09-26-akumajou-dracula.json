@@ -1,15 +1,35 @@
 {
-  "nome": "1986-09-26 Akumajou Dracula",
+  "nome": "Akumajou Dracula",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%20Disk%20System%201986/1986-09-26%20Akumajou%20Dracula%20(Japan)%20(v1.0)%20%5Bb%5D.fds"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--akumajou-dracula--capa-f3a116.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--akumajou-dracula--banner-5b01d8.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--akumajou-dracula--logo-a20092.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--akumajou-dracula--previa-8d9cf6.png",
+  "descricao": "A Transilvânia desfrutou de um século de paz graças ao herói lendário Christopher Belmont, um caçador de vampiros que derrotou o Conde Drácula cem anos antes com o chicote sagrado Vampire Killer. Enquanto a celebração da Pascoa continuava com um grande carnaval, homens maléficos reuniram-se junto ao mosteiro nos limites da aldeia e realizaram uma missa negra para ressuscitar o Conde Drácula. \r\n\r\nEsses homens conseguiram com sucesso em trazer de volta o seu mestre. Um raio de luz envolveu o mosteiro onde realizaram o ritual, assinalando a ressurreição do Conde Drácula. Quando o Conde voltou, o seu castelo, que tinha ruído cem anos antes, reapareceu na Transilvânia, e as suas legiões de lacaios leais se reformaram.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-09-26 Akumajou Dracula (Japan) (v1.0) [b].fds",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 88117,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "f3a116ece8adc2b636e8dd3f1649bcd7",
+  "_ssMd5_logo": "a200925df0fccf6e46a1e0aa0e5d50f3",
+  "_ssMd5_banner": "5b01d885b981c2fd47e626438c83ecea",
+  "_ssMd5_previa": "8d9cf60fc8a604a2fee3dd8a335a9f3a",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "eb590497eaeae2bc348e3ac039cbbc74",
+  "_ssMd5_caixa3d": "6270e6b8297281b4ee418a19d510b137"
 }

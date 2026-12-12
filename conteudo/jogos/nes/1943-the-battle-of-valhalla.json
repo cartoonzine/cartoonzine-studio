@@ -1,15 +1,35 @@
 {
-  "nome": "1943 - The Battle of Valhalla",
+  "nome": "1943 : The Battle of Midway",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/1943%20-%20The%20Battle%20of%20Valhalla%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8357b50308bf394ae6b11cfa9a36e35c.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/babd2e7221c7a8198c64691480313e47.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/bdc9f6ada518791b8b76e8a07021e145.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1943-the-battle-of-midway--capa-ecebab.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1943-the-battle-of-midway--banner-6b6b31.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1943-the-battle-of-midway--logo-ceca1a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1943-the-battle-of-midway--previa-70fba4.png",
+  "descricao": "A sequência de 1942, que ainda é um shooter vertical, faz o jogador mais uma vez lutar nas nuvens durante a segunda guerra mundial, desta vez em uma intensa batalha perto da costa das ilhas Midway.\r\n\r\nEssa nova versão inclui uma barra de energia, que diminui quando o jogador é atingido ou por usar uma arma especial. A barra de energia pode ser reabastecida com power-ups, enquanto armas especiais (raios, ciclones e ondas) podem derrubar todos os oponentes na tela.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1943 - The Battle of Valhalla (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1468,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ecebab7c39f01891152dcd05e0b0ff31",
+  "_ssMd5_logo": "ceca1a0d0403be098e925230081fb181",
+  "_ssMd5_cartucho": "fc8b16a64c0b6b21103623d4022baed5",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "70fba45c4d05d68358abdcae86c34a6a",
+  "_ssMd5_banner": "6b6b31af25bf95191c151de6ebfedf33",
+  "_ssMd5_caixa3d": "c5018461c525e892e0ce79cdd1d86c18"
 }

@@ -1,13 +1,34 @@
 {
-  "nome": "1988-09 Hudson's Adventure Island",
+  "nome": "Adventure Island",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-09%20Hudson's%20Adventure%20Island%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--adventure-island--capa-13d896.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--adventure-island--banner-8d4f8f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--adventure-island--logo-3490b3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--adventure-island--previa-c07397.png",
+  "descricao": "No Pacífico Sul, Master Higgins vivia em paz vestindo apenas uma saia de grama e um boné até que o Evil Witch Doctor decide capturar a princesa Leilani. Cabe ao Master Higgins coletar machados, bolas de fogo e skates para ajudar sua nobre busca.\r\n\r\nSendo um jogo de plataforma com rolagem lateral, Master Higgins se move pela tela da esquerda para a direita e encontra power-ups em ovos gigantes, como por exemplo um skate que resulta em um grande aumento na velocidade. Ao ser atingido, Master Higgins perde seu poder. Se ele não está em um skate, ser atingido significa morte instantânea. Outra mecânica do jogo é a fome, que é indicada através de um medidor que diminui constantemente. Se chegar a zero, o herói morre e a única maneira de preenchê-lo é coletando comida no caminho. Chefes esperam por ele no final dos níveis, até o próprio Evil Witch Doctor.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-09 Hudson's Adventure Island (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1342,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "13d896355628500b2aa203d74f79856d",
+  "_ssMd5_logo": "3490b3b98082d42eb4e45c298b9781fa",
+  "_ssMd5_banner": "8d4f8f2d1917ddefe1f8e3a16dc67a6b",
+  "_ssMd5_previa": "c073972b835e5724a977d44849ff2492",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "217f3bd8daeef774e0c5ed8bf964972b",
+  "_ssMd5_caixa3d": "3c9044a290e5091917aabe59d0f27a03"
 }

@@ -1,12 +1,34 @@
 {
-  "nome": "1987-11 Kid Niki - Radical Ninja",
+  "nome": "Kid Niki : Radical Ninja",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-11%20Kid%20Niki%20-%20Radical%20Ninja%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kid-niki-radical-ninja--capa-73b371.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kid-niki-radical-ninja--banner-dd5d98.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kid-niki-radical-ninja--logo-ae0332.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kid-niki-radical-ninja--previa-4291fb.png",
+  "descricao": "Neste jogo de ação side-scrolling, Kid Niki deve salvar sua amada Princesa Margo, que foi sequestrada pelo Stone Wizard. Você está equipado com um nunchaku para eliminar todos os lacaios que estiverem em seu caminho. Você também pode encontrar um Sino de Ouro, cujas badaladas derrubarão todos os seus inimigos de longe, um Sino de Prata que criará um escudo de som impenetrável ao seu redor, um mini-Niki que lhe dará vida extra e um mini - princesa que vai te salvar da morte. Existem sete áreas pelas quais você deve passar, cada uma com um chefe no final. Os sete bosses são Death Breath, Spike, Stone Buddha, Horned Witch, Green Grub, Mad Monk, Samurai Guard e Stone Wizard.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-11 Kid Niki - Radical Ninja (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18796,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "73b37144c1f623ada0ed68b3ea8d1352",
+  "_ssMd5_logo": "ae03324179680fc04962636d38e8b9be",
+  "_ssMd5_banner": "dd5d98423e94a3fec836a657f99cdda5",
+  "_ssMd5_previa": "4291fb861c7d426f47c4760a0a315908",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "563fa78b8a91bed5d788117ed9e32e63",
+  "_ssMd5_caixa3d": "02664c9aa0adcf9c70c521dd48f56940"
 }

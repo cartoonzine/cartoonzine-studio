@@ -1,11 +1,34 @@
 {
-  "nome": "1984-11-14 Urban Champion",
+  "nome": "Urban Champion",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201983%20-%201984/1984-11-14%20Urban%20Champion%20(World).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--urban-champion--capa-1e5b63.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--urban-champion--banner-8b928c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--urban-champion--logo-071ab1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--urban-champion--previa-d2abe7.png",
+  "descricao": "Dois personagens rivais se encontram um dia nas ruas da cidade e organizam uma briga. Ambos os personagens começam no meio com dois blocos de cada lado, levando a um bueiro aberto. A primeira pessoa a bater no outro no bueiro aberto é o vencedor. Somente socos são permitidos, embora obstáculos como vasos de flores em queda possam ocorrer e dê a um jogador a vantagem. Além disso, todos devem parecer inocentes se a polícia passar.\n\nEste é um jogo de luta muito cedo e simplista. Como mencionado, cada jogador só pode dar um soco no outro, tentando derrubá-lo da tela e em direção a uma das valetas.",
+  "ano": 1986,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Mundial",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1984-11-14 Urban Champion (World).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1648,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "1e5b63c362bc42123b953ad9ccfa0c10",
+  "_ssMd5_logo": "071ab1ec9f1582832e6ef9440b0cf70c",
+  "_ssMd5_previa": "d2abe75a0c988dd443bed4e12005149a",
+  "_ssMd5_banner": "8b928cb1b732a90f7d6fc3bd2151c448",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "068f62dcdad412909b9193296a1325d0",
+  "_ssMd5_caixa3d": "760f1da9f8b5f266306c269bcadc2f01"
 }

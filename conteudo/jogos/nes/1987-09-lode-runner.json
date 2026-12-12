@@ -1,12 +1,35 @@
 {
-  "nome": "1987-09 Lode Runner",
+  "nome": "Lode Runner",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-09%20Lode%20Runner%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lode-runner--capa-7150f9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lode-runner--banner-27506c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lode-runner--logo-f5edef.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lode-runner--previa-b284af.png",
+  "descricao": "O Império Bungeling roubou uma enorme quantidade de ouro de seus legítimos proprietários, e sua missão é infiltrar-se no tesouro e recapturá-lo. Isso implica progredir através de 150 telas de plataformas, escadas e cordas.\r\n\r\nO Império enviou guardas robóticos para proteger o ouro, e o contato com qualquer um deles custará uma vida. Seu método de escapar deles é pressionar o fogo para cavar um buraco em sua linha de movimento, fazendo com que caiam brevemente, permitindo que você se mova pelo espaço com segurança. Depois que todo o ouro tiver sido coletado, uma escada permitindo que você passe para a próxima tela é adicionada. A conclusão dessas telas geralmente requer planejamento e precisão.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-09 Lode Runner (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1544,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "7150f9fa296aa68349d5e2588e80f774",
+  "_ssMd5_logo": "f5edef6515148311fbccac507fce988d",
+  "_ssMd5_banner": "27506cda672902e6972019f3377fd7af",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "b284af9cf23b6d361db02bf6994b11b8",
+  "_ssMd5_cartucho": "0c51851f57cfcc172213f15c1a7e498f",
+  "_ssMd5_caixa3d": "2c19126ec3b73085c9d3edd78c013373"
 }

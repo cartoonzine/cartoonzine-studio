@@ -1,10 +1,33 @@
 {
-  "nome": "1989-09 P.O.W. - Prisoners of War",
+  "nome": "P.O.W. : Prisoners of War",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-09%20P.O.W.%20-%20Prisoners%20of%20War%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--p-o-w-prisoners-of-war--capa-ec4e76.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--p-o-w-prisoners-of-war--banner-5c812d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--p-o-w-prisoners-of-war--logo-9f25a4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--p-o-w-prisoners-of-war--previa-770437.png",
+  "descricao": "O inimigo é imparável. Eles mantêm guarda vigilante nas linhas de frente! A única maneira de derrotá-los é ficar atrás das linhas. Mas como? Ao permitir que um soldado seja capturado, talvez ele possa escapar e derrotar sozinho as forças inimigas em seu caminho.\n\nEm P.O.W., o jogador é um soldado que foi preso em um campo de Prisioneiros de Guerra e deve escapar. Para conseguir isso, ele deve derrotar uma variedade de inimigos. Os inimigos vão atacar você corpo a corpo, com facas, armas e helicópteros. Os inimigos do chefe protegerão o final de cada nível.\n\nPara revidar, você pode usar mão-a-mão e pegar power-ups de armas, encontrados no chão, em salas ou derrubados por inimigos. Essas armas incluem uma faca, que pode ser usada para esfaquear ou ser lançada, armas e granadas.",
+  "ano": 1989,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-09 P.O.W. - Prisoners of War (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1806,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ec4e76e05884d77728ea84d271736dce",
+  "_ssMd5_logo": "9f25a4f586b425ead2f05789696e2330",
+  "_ssMd5_banner": "5c812d30d33d3e8989b8ff9036f05eab",
+  "_ssMd5_previa": "77043710fc2a9759d1bf248ec131d394",
+  "_ssMd5_cartucho": "eb824ec539e173872a5fba9ae8cdd0ba",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_caixa3d": "f9357fcabe20ab5f5244f788f85d5ac2"
 }

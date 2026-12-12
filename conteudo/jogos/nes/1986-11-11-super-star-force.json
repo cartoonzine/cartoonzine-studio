@@ -1,15 +1,35 @@
 {
-  "nome": "1986-11-11 Super Star Force",
+  "nome": "Super Star Force - Jikuureki No Himitsu",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-11-11%20Super%20Star%20Force%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-star-force-jikuureki-no-himitsu--capa-6b3baa.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-star-force-jikuureki-no-himitsu--banner-e03268.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-star-force-jikuureki-no-himitsu--logo-18cdce.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-star-force-jikuureki-no-himitsu--previa-9a5224.png",
+  "descricao": "Na dimensão Almanaque, o ano de 2010 trouxe a destruição final do planeta maligno Gordess pelo patrulheiro espacial Estrela Final. No entanto, isso não encerra o que aconteceu no passado e como o planeta Gordess passou a existir. Portanto, agora cabe ao Comandante Ralph viajar no tempo por seis períodos distintos no patrulheiro espacial Neo Final Star e finalmente descobrir o que exatamente causou a existência de Gordess.",
+  "ano": 1986,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-11-11 Super Star Force (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 71533,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "6b3baad74b5493a38159769592185d31",
+  "_ssMd5_logo": "18cdce6c586fbe8f72b43ff444e64376",
+  "_ssMd5_previa": "9a5224ed44f12cd34d68a53322166232",
+  "_ssMd5_banner": "e0326893fb2fc03761c096ab77074130",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "7cd757115eca6b53a58637cabed6f0ba",
+  "_ssMd5_caixa3d": "65fca2fc3b70109a662e73c614ab5074"
 }

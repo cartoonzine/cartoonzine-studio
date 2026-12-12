@@ -1,11 +1,34 @@
 {
-  "nome": "1984-11-02 F-1 Race",
+  "nome": "F1 Race",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201983%20-%201984/1984-11-02%20F-1%20Race%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--f1-race--capa-5bff58.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--f1-race--banner-977903.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--f1-race--logo-e44586.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--f1-race--previa-1c8493.png",
+  "descricao": "Neste jogo, o jogador assume o controle de um carro de F1. O jogador pode correr com o veículo em um dos três níveis de habilidade diferentes. Cada nível de habilidade contém cinco pistas diferentes para o jogador correr. Em cada uma dessas faixas, o jogador deve completar 2 voltas antes que um cronômetro de contagem regressiva expire. O jogador também deve tentar não colidir com outros pilotos e obstáculos nas laterais da estrada. O veículo tem uma transmissão manual, então o jogador precisa alternar entre marchas baixa e alta durante a corrida.",
+  "ano": 1984,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1984-11-02 F-1 Race (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1742,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "5bff58272e803b3cf7d5210d9eb65ee0",
+  "_ssMd5_logo": "e445869d126fe1bec0cfb2150c11300a",
+  "_ssMd5_banner": "977903eabb123a9383f3cf785a20d436",
+  "_ssMd5_previa": "1c849352ecdc04b4ff5500c403f9dfb2",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "010202a85fc614d34e58511805aa2c7a",
+  "_ssMd5_caixa3d": "c114431552240be75a2b153e02ce5530"
 }

@@ -1,13 +1,34 @@
 {
-  "nome": "1988-02 R.C. Pro-Am",
+  "nome": "R.C. Pro-Am",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-02%20R.C.%20Pro-Am%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--r-c-pro-am--capa-6c6e82.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--r-c-pro-am--banner-a7f38c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--r-c-pro-am--logo-361913.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--r-c-pro-am--previa-d09b73.png",
+  "descricao": "Guie seu carro controlado por rádio para a vitória neste jogo de corrida. Você tem que vencer seus 3 oponentes em 32 pistas, evitando obstáculos como poças de água e óleo e coletando itens de bônus como melhores motores e pneus. Você também pode coletar uma variedade de armas para explodir seus oponentes.",
+  "ano": 1988,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-02 R.C. Pro-Am (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1452,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "6c6e823b9406c3c3547e43c66b959f30",
+  "_ssMd5_logo": "3619135b683b1947011da4448cfc509e",
+  "_ssMd5_banner": "a7f38c2087eda9d465a3b2b738416d03",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "d09b73df258c8c299330f20ceaf2c7a2",
+  "_ssMd5_cartucho": "95419215823c0b99d00140c867e1fca4",
+  "_ssMd5_caixa3d": "e684c4e6aa4cf13c189a26b4f31489d0"
 }

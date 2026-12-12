@@ -1,10 +1,34 @@
 {
-  "nome": "1989-11 Tetris",
+  "nome": "Tetris",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-11%20Tetris%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tetris--capa-2b7654.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tetris--banner-4e2149.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tetris--logo-b27101.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tetris--previa-a3ec57.png",
+  "descricao": "Esta versão do Tetris é uma das muitas conversões do famoso jogo de empilhamento de blocos, bem como a versão mais conhecida (mas não a única) no primeiro console doméstico da Nintendo. O objetivo é colocar peças compostas de quatro peças em um poço de dez por vinte, organizando-as em fileiras completas, que desaparecem. À medida que as linhas são limpas, o ritmo do jogo aumenta e o jogo termina se a pilha chegar ao topo do poço.",
+  "ano": 1989,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Queda"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-11 Tetris (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1291,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "2b76545b72206a203ffc1e021ecc635a",
+  "_ssMd5_logo": "b271015b3277ade92d59972a52c1df69",
+  "_ssMd5_previa": "a3ec573a93b2c1de75022330b5b390f6",
+  "_ssMd5_banner": "4e2149d6cee9a047eb6b8023e1626a1b",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "f7e38dae992ae655aa00badcc7501089",
+  "_ssMd5_caixa3d": "9ce44aab9254b049bcfbb3f38ef6728e"
 }

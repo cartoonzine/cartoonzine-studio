@@ -1,11 +1,35 @@
 {
-  "nome": "1985-02-15 Galaga - Demons of Death",
+  "nome": "Galaga : Demons of Death",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-02-15%20Galaga%20-%20Demons%20of%20Death%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--galaga-demons-of-death--capa-289fa7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--galaga-demons-of-death--banner-725b38.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--galaga-demons-of-death--logo-ad584f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--galaga-demons-of-death--previa-0836f7.png",
+  "descricao": "Galaga é um jogo de arcade vertical da Namco. Você controla um caça espacial na parte inferior da tela, rolando para a esquerda e para a direita, a fim de evitar bombas e ataques kamikaze de invasores alienígenas - e disparar seus próprios mísseis para revidar!\r\n\r\nHá um número infinito de estágios para avançar. Cada terceiro nível é um &quot;estágio de desafio&quot;, no qual você tem a chance de atirar no maior número possível de alienígenas e acumular pontos de bônus.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-02-15 Galaga - Demons of Death (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1531,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "289fa7099d48a5120a5f4005630f455c",
+  "_ssMd5_logo": "ad584f29b22670c213faee791d1e6e3d",
+  "_ssMd5_banner": "725b3874518f9386869ce579c2d71fb2",
+  "_ssMd5_previa": "0836f7939a639bd506ab84e198dcb29a",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "9c0afdffaef2a9b77cd007b182ac3a14",
+  "_ssMd5_caixa3d": "b5f26dadbb52211c1df3922e98d3cd28"
 }

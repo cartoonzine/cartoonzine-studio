@@ -1,11 +1,35 @@
 {
-  "nome": "1985-04-04 Formation Z",
+  "nome": "Formation Z",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-04-04%20Formation%20Z%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--formation-z--capa-cf1572.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--formation-z--banner-a813fd.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--formation-z--logo-1d7f9b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--formation-z--previa-d73543.png",
+  "descricao": "Formation Z é um jogo eletrônico lançado inicialmente para arcades em 1984 pela Jaleco, foi convertido para MSX e NES em 1985. Tendo lugar no ano de 2701, o jogador controla um robô que pode se transformar em um lutador de aéreo em uma missão para parar uma super-arma alienígena chegar à Terra.\r\nO jogador compete em uma maratona de rolagem horizontal contínua em toda a terra, mar, ar e espaço exterior. Você pode segurar o botão de fogo para uma explosão de fogo carregado, que é especialmente essencial para derrotar os chefes.\r\nO jogador pode segurar o botão Jump para se transformar entre um Robô Móvel ou um Aero Fighter. Algumas seções têm confrontos no solo e no ar; outros insistem em batalhas aéreas. Seu tempo no Aero Fighter é limitado por sua necessidade de combustível.",
+  "ano": 1985,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-04-04 Formation Z (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18675,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "cf1572771039d18b9d9eef13c1e3d225",
+  "_ssMd5_logo": "1d7f9b67a318401076163cabc9b8ba76",
+  "_ssMd5_banner": "a813fd10635c4cb28fc97a27870a9325",
+  "_ssMd5_previa": "d73543323f374728beef55cf63b166e1",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "192c4b406bc1f881e20fc3edb574da28",
+  "_ssMd5_caixa3d": "ea226135cdc6606ae9502976a90388e0"
 }

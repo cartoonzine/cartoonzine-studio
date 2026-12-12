@@ -1,15 +1,34 @@
 {
-  "nome": "1986-06 Popeye",
+  "nome": "Popeye",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201985%20-%201986/1986-06%20Popeye%20(World).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--popeye--capa-e6020a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--popeye--banner-76fd35.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--popeye--logo-f7e4f6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--popeye--previa-274e51.png",
+  "descricao": "Popeye é uma conversão do jogo de ação / plataforma de arcade. Como Popeye, você está tentando conquistar o amor de Olive Oyl! Ela está no topo da tela soltando sinais de seu amor, e você precisa coletá-los antes que eles atinjam o chão. Depois de coletar o número necessário de itens, você pode passar para o próximo nível mais difícil. Existem muitos obstáculos tentando impedi-lo de concluir sua tarefa! Brutus vagueia pela tela e está constantemente tentando pegá-lo. Se você coletar uma lata de espinafre, pode nocauteá-lo temporariamente, caso contrário, Brutus o nocauteará. Outros objetos, como garrafas ou pássaros, também estão voando pela tela e farão com que você perca uma de suas vidas se for atingido. Cada nível apresenta um layout diferente de plataformas e escadas, e você terá que coletar itens diferentes à medida que flutuam em direção à parte inferior da tela!",
+  "ano": 1986,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Mundial",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-06 Popeye (World).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1569,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "e6020ab292359443cd452e70bb85db03",
+  "_ssMd5_logo": "f7e4f6ceb9239ba083467b789c94972b",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "76fd35f54b9af5f1dd4bafbd67339e52",
+  "_ssMd5_previa": "274e51239755b941232abf6a04cc3e06",
+  "_ssMd5_cartucho": "3b0572279cf0dde2f6e85ef5d64226cb",
+  "_ssMd5_caixa3d": "0ad3778ac501888f669793b9ccccbe69"
 }

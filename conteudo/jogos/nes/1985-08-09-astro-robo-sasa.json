@@ -1,11 +1,34 @@
 {
-  "nome": "1985-08-09 Astro Robo Sasa",
+  "nome": "Astro Robo Sasa",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-08-09%20Astro%20Robo%20Sasa%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--astro-robo-sasa--capa-d99858.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--astro-robo-sasa--banner-5d75d0.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--astro-robo-sasa--logo-c25511.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--astro-robo-sasa--previa-a20ff8.png",
+  "descricao": "Astro Robo SASA é um jogo de ação onde você joga como um robô a jato. Você tem que estourar balões atirando neles. A dificuldade é que seu personagem é lançado na direção oposta aos seus tiros.",
+  "ano": 1985,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-08-09 Astro Robo Sasa (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18574,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "d998585a418799d3a3260106eb5e41da",
+  "_ssMd5_logo": "c25511a5c1ee149ae9d2294bc48ed733",
+  "_ssMd5_banner": "5d75d05093f134bddd153f3ba6e71c7d",
+  "_ssMd5_previa": "a20ff8d33c75b61de468ed6b8628a7b6",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "4d669dccf7d0ecfec674f05e4dde5f39",
+  "_ssMd5_caixa3d": "7e189024abd1f8d290167fc83c72d6f6"
 }

@@ -1,13 +1,34 @@
 {
-  "nome": "1988-01 Renegade",
+  "nome": "Renegade",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-01%20Renegade%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--renegade--capa-8e9209.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--renegade--banner-93a8a9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--renegade--logo-f85253.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--renegade--previa-e685bf.png",
+  "descricao": "Esta é a conversão do beat 'em up de Taito, que mais tarde produziu sequências não oficiais Target: Renegade e Renegade III: The Final Chapter. O jogo se passa nas ruas do Brooklyn, onde você deve se aventurar para conhecer sua namorada e depois resgatá-la de seus seqüestradores. Isso é dividido em cinco níveis, levando você pelo metrô e pelas docas, além de algumas ruas inóspitas. Uma grande variedade de movimentos agressivos são oferecidos, incluindo cabeçadas, chutes, socos e chutes voadores. Grande parte da violência do jogo é retratada de maneira bastante explícita, com um elemento de tentativa de humor ao longo do caminho.",
+  "ano": 1988,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-01 Renegade (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1419,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "8e92098ef7bde6e069cabfdda571a16a",
+  "_ssMd5_logo": "f85253518fbbeee2e3ff0c1d989b2660",
+  "_ssMd5_previa": "e685bf06cf7ef6ffd4174b7baa3612f4",
+  "_ssMd5_banner": "93a8a99155841728be3f1c615bc4edd9",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "d5c58ea36a4872a2cdb2f338bfd6b272",
+  "_ssMd5_caixa3d": "f2a30dcd6dd53cc244c6ba44c9b2a74c"
 }

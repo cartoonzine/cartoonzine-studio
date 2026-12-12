@@ -1,15 +1,35 @@
 {
-  "nome": "1986-09-25 Space Hunter",
+  "nome": "Space Hunter",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-09-25%20Space%20Hunter%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--space-hunter--capa-88b2fc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--space-hunter--banner-cbfd4b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--space-hunter--logo-15aa6b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--space-hunter--previa-7a49d0.png",
+  "descricao": "Space Hunter é um jogo de ação da Namco. No ano 2199 DC e após uma guerra nuclear devastadora, toda a humanidade depende de ciborgues e robôs para sobreviver. Mas um grupo de ciborgues agora está liderando uma revolta contra seus mestres e a Terra está sob bombardeio extremamente pesado do espaço. Uma ciborgue de 16 anos chamada Altiana é enviada para erradicar a ameaça - ela está em uma missão para explorar seis planetas labirínticos e derrotar seus guardiões ferozes, um por um, a fim de desbloquear e acessar o último e sétimo nível, a fortaleza espacial inimiga. Todos os seis planetas podem ser acessados ​​desde o início do jogo e cada um é composto por uma grande grade de telas interconectadas.",
+  "ano": 1985,
+  "generos": [
+    "Ação",
+    "Ação / Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-09-25 Space Hunter (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 71515,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "88b2fcb3830189cc46212a02223b3883",
+  "_ssMd5_logo": "15aa6b09cc13487aa6350d9622291a42",
+  "_ssMd5_banner": "cbfd4b0bb3a61850645cf2be0494d5ca",
+  "_ssMd5_previa": "7a49d0054ffca073a7697283eddce726",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "f2b522d58af66f0413da8754cf803b67",
+  "_ssMd5_caixa3d": "4eaacfffac2e24d6c55afe35bcdaa800"
 }

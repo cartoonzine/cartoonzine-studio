@@ -1,11 +1,34 @@
 {
-  "nome": "1985-11-21 Pac-Land",
+  "nome": "Pac-Land",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-11-21%20Pac-Land%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--pac-land--capa-f7453a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--pac-land--banner-29b430.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--pac-land--logo-04d378.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--pac-land--previa-51a6b5.png",
+  "descricao": "Pac-Land é um jogo para 1-2 jogadores, com rolagem lateral, com uma sensação de desenho animado. Agora equipada com braços, rosto e pernas, Pac deve guiar uma fada de volta para sua casa na Terra das Fadas, mas essa tarefa não será fácil porque Inky, Blinky, Pinky, Clyde e Sue perseguirão Pac-Man enquanto ele viaja através dela. Pac-Land. Quando ele finalmente transporta a fada de volta para sua casa, Pac recebe alguns sapatos mágicos, que o ajudarão a chegar à sua própria casa, onde será recebido por sua família: Sra. Pac-Man, Baby Pac-Man, Chomp Chomp e Sourpuss.",
+  "ano": 1985,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-11-21 Pac-Land (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1439,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "f7453acf8249d04726ee8d1cc2c3031d",
+  "_ssMd5_logo": "04d378c7ba1fb891075524bfc47666ec",
+  "_ssMd5_banner": "29b430f0acf91bfecb2316ab97ab62cf",
+  "_ssMd5_previa": "51a6b5482631416d9baa9113420afeea",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "8d87d4d25c2b42f8b864da46595cad0f",
+  "_ssMd5_caixa3d": "00e799cd7d35af74c0c416fdc7aadde1"
 }

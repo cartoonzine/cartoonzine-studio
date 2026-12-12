@@ -1,11 +1,34 @@
 {
-  "nome": "1985-07-12 Warpman",
+  "nome": "Warpman",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-07-12%20Warpman%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--warpman--capa-ff7dfb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--warpman--banner-ed79c0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--warpman--logo-5cf782.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--warpman--previa-1abcfe.png",
+  "descricao": "This game is an updated version of Warp Warp. Players once again take control of the monster fighter as he does battle with various types of enemy Beroberos.\r\n\r\nThe game features two types of gameplay. First, players start out in the Space World. Players control the monster fighter from a top down perspective. The player is equipped with a weapon that can be used to fire at the enemy monsters. The monster fighter can only walk in the four cardinal directions and thus only fire straight forward in whatever direction he is currently facing. The objective is to eliminate all the enemy monsters from the playfield to clear a level. Also, eliminating three monsters of the same type and color in a row, will cause a special monster to appear which can be shot for bonus points. Sometimes these special monsters will carry one letter of the word EXTRA. Collecting all five letters of that word will give the player an extra life.",
+  "ano": 1985,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-07-12 Warpman (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 71565,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ff7dfb74e3f729d357489f900cd2bdc9",
+  "_ssMd5_logo": "5cf782b61c3f577bf6f02f7402771fd9",
+  "_ssMd5_banner": "ed79c0d31ac8f5b46b57402aa9a7a701",
+  "_ssMd5_previa": "1abcfe52f2488986b12af1eb746e49ac",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "28bcccac8a32c6e907c5f1288c46f18d",
+  "_ssMd5_caixa3d": "f49464e573412d5ed04896a90950f1ae"
 }

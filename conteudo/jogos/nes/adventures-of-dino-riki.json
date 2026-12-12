@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Adventures%20of%20Dino%20Riki%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Hudson%20Soft/Adventures%20of%20Dino%20Riki%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--adventures-of-dino-riki--capa-a685b0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--adventures-of-dino-riki--banner-7f1415.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--adventures-of-dino-riki--logo-69dac2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--adventures-of-dino-riki--previa-b74c48.png",
+  "descricao": "Em algum lugar na terra dos dinossauros, um herói conhecido como Dino-Riki parte para a batalha contra os animais dos tempos antigos e prova o direito do homem à sobrevivência entre a evolução. Você controla o Dino-Riki de uma perspectiva de cima para baixo enquanto a tela rola em direção ao topo. Dino Riki deve atirar nos inimigos em seu caminho, além de saltar sobre fossas e evitar obstáculos. Suas chances aumentam quando ele recebe reforços de armas, como bolas de fogo ou bumerangues. Asas de Anjo também ajudam e deixam Dino Riki voar acima do solo. No final de cada nível, Dino-Riki enfrenta uma criatura chefe.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Adventures of Dino Riki (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1627,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "a685b0a650d64030dcab481662c497e3",
+  "_ssMd5_logo": "69dac20a8e570639f3ac58f494f99e35",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "b74c4817b1e2564c7ab524fd12e5a1d5",
+  "_ssMd5_banner": "7f14159c1de4c391d52582abb474f851",
+  "_ssMd5_cartucho": "961873a0cd85ba87a8afaad0f6aea414",
+  "_ssMd5_caixa3d": "5c69c2cc0dba4fbf2dc5be6ce640fead"
 }

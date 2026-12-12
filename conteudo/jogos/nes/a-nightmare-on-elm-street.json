@@ -9,8 +9,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Nightmare%20on%20Elm%20Street%2C%20A%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%20Multitap%20(1-4%20Player)/Nightmare%20on%20Elm%20Street%2C%20A%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--a-nightmare-on-elm-street--capa-1afb5a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--a-nightmare-on-elm-street--banner-4e37db.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--a-nightmare-on-elm-street--logo-1f650c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--a-nightmare-on-elm-street--previa-ea6276.png",
+  "descricao": "Pesadelo tem dois mundos. No &quot;mundo real&quot; de cor vermelha, os jogadores lutam com cobras e aranhas enquanto navegam nos desafios padrão da plataforma. Os jogadores aqui têm um &quot;medidor de sono&quot; que se esgota a cada golpe atingido. Se o medidor de sono do jogador ficar vazio, o jogo transita para o &quot;mundo dos sonhos&quot; de cor azul, onde os inimigos assumem a aparência de esqueletos e fantasmas. Um temporizador invisível também inicia, contando até Freddy aparecer e força o jogador a uma breve batalha contra o chefe. O medidor de sono se torna um medidor de vida padrão no mundo dos sonhos e deduz uma vida do jogador, se drenado.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Nightmare on Elm Street, A (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1350,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "1afb5a900bef3739eb7bd6bd7ecfa0f9",
+  "_ssMd5_logo": "1f650c469d7babf39fd1d58e48b0b1ae",
+  "_ssMd5_banner": "4e37dbfc5bfe53e64354360aecd9d0e5",
+  "_ssMd5_previa": "ea6276f27f5ed1de7ada5648c1a89f69",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "0353573a77ddbaf75b2bceffee629f5f",
+  "_ssMd5_caixa3d": "fd925d3363a3ae3ad2200b4103cdb2af"
 }

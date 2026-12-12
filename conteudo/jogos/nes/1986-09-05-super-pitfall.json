@@ -1,15 +1,34 @@
 {
-  "nome": "1986-09-05 Super Pitfall",
+  "nome": "Super Pitfall",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-09-05%20Super%20Pitfall%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-pitfall--capa-6f2eff.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-pitfall--banner-7ed8bf.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-pitfall--logo-78e2cb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-pitfall--previa-fe93b1.jpg",
+  "descricao": "Pitfall Harry volta a se aventurar nesta sequência “Super” de Pitfall! e Pitfall II: Cavernas Perdidas. A missão de Harry: recuperar o famoso Raj Diamond, e também resgatar sua sobrinha Rhonda e seu leal companheiro, Quickclaw.\n\nAgora armado com uma arma, Harry deve navegar por cerca de 270 telas de plataformas de ação de 8 bits. Itens valiosos serão coletados ao longo do caminho para ajudar sua missão, mas cuidado: os perigos também são abundantes, de cobras e aranhas a pedras que caem e lava fervente!",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-09-05 Super Pitfall (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1778,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "6f2efff408b58e6d21fddac1aba5cf65",
+  "_ssMd5_logo": "78e2cb8c7e2ee70ea54f23fbb78d9b0a",
+  "_ssMd5_banner": "7ed8bfe7c38d067c6762484725530510",
+  "_ssMd5_previa": "fe93b174fa80ad214bc56e403db7fcbf",
+  "_ssMd5_cartucho": "633d992936e3327f7c1f5aeb6d93f94d",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_caixa3d": "d93ec5e68a893025a7f641ac09dfb2d5"
 }

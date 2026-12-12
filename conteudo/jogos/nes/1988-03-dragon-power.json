@@ -1,13 +1,34 @@
 {
-  "nome": "1988-03 Dragon Power",
+  "nome": "Dragon Power",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-03%20Dragon%20Power%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dragon-power--capa-dfcf26.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dragon-power--banner-dae9fe.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dragon-power--logo-9ef1ba.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dragon-power--previa-5d0d6e.png",
+  "descricao": "Dragon Ball - Shen Long no Nazo do Nes é um jogo de aventura / ação no qual você interpreta o jovem Son Goku acompanhado por Bulma em busca das sete esferas do dragão. O trama nos leva mais ou menos o cenário original através de dez níveis intercalados com batalhas com chefes. O jogo é dividido em duas partes, após seis níveis, uma segunda missão começa.",
+  "ano": 1988,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-03 Dragon Power (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1283,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "dfcf268d13b3adc26291301cdf867053",
+  "_ssMd5_logo": "9ef1ba8f2995d0f2f332552294298a01",
+  "_ssMd5_banner": "dae9fe047dbe20451d10b5dc18578bfc",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "5d0d6edf1afa1b392b26cee9caef5ea6",
+  "_ssMd5_cartucho": "cfc3d47e5b3786d082bc313e688862a5",
+  "_ssMd5_caixa3d": "db1b8dceb512137cfe7f55861d8acd37"
 }

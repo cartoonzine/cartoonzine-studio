@@ -1,15 +1,35 @@
 {
-  "nome": "1986-04-18 Dig Dug",
+  "nome": "Dig Dug",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-04-18%20Dig%20Dug%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dig-dug--capa-88f42e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dig-dug--banner-3b783c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dig-dug--logo-4a55be.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dig-dug--previa-cea485.png",
+  "descricao": "Dig Dug é um jogo arcade de 1-2 jogadores em que você tem que usar sua pá para cavar o seu caminho através da terra. Existem dois monstros, chamados Pooka e Fygar, que vão perseguir você continuamente e tentar atrapalhar seu trabalho. A única arma que você carrega é uma bomba de ar, que você pode usar para inflar os monstros até explodirem. (Se você começar a inflar, mas pare de fazê-lo, os monstros voltarão ao seu normal.) Além disso, rochas estão espalhadas por todo o cenário e você pode usá-las para esmagá-los. Se os monstros não te virem por algum tempo, eles eventualmente serão transformados em fantasmas, que podem andar pela livremente. Nesse estado eles são invencíveis e não podem ser mortos. De tempos em tempos, vegetais aparecerão no centro, e você poderá coletá-los por pontos.",
+  "ano": 1985,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-04-18 Dig Dug (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1642,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "88f42ebfdff2fb4883d234a075e9ef4f",
+  "_ssMd5_logo": "4a55be4021589cd95969cd03cfbb3232",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "3b783c48aa36732474f7728da6da2f2e",
+  "_ssMd5_previa": "cea4851eb17a8b5a5ea76119a15a6169",
+  "_ssMd5_cartucho": "78a17c28ab1dc5368f47d2c480356244",
+  "_ssMd5_caixa3d": "eb78bc1707630ac0a686a5b2074f74d2"
 }

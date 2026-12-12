@@ -1,11 +1,34 @@
 {
-  "nome": "1985-09-27 City Connection",
+  "nome": "City Connection",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-09-27%20City%20Connection%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--city-connection--capa-122281.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--city-connection--banner-35beba.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--city-connection--logo-065a86.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--city-connection--previa-65d2a4.png",
+  "descricao": "Com base no sucesso do fliperama, você deve dirigir pelas estradas, pintando-as de uma cor diferente. Quando você tiver todas as estradas pintadas, você passa para o próximo nível. Policiais são frequentes ao longo das estradas, mas latas de óleo irão detê-los rapidamente. Evite gatos e espinhos e colete balões para deformar a níveis mais avançados.",
+  "ano": 1988,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-09-27 City Connection (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1956,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "122281b12719dbf4a1411b50fc164aac",
+  "_ssMd5_logo": "065a86c9bc96c0c28df1aba4efa5c21b",
+  "_ssMd5_banner": "35bebac002786050b39ae4ddd474e56d",
+  "_ssMd5_previa": "65d2a49cd001a7dddee82ac43bee1f69",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "b72b83282ac9c28715bc46a301a1ebe7",
+  "_ssMd5_caixa3d": "66e139bb8f3672ad306221aac2c8a261"
 }

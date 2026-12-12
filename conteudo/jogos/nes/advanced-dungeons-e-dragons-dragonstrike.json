@@ -1,10 +1,33 @@
 {
-  "nome": "Advanced Dungeons & Dragons - DragonStrike",
+  "nome": "Advanced Dungeons & Dragons : DragonStrike",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Advanced%20Dungeons%20%26%20Dragons%20-%20DragonStrike%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--advanced-dungeons-e-dragons-dragonstrike--capa-84c5b5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--advanced-dungeons-e-dragons-dragonstrike--banner-063455.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--advanced-dungeons-e-dragons-dragonstrike--logo-50cc0a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--advanced-dungeons-e-dragons-dragonstrike--previa-bbd8b4.png",
+  "descricao": "Ao contrário do seu homônimo em computadores, esta versão do DragonStrike é um jogo de ação direta com uma perspectiva de cima para baixo. Situado durante a Guerra da Lança no mundo Dragonlance de Krynn, o jogador controla dragões em missões contra as forças do mal.\r\n\r\nNo início do jogo, um dos três dragões pode ser selecionado (Bronze, Prata e Ouro), cada um com atributos diferentes em velocidade e armadura e dois ataques respiratórios diferentes. Em cada uma das mais de 12 missões, vários objetivos devem ser cumpridos: dragões inimigos devem ser caçados, navios afundados e fortalezas destruídas. O dragão pode mudar entre altitudes baixas e altas para evitar obstáculos e fogo inimigo e atacar certos tipos de inimigos: tropas terrestres só podem ser destruídas a partir da altitude mais baixa, dragões somente na altitude. Dragões inimigos mortos deixam power-ups que garantem proteção temporária, velocidade ou deixam o dragão recuperar a saúde. Algumas das missões incluem batalhas contra chefes grandes inimigos como um kraken gigante ou um poderoso bruxo das trevas.",
+  "ano": 1992,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Advanced Dungeons & Dragons - DragonStrike (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1692,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "84c5b53f43e6aac37701648fc8b71dab",
+  "_ssMd5_logo": "50cc0a5683fdd113da75a1d6f695fe26",
+  "_ssMd5_previa": "bbd8b4933e01b865103c754f26f46e40",
+  "_ssMd5_banner": "06345520e0506a3ddf04c5c8f06e7ad0",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "72e56cf7f252797a1235fbf0f45dbd9a",
+  "_ssMd5_caixa3d": "69f7a5cc52351f889f55ff392f15a40d"
 }

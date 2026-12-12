@@ -1,12 +1,35 @@
 {
-  "nome": "1987-09 Sky Kid",
+  "nome": "Sky Kid",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-09%20Sky%20Kid%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-kid--capa-47f298.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-kid--banner-38bee1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-kid--logo-4e2198.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-kid--previa-42723c.jpg",
+  "descricao": "Você é o lendário Barão Vermelho, pilotando um avião através de um cenário de rolagem lateral horizontal definido durante a Primeira Guerra Mundial. Para completar uma missão, basta chegar ao ponto de aterrissagem do outro lado sem ser abatido, mas você pode ganhar pontos extras destruindo veículos e aviões inimigos. Para grandes pontos, pegue uma bomba escondida no nível (você será avisado por um som ao se aproximar dela) e solte-a em uma grande estrutura. Se você não conseguir pousar na pista de pouso, ficará sem combustível e tropeçará.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-09 Sky Kid (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1469,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "47f2984bd62fc0ee217cfc68bf776aa4",
+  "_ssMd5_logo": "4e2198a132a57193b50b7159c7614840",
+  "_ssMd5_previa": "42723cd88132641266f1ad24bf0791de",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "38bee12cf9b0603233cab30ffc099d9f",
+  "_ssMd5_cartucho": "a63704f0174969ef8e36bcc17071a611",
+  "_ssMd5_caixa3d": "43cd900d59a2af3854fc8d549e5f5ed0"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "1989-03 Kung-Fu Heroes",
+  "nome": "Kung-Fu Heroes",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-03%20Kung-Fu%20Heroes%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kung-fu-heroes--capa-cf7a30.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kung-fu-heroes--banner-84afee.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kung-fu-heroes--logo-776b2f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kung-fu-heroes--previa-fde339.png",
+  "descricao": "Os mestres de Kung-Fu Jacky e Lee (Lee e Loo na versão arcade) retornam ao seu reino de uma longa viagem. Eles descobrem que na sua ausência, a princesa Min-min foi sequestrada e os 10 tesouros do reino roubados. Jacky e Lee devem lutar por oito castelos diferentes para derrotar os monstros e resgatar a princesa.",
+  "ano": 1989,
+  "generos": [
+    "Luta"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-03 Kung-Fu Heroes (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1695,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "cf7a30794e4d3e08d9bb462717acfc42",
+  "_ssMd5_logo": "776b2ff37d4c3aa347e5db67aa2524ac",
+  "_ssMd5_previa": "fde3394fef5b67bf7eaeb12654345c22",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "84afeed40e1a567233ee2a94c6c152e6",
+  "_ssMd5_cartucho": "fc5b200ca9a00a29c6f68f48937bfe4f",
+  "_ssMd5_caixa3d": "e3705c3074837f65ed42701cdc0b064c"
 }

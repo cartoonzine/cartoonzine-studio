@@ -1,15 +1,35 @@
 {
-  "nome": "1986-09-03 ASO - Armored Scrum Object",
+  "nome": "Alpha Mission",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-09-03%20ASO%20-%20Armored%20Scrum%20Object%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alpha-mission--capa-6d3a40.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alpha-mission--banner-ae58b6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alpha-mission--logo-76de46.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alpha-mission--previa-603174.png",
+  "descricao": "Mais além, na galáxia de Tetrenova, foi travada uma guerra que esgotou recursos e até mundos. Os sobreviventes se unem e procuram um novo local para reconstruir. Eles escolhem um planeta aparentemente não desenvolvido, a Terra.\n\nUsando seu navio de defesa 'Syd', você deve destruir as forças invasoras e os alvos terrestres com bombas. Obtenha power-ups para ganhar energia para atualizações de navios que permitem transformar em uma máquina mais poderosa. O jogo em si é um jogo de tiro vertical, movendo-se continuamente em direção ao topo da tela.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-09-03 ASO - Armored Scrum Object (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1508,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "6d3a4021c5508bb4e6e9d310ce57c156",
+  "_ssMd5_logo": "76de46596e2d74699f778340d6cbb760",
+  "_ssMd5_banner": "ae58b6f384593b0fe1c1f821d00dde98",
+  "_ssMd5_previa": "603174df59a644217ddf520069de0756",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "e33c6f7ac8c6dd070c8b5846240e4cf0",
+  "_ssMd5_caixa3d": "a0807018bf2aa20198151eefec52eae7"
 }

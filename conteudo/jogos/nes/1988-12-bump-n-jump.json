@@ -1,10 +1,33 @@
 {
-  "nome": "1988-12 Bump'n'Jump",
+  "nome": "Bump 'n' Jump",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-12%20Bump'n'Jump%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--bump-n-jump--capa-3893d3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--bump-n-jump--banner-cbc822.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--bump-n-jump--logo-c34c45.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--bump-n-jump--previa-064272.png",
+  "descricao": "Bump 'N' Jump é um jogo de corrida e ação, jogado de um ponto de vista de cima para baixo. À medida que você corre pelas estradas traiçoeiras e em constante mudança, os inúmeros carros inimigos tentarão derrubá-lo da estrada. Você precisa certificar-se de bater os carros fora do caminho antes de bater e bater nos lados você mesmo! Seu carro também tem a capacidade de saltar bastante alto, se você tiver velocidade suficiente. Isso é útil para saltar sobre carros inimigos, se houver muitos no caminho, e também deve ser usado para saltar lacunas na estrada e outros obstáculos na estrada. À medida que os níveis progridem, a estrada se torna mais estreita, com mais obstáculos no caminho, e os outros carros aumentam em número e em agressividade.",
+  "ano": 1988,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-12 Bump'n'Jump (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1795,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "3893d332c8ff15091260a9cfcf810286",
+  "_ssMd5_logo": "c34c45e999eb9f41d50726c511e0882c",
+  "_ssMd5_banner": "cbc822eec7fc50c1d022cc04827f9731",
+  "_ssMd5_previa": "0642722374dd5c1eaf9cc013ef4fbc48",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "671e708ccac8863fad1372a00c93e941",
+  "_ssMd5_caixa3d": "313c716dfa3a363af8483b8738797fff"
 }

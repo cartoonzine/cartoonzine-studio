@@ -1,10 +1,34 @@
 {
-  "nome": "1988-12 Xenophobe",
+  "nome": "Xenophobe",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-12%20Xenophobe%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--xenophobe--capa-926a43.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--xenophobe--banner-3c5a28.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--xenophobe--logo-bafad3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--xenophobe--previa-011367.png",
+  "descricao": "Xenos. O próprio nome causa medo no coração de todos os colonos. Uma chamada de socorro é recebida das estações espaciais que orbitam seu mundo natal e, em seguida, o silêncio. Um único navio foge, pilotado por um homem maltratado que conta a história de vagens que eclodem em Xenos que cospe ácido.\r\n\r\nUm pequeno grupo de engenheiros foi enviado para combater a ameaça Xeno antes que ela assuma todas as estações espaciais e, eventualmente, seu mundo natal. Monte seu bando de engenheiros e lute contra os Xenos em cada estação, tentando limpá-lo ou abandoná-lo. Você começa com um laser de edição padrão, mas pode pegar outras armas à medida que as encontrar, incluindo Phasers, Rifles Lightning, armas Poofer e bombas.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-12 Xenophobe (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18782,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_logo": "bafad3da4fce4fe070753bc65e8ea0a4",
+  "_ssMd5_capa": "926a43da38dbe05543dcca1546890f87",
+  "_ssMd5_banner": "3c5a280f4940da1eee0a0560c851b277",
+  "_ssMd5_previa": "0113672161f65c32c117c89044f1c16c",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "8633ee3c6224b8866dba790af148382a",
+  "_ssMd5_caixa3d": "352697a106b37b2d9aa54b740c63cd20"
 }

@@ -1,10 +1,34 @@
 {
-  "nome": "1988-10 Magmax",
+  "nome": "Magmax",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-10%20Magmax%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--magmax--capa-e7a1f7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--magmax--banner-bca119.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--magmax--logo-efeb15.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--magmax--previa-126d48.png",
+  "descricao": "Uma ameaça alienígena atacou os mundos da civilização e devastou seus planetas. No entanto, antes de ser conquistado, um grupo de cientistas conseguiu criar uma última arma e a ocultou no subsolo. O nome da arma é Mag Max e somente ela poderá derrotar os invasores alienígenas. Mag Max, no entanto, está incompleto e, por razões de segurança, suas partes componentes estão espalhadas por todo o país. Através de sua coleção, a força de Mag Max aumenta.\n\nMag Max é um jogo de tiro com rolagem lateral. No início, Mag Max é apenas uma minúscula nave de combate que pode disparar projéteis de baixa potência. Como peças componentes são encontradas; como cabeça, pernas e lança laser, o poder ofensivo de Mag Max aumenta. O acesso ao submundo pode ser concedido através de pequenas crateras escuras na paisagem. Uma vez no submundo, as armas de Mag Max variam um pouco, assim como os inimigos (não há objetos estacionários no subsolo). Incêndio ou contato inimigo em cada um dos componentes destruirá esse componente. O fogo no lutador principal destruirá o Mag Max. No final de cada nível, espera uma criatura chefe.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-10 Magmax (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1803,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "e7a1f772adc3cf978f8507917b8ab900",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "0f78b0bf4f1cd6ef5f1db683bd486ff2",
+  "_ssMd5_previa": "126d4865271e5cf9cb01f7ca365a16ce",
+  "_ssMd5_caixa3d": "9b7d5ed77bdc7af876bfc0178cabb9d3",
+  "_ssMd5_logo": "efeb152e9de4f7a8f35aa952e2329bc9",
+  "_ssMd5_banner": "bca1192000c5ae037fd8193262c87dd9"
 }

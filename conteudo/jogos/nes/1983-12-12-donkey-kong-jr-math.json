@@ -1,14 +1,34 @@
 {
-  "nome": "1983-12-12 Donkey Kong Jr. Math",
+  "nome": "Donkey Kong Jr. Math",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201983%20-%201984/1983-12-12%20Donkey%20Kong%20Jr.%20Math%20(U)%20%5B!%5D.nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/559b7f0bb5a842bcdabbb5f3335aaff1.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/1290b7ac9cd8f98430f4aca228e40a34.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/5361418db9123e67aebc5a9bfee3ccb3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-jr-math--capa-063be3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-jr-math--banner-72560e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-jr-math--logo-858908.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-jr-math--previa-9a6356.png",
+  "descricao": "Um dos primeiros jogos de educação e entretenimento para a NES.\r\n\r\nDonkey Kong oferece a Júnior alguns problemas matemáticos que variam de simples a mais desafiadores. Mova-se para cima e para baixo nas videiras para encontrar as respostas corretas o mais rápido possível.",
+  "ano": 1986,
+  "generos": [
+    "Educacional"
+  ],
+  "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1983-12-12 Donkey Kong Jr. Math (U) [!].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1989,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "063be38ee8930da36a2ef018c4faad27",
+  "_ssMd5_logo": "858908b68705e7e7af349d57e3dcd699",
+  "_ssMd5_banner": "72560e5a37ba06b40a9b04f88a17a2fa",
+  "_ssMd5_previa": "9a6356745efe1b44bb863c82873d1679",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "f674958758b3e60c5f53870ee5ac76c5",
+  "_ssMd5_caixa3d": "4cd756ea6c1dbde6c8a98de3cd4ba327"
 }

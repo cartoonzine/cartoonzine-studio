@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20HAL/Air%20Fortress%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--air-fortress--capa-55147a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--air-fortress--banner-623bc0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--air-fortress--logo-ee53c8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--air-fortress--previa-237b27.png",
+  "descricao": "A Federação de Poderes Intergalácticos está ameaçada por gigantescas naves espaciais da fortaleza que subitamente apareceram e destruíram a civilização próxima. Quando as táticas de defesa convencionais falham, a Federação procura encontrar uma pessoa especialmente selecionada, Hal Bailman, e equipá-lo com um &quot;Navio de Luz&quot; especial. Sua missão será voar pelas defesas das oito fortalezas aéreas conhecidas e atracar na câmara. Então ele deve viajar pela fortaleza apenas com um traje espacial para encontrar e destruir o núcleo central. Uma vez que o núcleo central é destruído, Hal deve encontrar rapidamente o navio de emergência e escapar antes que a fortaleza exploda.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Air Fortress (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1427,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "55147add633007e92489c0c980c43bc2",
+  "_ssMd5_logo": "ee53c8050cea51af955973c7555910ff",
+  "_ssMd5_previa": "237b270fd9b9344a4bcc630b098f4e1d",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "64aad2f3c674cec26ebdbaad371dfb1b",
+  "_ssMd5_banner": "623bc03dda383039b5efa4beb6fec97f",
+  "_ssMd5_caixa3d": "f00d8aab2f4c76016c357a0dc96c7645"
 }

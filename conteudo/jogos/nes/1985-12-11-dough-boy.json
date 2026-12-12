@@ -1,11 +1,35 @@
 {
-  "nome": "1985-12-11 Dough Boy",
+  "nome": "Dough Boy",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-12-11%20Dough%20Boy%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dough-boy--capa-22d8a5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dough-boy--banner-9d9d72.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dough-boy--logo-1c85e1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dough-boy--previa-9c0347.png",
+  "descricao": "O presidente foi sequestrado e atualmente está sendo mantido atrás das linhas inimigas. O jogador assume o controle de um soldado que deve cruzar as linhas inimigas para salvar este prisioneiro de guerra muito importante. O jogo consiste em cinco mapas cronometrados diferentes",
+  "ano": 1985,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-12-11 Dough Boy (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 65499,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "22d8a5ee5282fd2bdaa5c8a81ecc9f88",
+  "_ssMd5_logo": "1c85e13ea54466883f95588bc4270872",
+  "_ssMd5_banner": "9d9d72eed0d7751d9a37a8ff0270178e",
+  "_ssMd5_previa": "9c03475e9576b9a5261a5bf288c7e0bf",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "7dc407fcf109f6cad9dc0559405b15fd",
+  "_ssMd5_caixa3d": "6ac4fbfac525fc5065b6524d6205cf29"
 }

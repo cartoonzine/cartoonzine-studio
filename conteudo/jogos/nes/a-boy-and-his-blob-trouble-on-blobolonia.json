@@ -1,10 +1,33 @@
 {
-  "nome": "A Boy and His Blob - Trouble on Blobolonia",
+  "nome": "David Crane's A Boy and His Blob - Trouble on Blobolonia",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20B/A%20Boy%20and%20His%20Blob%20-%20Trouble%20on%20Blobolonia%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--david-crane-s-a-boy-and-his-blob-trouble-on-blobolonia--capa-403f68.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--david-crane-s-a-boy-and-his-blob-trouble-on-blobolonia--banner-d6e914.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--david-crane-s-a-boy-and-his-blob-trouble-on-blobolonia--logo-782eb7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--david-crane-s-a-boy-and-his-blob-trouble-on-blobolonia--previa-7ca222.png",
+  "descricao": "Blob veio do distante planeta Blobolonia em busca de um garoto da terra para ajudá-lo a salvar seu mundo. Junte-se a ele nesta fantástica aventura em cavernas misteriosas sob a terra, à procura de tesouros. depois viaje para Blobolonia para combater o imperador do mal. Descubra o incrível apetite de Blob por balas de goma e as diferentes transformações que ocorrem com cada sabor. Aprenda a usar essas formas para superar até os obstáculos mais ultrajantes.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "A Boy and His Blob - Trouble on Blobolonia (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1438,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "403f6899a2371ef614eda4f1948c1671",
+  "_ssMd5_logo": "782eb73852cf6211613fdc7fa1613e3d",
+  "_ssMd5_banner": "d6e9149398995c812feabc0bbbcc4468",
+  "_ssMd5_previa": "7ca222088ddf0a12865d0676b3586871",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "a40874efb4244cee6d2a0a2a78761c22",
+  "_ssMd5_caixa3d": "ea981f1e306f89a537ce45695e2f1fd7"
 }

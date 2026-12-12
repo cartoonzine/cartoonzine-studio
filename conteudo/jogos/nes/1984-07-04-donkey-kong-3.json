@@ -1,11 +1,34 @@
 {
-  "nome": "1984-07-04 Donkey Kong 3",
+  "nome": "Donkey Kong 3",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201983%20-%201984/1984-07-04%20Donkey%20Kong%203%20(World).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-3--capa-5d7c60.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-3--banner-a0adce.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-3--logo-63dfe7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong-3--previa-d11c1c.png",
+  "descricao": "Donkey Kong 3 é o terceiro da série Donkey Kong, mudando o formato mais para um jogo de ação do que um jogo de plataforma.\r\n\r\nComo Stanley the Bugman, os jogadores estão posicionados abaixo de Donkey Kong, que tomou controle de uma estufa multi-nível. O objetivo de Stanley é remover Donkey Kong da estufa, mas o grande macaco não está disposto a sair sem lutar.\r\n\r\nDonkey Kong vai agitar duas colméias que estão perto dele para mandar um bando de abelhas para Stanley. Esses insetos, assim como as lagartas que se arrastam pelas vinhas, pretendem destruir as flores abaixo do herói. Stanley deve saltar entre os níveis e usar seu spray para repelir os insetos, e enviar Donkey Kong para a próxima área da estufa.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Mundial",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1984-07-04 Donkey Kong 3 (World).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1377,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "5d7c6096d162a2402c717c455d9c6fd2",
+  "_ssMd5_logo": "63dfe785aa2aa2ed606cef3741c9cd7f",
+  "_ssMd5_banner": "a0adce7199cfc957da7e28a81aa84987",
+  "_ssMd5_previa": "d11c1c3b90050bf1f07fa9374ee6e362",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "68a836bab5583fbcd1c4207bdb90320d",
+  "_ssMd5_caixa3d": "b0352e1f994bac9f9fa2ce6b2a951bc2"
 }

@@ -1,15 +1,35 @@
 {
-  "nome": "1986-04-25 Gradius",
+  "nome": "Gradius",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-04-25%20Gradius%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--gradius--capa-2cbd37.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--gradius--banner-e60b71.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--gradius--logo-4bc084.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--gradius--previa-c87df5.png",
+  "descricao": "O povo de Gradius está com problemas. As bactérias ameobóides lançaram um ataque total contra o planeta, e cabe a você voar para a batalha e salvá-las. Ao longo do caminho, você poderá alimentar sua nave com alta velocidade, campos de força, lasers, mísseis, canhões de feixe duplo e muito mais para ajudá-lo na batalha. Baseado no jogo de arcade, Gradius é um atirador de rolagem lateral. Atirar em certos inimigos deixará um pod de power-up para trás, que pode ser coletado para adicionar mais poder ao seu navio. Cada nível apresenta uma grande variedade de inimigos tentando impedi-lo, com um grande chefe no final. A jogabilidade é para um ou dois jogadores alternados.",
+  "ano": 1986,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-04-25 Gradius (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1339,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "2cbd37ec4ba6a928297594bfa3c706b2",
+  "_ssMd5_logo": "4bc0849aa95f320920d4a887571a2d74",
+  "_ssMd5_previa": "c87df5a453afe0b4f35d5d5720fed1c6",
+  "_ssMd5_cartucho": "6f81a1f2e90b59ece25f6c16efb36269",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "e60b7164f55d2fedcb69ef2a84c8a612",
+  "_ssMd5_caixa3d": "3e83222c01628b64196bc45696f9f226"
 }

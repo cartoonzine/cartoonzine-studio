@@ -1,11 +1,35 @@
 {
-  "nome": "1985-11-08 M.U.S.C.L.E. - Tag Team Match",
+  "nome": "M.U.S.C.L.E. : Tag Team Match",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-11-08%20M.U.S.C.L.E.%20-%20Tag%20Team%20Match%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--m-u-s-c-l-e-tag-team-match--capa-69cce5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--m-u-s-c-l-e-tag-team-match--banner-c45c47.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--m-u-s-c-l-e-tag-team-match--logo-7d458c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--m-u-s-c-l-e-tag-team-match--previa-1876f1.png",
+  "descricao": "M.U.S.C.L.E. (Milhões de pequenas criaturas incomuns à espreita em todos os lugares) é um dos primeiros jogos de luta livre do NES, com base na linha de brinquedos populares nos anos 80. M.U.S.C.L.E. permite que você escolha duas estrelas de luta livre do M.U.S.C.L.E. universo (de uma seleção de oito) em um torneio de tag team em modo para um jogador e contra um amigo no modo para dois jogadores. Cada lutador tem um movimento especial que pode ser usado coletando o pellet de poder que flutua ao redor do ringue em instâncias aleatórias.",
+  "ano": 1986,
+  "generos": [
+    "Esporte",
+    "Esporte / Luta Livre"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-11-08 M.U.S.C.L.E. - Tag Team Match (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1685,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "69cce5e5299b75e4cbcab2209e3dd46f",
+  "_ssMd5_logo": "7d458ca143885b2e4573fcc621cfe52e",
+  "_ssMd5_previa": "1876f14a97730af99a3d7fde50a3ee42",
+  "_ssMd5_banner": "c45c47a8d399f7fee37a73a44bdc50c9",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "be92ca95d107a21635452abd07bdea61",
+  "_ssMd5_caixa3d": "9682d9b875910a0aca1242bef944b522"
 }

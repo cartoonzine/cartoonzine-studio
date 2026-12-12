@@ -1,11 +1,35 @@
 {
-  "nome": "1985-10-18 Super Mario Bros.",
+  "nome": "Super Mario Bros.",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201985%20-%201986/1985-10-18%20Super%20Mario%20Bros.%20(World).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros--capa-3b74d7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros--banner-ab7967.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros--logo-0caac8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros--previa-aaa5fe.png",
+  "descricao": "Você tem o que é preciso para salvar a Princesa dos Cogumelos?\r\n\r\nVocê terá que pensar rápido e se mover ainda mais rápido para completar esta missão! A Princesa Cogumelo está sendo mantida em cativeiro pela tribo Koopa maligna de tartarugas. Cabe a você resgatá-la das garras do Rei Koopa antes que o tempo acabe. Mas não será fácil. Para chegar à princesa, você terá que escalar montanhas, atravessar mares, evitar poços sem fundo, combater soldados tartarugas e uma série de armadilhas de magia negra que apenas um rei Koopa pode inventar. É mais uma aventura do SUPER MARIO BROS.!",
+  "ano": 1985,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "Mundial",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-10-18 Super Mario Bros. (World).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1245,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "3b74d7064be6ebc6471148eb0f38000f",
+  "_ssMd5_logo": "0caac868159064a70174c6035d122a7c",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "aaa5fe48b169d74b477f5a413644ba54",
+  "_ssMd5_banner": "ab79671a8d908dad121dc180af1bc827",
+  "_ssMd5_cartucho": "fa3dcd81a0bb4fcba8e390f015adba24",
+  "_ssMd5_caixa3d": "fa8f2e750d460cad1e9c18ad192b9004"
 }

@@ -1,13 +1,34 @@
 {
-  "nome": "1988-04 Freedom Force",
+  "nome": "Freedom Force",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-04%20Freedom%20Force%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--freedom-force--capa-3b44b5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--freedom-force--banner-895b2a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--freedom-force--logo-bf3545.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--freedom-force--previa-55849b.png",
+  "descricao": "Na Freedom Force, Rad Rex e seu parceiro Manic Jackson fazem parte de uma unidade de elite contra o terrorismo. Sua missão é salvar os reféns em um avião seqüestrado, matando todos os Bagmen. Depois de retomar o controle do avião, eles devem voltar para o aeroporto e as ruas para tirar o esconderijo dos guerrilheiros e chegar ao seu líder, Eugene Extreme.",
+  "ano": 1988,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-04 Freedom Force (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1814,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "3b44b5e903694f080b9ec84565060730",
+  "_ssMd5_logo": "bf35452bc101defd7093669a109cfa7f",
+  "_ssMd5_banner": "895b2ab62f6c925b7aed30a21cbe41cd",
+  "_ssMd5_previa": "55849baadb51f83c66d93738d95328e9",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "b79e5e30c1abb47c555167c9192a6094",
+  "_ssMd5_caixa3d": "e2f4b6fdb61b149d3e7a3ce5aec2b743"
 }

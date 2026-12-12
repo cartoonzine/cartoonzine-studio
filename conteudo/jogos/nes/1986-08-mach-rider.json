@@ -1,15 +1,34 @@
 {
-  "nome": "1986-08 Mach Rider",
+  "nome": "Mach Rider",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201985%20-%201986/1986-08%20Mach%20Rider%20(Japan%2C%20USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mach-rider--capa-9cebab.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mach-rider--banner-b00391.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mach-rider--logo-9d6825.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mach-rider--previa-fac6a0.png",
+  "descricao": "Mach Rider é um jogo de combate de motocicleta ambientado em um futuro pós-apocalíptico. Os jogadores, representados por Mach Rider, devem percorrer dez setores para chegar à cidade antes que ela seja tomada pelo inimigo. Motoristas agressivos tentam forçar os jogadores a sair da estrada; obstáculos, como pedras, e as muitas curvas da estrada também podem fazer com que os jogadores se desviem do curso. Se destruído, Mach Rider se reformará para que ele possa continuar.",
+  "ano": 1985,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-08 Mach Rider (Japan, USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1549,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "9cebab109528bd37f054a0a8953896db",
+  "_ssMd5_logo": "9d6825fd6938f19e3cf400c2f2d0c1f3",
+  "_ssMd5_banner": "b00391778fea8852c19df064087d4c8d",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "fac6a044fa4fc0345a2bd638bfab7334",
+  "_ssMd5_cartucho": "b09c75bf495d7938154d4007a4bc53f4",
+  "_ssMd5_caixa3d": "b6d5f47f0b33fcae8acb421d25b864f5"
 }

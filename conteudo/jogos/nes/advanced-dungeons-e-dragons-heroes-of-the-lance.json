@@ -1,10 +1,33 @@
 {
-  "nome": "Advanced Dungeons & Dragons - Heroes of the Lance",
+  "nome": "Heroes Of The Lance",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Advanced%20Dungeons%20%26%20Dragons%20-%20Heroes%20of%20the%20Lance%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--heroes-of-the-lance--capa-98eabc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--heroes-of-the-lance--banner-526562.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--heroes-of-the-lance--logo-711b23.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--heroes-of-the-lance--previa-e5d9c5.png",
+  "descricao": "Baseado nas partes posteriores do livro Dragonlance Dragons of Autumn Twilight, os heróis descem para uma cidade em ruínas em busca dos discos de Mishakal.\r\n\r\nA jogabilidade consiste em luta horizontal com um labirinto como mapa usando portas para mudar a visão. O grupo consiste nos 8 heróis da lança, usando um de cada vez, e o jogador pode alternar entre eles a qualquer momento. Cada personagem tem diferentes tipos de ataques e feitiços, tornando-os mais adequados para combater inimigos diferentes, além de agir como vidas.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Advanced Dungeons & Dragons - Heroes of the Lance (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1576,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "98eabce3921772429de24722688744ae",
+  "_ssMd5_logo": "711b233e2101420fc0f8005ba65a118b",
+  "_ssMd5_previa": "e5d9c5cd92c5cab8135321f78f88e54c",
+  "_ssMd5_banner": "526562d9d10d5bb1666159a4855b462b",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "d0d3ada13f59cd22b350e255515f97fc",
+  "_ssMd5_caixa3d": "918937da6df0694b3cb4eb31c2701b53"
 }

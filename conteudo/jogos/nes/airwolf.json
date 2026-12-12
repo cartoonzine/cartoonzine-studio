@@ -4,8 +4,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Airwolf%20(USA)%20(Acclaim).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Acclaim/Airwolf%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--airwolf--capa-62684a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--airwolf--banner-be59bc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--airwolf--logo-4a1df3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--airwolf--previa-2debcf.png",
+  "descricao": "O Airwolf é um simulador de voo com vista para o cockpit, baseado na série de TV dos anos 80, com o super helicóptero titular. Arcanjo dá a você a missão (sempre a mesma; resgatar pessoas) após o qual a missão começa; metade da tela é cockpit e mapa, o restante é vista pela janela. Chegue aos ícones no mapa o mais rápido possível, segure os botões de disparo e espere o melhor. A chave para a vitória é planejar o caminho ideal.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Airwolf (USA) (Acclaim).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1432,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "62684ac2722053f164c1cda2c0fdbd3b",
+  "_ssMd5_logo": "4a1df391577fed453be5e4e6544dfc11",
+  "_ssMd5_banner": "be59bc61e9784ee62377aa22177f8744",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "2debcfc97477aaf78b36c13b3c09ab90",
+  "_ssMd5_cartucho": "8668351a53ad5169b37a994d45e58c43",
+  "_ssMd5_caixa3d": "6df96465e5c4ea48f56cc57456373ad0"
 }

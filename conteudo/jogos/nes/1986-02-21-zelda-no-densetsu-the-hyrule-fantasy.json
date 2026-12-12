@@ -1,15 +1,34 @@
 {
-  "nome": "1986-02-21 Zelda no Densetsu - The Hyrule Fantasy",
+  "nome": "Zelda No Densetsu - The Hyrule Fantasy",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%20Disk%20System%201986/1986-02-21%20Zelda%20no%20Densetsu%20-%20The%20Hyrule%20Fantasy%20(Japan)%20(v1.0).fds"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--zelda-no-densetsu-the-hyrule-fantasy--capa-a70ff6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--zelda-no-densetsu-the-hyrule-fantasy--banner-f53d6b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--zelda-no-densetsu-the-hyrule-fantasy--logo-f601c3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--zelda-no-densetsu-the-hyrule-fantasy--previa-17a8c7.png",
+  "descricao": "A small kingdom in the land of Hyrule, the setting of the game, is engulfed in chaos after an army led by Ganon, the Prince of Darkness, invaded it and stole the Triforce of Power, a part of a magical artifact bestowing great strength. In an attempt to prevent Ganon from acquiring the Triforce of Wisdom, another of the pieces, Princess Zelda splits it and hides the eight fragments in secret dungeons throughout the land. Before the princess is eventually kidnapped by Ganon, she commands her nursemaid Impa to find someone courageous enough to save the kingdom. While wandering the land, the old woman is surrounded by Ganon's henchmen, though a young boy named Link appears and rescues her.  After hearing Impa's plea, he resolves to save Zelda and sets out to reassemble the scattered fragments of the Triforce of Wisdom, to become powerful enough to defeat Ganon.\r\n\r\nThe Legend of Zelda incorporates elements of action, adventure, and role-playing games. The player controls Link from a flip-screen overhead perspective as he travels in the overworld, a large outdoor map with varied environments. Link begins the game armed only with a small shield, but a sword becomes available to Link after he ventures into a cave that is accessible from the game's first map screen. Throughout the game, various characters aid Link by giving or selling equipment and clues. These people can be found in caves scattered throughout the overworld; some are readily accessible, while others are hidden behind obstacles such as rocks, trees, and waterfalls\r\n\r\nNintendo originally released the game as the launch title for the Family Computer's new Disk System peripheral. The Legend of Zelda was joined by a re-release of Super Mario Bros., Tennis, Baseball, Golf, Soccer, and Mahjong in its introduction of the Disk System. It made full use of the Disk Card media's advantages over traditional ROM cartridges with a disk size of 128 kilobytes, which was expensive to produce on cartridge format. Due to the still-limited amount of space on the disk, however, it was only in katakana. Rather than passwords, it used rewritable disks to save the game. It used the extra sound channel provided by the Disk System for certain sound effects; most notable are the sounds of Link's sword when his health is full, the roars and growls of dungeon bosses, and enemy death sounds. The sound effects used the Famicom's PCM channel in the cartridge version. It also used the microphone built into the Famicom's controller that was not included in the NES. This led to confusion in the U.S. as the instruction manual reads that Pols Voice, a rabbit-like enemy in the game, &quot;hates loud noise&quot;. Blowing or shouting into the Famicom's microphone kills these creatures. However, they cannot be killed through use of the recorder, and on the NES must be killed with weapons.",
+  "ano": 1986,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-02-21 Zelda no Densetsu - The Hyrule Fantasy (Japan) (v1.0).fds",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 88273,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "a70ff6dab7211204b6385f9bea3d87b8",
+  "_ssMd5_logo": "f601c359da3b7acafa9ea22dbe5c306d",
+  "_ssMd5_previa": "17a8c7f44b72245cbc183c03d617a2fc",
+  "_ssMd5_banner": "f53d6bd6504bcd21eca5a3d3c4dc416c",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "ff45b82ee208bc584af691f94e0708a4",
+  "_ssMd5_caixa3d": "496fead51c770ecfa6195843be34c6d6"
 }

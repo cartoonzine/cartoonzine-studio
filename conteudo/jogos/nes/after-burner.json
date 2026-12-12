@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/After%20Burner%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--after-burner--capa-430ebf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--after-burner--banner-7cbd8d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--after-burner--logo-e89761.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--after-burner--previa-51e8e6.png",
+  "descricao": "Afterburner é uma conversão do jogo de arcade com o mesmo nome. O objetivo é simples: use o F-14 Tomcat e atire no máximo de inimigos possível. Esta aeronave possui duas armas: mísseis lock-on e canhões Vulcan (basicamente metralhadoras). Em algumas versões, há uma opção para deixar os canhões dispararem automaticamente o tempo todo.\r\n\r\nO jogo é visto de trás do avião com você lutando onda após onda de combatentes inimigos. Mas, no fundo, oferece a mecânica de tiro habitual, o que significa que você passa a maior parte do tempo se esquivando e atirando. Às vezes, você se depara com um plano de suprimentos amigável e, se você atracar nele, pode reabastecer seus mísseis.",
+  "ano": 1989,
+  "generos": [
+    "Tiro",
+    "Tiro / Avião em 3ª pessoa"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "After Burner (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1586,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "430ebf649c1a27217283b1b3c1f5c928",
+  "_ssMd5_logo": "e89761b255ad726b27863bbc11dd3ddb",
+  "_ssMd5_previa": "51e8e697831c46dda1177d68c858fe69",
+  "_ssMd5_banner": "7cbd8d3729a306725ca69cc9dfb9e023",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "36db9088eff4e15bf0b49699a412dacd",
+  "_ssMd5_caixa3d": "be130a77b0262599faf1d1a0712fc27b"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "1989-04 Mappy-Land",
+  "nome": "Mappy-Land",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-04%20Mappy-Land%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mappy-land--capa-5e235f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mappy-land--banner-7a3960.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mappy-land--logo-8a53d4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mappy-land--previa-a2b534.png",
+  "descricao": "Mappy, o mouse, tem uma namorada chamada Mapica. A fim de agradar sua namorada, Mappy vai em uma missão para coletar presentes para o seu parceiro. Infelizmente, o gato chefe Nyamco e sua legião de gatos cor de rosa querem rastrear Mappy para que eles possam fazer uma refeição com ele. O objetivo do jogo é coletar 6 de 1 item em cada estágio sem ser comido por um gato. Os itens que você coleta (pedaços de queijo, alianças, árvores de natal ou bolas de beisebol) variam de acordo com o estágio em que você está jogando. Também existem itens específicos do estágio em segundo plano que ajudarão você a derrotar seus adversários felinos.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-04 Mappy-Land (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1872,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "5e235fb7993cc9bc86a46d16219561e0",
+  "_ssMd5_logo": "8a53d4d6458d1d7486ddae82eb3db403",
+  "_ssMd5_previa": "a2b5345569ddad88edf8c3b7ac847d1b",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "7a3960b9a63db2d3bbf0566819cd7509",
+  "_ssMd5_cartucho": "af9886ac7aced68417f66dbc2a693be1",
+  "_ssMd5_caixa3d": "ff36ffb7bafa27f0e28817bc97bdb534"
 }

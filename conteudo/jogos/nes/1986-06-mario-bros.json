@@ -1,15 +1,34 @@
 {
-  "nome": "1986-06 Mario Bros.",
+  "nome": "Mario Bros.",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201985%20-%201986/1986-06%20Mario%20Bros.%20(World).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mario-bros--capa-425388.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mario-bros--banner-307a1d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mario-bros--logo-4fa01b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--mario-bros--previa-923f61.png",
+  "descricao": "Mario Bros. é uma verdadeira relíquia da História dos videojogos. No jogo que sucedeu ao êxito Donkey Kong, não só ficámos a saber que o nosso herói se chamava Mario, como também ficámos a conhecer o seu irmão Luigi, os tubos verdes, as moedas e outros elementos que se tornaram populares na série de Mario.\r\n\r\nO jogo é simples e ainda assim desafiante: elimina todos os inimigos em cada um dos níveis para obteres uma pontuação alta. No entanto, Mario não pode saltar diretamente para cima dos seus inimigos, ele terá de os atacar por baixo e acabar com eles com um pontapé. Um segundo jogador também poderá jogar na pele de Luigi para uma diversão ainda maior!",
+  "ano": 1985,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Mundial",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-06 Mario Bros. (World).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1271,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "42538881bddb049e64bb20d24842c266",
+  "_ssMd5_logo": "4fa01b0151fa84cf59fa0d2cdf6d4f9e",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "307a1dc35d73aee6d7042c8c9f629a16",
+  "_ssMd5_previa": "923f61b143c7b9445bc3096ed4efa5c7",
+  "_ssMd5_cartucho": "e859ff9b10fba2ea10bb83680399c0d0",
+  "_ssMd5_caixa3d": "c42e511a7d218d0755116cb35a3bef0b"
 }

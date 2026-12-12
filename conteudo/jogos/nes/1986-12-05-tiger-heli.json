@@ -1,15 +1,35 @@
 {
-  "nome": "1986-12-05 Tiger-Heli",
+  "nome": "Tiger-Heli",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-12-05%20Tiger-Heli%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--tiger-heli--capa-a81d40.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tiger-heli--banner-b7e4e1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--tiger-heli--logo-1feed2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tiger-heli--previa-272569.jpg",
+  "descricao": "Tiger Heli é o nome do seu helicóptero, de acordo com a caixa resultante de um projeto de defesa de bilhões de dólares e forjado a partir de ébano e cromo brilhante. Seu objetivo é derrotar o país de Cantun, que é administrado por terroristas e tornou-se completamente sedento de poder, com o objetivo de dominar o mundo inteiro.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-12-05 Tiger-Heli (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1553,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "a81d400f03a7b0cf72d5dae3ca5d3c78",
+  "_ssMd5_logo": "1feed29e9439854fd212f7a09781f39f",
+  "_ssMd5_banner": "b7e4e1247b4ebcb16a8841cc37c1021a",
+  "_ssMd5_previa": "272569b42353311590308c9ed85968b6",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "9202359b8e18e9058e66236ce8d2af1f",
+  "_ssMd5_caixa3d": "5eca52442f4511c27924ebb2719bddbe"
 }

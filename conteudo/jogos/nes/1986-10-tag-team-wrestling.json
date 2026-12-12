@@ -1,15 +1,35 @@
 {
-  "nome": "1986-10 Tag Team Wrestling",
+  "nome": "Tag Team Wrestling",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201985%20-%201986/1986-10%20Tag%20Team%20Wrestling%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tag-team-wrestling--capa-0547e6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tag-team-wrestling--banner-4d65fe.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tag-team-wrestling--logo-196a22.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tag-team-wrestling--previa-4785e6.png",
+  "descricao": "Tu és desafiado superar a incrível habilidade de seus oponentes ... a ganhar o título no Super Campeonato Mundial de Tag Team Wrestling. Trabalho em equipa e resistência são as chaves, enquanto tu e teu parceiro disputam os jogos de título em sua busca pelo cinturão. Ataca os teus oponentes com empurrões, biqueiros , um parte costas, vou-os de cabeça, ou mesmo atirando os oponentes para fora do ringue! Para ganhar. \r\nNada pode igualar a emoção quando a multidão aplaude os teus golpes no tapete. Prepara-te para o Tag Team Wrestling! \r\nA &quot;Data East&quot; trás-te o realismo das Maquinas Arcade em casa!",
+  "ano": 1986,
+  "generos": [
+    "Esporte",
+    "Esporte / Luta Livre"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-10 Tag Team Wrestling (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1900,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "0547e6812916e70ae4dbd2237e2f4e64",
+  "_ssMd5_logo": "196a22a1e229345bb3faa31c0cc04aca",
+  "_ssMd5_previa": "4785e69d1b6c6932abeb5e473637d7fe",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "4d65feb564254dbd603406baeaec2409",
+  "_ssMd5_cartucho": "d2ef0643e7389de21e042b4eaba4b9b7",
+  "_ssMd5_caixa3d": "0a4f919d5a358f1b42f94f9b62062fd7"
 }

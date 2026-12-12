@@ -1,10 +1,33 @@
 {
-  "nome": "1988-12 Indiana Jones and the Temple of Doom",
+  "nome": "Indiana Jones and the Temple of Doom",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-12%20Indiana%20Jones%20and%20the%20Temple%20of%20Doom%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--indiana-jones-and-the-temple-of-doom--capa-27c16c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--indiana-jones-and-the-temple-of-doom--banner-177e63.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--indiana-jones-and-the-temple-of-doom--logo-de281c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--indiana-jones-and-the-temple-of-doom--previa-8e8642.png",
+  "descricao": "As versões para computador de Indiana Jones e o Temple of Doom são conversões do jogo de arcade Atari baseado no segundo filme da série. Como Indy, você deve completar vários ciclos dos três tipos de níveis a seguir: Nível da mina: Entre na mina para libertar crianças mantidas em cativeiro. Use seu chicote para balançar através de abismos, subir escadas, andar ao longo de correias transportadoras e defender-se contra ataques de guardas Thuggee, morcegos, cobras e o aríete Mola que lança bolas de fogo. Fuja com o carrinho de minas depois de libertar todas as crianças.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-12 Indiana Jones and the Temple of Doom (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1520,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "27c16c6f5b0a991ffd3bf167a65f28ca",
+  "_ssMd5_logo": "de281cf7c1633378de206e744a891f51",
+  "_ssMd5_banner": "177e6355d9edeb5a5d5481e2079e2190",
+  "_ssMd5_previa": "8e86424998e6615d155efe27a8cbbeaa",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "3f7194c7926f61f76d20c29064e77d9b",
+  "_ssMd5_caixa3d": "f3f3e4dc91f4626c9edc70cfba72db8f"
 }

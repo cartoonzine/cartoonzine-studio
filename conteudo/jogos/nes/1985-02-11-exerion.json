@@ -1,11 +1,35 @@
 {
-  "nome": "1985-02-11 Exerion",
+  "nome": "Exerion",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-02-11%20Exerion%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--exerion--capa-a23553.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--exerion--banner-659b8a.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--exerion--logo-4a80ab.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--exerion--previa-9e84ce.png",
+  "descricao": "'EXERION' é um jogo de tiro lançado pela JALECO em 1983. Os jogadores devem lutar contra a força inercial de seu lutador dentro de um espaço pseudo-3D enquanto usam armas de duplo e único feixe para destruir os inimigos que se aproximam.\r\n\r\nA série 'Arcade Archives' reproduziu fielmente as obras-primas dos jogos clássicos de arcade no sistema PS4, aproveitando os recursos adicionais que o sistema PS4 oferece. Os jogadores podem compartilhar telas de jogo e vídeo com o recurso SHARE, e também podem competir com outros jogadores online para melhorar sua posição na tabela de classificação de pontuação online.\r\n\r\nAproveite a obra-prima que construiu uma geração de videogames",
+  "ano": 1983,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-02-11 Exerion (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1910,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "a2355344196f78f9c0eeb03bdee08214",
+  "_ssMd5_logo": "4a80ab5d271c85e8131a100e759e08ae",
+  "_ssMd5_banner": "659b8a250a2e8ea3dcf6057a1e063bf6",
+  "_ssMd5_previa": "9e84ce6134d3d4038410b83c11d51533",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "9300b4f1a87157851f3dd6b137c59b9f",
+  "_ssMd5_caixa3d": "c27d7dabab39d9629c8e134c37694c83"
 }

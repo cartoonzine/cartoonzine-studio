@@ -1,10 +1,33 @@
 {
-  "nome": "1989-04 Taboo - The Sixth Sense",
+  "nome": "Taboo : The Sixth Sense",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-04%20Taboo%20-%20The%20Sixth%20Sense%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--taboo-the-sixth-sense--capa-9583ea.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--taboo-the-sixth-sense--banner-c0cc36.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--taboo-the-sixth-sense--logo-ac1ca1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--taboo-the-sixth-sense--previa-f08b17.png",
+  "descricao": "Tu és desafiado superar a incrível habilidade de seus oponentes ... a ganhar o título no Super Campeonato Mundial de Tag Team Wrestling. Trabalho em equipa e resistência são as chaves, enquanto tu e teu parceiro disputam os jogos de título em sua busca pelo cinturão. Ataca os teus oponentes com empurrões, biqueiros , um parte costas, vou-os de cabeça, ou mesmo atirando os oponentes para fora do ringue! Para ganhar. \r\nNada pode igualar a emoção quando a multidão aplaude os teus golpes no tapete. Prepara-te para o Tag Team Wrestling! \r\nA &quot;Data East&quot; trás-te o realismo das Maquinas Arcade em casa!",
+  "ano": 1989,
+  "generos": [
+    "Variados"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-04 Taboo - The Sixth Sense (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18888,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "9583eae8d667cc3f39b53f5e6cf2f532",
+  "_ssMd5_logo": "ac1ca1c3a304e221a699a264eb4c968e",
+  "_ssMd5_previa": "f08b17a6335e28a085290abc87c7bd65",
+  "_ssMd5_banner": "c0cc368cc77f0039ff1e93c3c4eedbb0",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "9ef985a64cd45691d0ac8d08fea8fe56",
+  "_ssMd5_caixa3d": "008f3c74930b2a558fab3423d413e542"
 }

@@ -1,15 +1,35 @@
 {
-  "nome": "1986-11 Commando",
+  "nome": "Commando",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201985%20-%201986/1986-11%20Commando%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--commando--capa-896a32.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--commando--banner-2106c0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--commando--logo-f9559c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--commando--previa-240988.png",
+  "descricao": "Vários níveis aguardam seu comando super resistente nesta conversão de arcade. Armado com apenas um rifle padrão e algumas granadas, você deve enfrentar hordas de nazistas. Alguns estão vagando ao ar livre, enquanto outros escolheram esconderijos, dos quais você deve se aproximar de certos ângulos. Árvores, rios e pontes criam um terreno variado como combate e devem ser incorporados ao seu pensamento. Granadas extras podem ser coletadas e serão definitivamente necessárias, pois permitem matar a distância da forma e evitar alguns tiros inimigos.",
+  "ano": 1986,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-11 Commando (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1493,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "896a32cc916cb697864a500b0c366f6c",
+  "_ssMd5_logo": "f9559cc49df0ea22c79a6a4d4677d5ba",
+  "_ssMd5_previa": "240988c93ed55bc1c91b910f1c875897",
+  "_ssMd5_banner": "2106c0b434f50ba419f6c9dd391f1130",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "9fcd7b20c6b55f7ec89f2f82e4783244",
+  "_ssMd5_caixa3d": "30eeab792c3e37485c728b174654fb59"
 }

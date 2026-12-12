@@ -1,15 +1,35 @@
 {
-  "nome": "1986-08-06 Metroid",
+  "nome": "Metroid",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%20Disk%20System%201986/1986-08-06%20Metroid%20(Japan)%20(Rev%202).fds"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--metroid--capa-21df6e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--metroid--banner-24581f.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--metroid--logo-0a1cba.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--metroid--previa-93364e.png",
+  "descricao": "É você contra a malvada Mother Brain na emocionante batalha de Metroid! Você está dentro do planeta da fortaleza Zebes. O planeta de infinitas passagens secretas onde os Metroids estão se multiplicando. Deixado sozinho o Metroid é inofensivo. Mas nas mãos erradas eles poderiam destruir a galáxia. Cabe a você impedir que a Mother Brain que controla Zebes use o Metroid para propósitos malignos. Mas isso não será fácil. Você terá que usar seu traje espacial para absorver energia valiosa para a sua pesquisa e para ganhar o uso de itens de energia como o Ice Beam, Wave Beam, High Jump Boots e a Varia Suit. Se você sobreviver, será você e seus poderes adquiridos contra a Mother Brain.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma",
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-08-06 Metroid (Japan) (Rev 2).fds",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 88216,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "21df6ea03bc667ed0b00ab8ee54d8b24",
+  "_ssMd5_logo": "0a1cba845c0ddac59074e0a77555f6fd",
+  "_ssMd5_banner": "24581f0d0dcf4144d1cddf5e9e3d0be1",
+  "_ssMd5_previa": "93364e2e1f1dfbb7fb527d156e3bd2a3",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "71a6ef7f61fa906efb3e2b679acef84d",
+  "_ssMd5_caixa3d": "c74e6f1e0f4b86e272ae5add53f70d77"
 }

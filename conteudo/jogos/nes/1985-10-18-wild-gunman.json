@@ -1,11 +1,34 @@
 {
-  "nome": "1985-10-18 Wild Gunman",
+  "nome": "Wild Gunman",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201985%20-%201986/1985-10-18%20Wild%20Gunman%20(Japan%2C%20USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wild-gunman--capa-77b6f7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wild-gunman--banner-6291eb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wild-gunman--logo-099986.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--wild-gunman--previa-7a05d0.png",
+  "descricao": "Jogo único. Um pouco no espírito de Lucky Luke, você não deve atirar mais rápido que sua sombra, mas seu oponente. Muito divertido por 5 ou 10 minutos, mas ainda original, especialmente para a época!",
+  "ano": 1988,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-10-18 Wild Gunman (Japan, USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18780,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "77b6f7dda2b44363855698b918edccd9",
+  "_ssMd5_logo": "0999867cc0a0968448ca0dfa892e1313",
+  "_ssMd5_banner": "6291eb9e8487656e994b6298533f6102",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "7a05d05be14dcfd018414a22259821a2",
+  "_ssMd5_cartucho": "2b4c8f248aa6c02a158d0ff0a63c7ef4",
+  "_ssMd5_caixa3d": "c5d41cab6112d6c3ca2fe68460888dcd"
 }

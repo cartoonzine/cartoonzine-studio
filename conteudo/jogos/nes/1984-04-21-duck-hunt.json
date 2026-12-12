@@ -1,11 +1,36 @@
 {
-  "nome": "1984-04-21 Duck Hunt",
+  "nome": "Duck Hunt",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201983%20-%201984/1984-04-21%20Duck%20Hunt%20(World).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--duck-hunt--capa-e00a2e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--duck-hunt--banner-c7b117.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--duck-hunt--logo-266700.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--duck-hunt--previa-3d6bf5.png",
+  "descricao": "Duck Hunt é um simulador de tiro onde o jogador sai com seus cães fiéis para caçar patos. Requer o uso da pistola de luz Zapper. Nos modos de jogo A e B, os jogadores vêem um pântano de uma perspectiva em primeira pessoa. O cachorro assusta os patos (um ou dois de cada vez) do pântano e eles voam. O jogador tem três tiros e uma quantidade limitada de tempo para atirar nos patos antes que eles voem para longe. Cada rodada permite apenas um número limitado de erros para continuar com sucesso. À medida que as rodadas progridem, os patos começam a voar mais e mais rápido, e menos erros são permitidos.\r\n\r\nO modo C apresenta prática de alvo em pombos de barro em vez de patos. A perspectiva e as regras aqui são as mesmas, com apenas três tiros para destruir dois pombos de barro antes que eles desapareçam no horizonte. Destrua pombos de barro suficientes para passar para a próxima rodada mais difícil.",
+  "ano": 1985,
+  "generos": [
+    "Tiro com Lightgun",
+    "Caça e Pesca",
+    "Caça"
+  ],
   "versao": "Mundial",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1984-04-21 Duck Hunt (World).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1260,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "e00a2ebe3ddc4ac812bd855413bf76b1",
+  "_ssMd5_logo": "2667007bf7816d68341f80899f37fe56",
+  "_ssMd5_banner": "c7b117eff828ca49fed7f02d0cde3116",
+  "_ssMd5_previa": "3d6bf5102ca13123bb45b3f53087932c",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "4fb244738b4adedffc9fb732c9413f45",
+  "_ssMd5_caixa3d": "18a6b62cc49f59198083ad870f4f7361"
 }

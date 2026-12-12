@@ -1,10 +1,33 @@
 {
-  "nome": "1989-04 Dynowarz - Destruction of Spondylus",
+  "nome": "Dynowarz : Destruction of Spondylus",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-04%20Dynowarz%20-%20Destruction%20of%20Spondylus%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dynowarz-destruction-of-spondylus--capa-32daef.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dynowarz-destruction-of-spondylus--banner-76e2c3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dynowarz-destruction-of-spondylus--logo-b08ce5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dynowarz-destruction-of-spondylus--previa-0c8369.png",
+  "descricao": "Este é um jogo de combate entre dinossauros mecanizados gigantes chamados robossauros em um sistema solar distante chamado Spondylus. Robossauros loucos invadiram os planetas deste sistema solar feito pelo homem e cabe ao Professor Proteus assumir o controle do robossauro nº 1, o Cyborasaurus. O objetivo é chegar ao centro de todos os 7 planetas neste sistema solar e desativar os sistemas de suporte de vida artificialmente inteligentes, que são guardados por uma defesa cada vez mais forte.\r\n\r\nA jogabilidade consiste em entrar no seu robossauro, pisando na superfície de planetas desolados no sistema solar, lutando contra robossauros mais malvados e equipando armas melhores ao longo do caminho (você pode lançar o punho de seu dinossauro!). Depois de chegar ao meio de cada planeta, você é ejetado do Cyborasaurus e segue para o computador de suporte de vida. Destrua o computador e saia rápido.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-04 Dynowarz - Destruction of Spondylus (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1887,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "32daef9bc295c0a54c5f63f073961c4b",
+  "_ssMd5_logo": "b08ce5f73006a2cba6ef7452f22b45af",
+  "_ssMd5_previa": "0c83699c333fc765aa3ec97da2378442",
+  "_ssMd5_banner": "76e2c3e4ae1a5ff1dc439acbb64e1c9d",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "83e82d0753e7c4aeed93a319f56b3e8e",
+  "_ssMd5_caixa3d": "196d67374e5171ebe3ea9c6d2bf51e8d"
 }

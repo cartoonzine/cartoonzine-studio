@@ -1,10 +1,33 @@
 {
-  "nome": "1989-06 Street Cop",
+  "nome": "Street Cop",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-06%20Street%20Cop%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--street-cop--capa-ab89a5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--street-cop--banner-64221f.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--street-cop--logo-2aa1c7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--street-cop--previa-250d83.png",
+  "descricao": "Um dos poucos jogos NES que usa o Power Pad. Você joga um policial que deve perseguir e capturar os criminosos. O jogo leva você pelas ruas de uma cidade, onde você deve virar as esquinas e continuar correndo para pegar os bandidos. Você usa o powerpad do NES para correr pelas ruas, mais rápido você corre mais rápido o policial o perseguirá. Você usa o controlador para usar seu cassetete para prender o criminoso.",
+  "ano": 1989,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-06 Street Cop (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18873,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ab89a50f722705b0509323bfd22a5eb8",
+  "_ssMd5_logo": "2aa1c7dad8fc52820c759a6d2b663a34",
+  "_ssMd5_banner": "64221feca4afd6d9de3277a4bc09e029",
+  "_ssMd5_previa": "250d83a852a52235c9c0730993576d08",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "d626270d3b4284bd65f1cf41865e1c16",
+  "_ssMd5_caixa3d": "a781f4e837d3fba05d86745aab7e40d9"
 }

@@ -1,13 +1,35 @@
 {
-  "nome": "1987-10 Mike Tyson's Punch-Out!!",
+  "nome": "Mike Tyson's Punch-Out!!",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-10%20Mike%20Tyson's%20Punch-Out!!%20(Japan%2C%20USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/92a134192cecc155f3995e34df2c31c4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b87a37e4ab51fce53ac6166ac64d6b5f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mike-tyson-s-punch-out--capa-777adf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mike-tyson-s-punch-out--banner-20382d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mike-tyson-s-punch-out--logo-3decb5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mike-tyson-s-punch-out--previa-0be348.png",
+  "descricao": "&quot;Punch-Out de Mike Tyson !!&quot; permite colocar as luvas de um jovem boxeador, Little Mac, que deve mostrar do que é capaz ao entrar no ringue para enfrentar uma série de oponentes carismáticos de todo o mundo nos 3 circuitos oferecidos. Na luta final você enfrentará o peso pesado Mike Tyson!\nEste jogo é baseado no jogo de arcade Punch-Out !! lançado em 1983. O jogo será retirado e relançado em 1990 nos EUA e 1991 na Europa com a substituição de Myke Tyson por um boxeador semelhante (assim como Piston Honda) e que luta de forma idêntica, com apenas algumas mudanças no rosto .e a cor de sua pele. Reza a lenda que a modificação deste personagem se deve à notícia criminal do verdadeiro Mike Tyson, a quem a Nintendo já não queria associar a sua imagem. A Nintendo nega argumentar que o caso de estupro no qual Mike Tyson estava envolvido (1991) ocorreu após a decisão da Nintendo de não renovar seu contrato com Tyson (1990), este último tendo acabado de perder o título de campeão mundial dos pesos pesados ​​contra Buster Douglas. Dito isso, Mike Tyson já estava com problemas em outros casos com o sistema de justiça.",
+  "ano": 1987,
+  "generos": [
+    "Esporte",
+    "Esporte / Boxe"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-10 Mike Tyson's Punch-Out!! (Japan, USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 134960,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "777adf4f949eeebc4b0d269b7d586f6a",
+  "_ssMd5_logo": "3decb56cccc4e29d2abdb79f080f66e2",
+  "_ssMd5_banner": "20382d9638d25b431af201c1a423729b",
+  "_ssMd5_previa": "0be348c16407e6287ab241688c2941fc",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "f68450b4428dfdacc79540f72b128710",
+  "_ssMd5_caixa3d": "eee8c14783422c383e78d7c4a3836bd7"
 }

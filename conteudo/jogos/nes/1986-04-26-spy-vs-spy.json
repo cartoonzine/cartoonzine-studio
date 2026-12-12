@@ -1,15 +1,34 @@
 {
-  "nome": "1986-04-26 Spy vs Spy",
+  "nome": "Spy vs Spy",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-04-26%20Spy%20vs%20Spy%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--spy-vs-spy--capa-ec275a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--spy-vs-spy--banner-c54e72.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--spy-vs-spy--logo-a7099d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--spy-vs-spy--previa-4655ad.png",
+  "descricao": "LOUCO. a história em quadrinhos da revista com o mesmo nome ganha vida neste jogo, projetado para um ou dois jogadores. A inovadora tela dividida mostra os dois espiões ao mesmo tempo. Jogue com um amigo ou contra a máquina.\r\n\r\nO corvo preto e o corvo branco querem se bater antes que a campainha toque. Encontre os objetos necessários cavando gavetas, armários e móveis da casa. Engane o seu oponente colocando armadilhas criativas em várias salas (uma bomba na gaveta de uma cômoda, por exemplo).",
+  "ano": 1988,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-04-26 Spy vs Spy (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1424,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ec275a4934773abaa477f60da64fb412",
+  "_ssMd5_logo": "a7099d8555215bc276f162b7be9b7830",
+  "_ssMd5_previa": "4655adf8e550a26ed366f188a084d502",
+  "_ssMd5_banner": "c54e72007ff6b5d78c3eefab10a26ce1",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "a46a3facaa721fdbecbb2011e45d387d",
+  "_ssMd5_caixa3d": "b4d68e19a33a15b77b39f8655b603c2d"
 }

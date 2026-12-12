@@ -1,15 +1,34 @@
 {
-  "nome": "1986-11-21 Moero TwinBee - Cinnamon Hakase wo Sukue!",
+  "nome": "Moero Twinbee - Cinnamon Hakase Wo Sukue!",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%20Disk%20System%201986/1986-11-21%20Moero%20TwinBee%20-%20Cinnamon%20Hakase%20wo%20Sukue!%20(Japan).fds"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--moero-twinbee-cinnamon-hakase-wo-sukue--capa-c277e6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--moero-twinbee-cinnamon-hakase-wo-sukue--banner-4a2711.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--moero-twinbee-cinnamon-hakase-wo-sukue--logo-0a1ce3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--moero-twinbee-cinnamon-hakase-wo-sukue--previa-a20008.png",
+  "descricao": "Moero TwinBee can be played by up to three player simultaneously: the first two players control TwinBee and WinBee (the ships from the previous game) using the standard Famicom controllers, whereas the third player controls GwinBee (a green ship) by connecting an additional controller into the console's expansion port. Unlike the original TwinBee, which only featured vertical-scrolling stages, Stinger adds side-scrolling stages to the mix as well. There are seven stages in the game. Stage 1, 3, and 7 are side-scrolling stages, while the rest are vertical-scrolling stages. The controls remain the same between the two styles of gameplay, with the only difference being that in the side-scrolling segments, the A button shoots hearts over the ship instead of dropping bombs into the ground like the vertical-scrolling segments, which helps the player keep the power-up bells afloat in the side-scrolling stages.",
+  "ano": 1986,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 3,
   "fundoImagem": "banner",
   "_romArquivo": "1986-11-21 Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).fds",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 88218,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "c277e60ca71f79930ba9f48a282b8af7",
+  "_ssMd5_logo": "0a1ce316c2d6a4409bf14de95e6c534c",
+  "_ssMd5_banner": "4a27116c03930852e20c917db24732e3",
+  "_ssMd5_previa": "a2000840b7d93530b9df5873dc62f453",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "14399250d0118076da0e2d8c4d667af9",
+  "_ssMd5_caixa3d": "861582c619fefaf365c4c0710463a3af"
 }

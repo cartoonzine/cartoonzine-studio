@@ -1,11 +1,35 @@
 {
-  "nome": "1985-12-07 Volguard II",
+  "nome": "Volguard 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201985/1985-12-07%20Volguard%20II%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--volguard-2--capa-cee5da.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--volguard-2--banner-789d95.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--volguard-2--logo-9169ce.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--volguard-2--previa-2f7f20.png",
+  "descricao": "Volguard II é um shooter de deslocamento lateral que é uma continuação do Volguard. Os jogadores têm que atirar em 25 áreas em um dos quatro níveis de dificuldade que o jogo oferece. Os jogadores controlam uma nave voadora que tem a capacidade de atirar nas duas balas.",
+  "ano": 1985,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1985-12-07 Volguard II (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 71561,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "cee5da1f2d6229f795542249feadef69",
+  "_ssMd5_logo": "9169ceeb88d252edc7223a39d46efee1",
+  "_ssMd5_banner": "789d959e6acc564b068eaed3ccf7b1e7",
+  "_ssMd5_previa": "2f7f205c4ad6a71efc0b7132fe45593d",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "529df9cd237aeb84982c85f3fbe52f78",
+  "_ssMd5_caixa3d": "f7408307519edbcae0be02bf56e7c857"
 }

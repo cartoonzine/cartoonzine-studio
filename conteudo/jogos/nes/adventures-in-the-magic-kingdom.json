@@ -1,12 +1,35 @@
 {
-  "nome": "Adventures in the Magic Kingdom",
+  "nome": "Disney Adventures in the Magic Kingdom",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Adventures%20in%20the%20Magic%20Kingdom%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Adventures%20in%20the%20Magic%20Kingdom%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Disney/Adventures%20in%20the%20Magic%20Kingdom%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--disney-adventures-in-the-magic-kingdom--capa-3edb33.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--disney-adventures-in-the-magic-kingdom--banner-a04a20.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--disney-adventures-in-the-magic-kingdom--logo-2a25f9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--disney-adventures-in-the-magic-kingdom--previa-fd0f1c.png",
+  "descricao": "Está na hora do desfile do Mickey Mouse na Main Street da Disneyland, mas antes que as coisas possam começar, as seis chaves de prata do castelo precisam ser encontradas. Espalhados por diferentes atrações da Disneylândia, cabe ao jogador entrar nesses mundos e",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Adventures in the Magic Kingdom (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1384,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "3edb33125aab4e898ace3d7b00ea1482",
+  "_ssMd5_logo": "2a25f9677c3a73806257db4ee09e16c7",
+  "_ssMd5_previa": "fd0f1c38ffebcd2fe51230d2849a038d",
+  "_ssMd5_banner": "a04a2066e64f4c53919d38a735399b0b",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "0c412c95d726b49f18b32fe4c0a909fc",
+  "_ssMd5_caixa3d": "7fa539835ed89d7a9eed528711cbe323"
 }

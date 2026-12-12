@@ -1,12 +1,34 @@
 {
-  "nome": "1987-11 Jaws",
+  "nome": "Jaws",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-11%20Jaws%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jaws--capa-7872ed.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jaws--banner-1193ee.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jaws--logo-5342e5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jaws--previa-c1510e.png",
+  "descricao": "Vagamente baseado no quarto filme &quot;Jaws: the Revenge&quot;, os jogadores assumem o controle de um navio para navegar no oceano em busca do tubarão assassino. Ao longo do caminho, o navio irá parar para permitir que um mergulhador nade e mate tubarões, águas-vivas e raias manta para encontrar conchas. As conchas são usadas para comprar atualizações para o barco. Conchas extras podem ser obtidas em rodadas de bônus, onde um avião do mar voa sobre a água para bombardear água-viva (pense nas rodadas de bônus de Galaga com perspectiva inversa).",
+  "ano": 1987,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-11 Jaws (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1502,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_logo": "5342e5fd2e7066aff1041bde2868efe2",
+  "_ssMd5_capa": "7872ed682556dd9f846b154aaa122a0a",
+  "_ssMd5_banner": "1193ee4526d9407299a0a2a6722c52b6",
+  "_ssMd5_previa": "c1510e96f5a64349f2a023158f21825d",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "fbf0557346bcbe3b3b6a6c6905933f2c",
+  "_ssMd5_caixa3d": "06d0bcbfbc48e3215d35cc53e6bb2d5e"
 }

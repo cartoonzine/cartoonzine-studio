@@ -1,10 +1,33 @@
 {
-  "nome": "1988-10 Mickey Mousecapade",
+  "nome": "Mickey Mousecapade",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-10%20Mickey%20Mousecapade%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mickey-mousecapade--capa-2b0808.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mickey-mousecapade--banner-1e6316.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mickey-mousecapade--logo-8ac4f9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mickey-mousecapade--previa-43658f.png",
+  "descricao": "Um dos amigos de Mickey está com problemas, e Mickey e Minnie Mouse estão em uma missão de resgate! Mickey Mousecapade é um jogo de plataforma e ação. Para alcançar seu objetivo (e descobrir qual dos amigos de Mickey está com problemas), você precisará pular e subir por vários níveis que ocorrem em diferentes locais (incluindo uma casa de diversão, um mar traiçoeiro, um navio pirata e um castelo).",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-10 Mickey Mousecapade (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1532,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "2b0808d8176946baf1a6e7d0b757f309",
+  "_ssMd5_logo": "8ac4f94b8dfd6f2eb6e2ca946cf3486c",
+  "_ssMd5_banner": "1e63169cd71fab223f97b4198ff7047c",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_previa": "43658f5c4005c2d7ee21cfa5244a68c8",
+  "_ssMd5_cartucho": "d5e9e97f1f58da8477e6191661603ec5",
+  "_ssMd5_caixa3d": "1502d952019d7623d827a5eacdce8522"
 }

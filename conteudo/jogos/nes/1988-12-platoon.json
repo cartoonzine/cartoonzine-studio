@@ -1,10 +1,33 @@
 {
-  "nome": "1988-12 Platoon",
+  "nome": "Platoon",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-12%20Platoon%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--platoon--capa-8fb1ae.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--platoon--banner-a7c322.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--platoon--logo-e5b2a2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--platoon--previa-adaa10.png",
+  "descricao": "O filme Platoon contou com um esquadrão de cinco soldados em sua missão no Exército dos EUA no Vietnã. Neste jogo de ação baseado no filme, você assume o controle desses cinco caras, por sua vez, com a chance de alternar entre eles, pois cada um deles recebe um dos três hits que os matariam.\r\n\r\nO jogo recria cada uma das seções do filme, começando com uma jornada de rolagem lateral pela selva, com caminhos para cruzar horizontal e verticalmente, e a capacidade de pular ou desviar dos perigos. Você precisará explodir uma ponte e depois localizar uma vila que contém uma tocha, um mapa e um alçapão. O inimigo aprisionou a área e está lançando ataques aéreos; portanto, o perigo não é todo dos soldados terrestres inimigos.",
+  "ano": 1988,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-12 Platoon (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1519,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "8fb1ae3c47f68b665af697b926414a2e",
+  "_ssMd5_logo": "e5b2a2ae79395288101f8f0362af795a",
+  "_ssMd5_previa": "adaa10bf09046a752fc9edf4be8c391d",
+  "_ssMd5_banner": "a7c3220984593795153a799ca1b4558a",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "6fabc9eaba412e509e056670ee56ee24",
+  "_ssMd5_caixa3d": "1610a37f0467495091ea5acae99970a0"
 }

@@ -1,15 +1,34 @@
 {
-  "nome": "1986-12-11 Sherlock Holmes - Hakushaku Reijou Yuukai Jiken",
+  "nome": "Sherlock Holmes - Hakushaku Reijou Yuukai Jiken",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-12-11%20Sherlock%20Holmes%20-%20Hakushaku%20Reijou%20Yuukai%20Jiken%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sherlock-holmes-hakushaku-reijou-yuukai-jiken--capa-18a363.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sherlock-holmes-hakushaku-reijou-yuukai-jiken--banner-3704f9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sherlock-holmes-hakushaku-reijou-yuukai-jiken--logo-fa63ec.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sherlock-holmes-hakushaku-reijou-yuukai-jiken--previa-ddf999.png",
+  "descricao": "O grande detetive Sherlock Holmes tem um novo caso a resolver.\r\nDesta vez o caso envolve a o misterioso sequestro da condessa. Holmes então percorre de trem toda a Inglaterra procurando pistas que possam ajuda-lo a resolver o caso.\r\nO jogo, lançado em 1986, o coloca na pele de Sherlock Holmes, e nesta interpretação seu único meio de interrogar alguém para obter informações é atacando-os até que eles fiquem sem resistência e revelem as pistas. O jogo alterna entre uma visão ampliada das ruas de Inglaterra e uma vista de rolagem lateral ampliada de edifícios, esgotos ou parques. Além de interrogar as pessoas para obter informações, Holmes deve procurar por buracos ou árvores aleatórias que podem conter pistas importantes ou itens de inventário.",
+  "ano": 1986,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-12-11 Sherlock Holmes - Hakushaku Reijou Yuukai Jiken (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 71510,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "18a3639cdf5488e99e7758fa754e9fe6",
+  "_ssMd5_logo": "fa63eccd1138e6a9b19fbb9cdd3bcd33",
+  "_ssMd5_banner": "3704f9c411445b8a8659a9c23f4a208a",
+  "_ssMd5_previa": "ddf99901ba7cb7d88bff056ea729c3b6",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "aab4c86dad2003e02bc09376659add08",
+  "_ssMd5_caixa3d": "15df5f68c20b7ce05cc32df999a0b5a3"
 }

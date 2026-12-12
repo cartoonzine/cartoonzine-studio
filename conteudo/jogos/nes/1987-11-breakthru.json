@@ -1,12 +1,36 @@
 {
-  "nome": "1987-11 BreakThru",
+  "nome": "Breakthru",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-11%20BreakThru%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--breakthru--capa-963946.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--breakthru--banner-8c3ceb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--breakthru--logo-0a252f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--breakthru--previa-587076.png",
+  "descricao": "Break Thru é um jogo de ação lançado para o console Nintendo Nes. O jogo coloca você ao volante de um 4x4 todas as opções (metralhadora ect) e ocorre como um atirador de rolagem horizontal. Ao volante do seu carro, você deve saltar sobre minas, destruir aviões e veículos inimigos em um total de 5 níveis.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Tiro",
+    "Tiro / Carro, Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-11 BreakThru (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18605,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "96394674792f4bddb81268f0ef4e1b71",
+  "_ssMd5_logo": "0a252fd213998b8000fab8caaa349f02",
+  "_ssMd5_banner": "8c3cebed8a3f0e624fc8cae9b4c28f1e",
+  "_ssMd5_previa": "58707644276fc97e2599855806c54fac",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "4750a0edbf737aefe03c94886fee9cdf",
+  "_ssMd5_caixa3d": "ea62d9047d20ede1f8c3b023415ac9e4"
 }

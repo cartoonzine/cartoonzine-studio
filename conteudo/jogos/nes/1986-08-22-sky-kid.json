@@ -1,15 +1,35 @@
 {
-  "nome": "1986-08-22 Sky Kid",
+  "nome": "Sky Kid",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-08-22%20Sky%20Kid%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-kid--capa-d5fd21.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-kid--banner-38bee1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-kid--logo-1a2141.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-kid--previa-115cc2.png",
+  "descricao": "Você é o lendário Barão Vermelho, pilotando um avião através de um cenário de rolagem lateral horizontal definido durante a Primeira Guerra Mundial. Para completar uma missão, basta chegar ao ponto de aterrissagem do outro lado sem ser abatido, mas você pode ganhar pontos extras destruindo veículos e aviões inimigos. Para grandes pontos, pegue uma bomba escondida no nível (você será avisado por um som ao se aproximar dela) e solte-a em uma grande estrutura. Se você não conseguir pousar na pista de pouso, ficará sem combustível e tropeçará.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-08-22 Sky Kid (Japan).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1469,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "d5fd218c67bdc3d7e30b3f34fa47c0a3",
+  "_ssMd5_logo": "1a2141e9eb0602469dba1cd51f926371",
+  "_ssMd5_banner": "38bee12cf9b0603233cab30ffc099d9f",
+  "_ssMd5_previa": "115cc2c1499cf10bcb0a26118ef61bf4",
+  "_ssMd5_cartucho": "da9621de160c114440ec05c8a61ed29d",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_caixa3d": "7106744c78a34ae9baee04e8b00565d0"
 }

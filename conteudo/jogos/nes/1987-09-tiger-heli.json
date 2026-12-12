@@ -1,12 +1,35 @@
 {
-  "nome": "1987-09 Tiger-Heli",
+  "nome": "Tiger-Heli",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-09%20Tiger-Heli%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tiger-heli--capa-480d34.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tiger-heli--banner-b7e4e1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tiger-heli--logo-369f3c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--tiger-heli--previa-420603.png",
+  "descricao": "Tiger Heli é o nome do seu helicóptero, de acordo com a caixa resultante de um projeto de defesa de bilhões de dólares e forjado a partir de ébano e cromo brilhante. Seu objetivo é derrotar o país de Cantun, que é administrado por terroristas e tornou-se completamente sedento de poder, com o objetivo de dominar o mundo inteiro.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-09 Tiger-Heli (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1553,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "480d34f3e627c11808eade2752e24f23",
+  "_ssMd5_logo": "369f3cb24247dd780e868bf7eb953993",
+  "_ssMd5_previa": "4206033934eeabad27a6f48ae5eaf9e0",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "a5edaa57412d25a7cd113ad369479fae",
+  "_ssMd5_banner": "b7e4e1247b4ebcb16a8841cc37c1021a",
+  "_ssMd5_caixa3d": "ee4cdc8ea88cb4dc836a79e90c8d083c"
 }

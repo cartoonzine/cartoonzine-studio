@@ -1,14 +1,35 @@
 {
-  "nome": "1986-09-19 Super Xevious - Gump no Nazo",
+  "nome": "Super Xevious - Gamp No Nazo",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%201986/1986-09-19%20Super%20Xevious%20-%20Gump%20no%20Nazo%20(J)%20%5B!%5D.nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-xevious-gamp-no-nazo--capa-822fe6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-xevious-gamp-no-nazo--banner-5791ab.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-xevious-gamp-no-nazo--logo-50daac.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-xevious-gamp-no-nazo--previa-b59c3d.png",
+  "descricao": "Super Xevious é um tiro 2D feito pela Namco e faz parte da série Xevious. Xevious é conhecido como um dos atiradores mais fortes e rápidos e Super Xevious é ainda mais resistente e rápido!\r\n\r\nOs inimigos do primeiro jogo Xevious estão de volta! Mas desta vez eles não estão sozinhos. Não, eles trouxeram alguns amigos maus com eles!\r\nÉ seu trabalho como piloto de caça explodi-los! Destrua tudo à vista!\r\n\r\nAlgumas estruturas de terra que devem ser destruídas estão escondidas e são chamadas de Sol Citadelles. Para localizar essas estruturas ocultas, você deve ficar de olho no alvo de mira que piscará quando passar por cima das estruturas.\r\n\r\nSuper Xevious leva todos os grandes elementos do Xevious original e também tem algumas melhorias.\r\nAlguns exemplos de melhorias são, por exemplo, a opção de escudo e a opção de atualização.\r\nO escudo protege você da morte imediata se for atingido durante um ataque.\r\nA opção de atualização oferece a capacidade de atualizar suas bombas, lasers e escudos.",
+  "ano": 1986,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "1986-09-19 Super Xevious - Gump no Nazo (J) [!].nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18887,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "822fe6a2ec5b2b397ed0ee48b3b7407f",
+  "_ssMd5_logo": "50daacd6960956153149daadd5312747",
+  "_ssMd5_previa": "b59c3d7d153af3d7b9f8859d506ab317",
+  "_ssMd5_banner": "5791ab41ca1dab96e1dd253ed3a50cce",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "a0522dc8dd12aa29115b47f9b81fac0e",
+  "_ssMd5_caixa3d": "6195ddd1b5c6afafde89f57b71944dc0"
 }

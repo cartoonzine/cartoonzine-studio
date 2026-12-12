@@ -1,13 +1,35 @@
 {
-  "nome": "1988-06 Metal Gear",
+  "nome": "Metal Gear",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-06%20Metal%20Gear%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--metal-gear--capa-afbb97.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--metal-gear--banner-9b2da3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--metal-gear--logo-89f2da.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--metal-gear--previa-9fc4f9.png",
+  "descricao": "Perto do final do século 20, uma pequena nação fortificada chamada Outer Heaven (fundada por um misterioso herói de guerra cujo nome e identidade estão envoltos em segredo) está ameaçando as nações do &quot;Ocidente&quot; com o desenvolvimento de um novo protótipo de arma chamado Metal Gear, um tanque ambulante capaz de lançar ogivas nucleares de qualquer lugar do mundo. Como o mais novo recruta da FOX-HOUND (uma unidade de elite de operações negras), usando o codinome de Solid Snake, sua missão é se infiltrar no Outer Heaven e resgatar seu camarada desaparecido, Gray Fox (que foi capturado após uma falha na infiltração), enquanto obtém informações no Metal Gear.",
+  "ano": 1988,
+  "generos": [
+    "Ação",
+    "Ação / Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-06 Metal Gear (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1280,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "afbb97e46cfa9ba0db35b4ae40e5d3cc",
+  "_ssMd5_logo": "89f2da30ec2ae4ca5253a27d351b291b",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "9b2da3a68578c0af057fd33ce9efb061",
+  "_ssMd5_previa": "9fc4f948449e2ca59e347a6eec96c767",
+  "_ssMd5_cartucho": "a5822d52a6d0d60aaefaf68a2fa8a033",
+  "_ssMd5_caixa3d": "e1d517b3ed17b115fabd016f71093111"
 }

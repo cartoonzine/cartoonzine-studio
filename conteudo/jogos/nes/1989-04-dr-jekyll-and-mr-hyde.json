@@ -1,10 +1,33 @@
 {
-  "nome": "1989-04 Dr. Jekyll and Mr. Hyde",
+  "nome": "Dr. Jekyll and Mr. Hyde",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-04%20Dr.%20Jekyll%20and%20Mr.%20Hyde%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dr-jekyll-and-mr-hyde--capa-58532a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dr-jekyll-and-mr-hyde--banner-05d283.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dr-jekyll-and-mr-hyde--logo-42e4f8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dr-jekyll-and-mr-hyde--previa-f759bc.png",
+  "descricao": "Dr. Jekyll e Mr. Hyde são baseados na novela de Robert Louis Stevenson &quot;Strange Case of Dr. Jekyll and Mr. Hyde&quot;, que segue um médico respeitado que desenvolve um soro que o transforma na personificação de seus pensamentos e desejos mais sombrios. Ele se torna escravo do seu alter ego e é destruído por ele.\r\n\r\nNo jogo, Jekyll deve ir de sua casa até a igreja onde ele se casará com sua namorada Miss Millicent. Ele tem que manter sua barra de vida e o medidor &quot;Jekyll to Hyde&quot; sob controle, ou ele se transformará no nefasto Sr. Hyde. Se isso acontecer, Hyde deve derrotar bandidos suficientes para elevar o medidor e permitir que o bom médico continue sua busca.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-04 Dr. Jekyll and Mr. Hyde (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 173084,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "58532a74905b145ae32c5a2110832d13",
+  "_ssMd5_logo": "42e4f844a8c06390697c3bd53763c112",
+  "_ssMd5_banner": "05d2834f24f23d5ecc9ecabdc2306260",
+  "_ssMd5_previa": "f759bc9e4a959a6cd0b223a7b7515234",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "9e584cdc29fb225312aa159437714303",
+  "_ssMd5_caixa3d": "9faf4b936cbeb42247e077db1a1e325c"
 }

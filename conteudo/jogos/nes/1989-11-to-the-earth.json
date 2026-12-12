@@ -1,10 +1,33 @@
 {
-  "nome": "1989-11 To the Earth",
+  "nome": "To the Earth",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-11%20To%20the%20Earth%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--to-the-earth--capa-1dd1c3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--to-the-earth--banner-a73109.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--to-the-earth--logo-e593dd.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--to-the-earth--previa-239f9e.png",
+  "descricao": "No ano de 2050, a Terra foi atacada pelos vilões Raggosians e é seu trabalho salvar o planeta! Você precisará pilotar sua nave, The Tempest, para os planetas Urano, Saturno, Júpiter e Terra para recuperar certos minerais que podem ser usados ​​para lutar contra os Raggosianos. Os Raggosians vão tentar impedi-lo de chegar a esses destinos, então você precisa usar o zapper do Nintendo para lutar. Numerosas (e muito rápidas!) Naves inimigas voarão na tela e tentarão destruir sua nave. Você precisa atirar nas naves e nos mísseis antes que sua nave sofra muitos danos. De vez em quando, um cometa voará e, se você atirar nele, uma barreira temporária será formada para proteger sua nave do fogo inimigo. Ocasionalmente, você também pode ganhar uma bomba inteligente que aparece na parte inferior da tela e destrói todos os inimigos se disparada. Cada nível termina com um grande chefe que levará vários golpes para destruir.",
+  "ano": 1989,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-11 To the Earth (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18898,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "1dd1c3e480d38a50944cdf1f738cb51d",
+  "_ssMd5_logo": "e593dd30d3cffaea7c2740651ddd24e7",
+  "_ssMd5_previa": "239f9ea3282770fbeabd2dc324a2b3f5",
+  "_ssMd5_banner": "a73109cf2546e666b3b3f8233e09ded0",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "249eb9c700dfb3e50efbf70667d2ded7",
+  "_ssMd5_caixa3d": "d6d7efd4052ddf10e875ca37105f8249"
 }

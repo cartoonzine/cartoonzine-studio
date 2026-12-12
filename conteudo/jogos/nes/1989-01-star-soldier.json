@@ -1,10 +1,34 @@
 {
-  "nome": "1989-01 Star Soldier",
+  "nome": "Star Soldier",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-01%20Star%20Soldier%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-soldier--capa-07cd64.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-soldier--banner-17e8a3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-soldier--logo-b4d909.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-soldier--previa-583cea.png",
+  "descricao": "Starbrain, um supercomputador gigante programado para destruição, está ameaçando o Império Galáctico. Como um soldado estelar hábil e experiente, você precisa pilotar o César na estação espacial que Starbrain ocupou. A estação espacial é fortemente vigiada por naves inimigas e estranhas criaturas robóticas. Você poderá encontrar armas diferentes ao longo do caminho para ligar o César e aumentar as chances de uma missão bem-sucedida. Star Soldier é um shooter de rolagem vertical no estilo arcade para um jogador.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-01 Star Soldier (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1591,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "07cd64ccfb7d3b598c795248190bac6d",
+  "_ssMd5_logo": "b4d9097c2c27f6a2298136b099f41039",
+  "_ssMd5_previa": "583ceaff43357908e6fb6fa12dfb34c8",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "17e8a31f55888a9ae203d54b1276b952",
+  "_ssMd5_cartucho": "02b292b95e4b2d11df1a61d2c8291e07",
+  "_ssMd5_caixa3d": "5275d5048dfb33a26f224dde202ce818"
 }

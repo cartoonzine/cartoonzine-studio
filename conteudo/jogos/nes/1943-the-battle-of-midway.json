@@ -1,16 +1,36 @@
 {
-  "nome": "1943 - The Battle of Midway",
+  "nome": "1943 : The Battle of Midway",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/1943%20-%20The%20Battle%20of%20Midway%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/1943%20-%20The%20Battle%20of%20Midway%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8357b50308bf394ae6b11cfa9a36e35c.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/babd2e7221c7a8198c64691480313e47.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/bdc9f6ada518791b8b76e8a07021e145.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1943-the-battle-of-midway--capa-e3f43a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1943-the-battle-of-midway--banner-6b6b31.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1943-the-battle-of-midway--logo-d4fa5d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--1943-the-battle-of-midway--previa-70fba4.png",
+  "descricao": "A sequência de 1942, que ainda é um shooter vertical, faz o jogador mais uma vez lutar nas nuvens durante a segunda guerra mundial, desta vez em uma intensa batalha perto da costa das ilhas Midway.\r\n\r\nEssa nova versão inclui uma barra de energia, que diminui quando o jogador é atingido ou por usar uma arma especial. A barra de energia pode ser reabastecida com power-ups, enquanto armas especiais (raios, ciclones e ondas) podem derrubar todos os oponentes na tela.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1943 - The Battle of Midway (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1468,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "e3f43a934a8333b2dbce167fcdaac182",
+  "_ssMd5_logo": "d4fa5da9e7964da5dc02999af58138e3",
+  "_ssMd5_banner": "6b6b31af25bf95191c151de6ebfedf33",
+  "_ssMd5_previa": "70fba45c4d05d68358abdcae86c34a6a",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "e58683c91192c73288715424fdca6898",
+  "_ssMd5_caixa3d": "628d2c2e1087bb4a5a776d3db239f758"
 }

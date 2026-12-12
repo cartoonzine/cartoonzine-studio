@@ -1,12 +1,35 @@
 {
-  "nome": "1987-07 Section-Z",
+  "nome": "Section-Z",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-07%20Section-Z%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--section-z--capa-6306b5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--section-z--banner-85d422.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--section-z--logo-61b75d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--section-z--previa-151f49.png",
+  "descricao": "Alien Invaders se aproximam do sistema solar de sua plataforma de batalha interestelar, chamada Fortaleza Balangool. Sob o comando do Controle Mestre, chamado L-Brain, os Invasores derrotam as forças espaciais da Terra. Apenas um herói, o Capitão Comando, permanece para derrotar a armada alienígena entrando em Balangool e lutando nas várias seções até chegar à Seção-Z.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-07 Section-Z (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18752,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "6306b5b75bce961498a085a35b73b2ea",
+  "_ssMd5_logo": "61b75dd8e5fac491e54f60280635d718",
+  "_ssMd5_banner": "85d422660296f727688987ee3dd3dc55",
+  "_ssMd5_previa": "151f49a8712f56dafd850504db765add",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "42d7da7c4a26c4409bff77bb960c54d4",
+  "_ssMd5_caixa3d": "5a44a0bc253b223e0b73d19094e26b02"
 }

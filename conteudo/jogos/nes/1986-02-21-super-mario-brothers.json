@@ -1,15 +1,35 @@
 {
-  "nome": "1986-02-21 Super Mario Brothers",
+  "nome": "Super Mario Brothers",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/Famicom%20Disk%20System%201986/1986-02-21%20Super%20Mario%20Brothers%20(Japan).fds"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4f8b736d248d962ebe43261acf62f7c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd50da06b092275fff979830bc45f7f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9c4c3bf3f4d4524f890c77ba6769b01b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-brothers--capa-b05123.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-brothers--banner-efe689.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-brothers--logo-c24f78.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-brothers--previa-a24dbb.png",
+  "descricao": "Você tem o que é preciso para salvar a Princesa Cogumelo?\r\n\r\nVocê terá que pensar rápido e se mover ainda mais rápido para completar esta missão! A Princesa Cogumelo está sendo mantida em cativeiro pela malvada tribo de tartarugas Koopa. Cabe a você resgatá-la das garras do Rei Koopa antes que o tempo acabe. Mas não será fácil. Para chegar até a princesa, você terá que escalar montanhas, cruzar mares, evitar poços sem fundo, lutar contra soldados tartarugas e uma série de armadilhas de magia negra que só um Rei Koopa pode inventar. É mais uma aventura ininterrupta dos SUPER MARIO BROTHERS!",
+  "ano": 1986,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "1986-02-21 Super Mario Brothers (Japan).fds",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 88255,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "b05123274aa5afe50fd4e0a7729afbf7",
+  "_ssMd5_logo": "c24f782e709df85c616f68a32092c92d",
+  "_ssMd5_banner": "efe68979bfac6c15e57cdf0d320b3ef7",
+  "_ssMd5_previa": "a24dbbc9c0e18ec9782a3bc0ccc154b7",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "d4ab7e4176d8ac1299853a882554e8a8",
+  "_ssMd5_caixa3d": "ac98f83620ab05b9d7534de59a003ae2"
 }

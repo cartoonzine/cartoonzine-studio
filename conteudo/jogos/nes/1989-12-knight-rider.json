@@ -1,10 +1,33 @@
 {
-  "nome": "1989-12 Knight Rider",
+  "nome": "Knight Rider",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-12%20Knight%20Rider%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--knight-rider--capa-ad78d6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--knight-rider--banner-08da35.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--knight-rider--logo-d50526.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--knight-rider--previa-b862f9.png",
+  "descricao": "Baseado no programa de televisão com o mesmo nome, Michael Knight e seu carro conversante especial K.I.T.T, também conhecido como Knight Industries Two Thousand, são contatados por Devon com outra missão. Um site militar dos EUA foi invadido e a P.I.V. bomba roubada por terroristas. Seguindo sua rota projetada, KITT e Michael devem correr pelas estradas dos Estados Unidos.",
+  "ano": 1989,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-12 Knight Rider (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1525,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ad78d66e4bf9fbc810ad5bdcf8a155b7",
+  "_ssMd5_logo": "d5052693f07bae336127eddb9fc40b7a",
+  "_ssMd5_previa": "b862f994c5d9726ad3db93c18160c86d",
+  "_ssMd5_banner": "08da352276da42597aedb5afca260fe5",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "7d825dd70b89e88fd7c0f119bdc2823d",
+  "_ssMd5_caixa3d": "83140b14a4c9df8345bae2f41e948b59"
 }

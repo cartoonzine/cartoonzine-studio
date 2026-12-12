@@ -1,13 +1,35 @@
 {
-  "nome": "1988-07 Legendary Wings",
+  "nome": "Legendary Wings",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201988/1988-07%20Legendary%20Wings%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/98147ead6f41157785e7845ae09a18ee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4ccc1a75ba907b8faa7769b028c72926.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--legendary-wings--capa-528b6a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--legendary-wings--banner-781b0a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--legendary-wings--logo-606f8d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--legendary-wings--previa-60e975.png",
+  "descricao": "Legendary Wings é um jogo de arcade influenciado pela mitologia grega. Uma figura heróica dos tempos antigos, lançada em um estranho mundo futurista, você deve lutar por seis níveis para derrotar &quot;The Devil&quot; e salvar o dia.\r\n\r\nO modo de jogo principal é um atirador de rolagem vertical de cima para baixo semelhante ao da Xevious e da Capcom de 1943. Sua arma principal é usada para atacar inimigos voadores e sua arma secundária de mísseis é usada para atacar inimigos fixos ou terrestres. Inúmeros upgrades estão disponíveis ao longo do caminho, e ambos melhoram suas armas e sua resistência a danos (cada &quot;atualização&quot; vale um tiro livre dos inimigos sem morrer).",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1988-07 Legendary Wings (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1871,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "528b6ae63ed58275e69db08bd149bd72",
+  "_ssMd5_logo": "606f8d84da51d5cd1b24e4c187a59a58",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "781b0a8e7b8cd49786917abd9aa64728",
+  "_ssMd5_previa": "60e9757d9e885a7ea0a1f58d7fb6b69f",
+  "_ssMd5_cartucho": "bc9ac738c2465c602cbd1882aa9dd5bd",
+  "_ssMd5_caixa3d": "987b7a2055a611c2548357f8d75ff5c8"
 }

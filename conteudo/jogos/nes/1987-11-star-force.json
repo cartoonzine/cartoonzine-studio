@@ -1,12 +1,35 @@
 {
-  "nome": "1987-11 Star Force",
+  "nome": "Star Force",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-11%20Star%20Force%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/758cb892692b6874629a5dd14ad4fc7f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-force--capa-e3e27e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--star-force--banner-a007a1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-force--logo-e593a8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--star-force--previa-569140.png",
+  "descricao": "Você é um piloto de nave espacial atirando em naves inimigas e alvos terrestres. Pegue os símbolos de letras especiais para bônus e power-ups adicionais. Os níveis ou áreas são nomeados após a letra do alfabeto grego e o chefe final no final de cada área deve ser derrotado antes que você possa continuar para a próxima área.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-11 Star Force (USA).nes",
-  "_nomeDoArquivo": true,
-  "_completadoEm": "2026-12-11"
+  "_completadoEm": "2026-12-11",
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18870,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "e3e27e7330e738a4e7dacc81a62c8ab7",
+  "_ssMd5_logo": "e593a82b9b0662434e0b360d37e2107a",
+  "_ssMd5_previa": "569140cf9979512ce5e6f8b53f043208",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_banner": "a007a1fce82595c791e0ecdc42a74e8a",
+  "_ssMd5_cartucho": "cdce450a4f5bdb18863df698fb9e834a",
+  "_ssMd5_caixa3d": "74b7b3009cbffcb825ab3dfbf46daedc"
 }

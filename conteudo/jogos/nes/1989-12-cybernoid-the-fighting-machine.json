@@ -1,10 +1,33 @@
 {
-  "nome": "1989-12 Cybernoid - The Fighting Machine",
+  "nome": "Cybernoid : The Fighting Machine",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-12%20Cybernoid%20-%20The%20Fighting%20Machine%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--cybernoid-the-fighting-machine--capa-ac1a77.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--cybernoid-the-fighting-machine--banner-f5f71b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--cybernoid-the-fighting-machine--logo-9eee1a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--cybernoid-the-fighting-machine--previa-b61daa.png",
+  "descricao": "Os piratas invadiram os depósitos da Federação e roubaram minerais, joias, munições e o mais recente armamento de batalha. A nave Cybernoid foi despachada com instruções para recuperar o butim roubado e devolvê-lo ao armazenamento dentro de um limite de tempo especificado. O Cybernoid precisa lutar contra os piratas e seus sistemas de defesa planetária para recuperar o butim roubado.\r\nCybernoid é dividido em três níveis, com cada nível consistindo em várias telas que são percorridas por meio de um sistema flip-screen de jogo em vez de rolagem. Os perigos em cada tela podem ser diferentes - alguns terão apenas navios piratas inimigos, alguns mísseis teleguiados, algumas torres de armas, alguns inimigos indestrutíveis em caminhos fixos que devem ser atravessados ​​e alguns uma mistura deles. A nave Cybernoid pode coletar power-ups para assistência e também usar uma variedade de armas especiais embutidas, como escudos e mísseis teleguiados.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-12 Cybernoid - The Fighting Machine (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1959,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "ac1a77a70f11bfe9298ac55e58703a3a",
+  "_ssMd5_logo": "9eee1a4e758025b277525b8b739603d2",
+  "_ssMd5_banner": "f5f71b9aa081619beb3ce965cabf681d",
+  "_ssMd5_previa": "b61daa35654b8e4ddf72db2655b94258",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "cee4ad18667002b70abe0842b1e66f30",
+  "_ssMd5_caixa3d": "6fc97546563bc8c491ce29e7c2f6071f"
 }

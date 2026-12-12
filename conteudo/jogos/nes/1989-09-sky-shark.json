@@ -1,9 +1,34 @@
 {
-  "nome": "1989-09 Sky Shark",
+  "nome": "Sky Shark",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-09%20Sky%20Shark%20(U)%20%5B!%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-shark--capa-5d967c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-shark--banner-c91269.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-shark--logo-d557e6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--sky-shark--previa-17908e.png",
+  "descricao": "Sky Shark é um jogo de tiro de cima para baixo semelhante ao Raiden. Você começa com quatro vidas e três bombas. Com isso (você pode conseguir mais vidas em determinados intervalos de pontos e mais bombas podem ser encontradas), você, o &quot;Sky Shark&quot; do seu esquadrão, explode em cinco níveis de campos de batalha infestados de inimigos com até seis atualizações de armas. (Tirando as bombas e a atualização das armas, não há nenhuma outra arma a ser encontrada.) Inclui três níveis de dificuldade e suporte para dois jogadores.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
+  "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-09 Sky Shark (U) [!].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 18863,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "5d967c59075d668c5b9521130ffc3e8f",
+  "_ssMd5_logo": "d557e69009cbea9a3ffda8f47a1792ad",
+  "_ssMd5_previa": "17908e12ded3de0f58ed0f59beae6b62",
+  "_ssMd5_banner": "c91269108326191c37d859d30fd00974",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "e3ae4901a368f95497aa2e120629482d",
+  "_ssMd5_caixa3d": "8a4789a46ded7b2cbd622d0d167ef189"
 }

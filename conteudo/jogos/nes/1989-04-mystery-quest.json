@@ -1,10 +1,33 @@
 {
-  "nome": "1989-04 Mystery Quest",
+  "nome": "Mystery Quest",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-04%20Mystery%20Quest%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mystery-quest--capa-2b4a71.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mystery-quest--banner-374f13.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mystery-quest--logo-4a53bc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--mystery-quest--previa-2366ea.png",
+  "descricao": "Mystery Quest é uma versão modificada do Hao Kun no Fushigina Tabi. O jogador é Hao, um aprendiz de mago que finalmente tem a chance de provar a si mesmo. O Grande Mago desafiou Hao a procurar seus quatro talismãs escondidos, que ele colocou em quatro castelos diferentes. O personagem do jogador tem apenas um tipo de ataque mágico que pode ser atualizado uma vez no jogo, e ele tem a capacidade de atirar para a esquerda e para a direita, além de saltar e atirar para cima em ângulo. Há também uma variedade limitada de itens que ajudam o jogador a progredir em sua missão. O jogo acontece em três tipos de áreas, fora, dentro dos castelos e subterrâneo.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-04 Mystery Quest (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1683,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "2b4a719bfbc610f77ff7b22d2a14aeda",
+  "_ssMd5_logo": "4a53bcf421d7f33d12bd96da766f1e19",
+  "_ssMd5_banner": "374f135dc5488cdd2ca547755b458752",
+  "_ssMd5_previa": "2366eab6a8dfe741eae77e89f7efa84a",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "2b12fd09f340dcb7ebc2088b0bc06a04",
+  "_ssMd5_caixa3d": "998d3cb1f76ea3a1c18fb20249e099eb"
 }

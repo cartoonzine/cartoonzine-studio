@@ -1,10 +1,33 @@
 {
-  "nome": "1989-02 Ultima - Exodus",
+  "nome": "Ultima : Exodus",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-02%20Ultima%20-%20Exodus%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ultima-exodus--capa-5f6c38.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ultima-exodus--banner-a55c87.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ultima-exodus--logo-758b00.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--ultima-exodus--previa-9a6fe5.png",
+  "descricao": "Ultima: Exodus é o primeiro lançamento para o Nintendo Entertainment System da popular série. Não espere ser capaz de seguir as histórias da série original para computador; esta versão é completamente diferente e pretende ser um jogo independente. No início do jogo, você pode formar seu grupo a partir de uma randomização gerada por computador ou criar seus próprios personagens, se tiver tempo e talento para fazê-lo (há uma tonelada de opções diferentes para personagens).\r\n\r\nO malvado Êxodo surgiu dos mares para fazer seu novo lar em uma ilha de fogo perto do Reino de Britannia. Lord British envia um apelo para que os melhores e maiores guerreiros conhecidos pelo homem se juntem ao seu grupo enquanto você se prepara para derrotar este monstro. Portanto, reúna armas e feitiços mágicos e enfrente males desconhecidos em Ultima: Exodus.",
+  "ano": 1989,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-02 Ultima - Exodus (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-12",
+  "_ssRomEm": "2026-12-12",
+  "_ssId": 1974,
+  "_ssRegiaoOk": "2026-12-12",
+  "_ssMd5_capa": "5f6c38e1d2a56f073e88c23766feaea2",
+  "_ssMd5_logo": "758b007d2ce10a92632d8f48a3b1a3a5",
+  "_ssMd5_previa": "9a6fe5c9ca5d6f54bda598885923fb5a",
+  "_ssMd5_banner": "a55c8724c1d2befa929f99157833fb78",
+  "_ssCartEm": "2026-12-12",
+  "_ssPreviaEm": "2026-12-12",
+  "_ssMidiaOk": "2026-12-12",
+  "_ssMd5_cartucho": "1c1378b7052ad50e5c542e1ad40d8a90",
+  "_ssMd5_caixa3d": "4e25fc787f2571cb24141abbc6d2a19f"
 }
