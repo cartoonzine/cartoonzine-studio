@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Donald%20Duck%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--donald-duck--capa-c3fa2a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--donald-duck--banner-6fa7e0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--donald-duck--logo-0ce58c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--donald-duck--previa-292170.png",
+  "descricao": "Este videogame é uma coleção de seis minijogos de esportes envolvendo o Pato Donald e o Pato Margarida. Existem seis eventos: Sack Race, Boot Throw, Pie Balancing, Pole Vault Course, Boat Push to Sea e Starter Race.",
+  "ano": 1988,
+  "generos": [
+    "Esporte"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Donald Duck (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 65495,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "c3fa2a177dbe4f1f9b3481113be1dfec",
+  "_ssMd5_logo": "0ce58c1a90c333de5c1c7b2cee47a0cd",
+  "_ssMd5_banner": "6fa7e0fa3e7e3cf0909cdb89c5947e40",
+  "_ssMd5_previa": "292170dfd78253f30dbf4e75234eb4c0",
+  "_ssMd5_cartucho": "07d11335ae15de6e282e1d8946ac598a",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "e841af20f0385ba96eab31b46e76b1ec"
 }

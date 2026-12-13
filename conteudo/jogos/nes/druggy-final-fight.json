@@ -1,10 +1,33 @@
 {
-  "nome": "Druggy Final Fight",
+  "nome": "Mighty Final Fight",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Druggy%20Final%20Fight%20(Mighty%20Final%20Fight%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--mighty-final-fight--capa-c52b32.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--mighty-final-fight--banner-52f6a0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--mighty-final-fight--logo-d96633.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--mighty-final-fight--previa-1c147a.png",
+  "descricao": "O único porto de 8 bits da série Final Fight da Capcom, o Mighty Final Fight segue a história e os personagens do primeiro jogo Final Fight. O prefeito de Metro City, Mike Haggar, seu amigo ninja Guy e o namorado de sua filha, Cody descobre que a filha de Haggar, Jessica, foi sequestrada pela Mad Gear Gang, cujo líder se apaixonou por ela, e também quer que o intrometido Mike Haggar saia. Cidade. Agora é pessoal! Escolhendo um dos três lutadores, o jogador embarca em uma missão espancada pelas ruas de Metro City.",
+  "ano": 1993,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Druggy Final Fight (Mighty Final Fight Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1485,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "c52b3223d9de3fbfb65c8b4c508d3092",
+  "_ssMd5_logo": "d966332e9fde95285de62db5794d2939",
+  "_ssMd5_banner": "52f6a0ba23a11320f0e7b652948eed17",
+  "_ssMd5_previa": "1c147ae39657504ea4507b969800fa88",
+  "_ssMd5_cartucho": "ca82c4a0cc9f7700c926b56d0addb4a1",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "7485476d22e14498dd53d8f8807afe47"
 }

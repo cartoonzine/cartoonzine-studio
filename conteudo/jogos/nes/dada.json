@@ -3,8 +3,23 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Dada%20(Popey%20Hack).nes"
   ],
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--dada--previa-fdb1f1.png",
+  "descricao": "It's a text adventure game, kind of like Colossal Caves or Zork in terms of interface, although this game mainly revolves around yes or no questions. You need japanese to play, obviously.There's more information on this game (in japanese) on Bio 100%'s Official Site.",
+  "generos": [
+    "Aventura",
+    "Aventura / Texto"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
   "_romArquivo": "Dada (Popey Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 359999,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssVideoEm": "2026-12-13",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_previa": "fdb1f1062129cb625f1457af67a9ff26"
 }

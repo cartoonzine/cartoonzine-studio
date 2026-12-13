@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Dragon's%20Lair%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Games%20That%20Pushed%20the%20Hardware%20Limits%20-%20Racketboy.com/Dragon's%20Lair%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-s-lair--capa-5c6abb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-s-lair--banner-5a3c5c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-s-lair--logo-2b5f54.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-s-lair--previa-224b93.png",
+  "descricao": "A versão NES para Dragon's Lair traz Dirk the Daring em um jogo de rolagem lateral, diferente da jogabilidade interativa de filmes comum aos outros jogos sob a mesma licença.\r\n\r\nMais uma vez, Dirk está pronto para resgatar a princesa Daphne do dragão maligno Singe. Para fazer isso, Dirk usará armas como facas, machados, bolas de fogo etc. lançadas contra dragões, morcegos, cobras, o Rei Lagarto (que roubará ouro dele), entre outros inimigos. Ele também fará muitos saltos e abaixamentos para evitar ameaças ao longo do caminho, como pontes, prensas, espigões e buracos no chão. Para completar um estágio, tudo o que ele precisa fazer é chegar ao fim vivo.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragon's Lair (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1333,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "5c6abbb9f753c6af82d51b330e9cf1cb",
+  "_ssMd5_logo": "2b5f5425deb4221d46b2640546bb4755",
+  "_ssMd5_banner": "5a3c5ce2481bbb436922dffcbd327670",
+  "_ssMd5_previa": "224b9373198f5cf2b0a2490e50093776",
+  "_ssMd5_cartucho": "d023cad974498afbbf59fde210bbf67b",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "d5dabacbb804d852cadffc521e86df45"
 }

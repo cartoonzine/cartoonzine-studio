@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Comic%20Book%20Based/Dick%20Tracy%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Dick%20Tracy%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dick-tracy--capa-919bac.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dick-tracy--banner-4180f7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dick-tracy--logo-cb409a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dick-tracy--previa-fe5809.png",
+  "descricao": "Você interpreta o detetive Dick Tracy, de queixo quadrado, enquanto ele tenta resolver cinco crimes diferentes que variam em dificuldade. Este jogo é principalmente um jogo de plataforma com alguma sobrecarga para chegar aos diferentes edifícios em busca de pistas.\r\n\r\nExistem cinco armas diferentes no jogo: pistola de mão, metralhadora, super soco, gás lacrimogêneo e os punhos simples de Tracy. Existem também kits médicos que podem ser encontrados. Os inimigos podem ser armados ou desarmados. Se Tracy dispara em um bandido desarmado, ele perde saúde.\r\n\r\nO principal objetivo do jogo é coletar cinco pistas; o suficiente para ser capaz de prender o culpado. Pistas estão espalhadas por toda a cidade em vários prédios, geralmente cheios de bandidos que odeiam Tracy. Você começa vendo as fotos de criminosos conhecidos, indo até o último paradeiro e interrogando-os.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dick Tracy (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1691,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "919bac9eac17db446377776e5e2bcfbf",
+  "_ssMd5_logo": "cb409ad4b09f26a15190a9ac1de03385",
+  "_ssMd5_banner": "4180f7995f19e03befb66afd4533b159",
+  "_ssMd5_previa": "fe58093643c52e2edd66674f899e7340",
+  "_ssMd5_cartucho": "b8b05308b15174004e26446e61370fca",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "7dfbc6ffad2c84ad8d6df97caa1f879c"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Duck Tales 2 Two-Players v1.4a Ti",
+  "nome": "Disney's DuckTales",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Duck%20Tales%202%20Two-Players%20(Hack)%20v1.4a%20Ti.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-ducktales--capa-9c939f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-ducktales--banner-731695.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-ducktales--logo-a7f78c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-ducktales--previa-abe89d.png",
+  "descricao": "Duck Tales é um jogo de plataforma tradicional em que o jogador assume o papel de ganancioso Tio Patinhas em busca de tesouros em todo o mundo. Ele conta com seus três sobrinhos e outros personagens de Duck Tales para ajudá-lo em sua busca por lugares inóspitos como a Floresta Amazônica, as Minas Africanas, o Himalaia, a Transilvânia (onde ele conhece o Pato Drácula) e até a Lua.\r\n\r\nCada um deles reserva o velho pato muitas aventuras, diferentes inimigos e quartos escondidos.\r\n\r\nO jogo apresenta uma jogabilidade de plataforma de rolagem lateral 2D muito semelhante ao Mega Man. Os gráficos são coloridos e caricaturais, a música lembra os jogadores da série de TV e os controles são muito simples.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Duck Tales 2 Two-Players (Hack) v1.4a Ti.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1263,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "9c939f59656b6c1e57df4c00f19cd5be",
+  "_ssMd5_logo": "a7f78cf10e5e22d45412d263682972d4",
+  "_ssMd5_previa": "abe89da6d327b99d99a4efdf109cd704",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "c5abcb6ae201a7f3239b9fe570c1c615",
+  "_ssMd5_banner": "731695d12e35dd41176f5e0c2cf9595e",
+  "_ssMd5_caixa3d": "e1fa974edd848f636856f8c5605b5cbf"
 }

@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20C_/Cyberball%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--cyberball--capa-5f2f2e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--cyberball--banner-5d6507.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--cyberball--logo-88055e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--cyberball--previa-52ac6b.png",
+  "descricao": "Depois que os jogadores de futebol americano começaram a trapacear usando partes biônicas, o jogo foi forçado a mudar suas regras. Em 2022, o jogo não era jogado por humanos, mas por duas equipes de sete robôs. Para apimentar as coisas, a bola de pele de porco usual foi substituída por uma bomba de 350 libras.\r\n\r\nO Cyberball dá vida a essa ação rápida e furiosa. A jogabilidade é essencialmente a mesma do esporte real, embora os &quot;baixos&quot; sejam substituídos pelo calor da bomba aumentando gradualmente para &quot;crítico&quot;. Depois disso, ele explodirá e a posse será trocada. Isso é evitado quando você cruza a linha de 50 jardas, perde a posse de bola ou faz um touchdown; nesse caso, ela é redefinida para 'legal'. Metas de campo e chutes não são apresentados - o único chute é o chute inicial que você recebe.",
+  "ano": 1991,
+  "generos": [
+    "Esporte",
+    "Esporte / Futebol americano"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Cyberball (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1957,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "5f2f2e00fd06a448dc2fda180e85a42b",
+  "_ssMd5_logo": "88055e358d7fa88f6bdf0fd3da45e1c8",
+  "_ssMd5_previa": "52ac6b908f35e3de6001e1f6b4329e18",
+  "_ssMd5_banner": "5d65073aed80cea821bd2db7c2fcda98",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "55617e406d5c1db3586644a7a0e1c351",
+  "_ssMd5_caixa3d": "f0200062a94eb64718989af8a351a4c5"
 }

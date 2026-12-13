@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20C_/Championship%20Rally%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--championship-rally--capa-ead966.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--championship-rally--banner-1a3b00.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--championship-rally--logo-88cca3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--championship-rally--previa-5041b5.png",
+  "descricao": "O Championship Rally traz para você todas as emoções e arrepios do automobilismo de alto risco! Uma escolha de cursos, uma variedade de condições climáticas e de pista e a capacidade de personalizar todos os recursos do seu carro definem esse jogo de corrida acima de todos os outros!",
+  "ano": 1991,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Championship Rally (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1907,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "ead966fc5bc47ee3c0287ad05b8a094a",
+  "_ssMd5_logo": "88cca3c3304046745241f93cc4706e2c",
+  "_ssMd5_banner": "1a3b00f8f32449a3cf11d28f7358994e",
+  "_ssMd5_previa": "5041b519d131871f9772329906e03ce6",
+  "_ssMd5_cartucho": "f11f1b95716c542f27ee6993ca159dc2",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "480342338ceda1998cf2bb04a0b8455c"
 }

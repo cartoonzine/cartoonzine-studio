@@ -3,7 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Doremikko%20(1987)(Konami).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--doremikko--capa-70da51.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--doremikko--banner-09ea6f.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--doremikko--logo-f3c6fa.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--doremikko--previa-4d2fd9.png",
+  "descricao": "Doremikko  is a music game developed by Konami for the Famicom Disk System and published in late 1987. Like a few other music games of its kind, it comes complete with a digital keyboard which connects to the Famicom for the purpose of composing and playing music. The inclusion of a large keyboard with the game makes Doremikko the most expensive Famicom Disk System title at the time of its original sale.The title of the game is often mistranslated as &quot;Dreamiko&quot;, but it is intended to be a play on the names for the first three notes of a scale; Do, Re, Mi. Having been developed by Konami, the game actually features a medly of Gradius music, and contains a cameo of the Vic Viper on the menu screen. It was only release in Japan, and never translated into any other language.",
+  "ano": 1987,
+  "generos": [
+    "Música e dança",
+    "Rítmico"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Doremikko (1987)(Konami).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 98614,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "70da51c65041bbee14d8e7c41b85854a",
+  "_ssMd5_logo": "f3c6fa3629386c932ca406438ab4acda",
+  "_ssMd5_banner": "09ea6f975045071c4ed271600cdb37b9",
+  "_ssMd5_previa": "4d2fd97ba4fcb4afd44c660c1321a0ad",
+  "_ssMd5_cartucho": "5ac0c8c8a07258f341bf9603ae6db6e9",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "16009f5685e66cd874f92965247da5e5"
 }

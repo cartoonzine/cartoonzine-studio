@@ -1,10 +1,33 @@
 {
-  "nome": "Donkey Kong - Original Edition",
+  "nome": "Donkey Kong",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/Virtual%20Console/Donkey%20Kong%20-%20Original%20Edition%20(Europe)%20(Virtual%20Console)%20(NTSC).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--donkey-kong--capa-3d2452.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong--banner-4ae444.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--donkey-kong--logo-461e2a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--donkey-kong--previa-c4a2ae.png",
+  "descricao": "Donkey Kong não foi apenas o primeiro grande sucesso da Nintendo, mas marcou a introdução de dois de seus mascotes mais populares: Mario (originalmente &quot;Jumpman&quot;) e Donkey Kong.\r\n\r\nDonkey Kong é um jogo de ação de plataforma onde Mario escala quatro diferentes níveis industriais em uma tentativa de salvar a donzela em perigo, Pauline, do grande macaco antes que o tempo se esgote.\r\n\r\nAo longo do caminho, Mario deve se esquivar de um fluxo constante de barris, bolas de fogo &quot;vivas&quot; e molas. Embora não seja tão poderoso como em outros jogos futuros, Mario pode encontrar um martelo que lhe permite, por um período limitado de tempo, destruir os barris e bolas de fogo. Além disso, Mario também pode encontrar o chapéu, a bolsa e o guarda-chuva de Pauline para pontos adicionais.\r\n\r\nDonkey Kong também é notável por ser uma das primeiras narrativas completas em forma de videogame, contadas através de cenas simples que avançam a história.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Donkey Kong - Original Edition (Europe) (Virtual Console) (NTSC).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1306,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "3d24525869786ca189736be958671f67",
+  "_ssMd5_logo": "461e2a7530a574eca23896e9ca2dd5fd",
+  "_ssMd5_banner": "4ae444bf1c76d37d73c87f81d4a54787",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "3fe5213272c5670e6a16912cdfdc4175",
+  "_ssMd5_previa": "c4a2ae814c45eebf1efad44841b65d90",
+  "_ssMd5_caixa3d": "456f8c662cf5bf3498bf31e83ae5c188"
 }

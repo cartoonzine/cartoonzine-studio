@@ -1,13 +1,36 @@
 {
-  "nome": "DuckTales 2",
+  "nome": "Disney's DuckTales 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/DuckTales%202%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/DuckTales%202%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Disney/DuckTales%202%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/TV%20Show%20Based/Sort%20By%20-%20Disney/DuckTales%202%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--disney-s-ducktales-2--capa-b002ad.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--disney-s-ducktales-2--banner-d9c558.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--disney-s-ducktales-2--logo-395630.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--disney-s-ducktales-2--previa-96865d.png",
+  "descricao": "Tio Patinhas está no caminho da aventura mais rica de todas: Peças do mapa do Tesouro Perdido de McDuck foram espalhadas pelo mundo, e ele deve encontrá-las antes que o ganancioso Pão-Duro Mac Mônei as pegue. Vai ser uma corrida até o final, pois ambos tentam encontrar o tesouro e se tornar o pato mais rico do mundo! Junte-se aos seus sobrinhos enquanto exploram as antigas pirâmides do Egipto e lutam contra piratas que fazem cambalhotas no Triângulo das Bermudas. Ajude-os a procurar os salões assombrados de um antigo castelo escocês e a escalar as alturas aquosas das Cataratas do Niágara. Ajude Patinhas em sua busca pelo segredo da ilha de Mu e você obterá a pista final para desvendar a localização oculta do Tesouro Perdido de McDuck!",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "DuckTales 2 (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 71346,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "b002adfb66040bc4b67e8634055070af",
+  "_ssMd5_logo": "395630942b133849a2d1555ba9f88400",
+  "_ssMd5_banner": "d9c55881e6130032e40941eeaf4e02b0",
+  "_ssMd5_previa": "96865ded15acea0333a13f2403ec7916",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "ce3cbf7aeafb2a3d2be932f651e83ec3",
+  "_ssMd5_caixa3d": "920b6a7fe0b1b605c9046f65612700b5"
 }

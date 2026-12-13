@@ -1,10 +1,33 @@
 {
-  "nome": "Donald Magic",
+  "nome": "BurgerTime",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Donald%20Magic%20(BurgerTime%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--burgertime--capa-fe173d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--burgertime--banner-dd2bfc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--burgertime--logo-83675d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--burgertime--previa-ab6193.png",
+  "descricao": "Você joga como Chef Pepper e seu objetivo é fazer hambúrgueres gigantes, enquanto ovos, salsichas e picles malvados perseguem você pela fase.\r\n\r\nPara fazer um hambúrguer corretamente, você deve juntar todos os ingredientes, derrubando-os de cima para a área de hambúrguer abaixo. Assim que um ingrediente (um pedaço de alface, por exemplo) for pisado, ele cairá para o próximo nível abaixo. A comida em queda esmagará qualquer inimigo que te seguir e também &quot;colidirá&quot; com qualquer outro ingrediente abaixo dele. Além disso, como uma defesa de emergência contra a comida inimiga, você pode coletar pimenteiros que permitirão que você expelir uma pequena nuvem de pimenta que momentaneamente atordoará os inimigos, permitindo que você passe por eles.\r\n\r\nA medida que você passa de fases, o ambiente vai se tornando mais complexo, com inimigos mais rápidos e mais ingredientes para montar.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Donald Magic (BurgerTime Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18608,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "fe173d4b34660ab624bd81d51ba7a4fb",
+  "_ssMd5_logo": "83675d4020a4978379d60601f24806cb",
+  "_ssMd5_banner": "dd2bfc32c3062850839ed2407db46b0f",
+  "_ssMd5_previa": "ab619355cfa13774c181026facfbf0fe",
+  "_ssMd5_cartucho": "da8ebb62cf7a171cc0a08d22d6e9aba5",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "34f256de2d25cbd953680e618a05da35"
 }

@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Donkey%20Kong%20Classics%20(USA%2C%20Europe).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Publisher%20Nintendo/Donkey%20Kong%20Classics%20(U)%20%5B!%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--donkey-kong-classics--capa-6791b7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--donkey-kong-classics--banner-cec082.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--donkey-kong-classics--logo-4b6775.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--donkey-kong-classics--previa-c103f4.png",
+  "descricao": "Donkey Kong Classics contém tanto o Donkey Kong original quanto Donkey Kong Jr. em um único cartucho. Em Donkey Kong, você precisa guiar Mario com segurança até o topo para resgatar sua namorada, Pauline. Em Donkey Kong Jr., os papéis são invertidos; você controla Jr., que precisa resgatar seu pai, que foi capturado por Mario.",
+  "ano": 1988,
+  "generos": [
+    "Compilação"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Donkey Kong Classics (USA, Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18641,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "6791b7ec1746776d9adb82f9a60c6e7d",
+  "_ssMd5_logo": "4b677553899b3e3b12fbecc5256b673b",
+  "_ssMd5_banner": "cec082e8af342a56da241a80c9ed9ca8",
+  "_ssMd5_previa": "c103f4a487ae4f541abc25a79b3359e5",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "fc889a24a35834d592e682e844faec69",
+  "_ssMd5_caixa3d": "2a24d0352e13f54b216ff7409427e9f8"
 }

@@ -3,7 +3,30 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Light%20Gun%20Zapper/Crime%20Busters%20(Unknown)%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--crime-busters--capa-557c08.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--crime-busters--banner-add5d2.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--crime-busters--logo-f051f7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--crime-busters--previa-2cf0c8.png",
+  "descricao": "Jogo de tiro para jogar com o NES Zapper",
+  "ano": 1989,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Crime Busters (Unknown) (Unl).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 65463,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "557c08d0cb632eeaab9f3bd3dc48cf27",
+  "_ssMd5_logo": "f051f7002b3a1a76e81abf2e4a6b025a",
+  "_ssMd5_banner": "add5d26eda96ee45c59b02d799ad1782",
+  "_ssMd5_previa": "2cf0c8a67659cbea0a9e8968ee1958c1",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "bd42de90538bdb02d6eb165a8d724dd5",
+  "_ssMd5_caixa3d": "289225fb9c51258b16822150ff81e458"
 }

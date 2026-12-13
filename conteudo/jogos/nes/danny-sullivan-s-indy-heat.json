@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Multitap%20(1-4%2B%20Players)/Danny%20Sullivan's%20Indy%20Heat%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%20Multitap%20(1-4%20Player)/Danny%20Sullivan's%20Indy%20Heat%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--danny-sullivan-s-indy-heat--capa-9efe91.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--danny-sullivan-s-indy-heat--banner-b5a190.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--danny-sullivan-s-indy-heat--logo-2fa0e5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--danny-sullivan-s-indy-heat--previa-f5a876.png",
+  "descricao": "Danny Sullivan, campeão da IndyCar em 1988 e vencedor do clássico 'Spin & Win' Indianápolis 500 em 1985, colocou seu nome neste jogo de corrida no estilo Super Sprint. Existem 4 carros em cada corrida, jogáveis ​​sozinhos ou 2 e 9 pistas restantes, com o Tradewest Speed ​​Bowl como o alvo final, e é muito mais longo, mas conta em dobro.\r\n\r\nO combustível é limitado e seu carro vai desacelerar se ficar sem combustível. O carro pode ser danificado, embora você possa consertá-lo nas boxes. Eles têm um turbo para ser usado com moderação, que também pode ser recarregado nos boxes se você tiver comprado um. Após cada corrida, o jogador receberá dinheiro, que pode ser gasto em atualizações, como maior potência, freios ou mais turbos.",
+  "ano": 1992,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Danny Sullivan's Indy Heat (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18630,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "9efe91d441e1cba663746d124e051169",
+  "_ssMd5_logo": "2fa0e546d93634ed8c6da0b108e80b56",
+  "_ssMd5_banner": "b5a1902f59ee344b61925cb1fc4bf1b0",
+  "_ssMd5_previa": "f5a876ebadfad5286123d86b358b9b42",
+  "_ssMd5_cartucho": "85c2762aff67cd72fb8b05ed2e432786",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "bf22c4bbabef0a9752568a3d3c1a5811"
 }

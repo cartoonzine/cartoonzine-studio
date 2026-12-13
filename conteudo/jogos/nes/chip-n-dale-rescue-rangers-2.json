@@ -1,5 +1,5 @@
 {
-  "nome": "Chip 'n Dale - Rescue Rangers 2",
+  "nome": "Chip 'N Dale : Rescue Rangers 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20C_/Chip%20'n%20Dale%20-%20Rescue%20Rangers%202%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Chip%20'n%20Dale%20-%20Rescue%20Rangers%202%20(USA).nes",
@@ -8,8 +8,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Chip%20'n%20Dale%20-%20Rescue%20Rangers%202%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Chip%20'n%20Dale%20-%20Rescue%20Rangers%202%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chip-n-dale-rescue-rangers-2--capa-73b69f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chip-n-dale-rescue-rangers-2--banner-7cbafa.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chip-n-dale-rescue-rangers-2--logo-01097d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chip-n-dale-rescue-rangers-2--previa-1d2657.png",
+  "descricao": "Após o primeiro Rescue Rangers, os heróis superaram o plano de seu inimigo, Gatão, e o trancaram na prisão/gatil. No entanto, os capangas de Gatão o levaram da prisão pelo dirigível. De repente, um âncora de notícias de televisão está relatando que há uma ameaça de bomba em um restaurante local. A Conexão Salva-Ação aproveita para salvar o dia apenas para saber que todo o susto da bomba era uma distração para permitir que o Gatão roubasse um artefato conhecido como a Urna do Faraó. A equipe deve acompanhar Gatão e descobrir o que ele planeja com os bens roubados.\r\n\r\nComo o jogo anterior, Chip 'n Dale Rescue Rangers 2 é um jogo de ação de rolagem lateral onde 2 jogadores podem jogar simultaneamente como Tico & Teco, ou 1 jogador pode controlar qualquer esquilo. Nossos heróis devem dominar uma série de fases enormes (de sua perspectiva) para frustrar os esquemas nefastos do Gatão. Por exemplo, a primeira fase tem os esquilos pulando pelas mesas, cadeiras e balcões de um restaurante, e pela cozinha. Muitos inimigos tentam retardar o progresso do jogador. A habilidade ofensiva dos esquilos é pegar qualquer uma das abundantes caixas que bagunçam a paisagem e jogá-la em qualquer uma das 5 direções (pelos lados, pra cima e diagonal). Ao longo do caminho, existem caixas RR dispersos para os heróis colecionar. Os outros membros da Conexão Salva-Ação - Monty, Geninha e Zipper - estão disponíveis para prestar ajuda em momentos-chave.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Chip 'n Dale - Rescue Rangers 2 (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1382,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "73b69f3b427a6633e8cc51efd03da994",
+  "_ssMd5_logo": "01097dedd036363893a28518999280d4",
+  "_ssMd5_banner": "7cbafa59757b24808ef7b651da267427",
+  "_ssMd5_previa": "1d2657ce9303e89b907de200b147d574",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "ef7a5e14a6d7cccc82cb452c26275cda",
+  "_ssMd5_caixa3d": "4252339a50dd1b2388f86904f95fd73f"
 }

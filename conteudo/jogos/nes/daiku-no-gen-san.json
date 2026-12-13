@@ -1,10 +1,33 @@
 {
-  "nome": "Daiku no Gen-san",
+  "nome": "Hammerin' Harry",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20irem/Daiku%20no%20Gen-san%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hammerin-harry--capa-169e16.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hammerin-harry--banner-bcd80a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hammerin-harry--logo-5a5918.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hammerin-harry--previa-1f68ff.png",
+  "descricao": "Na pacífica cidade de Carpentersville, alguns trabalhadores conhecidos como The Rusty Nailers decidem demolir uma casa que pertence a Harry. Harry certamente não está feliz com isso, e continua furioso, destruindo trabalhadores que atrapalham seu caminho. Como Harry, você pode destruir os trabalhadores de uma das duas maneiras: você pode esmagá-los quando um deles chegar perto deles, ou você pode bater no chão e, ao fazer isso, enviará ondas de choque nas duas direções.\r\n\r\nExistem quatro ambientes nos quais Harry precisa passar: canteiros de obras, esgoto, navio e a mansão onde Harry encontra o líder que ordenou a demolição de sua casa. No final de cada ambiente, um chefe precisa ser derrotado para prosseguir para o próximo ambiente. Entre esses, existem estágios de bônus nos quais você deve destruir vários inimigos antes que o tempo acabe.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Daiku no Gen-san (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1563,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "169e16deacaeb8c9d62efb06a594dc86",
+  "_ssMd5_logo": "5a5918b7c8907ed0593e069638d51c35",
+  "_ssMd5_banner": "bcd80a97851875242669f4a080d7a2a8",
+  "_ssMd5_previa": "1f68ff4fedb9f037a8803798d4ffc683",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "16a615bdda14d081ebef7296c8cdc32a",
+  "_ssMd5_caixa3d": "ea516feb8f3ac33506e94e8587c45366"
 }

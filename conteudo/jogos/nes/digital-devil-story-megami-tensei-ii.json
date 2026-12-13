@@ -1,10 +1,33 @@
 {
-  "nome": "Digital Devil Story - Megami Tensei II",
+  "nome": "Digital Devil Story - Megami Tensei 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Digital%20Devil%20Story%20-%20Megami%20Tensei%20II%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digital-devil-story-megami-tensei-2--capa-e04f4e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digital-devil-story-megami-tensei-2--banner-577ee0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digital-devil-story-megami-tensei-2--logo-9c6000.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digital-devil-story-megami-tensei-2--previa-3bb3c6.png",
+  "descricao": "No ano 199X, ocorreu um terrível desastre. Uma explosão atômica destruiu grandes partes da Terra e abriu o caminho para uma invasão demoníaca. O mundo está em ruínas, e os demônios estão destruindo tudo. Você controla um grupo conhecido como Devil Busters. Sua missão é impedir que os lacaios demoníacos e seu senhor do mal dominem todo o planeta.\r\n\r\nNo início do jogo, você cria um grupo e aloca pontos de habilidade disponíveis a seu desejo (aprimorando força, resistência, magia etc.). Ao subir de nível, você também pode distribuir os pontos ganhos da maneira que desejar. Ao encontrar uma criatura hostil, você pode sair da batalha ou até convencer um demônio a lutar por você. O mundo do jogo é visto em parte da perspectiva de cima para baixo e parte da perspectiva da primeira pessoa (em masmorras e batalhas).",
+  "ano": 1990,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Digital Devil Story - Megami Tensei II (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1710,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "e04f4e0e500642a433dc87510bdd4f3a",
+  "_ssMd5_logo": "9c60008105133ce123e7cc6252d6ea98",
+  "_ssMd5_banner": "577ee08e369c7e4920f9ec326464e942",
+  "_ssMd5_previa": "3bb3c6dbae6083302e22bc8945188a2b",
+  "_ssMd5_cartucho": "128f0ae6d39d6260ec37c7fa51cb3d56",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "089f1abe7a5fc3bc3785fc4aef6949cb"
 }

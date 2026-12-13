@@ -1,10 +1,33 @@
 {
-  "nome": "Dragon Quest IV",
+  "nome": "Dragon Warrior IV",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Dragon%20Quest%20IV%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-warrior-iv--capa-aa9688.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-warrior-iv--banner-61372e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-warrior-iv--logo-a67050.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-warrior-iv--previa-ec7541.png",
+  "descricao": "Dragon Warrior 4, o quarto volume da série Dragon Warrior (e o último no NES), mais uma vez pegou os elementos dos jogos anteriores e os expandiu em uma saga de cinco capítulos de proporções épicas.\r\nOs primeiros quatro capítulos são jogados do ponto de vista de um personagem por capítulo, que todos se encontrarão no quinto capítulo. De um soldado a um comerciante, o jogo cria uma história intrigante que une os quatro personagens no final.\r\nOutra novidade em Dragon Warrior 4 é a introdução de táticas de batalha em que a formação de personagens é importante para quanto dano eles causam. O jogador tem até a oportunidade de trocar um personagem da reserva para a batalha para adicionar uma nova profundidade de estratégia.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragon Quest IV (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18653,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "aa968867150d3112884f8e5963037299",
+  "_ssMd5_logo": "a670501c92d92cc9413a40b16bffbec4",
+  "_ssMd5_banner": "61372e758c70d3da60287cd5eaf1b026",
+  "_ssMd5_previa": "ec7541383bb1bae3299abcf25c271f32",
+  "_ssMd5_cartucho": "e0e96173474095a1329afca074a159ce",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "bdb756bbc51000a813525bb868685f14"
 }

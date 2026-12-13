@@ -1,10 +1,33 @@
 {
-  "nome": "Dash Galaxy in the Alien Asylum",
+  "nome": "Dash Galaxy In The Alien Asylum",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Dash%20Galaxy%20in%20the%20Alien%20Asylum%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dash-galaxy-in-the-alien-asylum--capa-208135.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dash-galaxy-in-the-alien-asylum--banner-a4e9c6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dash-galaxy-in-the-alien-asylum--logo-287241.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dash-galaxy-in-the-alien-asylum--previa-cd90fb.png",
+  "descricao": "Você é o Dash Galaxy, um destemido explorador espacial. Você acaba de desembarcar em um planeta estranho e alienígena a milhares de anos-luz da Terra. Sua missão é atravessar o labirinto de salas e retornar com segurança ao seu navio. Para fazer isso, você precisará entrar em todas as salas e coletar todos os objetos que podem ser encontrados nela. Seu suprimento de oxigênio é limitado, portanto, não se apresse! Em todo o mundo, existem muitos alienígenas que esgotam seu oxigênio ainda mais rápido se você entrar em contato com eles. Ocasionalmente, você encontrará bombas ou chaves que podem ser usadas para alcançar salas anteriormente inacessíveis no chão. O jogo é jogado de dois pontos de vista; de cima para baixo quando estiver em um poço de elevador ou de rolagem lateral em uma das muitas salas. Alguns níveis contêm salas ocultas com muitos bônus, ou até um elevador expresso para chegar ao seu destino mais rapidamente (ou pode levar você de volta a alguns níveis).",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dash Galaxy in the Alien Asylum (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1750,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "20813565d5053c2495bcebc4284abf27",
+  "_ssMd5_logo": "28724141e412f900480bed366ddbc508",
+  "_ssMd5_banner": "a4e9c62cbb58f1cd4ba2cdbf7d111c9b",
+  "_ssMd5_previa": "cd90fb430af8d650471a9114c94451d6",
+  "_ssMd5_cartucho": "3e1e066074d6a2b7d84e2502a8a4a60f",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "7a81c8b60cacbd8458d5ebb8bc7f4f39"
 }

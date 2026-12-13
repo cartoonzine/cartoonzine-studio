@@ -6,8 +6,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Contra%20Force%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Contra%20Force%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--contra-force--capa-1a73e0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--contra-force--banner-5be59e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--contra-force--logo-a575cc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--contra-force--previa-cf2365.png",
+  "descricao": "Este é o terceiro jogo Contra para o NES (e foi lançado logo após Contra III: The Alien Wars for SNES). Existem cinco missões, envolvendo os níveis de rolagem lateral e retroprojeção. Alternar entre os quatro comandos e encontrar passagens secretas, para não mencionar um grande arsenal de armas: lançadores de foguetes, lança-chamas, bazucas, minas terrestres, rifles, bombas-relógio. Para um ou dois jogadores.",
+  "ano": 1992,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Contra Force (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1393,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "1a73e0de6df065ca3a9039d2b3333649",
+  "_ssMd5_logo": "a575cc947d3677b710d39d679401ee54",
+  "_ssMd5_previa": "cf236506edcd332c98db38355454603a",
+  "_ssMd5_banner": "5be59e1d1a95e91e1cdaacdb0b62843a",
+  "_ssMd5_cartucho": "9eb64376a7d9b318619c20ed85f6f61e",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "7c4a655aa19fe7b41efbae5810e9f601"
 }

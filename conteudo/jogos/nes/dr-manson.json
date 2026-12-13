@@ -1,10 +1,34 @@
 {
-  "nome": "Dr. Manson",
+  "nome": "Dr. Mario",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Dr.%20Manson%20(Dr.%20Mario%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dr-mario--capa-5b1ef6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dr-mario--banner-6cea2c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dr-mario--logo-5effac.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--dr-mario--previa-9189e8.png",
+  "descricao": "Neste jogo no estilo Tetris, você joga como Dr. Mario, que deve soltar comprimidos de cores diferentes nos vírus para removê-los da garrafa. Cada comprimido é dividido em dois, com cada lado de uma cor diferente. Combine essa cor com a cor do vírus e ela será removida do frasco.\r\n\r\nIncluído no jogo estão o modo normal, um contra-relógio e um modo de batalha para dois jogadores para ver quem pode remover o maior número de vírus.",
+  "ano": 1990,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Queda"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Dr. Manson (Dr. Mario Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1340,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "5b1ef6f7c12537a6f88d534379abef79",
+  "_ssMd5_logo": "5effacf4aa7df9af858952dc3c2eb418",
+  "_ssMd5_banner": "6cea2c896009a536c920a2cf39754531",
+  "_ssMd5_previa": "9189e8ef24c9b34ab939d48853a15bf8",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "0b00e1957b73da6b9534a035f25707b2",
+  "_ssMd5_caixa3d": "95cdc8f467d70f6621053d63529c08c7"
 }

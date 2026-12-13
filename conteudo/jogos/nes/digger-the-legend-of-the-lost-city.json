@@ -1,10 +1,33 @@
 {
-  "nome": "Digger - The Legend of the Lost City",
+  "nome": "Digger : The Legend of the Lost City",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Digger%20-%20The%20Legend%20of%20the%20Lost%20City%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digger-the-legend-of-the-lost-city--capa-b27372.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digger-the-legend-of-the-lost-city--banner-56e0ba.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digger-the-legend-of-the-lost-city--logo-58c8d4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digger-the-legend-of-the-lost-city--previa-bcdafb.png",
+  "descricao": "Digger T. Rock, um pequeno e corajoso mineiro que se atreve a cavar onde nenhuma pá esteve! Ele adora descobrir maravilhas subterrâneas. E ele sonha em descobrir uma cidade enterrada cheia de tesouros dourados e relíquias antigas. Esta mesma manhã, nas profundezas de uma caverna escorregadia, Digger se depara com uma placa meio escondida apontando para baixo ... para uma cidade perdida!",
+  "ano": 1990,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Digger - The Legend of the Lost City (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18635,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "b27372ed293d7fa5ab54289a9e4d12c4",
+  "_ssMd5_logo": "58c8d4ca11651306cd9e2615000399aa",
+  "_ssMd5_banner": "56e0ba7918d1c259cbddd3268e91bc6b",
+  "_ssMd5_previa": "bcdafb011623ce0d4cb083fa084aabb3",
+  "_ssMd5_cartucho": "ff4bc8d6d7431f64ae2d16e2b15cf13a",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "dd2857a15f9f62653c434ae4a008acfd"
 }

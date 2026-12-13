@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Dropzone%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dropzone--capa-41db2c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dropzone--banner-31c4e4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dropzone--logo-d475e7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dropzone--previa-cbf38b.png",
+  "descricao": "O Dropzone é basicamente uma variante do Defender, recriando de perto a jogabilidade do Defender original com rolagem rápida e jogabilidade frenética. O jogador controla um astronauta com uma mochila a jato, voando por uma paisagem árida cujos céus são habitados por vários alienígenas diferentes, desde o plantador simples até o Blunder Storm que avança lentamente ou o Nemesite rápido e agressivo. Plantadores e Nemesitas tentarão pegar os homens pequenos que andam na superfície, que devem ser resgatados. O jogador tem que abater o alienígena, evitando bater no homem. Às vezes, os alienígenas carregam um andróide, que é semelhante ao humano, mas mortal. É preciso ter cuidado para não pegar os andróides. Todos os homens devem ser transportados para uma base de superfície, onde são colocados em segurança - este é o Dropzone.",
+  "ano": 1992,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Dropzone (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1708,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "41db2c1ba37139bbff07d9bd8d004a28",
+  "_ssMd5_logo": "d475e78bd91adeacf450b1e039f0256a",
+  "_ssMd5_previa": "cbf38b36c533515f8da267dc29c281bc",
+  "_ssMd5_banner": "31c4e4dec611c085f3392b99fa7ae97d",
+  "_ssMd5_cartucho": "aa07c442e5c654ef859ade190ab8fea2",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "f8f6d45d7cffc959f60169036d46bd20"
 }

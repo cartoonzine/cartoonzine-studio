@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Dragon%20Fighter%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-fighter--capa-6a7fe0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-fighter--banner-56897b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-fighter--logo-cae4ef.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-fighter--previa-da477a.png",
+  "descricao": "Em Dragon Fighter, o protagonista é um lutador que pode se transformar em um dragão. Neste jogo de ação de rolagem lateral, o herói pode andar, pular e cortar com sua espada. Ele também pode carregar sua espada para disparar um projétil mágico. O poder real, no entanto, é que ele pode se transformar em um dragão voador. Quando isso acontece, o jogo se transforma em um jogo no estilo shmup, no qual a rolagem se move a uma taxa constante e o dragão pode disparar bolas de fogo em uma formação espalhada. Transformar em dragão é restringido por um medidor de energia. O jogo apresenta seis níveis de ação - um nível de neve, um nível de caverna, um nível de água, um nível industrial e um nível de castelo assombrado. O sexto e último nível é travado inteiramente como um dragão com capacidade de vôo ilimitada.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragon Fighter (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1714,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "6a7fe0e0eb5f050638715b925f68469e",
+  "_ssMd5_logo": "cae4ef22fd82d583ad3d8f59aa113b10",
+  "_ssMd5_banner": "56897ba6b1f029d59075a2f09c511d25",
+  "_ssMd5_previa": "da477a88b9b030b337b83d9361705c51",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "329bc105c0f862a7b9d522ef7608d368",
+  "_ssMd5_caixa3d": "264a30eb884106972dace2ec96dbe13b"
 }

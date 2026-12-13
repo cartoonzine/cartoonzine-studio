@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20C_/Cowboy%20Kid%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--cowboy-kid--capa-027b73.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--cowboy-kid--banner-e4ba2d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--cowboy-kid--logo-811543.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--cowboy-kid--previa-f6673f.png",
+  "descricao": "Neste jogo, você desempenha o papel de um jovem pistoleiro que viaja pela terra combatendo bandidos e jogando mini-jogos. O jogo principal envolve você se movimentar pelas cidades horizontalmente coletando ouro batendo no peito e, ao mesmo tempo, matando os bandidos antes que eles o matem. Há também um elemento de RPG, no qual você deve visitar pessoas nas cidades para prosseguir como no início, onde você precisa primeiro adquirir uma faca e, então, é capaz de esmagar o baú e obter dinheiro para comprar uma chave que, por sua vez, permite que você entre no prédio do xerife. Depois de ser xerife, você pode ir a várias cidades caçando um fora da lei pelo dinheiro da recompensa. Existem também mini-jogos, como o campo de tiro, onde você tem que atirar nos alvos do bandido, evitando atirar nos alvos de espectadores inocentes.",
+  "ano": 1992,
+  "generos": [
+    "Aventura",
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Cowboy Kid (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1975,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "027b73add5e478e8a7cd871e3abe3c68",
+  "_ssMd5_logo": "8115430c1428104c9b58bdf56523b6f3",
+  "_ssMd5_banner": "e4ba2d41ba8d6d1336001de9dd31ad6f",
+  "_ssMd5_previa": "f6673f6d74fe42303a9f5f09c7b6d9ae",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "ba3bdf908ed98c1685ea3f05c7858f92",
+  "_ssMd5_caixa3d": "2c2651da40d0a079706d6481c5888864"
 }

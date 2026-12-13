@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20C_/Conquest%20of%20the%20Crystal%20Palace%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--conquest-of-the-crystal-palace--capa-dfa78e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--conquest-of-the-crystal-palace--banner-ea4ff3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--conquest-of-the-crystal-palace--logo-07efd7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--conquest-of-the-crystal-palace--previa-4683d3.png",
+  "descricao": "Anos antes dos eventos do jogo, o Reino do Palácio de Cristal foi conquistado por um ser maligno chamado Zaras, que se coroou rei. Apenas Zap, um cão que serviu como Guardião do Palácio de Cristal, e Farron, o príncipe infante do reino, conseguiram escapar. Quando o jogo começa, Zap explica a um agora adolescente Farron que chegou a hora de retomar o Palácio de Cristal, dando ao príncipe um dos três cristais mágicos que concedem poderes especiais a seu usuário.\r\n\r\nA busca de Farron o leva através de cinco reinos perigosos cheios de inimigos bizarros, com ajuda para o príncipe vindo apenas de Zap, um lojista chamado Kim que funciona como um repórter de notícias insinuante e a Princesa de Cristal sequestrada que concede o Espelho da Lua a Farron se ele consegue libertá-la.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Conquest of the Crystal Palace (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1622,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "dfa78ec43d68f24837c8913f54f934de",
+  "_ssMd5_logo": "07efd796e3f535ca779a51f81e4c5a62",
+  "_ssMd5_banner": "ea4ff3bc2c51f8ad9eb41d58ea52f33b",
+  "_ssMd5_previa": "4683d33b8a1adddfb612fdce7c591956",
+  "_ssMd5_cartucho": "5c5053ed118a2b6f03f9bece94ba4652",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "152582093a4840732319ab2dca5ff07e"
 }

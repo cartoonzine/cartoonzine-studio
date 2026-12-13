@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Dirty%20Harry%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Dirty%20Harry%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dirty-harry--capa-1ffd36.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dirty-harry--banner-0cc0c7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dirty-harry--logo-208f54.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dirty-harry--previa-f0ef9c.png",
+  "descricao": "Dirty Harry é baseado no popular personagem do filme Clint Eastwood de &quot;Dirty&quot; Harry Callahan (em vez do filme específico &quot;Dirty Harry&quot;), um policial famoso por usar uma magnum .44 para acabar com os malfeitores e por seu slogan , &quot;Vá em frente, faça o meu dia.&quot; De fato, o jogo começa com uma amostra digitalizada dessa citação. O jogo consiste principalmente em ação de rolagem lateral. Harry sujo pode dar um soco e chutar os bandidos copiosos que o atacam usando seus próprios punhos, armas, tacos de beisebol, redes e dinamite. O herói também pode puxar é 0,44 e apontá-lo em 5 direções para capturar inimigos, mas a munição é limitada. Além disso, Dirty Harry tem várias outras ferramentas à sua disposição, desde que as colete.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dirty Harry (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1623,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "1ffd3687f99c4d0c3c1f3f9f92a9b130",
+  "_ssMd5_logo": "208f54b754b2bfe95176b7c9b1092ce5",
+  "_ssMd5_previa": "f0ef9c1b07fd0c5145cb94708ca141d4",
+  "_ssMd5_banner": "0cc0c795ed9634f65cded2cb55d2d80b",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "1f775232a3949baccafd1451cdb2cc52",
+  "_ssMd5_caixa3d": "13d946217f1364582d6a9eb0c7e645a1"
 }

@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Hudson%20Soft/Challenger%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--challenger--capa-d5cd17.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--challenger--banner-434db3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--challenger--logo-971604.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--challenger--previa-b8d888.png",
+  "descricao": "Um dos primeiros títulos NES da Hudson Soft, Challenger é um jogo no estilo arcade que combina rolagem lateral, ação de correr e pular com jogabilidade exploratória e aérea. O jogo consiste em duas partes.\r\n\r\nO primeiro nível (ou &quot;cena&quot;) mostra você correndo contra o relógio para chegar à frente de um trem, onde um vilão de rosto roxo está segurando sua cara-metade (ou, talvez, apenas alguma princesa anônima). Você tem à sua disposição uma confiável faca de arremesso para cuidar dos inimigos. Você também terá que evitar obstáculos e pular brechas no trem. Esta seção foi retirada do jogo Hudson anterior, Stop the Express.",
+  "ano": 1985,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Challenger (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18615,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "d5cd17b008083c3dd535e12dd03747a2",
+  "_ssMd5_logo": "97160414044d34a3d84900530911f3c7",
+  "_ssMd5_banner": "434db38d05895408b3ea7d83bcb85fa9",
+  "_ssMd5_previa": "b8d88830e1d2c6406b607ea82e6d069f",
+  "_ssMd5_cartucho": "a7d3dd4f551cb4c477a45e422561dbac",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "2a2225e72f36fdc38bfb37c2633a13ae"
 }

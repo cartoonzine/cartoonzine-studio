@@ -1,10 +1,33 @@
 {
-  "nome": "Digger T. Rock - The Legend of the Lost City",
+  "nome": "Digger : The Legend of the Lost City",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Rare/Digger%20T.%20Rock%20-%20The%20Legend%20of%20the%20Lost%20City%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digger-the-legend-of-the-lost-city--capa-d450c7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digger-the-legend-of-the-lost-city--banner-56e0ba.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digger-the-legend-of-the-lost-city--logo-58c8d4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--digger-the-legend-of-the-lost-city--previa-bcdafb.png",
+  "descricao": "Digger T. Rock, um pequeno e corajoso mineiro que se atreve a cavar onde nenhuma pá esteve! Ele adora descobrir maravilhas subterrâneas. E ele sonha em descobrir uma cidade enterrada cheia de tesouros dourados e relíquias antigas. Esta mesma manhã, nas profundezas de uma caverna escorregadia, Digger se depara com uma placa meio escondida apontando para baixo ... para uma cidade perdida!",
+  "ano": 1990,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Digger T. Rock - The Legend of the Lost City (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18635,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "d450c7e8622350bfb9bd8c1dbb8813f6",
+  "_ssMd5_logo": "58c8d4ca11651306cd9e2615000399aa",
+  "_ssMd5_banner": "56e0ba7918d1c259cbddd3268e91bc6b",
+  "_ssMd5_previa": "bcdafb011623ce0d4cb083fa084aabb3",
+  "_ssMd5_cartucho": "c72f13d3ddf8304d49e0e40c2b5c268e",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "4133b27d30bc3d9ae66b8431b55a7511"
 }

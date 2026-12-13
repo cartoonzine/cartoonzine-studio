@@ -7,8 +7,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/Halloween%20Games/Chiller%20(USA)%20(Unl).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Chiller%20(USA)%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chiller--capa-5a7af0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chiller--banner-52e24a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chiller--logo-1929bb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chiller--previa-a2bfe8.png",
+  "descricao": "Chiller é um jogo de tiro em primeira pessoa para um ou dois jogadores. Na Idade Média, um castelo nos arredores da cidade foi invadido por uma força do mal que está fazendo com que os mortos voltem à vida! Você precisa parar essa força antes que ela possa criar um grande exército e dominar a cidade. À medida que você avança e, eventualmente, dentro do castelo, várias criaturas mortas tentam impedi-lo. Cada nível tem um contador de monstros, e você precisa atirar em tantos monstros antes que o tempo acabe para continuar. Cada nível também possui 8 talismãs ocultos; você precisa encontrar e destruí-los para impedir que os monstros apareçam. Se você completar um nível sem destruir todo o talismã, precisará voltar ao nível mais tarde. Há 32 talismãs em tudo o que precisa ser destruído para livrar a cidade dos monstros!",
+  "ano": 1990,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Chiller (USA) (Unl).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1767,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "5a7af0cd2ceb74b0b9bd339a4b0d6793",
+  "_ssMd5_logo": "1929bb78965fc8bdf6a65d110fbf7de7",
+  "_ssMd5_banner": "52e24ae80d7d86a9ace61bfeae6db831",
+  "_ssMd5_previa": "a2bfe8768419ac4ab4d9966aa041f77f",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "887ba5072e59a88a67652543d982919b",
+  "_ssMd5_caixa3d": "755a4abbc2e0024c1e6c2b6621741635"
 }

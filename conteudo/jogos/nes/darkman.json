@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Ocean/Darkman%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Darkman%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--darkman--capa-910ee5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--darkman--banner-e8070b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--darkman--logo-5215ff.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--darkman--previa-9cd521.png",
+  "descricao": "Baseado no filme de Sam Raimi. Você interpreta Peyton Westlake, que retornou dos mortos como muitos enfrentaram &quot;Darkman&quot;, buscando sua vingança contra o mafioso Robert G. Durant. Viva todos os pontos altos do filme - a sequência de combate de helicóptero de tirar o fôlego - o tiroteio do arranha-céu - corra com a morte enquanto você entra no tráfego da auto-estrada que balança em um helicóptero.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Darkman (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1864,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "910ee5dc61a22a1cb0fbde9cdb1782ee",
+  "_ssMd5_logo": "5215ffb99e9b22e73fde3dbcad6f4ad8",
+  "_ssMd5_banner": "e8070b14317d3b9893efb6e12dd5d775",
+  "_ssMd5_previa": "9cd52133ad9d237aac6292610ce680ee",
+  "_ssMd5_cartucho": "85e836a5317ffeeef763cc6e5f73b528",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "19313a6848f24f0d556186b5e055fb2d"
 }

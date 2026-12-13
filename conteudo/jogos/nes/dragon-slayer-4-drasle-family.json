@@ -1,10 +1,33 @@
 {
-  "nome": "Dragon Slayer 4 - Drasle Family",
+  "nome": "Legacy of the Wizard",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Dragon%20Slayer%204%20-%20Drasle%20Family%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--legacy-of-the-wizard--capa-b9d238.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--legacy-of-the-wizard--banner-f86b9e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--legacy-of-the-wizard--logo-a4cf2b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--legacy-of-the-wizard--previa-5c9c8c.png",
+  "descricao": "Há muito tempo, um dragão do mal chamado Keela foi preso dentro de uma masmorra mágica. No entanto, o tempo passou e a magia que selou o dragão está enfraquecendo. A família Drasle decide que é hora de destruir o dragão de uma vez por todas. No entanto, apenas uma arma é capaz de fazer isso, o Dragon Slayer, que é selado por quatro coroas mágicas. A família Drasle decide assumir essa missão e usará todos os membros da família para cumpri-la.",
+  "ano": 1994,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragon Slayer 4 - Drasle Family (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1616,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "b9d238b6f8ce7df4752568030069fc63",
+  "_ssMd5_logo": "a4cf2b315f29fd5ff86ebc7f272a62e0",
+  "_ssMd5_banner": "f86b9eb0b083ebb36232c10aef0d9f43",
+  "_ssMd5_previa": "5c9c8cf9470848f80770c451d8a7efcd",
+  "_ssMd5_cartucho": "5789a4e0e63c18af6e8a7bd58ca39cea",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "d6cb17d5e59ca149c9971aefe27c2f3a"
 }

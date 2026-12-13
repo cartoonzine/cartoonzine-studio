@@ -1,11 +1,34 @@
 {
-  "nome": "Downtown - Nekketsu Monogatari",
+  "nome": "River City Ransom",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Downtown%20-%20Nekketsu%20Monogatari%20(Skill%20Added%20Edition)%20(Hack).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Downtown%20-%20Nekketsu%20Monogatari%20(Supernatural%20Capability%20Edition)%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--river-city-ransom--capa-2dc623.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--river-city-ransom--banner-3aa983.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--river-city-ransom--logo-57229c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--river-city-ransom--previa-598495.png",
+  "descricao": "O malvado Slick sequestrou a namorada de Ryan e assumiu o ensino médio. O jogador é escalado como Ryan ou Alex (segundo jogador) e tem que lutar contra as gangues impiedosas de River City antes de confrontar Slick e libertar sua garota.\r\nRiver City Ransom é um beat-em-up similar ao Double Dragon. O jogador, ou jogadores, viajam pelos locais de River City, encontrando várias gangues ao longo do caminho. Os membros de gangues podem ser derrotados com socos e pontapés ou espancados com objetos espalhados. Após a sua derrota, os membros de gangues perdem dinheiro que Alex e Ryan podem gastar em shoppings para comprar itens que restauram a saúde e melhoram suas habilidades de combate. Os personagens principais têm estatísticas numéricas semelhantes a RPG que podem ser melhoradas dessa maneira, e também podem comprar livros para aprender manobras de combate. Para terminar o jogo, o (s) jogador (es) tem que encontrar e derrotar todos os chefes.",
+  "ano": 1990,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Downtown - Nekketsu Monogatari (Skill Added Edition) (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1329,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "2dc623cdbc179ec498b8a4744f227dde",
+  "_ssMd5_logo": "57229c2189b3b9645ed16b6c635aead1",
+  "_ssMd5_previa": "598495034d9f3bf1d9c36a8fb17023f0",
+  "_ssMd5_banner": "3aa9834df592c0cf440de25281c8ef0e",
+  "_ssMd5_cartucho": "53eb06edc78b0780171d02b8aebb85b9",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "8bc66856e0ce7687e8b65c86f58f5b14"
 }

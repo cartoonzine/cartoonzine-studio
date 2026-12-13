@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Choujikuu%20Yousai%20-%20Macross%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--choujikuu-yousai-macross--capa-3e3d66.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--choujikuu-yousai-macross--banner-9995e4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--choujikuu-yousai-macross--logo-5d0ce2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--choujikuu-yousai-macross--previa-c91a81.png",
+  "descricao": "Choujikuu Yousai - Macross é um jogo de tiro no console Nintendo 8-bit. Você se move pelo espaço a bordo de uma nave que melhora de acordo com as opções que você coleta no nível.",
+  "ano": 1985,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Choujikuu Yousai - Macross (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 65401,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "3e3d66e60cdf599d11ebdc37eed94eb9",
+  "_ssMd5_logo": "5d0ce2c9e5bb95a9a18368cede0e14a7",
+  "_ssMd5_previa": "c91a8123987afbd50549fa41f23b4981",
+  "_ssMd5_banner": "9995e4d8fd7cbb5e75843de2f448bba5",
+  "_ssMd5_cartucho": "f39282a479eb1434da180982d894c84e",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "323c00f74d0303e851236c6a481e4205"
 }

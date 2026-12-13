@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Deadpool%20(Ninja%20Gaiden%20Hack)%20(Final).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--deadpool--capa-bb0a5b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--deadpool--banner-600812.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--deadpool--logo-acf391.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--deadpool--previa-9c5dfe.png",
+  "descricao": "The 'Merc with a Mouth' finally has his own NES game. The plot involves Deadpool being beaten in a duel with DC's Deathstroke, and then being given the Infinity Gauntlet by a mysterious young woman. Trying to keep safe, he runs into a number of enemies, including some heroes and villains from across the Marvel and DC universe. Still searching for Francis, Deadpool finds himself in a larger plot involving Death and Thanos.",
+  "ano": 2019,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Deadpool (Ninja Gaiden Hack) (Final).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 487253,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "bb0a5beb22dd652fc25342fb275e6f4e",
+  "_ssMd5_logo": "acf391175e375cbc1994a779caeaa1bc",
+  "_ssMd5_banner": "60081225c12cc5299aabbbe07b2d8123",
+  "_ssMd5_previa": "9c5dfedc25dba724dda04fbd06a9cd21",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "e17d135c1ebdddae5e06fb29facf3d9e",
+  "_ssMd5_caixa3d": "51daeec33af6a2d173ab0351f4f27012"
 }

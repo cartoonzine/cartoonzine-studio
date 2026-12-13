@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Dragon%20Scroll%20-%20Yomigaerishi%20Maryuu%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-scroll-yomigaerishi-maryuu--capa-36d22d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-scroll-yomigaerishi-maryuu--banner-d9b5a2.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-scroll-yomigaerishi-maryuu--logo-bce24b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-scroll-yomigaerishi-maryuu--previa-5e90d2.png",
+  "descricao": "Havia Aeons, dois dragões e seus seguidores estavam lutando entre si. Os “Magos Negros” adoravam o Dragão de Três Cabeças, enquanto os “Magos Brancos” adoravam o Dragão Dourado Cintilante. Guerras lutaram por territórios e ideais sem fim. Depois de séculos de luta, o deus Narume colocou o Dragão Chrome para dormir nas montanhas e o Dragão Dourado para dormir no deserto, para impedir as guerras. Então ele pegou a magia dos Magos e a selou nos 8 Livros Mágicos, que ele escondeu na torre sagrada do deserto.\n\n Centenas de anos depois, três ladrões tropeçaram na torre do deserto e acharam os livros mágicos. Eles os separaram entre si e cada um deles caminhou como bem entendeu. Agora que os livros de magia se foram, o dragão cromado acordou de seu sono. Narume então infundiu o Golden Dragon com o Espírito da Justiça, convocando-o na forma de um herói chamado &quot;Feram&quot; nnAgora cabe a ele encontrar os livros de magia e colocar o Chrome Dragon de volta no sono.",
+  "ano": 1987,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragon Scroll - Yomigaerishi Maryuu (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 65503,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "36d22d19b687b83934b7a02966b62f41",
+  "_ssMd5_logo": "bce24ba5f3611dbd9620837a554f8460",
+  "_ssMd5_banner": "d9b5a284013904800f618cfe19d1fd79",
+  "_ssMd5_previa": "5e90d264adf1f57129d2c5b4712f5242",
+  "_ssMd5_cartucho": "647c270bbeca775f9cf54069cc4c325d",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "4e435902ff5c183836b2186c0fdf7db0"
 }

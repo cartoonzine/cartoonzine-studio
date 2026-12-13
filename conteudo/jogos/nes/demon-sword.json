@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Demon%20Sword%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--demon-sword--capa-b46f5f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--demon-sword--banner-1f41e2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--demon-sword--logo-45ac25.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--demon-sword--previa-6cce80.png",
+  "descricao": "Em Demon Sword, você faz o papel do nobre lutador Victar. Victar carrega consigo uma espada que foi usada há muito tempo para derrotar o malvado Demônio das Trevas que tomou conta da terra. Agora ele está de volta, e Victar deve usar a espada para derrotá-lo mais uma vez. O jogo é um jogo de plataforma no estilo arcade. Você começa com apenas parte da espada demoníaca e, após derrotar um monstro grande no final de cada nível, uma seção adicional da espada é restaurada. Depois que todas as seis partes ausentes da espada forem encontradas, você pode tentar o nível final para derrotar o Demônio das Trevas. Além das peças de espada, há outros itens que podem ser encontrados durante os níveis para ajudar; isso inclui chaves para abrir portas místicas, esferas para restaurar a vida e diferentes tipos de armas.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Demon Sword (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1770,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "b46f5f44b63be59c46b904352ed7d2b7",
+  "_ssMd5_logo": "45ac257a371531344e7d1eb61b427283",
+  "_ssMd5_banner": "1f41e22966e686d24a46d8b4a52c330f",
+  "_ssMd5_previa": "6cce801593fd77f0e6bed135ff8983e5",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "5b07eadeb84734dfd7cb823c7c47931e",
+  "_ssMd5_caixa3d": "7b34c3e4af1e3ec9d79491e4260149d8"
 }

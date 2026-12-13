@@ -3,8 +3,29 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Light%20Gun%20Zapper/Cobra%20Mission%20(Asia)%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--cobra-mission--capa-4e46b5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--cobra-mission--banner-c69f64.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--cobra-mission--logo-d62a37.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--cobra-mission--previa-7872a5.png",
+  "descricao": "Um jogo de tiro de cima onde o jogador usa um helicóptero para lutar contra as forças inimigas. Foi originalmente lançado na Austrália como Sidewinder.",
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Ásia",
   "console": "nes",
+  "fundoImagem": "banner",
   "_romArquivo": "Cobra Mission (Asia) (Unl).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 152294,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "4e46b55b400d371bbfa71a740d605ead",
+  "_ssMd5_logo": "d62a37551de2589e4f8603d9618edb59",
+  "_ssMd5_previa": "7872a5507c134d8cd76db89f812b2fb4",
+  "_ssMd5_banner": "c69f642e4c7e7d445e8ef97d7e5a8913",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "a1f1da03fcbbd41ff88a8e8a6b9aef70",
+  "_ssMd5_caixa3d": "340e34fc432703139bb18c1078f09238"
 }

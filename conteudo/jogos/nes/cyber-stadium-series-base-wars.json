@@ -1,10 +1,34 @@
 {
-  "nome": "Cyber Stadium Series - Base Wars",
+  "nome": "Cyber Stadium SerieS : Base Wars",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Cyber%20Stadium%20Series%20-%20Base%20Wars%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--cyber-stadium-series-base-wars--capa-41529e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--cyber-stadium-series-base-wars--banner-52a809.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--cyber-stadium-series-base-wars--logo-e74be3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--cyber-stadium-series-base-wars--previa-5bcaa3.png",
+  "descricao": "$ 23,4 bilhões por ano para um rebatedor de 0,250? Os salários do beisebol no século 24 dispararam na zona O! E os donos das equipes estão se rebelando. Eles substituíram esses jogadores gananciosos por poderosos robôs programados para punição. O resultado é Base Wars - um cruzamento bizarro entre beisebol e combate de gladiadores. Seus heróis são uma incrível variedade de máquinas mutantes. Monstros metálicos semelhantes a homens, tanques de meia tonelada e objetos de campo não identificados. Mas esqueça o bom espírito esportivo da Cyber ​​League. Porque em Base Wars, vencer não é tudo, é a única coisa. E esses sultões de mega potência do golpe estão armados para os circuitos com espadas de laser, armas e munição suficientes para desencadear uma guerra interplanetária. Todos os elementos do beisebol estão aqui - arremesso, rebatida, campo e corrida de base. Mais um bônus brutal: batalha royales um contra um pela posse de uma base.",
+  "ano": 1991,
+  "generos": [
+    "Esporte",
+    "Esporte / Baseball"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Cyber Stadium Series - Base Wars (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1849,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "41529ef2f80c124348b74921cbde5fc8",
+  "_ssMd5_logo": "e74be349fec24e3166d16e8548d05be5",
+  "_ssMd5_previa": "5bcaa33a46b38adb88f2c3bd3e40c83f",
+  "_ssMd5_banner": "52a8098c8b83bf9f6efe8aa55e7011a3",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "f4c6a3005df2e4da52d5254ef29ac8f1",
+  "_ssMd5_caixa3d": "3bd2f346dc67f4688e66ed12f401e221"
 }

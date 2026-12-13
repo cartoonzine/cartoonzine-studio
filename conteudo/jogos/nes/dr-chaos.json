@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Dr.%20Chaos%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dr-chaos--capa-841805.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dr-chaos--banner-bf46b5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dr-chaos--logo-26404b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dr-chaos--previa-44cdd0.png",
+  "descricao": "Dr. Chaos era seu típico cientista louco. Ele possuía uma extensa mansão e passava o tempo experimentando nela coisas que a humanidade nunca deveria saber. Sua última invenção é um Warpgate interdimensional que permite o acesso a mundos além do nosso. Como irmão mais novo do médico, Michael, você chega à mansão do Dr.Chaos um dia para encontrar o lugar cheio de estranhas criaturas mutantes. Para piorar, a mansão em si não parece muito boa. Estranhos &quot;buracos&quot; em outras dimensões se abriram e fizeram uma bagunça na arquitetura. Além disso, o próprio Dr.Chaos está ausente.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dr. Chaos (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1652,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "841805c7a1df5e878a46c0a134c10aeb",
+  "_ssMd5_logo": "26404b456ddf9b17275de0e5e6cb9311",
+  "_ssMd5_banner": "bf46b51b0a7a273b4db4b4b174dbfcfd",
+  "_ssMd5_previa": "44cdd0d89bf39ee4d944a41a414acb57",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "9d7cd2a2d5845de80c5d9791be9da856",
+  "_ssMd5_caixa3d": "b3578dbf9c73d6f2f3260bf3c7e2da36"
 }

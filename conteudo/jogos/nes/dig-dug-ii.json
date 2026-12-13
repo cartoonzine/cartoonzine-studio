@@ -1,9 +1,34 @@
 {
-  "nome": "Dig Dug II",
+  "nome": "Dig Dug II : Trouble in Paradise",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Dig%20Dug%20II%20(1990)(Namco%20Ltd.).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dig-dug-ii-trouble-in-paradise--capa-9455a8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dig-dug-ii-trouble-in-paradise--banner-aff08f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dig-dug-ii-trouble-in-paradise--logo-6a4300.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--dig-dug-ii-trouble-in-paradise--previa-1b58ae.png",
+  "descricao": "É trabalho de Dig Dug proteger 72 ilhas tropicais de seus arqui-inimigos Pooka e Fygar. Jogado de um ponto de vista superior, Dig Dug agora tem duas armas à sua disposição; o primeiro é uma bomba de ar e o segundo é uma broca. A bomba pode ser usada para inflar e destruir os inimigos da mesma forma que no Dig Dug original. Em vários locais nas ilhas há estacas, e quando a broca é usada perto de uma estaca, uma rachadura se formará. Se rachaduras suficientes se conectarem, essa parte da ilha irá cair no oceano, levando um inimigo com ele. Quando todos os Pookas e Fygars foram destruídos, o jogo avança para o nível seguinte, mais difícil.",
+  "ano": 1989,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Dig Dug II (1990)(Namco Ltd.).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1771,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "9455a8e345add91f557914a38e56a84d",
+  "_ssMd5_logo": "6a43000be70510b356a72725140865ba",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_banner": "aff08f2e6c03c422d96e2a2c97ea5830",
+  "_ssMd5_cartucho": "b5fb653e486516eaedd8ac950ade620d",
+  "_ssMd5_previa": "1b58ae5deb2011bb25a0873085f1ba36",
+  "_ssMd5_caixa3d": "b0be4ccee082495ec04cbafd3d3195ed"
 }

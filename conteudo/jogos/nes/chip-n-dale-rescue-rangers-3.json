@@ -1,11 +1,34 @@
 {
-  "nome": "Chip 'n Dale Rescue Rangers",
+  "nome": "Chip 'N Dale : Rescue Rangers",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20C/Chip%20'n%20Dale%20Rescue%20Rangers%20(emu-land%20Hack).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20C/Chip%20'n%20Dale%20Rescue%20Rangers%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chip-n-dale-rescue-rangers--capa-244acf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chip-n-dale-rescue-rangers--banner-31603f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chip-n-dale-rescue-rangers--logo-82bd62.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--chip-n-dale-rescue-rangers--previa-41ae3c.png",
+  "descricao": "A Conexão Salva-Ação (Rescue Rangers) é um grupo de pequenos heróis. Composto por dois esquilos, dois ratos e uma mosca... esses heróis podem ser pequenos, mas não há caso muito grande para eles assumirem. Este jogo começa de forma simples, com a missão de resgatar um gatinho pequeno, mas logo se transforma em um enredo mais amplo que coloca o grupo contra o seu arqui-inimigo, o rei do crime felino, Gatão (Fat Cat).",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Chip 'n Dale Rescue Rangers (emu-land Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1314,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "244acfc16cdb519e5b8c4d76c87cae2b",
+  "_ssMd5_logo": "82bd621d10e4a03c825672e8ab234e2e",
+  "_ssMd5_previa": "41ae3c8ea83cdc76bd27439ac7da81b4",
+  "_ssMd5_banner": "31603fc91e1fef7d2d1d3b63863f149c",
+  "_ssMd5_cartucho": "68c7fe8174759ff74716171051cb4c09",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "b78d10605d28049c7f3b89ba3998cb10"
 }

@@ -1,11 +1,34 @@
 {
-  "nome": "Code Name - Viper",
+  "nome": "Code Name : Viper",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20C_/Code%20Name%20-%20Viper%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Code%20Name%20-%20Viper%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--code-name-viper--capa-877d20.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--code-name-viper--banner-0a3e96.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--code-name-viper--logo-1e423a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--code-name-viper--previa-d4e798.png",
+  "descricao": "Tendo como pano de fundo a guerra às drogas do final dos anos 80 / início dos anos 90, o Code Name: Viper confronta diretamente o cartel de drogas em suas bases na América do Sul. Você interpreta um agente secreto americano que deve se infiltrar nas bases e mansões do cartel, reféns e informantes livres e juntar pistas sobre quem é o chefão - e inevitavelmente derrubá-lo. Equipe-se com um arsenal progressivamente mais poderoso à medida que o jogo avança da maneira padrão do side-scroller da NES.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Code Name - Viper (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1797,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "877d20d0eb17db76ff437f648e5343a7",
+  "_ssMd5_logo": "1e423a1b38e6277539c1b39e2ee4b9d4",
+  "_ssMd5_banner": "0a3e96c41f2faace0a8650291c151dc6",
+  "_ssMd5_previa": "d4e7985d92fc34eba753134fd04b5a24",
+  "_ssMd5_cartucho": "da59f04f90f775645e375f4265cdd2ef",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "1c066cd17a3df26d4368c326fba33c37"
 }

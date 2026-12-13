@@ -1,10 +1,34 @@
 {
-  "nome": "Dragon Spirit - Aratanaru Densetsu",
+  "nome": "Dragon Spirit : The New Legend",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Dragon%20Spirit%20-%20Aratanaru%20Densetsu%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-spirit-the-new-legend--capa-d05544.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-spirit-the-new-legend--banner-4b9395.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-spirit-the-new-legend--logo-ffa4c5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-spirit-the-new-legend--previa-33c9cf.png",
+  "descricao": "Galda decidiu atacar a terra e cabe a você detê-lo. Galda levou Iris, irmã de Lace, em cativeiro. Você é Lace, que, pegando a espada de seu pai, sai para derrotar Galda.\r\n\r\nVocê tem a capacidade de se transformar em um dragão e está nessa forma durante o jogo. Como dragão, você pode pegar power-ups ou upgrades que o ajudarão em sua luta. As atualizações podem incluir cabeças extras no seu dragão, saúde, tiros mais rápidos e muito mais.\r\n\r\nVoe e destrua tudo em seu caminho. No final de cada etapa, você precisará derrotar um chefe. Ter boas atualizações que não são perdidas por serem atingidas antes de chegar aos chefes ajudará.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragon Spirit - Aratanaru Densetsu (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1561,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "d0554402f58c8a52ac63e8dded9986bb",
+  "_ssMd5_logo": "ffa4c5cc72e01882b40e468081f7eeb7",
+  "_ssMd5_banner": "4b939541134ae2b18181a9577d559ce7",
+  "_ssMd5_previa": "33c9cf2ab815704126518430f64e202b",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "f987ad9dbabfc0193dcfa59247694779",
+  "_ssMd5_caixa3d": "d0f2a6278f82f9c50bb09405616a38de"
 }

@@ -1,11 +1,34 @@
 {
-  "nome": "Dragon Ninja",
+  "nome": "Bad Dudes",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Dragon%20Ninja%20(Japan)%20(Rev%20A).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Dragon%20Ninja%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--bad-dudes--capa-bcdc45.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--bad-dudes--banner-e8aea9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--bad-dudes--logo-4236f4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--bad-dudes--previa-408ff7.png",
+  "descricao": "Este jogo de ação de seis níveis foi convertido de uma moeda da Data East. A jogabilidade que envolve vencer uma sucessão de caras para completar o nível, depois um vilão de final de nível. A ação ocorre em dois níveis diferentes da tela, que podem ser saltados ou navegados usando escadas. Movimentos como socos e chutes estão em oferta. O método de controle torna o salto lateral bastante complicado.",
+  "ano": 1990,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragon Ninja (Japan) (Rev A).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1344,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "bcdc45dc701766e528af85a2ecb0b1c9",
+  "_ssMd5_logo": "4236f41b1924ccfe3951037dbcaf8178",
+  "_ssMd5_previa": "408ff72c042526b94ceb54fa3afe44e9",
+  "_ssMd5_banner": "e8aea9aab57ac9b34100040775e9e93c",
+  "_ssMd5_cartucho": "382556b99d31d77a269013d9e7dea994",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "cde539a411ad6748a50994cb1cc33dec"
 }

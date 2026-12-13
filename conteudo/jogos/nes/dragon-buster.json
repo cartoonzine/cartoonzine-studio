@@ -4,8 +4,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Dragon%20Buster%20(Japan).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Dragon%20Buster%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-buster--capa-3a658e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-buster--banner-7ead64.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-buster--logo-1218fe.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-buster--previa-404f96.png",
+  "descricao": "Adaptado de um jogo de arcade, Dragon Buster é um RPG para Famicom. Em um jogo de rolagem lateral, você joga como um jovem em um universo de fantasia que deve usar magia e essas armas para defender sua namorada de dragões e outros inimigos.",
+  "ano": 1987,
+  "generos": [
+    "Jogos de RPG",
+    "RPG de Ação"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragon Buster (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18647,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "3a658e84235da46b300ba528168bffc0",
+  "_ssMd5_logo": "1218fedb0448254b1635dbecb97cbae9",
+  "_ssMd5_previa": "404f968f7d003d94b5785373d70510c9",
+  "_ssMd5_banner": "7ead64d6f31d1d9bd4680cbaadec8dc2",
+  "_ssMd5_cartucho": "734521b24cb04b8580a694d76b41506c",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "91c9e2cf4352b494399d520e19554cfb"
 }

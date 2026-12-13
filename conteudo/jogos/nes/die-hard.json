@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Die%20Hard%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--die-hard--capa-80cd4a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--die-hard--banner-8d2de8.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--die-hard--logo-230493.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--die-hard--previa-44db27.png",
+  "descricao": "John McClain decide visitar sua esposa Holly na Nakatomi Plaza, apenas para descobrir que ela é tomada como refém no 30º andar, junto com vários outros reféns. O principal terrorista, Hans, está atrás do dinheiro trancado em um cofre no 30º andar. Seu hacker, Theo, está lentamente quebrando as fechaduras do cofre. Cabe a McClain detê-los. Die Hard para o Nintendo Entertainment System é muito diferente de seus outros colegas. O jogo é jogado de uma perspectiva de cima para baixo, em vez da perspectiva de 1ª / 3ª pessoa.",
+  "ano": 1992,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Die Hard (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1527,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "80cd4ab37da90d7cd453d8fab0620307",
+  "_ssMd5_logo": "2304937989db26d9783ee82403f22299",
+  "_ssMd5_banner": "8d2de8d3141d5030fb120ea509a9597e",
+  "_ssMd5_previa": "44db2718c4126f26c4673a2f190023f0",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "f80e84d113a78d57e0206cc05a23e374",
+  "_ssMd5_caixa3d": "98b25faf4baf9615ac9c5058de48d0dc"
 }

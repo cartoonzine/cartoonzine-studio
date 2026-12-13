@@ -1,10 +1,33 @@
 {
-  "nome": "Dragon Quest 34",
+  "nome": "Dragon Warrior III",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Dragon%20Quest%2034%20(DQ3%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-warrior-iii--capa-735a75.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-warrior-iii--banner-535399.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-warrior-iii--logo-250a3a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dragon-warrior-iii--previa-2181e6.png",
+  "descricao": "Dragon Quest III: As Sementes da Salvação (Dragon Quest III: Soshite Densetsu e ... no Japão e Dragon Warrior III nos EUA)\r\nUm dia, um jovem do reino de Aliahan parte para se encontrar com o rei por ocasião do seu décimo sexto aniversário. Seu pai, Ortega, é considerado o maior herói de todos os tempos em Aliahan, mas ele morreu lutando contra um monstro estranho perto de um vulcão ... Desde então, o jovem tenta se tornar um herói como seu pai. Durante seu encontro com o rei, o jovem aprende que se Baramos não for derrotado, o mundo estará à beira da ruína. Nosso herói, portanto, parte para salvar o reino de Aliahan e vingar seu pai.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragon Quest 34 (DQ3 Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18652,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "735a7557b5823a0ea824c1426fc05089",
+  "_ssMd5_logo": "250a3a30af12c80bd3bfec6541ef7832",
+  "_ssMd5_previa": "2181e6fdba4548fc6940817c6491fa23",
+  "_ssMd5_banner": "535399374a25197d3ccb82553b895217",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "0f02ee8b353ed7524d3da5a1b59f2a96",
+  "_ssMd5_caixa3d": "e19cd9e06b89d57b50aa20549469a4ca"
 }
