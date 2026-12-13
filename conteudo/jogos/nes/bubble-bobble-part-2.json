@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Most%20Expensive%20Games%20(2017)%20-%20PriceCharting.com/Bubble%20Bobble%20Part%202%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Taito/Bubble%20Bobble%20Part%202%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--bubble-bobble-part-2--capa-466b01.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--bubble-bobble-part-2--banner-8eb2b6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--bubble-bobble-part-2--logo-5d2138.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--bubble-bobble-part-2--previa-b40dce.png",
+  "descricao": "Cubby e Rubby, descendentes de Bub e Bob do Bubble Bobble original, devem resgatar sua amiga Judy, que foi sequestrada pelos malignos Skull Brothers!\r\n\r\nO jogo é parecido com o jogo original: você usa um dinossauro que cospe bolhas em seus inimigos, prendendo-os até tocar nas bolhas para fazê-las estourar e derrotar os inimigos presos. Mas Cubby e Rubby têm duas habilidades que seus ancestrais não possuíam: pressionando o botão de ataque, eles podem flutuar para cima - e, ao liberá-lo, disparam várias bolhas ao mesmo tempo. Eles também podem pegar itens especiais que aumentam seus pontos, velocidade e poder de ataque. Este jogo apresenta 80 níveis, novos inimigos e minijogos de bônus.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Bubble Bobble Part 2 (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1761,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "466b016ab890ff10d70fe1fb897e19a7",
+  "_ssMd5_logo": "5d213863842292673fd851bd2fed1c12",
+  "_ssMd5_previa": "b40dce76dead820382cabb6b969a5483",
+  "_ssMd5_banner": "8eb2b64a4933df70b601bd4bda183a0f",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "48a2a426c2673ad87849062dfbfc20a5",
+  "_ssMd5_caixa3d": "1462dde016ffdd5e60b144aebd9e7098"
 }

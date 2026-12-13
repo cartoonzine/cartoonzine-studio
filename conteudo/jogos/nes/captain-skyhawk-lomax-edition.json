@@ -1,10 +1,33 @@
 {
-  "nome": "Captain Skyhawk lomax edition",
+  "nome": "Captain Skyhawk",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20C/Captain%20Skyhawk%20(USA)_lomax%20edition.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-skyhawk--capa-7c6b3e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-skyhawk--banner-3094f7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-skyhawk--logo-23c3d1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-skyhawk--previa-869d29.png",
+  "descricao": "A Terra foi invadida por alienígenas e cabe a você detê-los. Pilotando um avião através de vários níveis, você deve explodir a artilharia e os aviões inimigos antes de assumir uma das quatro grandes bases. A ação é de uma perspectiva de cima para baixo, mas a paisagem é 3D e não plana como em jogos semelhantes. Seu avião pode ser atualizado em estações espaciais entre os níveis, e você precisa pilotar com precisão o seu avião na estação espacial. Depois de completar com sucesso todos os níveis, você tem que destruir o chefe alienígena final.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Captain Skyhawk (USA)_lomax edition.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1385,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "7c6b3e072b188c5338693a97237ee75c",
+  "_ssMd5_logo": "23c3d1654ff98da7991ed2e256f425cb",
+  "_ssMd5_banner": "3094f7df78e62908b4bd566857ad2910",
+  "_ssMd5_previa": "869d29d43bcafe5d43a11c436378ca86",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "a379f35f6519f7161150f21756b57777",
+  "_ssMd5_caixa3d": "03ddab57573badf3cefcc454f82c1723"
 }

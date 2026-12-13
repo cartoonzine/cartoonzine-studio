@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Alfred%20Chicken%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Alfred%20Chicken%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alfred-chicken--capa-0f07fa.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alfred-chicken--banner-68e4eb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alfred-chicken--logo-e5e347.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alfred-chicken--previa-d728e1.png",
+  "descricao": "Jogo de plataforma sem muito interesse. Jogamos como uma galinha que deve coletar diamantes.\nO jogo evolui verticalmente (pelo menos no primeiro nível), pulamos em trampolins e ao menor contato com ratos mecânicos, explodimos. O jogo já tem 11 anos e dá para ver.\n20/05 para quem gosta de jogos de plataforma.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Alfred Chicken (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18561,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "0f07fab1e660e3695ff6edb7cb14423f",
+  "_ssMd5_logo": "e5e347b7fabac7440c9d71cf40b4ce22",
+  "_ssMd5_banner": "68e4eb9b2669492ae442394a4b1828c3",
+  "_ssMd5_previa": "d728e19e81d807637d84b99d05de59dc",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "9f61d3b6557cb65e11b2d40f77eface9",
+  "_ssMd5_cartucho": "e83771b0d0a643083f14cbb27f29003f"
 }

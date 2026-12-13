@@ -1,10 +1,33 @@
 {
-  "nome": "Castlevania III Linear version v1.0",
+  "nome": "Castlevania III : Dracula's Curse",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20C/Castlevania%20III%20Linear%20version%20(Hack)%20v1.0.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-iii-dracula-s-curse--capa-15c2de.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-iii-dracula-s-curse--banner-23ed88.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-iii-dracula-s-curse--logo-82a078.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-iii-dracula-s-curse--previa-e1fe8e.png",
+  "descricao": "Se passando 100 anos antes dos eventos de Castlevania 1 e Castlevania 2, o vampiro Dracula se levantou para ameaçar a pequena vila de Warakiya. Cidadãos que baniram a família Belmont agora imploram pela ajuda de Trevor para matar o Drácula. Em seu estranho castelo, Drácula tem montado um enorme exército de criaturas mortas-vivas para varrer a Terra e trazer a escuridão eterna. Trevor concorda em ajudar e equipa o chicote herdado de sua família, o &quot;Caçador de Vampiros&quot;, para destruir Drácula.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Castlevania III Linear version (Hack) v1.0.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1278,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "15c2de7d46c337b7427ebb2a3ed02f8e",
+  "_ssMd5_logo": "82a078cb4588a7141b214470bde99ba5",
+  "_ssMd5_banner": "23ed8885c586c99d738ecdbd30b6cac0",
+  "_ssMd5_previa": "e1fe8e3f2d54ebe0c812bdc45f5d1188",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "4cede1ccf403c93f07e187ad1dfed93b",
+  "_ssMd5_caixa3d": "1b45fe5b6fe7b4116aeed27e01618787"
 }

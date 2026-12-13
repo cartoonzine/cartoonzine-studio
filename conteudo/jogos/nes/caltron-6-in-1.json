@@ -1,10 +1,33 @@
 {
-  "nome": "Caltron - 6 in 1",
+  "nome": "6 in 1 - Caltron",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Most%20Expensive%20Games%20(2017)%20-%20PriceCharting.com/Caltron%20-%206%20in%201%20(USA)%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--6-in-1-caltron--capa-3fba6c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--6-in-1-caltron--banner-c2145d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--6-in-1-caltron--logo-7e6760.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--6-in-1-caltron--previa-5ffcdd.png",
+  "descricao": "6-em-1 é um jogo não licenciado que contém um conjunto de seis jogos diferentes que não foram lançados separadamente. Inclui os seis jogos seguintes: \r\n-Cosmos Cop: clone de Space Harrier \r\n-Magic Carpet 1001 \r\n-Balloon Monster: clone de Pang e Buster Bros \r\n-Adam & Eve: clone de Balloon Fight \r\n-Porter: clone de Sobokan e Boxxle \r\n-Bookyman: clone de Make Trax e Crush Roller",
+  "ano": 1992,
+  "generos": [
+    "Variados"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Caltron - 6 in 1 (USA) (Unl).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18550,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "3fba6cbd0e5488c0f101235455ae9c86",
+  "_ssMd5_logo": "7e6760704907eff3f7c8daaaa4f0a0b2",
+  "_ssMd5_banner": "c2145d63b7f0e9bdc88c2726513400d8",
+  "_ssMd5_previa": "5ffcdd91874ee6f8420a2943ed63e462",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "558ce0d117da1c7f4912aeb70deb98f2",
+  "_ssMd5_caixa3d": "722e22b990e2f4ca78b782ab78f0490f"
 }

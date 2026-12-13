@@ -1,10 +1,33 @@
 {
-  "nome": "Castlevania Chorus of Mysteries v2",
+  "nome": "Castlevania - Chorus Of Mysteries",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20C/Castlevania%20Chorus%20of%20Mysteries%20v2%20(Castlevania%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-chorus-of-mysteries--capa-04c37d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-chorus-of-mysteries--banner-5c59d1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-chorus-of-mysteries--logo-eea9a4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-chorus-of-mysteries--previa-e77d6e.png",
+  "descricao": "Castlevania Chorus of Mysteries é um hack de Castlevania. Frequentemente considerado um dos melhores hack da série, ele se beneficia de um level design radicalmente diferente do original e muito bem-sucedido. A música também é nova, mesmo que às vezes seja covers.",
+  "ano": 2007,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Castlevania Chorus of Mysteries v2 (Castlevania Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 136576,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "04c37de28fbe748f4ee35da7a1d967bb",
+  "_ssMd5_logo": "eea9a40bd07b3dfa7c8e79c39f53d1c9",
+  "_ssMd5_banner": "5c59d1fea91ba65c0180a4a45bd3cca6",
+  "_ssMd5_previa": "e77d6e593d2179229e187cb742fc6be2",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "66ff950b28b2665987aeae90f6032e87",
+  "_ssMd5_caixa3d": "7c5bb32943ffbe6dcbc2ff87d521f40f"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Castlevania Orchestra of Despair v2",
+  "nome": "Castlevania - Overflow Darkness",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20C/Castlevania%20Orchestra%20of%20Despair%20v2%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-overflow-darkness--capa-6f240f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-overflow-darkness--banner-d10d12.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-overflow-darkness--logo-17ac04.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-overflow-darkness--previa-913d24.png",
+  "descricao": "Uma &quot;sequência de fãs&quot; de Castlevania I criada pelo Dr. Mario. Um hack da versão europeia do jogo NES Castlevania original. O sprite de Simão é retirado de Chronicles Castlevania.",
+  "ano": 2011,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Castlevania Orchestra of Despair v2 (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 154887,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "6f240f013ccbf1ecdea2c14402218c2b",
+  "_ssMd5_logo": "17ac04e430126ea24bddd6c409da617d",
+  "_ssMd5_previa": "913d24b7b36ff96eb1471f5cf27d9661",
+  "_ssMd5_banner": "d10d120a2821164c8578da5c6221f4c7",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "e94f9846e52eb378e6bfb1e4700fffd3",
+  "_ssMd5_caixa3d": "3c7724a786ec0f29131305c42293e8f9"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Castlevania II Rev Edition v1.0",
+  "nome": "Castlevania II : Simon's Quest",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20C/Castlevania%20II%20Rev%20Edition%20(Hack)%20v1.0.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-ii-simon-s-quest--capa-1fb8a6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-ii-simon-s-quest--banner-e6590a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-ii-simon-s-quest--logo-bb1df0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-ii-simon-s-quest--previa-e8150b.png",
+  "descricao": "Castlevania II: Simon's Quest é o segundo de três jogos Castlevania lançados no NES. Depois que o caçador de vampiros Simon Belmont destruiu o Conde Drácula no Castlevania original (1987), uma maldição do mal o dominou. A única maneira de Simon quebrar a maldição do conde é encontrar cinco partes do corpo de Drácula (que estão misteriosamente espalhadas pela Transilvânia) e queimá-las.\r\n\r\nAo contrário da maioria dos outros jogos de Castlevania, Simon's Quest não apresenta os estágios tradicionais, mas permite que você vague livremente pela terra da Transilvânia no estilo do Metroid da Nintendo. Em várias cidades Simon pode conversar com NPCs e comprar itens em lojas, adicionando um toque de RPG.",
+  "ano": 1988,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Castlevania II Rev Edition (Hack) v1.0.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1281,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "1fb8a6ed89829499fbc67f6efc188eb1",
+  "_ssMd5_logo": "bb1df00a2d70ae902fc73373f481a9d1",
+  "_ssMd5_banner": "e6590abfc82038c4118f5d21fa015a2d",
+  "_ssMd5_previa": "e8150b7f0a83942cd7014a43d194de71",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "f04f69bf4edbfb194e7e17fd412e67ef",
+  "_ssMd5_caixa3d": "02fa4548e237f8b1d73e05a2012c55a4"
 }

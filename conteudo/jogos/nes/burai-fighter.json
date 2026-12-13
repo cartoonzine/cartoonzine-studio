@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20B/Burai%20Fighter%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--burai-fighter--capa-3b1c93.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--burai-fighter--banner-a7644e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--burai-fighter--logo-925242.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--burai-fighter--previa-f980dd.png",
+  "descricao": "Em um canto remoto da galáxia, vive uma raça de super-cérebros conhecidos como Burai. Por milhares de anos, suas vastas capacidades mentais foram focadas em um objetivo: a conquista do universo! Para conseguir isso, eles estão criando enormes exércitos de robo-mutantes - criaturas bizarras, meio robô e metade carne viva. Com suas sete bases de produção produzindo milhares de robo-mutantes todos os dias, os exércitos Burai logo invadirão a galáxia - a menos que você possa detê-los! Coloque sua bateria de prótons, carregue seu canhão de laser e prepare-se para a batalha com o exército mais mortífero de bandidos mutantes do universo. De alguma forma, você deve penetrar nas sete bases do Burai, onde enfrentará um super mutante que guarda cada base - criaturas monstruosas como o Giganticrab, Jawsipede e Fangskull - até que finalmente enfrente o aterrador Slimedragon! Mas com o impressionante arsenal de armas sob seu comando, a vitória ainda pode estar ao seu alcance. Cabe a você livrar o universo do mal Burai de uma vez por todas!",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Burai Fighter (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1361,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "3b1c938d9f6e0ee5d4898d04bf905e83",
+  "_ssMd5_logo": "9252423d784efb0afe2b6bb7d8df4a21",
+  "_ssMd5_banner": "a7644e704ae88072816cbc1eaf73e74a",
+  "_ssMd5_previa": "f980dd79109b0f67bfe764d1a5b71505",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "24cf928245067af4dd9c435e2f03c80b",
+  "_ssMd5_caixa3d": "51ccc7f485850050776ba600ffab7078"
 }

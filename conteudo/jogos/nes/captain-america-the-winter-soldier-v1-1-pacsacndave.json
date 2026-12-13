@@ -1,10 +1,33 @@
 {
-  "nome": "Captain America The Winter Soldier v1.1 pacsacndave",
+  "nome": "Captain America and the Avengers",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20C/Captain%20America%20The%20Winter%20Soldier%20(Power%20Blade%202%20Hack)%20v1.1%20pacsacndave.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-america-and-the-avengers--capa-61e0a2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-america-and-the-avengers--banner-54a812.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-america-and-the-avengers--logo-21dc40.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-america-and-the-avengers--previa-bedb1d.png",
+  "descricao": "O Mandarin nocauteou o Homem de Ferro e a Visão. Desta vez é pessoal.\r\n\r\nVocê joga como Capitão América ou Hawkeye. No modo para um jogador, você deve lutar contra vários bandidos para resgatar o Homem de Ferro e a Visão. Este jogo é um scroller lateral, um pouco remanescente do Comando Bionic, no qual você luta através de um nível e depois passa para um mapa aéreo para decidir para onde ir a seguir. Entre os níveis, Wasp dá dicas.\r\n\r\nOs ataques do Capitão América são: quando ele está de pé, lança o escudo; quando ele estiver agachado, soco e quando estiver pulando, chute. Além disso, se você empurrar duas vezes em uma direção, Cap poderá fazer uma poderosa carga para frente com seu escudo por uma curta distância.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Captain America The Winter Soldier (Power Blade 2 Hack) v1.1 pacsacndave.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1762,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "61e0a27581df1b21872731eb336ea4a8",
+  "_ssMd5_logo": "21dc40d8d68bd0f7e8f8a8819a7cb486",
+  "_ssMd5_banner": "54a8124d63ea033106efdbea83f82e85",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_previa": "bedb1dc9869a3c095ea1344834128d76",
+  "_ssMd5_cartucho": "e2a8cc169f51706bf106bdf5004e0c29",
+  "_ssMd5_caixa3d": "9b122d265669df2a5e1a6980f24df966"
 }

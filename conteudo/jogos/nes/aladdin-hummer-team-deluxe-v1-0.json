@@ -1,10 +1,34 @@
 {
-  "nome": "Aladdin Hummer Team Deluxe v1.0",
+  "nome": "Aladdin (Hummer Team Version)",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20A-B/Aladdin%20Hummer%20Team%20Deluxe%20(Hack)%20v1.0.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--aladdin-hummer-team-version--capa-dfbf21.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--aladdin-hummer-team-version--banner-f3ff80.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--aladdin-hummer-team-version--logo-889418.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--aladdin-hummer-team-version--previa-d64dc2.png",
+  "descricao": "Aladdin é um porte da versão SNES do jogo de mesmo nome, lançado pela Hummer Team em 1995. O jogo é um dos portos piratas mais conhecidos e é comumente encontrado em multicarts (em sua forma MMC3 pirata).\nEste jogo é uma versão do SNES Aladdin. Possui todas as etapas do original e ainda possui o jogo bônus (embora o gênio esteja faltando devido à falta do Modo 7 do NES). Abu também está ausente deste portage. Os guardas podem atirar barris em você e nos civis. A enorme serpente também está faltando no final durante a luta contra Jafar. A física é programada de forma semelhante à de Somari, o que torna alguns dos níveis posteriores mais difíceis. Há também uma boa quantidade de cintilação de sprite no nível de gênio.",
+  "ano": 1996,
+  "generos": [
+    "Ação",
+    "Ação / Aventura"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Aladdin Hummer Team Deluxe (Hack) v1.0.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 367045,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "dfbf214592bfad351e2094d5f2dd64bc",
+  "_ssMd5_logo": "88941886acbfa7d027e332cacf46482b",
+  "_ssMd5_banner": "f3ff8079460489ed8eaedce690cb847d",
+  "_ssMd5_previa": "d64dc203265809d377d20cb59525e0db",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "b56a0276214e29249babad27c3d5b593",
+  "_ssMd5_caixa3d": "269e4f16539b31cf0b382c36f54bf880"
 }

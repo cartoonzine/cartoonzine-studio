@@ -1,10 +1,33 @@
 {
-  "nome": "Armana no Kiseki",
+  "nome": "Arumana No Kiseki",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Armana%20no%20Kiseki%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--arumana-no-kiseki--capa-c9248f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--arumana-no-kiseki--banner-6900ce.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--arumana-no-kiseki--logo-e9e320.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--arumana-no-kiseki--previa-18f1cf.png",
+  "descricao": "Uma jóia vermelha mágica conhecida como Almana é roubada de uma aldeia sem nome. Um ladrão foge com a jóia e transforma toda a aldeia em pedra. O jogador assume o papel de Kaito um herói que se assemelha a Indiana Jones e deve viajar através de seis níveis cavernosos em busca da jóia perdida. A principal fonte de transporte de Kaito é única. Além de apenas andar e saltar, como a maioria dos jogos de plataforma, ele também deve usar um gancho de grappling especial para alcançar plataformas que são muito altas. Para tornar as coisas um pouco mais difíceis, o gancho de garra só pode ser lançado de uma direção diagonal e não apenas diretamente acima.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Armana no Kiseki (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 71314,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "c9248ff3053290b69488ece9952869fe",
+  "_ssMd5_logo": "e9e320fd3134f2ab2225bcb4b5b0a824",
+  "_ssMd5_previa": "18f1cf98099c50f570cc0394e826959a",
+  "_ssMd5_banner": "6900ce65dcfb5a14f21a251f7c07cf7e",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "e3f03f0401e9685029b2eb214bc5bf61",
+  "_ssMd5_caixa3d": "0336c87889c80ea3842354d956583eda"
 }

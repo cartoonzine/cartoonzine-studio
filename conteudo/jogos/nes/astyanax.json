@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Astyanax%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--astyanax--capa-fef9ad.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--astyanax--banner-a84378.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--astyanax--logo-8bdd0a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--astyanax--previa-56645d.png",
+  "descricao": "Você é Astyanax, um garoto de dezesseis anos que tem o mesmo sonho noite após noite: uma princesa pedindo ajuda. Uma tarde, você é convocado para o mundo de Remnia por Cutie, uma duende, para salvar a princesa do reino. Você é o escolhido mencionado pelas profecias deles!\r\n\r\nSim, este é o seu cenário típico de história de fantasia. Você deve salvar o reino da horda maligna de Blackhorn! Ao longo do caminho, você encontrará poderes que o tornarão mais fortes e atualizarão sua arma; e você também pode desencadear ataques mágicos que atingem todos os inimigos na tela.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Astyanax (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1587,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "fef9ad0543917aebc4b93621a3c07ada",
+  "_ssMd5_logo": "8bdd0abe2600d766f0e439753d2620fb",
+  "_ssMd5_banner": "a8437834be6ae0507602bfd5303a308e",
+  "_ssMd5_previa": "56645d21435bc1e5eb51b32099aa14ed",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "0a9d29813037f3de0abd86697d6adf0a",
+  "_ssMd5_caixa3d": "38192549635b5274dec611d5f93435c9"
 }

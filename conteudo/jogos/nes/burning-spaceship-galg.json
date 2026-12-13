@@ -1,10 +1,34 @@
 {
-  "nome": "Burning Spaceship - Galg",
+  "nome": "Zunou Senkan Galg",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20A-B/Burning%20Spaceship%20-%20Galg%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--zunou-senkan-galg--capa-0d110c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--zunou-senkan-galg--banner-c9ed2a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--zunou-senkan-galg--logo-a1c529.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--zunou-senkan-galg--previa-beb214.png",
+  "descricao": "Zunou Senkan Galg (&quot;Brain Battleship Galg&quot;), referido apenas como Galg pela tela de título do jogo, é um jogo de tiro de rolagem vertical no qual o jogador deve navegar por uma série de ambientes parecidos com um cânion em busca de peças perdidas em um máquina de guerra. Cada etapa possui pelo menos uma peça, portanto o jogador deve visitar todas para encontrar o número necessário. Além disso, existem inúmeros segredos escondidos ao longo das várias fases do jogo, e o jogador frequentemente tem de escolher entre vários caminhos que conduzem a diferentes fases. O jogo se anuncia como um &quot;RPG&quot; em sua caixa de arte, referindo-se a essa camada adicional de complexidade.",
+  "ano": 1985,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Burning Spaceship - Galg (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 78578,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "0d110cdeb94a24defc992d2501b6521a",
+  "_ssMd5_logo": "a1c529397c1366c1453551e98c4ab266",
+  "_ssMd5_previa": "beb214bd07bcdc4fb1c02450a6807b02",
+  "_ssMd5_banner": "c9ed2a3fa5bc283fc72f45cb986ad761",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "008f4fea946b0b8a89028da451aa70ed",
+  "_ssMd5_caixa3d": "ed24c72fa2ef6b25c674bb0b0e4bd822"
 }

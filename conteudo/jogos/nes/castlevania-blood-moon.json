@@ -1,10 +1,33 @@
 {
-  "nome": "Castlevania Blood Moon",
+  "nome": "Castlevania - Blood Moon",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20C/Castlevania%20Blood%20Moon%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-blood-moon--capa-bfe2ba.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-blood-moon--banner-ef8123.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-blood-moon--logo-d350ef.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--castlevania-blood-moon--previa-f90cf3.png",
+  "descricao": "Este jogo é um hack original do Castlevania. Em Blood Moon, vários recursos importantes, mas não utilizados, da versão original de Castlevania foram adicionados. Por exemplo; o efeito de respingos de água, tendo que cortar um caminho na parede para progredir, uma falha relacionada à resistência dos ladrilhos, além de algumas armadilhas ao longo do caminho que tornam o jogo mais interessante. É um jogo muito difícil, reservado para mestres matadores de vampiros. Se você chegou lá por engano, corra!",
+  "ano": 2006,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Castlevania Blood Moon (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 151188,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "bfe2ba6b7d9a34e7357ee1d3ac26dbd1",
+  "_ssMd5_logo": "d350ef7517bc2d80191a1caea7db2607",
+  "_ssMd5_previa": "f90cf3b1bf926a00a6ac1d8c29639469",
+  "_ssMd5_banner": "ef8123159c254cbf4f3a4af33166156f",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "177b2027eeb2413abe831463cbfe4465",
+  "_ssMd5_caixa3d": "c08bc4b1ee562d43464d066e7d88d90f"
 }

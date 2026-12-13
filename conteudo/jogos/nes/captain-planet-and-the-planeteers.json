@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20C_/Captain%20Planet%20and%20the%20Planeteers%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-planet-and-the-planeteers--capa-138909.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-planet-and-the-planeteers--banner-dc74e4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-planet-and-the-planeteers--logo-ca3a03.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--captain-planet-and-the-planeteers--previa-551bfe.png",
+  "descricao": "Baseado na série de desenhos animados com o mesmo nome, o Capitão Planeta e os Planeteers são protetores ambientais. Cada Planeteer é dotado de um poder elementar especial que é usado para combater a poluição, preservar o meio ambiente e manter tudo em forma de navio. Quando os poderes dos Planetas se combinam, eles convocam o Capitão Planeta, um super-herói Capitão Planeta, guardião da Terra, é convocado. Os poderes de Gaia vigiam o mundo e designam os Planetistas para onde são necessários.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Captain Planet and the Planeteers (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1421,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "138909ecdb34c157cc2361a2cf4c2980",
+  "_ssMd5_logo": "ca3a0336060874ec70ac4fd3a1a1b6cc",
+  "_ssMd5_banner": "dc74e42347391992ef2a441dc9ea0413",
+  "_ssMd5_previa": "551bfed56b1cb82e6863d8d1bdd44d7b",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "22b7dfc56fa0f4fab8623c19932ae56c",
+  "_ssMd5_caixa3d": "0ca5b896639c127321e050f064e3d7a5"
 }

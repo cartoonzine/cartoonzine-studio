@@ -5,8 +5,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Alien%20Syndrome%20(USA)%20(Unl).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Alien%20Syndrome%20(USA)%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alien-syndrome--capa-778e36.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alien-syndrome--banner-d03a60.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alien-syndrome--logo-02ea67.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alien-syndrome--previa-d552e9.png",
+  "descricao": "Alien Syndrome é uma conversão de arcade de tiro com rolagem.\r\n\r\nSeu trabalho é correr e resgatar todos os cativos e chegar à escotilha de fuga antes que a bomba-relógio exploda. Então encare a mãe alienígena no final do nível.\r\n\r\nVocê pode jogar como um único jogador ou duas pessoas, revezando-se. (O jogador 2 inicia o jogo depois que o jogador 1 morre e vice-versa.)",
+  "ano": 1989,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Alien Syndrome (USA) (Unl).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1597,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "778e3666236df4c804d18b3a2cdae867",
+  "_ssMd5_logo": "02ea6727e790d1c5a63a577932f8fb59",
+  "_ssMd5_banner": "d03a60d28aa03662a75f2c001d55d7e7",
+  "_ssMd5_previa": "d552e917fba9f7774fb9906431f8e4cf",
+  "_ssMd5_cartucho": "94338e011ba3fa888de22bd1e91df21d",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "c514b7806d82ec16f2603a30e0343b7b"
 }

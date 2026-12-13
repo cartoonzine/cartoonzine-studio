@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Alex%20DeMeo's%20Race%20America%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alex-demeo-s-race-america--capa-44a5fb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alex-demeo-s-race-america--banner-6d2f58.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alex-demeo-s-race-america--logo-af0806.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alex-demeo-s-race-america--previa-b651e7.png",
+  "descricao": "Corvette ZR-1 Challenge é um jogo de corrida lançado para o sistema Nintendo NES. A particularidade do jogo reside na utilização de diferentes visões. Você controla seu carro usando a tela maior se você estiver na frente do seu oponente, uma tela menor à esquerda se você estiver atrás e outra em tela cheia vista aérea se você estiver na altura deles. Notamos neste cartucho a possibilidade de competir em corridas com dois jogadores. A jogabilidade quando é difícil de controlar, suas habilidades de pilotagem estarão no centro das atenções, você acelera com a seta frontal e muda de marcha com A enquanto libera o pedal do acelerador. Você terá então que tomar cuidado com outros motoristas e motociclistas para cruzar a linha de chegada antes do seu oponente.",
+  "ano": 1992,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Alex DeMeo's Race America (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18844,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "44a5fb11000b6524fb5f24594a3dee9f",
+  "_ssMd5_logo": "af0806a480e356a2656b84992c96091b",
+  "_ssMd5_banner": "6d2f58051d131574732089d34194c663",
+  "_ssMd5_previa": "b651e71097c398b57a7ec30439892eb8",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "a515e34dd4d556ace48198d7a6b223a3",
+  "_ssMd5_caixa3d": "2be67cb1a048c1627592df8d446348f4"
 }

@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Disney/Aladdin%20(Europe).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Aladdin%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--aladdin--capa-b0e096.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--aladdin--banner-a52a37.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--aladdin--logo-30d6ea.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--aladdin--previa-b19f56.png",
+  "descricao": "O jogo da Virgin baseado no filme animado da Disney de 1992 é um jogo de plataformas com rolagem lateral.\r\n\r\nO jogador controla Aladdin, que deve percorrer vários níveis com base nos locais do filme: das ruas e telhados de Agrabah, a Caverna das Maravilhas e a masmorra do sultão até o confronto final no palácio do Grande Vizir Jafar. Os guardas do sultão e também os animais do deserto querem impedir Aladdin em seu caminho. Ele pode se defender com a espada ou jogando maçãs. Ao lado das maçãs, Aladdin também pode coletar gemas que podem ser trocadas por vidas e continua com um comerciante viajante. Encontrar os ícones Genie ou Abu permite rodadas de bônus. A rodada de bônus Genie é um jogo de sorte disputado por maçãs, pedras preciosas ou vidas extras. Na rodada de bônus de Abu, o jogador controla o macaquinho que precisa pegar itens de bônus que caem do céu, mas sem tocar em nenhum dos objetos indesejados, como pedras e vasos.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Aladdin (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1319,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "b0e0960924a4eccb49bebda364178e8d",
+  "_ssMd5_logo": "30d6ea5373a9ef06691a2e80d262c33a",
+  "_ssMd5_banner": "a52a37e46ea110136af082a6474e1bf1",
+  "_ssMd5_previa": "b19f56a3b44097d83527782a597ee93c",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "b7522ce6967dc5a94f34143b0870aaba",
+  "_ssMd5_caixa3d": "233df943ad6ead1b826e787f0c2f46f6"
 }

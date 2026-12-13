@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Alien%20Syndrome%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alien-syndrome--capa-862c84.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alien-syndrome--banner-d03a60.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alien-syndrome--logo-548ee8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--alien-syndrome--previa-d552e9.png",
+  "descricao": "Alien Syndrome é uma conversão de arcade de tiro com rolagem.\r\n\r\nSeu trabalho é correr e resgatar todos os cativos e chegar à escotilha de fuga antes que a bomba-relógio exploda. Então encare a mãe alienígena no final do nível.\r\n\r\nVocê pode jogar como um único jogador ou duas pessoas, revezando-se. (O jogador 2 inicia o jogo depois que o jogador 1 morre e vice-versa.)",
+  "ano": 1989,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Alien Syndrome (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1597,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "862c8405ed2d1f91fa73ebfd530d79c0",
+  "_ssMd5_logo": "548ee8d8517c11227c1415d96815d73d",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_previa": "d552e917fba9f7774fb9906431f8e4cf",
+  "_ssMd5_cartucho": "fba8cafa66afe8fd464ca6f70efa6aa5",
+  "_ssMd5_banner": "d03a60d28aa03662a75f2c001d55d7e7",
+  "_ssMd5_caixa3d": "b6d1b18d61a17fe343e1a2b2c1ae7343"
 }

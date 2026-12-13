@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Attack%20of%20the%20Killer%20Tomatoes%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--attack-of-the-killer-tomatoes--capa-8b1923.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--attack-of-the-killer-tomatoes--banner-16e9c3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--attack-of-the-killer-tomatoes--logo-611ffd.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--attack-of-the-killer-tomatoes--previa-281e27.png",
+  "descricao": "Baseado no show de cartuns de mesmo nome, Attack of the Killer Tomatoes coloca o jovem Chad Finletter em uma jornada para superar os maus tomates mutantes e impedir que o louco Dr. Putrid T. Gangreen solte seu Doomsday Tomato. Com todos os cidadãos de San Zucchini apavorados com as verduras presas dos esgotos, Chad estará sozinho para enfrentar o flagelo do tomate. O médico não o leva de leve, no entanto, e enviou seu esquadrão especial de tomate, Zoltan, Beefstake, Mummato, Fang, Ketchuck e Tomacho, para detê-lo.\r\n\r\nO jogo é um jogo de salto de plataforma de rolagem lateral, onde o principal método de parar os tomates assassinos é pular sobre eles. A partir disso, eles se espalham, fogem ou se transformam em pedaços menores de tomate. Existem power-ups de energia para reabastecer a saúde do Chade.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Attack of the Killer Tomatoes (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 1389,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "8b1923b9d5484c5669eb401034978e47",
+  "_ssMd5_logo": "611ffd47222503f0c9660b07147b286e",
+  "_ssMd5_previa": "281e278008bc90f39132a27b09ea6fbd",
+  "_ssMd5_banner": "16e9c35238d66934d533519a8d225c51",
+  "_ssMd5_cartucho": "365cf91726e2f32b58f03acff0dc20a4",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_caixa3d": "5301286e312ee49ff4ec679fcaa5fee3"
 }

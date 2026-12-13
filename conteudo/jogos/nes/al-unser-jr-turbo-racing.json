@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Al%20Unser%20Jr.%20Turbo%20Racing%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Data%20East/Al%20Unser%20Jr.%20Turbo%20Racing%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--al-unser-jr-turbo-racing--capa-061dcb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--al-unser-jr-turbo-racing--banner-bf531a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--al-unser-jr-turbo-racing--logo-253d98.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--al-unser-jr-turbo-racing--previa-de264a.png",
+  "descricao": "Ao contrário de seu homônimo, o piloto da IndyCar Al Unser Jr., este jogo retrata corridas de Fórmula 1. Uma temporada consiste em dezesseis corridas, cada uma consistindo em treinos ilimitados, uma volta de qualificação e a corrida real (a posição inicial depende do resultado da qualificação). Claro que o objetivo é ganhar o campeonato obtendo resultados de corrida bem-sucedidos. Esses resultados também alteram a quantidade de &quot;pontos de configuração&quot;, que representam a qualidade do carro, que os jogadores podem usar antes da próxima corrida. Além do campeonato, há também um modo de contra-relógio disponível (com ou sem oponentes de IA).",
+  "ano": 1990,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Al Unser Jr. Turbo Racing (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-13",
+  "_ssRomEm": "2026-12-13",
+  "_ssId": 18563,
+  "_ssRegiaoOk": "2026-12-13",
+  "_ssMd5_capa": "061dcbeb1e611c6a193dc506b8d4bd95",
+  "_ssMd5_logo": "253d989e4ad927b5b6a42625b3b123af",
+  "_ssMd5_banner": "bf531a327c5b743c2ca2ed189498737d",
+  "_ssMd5_previa": "de264a48e0e4f8db483c4e7a55f91b3c",
+  "_ssCartEm": "2026-12-13",
+  "_ssPreviaEm": "2026-12-13",
+  "_ssMidiaOk": "2026-12-13",
+  "_ssMd5_cartucho": "3d076d2163eae03bccdca1967fa47bce",
+  "_ssMd5_caixa3d": "fc64af6dde9f2b4f5562e2dd575a6a00"
 }
