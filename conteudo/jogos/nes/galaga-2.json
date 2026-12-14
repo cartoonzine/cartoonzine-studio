@@ -1,10 +1,34 @@
 {
-  "nome": "Galaga",
+  "nome": "Galaga : Demons of Death",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Galaga%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaga-demons-of-death--capa-f922e0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaga-demons-of-death--banner-725b38.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaga-demons-of-death--logo-ad584f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaga-demons-of-death--previa-1f2ad1.png",
+  "descricao": "Galaga é um jogo de arcade vertical da Namco. Você controla um caça espacial na parte inferior da tela, rolando para a esquerda e para a direita, a fim de evitar bombas e ataques kamikaze de invasores alienígenas - e disparar seus próprios mísseis para revidar!\r\n\r\nHá um número infinito de estágios para avançar. Cada terceiro nível é um &quot;estágio de desafio&quot;, no qual você tem a chance de atirar no maior número possível de alienígenas e acumular pontos de bônus.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Galaga (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1531,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "f922e0ad8e0067a614267307187d8a08",
+  "_ssMd5_logo": "ad584f29b22670c213faee791d1e6e3d",
+  "_ssMd5_previa": "1f2ad1faf9b062e12f11af5da934ff06",
+  "_ssMd5_banner": "725b3874518f9386869ce579c2d71fb2",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "d80ad4643cbbdad7a55ec74a426fdafe",
+  "_ssMd5_caixa3d": "a68192b96e612256ffb2a98f96e9ca0b"
 }

@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Heisei%20Tensai%20Bakabon%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--heisei-tensai-bakabon--capa-5af2c2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--heisei-tensai-bakabon--banner-a4433b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--heisei-tensai-bakabon--logo-9fda43.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--heisei-tensai-bakabon--previa-b3b326.png",
+  "descricao": "Heisei Tensai Bakabon é um jogo de ação desenvolvido e publicado pela Namco, lançado no Japão em 1991.\nGenius Bakabon é baseado no anime e mangá &quot;Heisei Tensai Bakabon&quot;.\nO jogo é um jogo de plataforma vagamente semelhante ao Prince of Persia. Você se move com cuidado para evitar perigos, tomando cuidado para não cair pesadamente. Cada mundo de jogo tem quatro níveis, além de uma torre de chefe em estilo minijogo",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Heisei Tensai Bakabon (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88324,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "5af2c291b55f27b38a69ceb9fc03e977",
+  "_ssMd5_logo": "9fda435380873dcfeeff496935c42f50",
+  "_ssMd5_banner": "a4433b530f4aba5152fc4e727ad39c42",
+  "_ssMd5_previa": "b3b326c5d808df1008e53411f3fe8cf8",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "c2f06ac890c317d77778bc128b694348",
+  "_ssMd5_caixa3d": "e6fa858ac46b6d7efde5845089f48442"
 }

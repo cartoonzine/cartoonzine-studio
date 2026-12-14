@@ -1,12 +1,36 @@
 {
-  "nome": "Life Force - Salamander",
+  "nome": "Life Force",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20L/Life%20Force%20-%20Salamander%20(Europe).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Life%20Force%20-%20Salamander%20(Europe).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Life%20Force%20-%20Salamander%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--life-force--capa-d98ff5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--life-force--banner-6528e5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--life-force--logo-ae1318.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--life-force--previa-c7894b.png",
+  "descricao": "Em uma parte distante do universo, uma criatura alienígena chamada Zelos nasceu. À medida que crescia, seu apetite aumentava e logo ele começou a devorar galáxias, planetas e estrelas às centenas. Agora seu planeta apareceu no caminho de Zelos, e cabe a você e a um parceiro voar para a batalha para salvar seu mundo. Life Force é um shooter repleto de ação baseado no jogo de arcade. Existem seis níveis que alternam entre rolagem lateral e vertical, cada um deles terminando com um poderoso guardião. Ao longo do jogo, destruir certos inimigos liberará power-ups que podem ser usados ​​para equipar sua nave com armas mais poderosas, velocidade extra e escudos. A jogabilidade é para um jogador ou dois jogadores simultaneamente.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Life Force - Salamander (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1446,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "d98ff5708bbc04c786456b212adf232b",
+  "_ssMd5_logo": "ae1318e271e99c8c4f709fef0e8b7985",
+  "_ssMd5_previa": "c7894bc925a6248913b7d5235788d800",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "c691cd1f70d53c78d73a47e9670f1f4e",
+  "_ssMd5_banner": "6528e5ef110f897ad3c76d9a96fe9e55",
+  "_ssMd5_caixa3d": "e200ddfdd3ecdff0cc69d30abd40a3e2"
 }

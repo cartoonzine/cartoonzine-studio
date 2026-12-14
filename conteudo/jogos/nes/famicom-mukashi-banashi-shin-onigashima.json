@@ -1,9 +1,33 @@
 {
-  "nome": "Famicom Mukashi Banashi - Shin Onigashima",
+  "nome": "Famicom Mukashibanashi - Shin Onigashima - Kouhen",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Famicom%20Mukashi%20Banashi%20-%20Shin%20Onigashima%20(1987)(Nintendo)(J).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-mukashibanashi-shin-onigashima-kouhen--capa-0d1324.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-mukashibanashi-shin-onigashima-kouhen--banner-152143.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-mukashibanashi-shin-onigashima-kouhen--logo-7f04bf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-mukashibanashi-shin-onigashima-kouhen--previa-e71b40.png",
+  "descricao": "Once upon a time, there was an elderly couple living in Nagakushi village, a small village located far up in the mountains. The couple had no children, until one day, they were entrusted with the care of an infant boy and girl, as prophesied in a dream. The years went by, and when the two children were 8 years old, there was a terrible occurrence in the western capital. An evil dragon suddenly appeared in the city, turning humans into oni, ogres that suck away the souls of other humans. The oni advanced as far as Nagakushi village, stealing away the souls of the elderly couple. Fortunately the two children were left unharmed, and they set out on a quest to save their adopted parents, not realizing that this adventure would reveal the secret of their true origins...",
+  "ano": 1987,
+  "generos": [
+    "Aventura"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Famicom Mukashi Banashi - Shin Onigashima (1987)(Nintendo)(J).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 98623,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "0d132463343dcfeba2e504f0857b0010",
+  "_ssMd5_logo": "7f04bf3a724acf81910b93ebfc7284b8",
+  "_ssMd5_banner": "15214349b6872439f27e54177db7e1d7",
+  "_ssMd5_previa": "e71b408bb21d2ea4e9ea44a8f0045567",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "a9b5531d5cd285a12ebeda9fd04ef166",
+  "_ssMd5_caixa3d": "dd34d739905464acf6f4f2f95fc8205d"
 }

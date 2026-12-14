@@ -1,10 +1,33 @@
 {
-  "nome": "Hikari Shinwa - Palthena no Kagami",
+  "nome": "Hikari Shinwa - Palutena no Kagami",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Hikari%20Shinwa%20-%20Palthena%20no%20Kagami%20(Japan)%20(v1.1)%20%5Bb%5D.fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hikari-shinwa-palutena-no-kagami--capa-dc4b95.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hikari-shinwa-palutena-no-kagami--banner-6120a0.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hikari-shinwa-palutena-no-kagami--logo-f66a72.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hikari-shinwa-palutena-no-kagami--previa-02eddd.png",
+  "descricao": "In a time where humans and gods coexisted in harmony, the kingdom of Angel Land was ruled by two goddesses, Palutena the Goddess of Light and Medusa the Goddess of Darkness. While Palutena administered the light and helped the mortals cultivate their crops, Medusa despised the mortals and used the darkness to destroy their crops and turn the mortals into stone. Enraged, Palutena transformed Medusa into a hideous monster and banished her into the dark Underworld.\r\n\r\nBut Medusa would not go quietly. She assembled an army of monsters and evil spirits of the underworld to conquer Palutena's home, the Palace in the Sky. War erupted and Medusa's minions overwhelmed Palutena's army, eventually imprisoning the Goddess of Light. Medusa then seized the Three Sacred Treasuresâ€”the Mirror Shield, the Arrow of Light, and the Wings of Pegasusâ€”and gave them to her most powerful minions.\r\n\r\nDefeated and imprisoned, Palutena's only hope was to seek the help of Pit, a young angel trapped in the Underworld. Using the last of her strength, she sent Pit a magical bow. Thus, Pit set out on a quest to escape the Underworld, retrieve the Sacred Treasures that would help him defeat Medusa, and rescue Palutena and restore peace to Angel Land.\r\n\r\nThe original Famicom Disk System versions feature save slots, unlike the North American version which uses a password system (known in-game as &quot;Sacred Words&quot;). As with Metroid, the FDS version of Kid Icarus also features higher-quality music and sound effects that take advantage of the system's additional sound channels.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Hikari Shinwa - Palthena no Kagami (Japan) (v1.1) [b].fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88192,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "dc4b955e5e13fbdba27ec2d4476abf39",
+  "_ssMd5_logo": "f66a72eb2e1bba61f022a5243395125b",
+  "_ssMd5_banner": "6120a032edb905e8dab4ea0705c50d1e",
+  "_ssMd5_previa": "02eddd1a0f5018709a7ed7a8cd118a2f",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "5d59b3e5e2f6c7f5a3a5fa13b9f033d9",
+  "_ssMd5_caixa3d": "5bc73fd68f2177f23b52854b1418d313"
 }

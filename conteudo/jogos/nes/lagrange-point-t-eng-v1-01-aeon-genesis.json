@@ -1,9 +1,33 @@
 {
-  "nome": "Lagrange Point T+Eng v1.01 Aeon Genesis",
+  "nome": "Lagrange Point",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Games%20That%20Pushed%20the%20Hardware%20Limits%20-%20Racketboy.com/Lagrange%20Point%20(J)%20T%2BEng%20v1.01%20Aeon%20Genesis.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lagrange-point--capa-3ca76e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lagrange-point--banner-12ec3c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lagrange-point--logo-e5a3dc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lagrange-point--previa-9e69c0.png",
+  "descricao": "No século 22, a humanidade deixou a Terra. Uma nova era espacial começou, chamada de Era de Ísis. Os humanos construíram um oásis no espaço profundo, uma estação espacial chamada LaGrange Point. De lá, eles poderiam enviar expedições a planetas distantes e explorar o espaço. Você controla um jovem piloto chamado Jin. Um dia, quando você desce para LaGrange de sua nave espacial, você é atacado por invasores robóticos misteriosos. Sua tarefa agora é viajar pelo espaço e descobrir a causa do ataque. Mas você nem mesmo suspeita que logo estará envolvido em um profundo mistério que estava destinado há muito tempo ...",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Lagrange Point (J) T+Eng v1.01 Aeon Genesis.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 18728,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "3ca76ef95c3b3359e6f958b8dbee3ce7",
+  "_ssMd5_logo": "e5a3dc4bb6314b5fdcc092d13db291a7",
+  "_ssMd5_previa": "9e69c0fd55d8508623c38aeb1551d705",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "d3db5a63eb2b469c0145222bb29c3b55",
+  "_ssMd5_banner": "12ec3cade6b477781d9070aa5734cb2a",
+  "_ssMd5_caixa3d": "b87a0e43896ce96b04784017bcc9c652"
 }

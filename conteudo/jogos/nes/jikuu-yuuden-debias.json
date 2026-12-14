@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Jikuu%20Yuuden%20-%20Debias%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jikuu-yuuden-debias--capa-c74510.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jikuu-yuuden-debias--banner-ea3b55.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jikuu-yuuden-debias--logo-bee88a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jikuu-yuuden-debias--previa-6fee38.png",
+  "descricao": "Jikuu Yuuden: Debias é um jogo de RPG, desenvolvido pela Now Production e publicado pela Namco, lançado no Japão em 1987.",
+  "ano": 1987,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Jikuu Yuuden - Debias (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88379,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "c745104312fdd6b62f1397333496da35",
+  "_ssMd5_logo": "bee88adb5d3c76a33e57b86b287845d8",
+  "_ssMd5_banner": "ea3b55ec57fad301450384cb84037ff4",
+  "_ssMd5_previa": "6fee381067ff5ea4c6810ceeb57fe371",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "6f7df221f166c934824b7e4c9121c990",
+  "_ssMd5_caixa3d": "89eff67b2268a547bbd53c3f0fa28e5c"
 }

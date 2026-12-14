@@ -1,10 +1,33 @@
 {
-  "nome": "Idol Hotline - Nakayama Miho no Tokimeki High School",
+  "nome": "Idol Hotline - Nakayama Miho No Tokimeki High School",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Idol%20Hotline%20-%20Nakayama%20Miho%20no%20Tokimeki%20High%20School%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--idol-hotline-nakayama-miho-no-tokimeki-high-school--capa-b05494.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--idol-hotline-nakayama-miho-no-tokimeki-high-school--banner-0b82b7.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--idol-hotline-nakayama-miho-no-tokimeki-high-school--logo-5af589.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--idol-hotline-nakayama-miho-no-tokimeki-high-school--previa-c40f2f.png",
+  "descricao": "The game's protagonist enters Tokimeki High School and runs into a girl wearing glasses who looks identical to Miho Nakayama. Though the game is a standard text command-style adventure game similar to the Famicom Tantei Club series, in important scenes, the player is required to select a facial expression in addition to a verbal response. The four expressions (straight face, laughter, sadness, anger) must match the content of the response being given, and any incorrect responses immediately lead to the &quot;game over&quot; screen. This increased the game's difficulty considerably in comparison to other text adventure games where there were fewer incorrect choices. Some scenes specifically require that the dialogue not match with the expression. For instance, choosing a dialogue expressing joy with a straight face may be the correct choice in a certain situation because it represents a deeper level of emotion and thought on the part of the protagonist. This system allowed the game to simulate a level of complexity resembling actual love relationships, leading to its classification as a dating simulation rather than an adventure game. The game has two different endings, depending on the choices made during the game, and the prizes receivable via the Disk Fax network differed for each ending.",
+  "ano": 1987,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Idol Hotline - Nakayama Miho no Tokimeki High School (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88194,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "b054945cd8bee70d38d0d1eb654b14ba",
+  "_ssMd5_logo": "5af589b5c9856f7e7d559963c1cac3ef",
+  "_ssMd5_banner": "0b82b7fc3e88264ee6d2c0733a2b468d",
+  "_ssMd5_previa": "c40f2ffe0a432ebd11fefa2e93e507ab",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "bd81f6a450b318383b2a1fb5566e6b4c",
+  "_ssMd5_caixa3d": "c85fcb42b6532fe48febbc96b553b31a"
 }

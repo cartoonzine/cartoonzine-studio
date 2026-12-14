@@ -1,10 +1,33 @@
 {
-  "nome": "Kiwi Kraze - A Bird-Brained Adventure!",
+  "nome": "Kiwi Kraze : A Bird-Brained Adventure!",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Taito/Kiwi%20Kraze%20-%20A%20Bird-Brained%20Adventure!%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kiwi-kraze-a-bird-brained-adventure--capa-5a4ce7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kiwi-kraze-a-bird-brained-adventure--banner-85a37c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kiwi-kraze-a-bird-brained-adventure--logo-b8547a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kiwi-kraze-a-bird-brained-adventure--previa-88842b.png",
+  "descricao": "Um dia, uma tribo kiwi se divertia e brincava fora do zoológico, apenas para ser sequestrada pelo mal-intencionado Leopard Seal, que planeja vendê-los no mercado negro. Felizmente, durante o processo de sequestro, Tiki, líder da tribo, conseguiu escapar do saco, e seu trabalho é resgatar Phee-Phee e outros kiwis espalhados pela Nova Zelândia e mantidos em gaiolas em vários locais que incluem Auckland, Rotorua, Waitomo Caves, Strait Cook e Monte. Cozinhar.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Kiwi Kraze - A Bird-Brained Adventure! (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1518,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "5a4ce709d9ed00fb56bfd5f25e5d30dd",
+  "_ssMd5_logo": "b8547a949d3189cf9f27b4152c9dea3a",
+  "_ssMd5_previa": "88842bf168b4d418dedb6048dda0d6bd",
+  "_ssMd5_banner": "85a37c82c320ead4e98eb7adfc7a449d",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "225940f6eec0d7ca21e75db84c528d64",
+  "_ssMd5_caixa3d": "b18e58ea9b8f9282a3cfbe8d48ef46ca"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Final Fantasy II",
+  "nome": "Final Fantasy 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Final%20Fantasy%20(Japan)/Final%20Fantasy%20II%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-2--capa-b1756b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-2--banner-2627e0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-2--logo-0ac12f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-2--previa-559c4f.png",
+  "descricao": "O Império Paramekiano decidiu dominar o mundo. Seus soldados e Cavaleiros das Trevas perseguem pessoas inocentes, queimam aldeias inteiras, caçam bravos guerreiros. Agora Phin, a terra dos quatro heróis, foi destruída pelo império do mal. Apenas quatro jovens guerreiros puderam escapar, três homens e uma garota. A caminho de uma cidade vizinha, Altea, eles foram atacados pelos Cavaleiros das Trevas. Três deles foram levados com segurança a Altea pela ordem do exército rebelde. Mas um ainda não foi encontrado ...",
+  "ano": 1988,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Final Fantasy II (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1258,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "b1756bebcf43fead8ebf5e9c0d966138",
+  "_ssMd5_logo": "0ac12f9cf1db976ff0a654050c965e46",
+  "_ssMd5_previa": "559c4f18c355dcc051b80522fabdd994",
+  "_ssMd5_banner": "2627e03097987f05c16f1a7d156e11ab",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "d4f23c7ec8269f53782565f2d7ccf0f5",
+  "_ssMd5_caixa3d": "65e40df9209a4cb263b4b61db15d8cbd"
 }

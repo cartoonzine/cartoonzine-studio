@@ -1,10 +1,33 @@
 {
-  "nome": "Jarinko Chie - Bakudan Musume no Shiawase Sagashi",
+  "nome": "Jarinko Chie - Bakudan Musume No Shiawase Sagashi",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Jarinko%20Chie%20-%20Bakudan%20Musume%20no%20Shiawase%20Sagashi%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jarinko-chie-bakudan-musume-no-shiawase-sagashi--capa-a23434.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jarinko-chie-bakudan-musume-no-shiawase-sagashi--banner-4ba733.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jarinko-chie-bakudan-musume-no-shiawase-sagashi--logo-6c27bb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jarinko-chie-bakudan-musume-no-shiawase-sagashi--previa-381c76.png",
+  "descricao": "Jarinko Chie: Bakudan Musume no Shiawase Sagashi lit. Chie, a pirralha: filha bomba encontrando a felicidade) é um jogo gráfico de aventura desenvolvido pela Konami para a Famicom e publicado no Japão em 1988. É um jogo baseado no anime e mangá Jarinko Chie sobre uma garota confiável que luta para ajudá-la O pai problemático dirige uma pequena taverna em Osaka. Sem o conhecimento de seu pai, ela ocasionalmente visita sua mãe, que o deixou há não muito tempo. Ela planeja tentar reuni-los, mas não até que seu pai consiga um emprego. O jogo segue o enredo de vários episódios do anime. Embora seja em grande parte orientado por texto, há momentos em que o jogador deve jogar um minijogo para avançar para o próximo capítulo da história. Muito do texto do jogo é apresentado na orientação tradicional japonesa, escrito de cima para baixo e da direita para a esquerda. O jogo foi lançado apenas no Japão, e nunca traduzido do original em japonês.",
+  "ano": 1988,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Jarinko Chie - Bakudan Musume no Shiawase Sagashi (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88378,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "a2343487fdef41cc7623c1c6c1328d86",
+  "_ssMd5_logo": "6c27bb45aa2c0f2f3c0a485c18f0f6d8",
+  "_ssMd5_previa": "381c761a8dfafb63bae759f9ebf08c1c",
+  "_ssMd5_banner": "4ba733ccf663057f0911f124660bd3d0",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "62306f4880a264e2d400aabdb33b04e9",
+  "_ssMd5_caixa3d": "0dc182bc0abbc16ce4f7c06371a7db8e"
 }

@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20G/Galaxian%20(Japan)%20(Rev%20A).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaxian--capa-f9fc32.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaxian--banner-0640d4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaxian--logo-b44912.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaxian--previa-182f35.png",
+  "descricao": "Galaxian é um jogo de tiro em que o jogador está na parte inferior da tela, com um arranjo de alienígenas no topo. O jogador se move para a esquerda e direita para mirar em um alienígena, depois dispara uma bala na tela e o alienígena que ele atinge é morto. Os alienígenas são classificados como Drones, Emissários, Vespas e Comandantes, com aqueles mais altos na tela marcando mais pontos quando destruídos. Em intervalos definidos, um inimigo se move para baixo na tela em sua direção, escoltando um bombardeiro, que é um momento de alto perigo. Limpe uma onda e outra é gerada.",
+  "ano": 1984,
+  "generos": [
+    "Tiro",
+    "Tiro / Estilo Space Invader"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Galaxian (Japan) (Rev A).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1723,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "f9fc32da6d2a80c3c8e0382c2de03711",
+  "_ssMd5_logo": "b44912f0e334f218d8dc3bd5a9a30fde",
+  "_ssMd5_previa": "182f3532994c594f005603e16509f69a",
+  "_ssMd5_banner": "0640d42547886c678932f8d01846e6e2",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "17de0459dc3b0fb4fd08ae8b2fc00aeb",
+  "_ssMd5_caixa3d": "affe05a32602ff897bc181c618ee6a80"
 }

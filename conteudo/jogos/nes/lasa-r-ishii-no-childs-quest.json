@@ -1,10 +1,33 @@
 {
-  "nome": "Lasa-r Ishii no Childs Quest",
+  "nome": "Lasalle Ishii No Child's Quest",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Lasa-r%20Ishii%20no%20Childs%20Quest%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lasalle-ishii-no-child-s-quest--capa-1aabf7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lasalle-ishii-no-child-s-quest--banner-7d558d.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lasalle-ishii-no-child-s-quest--logo-121e93.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lasalle-ishii-no-child-s-quest--previa-fd9b73.png",
+  "descricao": "La Salle Ishii no Childs Quest foi desenvolvido e publicado pela Namco. Ele apresenta e tem o nome de uma personalidade da TV japonesa La Salle Ishii e se concentra em um empresário prejudicado (o protagonista, nomeado pelo jogador) e sua banda J-Pop de três membros &quot;Childs&quot;. A fim de obter a fama e os fundos necessários para fazer de Childs um grande sucesso, o jogador (como o empresário) deve &quot;lutar&quot; com vários funcionários estressados ​​e convencê-los a dar royalties à banda, equipar a banda com o equipamento de que precisam para se apresentar e voar pelo Japão estabelecendo negócios e obtendo mais dinheiro. Além disso, o grupo opera na batalha como uma entidade única - cada peça do equipamento também se aplica a todos os membros da banda simultaneamente.\nO jogo é quase idêntico ao Dragon Quest, mas se torna consideravelmente mais estranho por seu cenário japonês moderno e premissa incomum.",
+  "ano": 1989,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Lasa-r Ishii no Childs Quest (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88439,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "1aabf74f5085670b3154bf06749a624e",
+  "_ssMd5_logo": "121e9307ff1e5e2b3e6aa104f4fe5d72",
+  "_ssMd5_previa": "fd9b73fbdc58a54127b4a078698b1afb",
+  "_ssMd5_banner": "7d558daa7e03b2c2095bfbd5d7c5db45",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "2e3877a5381856939702d35804753b42",
+  "_ssMd5_caixa3d": "63555dacf07eb56920360be91d0a7905"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Higemaru Makai-jima - Nanatsu no Shima Daibouken",
+  "nome": "Makai Island",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Higemaru%20Makai-jima%20-%20Nanatsu%20no%20Shima%20Daibouken%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--makai-island--capa-f0768c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--makai-island--banner-d1867f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--makai-island--logo-826ef6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--makai-island--previa-0793fe.png",
+  "descricao": "Higemaru Makaijima (Makaijima Nanatsu no Shima Daibouken, literalmente: Ilha do Inferno: A Grande Aventura das 7 Ilhas) é um jogo de ação e aventura desenvolvido para os computadores familiares Famicom e MSX e lançado pela Capcom em 1987. É a sequência. um jogo de arcade de 1984 desenvolvido pela Capcom conhecido como Pirate Ship Higemaru. Nem o jogo de arcade nem esta adaptação de aventura foram lançados fora do Japão, embora exista um protótipo para um lançamento norte-americano cancelado na NES, onde deveria ser renomeado para &quot;Ilha Makai&quot;.",
+  "ano": 1987,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Higemaru Makai-jima - Nanatsu no Shima Daibouken (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 71405,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "f0768cf5612b029e206eacb7ae3a11f3",
+  "_ssMd5_logo": "826ef6bb8622b48ceed3796a82202644",
+  "_ssMd5_previa": "0793fe1c6240a39e7d1a3ef590df38b4",
+  "_ssMd5_banner": "d1867fee0d980ba518d9b357807d2b20",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "f2bc734a1aace449b770e2dbef2df248",
+  "_ssMd5_caixa3d": "672b4e0f4bffb28bb4165356ba0dc1f9"
 }

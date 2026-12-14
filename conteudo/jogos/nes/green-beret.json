@@ -3,7 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Green%20Beret%20(1987)(Konami).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--green-beret--capa-2fb070.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--green-beret--banner-2ed612.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--green-beret--logo-f7b2a7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--green-beret--previa-f9f2e9.png",
+  "descricao": "Based on the arcade game of the same name, the player's objective in the FDS version was changed from rescuing prisoners to destroying a secret weapon being developed in the enemy's headquarters. Additionally, a 2-players co-operative mode was introduced as well, allowing two players to play simultaneously (with Player 1 in blue and Player 2 in red). The play mechanics are essentially identical to the arcade version, however the Flamethrower is removed (only the Rocket Launcher and Grenades remained) and two new power-up items are introduced: a Star mark which grants invincibility and a pistol with unlimited ammo, both which are only usable for a limited period. The FDS version also features two additional stages that were not in the arcade game: an airport set between the Missile Base and the Harbor, where the player faces a group of rocket soldiers at the end; and a new final stage set inside the enemy's base in which the player must disarm a nuclear missile at the end that is about to be launched; by using rocket launchers dropped by enemy soldiers. The flamethrower corps at the end of the Warehouse stage was replaced by a paratrooper unit.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Green Beret (1987)(Konami).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 98635,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "2fb0701c5243746730b40f64595a80ef",
+  "_ssMd5_logo": "f7b2a730ef02ebc2cb5d8fc943b9d51d",
+  "_ssMd5_banner": "2ed6125d8f2aa2ab9832f0ffe22420ab",
+  "_ssMd5_previa": "f9f2e91d903177b7728f6919b6c15b99",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "a5e82acc5ca3c78c25c039ff99128f46",
+  "_ssMd5_caixa3d": "04eab2839a60e8bca6d76e842ad2b763"
 }

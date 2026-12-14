@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20J/James%20Bond%20Jr%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--james-bond-jr--capa-252328.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--james-bond-jr--banner-b327b7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--james-bond-jr--logo-289608.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--james-bond-jr--previa-246dc1.png",
+  "descricao": "Baseado em uma série de desenhos animados com o mesmo nome, você controla o sobrinho adolescente de James Bond, James Bond Jr. Muitos cientistas desapareceram e é tarefa de James Bond Junior encontrar os cientistas e salvar o mundo. Os agentes viram locais de mísseis em uma ilha e acreditam que Scumlord é responsável. Tudo em um dia de trabalho...\r\n\r\nA jogabilidade é um scroller lateral semelhante ao Contra.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "James Bond Jr (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1435,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "25232867952b1becdebb54e3bb27e581",
+  "_ssMd5_logo": "2896086e7edced210722d3c79beba312",
+  "_ssMd5_banner": "b327b7d3018150f27adc67eb64bf9454",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "246dc14273274e1b47d883cc37d7b948",
+  "_ssMd5_cartucho": "865a4184057c789b640ce6acf50aa307",
+  "_ssMd5_caixa3d": "c12b5e61d6c9179ce378676f189588f6"
 }

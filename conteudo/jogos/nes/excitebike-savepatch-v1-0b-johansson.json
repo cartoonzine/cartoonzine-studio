@@ -1,9 +1,33 @@
 {
-  "nome": "Excitebike Savepatch v1.0b Johansson",
+  "nome": "Excitebike",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/Nintendo%20Black%20Box%20Games/Excitebike%20(JU)%20Savepatch%20v1.0b%20Johansson.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--excitebike--capa-5c0284.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--excitebike--banner-8ab9a3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--excitebike--logo-8c0156.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--excitebike--previa-422ed5.png",
+  "descricao": "Corra sozinho contra o relógio ou compita com outros pilotos de motocross em 5 pistas cheias de longas retas, grandes saltos e obstáculos para vencer o campeonato Excitebike.\r\n\r\nCrie suas próprias pistas, colocando saltos e obstáculos de todos os tamanhos e formas diferentes na pista e escolhendo quantas voltas cada corrida terá, depois corra contra o relógio ou outros pilotos para ver como sua pista se sai na competição.",
+  "ano": 1985,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
+  "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Excitebike (JU) Savepatch v1.0b Johansson.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1371,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "5c02847e4103544e09fa3d9ea4adfbbc",
+  "_ssMd5_logo": "8c01560279dd6a4880bf90a2bd080a44",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "8ab9a3a157dd43a4ee66d5343f872d43",
+  "_ssMd5_cartucho": "4b8e9378175a9fb86b3b24beec568983",
+  "_ssMd5_previa": "422ed50d8f182078631f895bc2de87b2",
+  "_ssMd5_caixa3d": "d05dff2627f099e67fd4ebb285f6b964"
 }

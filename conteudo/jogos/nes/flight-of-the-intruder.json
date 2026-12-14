@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Flight%20of%20the%20Intruder%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--flight-of-the-intruder--capa-9b8b1c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--flight-of-the-intruder--banner-d372dc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--flight-of-the-intruder--logo-4d280d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--flight-of-the-intruder--previa-0dbe8e.png",
+  "descricao": "Junte-se a &quot;Tiger&quot; Cole e &quot;Cool Hands&quot; Grafton enquanto comanda os Aviadores Navais dos EUA sobre o Vietnã. Enfrente MiGs, AAA e SAM e a natureza implacável da aviação de transporte. Configure o carregamento de cada avião para sua missão, planeje seu pacote de missões e voe suas missões. Comande várias seções de aviões e alterne entre elas à vontade. Quando terminar, você pode até tentar POUSAR em um porta-aviões.",
+  "ano": 1991,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Flight of the Intruder (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1880,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "9b8b1c3df847f80afdd6b78b2edfe60c",
+  "_ssMd5_logo": "4d280de144d6b533ae7f334bb5faf99b",
+  "_ssMd5_previa": "0dbe8e517ddaab6b09e537c1fc764cf4",
+  "_ssMd5_banner": "d372dc3fd9850580ad6ace5e547b6fb1",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "f1184b3a47e20954f617402ce101d940",
+  "_ssMd5_caixa3d": "a5fe96f9913de72fb16d3c813b2c0017"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Faria - A World of Mystery & Danger!",
+  "nome": "Faria : A World of Mystery & Danger!",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Faria%20-%20A%20World%20of%20Mystery%20%26%20Danger!%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--faria-a-world-of-mystery-e-danger--capa-5b86cd.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--faria-a-world-of-mystery-e-danger--banner-eb9ba1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--faria-a-world-of-mystery-e-danger--logo-408f23.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--faria-a-world-of-mystery-e-danger--previa-a8642f.png",
+  "descricao": "Faria é um RPG de ação sobre Nes. Um poderoso mago sequestrou a filha do rei. Você viajou de uma terra distante para atender ao chamado do rei. Obviamente, sua missão é lutar contra o mago e seus asseclas para salvar a princesa. Felizmente, mais de 70 itens e armas diferentes o ajudarão nessa missão.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Faria - A World of Mystery & Danger! (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 18667,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "5b86cd2e47986b7f029d98f1e805bbe9",
+  "_ssMd5_logo": "408f23146933ef80506ab84bbe88c710",
+  "_ssMd5_banner": "eb9ba1443fc5cd9756806b0dd7392082",
+  "_ssMd5_previa": "a8642fbf04d5c7b74154a0a5c6cc6930",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "eb270347ef9a8e8ccf40b954730e5647",
+  "_ssMd5_caixa3d": "6674f5aa92415e6b8c09d9044b11d303"
 }

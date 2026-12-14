@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20HAL/Gall%20Force%20-%20Eternal%20Story%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gall-force-eternal-story--capa-7c48c9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gall-force-eternal-story--banner-899513.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gall-force-eternal-story--logo-726ea3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gall-force-eternal-story--previa-e135a6.png",
+  "descricao": "Gall Force é um videogame baseado no anime de mesmo nome. Este é o único jogo desenvolvido em torno da série Gall Force. Uma guerra galáctica está acontecendo entre os Solnoids e os Paranoids há muito tempo. O jogo é um tiroteio e segue uma história diferente da do OAV. O personagem principal é Rabby voando pela Terra e seis regiões diferentes do espaço para salvar cada um de seus tripulantes. A cada membro da tripulação salvo, você ganha acesso a um novo recurso para o seu barco.",
+  "ano": 1986,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Gall Force - Eternal Story (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 71390,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "7c48c96906f45bdc6088472f896d8fc2",
+  "_ssMd5_logo": "726ea3a3f8699d9c58e9c1833e1cee11",
+  "_ssMd5_banner": "899513036a26cb73042c962b1cc07887",
+  "_ssMd5_previa": "e135a6f0d50e3011b88d4df4d8d7a2b6",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "083ad6a5bb45e6ebdeb369cf3c14049e",
+  "_ssMd5_caixa3d": "0a5de98220c0f177e66283563dcc3b70"
 }

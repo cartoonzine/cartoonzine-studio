@@ -1,10 +1,34 @@
 {
-  "nome": "Fire Emblem",
+  "nome": "Fire Emblem Gaiden",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Fire%20Emblem%20%5BT%2BEng_Quirino%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fire-emblem-gaiden--capa-7f4e5b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fire-emblem-gaiden--banner-6ce650.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fire-emblem-gaiden--logo-624a50.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fire-emblem-gaiden--previa-cefaa0.png",
+  "descricao": "Em um golpe de estado, um general depõe o rei e cabe a um jovem herói Alm, juntar-se a um exército rebelde e lutar contra essa regra injusta.\r\n\r\nO jogo acontece em mapas de batalha nos quais o jogador move todos os personagens por sua vez (ou permite que eles assaltem / agrupem por meio do menu). Se os personagens entrarem em combate corpo a corpo, a exibição muda para uma vista lateral e os personagens atacam o inimigo uma ou várias vezes (geralmente provocando um contra-ataque) pelo qual o personagem recebe pontos de experiência.",
+  "ano": 1992,
+  "generos": [
+    "Jogos de RPG",
+    "RPG Táctico"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Fire Emblem [T+Eng_Quirino].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1294,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "7f4e5b8afa8d82cf8d0499a3f3e84d9a",
+  "_ssMd5_logo": "624a50ee924f320cb912cab94f29be55",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "cefaa0aa586453ce363a85b234addac7",
+  "_ssMd5_banner": "6ce650d2273fc45c8738d1953d07478b",
+  "_ssMd5_cartucho": "87324e5d07291e6f74209773ba83ed9b",
+  "_ssMd5_caixa3d": "9bc62708cf6c93e847877004bbda5f50"
 }

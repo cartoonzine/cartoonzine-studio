@@ -1,10 +1,33 @@
 {
-  "nome": "Galaxy 5000",
+  "nome": "Galaxy 5000 : Racing in the 51st Century",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Activision/Galaxy%205000%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaxy-5000-racing-in-the-51st-century--capa-51d83b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaxy-5000-racing-in-the-51st-century--banner-a1f921.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaxy-5000-racing-in-the-51st-century--logo-20d3ef.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--galaxy-5000-racing-in-the-51st-century--previa-88709a.png",
+  "descricao": "O futuro das corridas de Grand Prix está no espaço sideral. E você é um dos melhores turbo-pilotos do sistema solar. Mas você é forte o suficiente para vencer o desafio final das corridas, o GALAXY 5000? Dezenas de objetos de pista, incluindo minas terrestres, torres de armas, zappers velozes, portas de dobra e picos solares mortais! Efeitos sonoros digitalizados impressionantes. Ouça o motorista gritar enquanto ele cai da pista. Use seus ganhos para reparar danos ou atualize para um turbo-craft mais poderoso!",
+  "ano": 1991,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Galaxy 5000 (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1661,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "51d83b1838a521497eaf74657065fb35",
+  "_ssMd5_logo": "20d3ef548c67cce6b32d44257f42ff3f",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "a1f921f0c0092406561e720372598e30",
+  "_ssMd5_previa": "88709abcd025eb7df073defad2cb7e6a",
+  "_ssMd5_cartucho": "4508483c8f823aecb89e0b0cb18fc8de",
+  "_ssMd5_caixa3d": "7699897a7b392ae67db6e2f0f7b2fa23"
 }

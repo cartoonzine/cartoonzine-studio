@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20L/Lethal%20Weapon%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lethal-weapon--capa-97aabd.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lethal-weapon--banner-a0ecc9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lethal-weapon--logo-9c3335.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lethal-weapon--previa-827d5a.png",
+  "descricao": "a arma letal sabe ??? o filme com mel gibson e danny glover !! aqui está a adaptação do primeiro filme em uma plataforma bastante agradável",
+  "ano": 1993,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Lethal Weapon (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 18731,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "97aabd910a2100cfcf58f5c71ce3e893",
+  "_ssMd5_logo": "9c33357d6f165b4c81f4873c75b58d42",
+  "_ssMd5_banner": "a0ecc96e1ed01e85a202dc70205e87ad",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "827d5ad4e0d072f127f6b8ae1c1d903d",
+  "_ssMd5_cartucho": "93acdfd4b031154bd8d32d83d172848d",
+  "_ssMd5_caixa3d": "a1779f07d1446e413ff82e686446f2f0"
 }

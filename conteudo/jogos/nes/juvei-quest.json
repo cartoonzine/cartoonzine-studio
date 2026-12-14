@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Juvei%20Quest%20(Japan)%20(Rev%201).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Juvei%20Quest%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--juvei-quest--capa-9011c1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--juvei-quest--banner-c98033.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--juvei-quest--logo-7d4fdc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--juvei-quest--previa-686d48.png",
+  "descricao": "Juvei Quest é um RPG que poderia competir facilmente com pesos pesados ​​como Dragon Quest. O título contém uma grande história, personagens adoráveis, um sistema de combate baseado em turnos inteligente com muitas habilidades e habilidades para usar. o jogo é vendido até com um jogo de mesa. A história em si se passa durante a era Sengoku do antigo Japão sob o ataque de uma força demoníaca chamada &quot;A Horda Demoníaca&quot;, uma interpretação bastante vaga do famoso samurai de um olho - Yagyuu Juubei, uma das figuras mais românticas da história japonesa que provavelmente viveu durante o Segundo Shogun Tokugawa.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Juvei Quest (Japan) (Rev 1).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88388,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "9011c1862b4496c367355791c7c12caa",
+  "_ssMd5_logo": "7d4fdc3517dcabc5917d6940d9d6b68c",
+  "_ssMd5_banner": "c980337b58532186525aba488f1577c3",
+  "_ssMd5_previa": "686d48b25062644b63e2ad9cd12e6b3b",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "542556662c026e9ead13e782bab3c3a6",
+  "_ssMd5_caixa3d": "3130d1fc0f5ece5c8b41735600280582"
 }

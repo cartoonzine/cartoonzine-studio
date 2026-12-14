@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Exciting%20Billiard%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--exciting-billiard--capa-942037.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--exciting-billiard--banner-8bea34.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--exciting-billiard--logo-1fe98e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--exciting-billiard--previa-f9de7e.png",
+  "descricao": "Exciting Billiard is a billiard simulation game developed and published by Konami for the Family Computer Disk System in 1987. It was the first of Konami's &quot;Exciting Sports&quot; series produced for the Nintendo Famicom, similar to Namco's own &quot;Family Sports&quot; label. Exciting Billiard offers players four modes of play. Break Shot is a single player only mode, where the player competes against other pool hustlers for money, attempting to earn enough money to graduate to higher and more impressive venues with increasing amounts of money on each bet. The remaining three modes can be played with one to four players at a time (human or computer controlled), with each players' progress capable of being saved to disk.",
+  "ano": 1987,
+  "generos": [
+    "Esporte",
+    "Esporte / Sinuca"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Exciting Billiard (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88166,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "9420377c2db06ef20b2dd85cb68ddd22",
+  "_ssMd5_logo": "1fe98e14df22b94811f6ece87dd9195a",
+  "_ssMd5_banner": "8bea34b6e591b088d5999471752adf28",
+  "_ssMd5_previa": "f9de7eade2fb866b9e55832a8ebed8c1",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "2bb07bdca4b1041379111346249d339f",
+  "_ssMd5_caixa3d": "12daa00f4ab484c1d5babf68117e585f"
 }

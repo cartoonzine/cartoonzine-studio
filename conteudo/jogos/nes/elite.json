@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20E/Elite%20(Europe)%20(En%2CFr%2CDe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--elite--capa-35ffaf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--elite--banner-fad084.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--elite--logo-fff094.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--elite--previa-86c70a.png",
+  "descricao": "Você tem um navio praticamente sem equipamento. Leve-a e troque entre os diferentes sistemas estelares. Você pode estar seguro e negociar com margens reduzidas entre os sistemas seguros, ou correr alguns riscos e negociar com sistemas anárquicos enquanto observa piratas. Você pode economizar nos custos de combustível comprando uma colher de combustível e voando perto do sol, mas, novamente, cuidado com os piratas! Ou seja, você mesmo, seja um pirata e invada outras embarcações ... Não receba uma reputação ruim, pois a polícia irá atrás de você ... Entre nas estações espaciais e faça seus negócios (alguns podem levar contrabando ...) Atualize sua nave com seu produto com melhores armas, escudos e outros equipamentos. Com 8 galáxias diferentes, cada uma com centenas de planetas, há muito espaço para exploração! Você pode fazer sua reputação chegar à &quot;elite&quot;?",
+  "ano": 1991,
+  "generos": [
+    "Simulação",
+    "Simulação / Ficção Científica"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Elite (Europe) (En,Fr,De).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1309,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "35ffaf5456593ef0257acb0fe2994e89",
+  "_ssMd5_logo": "fff094dc43c5c366d26defd1ee9b8e11",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "86c70a78f1a7350ac0270ef1312a83b1",
+  "_ssMd5_banner": "fad084174b03ef2b8af1ab92c23814bf",
+  "_ssMd5_cartucho": "e2a0990755b0b0f0b6d6e61ef28f913e",
+  "_ssMd5_caixa3d": "878dd082c15221c510eed20400537063"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "King Kong 2 - Ikari no Megaton Punch",
+  "nome": "King Kong 2 - Ikari No Megaton Punch",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/King%20Kong%202%20-%20Ikari%20no%20Megaton%20Punch%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--king-kong-2-ikari-no-megaton-punch--capa-deb74b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--king-kong-2-ikari-no-megaton-punch--banner-af2d72.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--king-kong-2-ikari-no-megaton-punch--logo-d01aa4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--king-kong-2-ikari-no-megaton-punch--previa-cc7f34.png",
+  "descricao": "King Kong 2: Ikari no Megaton Punch é a adaptação do filme homônimo lançado no mesmo ano. Neste jogo, você joga como Kong, buscando libertar seu companheiro preso. Para isso você terá que percorrer nove áreas diferentes (base militar, região montanhosa, selva, cidade, etc.) e destruir seus inimigos com socos, esmagando-os ou até mesmo lançando pedras. O jogo se passa inteiramente em vista de cima, como em um Zelda, e alguns itens estão ocultos.",
+  "ano": 1986,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "King Kong 2 - Ikari no Megaton Punch (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 18798,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "deb74b915cf9554c207f8ab768843f06",
+  "_ssMd5_logo": "d01aa43837383af704d812b4caa66c73",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "af2d72e94c70ee562f529daa1717a7ce",
+  "_ssMd5_previa": "cc7f3496f05a09dc621a322ae49c5587",
+  "_ssMd5_cartucho": "45c85305a3a2a9d88222a2c638fe562f",
+  "_ssMd5_caixa3d": "be0a040d50de575b8405102e557a3659"
 }

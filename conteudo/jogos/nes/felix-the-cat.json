@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Felix%20the%20Cat%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Hudson%20Soft/Felix%20the%20Cat%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--felix-the-cat--capa-138557.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--felix-the-cat--banner-cf136c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--felix-the-cat--logo-67759e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--felix-the-cat--previa-8e5f01.png",
+  "descricao": "Felix The Cat é um jogo de plataformas baseado no famoso personagem de desenho animado.\r\n\r\nO professor sequestrou Kitty, namorada de Felix, tentando trocá-la pela bolsa mágica de Felix. Naturalmente, Felix não vai se deixar chantagear e, em vez disso, decide libertar Kitty.\r\n\r\nExistem quatro tipos diferentes de níveis.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Felix the Cat (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1443,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "13855742762ee5983ef2d29d34e16aaa",
+  "_ssMd5_logo": "67759e3b82b784f0abc2bb75a2beddd1",
+  "_ssMd5_banner": "cf136c5b615e84a5a0c033ff74b9e9fe",
+  "_ssMd5_previa": "8e5f01f6a06f44c3cfb8bbd797dbebcb",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "006180fffeacba7e29deef4ca5276dd4",
+  "_ssMd5_caixa3d": "b305c7daaa6b0c4e57b8af71531696c7"
 }

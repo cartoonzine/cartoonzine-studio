@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20G/Ghoul%20School%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ghoul-school--capa-3ce833.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ghoul-school--banner-317db9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ghoul-school--logo-1671e4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ghoul-school--previa-ffacb2.png",
+  "descricao": "Um dia, Spike O'Hara, um veterano da instituição acadêmica Cool School High, encontrou um crânio brilhante no cemitério local, uma descoberta que provaria ser um desastre. Spike trouxe a caveira para o professor e é daqui que nossa história fantasmagórica se desenrola ... A caveira acabou sendo um farol, um dispositivo de retorno para todos os espíritos e monstros do reino dos mortos. Esses fantasmas de uma terra abaixo capturaram sua garota dos sonhos, Samantha Pompom, a linda líder de torcida da escola. Ela está presa em algum lugar da escola e você precisa encontrá-la. (Todo mundo antes de você falhou - mas não deixe que isso o desencoraje.)",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ghoul School (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1684,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "3ce833f846042035a4e47543de6d09cf",
+  "_ssMd5_logo": "1671e479ac25c1fcb61d734c7a8ae680",
+  "_ssMd5_previa": "ffacb22b03c398c33ae21668055c9a64",
+  "_ssMd5_banner": "317db95e170cbfccc7301facef13b425",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "2f0c26a2a96f6508ca13aa7ef16d0e94",
+  "_ssMd5_caixa3d": "1c831d6fd141256eb3b042c70635626b"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Juuryoku Soukou Metal Storm",
+  "nome": "Metal Storm",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20irem/Juuryoku%20Soukou%20Metal%20Storm%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--metal-storm--capa-fb716a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--metal-storm--banner-aaada5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--metal-storm--logo-369d0c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--metal-storm--previa-be12c3.png",
+  "descricao": "Metal Storm é um jogo de ação no qual o jogador assume o controle do gigante mecha M-308 Gunner, a fim de acabar com uma ameaça de computador com defeito.\r\n\r\nPara evitar que ele se torne outro jogo de ação genérico, a inovação é mostrada através de uma jogabilidade rápida e da habilidade &quot;gravity flip&quot;, que permite ao personagem alternar livremente entre se mover pelo chão ou pelo teto. Enquanto o jogo tem apenas sete níveis, a dificuldade aumenta rapidamente, então o domínio da técnica da gravidade e a memorização dos níveis tornam-se necessidades absolutas para a sobrevivência.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Juuryoku Soukou Metal Storm (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1465,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "fb716a792a7225e3cc16b65b7a5c3e8c",
+  "_ssMd5_logo": "369d0c539f0a94d85f1188f339300db0",
+  "_ssMd5_previa": "be12c346b2ff1bdb6beecca956b84a39",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "aaada505a3ac2ddf44ced5fc5f5f8466",
+  "_ssMd5_cartucho": "b4d2b8a38300a116e9ce880562808cbb",
+  "_ssMd5_caixa3d": "b6c3be60eba3a08bc5ed20d62262e8fb"
 }

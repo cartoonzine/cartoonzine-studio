@@ -1,10 +1,33 @@
 {
-  "nome": "Formula One - Built to Win",
+  "nome": "Formula One : Built to Win",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Formula%20One%20-%20Built%20to%20Win%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--formula-one-built-to-win--capa-f054c3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--formula-one-built-to-win--banner-162d72.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--formula-one-built-to-win--logo-574297.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--formula-one-built-to-win--previa-9cf2fa.png",
+  "descricao": "Formula One: Built To Win é um jogo de corrida no NES. O jogador começa com um Mini Cooper e sobe na classificação, começando com as corridas com classificação mais baixa no leste dos Estados Unidos. Ao vencer corridas, o jogador pode atualizar as peças do Mini e estabelecer uma pontuação mais alta em mais corridas. Ganhe corridas suficientes para desbloquear carros mais rápidos. Os outros carros disponíveis no jogo são o Vector W2, o Ferrari F40 e, claro, o Fórmula 1. As primeiras corridas são realizadas em Nova York, Detroit e Miami. Outros lugares a serem visitados são Yellowstone, Denver, Dallas, Las Vegas, Los Angeles, São Francisco e, finalmente, o Havaí.\n\nAlém do modo normal, o menu principal do jogo também oferece um modo gratuito que permite escolher livremente um dos 4 carros do jogo para correr em uma seleção de percursos.",
+  "ano": 1990,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Formula One - Built to Win (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 18676,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "f054c3126ee0254d6482a81db4b0277d",
+  "_ssMd5_logo": "5742970dcb07d0b2338b088aea77fcc0",
+  "_ssMd5_previa": "9cf2fa57ce9c32fe05e9d8703a84b04c",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "8dbf77684a7d5c033b561422bb2c6452",
+  "_ssMd5_banner": "162d729f1cc4b4048e933c39ffd2d6bc",
+  "_ssMd5_caixa3d": "bca99493f0960646fb1dcf4ad9065ad2"
 }

@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20K/King's%20Quest%20V%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/King's%20Quest%20V%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--king-s-quest-v--capa-a2bec7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--king-s-quest-v--banner-234527.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--king-s-quest-v--logo-671af1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--king-s-quest-v--previa-e52215.png",
+  "descricao": "A versão NES de King's Quest V mantém a interface baseada em ícones e a maioria dos locais, quebra-cabeças e diálogos da versão anterior. Os gráficos tiveram que ser redesenhados com menos cores e detalhes para caber dentro das restrições do hardware, e a arte em muitas áreas é diferente.\r\n\r\nEsta versão remove a maioria das soluções alternativas para quebra-cabeças e não permite muitas ações que tornariam o jogo invencível. Também encurta e elimina várias cenas; por exemplo, é impossível revisitar o assistente na primeira casa. Alguns locais (como o deserto) são menores. Algumas sequências de morte foram removidas ou modificadas para não incluir palavras relacionadas à morte; também, algumas descrições de texto foram alteradas.",
+  "ano": 1992,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "King's Quest V (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1724,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "a2bec797e747f9062a2c08ae0ea240ff",
+  "_ssMd5_logo": "671af1f17f7a39eb6d2292d6ff2be5e3",
+  "_ssMd5_banner": "23452724e65233488c3d08abd0a85c5d",
+  "_ssMd5_previa": "e52215659864c1b9dfb570131f97735e",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "b9e52af477d212de0b9a9037651a7190",
+  "_ssMd5_caixa3d": "394279b5a4997a89fe02446e8608f7ec"
 }

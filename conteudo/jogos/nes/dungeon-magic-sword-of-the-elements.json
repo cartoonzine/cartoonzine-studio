@@ -1,10 +1,33 @@
 {
-  "nome": "Dungeon Magic - Sword of the Elements",
+  "nome": "Dungeon Magic : Sword of the Elements",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20D/Dungeon%20Magic%20-%20Sword%20of%20the%20Elements%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dungeon-magic-sword-of-the-elements--capa-e23f28.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dungeon-magic-sword-of-the-elements--banner-78f0f1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dungeon-magic-sword-of-the-elements--logo-7ca788.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--dungeon-magic-sword-of-the-elements--previa-703848.png",
+  "descricao": "O malvado feiticeiro Darces dominou o nosso mundo mais uma vez. A única maneira de derrotá-lo é encontrar cinco espadas elementares e combiná-las na arma definitiva, que é a única possibilidade de destruir o vilão. Naturalmente, você, o herói sem nome, é o escolhido para fazer essa perigosa jornada.\r\n\r\n&quot;Dungeon Magic&quot; é um RPG em primeira pessoa que se parece com os jogos de Magia, mas em vez do habitual combate por turnos, você luta com seus inimigos em tempo real, aparando para evitar seus golpes e atacando fisicamente ou lançando magia ofensiva para machucá-los. Você explora grandes áreas ao ar livre, cidades e masmorras e se especializa em cinco tipos de magia.",
+  "ano": 1990,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dungeon Magic - Sword of the Elements (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1535,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "e23f28d04f4338cdf3c964c80b65476f",
+  "_ssMd5_logo": "7ca788cc682f29235b9e58b86f92a5ee",
+  "_ssMd5_banner": "78f0f1e4fcd9663b5c5495f02f7b59ac",
+  "_ssMd5_previa": "70384836f8d94cff5be5dd7b52eedab4",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "9e4fb20c912df8b08ffb4e683b4fab10",
+  "_ssMd5_caixa3d": "c08d963d7e92c88dccb61f5566d5fda4"
 }

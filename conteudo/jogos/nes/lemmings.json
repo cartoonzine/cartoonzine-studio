@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20L/Lemmings%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lemmings--capa-b67698.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lemmings--banner-30ebff.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lemmings--logo-8c5f9a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lemmings--previa-98fb5e.png",
+  "descricao": "Sua tarefa é resgatar os Lemmings em 120 níveis de quebra-cabeças em ritmo acelerado. Essas criaturas simplesmente andam cegamente pelo mundo na esperança de alcançar a segurança no final do nível - infelizmente esses níveis incluem quedas acentuadas, brechas no solo, barreiras e rios, entre outros perigos.\r\n\r\nVocê não controla nenhum Lemming individual, mas uma mira, que pode ser movida sobre qualquer um dos Lemmings. Ao longo da parte inferior, há uma seleção de funções que podem ser atribuídas a um Lemming, incluindo escalada, flutuação e contusão. Você deve clicar para selecionar a função apropriada e clicar no Lemming para ativá-la. Cada nível tem uma variedade diferente de habilidades em oferta, uma quantidade diferente de Lemmings e uma meta percentual diferente para progredir.",
+  "ano": 1992,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Lemmings (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1338,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "b67698ecf0604d6eaab9f3827f366b6a",
+  "_ssMd5_logo": "8c5f9a874083d6c345fec11d5f474650",
+  "_ssMd5_previa": "98fb5e2770a5dab8c81f1006bb27b2d7",
+  "_ssMd5_banner": "30ebfff2983b24ac28152bb3b294ac7d",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "98bbafb68a0a32d8989de91cd7abfdfe",
+  "_ssMd5_caixa3d": "dec316797b80e833b9041aeb778b6a03"
 }

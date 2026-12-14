@@ -4,8 +4,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20I/Image%20Fight%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20irem/Image%20Fight%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--image-fight--capa-fd2ba9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--image-fight--banner-d82263.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--image-fight--logo-aff060.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--image-fight--previa-086822.png",
+  "descricao": "Uma misteriosa forma de vida alienígena está se espalhando por toda a galáxia, tentando conquistar o mundo. Ele assumiu o controle da base da lua e está ameaçando descer na Terra. Os humanos enviaram o caça mais avançado para se opor aos alienígenas: o OF-1. O OF-1 tem a capacidade de alterar a velocidade a qualquer momento e equipar diferentes armas e pods. OF-1 é a última esperança da humanidade!\r\n\r\nImage Fight é um shooter espacial de rolagem vertical de cima para baixo. Em todos os níveis, haverá naves inimigas, torres, robôs e outras máquinas atirando projéteis ou tentando atacá-lo. Mas também há power-ups espalhados em pequenos recipientes verdes. Você deve destruir esses contêineres antes de obter os power-ups. Esses power-ups incluem pods que adicionam poder ou velocidade de ataque extra, novos tipos de armas, capacidade de disparar em direções diferentes etc.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Image Fight (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1889,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "fd2ba96577fb2fe3f6d28bd420a6ecf8",
+  "_ssMd5_logo": "aff0602175ddc769dc732c38cb546c1f",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "086822d99965d39e2b0a478b06927c3b",
+  "_ssMd5_cartucho": "6856c66660975264cf449a9351c94299",
+  "_ssMd5_banner": "d822635b926f550485cd9524f9be7b10",
+  "_ssMd5_caixa3d": "e7b625fb6d1bd366665e282cb3b6a9c1"
 }

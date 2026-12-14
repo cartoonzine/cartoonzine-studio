@@ -1,11 +1,34 @@
 {
-  "nome": "G.I. Joe - A Real American Hero",
+  "nome": "G.I. Joe : A Real American Hero",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20G/G.I.%20Joe%20-%20A%20Real%20American%20Hero%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Comic%20Book%20Based/G.I.%20Joe%20-%20A%20Real%20American%20Hero%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--g-i-joe-a-real-american-hero--capa-0ba9cd.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--g-i-joe-a-real-american-hero--banner-7aa449.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--g-i-joe-a-real-american-hero--logo-b10e94.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--g-i-joe-a-real-american-hero--previa-37f3ef.png",
+  "descricao": "G.I Joe é um jogo de ação de rolagem lateral onde você pode selecionar 3 de 5 personagens para completar uma missão.\nCada nível é dividido em três partes principais: a luta para a zona de missão, a zona de missão e a fuga da zona de missão. As etapas em que você luta e foge da zona de missão são ações diretas - apenas lute até o final do estágio e derrote o chefe do palco.\nA zona de missão atual é um labirinto, onde o objetivo é colocar bombas em locais pré-determinados, então encontrar e usar a saída. Os labirintos começam com facilidade, sendo o primeiro apenas dois ecrãs altos e quatro compridos. O nível 6 é 7 por 8 para um total de 56 telas.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "G.I. Joe - A Real American Hero (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1824,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "0ba9cda8502fcb8913f7801dd171b605",
+  "_ssMd5_logo": "b10e941884f83b11026a5b7ba616cdf5",
+  "_ssMd5_banner": "7aa449822a1f70042b7864014b149b82",
+  "_ssMd5_previa": "37f3efc1ed920f63ae68aa4c6bff46bf",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "dcf5a13393565da3c590c6dd301cc239",
+  "_ssMd5_caixa3d": "13779594fcccafbad43ec8b4efcd7023"
 }

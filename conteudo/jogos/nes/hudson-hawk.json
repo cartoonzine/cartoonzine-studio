@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Ocean/Hudson%20Hawk%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Hudson%20Hawk%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hudson-hawk--capa-6e451a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hudson-hawk--banner-fd4a2d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hudson-hawk--logo-86359f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hudson-hawk--previa-17c9b0.png",
+  "descricao": "Hudson Hawk, um ladrão de gatos, tem uma missão: roubar três obras de arte de Da Vinci, que incluem um cavalo de balanço conhecido como &quot;The Sforza&quot;, seu caderno de esboços que ele chamou de &quot;The Codex&quot; e um cristal precioso. A missão o levará por uma mansão, castelos, telhados, metrôs e pelo Vaticano. Obviamente, obter todos esses itens não será tão fácil quanto parece. Hawk não apenas enfrenta guardas de segurança, cães de guarda e outros, mas também deve evitar disparar alarmes. Para ajudá-lo, Hawk pode dar um soco nos inimigos ou jogar uma bola neles.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Hudson Hawk (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1574,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "6e451a4adf23418e73845ab685134e6e",
+  "_ssMd5_logo": "86359f94a07895577fe6aa9393d0b375",
+  "_ssMd5_banner": "fd4a2d37d92c78225580c71848103b35",
+  "_ssMd5_previa": "17c9b02e190bb664af1d0f6297876da3",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "4529828b26cbcc06802ffc56b66daf29",
+  "_ssMd5_caixa3d": "e86c15e8f3790ba4b0c11d6bd1a4b043"
 }

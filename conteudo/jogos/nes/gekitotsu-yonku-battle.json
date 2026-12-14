@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20irem/Gekitotsu%20Yonku%20Battle%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gekitotsu-yonku-battle--capa-7f939f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gekitotsu-yonku-battle--banner-4ade2d.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gekitotsu-yonku-battle--logo-39c850.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gekitotsu-yonku-battle--previa-da9288.png",
+  "descricao": "Gekitotsu Shiku Battle is a Japan-exclusive video game of the vehicular combat game genre released in 1989 by Irem for the Family Computer.",
+  "ano": 1989,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Gekitotsu Yonku Battle (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88304,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "7f939f5d5a535a809e776dab3c794852",
+  "_ssMd5_logo": "39c850d05b63b29ae281cf35682ad4a3",
+  "_ssMd5_banner": "4ade2dc11f81a6b3de63affffbc0d80c",
+  "_ssMd5_previa": "da9288171d18f508751c9294ec80387c",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "21c565300b0d09334b034ec355ad08f3",
+  "_ssMd5_caixa3d": "b1c2cb4f0f479c5f296321d8fc962708"
 }

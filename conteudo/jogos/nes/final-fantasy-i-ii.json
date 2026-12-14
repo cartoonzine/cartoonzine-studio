@@ -1,10 +1,33 @@
 {
-  "nome": "Final Fantasy I, II",
+  "nome": "Final Fantasy I.ii",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Final%20Fantasy%20(Japan)/Final%20Fantasy%20I%2C%20II%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-i-ii--capa-7654bc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-i-ii--banner-abd1b9.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-i-ii--logo-b6f62c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-i-ii--previa-80595a.png",
+  "descricao": "Duas grandes aventuras reunidas em um jogo! -Final Fantasy I- E então a jornada deles começou. Os quatro guerreiros da luz sentiram-se impressionados com a grande tarefa que o destino lhes impusera. Eles não sabiam o verdadeiro significado dos quatro cristais que tinham nas mãos ... O cristal que uma vez, há muito tempo, brilhava com uma luz tão brilhante. Chegara a hora da jornada. A hora de lançar o véu da escuridão e trazer o mundo mais uma vez para a luz ... - Final Fantasy II - Em uma terra distante ... Uma longa paz terminou. O Império Palamecia convocou o Inferno na esperança de governar o mundo ... O povo de Fynn lutou bravamente por seu reino ... E perdeu. Agora quatro da juventude de Fynn devem fugir para Altair, com o inimigo logo atrás ...",
+  "ano": 1994,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Final Fantasy I, II (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1261,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "7654bc8ca35e867e802dd776ad67546f",
+  "_ssMd5_logo": "b6f62ca2d3902e2cd59061d2b6819e26",
+  "_ssMd5_banner": "abd1b94b10ca93a523580a190fa2f29c",
+  "_ssMd5_previa": "80595a8377e1b8cb6f8f52f4c62b896f",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "54a4e66e141cadbfc6c2167d55668fae",
+  "_ssMd5_caixa3d": "a7ea5966bcbe61b0af7a75d0c0e120a3"
 }

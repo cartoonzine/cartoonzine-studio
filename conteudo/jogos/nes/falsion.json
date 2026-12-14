@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Famicom%203D%20System/Japan%20(Not%20Yet%20Translated)/Falsion%20(Japan).fds",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Falsion%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--falsion--capa-102a9c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--falsion--banner-b3a197.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--falsion--logo-56a03d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--falsion--previa-0a8b82.png",
+  "descricao": "Humanity has colonized most planets in our galaxy, the Milky Way, and they now look towards expanding their reach by using an experimental travel technology called &quot;Hyperzone Drive&quot;. However, a race of aliens who have already mastered that technology are currently invading planets at a quick pace, closing in on our solar system. The invaders attack humanity's colony on Pluto and conquer it with little resistance, since human civilization doesn't have the technology to defend itself.\r\n\r\nThe human organization responsible for the space program, the &quot;United Space Force&quot;, decides to use the yet-untested &quot;Hyperzone Drive&quot; in order to send ships that will directly attack the armies of the invading aliens. However, the new technology proves hard to control, and only one of the ships manages to survive the trip: Falsion.",
+  "ano": 1987,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Falsion (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88169,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "102a9c915f5592d0973bdff9102bb2b8",
+  "_ssMd5_logo": "56a03d62fd2082f62edf480f07363bed",
+  "_ssMd5_previa": "0a8b821bbf095ce616e40059834e616e",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "3d6f2bc49ee6971c03cbe4a93159ab17",
+  "_ssMd5_banner": "b3a197efd59a30ff6580aed893702257",
+  "_ssMd5_caixa3d": "2f9d1c64aec1055efc746efffe10f0cc"
 }

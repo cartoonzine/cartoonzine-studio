@@ -3,7 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Famicom%20Grand%20Prix%20-%20F1%20Race%20(1987)(Nintendo)(J).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-grand-prix-f1-race--capa-85d6ea.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-grand-prix-f1-race--banner-aedbb3.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-grand-prix-f1-race--logo-05e140.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-grand-prix-f1-race--previa-c9fce8.png",
+  "descricao": "Compete in championships or try to beat your best time in this top-down Formula 1 racing game.\r\n\r\nFamicom Grand Prix: F1 Race gives you 10 tracks to race on with either dry or rainy conditions. On top of keeping all four wheels on the road, tire wear, damage, and fuel must be managed to secure victory. Stopping into the pit for maintenance at the right moment can mean the difference between victory and defeat. There are also 24 different cars to purchase with your winnings with varying attributes including speed, fuel efficiency, body strength, and tire endurance.\r\n\r\nF1 Race was released as one of Nintendo's Disk Fax line of games. It came on a special blue disk and allowed players to submit their best times through special kiosks in various stores across Japan. Players with the best time were given a chance to win a Super Mario Bros. Game & Watch LCD game.",
+  "ano": 1987,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Famicom Grand Prix - F1 Race (1987)(Nintendo)(J).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 71371,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "85d6ea51650df7f90de0f60c084c9810",
+  "_ssMd5_logo": "05e1403bb61dc9ae13c74db49ac84919",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "aedbb3faf4f7bd22a2457963b144f9f2",
+  "_ssMd5_previa": "c9fce8e6dcd3af4dd0e63a732bed3a2b",
+  "_ssMd5_cartucho": "0b021c5d302a10a85d18b250563254b7",
+  "_ssMd5_caixa3d": "462364dbd1bd6fe299247dedc4b6fb02"
 }

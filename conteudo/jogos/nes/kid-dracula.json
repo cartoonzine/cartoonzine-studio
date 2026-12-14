@@ -1,10 +1,33 @@
 {
-  "nome": "Kid Dracula",
+  "nome": "Akumajou Special - Boku Dracula-kun",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20K/Kid%20Dracula%20(USA%2C%20Europe)%20(Castlevania%20Anniversary%20Collection)%20%5BSRAM%20initialize%20fix%20with%20fixed%20ending%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--akumajou-special-boku-dracula-kun--capa-0b5aec.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--akumajou-special-boku-dracula-kun--banner-1af856.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--akumajou-special-boku-dracula-kun--logo-af6961.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--akumajou-special-boku-dracula-kun--previa-e09933.png",
+  "descricao": "Kid Dracula é um side-scroller incomum da Konami. É uma paródia da popular série Castlevania da empresa. Em vez de jogar como um membro da família Belmont, você joga como o jovem Kid Drácula.\r\n\r\nVocê foi acordado do sono pelo demônio maligno Garamos, que está causando estragos no castelo de Drácula. Cabe a você impedi-lo, viajando por vários locais diferentes, incluindo o Castelo de Drácula, Nova York, o Mar e o Egito!\r\n\r\nA jogabilidade consiste em ação de plataforma de salto e tiro muito padrão. À medida que avança nos 8 níveis, você ganha a capacidade de executar feitiços, como se transformar em um morcego, e diferentes ataques especiais, como um ataque de propagação / retorno. Você também pode gastar as moedas que ganha ao derrotar os inimigos em um dos vários minijogos que aparecem quando você está entre os níveis.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Kid Dracula (USA, Europe) (Castlevania Anniversary Collection) [SRAM initialize fix with fixed ending].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1489,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "0b5aecc5715d75bdbae1ea08e86c984b",
+  "_ssMd5_logo": "af69611cc5588877e199a6bf16ec6683",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "e0993327f1c9b348cc5b135caa4f5609",
+  "_ssMd5_banner": "1af856115405b8a5d0d75706b6841337",
+  "_ssMd5_caixa3d": "502c3f46a0042c519aea259c125d4554",
+  "_ssMd5_cartucho": "a9890a739fb34001871b70a2a2307bf6"
 }

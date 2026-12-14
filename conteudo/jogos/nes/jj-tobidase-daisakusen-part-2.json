@@ -1,9 +1,33 @@
 {
-  "nome": "JJ - Tobidase Daisakusen Part 2",
+  "nome": "Jj - Tobidase Daisakusen Part 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Famicom%203D%20System/Japan%20(Not%20Yet%20Translated)/JJ%20-%20Tobidase%20Daisakusen%20Part%202%20(J)%20%5Ba1%5D%5Bo1%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jj-tobidase-daisakusen-part-2--capa-743b99.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jj-tobidase-daisakusen-part-2--banner-263d88.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jj-tobidase-daisakusen-part-2--logo-42d8f0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jj-tobidase-daisakusen-part-2--previa-3b7880.png",
+  "descricao": "JJ is an action game developed and published by Square for the Famicom in 1987. In English, it is sometimes referred to by its long form, Jumpin' Jack, or by its subtitle, Tobidase Daisakusen Part II. The game was only released in Japan. The sequel to Tobidase Daisakusen (known in North America as 3-D WorldRunner), JJ is a typical scrolling shooter, but it incorporates a third-person view, where the camera angle is positioned behind the main character. As in the previous title, the main character Jack must travel through various worlds, armed with his laser cannon and jumping ability, to defeat the serpentbeasts who have overrun the planets. JJ was the last game by Square to utilize the &quot;3D mode&quot; and 3D glasses, and was Square's last work before the inception of the popular Final Fantasy franchise. The soundtrack of JJ consists of eight tracks, and all of them are either remixed or reused from the game's prequel, 3-D WorldRunner. The game was scored by Nobuo Uematsu, and is Uematsu's 16th work of video game music composition.",
+  "ano": 1987,
+  "generos": [
+    "Shoot'em Up"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "JJ - Tobidase Daisakusen Part 2 (J) [a1][o1].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 18790,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "743b9980ee7be6ea8ddb7e3c8045cd6c",
+  "_ssMd5_logo": "42d8f0128e47cda306210825600357cc",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "263d88f62146a2d2eefe016a0f17b906",
+  "_ssMd5_previa": "3b78807393fa12b00decf58a2401e12e",
+  "_ssMd5_cartucho": "adabaf8de01985d736937ef34db60f29",
+  "_ssMd5_caixa3d": "660e4534c2d1b49d3fe5992cfd4901d4"
 }

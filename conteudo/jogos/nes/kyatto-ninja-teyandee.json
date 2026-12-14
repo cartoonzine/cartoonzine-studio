@@ -1,9 +1,33 @@
 {
-  "nome": "Kyatto Ninja Teyandee",
+  "nome": "Kyatto Ninden Teyandee",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20K-O/Kyatto%20Ninja%20Teyandee%20(J)%20%5BHack_by_Ti%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kyatto-ninden-teyandee--capa-ef7d5c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kyatto-ninden-teyandee--banner-de6a8e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kyatto-ninden-teyandee--logo-43a69b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kyatto-ninden-teyandee--previa-84d649.png",
+  "descricao": "Edorópolis (Little Tokyo nos EUA) é o lar de animalóides, animais antropomórficos cibernéticos. Eles são liderados pelo shogun Lei Lei Tokugawa (Imperador Fred, panda de seu estado) e sua filha Usako Tokugawa (Princesa Violeta, apelidada de &quot;Vi&quot;, um coelho). Infelizmente, o primeiro-ministro Kitsunezuka Kohon-no-Kami (uma raposa chamada Seymour &quot;The Big&quot; Cheese nos Estados Unidos e Dusournois na França) tenta derrubá-los para governar pela força. Este ainda tem um plano maquiavélico na manga envolvendo o exército de Raven Ninjas liderados por Karamaru (corvo chamado Ducrochu na França e Bad Bird nos EUA) e Karasu Gennarisai (um velho corvo chamado Decati na França e Jerry Atric nos EUA, este nome ser um jogo de palavras baseado em geriátricos, médicos para idosos).\nO chefe dos guardas do Palácio Real, Inuyama Wanko-no-Kami (um cachorro, chamado Big Al Dente nos EUA) está à espreita e sempre pede a ajuda do esquadrão secreto Ninja &quot;Nyankii&quot; (os Pizza Cats) o primeiro-ministro é suspeito de fomentar um novo plano. Os Nyankiis operam em sua pizzaria, sendo na verdade sua base secreta e sistematicamente frustram os Ninjas Raven.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Kyatto Ninja Teyandee (J) [Hack_by_Ti].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 18727,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "ef7d5c69f0a0d085447112807d2273d6",
+  "_ssMd5_logo": "43a69bbf33524d4a5575e84697469b20",
+  "_ssMd5_banner": "de6a8eab772c7663652bb9c5241973d4",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "84d649b4ec574d7a6f6a5c7d8965de7b",
+  "_ssMd5_cartucho": "2895fcb83edf32b5871ceeefcf27f3fb",
+  "_ssMd5_caixa3d": "3b1c2ad8cbc18521c64499cd17f934f3"
 }

@@ -3,8 +3,27 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Evil%20Dead%20(Zelda%202%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--evil-dead--capa-a7dd4b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--evil-dead--banner-c2063f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--evil-dead--logo-fb0c14.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--evil-dead--previa-7fb6d7.png",
+  "descricao": "Evil Dead é um hack romântico de Zelda 2 - The Adventure of Link. Ele substitui o enredo, o mapa e os sprites do jogo para seguir vagamente os filmes.",
   "versao": "Hack",
   "console": "nes",
+  "fundoImagem": "banner",
   "_romArquivo": "Evil Dead (Zelda 2 Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 143365,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "a7dd4bab2e7f3a29c97f2fa582547b67",
+  "_ssMd5_logo": "fb0c145fb9990e16e644216116264868",
+  "_ssVideoEm": "2026-12-14",
+  "_ssMd5_banner": "c2063ff0aa0023eef206f7ef61c16a6e",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "7fb6d7ffb689f83f440cdc9e456bb1a1",
+  "_ssMd5_cartucho": "d83f0a911940d5999312d75a1cb422cd",
+  "_ssMd5_caixa3d": "a16c09d2f36a55d1982a45264b31c659"
 }

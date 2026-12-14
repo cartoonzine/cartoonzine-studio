@@ -1,10 +1,33 @@
 {
-  "nome": "Final Fantasy III",
+  "nome": "Final Fantasy 3",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Final%20Fantasy%20(Japan)/Final%20Fantasy%20III%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-3--capa-1ac1f2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-3--banner-44ffce.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-3--logo-b760e6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy-3--previa-b782ae.png",
+  "descricao": "Em uma aldeia remota de Ur, quatro meninos órfãos foram criados pelo padre Topapa. Certa vez, o Cristal do Vento, guardado pelo povo de Ur, afundou na terra. Os quatro garotos decidiram recuperá-lo de lá e desceram para uma caverna subterrânea. Mas quando eles encontraram o cristal, ele falou com eles e de suas palavras eles entenderam que eles foram escolhidos para uma missão muito mais importante e abrangente do mundo ...",
+  "ano": 1990,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Final Fantasy III (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 107882,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "1ac1f28800676cc621a760cf3a3e9c7e",
+  "_ssMd5_logo": "b760e6bccc0e1baee8693b788a9f8a24",
+  "_ssMd5_banner": "44ffce1e2e07938d09b8865d40a922b2",
+  "_ssMd5_previa": "b782ae1de862bc5a49e4a3ed16db2052",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "4419038649dc89fe2b54307c1bd47bec",
+  "_ssMd5_caixa3d": "48a03bf3f24da12483f043d1e09cd381"
 }

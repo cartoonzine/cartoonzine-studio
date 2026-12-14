@@ -1,10 +1,34 @@
 {
-  "nome": "F-117A Stealth Fighter",
+  "nome": "F-117A : Stealth Fighter",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/F-117A%20Stealth%20Fighter%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--f-117a-stealth-fighter--capa-062432.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--f-117a-stealth-fighter--banner-8d237c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--f-117a-stealth-fighter--logo-72beff.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--f-117a-stealth-fighter--previa-3d9e38.png",
+  "descricao": "O F-117A Stealth Fighter é um simulador de voo em que o jogador está no cockpit do caça a jato homônimo do jogo. O jogo gira em torno de missões solo de ataque punitivo contra várias nações invasoras. Por exemplo, a primeira missão tem o jogador lançando de uma base na Sicília para atingir alvos na Líbia. Cuidado com os jatos inimigos, é claro. Os recursos de entrada do NES de 8 bits são um pouco limitados, portanto este simulador de vôo depende de muitas combinações de botões para executar várias ações complicadas.",
+  "ano": 1992,
+  "generos": [
+    "Tiro",
+    "Tiro / Avião em 1ª pessoa"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "F-117A Stealth Fighter (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1668,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "062432647b9a82a07a59c9bd68b2160c",
+  "_ssMd5_logo": "72beffd3711c68bf68a874c4adbdfb00",
+  "_ssMd5_banner": "8d237ca7efc3185c0bc421cea7092267",
+  "_ssMd5_previa": "3d9e38dfe364a736153b6f7e11c57d2b",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "5c5b8ac7278d6a6fa73f3e4d842bf81a",
+  "_ssMd5_caixa3d": "f043455a3946d16257e9a3762a95a878"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "F-1 Sensation",
+  "nome": "Formula 1 Sensation",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/F-1%20Sensation%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--formula-1-sensation--capa-0131a9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--formula-1-sensation--banner-38b2b9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--formula-1-sensation--logo-17a587.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--formula-1-sensation--previa-270a9d.png",
+  "descricao": "Este jogo de corrida em 3D com carros e circuitos de Fórmula 1. Além de disputar um campeonato de F1, você também pode optar por praticar uma pista de corrida específica.\r\n\r\nVocê pode selecionar a pista de corrida de F1 que deseja correr. Os carros são personalizados, você pode selecionar o tipo de carroceria do carro, a cor da carroceria e o chassi. Você pode até selecionar seus drivers rivais.",
+  "ano": 1993,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "F-1 Sensation (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1644,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "0131a9e1c9597ea4120b9974184ecc01",
+  "_ssMd5_logo": "17a587e6fc6092de57695f9b965c55b9",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "270a9d7de6341c36cce4348269acdc98",
+  "_ssMd5_banner": "38b2b9495f8c2ad17410248506e90d00",
+  "_ssMd5_cartucho": "5f7f514db1bde719fec0ec97add65ba0",
+  "_ssMd5_caixa3d": "34a30818c5219a5856ff9d9e6a9755d9"
 }

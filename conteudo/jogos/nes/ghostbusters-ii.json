@@ -7,8 +7,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Ghostbusters%20II%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/Halloween%20Games/Ghostbusters%20II%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ghostbusters-ii--capa-e2f0e8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ghostbusters-ii--banner-c6a55d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ghostbusters-ii--logo-1caf93.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ghostbusters-ii--previa-49691a.png",
+  "descricao": "A história se passa em Nova York. A equipe Ghostbusters deve correr para o museu de arte para enfrentar Vigo de Carpathe, que transformou a cidade em um pesadelo paranormal.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ghostbusters II (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 108694,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "e2f0e87ad7ecbdb8636ac3feaef797e1",
+  "_ssMd5_logo": "1caf93ac3e8302ab901a484e317cfb8e",
+  "_ssMd5_banner": "c6a55db0c5bf0bb4ff2455407b62d4cd",
+  "_ssMd5_previa": "49691aa1bab795c42449963ea393543d",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "82c6362e905a1c9ffbc2a2a36a7f4103",
+  "_ssMd5_caixa3d": "57d516a28ed7b232681717cf9cf1b039"
 }

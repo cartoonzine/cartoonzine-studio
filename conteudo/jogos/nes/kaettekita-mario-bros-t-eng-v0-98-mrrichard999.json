@@ -1,10 +1,33 @@
 {
-  "nome": "Kaettekita Mario Bros. T+ENG v0.98 MrRichard999",
+  "nome": "Kaettekita Mario Bros.",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Kaettekita%20Mario%20Bros.%20(J)%20T%2BENG%20v0.98%20MrRichard999.fds",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Mario/Kaettekita%20Mario%20Bros.%20(J)%20T%2BENG%20v0.98%20MrRichard999.fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kaettekita-mario-bros--capa-d6e628.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kaettekita-mario-bros--banner-b6bc9c.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kaettekita-mario-bros--logo-2e03cf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--kaettekita-mario-bros--previa-77a597.png",
+  "descricao": "Kaettekita Mario Bros. (&quot;The Return of Mario Bros.&quot;) is an updated rerelease of the original Mario Bros. arcade game, which was one of the first games to be ported to the NES console. It adds a few new features to the format, including improved controls for Mario, cutscenes and the ability to save high scores with the Famicom Disk Reader's save function, but is otherwise identical.\r\n\r\nThe game was part of the Disk Writer system in Japan, where players could write new games over old Famicom disks at special machine vendors found in video game stores and other likely locales. This made the games cheaper to buy (as it minimized production costs) but also made games that were exclusive to this service, such as Kaettekita Mario Bros, harder to find for collectors.\r\n\r\nInexplicably, the game also has a sponsor: Nagatanien, a Japanese producer of seasonings for rice and noodle dishes. Mario had also previously appeared on Nagatanien Japanese TV commercials. This makes Kaettekita Mario Bros. an early example of an advergame.\r\n\r\nThe European version of Mario Bros., named Mario Bros. Classic, was based off this game rather than the NES original.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Kaettekita Mario Bros. (J) T+ENG v0.98 MrRichard999.fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 99377,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "d6e628e04cd1fab7133ff012cba7095f",
+  "_ssMd5_logo": "2e03cfecc2633f2a26534673362030ff",
+  "_ssMd5_banner": "b6bc9c45482ec2c205de4e350d82922e",
+  "_ssMd5_previa": "77a59757941c82d375d34d3ca466c2ae",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "a207022e3b018013ab38eda975c473f6",
+  "_ssMd5_caixa3d": "b212aebe78ebc8e85c767b37881090dc"
 }

@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20H/Home%20Alone%20(USA)%20(Rev%201).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Home%20Alone%20(USA)%20(Rev%20A).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--home-alone--capa-bd2861.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--home-alone--banner-62b9ff.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--home-alone--logo-1c0a90.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--home-alone--previa-e63668.png",
+  "descricao": "Baseado no filme de mesmo nome, Kevin McAllister foi deixado em casa sozinho no Natal, enquanto sua família estava de férias. Isso não seria tão ruim, exceto por dois assaltantes, Harry e Marv, também conhecidos como Bandidos Molhados, decidiram assaltar sua casa. No entanto, Kevin é esperto demais para ser vítima e usará os itens que ele tem disponíveis para fazer armadilhas para os ladrões.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Home Alone (USA) (Rev 1).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1565,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "bd286105b671bbdf4bcfb7c74926f54e",
+  "_ssMd5_logo": "1c0a90d160f2aa2c7b2f1229eecf98c9",
+  "_ssMd5_banner": "62b9ffaf3deae2ac0fdaeffae0dff965",
+  "_ssMd5_previa": "e63668cf270395975afd581ec1fb53e0",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "47d171ecec64fe37cc8a6e407f6ccd07",
+  "_ssMd5_caixa3d": "925ab14fbbcd3a4eccd747eec0712f7b"
 }

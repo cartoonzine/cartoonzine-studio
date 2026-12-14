@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Final%20Fantasy%20(Japan)/Final%20Fantasy%20(Japan)%20(Rev%201).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy--capa-eb9160.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy--banner-f72f5c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy--logo-c18020.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-fantasy--previa-6208e5.png",
+  "descricao": "Final Fantasy de Hironobu Sakaguchi ... o primeiro de uma das mais longas séries de RPG conhecidas pela humanidade. Final Fantasy é o jogo para o console NES que começou tudo.\r\n\r\nO mundo está velado na escuridão. Os ventos não sopram, os mares são tempestuosos e a terra apodrece. Tudo o que as pessoas podem esperar é que a antiga profecia seja finalmente cumprida. &quot;Quando o mundo estiver velado na escuridão, quatro guerreiros virão ...&quot; E, de fato, eles vêm - os quatro personagens que você escolheu anteriormente. Sua primeira missão é libertar uma princesa do mal Garland, e então a verdadeira jornada começa ...",
+  "ano": 1990,
+  "generos": [
+    "Jogos de RPG",
+    "RPG Japonês"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Final Fantasy (Japan) (Rev 1).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1252,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "eb91600f03dff6f57af2230d587d34a8",
+  "_ssMd5_logo": "c1802068971519ce4d64dd2a11de55e2",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "8a245266936cbb1ff6ad42f32215875f",
+  "_ssMd5_previa": "6208e50b4ea51c2041241f277307e0a9",
+  "_ssMd5_banner": "f72f5cb7b9050536bff385b45dbc0b76",
+  "_ssMd5_caixa3d": "b5920354c616239b5b0cab79a186af2c"
 }

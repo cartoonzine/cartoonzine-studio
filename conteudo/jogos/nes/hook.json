@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Ocean/Hook%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Hook%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hook--capa-40e922.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hook--banner-3d7965.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hook--logo-d4f6b2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hook--previa-750e40.png",
+  "descricao": "Nesta adaptação de videogame do filme de Steven Spielberg, Hook, o jogador assume o papel de Peter Pan adulto, cujos filhos foram sequestrados pelo capitão Hook. Tinker Bell leva Peter de volta a Neverland, onde ele deve novamente se tornar Pan e recuperar seus filhos.\r\n\r\nEssa interpretação em particular é um jogo de ação com rolagem lateral, no qual os jogadores devem abrir caminho pelos habitantes de Hook por 11 níveis. Isso inclui florestas, regiões geladas e cidades pelas quais Peter terá que pular, escalar e nadar. Itens mágicos como maçãs e pó de duende podem ser coletados para poderes especiais. Quando os inimigos são atacados, eles simplesmente levantam as mãos em sinal de rendição, em vez de morrer, de modo a tornar o jogo mais amigável para as crianças.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Hook (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1473,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "40e92204b0c8bda23b7e1b394e49e720",
+  "_ssMd5_logo": "d4f6b2af87aed132ad088c9a85037def",
+  "_ssMd5_previa": "750e4049e59812ccf48dba91ce3dc636",
+  "_ssMd5_banner": "3d796560660175aefe09d936074b95f2",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "90002acd506640bff5239f68cc6e3873",
+  "_ssMd5_caixa3d": "a436a75299a47fd5e73b9cb10957913d"
 }

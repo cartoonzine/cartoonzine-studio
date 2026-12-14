@@ -1,9 +1,33 @@
 {
-  "nome": "Highway Star",
+  "nome": "Rad Racer",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Famicom%203D%20System/Japan%20(Not%20Yet%20Translated)/Highway%20Star%20(J)%20(FMG%20Pirate)%20%5BhM02%5D%5Bp1%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--rad-racer--capa-3647b0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--rad-racer--banner-cf8d63.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--rad-racer--logo-165425.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--rad-racer--previa-15f0b0.png",
+  "descricao": "Rad Racer é um jogo de corrida 3D estilo arcade. O objetivo do jogo é correr para a meta dentro do prazo determinado. Ao longo de cada curso, existem vários pontos de verificação que aumentarão a quantidade de tempo que você tem para chegar ao destino final. Existem oito estágios diferentes, com estradas cada vez mais difíceis, mudanças nas condições climáticas e uma variedade de oponentes que tendem a atrapalhar. Incluído no jogo está um par opcional de óculos 3D vermelho-azul, que pode ser usado para dar ao jogo uma aparência ainda mais 3D.",
+  "ano": 1987,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Highway Star (J) (FMG Pirate) [hM02][p1].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1441,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "3647b0f81fdc835b2d1787b6e8a3a725",
+  "_ssMd5_logo": "165425e7a10784f672b1d26a79f2fd9c",
+  "_ssMd5_previa": "15f0b0721fefc1412ae4f4a85db0b40a",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "5d10bef279bd0993cdd27f652ccc2617",
+  "_ssMd5_banner": "cf8d634a59180fa23346cf25a19b60a0",
+  "_ssMd5_caixa3d": "cbeb3d193c04c46393d48826444f410d"
 }

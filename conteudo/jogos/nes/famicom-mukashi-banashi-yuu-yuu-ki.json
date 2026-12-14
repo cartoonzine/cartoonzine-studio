@@ -1,9 +1,32 @@
 {
-  "nome": "Famicom Mukashi Banashi - Yuu Yuu Ki",
+  "nome": "Famicom Mukashibanashi - Yuuyuuki - Kouhen",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Famicom%20Mukashi%20Banashi%20-%20Yuu%20Yuu%20Ki%20(1989)(Nintendo).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-mukashibanashi-yuuyuuki-kouhen--capa-a242cd.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-mukashibanashi-yuuyuuki-kouhen--banner-d6088e.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-mukashibanashi-yuuyuuki-kouhen--logo-7d28ac.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-mukashibanashi-yuuyuuki-kouhen--previa-f6f5c1.png",
+  "descricao": "Famicom Mukashibanashi: Yuuyuuki (&quot;Famicom Fairy Tales: Yuuyuuki&quot;) is the second of two text adventure games in the Famicom Mukashibanashi series developed by Pax Softnica and Nintendo themselves for the Famicom Disk System peripheral. It shares many similarities with its predecessor Shin Onigashima: Both games required two disks that were released separately, both feature an innovative &quot;main character switch&quot; feature that allows the player to switch from two playable characters and both are based on ancient Far Eastern literature. In Yuuyuuki's case the literature in question is the ancient Chinese novel Journey to the West.\r\n\r\nThe player controls Goku (Sun Wukong) and Chao (an original character) who are travelling separate journeys to meet up with each other. True to the novel, Goku is also accompanying the monk Sanzo (Tripitaka) and his other followers Hakkai (Pigsy) and Gojo (Sandy), though these three characters have been comedically reimagined as lazy and greedy.\r\n\r\nAs with Shin Onigashima and many adventure games for the system the player directs the player character via a menu of commands. They can talk, examine, pick up and otherwise interact with all sorts of people and items in the surroundings. An ability to switch between Goku and Chao is frequently available as well.",
+  "ano": 1989,
+  "generos": [
+    "Aventura"
+  ],
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Famicom Mukashi Banashi - Yuu Yuu Ki (1989)(Nintendo).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 98618,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "a242cdd6a99810b417129984259fba9e",
+  "_ssMd5_logo": "7d28aca28aab7a6ab75cd6287acc7657",
+  "_ssMd5_banner": "d6088eb5f8649907d5cdf30d9de72f9d",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "f6f5c11190b9790b1b1ac87765bccf96",
+  "_ssMd5_cartucho": "1d3267a1dc330d62c7a1a0e2d2bee696",
+  "_ssMd5_caixa3d": "3713ede56f4278603125258f3453ed35"
 }

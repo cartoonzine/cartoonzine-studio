@@ -3,8 +3,33 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Flying%20Warriors%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--flying-warriors--capa-1655ec.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--flying-warriors--banner-39e555.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--flying-warriors--logo-fe453a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--flying-warriors--previa-e0dc97.png",
+  "descricao": "O jogo é sobre uma equipe de super-heróis chamados Guerreiros Voadores que precisam lutar contra um demônio antes que ele domine o mundo com seus exércitos de Soldados Tusk. Você inicia o jogo com o mestre de kung fu Rick Stalker, mas acaba recebendo a ajuda de Hayato Go, Mary Lynn, Greg Cummings e Jimmy Cutler. Durante o avanço do jogo, você poderá usar seu kung fu e feitiços místicos para eliminar os inimigos. Cada inimigo que você derrota lhe dá pontos de experiência que eventualmente aumentarão seus pontos de vida. Há duelos de um contra um durante os torneios de luta que envolvem acertar um alvo no corpo de seu oponente enquanto você devende os alvos em seu próprio corpo. Há também batalhas no estilo RPG contra chefes.Há também um modo de torneio, onde até 8 jogadores podem competir para ganhar o campeonato. Você pode escolher seu estilo de luta entre seis opções diferentes; kung fu, boxe, karatê, luta livre, kick boxing e artes marciais.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG",
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Flying Warriors (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1798,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "1655ecf647aa5c7c8637e0ec36f8e0d0",
+  "_ssMd5_logo": "fe453aa4294ea84c65967e6b61dace13",
+  "_ssMd5_banner": "39e555f57e156d220fd532a35ee85da6",
+  "_ssMd5_previa": "e0dc97f3702451c9d6cccbc48a3189e4",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "a7d3719de1140e7e31b769a4bf1b3f29",
+  "_ssMd5_caixa3d": "ac1781766638250b40da12cee1bcb7f5"
 }

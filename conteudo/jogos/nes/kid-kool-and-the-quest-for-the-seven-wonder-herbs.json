@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20K/Kid%20Kool%20and%20the%20Quest%20for%20the%20Seven%20Wonder%20Herbs%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-kool-and-the-quest-for-the-seven-wonder-herbs--capa-25fe9e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-kool-and-the-quest-for-the-seven-wonder-herbs--banner-52ae83.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-kool-and-the-quest-for-the-seven-wonder-herbs--logo-cac5b2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-kool-and-the-quest-for-the-seven-wonder-herbs--previa-f80e04.png",
+  "descricao": "Kid Kool é um jogo de plataformas com rolagem lateral. O rei está doente e Kool deve reunir as sete ervas mágicas para curá-lo em três dias.\r\n\r\nAo contrário da maioria das plataformas, o momento é muito importante no Kid Kool. Ele dá vários passos para atingir a velocidade máxima ao correr e não pode parar um centavo. Não há controle aéreo, então o quão longe ele é capaz de pular depende inteiramente da velocidade com que ele estava indo quando saiu do chão.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Kid Kool and the Quest for the Seven Wonder Herbs (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1676,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "25fe9eb1189162b324c29a445d3f62f1",
+  "_ssMd5_logo": "cac5b213c73ea33b26d648a4796ff472",
+  "_ssMd5_banner": "52ae83de5e05b880ff5076591175c2ff",
+  "_ssMd5_previa": "f80e04aa47fecf606344c642a1229a2b",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "8f2662d65b9362e92b19f075df0d3dad",
+  "_ssMd5_caixa3d": "85a32af6b5048be6fa4161943571462f"
 }

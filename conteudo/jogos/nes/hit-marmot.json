@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Light%20Gun%20Zapper/Hit%20Marmot%20(Asia)%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hit-marmot--capa-e52c19.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hit-marmot--banner-3a922b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hit-marmot--logo-9abc67.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--hit-marmot--previa-5ff979.png",
+  "descricao": "Hit Marmot é outra bebida da Mega Soft, que usa o dispositivo Zapper. O jogo é basicamente um clone Whack-A-Mole, no qual você escolhe o modo de jogo e atira em &quot;ratos&quot; que saem dos buracos do tabuleiro. É como qualquer jogo de tiro típico usando o NES Zapper; se você já jogou Duck Hunt, você já sabe o que esperar aqui. No entanto, este jogo é um pouco mais rápido, o que adiciona um certo nível de dificuldade em níveis mais altos. Pode valer a pena conferir se você é um fã de jogos de armas pequenas.",
+  "ano": 1991,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "versao": "Ásia",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Hit Marmot (Asia) (Unl).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88333,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "e52c19fb65913f5f596084d716319784",
+  "_ssMd5_logo": "9abc67d64258b19266fb76cac95cdecf",
+  "_ssMd5_banner": "3a922bed76574f3c3532a106614ef6a2",
+  "_ssMd5_previa": "5ff979892ea19855c28bbe418a13a62c",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "5f4074c7614230c33d4eaba036c4460c",
+  "_ssMd5_caixa3d": "529f29f0b25b898062b4de47f1917901"
 }

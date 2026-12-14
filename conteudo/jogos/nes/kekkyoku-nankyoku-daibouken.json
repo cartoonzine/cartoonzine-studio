@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Kekkyoku%20Nankyoku%20Daibouken%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kekkyoku-nankyoku-daibouken--capa-77a2b8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kekkyoku-nankyoku-daibouken--banner-aafb33.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kekkyoku-nankyoku-daibouken--logo-4ebbf1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kekkyoku-nankyoku-daibouken--previa-226a63.png",
+  "descricao": "Como pinguim, você deve viajar pela Antártica, percorrendo as bases antes que o tempo acabe. Parece fácil, certo? Errado. Obstáculos ao seu progresso serão fendas no gelo e focas-leopardo. Você pode pular sobre as fendas, mas pode ser difícil pular sobre as focas-leopardo. Você pode acelerar ou diminuir a velocidade do pinguim para evitar esses dois riscos. As bases incluem Austrália, França, Nova Zelândia, EUA, Argentina, Reino Unido e Japão. Você pode coletar bandeiras e comer peixe por pontos. A coleta de uma bandeira piscando permitirá que você use uma hélice que permita voar sobre esses perigos.",
+  "ano": 1985,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Kekkyoku Nankyoku Daibouken (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1701,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "77a2b8a7587f75b28c888e2b30a26beb",
+  "_ssMd5_logo": "4ebbf12add91fddb807c3e68613045c2",
+  "_ssMd5_banner": "aafb33a6026e2e2e8aa0a280a0e48130",
+  "_ssMd5_previa": "226a63c312b0db57c5361be1d8953385",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "471b4a7180a40bdceb70a8ffc21e8efc",
+  "_ssMd5_caixa3d": "4bccef419ed3ecab09b1c1af0f89a0cb"
 }

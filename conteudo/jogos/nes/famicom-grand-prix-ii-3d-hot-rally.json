@@ -1,12 +1,35 @@
 {
-  "nome": "Famicom Grand Prix II - 3D Hot Rally",
+  "nome": "Famicom Grand Prix 2 3d Hot Rally",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Famicom%203D%20System/Famicom%20Grand%20Prix%20II%20-%203D%20Hot%20Rally%20(Japan)%5Bt-Eng%5D.fds",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Famicom%203D%20System/Japan%20(Not%20Yet%20Translated)/Famicom%20Grand%20Prix%20II%20-%203D%20Hot%20Rally%20(Japan).fds",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Famicom%20Grand%20Prix%20II%20-%203D%20Hot%20Rally%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-grand-prix-2-3d-hot-rally--capa-2f7240.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-grand-prix-2-3d-hot-rally--banner-98e5cf.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-grand-prix-2-3d-hot-rally--logo-2b9ef9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-grand-prix-2-3d-hot-rally--previa-c14b4d.png",
+  "descricao": "Continuação de Famicom Grand Prix: F-1 Race, embora sejam muito diferentes. O jogo é semelhante a Rad Racer, lançado anteriormente. Esse jogo marca a primeira vez que Luigi apareceu mais alto e mais magro que Mario em uma arte da caixa. O jogo nunca foi lançado na América ou na Europa. HAL Laboratory não desenvolveu o jogo, embora a Nintendo a tenha designado para redesenhar os disquetes e programá-los quando os discos apresentassem defeito.",
+  "ano": 1988,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Famicom Grand Prix II - 3D Hot Rally (Japan)[t-Eng].fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 71370,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "2f72404a2c48058cbeecd9265aa9403e",
+  "_ssMd5_logo": "2b9ef98db08c50b756f24e569cf4ca20",
+  "_ssMd5_banner": "98e5cfa2f9226b3012927043254bfec0",
+  "_ssMd5_previa": "c14b4d8d32b24219257e6c2cb7cf8d55",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "ec679c8ddfde502fe4da66797178245f",
+  "_ssMd5_caixa3d": "a004932aff507259d275f03cdf6a329c"
 }

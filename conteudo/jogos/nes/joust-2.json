@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20HAL/Joust%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joust--capa-2931f1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joust--banner-b839e0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joust--logo-43baa4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joust--previa-5f858e.png",
+  "descricao": "Em Joust, os jogadores assumem o controle de um cavaleiro com uma lança que monta seu avestruz voador (ou cegonha, para o Jogador 2) para batalhar contra cavaleiros do mal controlados por computador que montam no topo de abutres. Os jogadores devem bater as asas de seu corcel para atingir o inimigo de um ponto mais alto da batalha para destruir o abutre e seu cavaleiro. Depois que o inimigo é atingido, um ovo cai em uma das plataformas abaixo. Os cavaleiros heróicos devem destruir os ovos antes de eclodirem e liberar novos e cada vez mais difíceis cavaleiros. Os três pontos fortes dos cavaleiros inimigos são Bounder (cavaleiro vermelho), Hunter (cavaleiro branco) e Shadow Lord (cavaleiro azul). Esses cavaleiros inimigos não são o único desafio a ser encontrado no jogo. Os jogadores também devem enfrentar plataformas em ruínas, trolls de lava que tentam puxar cavaleiros para o fogo e o temido pterodátilo &quot;imbatível&quot; (?). O jogo era novo por ser um dos poucos jogos simultâneos para dois jogadores no fliperama.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Joust (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1706,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "2931f1c915ebc08784067c76d19913fb",
+  "_ssMd5_logo": "43baa46064e7979eed6f9b4df8973e60",
+  "_ssMd5_previa": "5f858e13fdccec72a0bdf90a46e2817a",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "b839e0b23637b67e1f38b12137c058c6",
+  "_ssMd5_cartucho": "b79dba00b3fe8c1bbedd1c0825d4da14",
+  "_ssMd5_caixa3d": "3a2bb851877c219acd33e801b680d67c"
 }

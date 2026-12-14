@@ -1,10 +1,33 @@
 {
-  "nome": "Earthbound Zero",
+  "nome": "Mother",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20D-J/Earthbound%20Zero%20(Demiforce%20v1.01-2%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--mother--capa-c896c3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--mother--banner-ad6476.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--mother--logo-3e21dc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--mother--previa-229c79.png",
+  "descricao": "No início dos anos 90, uma misteriosa sombra escura cobriu uma pequena cidade do interior da América rural. Um jovem casal desapareceu de casa sem deixar vestígios. O nome do homem era George, o nome da mulher era Maria. Dois anos se passaram e George voltou de repente. Ele nunca falou com ninguém sobre o que havia experimentado. Em vez disso, ele levou uma vida solitária e começou um estudo estranho, sozinho. Sua esposa nunca voltou.\r\n\r\nOitenta anos se passaram desde então. Você interpreta o papel de um garoto que mora em uma cidade pequena junto com seus pais e suas duas irmãs. Um dia, algo estranho acontece: a casa parece estar possuída por um poltergeist. As coisas começam a atacar os habitantes da casa. O pai do garoto o aconselha a conversar com o avô e aprender a usar poderes psíquicos para descobrir a razão por trás do estranho poltergeist. Em sua jornada, o garoto conhece três outras crianças: uma garota quieta que vive junto com sua mãe, um jovem gênio que não é aceito por seus colegas de classe e um garoto que ingressou em uma gangue, esperando vingança. Os quatro heróis explorarão o mundo e descobrirão a conexão entre os estranhos eventos de hoje e o mistério do passado.",
+  "ano": 1989,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Earthbound Zero (Demiforce v1.01-2 Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1267,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "c896c36bf8de8fdc1483f391efea901f",
+  "_ssMd5_logo": "3e21dc210384b024040c42fd47622ee8",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "229c79c19f97a987e5a73ac4ee6f47fe",
+  "_ssMd5_banner": "ad64765db07743a3801668e157183947",
+  "_ssMd5_cartucho": "8e6f6077ed6a66ba02f3bd6eac0f6707",
+  "_ssMd5_caixa3d": "14f15dc9dc8f742caf79f0aa9564ffd4"
 }

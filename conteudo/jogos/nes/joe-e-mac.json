@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20J/Joe%20%26%20Mac%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Data%20East/Joe%20%26%20Mac%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joe-e-mac--capa-599d15.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joe-e-mac--banner-eaa8cf.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joe-e-mac--logo-197f48.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--joe-e-mac--previa-08d544.png",
+  "descricao": "Tudo começou como um dia quente e tranquilo de verão. Joe estava deitado na grama verde, sonhando com hambúrgueres de brontossauro, enquanto Mac estava fora à procura de dinossauros. Com fome e relaxado, Joe retorna à vila ... MAS ESPERE! Onde estão todas as mulheres das cavernas? E onde está toda a comida? Aquele grupo falso de nerds neandertais deve ter sequestrado as mulheres das cavernas e comido a comida! Sem tempo a perder, Joe deve resgatar sozinho as amadas mulheres das cavernas ... e encontrar um jantar pelo caminho!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Joe & Mac (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1490,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "599d156ce1a4cfd6fa199b1094bc0bc1",
+  "_ssMd5_logo": "197f489290a713cf51cee81359f2590c",
+  "_ssMd5_banner": "eaa8cf7d872391659740f53cc5149594",
+  "_ssMd5_previa": "08d5445e905cf8d0aed500b033320fa5",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "b655eb1116dda4f43f97b1277827a58b",
+  "_ssMd5_caixa3d": "9101a306c8d8512a678745ce4ee3c8e3"
 }

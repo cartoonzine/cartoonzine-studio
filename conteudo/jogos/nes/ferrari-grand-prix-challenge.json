@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Ferrari%20Grand%20Prix%20Challenge%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ferrari-grand-prix-challenge--capa-e41956.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ferrari-grand-prix-challenge--banner-0fe72b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ferrari-grand-prix-challenge--logo-046c35.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ferrari-grand-prix-challenge--previa-ef1e98.png",
+  "descricao": "O jogador assume o papel de um piloto da equipe Ferrari, cujo objetivo é se tornar um campeão de F1 durante a temporada padrão de 16 rodadas. O jogador compete contra 25 oponentes de computador representando diferentes equipes de F1. Cada rodada consiste em uma corrida de qualificação (1 volta) e uma corrida principal (5 voltas). A corrida de qualificação determina onde o veículo dos jogadores será colocado no início da corrida principal. O jogador recebe pontos recompensados que determinam sua classificação no final de uma corrida principal, com mais pontos sendo atribuídos pela posição mais alta terminada na corrida. Também durante uma corrida, o jogador pode fazer uma parada para trocar os pneus usados e reabastecer, o que envolve jogar um minigame. Há também um modo de prática, onde o jogador pode escolher o número de voltas de prática que deseja praticar.",
+  "ano": 1992,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ferrari Grand Prix Challenge (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1669,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "e419569a86a3e84a399ad5555d81ed83",
+  "_ssMd5_logo": "046c351959888dbfac9b723452bd47a4",
+  "_ssMd5_banner": "0fe72bc72d08d18263cf041a02e656b9",
+  "_ssMd5_previa": "ef1e98d4192f600ff7e4e2cded53547a",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "e4f9a3ab97a93937cabb21203d1aa947",
+  "_ssMd5_caixa3d": "8281a4c9e8417c1db06b5fc78d028fbf"
 }

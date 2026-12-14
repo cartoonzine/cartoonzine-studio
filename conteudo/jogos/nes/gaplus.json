@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20G/Gaplus%20(World)%20(Namcot%20Collection%2C%20Namco%20Museum%20Archives%20Vol%202)%20(Aftermarket).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gaplus--capa-d6fb4b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gaplus--banner-daff56.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gaplus--logo-420021.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gaplus--previa-a04b84.png",
+  "descricao": "Gaplus é uma sequência de Galaga e tem jogabilidade semelhante. O jogador controla uma nave espacial, que agora pode se mover verticalmente (limitada a metade da tela, bem como a Centopéia de Atari), bem como horizontalmente, e atira em enxames de alienígenas semelhantes a insetos que voam em formação acima dela e descem para atacar em um mergulho tipo kamikaze. Nesta sequência, o nível recomeça se o jogador for morto antes de todos os inimigos entrarem. Quando todos os inimigos são mortos, o jogador passa para o próximo nível.\n\nA versão oficial do jogo de arcade para NES foi lançada em 2020 como um jogo bônus no Namco Museum Archives Vol. 2",
+  "ano": 2020,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "Mundial",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Gaplus (World) (Namcot Collection, Namco Museum Archives Vol 2) (Aftermarket).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 204525,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "d6fb4ba6ce0d0e8c761341d604c39856",
+  "_ssMd5_logo": "42002180f8bff0d834f56f44ca83011d",
+  "_ssMd5_banner": "daff560bfdac3752c4d3c2eeb04a4be4",
+  "_ssMd5_previa": "a04b849531811d8ed5c4e211d1283e49",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "a35b6df6f230f46f207b2a2a9eafbdc8",
+  "_ssMd5_caixa3d": "d3bf561a9e114f41d7ca496195a594b6"
 }

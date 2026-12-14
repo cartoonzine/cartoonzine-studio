@@ -1,10 +1,33 @@
 {
-  "nome": "Fox's Peter Pan & the Pirates - The Revenge of Captain Hook",
+  "nome": "Fox's Peter Pan & the Pirates : The Revenge of Captain Hook",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Fox's%20Peter%20Pan%20%26%20the%20Pirates%20-%20The%20Revenge%20of%20Captain%20Hook%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fox-s-peter-pan-e-the-pirates-the-revenge-of-captain-hook--capa-587649.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fox-s-peter-pan-e-the-pirates-the-revenge-of-captain-hook--banner-7797d5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fox-s-peter-pan-e-the-pirates-the-revenge-of-captain-hook--logo-edaf15.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fox-s-peter-pan-e-the-pirates-the-revenge-of-captain-hook--previa-147bec.png",
+  "descricao": "O Capitão Gancho e seu exército de piratas tentam conquistar Neverland pela força. Peter Pan, com a ajuda de Tinker Bell e um pouco de pó de fada, tentará deter o Capitão Gancho de uma vez por todas.\nO jogador controla Peter Pan, armado com uma espada. Você começa com 3 vidas e pode aumentar seu medidor de vida coletando baús de tesouro ou Tinker Bells através de um nível. Você também pode coletar sacos de pó de fada para voar temporariamente. Você tem que derrotar todos os piratas de um nível para passar para o próximo nível.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Fox's Peter Pan & the Pirates - The Revenge of Captain Hook (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 18677,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "587649573a510a4b81a61329089e2213",
+  "_ssMd5_logo": "edaf153fce60cf770f5f1c18c9ea04f2",
+  "_ssMd5_banner": "7797d536212db36a9d452b128c7a68dd",
+  "_ssMd5_previa": "147bec01a98f965c7593f478486cb66c",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "77b25de26c511ec8503809f9b91751d5",
+  "_ssMd5_caixa3d": "caf8e23522e7fe5ab93babd60fa6d39a"
 }

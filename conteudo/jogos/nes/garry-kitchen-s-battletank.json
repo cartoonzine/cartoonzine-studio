@@ -1,10 +1,34 @@
 {
-  "nome": "Garry Kitchen's Battletank",
+  "nome": "Garry Kitchen's BattleTank",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20G/Garry%20Kitchen's%20Battletank%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--garry-kitchen-s-battletank--capa-1ab0c6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--garry-kitchen-s-battletank--banner-0f60f1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--garry-kitchen-s-battletank--logo-583ae8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--garry-kitchen-s-battletank--previa-2e7b47.png",
+  "descricao": "Battle Tank on Nes é um clássico jogo de tiro no qual você controla um tanque e destrói todos os inimigos que aparecerem em seu caminho. Um modo de missão e um modo multiplayer são oferecidos. Em ambos os casos, você lutará em uma arena vista de cima e participará de muitos massacres na ordem.",
+  "ano": 1990,
+  "generos": [
+    "Tiro",
+    "Tiro / Carro 1ª Pessoa"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Garry Kitchen's Battletank (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 18687,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "1ab0c6c22aecf333d237d2fe564ab947",
+  "_ssMd5_logo": "583ae8238f9ef5325df9792be42ca357",
+  "_ssMd5_previa": "2e7b47dd8b78eaeed22dc93975d05e27",
+  "_ssMd5_banner": "0f60f11fe5ea50c7214cbf8dccd1ddf1",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "77e0344666c20bf8dcca637dd4238bbc",
+  "_ssMd5_caixa3d": "1065ffec03224eaca8eafeab3f7f7798"
 }

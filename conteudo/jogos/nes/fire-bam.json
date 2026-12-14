@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20HAL/Fire%20Bam%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fire-bam--capa-898b7d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fire-bam--banner-667832.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fire-bam--logo-8a7318.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--fire-bam--previa-c21de8.png",
+  "descricao": "Bam is a fifteen years old courageous boy. Like every boy his age, Bam must pass the village's test and bring back an insect's shell from the forest. But as he returns, and to his surprise, most of the village has been destroyed and his parents turned into demons. Armed with his sword, Bam sets forth in search of what happened to the village and his parents.",
+  "ano": 1988,
+  "generos": [
+    "Jogos de RPG",
+    "RPG de Ação"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Fire Bam (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 98626,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "898b7dc5dd17d887839471702f3e0dad",
+  "_ssMd5_logo": "8a7318a3982f2b97f8147548b9c426f1",
+  "_ssMd5_banner": "66783227757b32dd0be00e38b979895c",
+  "_ssMd5_previa": "c21de8c58bbf8736cb0cfc280051cd4e",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "5ba530af406da5e9d16a11195ba5a922",
+  "_ssMd5_caixa3d": "9cf6b9532acc66ecf9cb157982ce8447"
 }

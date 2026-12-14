@@ -1,10 +1,33 @@
 {
-  "nome": "Lupin Sansei - Pandora no Isan",
+  "nome": "Lupin Sansei - Pandora No Isan",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Lupin%20Sansei%20-%20Pandora%20no%20Isan%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lupin-sansei-pandora-no-isan--capa-04b7b3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lupin-sansei-pandora-no-isan--banner-569d44.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lupin-sansei-pandora-no-isan--logo-e261b0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--lupin-sansei-pandora-no-isan--previa-4689c6.png",
+  "descricao": "Lupin Sansei: Pandora no Isan, &quot;Lupin the Third: Legacy of Pandora&quot; é um videogame baseado na popular série Lupin III de Monkey Punch e é uma sequência do filme O Castelo de Cagliostro. Foi desenvolvido pela TOSE e lançado pela Namco sob seu selo Namcot em 6 de novembro de 1987 apenas no Japão.\n\nO jogo é um pouco semelhante ao título de arcade da Namco Rolling Thunder, com a adição de vários gadgets e a capacidade de alternar entre os três personagens principais. Lupin e seus aliados podem encontrar outros personagens em cada estágio que podem ser subornados para obter informações. O persistente Zenigata também aparece, presente em cada passo do caminho, tentando parar Lupin.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Lupin Sansei - Pandora no Isan (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88449,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "04b7b3fad513241965d3e715a80ee3ed",
+  "_ssMd5_logo": "e261b0dbfdfef34713095294962498e3",
+  "_ssMd5_previa": "4689c6c129d544e26c52ccac655cc8cc",
+  "_ssMd5_banner": "569d442318c1165a25e1fab65565408a",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "06043ea1a357f218af705e306d434a38",
+  "_ssMd5_caixa3d": "4898d7ad91bb6467c5b07c6231cc5fa0"
 }

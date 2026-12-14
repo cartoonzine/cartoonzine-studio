@@ -1,9 +1,33 @@
 {
-  "nome": "Famicom Tantei Kurabu Part II - Ushiro ni Tatsu Shoujo",
+  "nome": "Famicom Tantei Club Part 2 - Ushiro Ni Tatsu Shoujo - Zenpen",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Famicom%20Tantei%20Kurabu%20Part%20II%20-%20Ushiro%20ni%20Tatsu%20Shoujo%20(1989)(Nintendo)(J).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-tantei-club-part-2-ushiro-ni-tatsu-shoujo-zenpen--capa-c799bc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-tantei-club-part-2-ushiro-ni-tatsu-shoujo-zenpen--banner-69f3ee.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-tantei-club-part-2-ushiro-ni-tatsu-shoujo-zenpen--logo-954841.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-tantei-club-part-2-ushiro-ni-tatsu-shoujo-zenpen--previa-81f69c.png",
+  "descricao": "Ushiro ni Tatsu Shojo is the successor of and a prequel to Famicom Tantei Club: Kieta Kokeisha, and is the second game of the Famicom Tantei Club series. Its scenario was written by Nagihiro Asama, based on the concept by Yoshio Sakamoto.Kenji Yamamoto composed the game music. The popularity of Part I: Kieta Kokeisha prompted the release of this sequel, which employed the similar graphic-adventure gameplay. The game was re-released on the Nintendo Power cartridge rewriting service for the Super Famicom in 1998 with improved graphics and sound.",
+  "ano": 1989,
+  "generos": [
+    "Aventura"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Famicom Tantei Kurabu Part II - Ushiro ni Tatsu Shoujo (1989)(Nintendo)(J).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 98641,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_logo": "9548411c7414cde4efcaa1b11e561e2e",
+  "_ssMd5_capa": "c799bc8cea43f3f53165fe575d37b3f0",
+  "_ssMd5_banner": "69f3ee4af92ab9f65f16141de55dd92a",
+  "_ssMd5_previa": "81f69c04899525ad95d0a4f551df615e",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "6c45d172ac440ca867d45e1ea660a69a",
+  "_ssMd5_caixa3d": "11f48e64b68e90d2ad2d9cd39e0c36c2"
 }

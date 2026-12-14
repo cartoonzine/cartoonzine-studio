@@ -1,12 +1,35 @@
 {
-  "nome": "Family BASIC",
+  "nome": "Family Basic",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Family%20BASIC%20(Japan)%20(v2.0a).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Family%20BASIC%20(Japan)%20(v2.1a).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Family%20BASIC%20(Japan)%20(v3.0).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--family-basic--capa-db4f2e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--family-basic--banner-c2c056.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--family-basic--logo-dd77bb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--family-basic--previa-791a72.png",
+  "descricao": "Family BASIC permitia aos usuários programar em uma linguagem de programação BASIC (NS-HUBASIC) desenvolvida especificamente para uso no Famicom. O cartucho veio com um teclado e exigia o uso do registrador de dados Famicom para salvar os arquivos criados.",
+  "ano": 1984,
+  "generos": [
+    "Educacional"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Family BASIC (Japan) (v2.0a).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 71374,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "db4f2e5463f0e1b1619a4ec9b1d2971b",
+  "_ssMd5_logo": "dd77bbce1535bef79b4bce9898a8e8d3",
+  "_ssMd5_previa": "791a723f6842e7b6f9adc6218da643d4",
+  "_ssMd5_banner": "c2c0565e00565af705ecc46737116e9d",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "e8f99d485e6bff0ebc49c3f87f7560b8",
+  "_ssMd5_caixa3d": "a62e78d20a87ccbfc7475f405cce97de"
 }

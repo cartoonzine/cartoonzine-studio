@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20J/Jackie%20Chan's%20Action%20Kung%20Fu%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jackie-chan-s-action-kung-fu--capa-4887d4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jackie-chan-s-action-kung-fu--banner-699860.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jackie-chan-s-action-kung-fu--logo-80f42b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--jackie-chan-s-action-kung-fu--previa-c44093.png",
+  "descricao": "Jackie Chan e sua irmã gêmea Josephine eram grandes lutadores de kung fu na China e treinados sob um grande mestre. Um dia, quando Jackie e Josephine estavam andando, o grande inimigo do Mestre, o Feiticeiro apareceu. O Feiticeiro tinha chegado a dominar a China e sabia que os gêmeos atrapalhavam o seu caminho ... então lançou um feitiço para fazer Josephine desaparecer. Agora cabe a Jackie Chan seguir o Feiticeiro e combater seus servos para resgatar sua irmã e salvar a China.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Jackie Chan's Action Kung Fu (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1406,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "4887d44f657db3041a123709f1313291",
+  "_ssMd5_logo": "80f42b1799b6f4b54ebee5d8172670f3",
+  "_ssMd5_previa": "c440935b6251cd245b4e6d729e7c097c",
+  "_ssMd5_banner": "69986039bbd4719c2cb9bda8410b1e51",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "7c2c3c2d102b1a7ecf52f95335085f7b",
+  "_ssMd5_caixa3d": "3d9dc7d52e79526ccc9d662959bca7a1"
 }

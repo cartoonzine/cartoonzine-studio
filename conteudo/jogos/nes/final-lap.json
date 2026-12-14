@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Final%20Lap%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-lap--capa-f75dc4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-lap--banner-af5f27.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-lap--logo-cdaef2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-lap--previa-03af46.png",
+  "descricao": "Final Lap da Namco é considerada por muitos o sucessor espiritual da pole position. Este jogo de corrida de Fórmula 1 bastante simples apresenta um modo para um ou dois jogadores, que é disputado em tela dividida. Até oito jogadores podem se revezar jogando no modo torneio.\r\n\r\nA corrida inicial acontece em uma pista oval em Nova York, enquanto as faixas subsequentes, com curvas e curvas mais desafiadoras, levarão jogadores de todo o mundo; do México para Mônaco. Cada carro pode ser atualizado antes de uma corrida com pontos atribuídos para personalizar pneus, motor, freios e nitro. O Nitro é acionado pressionando o painel de controle. Colidir com os concorrentes trará o carro de volta, mas deslizar para os outdoors ao lado pode causar a rotação do veículo.",
+  "ano": 1988,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Final Lap (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1868,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "f75dc42d6dc7ebbbc39de0bf11b7ef96",
+  "_ssMd5_logo": "cdaef20f3e5dca50948abebdaa963283",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "af5f2757fa014a875896bfa0d91508ec",
+  "_ssMd5_previa": "03af46705e8ab941986cc6e80dbe5c11",
+  "_ssMd5_cartucho": "9216ef91a1ed2e855cb691e689183f05",
+  "_ssMd5_caixa3d": "13192d546a96684a3ac2e31f56360d43"
 }

@@ -1,11 +1,34 @@
 {
-  "nome": "Home Alone 2 - Lost in New York",
+  "nome": "Home Alone 2 : Lost in New York",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20H/Home%20Alone%202%20-%20Lost%20in%20New%20York%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Home%20Alone%202%20-%20Lost%20in%20New%20York%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--home-alone-2-lost-in-new-york--capa-e77ab3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--home-alone-2-lost-in-new-york--banner-7897de.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--home-alone-2-lost-in-new-york--logo-8c2c19.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--home-alone-2-lost-in-new-york--previa-6e0f9c.png",
+  "descricao": "Levemente baseado no filme de mesmo nome, Kevin McAllister chegou à cidade de Nova York sem seus pais. No entanto, ele se hospeda em um hotel e começa a se divertir. Não demora muito para o hotel descobrir que ele está usando cartões de crédito roubados e começar a persegui-lo! Além disso, Harry e Marv, os ladrões que ele derrotou, estão na cidade em busca de vingança.\r\n\r\nEsqueceram de Mim 2 é um jogo de plataforma. Controlando Kevin McAllister, o jogador precisará pular sobre inimigos e obstáculos enquanto coleciona itens. Esses itens incluem bônus de saúde e uma variedade de armas. Perder toda a saúde de Kevin ou ser &quot;pego&quot; custará uma vida. O jogador começa com três vidas.",
+  "ano": 1992,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Home Alone 2 - Lost in New York (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1663,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "e77ab39524a2ff25291064c52a8f24f3",
+  "_ssMd5_logo": "8c2c199f96aeac5174d3431033a9c18c",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "7897def4c11fd2105ff545f62e2d66a1",
+  "_ssMd5_previa": "6e0f9c5f8aa6a606edaa69d4d393e531",
+  "_ssMd5_cartucho": "978d5e2ba9834f629e58e10304607f09",
+  "_ssMd5_caixa3d": "342691d39c9100d143b4d966a6021499"
 }

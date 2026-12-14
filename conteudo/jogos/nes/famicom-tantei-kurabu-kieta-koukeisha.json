@@ -1,9 +1,33 @@
 {
-  "nome": "Famicom Tantei Kurabu - Kieta Koukeisha",
+  "nome": "Famicom Tantei Club - Kieta Koukeisha - Kouhen",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Famicom%20Tantei%20Kurabu%20-%20Kieta%20Koukeisha%20(1988)(Nintendo)(J).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-tantei-club-kieta-koukeisha-kouhen--capa-703d75.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-tantei-club-kieta-koukeisha-kouhen--banner-265530.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-tantei-club-kieta-koukeisha-kouhen--logo-a2f7bf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--famicom-tantei-club-kieta-koukeisha-kouhen--previa-b89ace.png",
+  "descricao": "The scenario was written by Toru Osawa and Nagihiro Asama, based on the concept by Yoshio Sakamoto.The story begins with a man named &quot;Amachi&quot; discovering the fallen protagonist on the ground near a cliff. The protagonist discovers that he has lost his memory, and after recuperating, he revisits the cliff and meets a young girl named Ayumi Tachibana. He learns from Ayumi that he is an assistant detective investigating the death of Kiku Ayashiro, and heads over to the nearby Ayashiro estate located in Myoujin village. The Ayashiro family owns a huge plot of land passed down from generation to generation, but there is a strange saying in the village that the dead will return to life to kill anyone who attempts to steal the treasure of the Ayashiro family. As the protagonist investigates the mysterious death of Kiku Ayashiro, he discovers the terrifying connection between this saying and the serial killings which take place.",
+  "ano": 1988,
+  "generos": [
+    "Aventura"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Famicom Tantei Kurabu - Kieta Koukeisha (1988)(Nintendo)(J).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 98620,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "703d75b850b083f14c528eb7a0cb2515",
+  "_ssMd5_logo": "a2f7bf950208a2d73f5abe8deb75aca2",
+  "_ssMd5_previa": "b89aced5e8fb3cb81ae6762b63199a58",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "2655308de0ca28ba86c6059cdfe13518",
+  "_ssMd5_cartucho": "5a38351b5f1a9ff1f107fdc44bc54443",
+  "_ssMd5_caixa3d": "21b95e28ff929496b314e87d4fce47ab"
 }

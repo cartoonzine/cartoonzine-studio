@@ -6,8 +6,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Indiana%20Jones%20and%20the%20Last%20Crusade%20(USA)%20(Taito).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Indiana%20Jones%20and%20the%20Last%20Crusade%20(USA)%20(UBI%20Soft).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--indiana-jones-and-the-last-crusade--capa-06c0ef.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--indiana-jones-and-the-last-crusade--banner-33837b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--indiana-jones-and-the-last-crusade--logo-48c923.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--indiana-jones-and-the-last-crusade--previa-6668a0.png",
+  "descricao": "Como no filme (e na mais famosa aventura gráfica), sua tarefa é encontrar o Santo Graal. Antes que isso possa ser feito, você deve encontrar a Cruz de Coronado, um escudo e um diário.\r\n\r\nIsso faz com que uma aventura arcade de quatro níveis combine escaladas, exploração (com várias rotas em cada nível e algumas armadilhas) e quebra-cabeças. Indy está armado com seu fiel chicote para lutar contra inimigos, mas também pode se envolver em combates corpo-a-corpo. O primeiro nível acontece em cavernas sob o Colorado, antes de chegar a um trem de circo em movimento cheio de armadilhas, um zepelim cheio de guardas e escadas, e depois o Castelo Grunwald na Áustria.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Indiana Jones and the Last Crusade (USA) (Taito).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1433,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "06c0efa9a0e233ef885d4e7aa20d943f",
+  "_ssMd5_logo": "48c9234a657bc81be62e682b9fc30323",
+  "_ssMd5_previa": "6668a0e685504b7381124bd049f3924d",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "33837babb7253d7be3877db48c50b654",
+  "_ssMd5_caixa3d": "678fdfc597f274960f24ea1910d0a78c",
+  "_ssMd5_cartucho": "54bc033d0f08cc9d517e9eedcc53c35d"
 }

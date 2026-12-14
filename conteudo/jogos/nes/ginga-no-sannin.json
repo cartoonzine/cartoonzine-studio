@@ -1,10 +1,33 @@
 {
-  "nome": "Ginga no Sannin",
+  "nome": "Ginga No Sannin",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Ginga%20no%20Sannin%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ginga-no-sannin--capa-b02c7b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ginga-no-sannin--banner-7ea7ce.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ginga-no-sannin--logo-e8d0c2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ginga-no-sannin--previa-b57d59.png",
+  "descricao": "Porto oficial de &quot;The Earth Fighter Rayiezax&quot; publicado originalmente no NEC PC-8801.\nNo ano de 2300, a raça humana criou um governo de federação da Terra e se espalhou pelo espaço para começar a colonizar os planetas ao redor. No entanto, uma espécie alienígena dos confins do espaço sideral começou a atacar as forças humanas, colocando a própria sobrevivência da raça humana em jogo. Embora fosse apenas uma questão de tempo antes que a Terra caísse sob o enorme poder das forças inimigas, o comandante do exército da Terra emitiu uma ordem convocando todas as unidades dispersas ao redor dos planetas colonizados para retornarem à Terra. O jogador assume o papel de um jovem soldado que estava estacionado com a unidade Rayieza no planeta Marte. A jornada começa quando ele volta para a Terra junto com os outros membros de sua unidade.",
+  "ano": 1987,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ginga no Sannin (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88308,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "b02c7b520b4b7290affa4224b33afdbb",
+  "_ssMd5_logo": "e8d0c2c58a6ac8e043bc56a9a25df0b5",
+  "_ssMd5_banner": "7ea7ce1861a99efb92a73d50901137a6",
+  "_ssMd5_previa": "b57d595b6eec033bc32c82193b7cb4af",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "dcc9de16fb966dd07a3ec5554606ebfd",
+  "_ssMd5_caixa3d": "7e25555b00c50bbb090174b27aa14639"
 }

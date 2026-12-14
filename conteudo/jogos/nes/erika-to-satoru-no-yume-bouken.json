@@ -1,10 +1,33 @@
 {
-  "nome": "Erika to Satoru no Yume Bouken",
+  "nome": "Erika To Satoru No Yume Bken",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Erika%20to%20Satoru%20no%20Yume%20Bouken%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--erika-to-satoru-no-yume-bken--capa-fcf3ae.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--erika-to-satoru-no-yume-bken--banner-ee7a39.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--erika-to-satoru-no-yume-bken--logo-326d73.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--erika-to-satoru-no-yume-bken--previa-22f04b.png",
+  "descricao": "Duas crianças, a menina Erika e o menino Satoru, moram juntos em uma pequena casa em algum lugar do Japão moderno. Um dia, antes de dormir, eles notam uma estranha criatura lá fora: parece um gato rosa-branco (os fãs de Final Fantasy diriam imediatamente: um moogle!), Mas fala como um ser humano. Antes que a misteriosa criatura desapareça, ela diz apenas uma frase curta: &quot;Crianças! Encontre a Coroa do Tempo!&quot;. Sem entender o que ele quis dizer com isso, mas percebendo que deve ser algo importante, os dois jovens heróis embarcam no dia seguinte em uma jornada perigosa - a busca pelo poder da coroa!",
+  "ano": 1988,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Erika to Satoru no Yume Bouken (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 18658,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "fcf3ae278b5635d7f3a1a6ea158c7b6b",
+  "_ssMd5_logo": "326d73caf16fc11d5cb2891a2e7f2970",
+  "_ssMd5_previa": "22f04bb6e9651a536f7057b603205540",
+  "_ssMd5_banner": "ee7a39aed757703889da140256cbd723",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "8b5c742039f26aab7686760b0fc00cbf",
+  "_ssMd5_caixa3d": "0e42cee6717a0fafbb3b2e1d49239692"
 }

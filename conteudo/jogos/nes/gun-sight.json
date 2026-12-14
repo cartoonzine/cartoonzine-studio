@@ -1,11 +1,34 @@
 {
-  "nome": "Gun Sight",
+  "nome": "Laser Invasion",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Light%20Gun%20Zapper/Gun%20Sight%20(Japan).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Gun%20Sight%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--laser-invasion--capa-64d67c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--laser-invasion--banner-1093e2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--laser-invasion--logo-894b64.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--laser-invasion--previa-57a958.png",
+  "descricao": "Em Laser Invasion, você está tentando impedir o inimigo de implantar um novo tipo de super arma enquanto salva um agente secreto capturado.\r\n\r\nO jogo é uma compilação de tipos de jogabilidade familiares. O primeiro estágio é uma batalha aérea de helicópteros semelhante ao Top Gun. O segundo estágio é um atirador de rolagem lateral em primeira pessoa como a Operação Wolf. O terceiro estágio é uma caça ao labirinto com influências de Golgo 13.\r\n\r\nO jogo se desenrola em quatro níveis.",
+  "ano": 1991,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Gun Sight (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1936,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "64d67cd558f6cfc595a99f4f98d1e4b4",
+  "_ssMd5_logo": "894b647e20fab49a86ba10bcd557ff08",
+  "_ssMd5_previa": "57a95828460e3993fbf26242034a8b96",
+  "_ssMd5_banner": "1093e2bb747cce21d4cc3c62a4e7b64e",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "1474d90d3d064808ff05849fb6e3ea12",
+  "_ssMd5_caixa3d": "30ca23177ae1011931a3989ff133c401"
 }

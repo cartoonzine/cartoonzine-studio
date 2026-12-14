@@ -1,10 +1,33 @@
 {
-  "nome": "Hoshi no Kirby - Yume no Izumi no Monogatari",
+  "nome": "Kirby's Adventure",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20HAL/Hoshi%20no%20Kirby%20-%20Yume%20no%20Izumi%20no%20Monogatari%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--kirby-s-adventure--capa-d914d7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--kirby-s-adventure--banner-4c7519.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--kirby-s-adventure--logo-2c5af2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--kirby-s-adventure--previa-5ece03.png",
+  "descricao": "Kirby's Adventure é um jogo de ação/plataforma de rolagem horizontal. Nele, você controla a bolinha rosa Kirby, explorando numerosas e coloridas terras com uma variedade de inimigos para derrotar. Para ajudar em sua aventura, Kirby possui a habilidade de engolir inimigos e cuspi-los como projéteis. Além disso, certos inimigos podem ser engolidos e ter a sua habilidade absorvida (por exemplo, Kirby pode ganhar uma espada, disparar lasers ou até mesmo voar pelas fases). Existem sete localidades diferentes, cada uma dividida em múltiplas fases e, algumas vezes, contendo alguns minijogos bônus. O jogo possui opção de salvar o seu progresso, dispensando o uso de passwords.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Hoshi no Kirby - Yume no Izumi no Monogatari (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1279,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "d914d70c772ca8440d0a3c64cc466489",
+  "_ssMd5_logo": "2c5af28fc2acb1e4e6eea2f2cbe6d9b8",
+  "_ssMd5_banner": "4c7519cd35b4b46c2cdf95720b6affe8",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "5ece03c0479593b9c802a72061a50eb6",
+  "_ssMd5_cartucho": "228d431712d01d6190c62e2351ee14cd",
+  "_ssMd5_caixa3d": "4d1ff153aaf8429542de0915c5ad8f50"
 }

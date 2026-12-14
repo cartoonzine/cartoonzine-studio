@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20K/Kid%20Klown%20in%20Night%20Mayor%20World%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-klown-in-night-mayor-world--capa-7fe3fe.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-klown-in-night-mayor-world--banner-470465.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-klown-in-night-mayor-world--logo-551d65.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--kid-klown-in-night-mayor-world--previa-3e2050.png",
+  "descricao": "Kid Klown e sua família estão a caminho de se apresentar em um circo quando conhecem o mágico Night Mayor. Ele pede a Kid Klown para ajudá-lo a abrir um cofre, mas Kid Klown, tendo sido avisado sobre o mago do mal por seus pais, se recusa. Não disposto a desistir com tanta facilidade, o Prefeito da Noite sequestra a família de Kid Klown e o desafia a segui-lo em seu mundo, se ele quiser ver sua família novamente.\r\n\r\nKid Klown em Night Mayor World é um jogo de plataformas com rolagem lateral. Kid Klown tem que completar vários estágios diferentes habitados por vários inimigos. Suas ferramentas mais úteis são os balões que ele pode jogar em seus inimigos, usar como trampolim ou agarrar-se para flutuar no ar.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Kid Klown in Night Mayor World (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1754,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "7fe3fec5a95fe545bc22bcffbdd647e7",
+  "_ssMd5_logo": "551d65e63f83b8de6b616e74c04b18f7",
+  "_ssMd5_banner": "4704657fab945535c4c5acbdf82c8adc",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_previa": "3e2050383412771ba74fcc0e74ea98a8",
+  "_ssMd5_cartucho": "15c0010252355ac195879416894b31d6",
+  "_ssMd5_caixa3d": "344565c25353d4477300a9c40bdfa9e1"
 }

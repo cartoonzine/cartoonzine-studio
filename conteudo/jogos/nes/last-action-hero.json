@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20L/Last%20Action%20Hero%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Last%20Action%20Hero%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--last-action-hero--capa-1afdce.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--last-action-hero--banner-3a418a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--last-action-hero--logo-1fabc1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--last-action-hero--previa-df6da9.png",
+  "descricao": "Danny Madigan está assistindo uma prévia do último filme de seu herói favorito, Jack Slater, quando ele é misteriosamente catapultado dentro da tela; agora de pé ao lado de seu ídolo favorito. Você é Jack Slater, um herói de filmes de ação, que assume o maníaco &quot;The Ripper&quot;, que mantém uma escola sitiada, e Benedict, um vilão que quer usar o bilhete de Danny para trazer terror ao mundo real.\r\n\r\nO jogo, baseado no filme de mesmo nome, estrelado por Arnold Schwarzenegger, é muito diferente para cada plataforma. Para a maioria deles, a jogabilidade pode ser dividida em duas partes: níveis de luta com rolagem lateral e perseguições de carros nas ruas.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Last Action Hero (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1632,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "1afdceba9eae5de4e14530b0f0014c36",
+  "_ssMd5_logo": "1fabc1db03e92ff8c7a38c02af47a563",
+  "_ssMd5_previa": "df6da9ceed331bb3c4a7b153a4fbe05d",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "3a418a044513fafde74e1d9222bfe6cb",
+  "_ssMd5_cartucho": "b2b0b15af2be9933e5044d9452919ef8",
+  "_ssMd5_caixa3d": "50a9919b766d37037fb575686b6b3475"
 }

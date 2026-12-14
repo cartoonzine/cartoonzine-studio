@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Final%20Commando%20-%20Akai%20Yousai%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-commando-akai-yousai--capa-291c7d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-commando-akai-yousai--banner-56e2d5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-commando-akai-yousai--logo-2798cb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--final-commando-akai-yousai--previa-2fa285.png",
+  "descricao": "Your brothers-in-arms are hostages behind enemy lines, and you're their only hope for freedom. But the firepower you'll face to rescue them is awesome. Cannons, tanks, submarines and snipers will blast you with horrific crossfire, while jet fighters zero in from above. To defend yourself, you control the army's advanced all-terrain attack jeep, with its arsenal of guided missiles and incendiary grenades. Of course these are merely tools, and to save your countrymen you'll need more than a handful of gunpowder. You'll need a pocketful of miracles, and the ferocity of a wild Jackal!",
+  "ano": 1988,
+  "generos": [
+    "Tiro",
+    "Shoot'em Up"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Final Commando - Akai Yousai (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88176,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "291c7d117c779925821db01bb35cd309",
+  "_ssMd5_logo": "2798cbd8ba11ffa001053bd1ef999656",
+  "_ssMd5_banner": "56e2d5cb073635ac615c6302f4c12921",
+  "_ssMd5_previa": "2fa285c758676f0108c8cac56b0ff7ea",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "0b1642e26389ee8688f666f4da043567",
+  "_ssMd5_caixa3d": "0d96d88a8593a60e1048d0be72ef4eee"
 }

@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20HAL/Gozonji%20-%20Yaji%20Kita%20Chin%20Douchuu%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gozonji-yaji-kita-chin-douchuu--capa-0b158c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gozonji-yaji-kita-chin-douchuu--banner-ac23c2.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gozonji-yaji-kita-chin-douchuu--logo-e34d76.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--gozonji-yaji-kita-chin-douchuu--previa-c4ed9a.png",
+  "descricao": "A game which, in terms of gameplay, is similar to a text adventure. The game screen is divided into two parts. The upper part is the graphic part, where you see everything that is happening around you, and the lower part is the dialogue part, where you see not only texts, but also the faces of the people who speak them. The game is very difficult to understand, as it is entirely in Japanese, and an English translation is not planned in the near future.",
+  "ano": 1989,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Gozonji - Yaji Kita Chin Douchuu (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 88313,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "0b158cd4b0ec7c10ab764a0ce92e5d97",
+  "_ssMd5_logo": "e34d7625983dbd97458d2911e0124ae3",
+  "_ssMd5_banner": "ac23c20688b750315d952742fcf31ba0",
+  "_ssMd5_previa": "c4ed9aef31ceeaf28141e4fa68615804",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "d3c189d177175798003a58440caf74e6",
+  "_ssMd5_caixa3d": "31fe389f0d3fa7477eef4b84dd87908d"
 }

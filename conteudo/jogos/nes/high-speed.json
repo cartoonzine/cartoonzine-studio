@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20H/High%20Speed%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Rare/High%20Speed%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--high-speed--capa-7e1478.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--high-speed--banner-b3cacd.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--high-speed--logo-2c9e61.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--high-speed--previa-ddbe69.png",
+  "descricao": "High Speed ​​é uma conversão do jogo de pinball da Williams Electronics com o mesmo nome. O jogo recria a mesa de pinball e a jogabilidade da versão arcade e também adiciona alguns recursos de videogame, como bombas de raios, inimigos atacantes, helicópteros magnéticos e bolas de ferrugem que dissolvem seu flipper. A parte inferior da tela permanece no conjunto inferior de nadadeiras, enquanto a metade superior rola por toda a mesa de pinball para seguir a ação. A jogabilidade é para um a quatro jogadores alternadamente.",
+  "ano": 1991,
+  "generos": [
+    "Pinball"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "High Speed (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1478,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "7e147811e964b7a5a57e8ae4dea97b5e",
+  "_ssMd5_logo": "2c9e61ac68b54b240e91ffa11f9d918f",
+  "_ssMd5_banner": "b3cacdabd54deed1984bff67327180e7",
+  "_ssMd5_previa": "ddbe69771bdcf01a8758f55db948b998",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_cartucho": "19e4d5da0512a81f0c72a7ac7f1fadb0",
+  "_ssMd5_caixa3d": "8b9318300ce746facceef26f2b73b90e"
 }

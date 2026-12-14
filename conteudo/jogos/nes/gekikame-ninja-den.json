@@ -1,10 +1,33 @@
 {
-  "nome": "Gekikame Ninja Den",
+  "nome": "Teenage Mutant Ninja Turtles",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Gekikame%20Ninja%20Den%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--teenage-mutant-ninja-turtles--capa-a21627.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--teenage-mutant-ninja-turtles--banner-126a71.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--teenage-mutant-ninja-turtles--logo-635c3b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--teenage-mutant-ninja-turtles--previa-b77703.png",
+  "descricao": "Com April O'Neil refém dos bandidos do Destruidor, Bebop e Rocksteady, mais uma vez, cabe às Tartarugas Ninjas virem em seu socorro! Jogue como todas as quatro tartarugas, salve April e depois salve seu mestre Splinter das garras dos Mecha-Turtles, vá atrás do Destruidor nas profundezas do próprio Technodromo.\r\n\r\nTeenage Mutant Ninja Turtles é um jogo de ação baseado na série de desenhos animados do final dos anos 80 / início dos anos 90, com o mesmo nome. Jogue como Leonardo, Michaelangelo, Donatello e Raphael (apenas uma tartaruga, mas a capacidade de alternar entre tartarugas a qualquer momento) enquanto você salva seus amigos e luta contra o Destruidor e seus companheiros. Não existem 'vidas', como tal - quando você perde uma tartaruga, ele se torna 'capturado' e você não pode usá-lo novamente até que você o salve de um lugar escondido no mundo superior.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Gekikame Ninja Den (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-14",
+  "_ssRomEm": "2026-12-14",
+  "_ssId": 1253,
+  "_ssRegiaoOk": "2026-12-14",
+  "_ssMd5_capa": "a216275a2313c5faa729db2530401cf4",
+  "_ssMd5_logo": "635c3baaac2c94ba5f284ebd45871afd",
+  "_ssMd5_previa": "b7770318c2d3d341f8dd6f4fb0e66c90",
+  "_ssCartEm": "2026-12-14",
+  "_ssPreviaEm": "2026-12-14",
+  "_ssMidiaOk": "2026-12-14",
+  "_ssMd5_banner": "126a71eb3a388a1c824c3e085af51a17",
+  "_ssMd5_cartucho": "24a784a946ef1713c0bb7ba508bdf842",
+  "_ssMd5_caixa3d": "645aec50944007a1c357816365191851"
 }
