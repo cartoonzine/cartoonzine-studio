@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Publisher%20Nintendo/Mario's%20Time%20Machine%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Mario/Mario's%20Time%20Machine%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--mario-s-time-machine--capa-c48d9d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--mario-s-time-machine--banner-59aee9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--mario-s-time-machine--logo-1b3bf8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--mario-s-time-machine--previa-917fb3.png",
+  "descricao": "Bowser está de volta! Ele está usando uma máquina do tempo, chamada Timulator, para saquear artefatos históricos do passado, para abastecer seu museu. Ele planeja destruir a máquina do tempo depois e, portanto, mudar o curso da história para sempre. Cabe a Mario parar Bowser e devolver todos os artefatos roubados ao seu devido lugar na história!",
+  "ano": 1994,
+  "generos": [
+    "Educacional"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Mario's Time Machine (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1517,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "c48d9d140b019702bb6a213fdde7102e",
+  "_ssMd5_logo": "1b3bf86ba319454adda45b8404dee420",
+  "_ssMd5_banner": "59aee935b996352576b24836b949566d",
+  "_ssMd5_previa": "917fb314ac6e8934709b92dbf37485ab",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "6cb52bdaad0744ef07de58c5e2e845a5",
+  "_ssMd5_caixa3d": "a9b4c6da560309d58473dac14ad822d4"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Puss 'n Boots - Pero's Great Adventure",
+  "nome": "Puss n Boots : Pero's Great Adventure",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Puss%20'n%20Boots%20-%20Pero's%20Great%20Adventure%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--puss-n-boots-pero-s-great-adventure--capa-d13ad8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--puss-n-boots-pero-s-great-adventure--banner-e9ccc6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--puss-n-boots-pero-s-great-adventure--logo-10a514.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--puss-n-boots-pero-s-great-adventure--previa-13cc7d.png",
+  "descricao": "Junte-se ao mascote da Toei Animation, Pero, também conhecido como Gato de Botas, enquanto viaja no tempo para derrotar o malvado Conde Gruemon (às vezes chamado de Conde Gourmon) nesta aventura! Visite novos lugares estranhos como o Velho Oeste, Arábia, Londres, Nova York e o espaço! Conheça os habitantes desses lugares incríveis e abata-os! Venha pilotar um avião, um submarino e até um balão de ar quente!\r\nEsta é a adaptação americana do jogo japonês Nagagutsu o Haita Neko - Sekai Isshuu 80 Nichi Daibouken ou mesmo uma sequência o jogo é bem diferente e Pero não viaja mais pelo mundo, mas no tempo.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Puss 'n Boots - Pero's Great Adventure (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 18841,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "d13ad8f8e4424e5dee1c4cdf940d648d",
+  "_ssMd5_logo": "10a514297b2cfba3e7b497a2c5edd089",
+  "_ssMd5_banner": "e9ccc6b62363a2033b7537595bca6668",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_previa": "13cc7d6f882a03884383ec997385161d",
+  "_ssMd5_cartucho": "1acc19594f037d5113f37cd5be8d48d0",
+  "_ssMd5_caixa3d": "5b6bf66d1f745383dcdafb2a329ea588"
 }

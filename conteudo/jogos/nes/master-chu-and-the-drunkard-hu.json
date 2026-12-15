@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Master%20Chu%20and%20the%20Drunkard%20Hu%20(USA)%20(Unl).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Master%20Chu%20and%20the%20Drunkard%20Hu%20(USA)%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--master-chu-and-the-drunkard-hu--capa-00fe4c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--master-chu-and-the-drunkard-hu--banner-055eba.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--master-chu-and-the-drunkard-hu--logo-93bd6b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--master-chu-and-the-drunkard-hu--previa-cfca12.png",
+  "descricao": "Master Chu And The Drunkard Hu é um videogame de plataforma lançado na Ásia e na América do Norte para o NES por Joy Van em 1989 e foi lançado pela Color Dreams para a versão norte-americana. O deus hindu Shiva amaldiçoou o vilarejo onde Chu mora. O amigo de Chu, Mestre Hu, não conseguiu impedir Shiva e embriagou-se para esquecer. Chu deve sair para impedir Shiva e seus asseclas, e embora Hu esteja bêbado, no modo de 2 jogadores, Chu e Hu podem jogar simultaneamente.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Master Chu and the Drunkard Hu (USA) (Unl).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 18810,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "00fe4c95316af5209916fbfb8e30d308",
+  "_ssMd5_logo": "93bd6bfc80067d8ccfc37d96c5817e9c",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_previa": "cfca12a7642e0b3fc6b4ab1bf6ac5350",
+  "_ssMd5_cartucho": "57232ce08e23cfbac9382da7856920ab",
+  "_ssMd5_caixa3d": "310a6d6170c2e51c433ced31b8f06a6b",
+  "_ssMd5_banner": "055ebad2a63e11d8ca663a75f00fdd03"
 }

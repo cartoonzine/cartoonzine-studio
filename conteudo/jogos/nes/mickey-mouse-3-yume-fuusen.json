@@ -1,11 +1,34 @@
 {
-  "nome": "Mickey Mouse 3 - Yume Fuusen",
+  "nome": "Mickey Mouse : Dream Balloon",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Disney/Mickey%20Mouse%203%20-%20Yume%20Fuusen%20%5BT%2BEng_NikcDC%5D.nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/TV%20Show%20Based/Sort%20By%20-%20Disney/Mickey%20Mouse%203%20-%20Yume%20Fuusen%20%5BT%2BEng_NikcDC%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mickey-mouse-dream-balloon--capa-63c1bc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mickey-mouse-dream-balloon--banner-df22f6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mickey-mouse-dream-balloon--logo-842a90.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mickey-mouse-dream-balloon--previa-367ad3.png",
+  "descricao": "Mickey Mouse está presente no meio do leilão para comprar um presente para Minnie, que tem como aniversário alguns dias de distância. Ele permite notícias de Pluto que Minnie não acorda. Ele sai para visitar-la, apenas para descobrir que ela está presente em um pesadelo. Ágora, Mickey deve viajar na mente de Minnie, um fim de libertá-la do pesadelo.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Mickey Mouse 3 - Yume Fuusen [T+Eng_NikcDC].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 109361,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "63c1bc21b0290ea9b833e7611e872d3b",
+  "_ssMd5_logo": "842a90f1e9d76d2f017321754cc85da4",
+  "_ssMd5_banner": "df22f653d088e86af22b04c0b0938c2d",
+  "_ssMd5_previa": "367ad32d35b2ffa84d380e35775ef4d1",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "c29941b2d8b501fea15ecca473147488",
+  "_ssMd5_caixa3d": "d26f4837c852da59bb3fc09c1ef183d1"
 }

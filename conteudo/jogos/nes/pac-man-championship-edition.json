@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Pac-Man%20Championship%20Edition%20(USA%2C%20Europe)%20(Namco%20Museum%20Archives%20Vol%201)%20(Aftermarket).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--pac-man-championship-edition--capa-8e968f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--pac-man-championship-edition--banner-e4d799.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--pac-man-championship-edition--logo-0ae4f8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--pac-man-championship-edition--previa-9698d4.png",
+  "descricao": "Tal como o jogo original, a base da jogabilidade de Pac-Man C.E. consiste inteiramente em navegar através de um labirinto, comendo pontos, pontos energizantes e frutas, e evitando os quatro fantasmas que vagam no labirinto. Ao comer um ponto energizante, os fantasmas se tornam azuis, permitindo que Pac-Man possaa comê-los e enviá-los de volta à sua casa, onde podem voltar a sua forma original. Se Pac-Man é capturado por um fantasma, o jogador perde uma vida.",
+  "ano": 2020,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Pac-Man Championship Edition (USA, Europe) (Namco Museum Archives Vol 1) (Aftermarket).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 213639,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "8e968f82b31bfb9e8b12908d18467f7b",
+  "_ssMd5_logo": "0ae4f886ab1ed4ce89fc3a37955e1159",
+  "_ssMd5_previa": "9698d45a4e65f15fc6212f82229a54cc",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "e4d799cbb65cda1cd4ca2591702fdced",
+  "_ssMd5_cartucho": "4ebe38a8c979118ed86130183853a4c0",
+  "_ssMd5_caixa3d": "6a98c472154d086c2daff53d76415131"
 }

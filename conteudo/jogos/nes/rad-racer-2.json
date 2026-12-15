@@ -1,9 +1,32 @@
 {
-  "nome": "Rad Racer 2",
+  "nome": "Rad Racer II",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/2%20PlayChoice-10%20Arcade/Rad%20Racer%202%20(PC10)%20%5B!%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rad-racer-ii--capa-845311.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rad-racer-ii--banner-314f93.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rad-racer-ii--logo-9f9ba0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rad-racer-ii--previa-6015e7.png",
+  "descricao": "Sinta a alegria das corridas de rua com a aceleração extremamente rápida do Turbo Boost a 250 milhas por hora! Além dos sensacionais altos e baixos do zoom em terrenos acidentados nos carros mais quentes da estrada hoje. Tudo o que é necessário para lidar com a ação é habilidade, reflexos e nervos de aço. O Rad Racer II oferece acesso total a 8 dos mais desafiadores percursos de todos os tempos, incluindo as ruas de Nova York, Las Vegas e São Francisco. Você sentirá mais senso de velocidade e mais capacidade de resposta do que nunca. E você pode testar suas habilidades tanto em condições noturnas quanto diurnas. Com novos gráficos realistas, novas músicas e novos perigos - incluindo spin-outs vertiginosos que tornam o Rad Racer II o jogo mais divertido que você já teve ao volante!",
+  "ano": 1990,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Rad Racer 2 (PC10) [!].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1655,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "8453119e90f1cd8b4aba85a55dfa93a2",
+  "_ssMd5_logo": "9f9ba0c856f655214b75a5fad13a68bc",
+  "_ssMd5_banner": "314f937060f1d926d75642b0e227447d",
+  "_ssMd5_previa": "6015e7d7102bf4852ad4c2eb8443556d",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "c46c8225ab0e28d38ebb73f61b88d1ab",
+  "_ssMd5_caixa3d": "ecc5a6518c17d6b3783996e0c91292e7"
 }

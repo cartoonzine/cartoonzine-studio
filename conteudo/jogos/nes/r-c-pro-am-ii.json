@@ -6,8 +6,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Rare/R.C.%20Pro-Am%20II%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%20Multitap%20(1-4%20Player)/R.C.%20Pro-Am%20II%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--r-c-pro-am-ii--capa-5cfcc2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--r-c-pro-am-ii--banner-b91dc7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--r-c-pro-am-ii--logo-0c44e2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--r-c-pro-am-ii--previa-54cd8c.png",
+  "descricao": "Este segundo jogo de corrida Pro-Am da NES apresenta algumas inovações em comparação com o seu antecessor. Mais uma vez, você deve levar seu carro vermelho controlado por rádio à vitória, marcar pontos, atingir linhas de velocidade turbo e não deixar chance para seus adversários azuis, verdes e amarelos. Mas você também pode atualizar seu motor e pneus - se puder pagar, o que significa que terá que pensar seriamente em reunir os cifrões espalhados na pista. As pistas em si têm mais variedade, algumas têm inimigos incomuns (pequenos aviões bombardeiam você de cima) e mais tipos de obstáculos. Você também tem várias vidas e não morre imediatamente se você chegou pela última vez.",
+  "ano": 1992,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "R.C. Pro-Am II (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1413,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "5cfcc25ff22f4862a2365866aef43f71",
+  "_ssMd5_logo": "0c44e24a5970d472ca36b20b95bb0263",
+  "_ssMd5_previa": "54cd8cfba85a3c181a85ef19d8fda7a1",
+  "_ssMd5_banner": "b91dc79256b82757d9cfa26bd9bb7358",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "22ce1022a0f7b52570fdb55ee75e9def",
+  "_ssMd5_caixa3d": "8e80b8e4b2695a8b9ee744403e04812b"
 }

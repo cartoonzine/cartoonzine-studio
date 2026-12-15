@@ -1,11 +1,34 @@
 {
-  "nome": "Mission - Impossible",
+  "nome": "Mission : Impossible",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20M/Mission%20-%20Impossible%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Mission%20Impossible%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mission-impossible--capa-5398ee.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mission-impossible--banner-280a64.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mission-impossible--logo-9ed1f8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mission-impossible--previa-800196.png",
+  "descricao": "Sua missão, se você optar por aceitá-la, é resgatar Dr. O e Shannon das garras sujas dos Sete Sinistros o mais rápido possível.\r\n\r\nAo abrir caminho por cada área, você deve obter informações e cartões de identificação vitais. Seu progresso é bloqueado a cada momento por chamas ácidas, esgoto bruto, vapor abrasador, eletricidade de alta tensão e gás venenoso.\r\n\r\nVocê pode escolher entre três agentes, Max, Grant e Nicholas, de acordo com a situação em questão. Cada um está equipado com dois tipos de armas que podem ser trocadas de acordo com o ambiente.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Mission - Impossible (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1447,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_logo": "9ed1f88b2d4b7df5a83411f363f89375",
+  "_ssMd5_capa": "5398eeac69ac0f208957d8d4184ebf89",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "280a64563f6921a65414740e330081eb",
+  "_ssMd5_cartucho": "7f510fc46b6c0f7e638e0e0222300507",
+  "_ssMd5_previa": "800196a8e369d6d740a6c6fc72fb54e7",
+  "_ssMd5_caixa3d": "2054d4e643709905ba4f5523624941e5"
 }

@@ -1,11 +1,34 @@
 {
-  "nome": "Robin Hood - Prince of Thieves",
+  "nome": "Robin Hood : Prince Of Thieves",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20R/Robin%20Hood%20-%20Prince%20of%20Thieves%20(USA)%20(Rev%201).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Robin%20Hood%20-%20Prince%20of%20Thieves%20(USA)%20(Rev%20A).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--robin-hood-prince-of-thieves--capa-ebbe1c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--robin-hood-prince-of-thieves--banner-d9fea1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--robin-hood-prince-of-thieves--logo-00be10.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--robin-hood-prince-of-thieves--previa-640319.png",
+  "descricao": "England is in trouble.\r\n\r\nRichard the Lion-Hearted, king of England, is off fighting in the Crusades, and while he's gone, the kingdom is ruled by the Sheriff and his evil black witch Mortianna.\r\n\r\nYou start in the city dungeons, being whipped by the Sheriff's prison guards.\r\n\r\nNow its all up to you. Set yourself free, find friends in Sherwood forest, rescue the lovely Main Marian, and set England free!",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Robin Hood - Prince of Thieves (USA) (Rev 1).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1425,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "ebbe1ceb512d88bfbec4666d7e2da1e7",
+  "_ssMd5_logo": "00be106e8d8135b4063a5aea91545e2d",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "d9fea15b7f289760b8ffe113bc09ac6f",
+  "_ssMd5_previa": "640319bc918079c8e2f8d4449c33ec2a",
+  "_ssMd5_cartucho": "bdb3d9cff6b60da4a49561785f972f4d",
+  "_ssMd5_caixa3d": "a4a8c011d97a858aaffff0a75a3a1053"
 }

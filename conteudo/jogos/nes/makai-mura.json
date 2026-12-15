@@ -1,10 +1,33 @@
 {
-  "nome": "Makai Mura",
+  "nome": "Ghosts 'n Goblins",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Makai%20Mura%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--ghosts-n-goblins--capa-9bbef3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--ghosts-n-goblins--banner-67bda6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--ghosts-n-goblins--logo-d58481.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--ghosts-n-goblins--previa-33f7c7.png",
+  "descricao": "O cavaleiro Arthur precisa enfrentar um vasto exército de monstros, fantasmas e demônios para salvar sua princesa, aprisionada no castelo de Astaroth. Para tal, o jogador deverá correr por vários cenários repletos de seres das trevas que querem derrotá-lo. Há armaduras e armas extras durante as fases.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Makai Mura (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1273,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "9bbef3f9f6fcd881a2479fb8fb2617dc",
+  "_ssMd5_logo": "d5848148637554df32ddaa94f4b97ec9",
+  "_ssMd5_previa": "33f7c7e2bff9d1dc717b088d307a9f7c",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "67bda61860e8992efe47672f051fc588",
+  "_ssMd5_cartucho": "f6fdcc2c0c50876c28756f744e05ad24",
+  "_ssMd5_caixa3d": "fb7c83c2281800016e6304ca57e36745"
 }

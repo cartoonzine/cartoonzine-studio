@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20R/Rock%20'n'%20Ball%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rock-n-ball--capa-34c5bd.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rock-n-ball--banner-f920b4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rock-n-ball--logo-d5bdcd.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rock-n-ball--previa-9a88aa.png",
+  "descricao": "O pinball nostálgico está de volta com alguns conceitos muito modernos! Desfrute de sete jogos diferentes com seis personagens diferentes, como Twister Tom para Pinball, Rock 'n' Roller Billy para Pinball Esportivo e muito mais! Junte-se ao seu personagem favorito do Rock 'n' Ball e alcance pontuações cada vez mais altas! O pinball é famoso na história dos videogames. Desafie suas habilidades contra as novas reviravoltas do Rock 'n' Ball neste jogo popular!",
+  "ano": 1990,
+  "generos": [
+    "Pinball"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Rock 'n' Ball (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1983,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "34c5bdf835656be45d959cf47a62ce41",
+  "_ssMd5_logo": "d5bdcd7c45b6424c6e6ac39cb931495e",
+  "_ssMd5_banner": "f920b40a4aba7c187cfe754017de6397",
+  "_ssMd5_previa": "9a88aad3667160af4548160fb72ffa89",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "96e2add22b218ec27a1a7d623ec789fa",
+  "_ssMd5_caixa3d": "115d78b91cfe9cfef6c418eccd9f98be"
 }

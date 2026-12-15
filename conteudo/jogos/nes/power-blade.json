@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Power%20Blade%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/2%20PlayChoice-10%20Arcade/Power%20Blade%20(PC10)%20%5B!%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--power-blade--capa-f931bc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--power-blade--banner-8a1ad8.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--power-blade--logo-a80af8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--power-blade--previa-2e557c.png",
+  "descricao": "É o ano de 2191, e a existência feliz da Terra foi governada por um computador mestre. Então, de repente, seu programa de controle principal deu errado e as pessoas entraram em pânico, garantindo o caos total. O Agente Secreto Nova é chamado para localizar agentes localizados em seis setores. Esses agentes possuem um cartão de identificação que a Nova deve adquirir para obter acesso à sala de segurança em cada setor. Lá, ele deve derrotar os guardas e obter unidades secretas de fita, e se Nova obtiver seis deles, ele poderá entrar no centro de controle e derrotar o guarda para destruir o computador e restaurar a ordem na sociedade.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Power Blade (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1407,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "f931bc4752176b52ade75b20abeb4ff6",
+  "_ssMd5_logo": "a80af8464d6bff42ec553781f6eefe2b",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "8a1ad893984ba717425cb912f0f282ce",
+  "_ssMd5_previa": "2e557c6ee12870990c4804fc5467912d",
+  "_ssMd5_cartucho": "1f41364a84bce0b4598c35aff34e1fde",
+  "_ssMd5_caixa3d": "bbbd3685629c3698e0ef7196065be26f"
 }

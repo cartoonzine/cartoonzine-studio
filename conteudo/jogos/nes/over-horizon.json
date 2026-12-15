@@ -4,8 +4,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20O/Over%20Horizon%20(Europe).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Best%20Shoot%20'em%20Ups%20-%20Retro-Sanctuary.com/Over%20Horizon%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--over-horizon--capa-04c2ee.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--over-horizon--banner-2954fd.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--over-horizon--logo-09f8a3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--over-horizon--previa-4cf628.png",
+  "descricao": "Over Horizon é um jogo de tiro com rolagem lateral no qual o jogador tem que guiar uma nave espacial através de vários níveis e destruir inúmeros inimigos. As armas do navio podem ser disparadas em direções de reboque e inimigos derrotados às vezes deixam power-ups que equipam o navio com armas diferentes e até duas opções. Além do tiro padrão, existem três armas diferentes: laser, mísseis e bombas.\n\nO &quot;Modo de edição&quot; apresenta um recurso incomum. Nele, os jogadores podem determinar as posições das opções (que podem ser alteradas pressionando os botões A e B simultaneamente), bem como as propriedades das armas. É possível, por exemplo, que o laser se comporte como mísseis teleguiados ou mísseis teleguiados como bombas.",
+  "ano": 1992,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Over Horizon (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1938,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "04c2ee9ac45ab06a2a8db68e2292e292",
+  "_ssMd5_logo": "09f8a3a2a24822e7623ed45dee46493c",
+  "_ssMd5_banner": "2954fda311b732bce1f4ffa3f6a5dc38",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_previa": "4cf628d19d24326a08b2a29b3d2f09b0",
+  "_ssMd5_cartucho": "099eaa7245c34392c0dfba7c5d4149c4",
+  "_ssMd5_caixa3d": "d28f0f1494b8bc74ba213175573b32ae"
 }

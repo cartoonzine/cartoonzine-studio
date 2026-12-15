@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20R/Rally%20Bike%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rally-bike--capa-c85618.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rally-bike--banner-0eadaa.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rally-bike--logo-e3e2b1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rally-bike--previa-290c56.png",
+  "descricao": "Há uma manifestação de motociclismo cross-country indo de San Fransisco a Nova York. Em Rally Bike, o jogador tem apenas um objetivo: subir na hierarquia dos pilotos e chegar alto o suficiente para se qualificar para a próxima corrida. O jogo contém seis etapas para correr.\r\n\r\nO jogador controla uma motocicleta e deve cruzar a linha de chegada antes de um número estabelecido de motos concorrentes. O jogador deve evitar colidir com obstáculos, opor-se a pilotos, veículos e ficar sem combustível. Durante uma corrida, há certas áreas em que o jogador pode reabastecer seu gás, mas parar para reabastecer fará com que as motos concorrentes se aproveitem e corram além do jogador. Os competidores nunca ficam sem combustível, mas são capazes de colidir com obstáculos, tirando-os da corrida.",
+  "ano": 1990,
+  "generos": [
+    "Corrida, Pilotagem",
+    "Corrida, Pilotagem / Moto"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Rally Bike (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1826,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "c85618cc6e715288af9fab32978d3b5b",
+  "_ssMd5_logo": "e3e2b1f4844dfc0695df20a097b249ea",
+  "_ssMd5_banner": "0eadaacf63e2bbefc6c67406040fac5c",
+  "_ssMd5_previa": "290c56682129ca14eefe58560c70cdcd",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "8d94d42ab17dd6405818b537631dfc86",
+  "_ssMd5_caixa3d": "569555a9d581b50a8890def63321fad4"
 }

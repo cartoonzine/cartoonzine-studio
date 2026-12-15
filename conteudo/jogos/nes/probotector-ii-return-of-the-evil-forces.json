@@ -1,10 +1,34 @@
 {
-  "nome": "Probotector II - Return of the Evil Forces",
+  "nome": "Probotector 2 - Return Of The Evil Forces",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Probotector%20II%20-%20Return%20of%20the%20Evil%20Forces%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--probotector-2-return-of-the-evil-forces--capa-1817e6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--probotector-2-return-of-the-evil-forces--banner-e1f2af.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--probotector-2-return-of-the-evil-forces--logo-84919f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--probotector-2-return-of-the-evil-forces--previa-95a43d.png",
+  "descricao": "Depois de perder um confronto contra Super Commandos Mad Dog e Scorpion, os sucos da destruição escorrem da língua cravada do vil alienígena - Red Falcon. Agora, ele está voltando mais forte do que nunca, com um plano sinistro que inclui fazer com que seus guerreiros intergalácticos penetrem nos cérebros do Exército dos EUA. Para apoiar suas forças disfarçadas de destruição, ele recrutou Jagger Froid, um alienígena demente da Galáxia do Buraco Negro. Ele também foi transferido para o Mecanismo Destructoide Babula com seu feixe de morte. Com um terror torrencial prestes a chover sobre a civilização, a única esperança da Terra está com você, Scorpion e seu amigo, o Dogster. E se suas armas espalhadas, lasers, lança-chamas e mega-conchas não conseguirem destruir os oito níveis de terror do Red Falcon, incluindo campos de lava radioativos, tudo acabará, exceto pelos gritos, gritos e gritos de um mundo em desintegração!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Probotector II - Return of the Evil Forces (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1321,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "1817e61b76e278049c159a346d9fcf1a",
+  "_ssMd5_logo": "84919f655fd78fcc2ab45b0de0b9560a",
+  "_ssMd5_banner": "e1f2af01a22a8f42ce300561e5f3c786",
+  "_ssMd5_previa": "95a43d3e51ed8aff983d544a9c2b2a0d",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "a463f3341badd9515224c7b05c91b113",
+  "_ssMd5_caixa3d": "44faceb7fdbfb5836f5a9ff6d19fe7a1"
 }

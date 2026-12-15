@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20R/Rocket%20Ranger%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rocket-ranger--capa-e34a99.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rocket-ranger--banner-b3132d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rocket-ranger--logo-a317a0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rocket-ranger--previa-778929.png",
+  "descricao": "Na década de 1940, os nazistas construíram uma base na lua e planejam usar uma substância misteriosa chamada Lunarium para reduzir a inteligência das pessoas. No entanto, no século XXI, as viagens no tempo foram dominadas, assim como as mochilas de propulsão a jato, além de algumas armas cataclísmicas e equipamentos avançados de quebra de código. Assim, você é enviado de volta no tempo para mudar o resultado da guerra usando essa tecnologia para encontrar suas cinco fábricas de foguetes e destruir a base da lua.\r\n\r\nO jogo se encaixa no modelo Cinemaware de perto, com uma sequência de sequências de ação ligadas por sequências de animação cinematográfica para definir o cenário. Há também um elemento estratégico, à medida que você move seus espiões para obter informações e evitar a detecção, e decide quanto Lunarium usar em cada estágio do jogo. As sequências de ação incluem o combate corpo a corpo com um guarda nazista e voar pelo ar atirando em hordas de aviões inimigos ou no próprio Zeppelin.",
+  "ano": 1990,
+  "generos": [
+    "Tiro",
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Rocket Ranger (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1828,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "e34a99436beed84277c02ef13d12d5fb",
+  "_ssMd5_logo": "a317a033219baa6afb571beb8ac65e92",
+  "_ssMd5_banner": "b3132db6bd6ff9d2d4c994f2b20beeba",
+  "_ssMd5_previa": "7789292f78a14b5ad62b7f09cbfb2e3e",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "a7fe2fe4a29f6881e93c89dba1f7eac2",
+  "_ssMd5_caixa3d": "bc1816c1bd47bc21cd5d668f05d514dc"
 }

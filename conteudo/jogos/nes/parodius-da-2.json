@@ -1,10 +1,34 @@
 {
-  "nome": "Parodius Da!",
+  "nome": "Parodius",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Parodius%20Da!%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--parodius--capa-995309.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--parodius--banner-32db4d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--parodius--logo-30dc5f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--parodius--previa-9a4d2d.png",
+  "descricao": "Esta é principalmente a paródia de Gradius (Nemesis em alguns sistemas), com algum sabor de outros shoot-em-ups, como Twinbee. A série está disponível em várias plataformas.\r\n\r\nO jogo é um tiro de rolagem da direita para a esquerda. Você pode escolher entre 4 diferentes criaturas voadoras, com armas diferentes. Você deve terminar 7 etapas, cada uma com um chefe no final. Você pode começar em qualquer um, mas deve concluir todos os níveis para avançar para a fase final.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Parodius Da! (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1500,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "995309ea503ad092ad812cf29563641f",
+  "_ssMd5_logo": "30dc5fa07150464a02127f056e76c137",
+  "_ssMd5_banner": "32db4d62f962b96c63ca2ca1aa2c8dd6",
+  "_ssMd5_previa": "9a4d2dfc63e2a21aa778b2be5bbfe478",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "4c0a78ca17d8627d01f3909486176221",
+  "_ssMd5_caixa3d": "b770c06a2902645e35313446f94f014f"
 }

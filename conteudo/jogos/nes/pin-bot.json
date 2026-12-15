@@ -6,8 +6,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Rare/Pin%20Bot%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Publisher%20Nintendo/Pin%20Bot%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--pin-bot--capa-3761b3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--pin-bot--banner-12d395.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--pin-bot--logo-a44b9f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--pin-bot--previa-824203.png",
+  "descricao": "Pin-Bot é uma conversão do jogo de fliperama da Williams Electronics. O jogo é jogado com uma tela dividida; a metade inferior da tela permanece em suas nadadeiras, enquanto a metade superior rola para seguir as bolas na mesa. Além de recriar a mesa do jogo de pinball, luzes e sons foram adicionados vários elementos de videogame, como monstros que gostam de comer pinball. Até quatro jogadores podem competir contra o Pin-Bot!",
+  "ano": 1990,
+  "generos": [
+    "Pinball"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Pin Bot (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1768,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "3761b3d27962d68c6d05d8c4ba0de820",
+  "_ssMd5_logo": "a44b9ffead64bd1d2d7dcda1b2abacac",
+  "_ssMd5_previa": "8242033df189fec22f6d51ea93462d4e",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "12d39584d1dec0292ac4a1d24ca16579",
+  "_ssMd5_cartucho": "5509406311c0de971f8a55e95665f949",
+  "_ssMd5_caixa3d": "131d1238772e18d8114fa5289291b4e9"
 }

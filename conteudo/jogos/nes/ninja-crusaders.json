@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Ninja%20Crusaders%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Ninja%20Crusaders%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-crusaders--capa-d21f3c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-crusaders--banner-cf5d00.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-crusaders--logo-b9fca9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-crusaders--previa-284dbb.png",
+  "descricao": "Em Ninja Crusaders, as forças de invasores alienígenas desceram sobre a Terra e praticamente exterminaram a espécie humana. No entanto, alguns ninjas sobreviveram ao ataque, 2 ninjas em particular chamados Blade e Talon têm a tarefa de livrar a Terra desta ameaça alienígena.\r\n\r\nNinja Crusaders é um jogo de ação side-scrolling que pode ser jogado sozinho ou com 2 jogadores no modo cooperativo. Para ajudá-lo a completar sua missão, você encontrará diferentes tipos de armas ao longo dos níveis.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Ninja Crusaders (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 18921,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "d21f3cc90dc667900d35bd120f0f24d5",
+  "_ssMd5_logo": "b9fca981b5752e1c0559b648398f004f",
+  "_ssMd5_banner": "cf5d00b2a29c05838ee65b9be55b2595",
+  "_ssMd5_previa": "284dbb25225a659ccd425ba12411c644",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "fa84632fdfc897d7d8e2636479736170",
+  "_ssMd5_caixa3d": "365e5bb40942e37bab1919670872f0ce"
 }

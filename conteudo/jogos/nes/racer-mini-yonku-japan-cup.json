@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Racer%20Mini%20Yonku%20-%20Japan%20Cup%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--racer-mini-yonku-japan-cup--capa-28d2f0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--racer-mini-yonku-japan-cup--banner-4aa04a.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--racer-mini-yonku-japan-cup--logo-8503b1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--racer-mini-yonku-japan-cup--previa-406798.png",
+  "descricao": "Racer Mini Yonku: Japan Cup (&quot;Yonku&quot; refere-se a veículos com tração nas quatro rodas) é um jogo de tabuleiro com seções de jogos de corrida, em que o jogador deve construir seu próprio carro RC 4WD e, em seguida, competir com eles contra seus oponentes de CPU em vários eventos , muitas vezes levando em consideração o manuseio do terreno. Foi baseado no então popular modismo de brinquedo de mini carros RC no Japão. A tela de título credita Tamiya, um fabricante de brinquedos japonês que se concentra em kits de modelos e veículos RC, e seu logotipo frequentemente aparece no jogo.",
+  "ano": 1989,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Racer Mini Yonku - Japan Cup (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 78560,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "28d2f0381248cbac60e08257fe0251a5",
+  "_ssMd5_logo": "8503b12daac6f4febf4baeeb1c9a92bf",
+  "_ssMd5_previa": "4067983f2545da0025ef69b89d033fb1",
+  "_ssMd5_banner": "4aa04ac72b730481f8117b77a9754b0a",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "83fa1b58840fa365dfc27faddf34f9cd",
+  "_ssMd5_caixa3d": "f0ae8b9f18e8f0532af1d2a32988cf6f"
 }

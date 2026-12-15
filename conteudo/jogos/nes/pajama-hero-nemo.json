@@ -1,10 +1,33 @@
 {
-  "nome": "Pajama Hero - Nemo",
+  "nome": "Little Nemo : The Dream Master",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Pajama%20Hero%20-%20Nemo%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--little-nemo-the-dream-master--capa-1ea704.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--little-nemo-the-dream-master--banner-bff1f5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--little-nemo-the-dream-master--logo-f1f5b6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--little-nemo-the-dream-master--previa-e3e33c.png",
+  "descricao": "Little Nemo recebe um convite real para visitar o castelo em Slumberland. Ele está sonhando? Parece que a princesa está procurando um novo companheiro de brincadeira. Quando ele chega, é informado que o rei Morfeu foi sequestrado. Nemo parte em uma aventura selvagem para resgatar o bom rei e restaurar a paz na terra. Tudo pode acontecer neste reino da imaginação. Little Nemo até aprende a pegar carona com as criaturas locais para poder passar pelas partes mais difíceis de Slumberland. Salve o rei dos bons sonhos e frustre o mestre dos pesadelos!",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Pajama Hero - Nemo (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1366,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "1ea704d21c3cc5401a3a5a9dd908fffe",
+  "_ssMd5_logo": "f1f5b6daf36ca09b56b375abfd166891",
+  "_ssMd5_previa": "e3e33c28d5193a8b6dcfa6bb97957396",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "bff1f50cc5f01a15d5737a15dbfabcd9",
+  "_ssMd5_cartucho": "07a73df458acc9e9e233d81834edaadb",
+  "_ssMd5_caixa3d": "a34de2f62e504616ac62ccfe06902cfe"
 }

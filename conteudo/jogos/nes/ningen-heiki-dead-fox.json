@@ -1,10 +1,33 @@
 {
-  "nome": "Ningen Heiki - Dead Fox",
+  "nome": "Code Name : Viper",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Ningen%20Heiki%20-%20Dead%20Fox%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--code-name-viper--capa-d2f5f6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--code-name-viper--banner-0a3e96.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--code-name-viper--logo-1e423a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--code-name-viper--previa-356585.png",
+  "descricao": "Tendo como pano de fundo a guerra às drogas do final dos anos 80 / início dos anos 90, o Code Name: Viper confronta diretamente o cartel de drogas em suas bases na América do Sul. Você interpreta um agente secreto americano que deve se infiltrar nas bases e mansões do cartel, reféns e informantes livres e juntar pistas sobre quem é o chefão - e inevitavelmente derrubá-lo. Equipe-se com um arsenal progressivamente mais poderoso à medida que o jogo avança da maneira padrão do side-scroller da NES.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ningen Heiki - Dead Fox (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1797,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "d2f5f6870852de1711c1d8c9d2dd2287",
+  "_ssMd5_logo": "1e423a1b38e6277539c1b39e2ee4b9d4",
+  "_ssMd5_previa": "35658547e989bd619b7415e6d21a2585",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "0a3e96c41f2faace0a8650291c151dc6",
+  "_ssMd5_cartucho": "b48754591aa4d0603f8abf4de0be4dbd",
+  "_ssMd5_caixa3d": "f37d40842ab795ec0405621ff14835b0"
 }

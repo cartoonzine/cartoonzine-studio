@@ -4,8 +4,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20N/NARC%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/Blood%20%26%20Violence/NARC%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--narc--capa-f3a0df.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--narc--banner-cb0013.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--narc--logo-b1b49d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--narc--previa-a4c55f.png",
+  "descricao": "Narc é um jogo para 1-2 jogadores, onde sua missão é se infiltrar na Mr. Big Corporation, o flagelo do submundo. Para fazer isso, você deve passar pelas oito etapas do jogo, com mais de dez setores, como ferro-velho, metrô, laboratório de drogas, creche, centro da cidade, Sunset Strip e até a corporação, onde Big reside. Para passar pelos estágios, é necessário coletar vários cartões seguros e inseri-los no slot ao lado da saída do estágio. Cada setor inclui um mapa e deve ser fácil de ler. Por exemplo, os pontos azuis ou vermelhos representam você, e os pontos brancos são os lançadores de mísseis, enquanto o &quot;E&quot; indica a saída.",
+  "ano": 1990,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "NARC (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1805,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "f3a0dfe883bc3a2abd237796c17e59fe",
+  "_ssMd5_logo": "b1b49d6a0db43b66776f8eb8376d839e",
+  "_ssMd5_previa": "a4c55f405bcf0800d3dd49aae331fa87",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "cb00131d6e622723c02b8a9cff4c869b",
+  "_ssMd5_cartucho": "8387679aac1c7cf8a5f2066587385a32",
+  "_ssMd5_caixa3d": "badb45ce69795513c5e49877dfe73abe"
 }

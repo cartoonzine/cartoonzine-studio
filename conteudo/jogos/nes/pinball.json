@@ -6,8 +6,37 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Publisher%20Nintendo/Pinball%20(World).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/Nintendo%20Black%20Box%20Games/Pinball%20(World).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--pinball--capa-75d8ca.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pinball--banner-9d5519.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pinball--logo-6c8f7f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--pinball--previa-7dc596.png",
+  "descricao": "Pinball no NES é um jogo de pinball. Como em uma verdadeira máquina de pinball, o objetivo é impulsionar a bola e nunca deixá-la passar entre os flips. Você encontrará muitas maneiras surpreendentes de aumentar sua pontuação. Pinball também tem um nível de bônus no qual Mario deve resgatar Pauline, como ele fez em Donkey Kong.",
+  "ano": 1985,
+  "generos": [
+    "Pinball"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Pinball (Japan, USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1675,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "75d8ca583a7e8ce516a1480785d06947",
+  "_ssMd5_logo": "6c8f7f42eb66d3bcdf55619496a4fd4a",
+  "_ssCartEm": "2026-12-15",
+  "_ssMd5_cartucho": "828fef0f78ba3fc6dc57ecaff1603ea4",
+  "_ssMd5_previa": "7dc596b687590dc91114db7f9da0ef70",
+  "_ssCartsEm": "2026-12-15",
+  "_ssCartsRegs": "jp,wor",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "9d5519e1c76d763e3f58ce247ce70678",
+  "_ssMd5_caixa3d": "08b4820c91c4a81c1f2e80ef0de29481",
+  "_caixas3d": {
+    "wor": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--pinball--caixa3d-wor-82f5f0.png"
+  },
+  "_ssMd5_caixa3d_wor": "82f5f0171c926ba6c18d772cb26af39b"
 }

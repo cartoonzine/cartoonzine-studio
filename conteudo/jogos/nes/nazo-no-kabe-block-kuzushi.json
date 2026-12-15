@@ -1,10 +1,34 @@
 {
-  "nome": "Nazo no Kabe - Block Kuzushi",
+  "nome": "Nazo No Kabe - Block Kuzushi",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Nazo%20no%20Kabe%20-%20Block%20Kuzushi%20(Japan)%20%5Bb%5D.fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nazo-no-kabe-block-kuzushi--capa-197765.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nazo-no-kabe-block-kuzushi--banner-4e5515.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nazo-no-kabe-block-kuzushi--logo-5dac5a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nazo-no-kabe-block-kuzushi--previa-8a34ce.png",
+  "descricao": "In the year 30XX, the mankind has exhausted all the metal resources on the Earth, so they had to travel into space in order to find more. They find a planet high in minerals, and they name it Selim.\r\n\r\nBut soon they discover that there is someone watching, spying on them; it's some kind of alien race. These aliens find a hole in the humans' main computer and get inside it. The computer, programmed to self-destruct in case of a failure, starts its countdown.\r\n\r\nThere is only one way to avoid self-destruction, which is entering a 14 digit code into the machine; but these digits are hidden in the walls of the corridors in the complex. Your mission is to find these letters and avoid self-destruction, aboard the &quot;Red Warrior&quot;, and using your only weapon, an energy ball.\r\n\r\nNazo no Kabe - Block Kuzushi  is an Arkanoid clone for the NES, but it's probably one of the most singular clones. You'll have to destroy all blocks but also the walls surrounding them, as the 14 letters are spread inside them, apart from killing the alien bosses here and there. In your way, you will find a bizarre mixture of enemies, from alien forms to parts of the body (eyes, lips, skulls...), who will make your game tougher by changing the direction of your ball; but also happier by dropping a sweet variety of power-ups such as the cherries (extra life), the clock (the enemies freeze), a rocket (to throw into the blocks), a fire device (the ball fires missiles), a parachute (slows the ball) an extra ball, or the weirdest of them all, the so-called Konami Man, who will take you to a secret parallel complex with different (and harder) levels.",
+  "ano": 1986,
+  "generos": [
+    "Ação",
+    "Ação / Jogos de Breakout"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Nazo no Kabe - Block Kuzushi (Japan) [b].fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 88222,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "197765620b78c6f4af475131445c1126",
+  "_ssMd5_logo": "5dac5a1c0b89311fe8c25f57bdcd5cf0",
+  "_ssMd5_banner": "4e551537090434de8f7ff10628ddb050",
+  "_ssMd5_previa": "8a34ce9b53ce8f9829fee565fe10d1a9",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "96a635f612773e1bd1538a8fe16bea08",
+  "_ssMd5_caixa3d": "a80125ecca06280f0910e64052ee574c"
 }

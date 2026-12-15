@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20R/Rainbow%20Islands%20-%20Bubble%20Bobble%202%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rainbow-islands-bubble-bobble-2--capa-a915fd.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rainbow-islands-bubble-bobble-2--banner-c324c3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rainbow-islands-bubble-bobble-2--logo-863af4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rainbow-islands-bubble-bobble-2--previa-cc2173.png",
+  "descricao": "Este é o segundo episódio da série Bubble Bobble. Nesta nova aventura, o jogador assume o papel de Bub ou Bob, que voltou à sua forma humana após ser transformado em “Bubble Dragon” no primeiro episódio. Os habitantes de sete ilhas foram sequestrados por &quot;Boss of Dark Shadow&quot;. O objetivo do jogo é chegar ao topo de cada nível antes que as águas subindo dominem o herói. Bub tem o poder de lançar arco-íris mágicos que funcionam como armas e plataformas temporárias.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Rainbow Islands - Bubble Bobble 2 (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 118883,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "a915fd831d2340f5917e24f7ea7d2a69",
+  "_ssMd5_logo": "863af49a578111a73f74b8d087feda30",
+  "_ssMd5_previa": "cc2173e1b626a275ad0e8b43a334d8c1",
+  "_ssMd5_banner": "c324c3c088859f046c21bbfc967cddde",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "3743d4029630cf91378c7abd9553f9a9",
+  "_ssMd5_caixa3d": "fa6d84821a8dbe9755a8da2dff042d87"
 }

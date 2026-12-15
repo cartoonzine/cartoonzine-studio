@@ -1,10 +1,33 @@
 {
-  "nome": "Mr. Gimmick",
+  "nome": "Mr Gimmick",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20M/Mr.%20Gimmick%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mr-gimmick--capa-8cee95.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mr-gimmick--banner-d0aee7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mr-gimmick--logo-9bc31d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mr-gimmick--previa-fe635a.png",
+  "descricao": "Prepare-se para conhecer o seu destino. E teste todas as suas habilidades de jogo. O Sr. Gimmick é uma aventura mística, emocionante e muito perigosa que começa onde todos os outros jogos terminaram. Inimigos violentos que de repente se tornam seus aliados, se você souber o segredo. Itens mágicos escondidos em lugares secretos que garantem sua sobrevivência se você os encontrar e impedem que você termine o jogo, se não encontrar.\r\n\r\nA única arma do Sr. Gimmick é uma estrela cósmica com uma forma potente de energia que você deve aproveitar. Domine, e a estrela pode derrubar seus inimigos, levá-lo por um território perigoso e permitir que você atinja níveis - e lugares ocultos - que são inatingíveis para qualquer pessoa, exceto um especialista.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Mr. Gimmick (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1712,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "8cee95a9ec4994a5451e4ce9d984cb24",
+  "_ssMd5_logo": "9bc31df0d261c00196fbaac66a9c40c5",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "d0aee72e5dacf2a43a002633b54bdb93",
+  "_ssMd5_previa": "fe635ab6fc768b85a344bf4edf5b8f28",
+  "_ssMd5_cartucho": "6fbda6fe22e915c21431851324199806",
+  "_ssMd5_caixa3d": "32b10d4b83684cf980d2e93cabd2290c"
 }

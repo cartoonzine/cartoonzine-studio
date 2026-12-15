@@ -5,8 +5,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Punch-Out!!%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Publisher%20Nintendo/Punch-Out!!%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--punch-out--capa-90de1d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--punch-out--banner-b5de75.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--punch-out--logo-903109.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--punch-out--previa-bce8e5.png",
+  "descricao": "&quot;Punch-Out !! com Mr. Dream&quot; é a reedição da versão anterior &quot;Mike Tyson Punch-Out !!&quot;. Contrariamente à crença popular, Tyson não foi removido por causa de sua condenação por estupro (que não ocorreu até um ano após a troca), mas porque seu contrato expirou. Desde que ele havia perdido o título para James &quot;Buster&quot; Douglas, a Nintendo não tentou negociar um novo contrato com ele. Tyson estava, no entanto, programado para aparecer em uma sequência (Power Punch II), onde ele seria o protagonista, mas como resultado de sua prisão, a Nintendo perdeu o interesse e, em vez disso, usou um boxeador genérico chamado Mark Tyler.",
+  "ano": 1990,
+  "generos": [
+    "Esporte",
+    "Esporte / Boxe"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Punch-Out!! (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1259,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "90de1dfdf290090e77b9993b1074ae7c",
+  "_ssMd5_logo": "903109456ac11910884ca494ee919e95",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "b5de754003f1fd5cc69cabd52b7d5ef9",
+  "_ssMd5_previa": "bce8e51c9a26a2e508792257d54475c0",
+  "_ssMd5_cartucho": "4265a0e1713aa5bb2ef98041d912dc6d",
+  "_ssMd5_caixa3d": "5b1da690fce782f2b0ef99f7778b0ace"
 }

@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Prince%20of%20Persia%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Games%20That%20Pushed%20the%20Hardware%20Limits%20-%20Racketboy.com/Prince%20of%20Persia%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--prince-of-persia--capa-b698b0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--prince-of-persia--banner-86b39f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--prince-of-persia--logo-8375a6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--prince-of-persia--previa-91e506.png",
+  "descricao": "O Grand Vizier Jaffar jogou você em uma masmorra escura e planeja se casar com a garota dos seus sonhos em uma hora. Você não vai deixar isso acontecer, vai? Tente escapar da masmorra, derrote os guardas de Jaffar, encontre seu caminho através do palácio do sultão e derrote o próprio Jaffar. Agora vá, você tem 60 minutos!\r\n\r\nPrince of Persia é um jogo de plataformas 2D com jogabilidade de correr e pular. Seu herói deve evitar armadilhas mortais, resolver alguns quebra-cabeças simples e se envolver em brigas de espadas com os guardas. O jogador tem uma quantidade infinita de vidas, mas precisa reiniciar no início de um nível cada vez que morre, e deve concluir o jogo em uma hora. Um aspecto especialmente digno de nota do jogo é a animação muito fluente do seu personagem.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Prince of Persia (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1392,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "b698b0bae4a5db1cdbf20cf2f6d6b42b",
+  "_ssMd5_logo": "8375a6e635f20e76ad0dd379c738eb34",
+  "_ssMd5_previa": "91e506149ff0636f73a44a8c4673dae5",
+  "_ssMd5_banner": "86b39f2dc8538dbf901523f0d638221b",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_caixa3d": "05f3f27bc396d52d39f2931cc40b5dc4",
+  "_ssMd5_cartucho": "9912d50cce030e241101bc9f9ccdfd13"
 }

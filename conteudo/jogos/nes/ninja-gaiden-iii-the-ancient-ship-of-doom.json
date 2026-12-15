@@ -1,11 +1,34 @@
 {
-  "nome": "Ninja Gaiden III - The Ancient Ship of Doom",
+  "nome": "Ninja Gaiden III : The Ancient Ship of Doom",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20N/Ninja%20Gaiden%20III%20-%20The%20Ancient%20Ship%20of%20Doom%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/2%20PlayChoice-10%20Arcade/Ninja%20Gaiden%20III%20-%20The%20Ancient%20Ship%20of%20Doom%20(PC10).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-gaiden-iii-the-ancient-ship-of-doom--capa-e00211.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-gaiden-iii-the-ancient-ship-of-doom--banner-fee5bd.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-gaiden-iii-the-ancient-ship-of-doom--logo-91e8f8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-gaiden-iii-the-ancient-ship-of-doom--previa-7ecb83.png",
+  "descricao": "Esta é a terceira entrada na série de jogos de ação ninja em ritmo acelerado, e é o último jogo da série a ser lançado no Nintendo Entertainment System.\r\n\r\nAlgum tempo se passou desde a derrota de Ashtar e o ressuscitado Jaquio, e Irene Lew recebeu uma nova missão para concluir. Ela deve observar uma fábrica estranha que foi construída recentemente para um propósito desconhecido e investigá-la. Ela passa a reconhecê-lo, mas é interceptada e aparentemente assassinada por sua amiga Ryu Hayabusa ... exceto que não é Ryu. É um impostor. O verdadeiro Ryu, irritado com a morte dela, e a subsequente acusação falsa de que ele a matou, continua sua missão e passa a investigar a fábrica.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ninja Gaiden III - The Ancient Ship of Doom (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1414,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "e002119cef06dc737219e204d1cb1387",
+  "_ssMd5_logo": "91e8f8e596dacadf8b3c4b579675019c",
+  "_ssMd5_banner": "fee5bd9c1e39871ee26c84d525a3e57a",
+  "_ssMd5_previa": "7ecb83ac0a4f615bd44ae5a39083fc35",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "36d7d979d5a2cbadf0ec039cfbb2e930",
+  "_ssMd5_caixa3d": "4b87701733cb235e45b2485755e34008"
 }

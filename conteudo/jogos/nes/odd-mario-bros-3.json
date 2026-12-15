@@ -1,10 +1,34 @@
 {
-  "nome": "Odd Mario Bros 3",
+  "nome": "Super Mario Bros.",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/2%20PlayChoice-10%20Arcade/Odd%20Mario%20Bros%203%20(SMB3%20PC10%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-mario-bros--capa-aa5e82.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros--banner-ab7967.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros--logo-0caac8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--super-mario-bros--previa-aaa5fe.png",
+  "descricao": "Você tem o que é preciso para salvar a Princesa dos Cogumelos?\r\n\r\nVocê terá que pensar rápido e se mover ainda mais rápido para completar esta missão! A Princesa Cogumelo está sendo mantida em cativeiro pela tribo Koopa maligna de tartarugas. Cabe a você resgatá-la das garras do Rei Koopa antes que o tempo acabe. Mas não será fácil. Para chegar à princesa, você terá que escalar montanhas, atravessar mares, evitar poços sem fundo, combater soldados tartarugas e uma série de armadilhas de magia negra que apenas um rei Koopa pode inventar. É mais uma aventura do SUPER MARIO BROS.!",
+  "ano": 1985,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Odd Mario Bros 3 (SMB3 PC10 Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1245,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "aa5e82cca17fd7b67df31b520e0229dd",
+  "_ssMd5_logo": "0caac868159064a70174c6035d122a7c",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_previa": "aaa5fe48b169d74b477f5a413644ba54",
+  "_ssMd5_banner": "ab79671a8d908dad121dc180af1bc827",
+  "_ssMd5_cartucho": "fa3dcd81a0bb4fcba8e390f015adba24",
+  "_ssMd5_caixa3d": "6eb88dcbce63815b358be37fa85f7554"
 }

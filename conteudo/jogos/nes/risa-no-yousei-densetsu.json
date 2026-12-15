@@ -1,10 +1,33 @@
 {
-  "nome": "Risa no Yousei Densetsu",
+  "nome": "Risa No Yousei Densetsu",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Risa%20no%20Yousei%20Densetsu%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--risa-no-yousei-densetsu--capa-5e603d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--risa-no-yousei-densetsu--banner-d2c155.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--risa-no-yousei-densetsu--logo-9a9db9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--risa-no-yousei-densetsu--previa-6ac7a7.png",
+  "descricao": "Risa no Yousei Densetsu (Risa's Fairy Legend) is a text adventure game developed by Konami, and published for the Famicom Disk System in 1988. In the game, you control a protagonist that you name, but the game also stars Risa Tachibana, a popular Japanese singer around the time of the game's release. Together with Risa, your goal is to defeat a witch of darkness by obtaining several key items. Six of Risa's songs are interwoven into the adventure, and the lyrics can provide clues to the proper solution of the game, which is divided into four chapters. At times, a telephone number would appear on the screen, and a telephone service was established for a limited time so that players could call the numbers to get more clues. At times, use of the microphone on the second Famicom controller is required to make progress in the game.",
+  "ano": 1988,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Risa no Yousei Densetsu (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 88236,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "5e603d50f5155410da13b71d62947865",
+  "_ssMd5_logo": "9a9db9cf34b2de6c7c1aff5a6578ef0c",
+  "_ssMd5_banner": "d2c1553da21dfbfb4a0a888787c68749",
+  "_ssMd5_previa": "6ac7a744fd0bc4da3f273ffc5f5f9495",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "be9ee0ce1ee8a45e58cf144f799eb829",
+  "_ssMd5_caixa3d": "d1fcd42e2f033b8efcdf1623f2817395"
 }

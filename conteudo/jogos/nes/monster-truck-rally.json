@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Multitap%20(1-4%2B%20Players)/Monster%20Truck%20Rally%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%20Multitap%20(1-4%20Player)/Monster%20Truck%20Rally%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--monster-truck-rally--capa-80878a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--monster-truck-rally--banner-e12153.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--monster-truck-rally--logo-40c15d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--monster-truck-rally--previa-77c3d9.png",
+  "descricao": "Pegue o volante de um caminhão monstro por nove eventos diferentes ao mesmo tempo ou escolha o rally e passe por todos eles. Os nove eventos são subida de montanha, corrida de arrancada, pântano, queda de carro, cabo-de-guerra, puxão de trenó, ponte de tração, rosquinhas e o percurso combinado.",
+  "ano": 1991,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Monster Truck Rally (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1873,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "80878a2ee3e41b76d534e6be6e0408d8",
+  "_ssMd5_logo": "40c15db1f3b7388f502f764f79fe3ecf",
+  "_ssMd5_banner": "e12153786703ef105a2b6b98f561f0f7",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_previa": "77c3d909963356cf6c441c690f5aad2c",
+  "_ssMd5_cartucho": "4e76b94ddf75ef608c6ac9f7977fdb76",
+  "_ssMd5_caixa3d": "75e636e60f4f2f3e487718fb50510aa5"
 }

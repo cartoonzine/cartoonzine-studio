@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20R/RoadBlasters%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--roadblasters--capa-f02301.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--roadblasters--banner-9524b3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--roadblasters--logo-0e411a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--roadblasters--previa-74d7a6.png",
+  "descricao": "RoadBlasters é um jogo de ação futurista de corrida. O objetivo é alcançar a linha de chegada em uma peça ao longo de cada um dos 50 níveis. Inúmeros inimigos estão na estrada para tentar detê-lo, incluindo carros blindados, motocicletas, cânones ao lado da estrada, minas terrestres e muito mais.\r\n\r\nSeu veículo está equipado com uma metralhadora para ajudá-lo e, ocasionalmente, um avião de armas voará e derrubará power-ups adicionais que podem ser coletados. Alguns destes são o U.Z. canon, mísseis de cruzeiro e aumento de velocidade. Seu carro tem uma quantidade muito limitada de combustível, no entanto, mais pode ser capturado ao longo do caminho atravessando o ponto intermediário de um nível ou coletando as esferas de combustível vermelhas e verdes que aparecem na estrada ou após a destruição de certos inimigos. Em muitos níveis, a coleta de combustível é fundamental, caso contrário você não poderá chegar à linha de chegada.",
+  "ano": 1990,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "RoadBlasters (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1843,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "f02301ea9834c78c387f90283b5cd57e",
+  "_ssMd5_logo": "0e411a011b6592b49bf5c4f9f5fd9867",
+  "_ssMd5_previa": "74d7a6398087d04c5dde8e64f94b09f9",
+  "_ssMd5_banner": "9524b353d523a515f11828e58cf89bc0",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "51ac1b0cbac030aa34a0819578a217e9",
+  "_ssMd5_caixa3d": "64c205bc71ed3932e5807081fd686f45"
 }

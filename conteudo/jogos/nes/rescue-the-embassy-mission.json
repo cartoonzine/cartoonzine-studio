@@ -1,10 +1,33 @@
 {
-  "nome": "Rescue - The Embassy Mission",
+  "nome": "Rescue : The Embassy Mission",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20R/Rescue%20-%20The%20Embassy%20Mission%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rescue-the-embassy-mission--capa-18debc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rescue-the-embassy-mission--banner-54c7c7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rescue-the-embassy-mission--logo-7bc501.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rescue-the-embassy-mission--previa-55b713.png",
+  "descricao": "Os terroristas invadiram uma embaixada e mantêm o povo como reféns. Você controla seis contra-terroristas cuja missão é eliminar os terroristas. Na primeira parte do jogo, você deve colocar três homens em posição para que possam atacar o prédio. A segunda parte envolve entrar no prédio com os outros três homens para matar os terroristas e resgatar os reféns. Dependendo de quão bem você posicionou seus atiradores, você pode usá-los para ajudá-lo nessa missão.",
+  "ano": 1990,
+  "generos": [
+    "Simulação"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Rescue - The Embassy Mission (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1455,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "18debc3c35ab2ff5f3bbfd306a94a913",
+  "_ssMd5_logo": "7bc501a7866295310bef8fc56529dd78",
+  "_ssMd5_previa": "55b713a274310d418a35374ff7f90221",
+  "_ssMd5_banner": "54c7c73125876921b6addc79ad2949bd",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "2431ca41e0271a2633edfed6456bb85f",
+  "_ssMd5_caixa3d": "4a6d6f37b5b0ef30aa6185fb2bc8969f"
 }

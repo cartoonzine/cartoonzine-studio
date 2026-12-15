@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20O/Overlord%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--overlord--capa-037432.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--overlord--banner-32d3d6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--overlord--logo-2918af.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--overlord--previa-1ea504.png",
+  "descricao": "Overlord, também conhecido como Supremacy: Your Will Be Done, é um videogame de estratégia em tempo real projetado por David Perry e Nick Bruty e produzido pela Probe Software. O jogo se passa em um universo de ficção científica. O objetivo é criar e proteger colônias em vários planetas enquanto tenta destruir as colônias do oponente.",
+  "ano": 1993,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Overlord (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 18832,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "037432ffecbcc4036cfe9dfeae194371",
+  "_ssMd5_logo": "2918afeca742bffa14c9c819f8e31fe3",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "32d3d6917bdf5aea892d6bd160df52a2",
+  "_ssMd5_cartucho": "8a25b64131a82e0288d699949cadb4fe",
+  "_ssMd5_previa": "1ea504342a6aabdaf94952f7399b7560",
+  "_ssMd5_caixa3d": "128321a068dbea1d46b67881b52d9688"
 }

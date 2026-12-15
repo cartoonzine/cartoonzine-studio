@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Mouryou%20Senki%20Madara%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mouryou-senki-madara--capa-ccbcf3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mouryou-senki-madara--banner-194d21.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mouryou-senki-madara--logo-2f7cfb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mouryou-senki-madara--previa-378fec.png",
+  "descricao": "Quando bebê, Madara foi encontrado flutuando em um rio perto do Monte Shumi. O Élder Tatara o salvou, construiu dispositivos para substituir as peças que faltavam e o criou com seu neto Kirin. No 15º aniversário de Madara, quando a maior parte do mundo já havia caído nas mãos dos Moki controlados pelo Imperador Miroku, Madara vai em busca de seu verdadeiro corpo e salva o mundo do Moki. Mouryou Senki Madara é um RPG no qual os jogadores controlam um grupo que consiste em dois de quatro personagens explorando cidades, masmorras e um mapa-múndi de uma perspectiva de cima para baixo. As batalhas acontecem ao acaso e os personagens se movem e lutam de forma independente, embora seja possível fazer uma pausa a qualquer momento e comandar os personagens a lutar, defender, usar magia ou objetos ou fugir. Além disso, uma estratégia básica de combate (atacar, defender, parar ou fugir) pode ser selecionada a partir de um menu de táticas, onde também é possível alterar a formação inicial dos personagens.",
+  "ano": 1990,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Mouryou Senki Madara (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 18818,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "ccbcf39f3bd3a74c6cf2b0c7525726c8",
+  "_ssMd5_logo": "2f7cfbe53faec57ae03531bfc971b2f3",
+  "_ssMd5_previa": "378fecc06a9160f472542ff309592429",
+  "_ssMd5_banner": "194d21dc980a9944bd604f64b05f4f84",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "f365396c45f292ff803c30020dc00542",
+  "_ssMd5_caixa3d": "3182e1f9115d6dc7606a61e06ad45d51"
 }

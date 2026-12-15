@@ -1,10 +1,33 @@
 {
-  "nome": "Nazo no Murasame Jou",
+  "nome": "Nazo No Murasamejou",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Nazo%20no%20Murasame%20Jou%20(Japan)%20%5BEn%20by%20Spinner%208%20v1.0%5D%20(~Riddle%20of%20Murasame%20Castle).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nazo-no-murasamejou--capa-101227.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nazo-no-murasamejou--banner-fbfd1f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nazo-no-murasamejou--logo-768bee.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nazo-no-murasamejou--previa-376acc.png",
+  "descricao": "In feudal Japan, an evil alien descends upon Murasame castle and takes over a giant statue, which then continues to spread its influence over four neighbouring castles. The samurai apprentice Takamaru is thus summoned to recapture the castles and then take on the alien itself.\r\n\r\nNazo no Murasamejou is a fast-paced action game that has some similarities with The Legend of Zelda, although it is faster and has none of the RPG/Adventure elements. It is also much more linear: You fight through the castles one after the other, with each stage consisting of the path to the castle and the castle itself, where the boss is waiting.\r\n\r\nYour have two weapons: (unlimited) shurikens for ranged attacks and a sword for melee combat. The sword is automatically used when you are close enough to an enemy, and it can also be used to deflect enemy shurikens. But since you are constantly under attack by ninjas from all directions and also have only a limited time to finish each stage, the game is still quite hard.",
+  "ano": 1986,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Nazo no Murasame Jou (Japan) [En by Spinner 8 v1.0] (~Riddle of Murasame Castle).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 88223,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "1012272cd52b691ad06711ab002bb86e",
+  "_ssMd5_logo": "768beed95bea6abbe9f8fb909295540a",
+  "_ssMd5_previa": "376acce3a0575f415696d39529a98c59",
+  "_ssMd5_banner": "fbfd1f2fc1608e42a981c790af89ff9c",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "6e5663065b7f5382837f2102fd118138",
+  "_ssMd5_caixa3d": "23c8cdd690461a7319a38b919a8a9070"
 }

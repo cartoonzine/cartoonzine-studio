@@ -1,10 +1,33 @@
 {
-  "nome": "Nigel Mansell's World Championship Racing",
+  "nome": "Nigel Mansell's World Championship Challenge",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20N/Nigel%20Mansell's%20World%20Championship%20Racing%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nigel-mansell-s-world-championship-challenge--capa-0a8523.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nigel-mansell-s-world-championship-challenge--banner-42ecb6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nigel-mansell-s-world-championship-challenge--logo-68bfbc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nigel-mansell-s-world-championship-challenge--previa-ca764d.png",
+  "descricao": "Timing sorriu para Gremlin com esta simulação de Fórmula 1 licenciada, pois a longa busca de Nigel por um campeonato finalmente chegara bem. O jogo foi lançado em algum lugar entre uma simulação completa como o GP da F1 e jogos de ação como o Continental Circus. Apenas 12 carros estavam em cada corrida, o que poderia durar entre 3 e 20 voltas.\r\n\r\nAntes de cada corrida, você pode personalizar a força descendente da asa, a relação de marchas, a seleção de pneus e as opções de carga de combustível - os pitstops são um recurso padrão das corridas mais longas. As versões de 16 bits incluem um modo único 'Improve With Mansell', no qual uma versão digitalizada da cabeça de Nigel aparece no canto superior da tela, oferecendo instruções e elogios.",
+  "ano": 1993,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Nigel Mansell's World Championship Racing (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1816,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "0a8523947de1aa57f0fa2b77961aaf8b",
+  "_ssMd5_logo": "68bfbce11bdf8217f87286a34ba8d644",
+  "_ssMd5_previa": "ca764d198cf972359486c8a00e2b7c39",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "42ecb6ff7c7ca310fc34894f7ddaaea8",
+  "_ssMd5_cartucho": "f1276f992bef834e5371c0f239c6a7bc",
+  "_ssMd5_caixa3d": "7cf27c070d555888e8e5befd2919e4fb"
 }

@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Rolling%20Thunder%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rolling-thunder--capa-476992.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rolling-thunder--banner-cb0f15.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rolling-thunder--logo-c975a1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--rolling-thunder--previa-66587c.png",
+  "descricao": "Rolling Thunder é a força policial secreta mais poderosa do mundo e você é seu melhor agente. Sua missão é parar uma conspiração clandestina para conquistar o mundo e salvar a agente Leila, que foi capturada. Começando armado apenas com uma arma, você tem que fazer o seu caminho através de corredores fortemente guardados e passagens secretas para encontrar Leila e parar o inimigo. O Rolling Thunder apresenta ação de rolagem lateral baseada no jogo de arcade.",
+  "ano": 1989,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Rolling Thunder (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1629,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "476992c02f6bb4e8dbef03e61ed025e8",
+  "_ssMd5_logo": "c975a183a8305d3fe24a126e65e3bf54",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_previa": "66587c7d17a1f79b4386fb3eb15fac99",
+  "_ssMd5_cartucho": "3576ce3e6b0d4fba5761544f2bdd58a8",
+  "_ssMd5_banner": "cb0f15b2e13902b4b28481bb7e557869",
+  "_ssMd5_caixa3d": "e2e6b1ecd57ac98bb1ad32a8badd4b4e"
 }

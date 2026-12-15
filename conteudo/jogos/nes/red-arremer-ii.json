@@ -1,10 +1,33 @@
 {
-  "nome": "Red Arremer II",
+  "nome": "Gargoyle's Quest II",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Red%20Arremer%20II%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--gargoyle-s-quest-ii--capa-8bc16c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--gargoyle-s-quest-ii--banner-4e0b41.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--gargoyle-s-quest-ii--logo-81566a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--gargoyle-s-quest-ii--previa-bf6ef8.png",
+  "descricao": "A lei da selva!\nAntes da conquista do mundo pelo homem, a Etrúria estava repleta de monstros. Um deles, Firebrand the Gargoyle, deve trabalhar para reviver a magia que se tornou cada vez mais rara no Reino Ghoul. Junte-se a ele na perigosa jornada em que ele procura a origem de um misterioso raio de luz negra.\nEsta missão lendária apresenta um herói com asas duras como aço e garras de leão. Cuspa fogo nas criaturas horríveis que só querem devorar você! Evite ataques de elementos mágicos, armadilhas mortais e oponentes astutos que não vão parar por nada para proteger seu terrível segredo! Descubra se você é bom em resolver quebra-cabeças enquanto luta pela sua sobrevivência!",
+  "ano": 1992,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Red Arremer II (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 71396,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "8bc16c6d61c227e602adf4302b61bed0",
+  "_ssMd5_logo": "81566ad0abdd806245a94efe1cad7fb8",
+  "_ssMd5_previa": "bf6ef88d65d4891c3d93dee3e5f721e7",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "57557465cbad006cae3cfe7619a889e8",
+  "_ssMd5_banner": "4e0b41908d3b686c0d3d9dcc7ab85083",
+  "_ssMd5_caixa3d": "7a40e3bf8da1aca164a759b65d1369f9"
 }

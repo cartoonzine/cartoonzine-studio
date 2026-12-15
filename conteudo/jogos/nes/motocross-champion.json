@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Motocross%20Champion%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--motocross-champion--capa-faa6a5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--motocross-champion--banner-7222f0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--motocross-champion--logo-a3e8b7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--motocross-champion--previa-c7f712.png",
+  "descricao": "Isso é pura loucura. E para pegar a bandeira quadriculada, você precisará de muita intensidade para ultrapassar centenas de obstáculos, incluindo o Head Spinning Loop e a Sky Riding Ramp. Você também precisará de habilidades de precisão para abastecer Nitro Turbo Boosts que o levarão à vitória! Existem 8 faixas de campeonato e 3 níveis ultra desafiadores (Rookie, World Class e Daredevil) para escolher. Você pode até mesmo correr contra o relógio ou contra o computador.",
+  "ano": 1989,
+  "generos": [
+    "Corrida, Pilotagem",
+    "Corrida, Pilotagem / Moto"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Motocross Champion (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 88566,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "faa6a52e5fbd6f13dba58b1f81366dc1",
+  "_ssMd5_logo": "a3e8b7569923f0af3dc117b83451ace0",
+  "_ssMd5_previa": "c7f712fb9e845da7e9d61295769eb0ac",
+  "_ssMd5_banner": "7222f0801ab3ae4004d9b48777fe1fe0",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "709152f1c111b98891459d3b4e0d8345",
+  "_ssMd5_caixa3d": "ea418d2455c6bfdccdc92a712f014f31"
 }

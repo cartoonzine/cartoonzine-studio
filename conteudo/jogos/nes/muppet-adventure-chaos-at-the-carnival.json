@@ -1,10 +1,33 @@
 {
-  "nome": "Muppet Adventure - Chaos at the Carnival",
+  "nome": "Jim Henson's Muppet Adventure No. 1 : &quot;Chaos at the Carnival&quot;",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20M/Muppet%20Adventure%20-%20Chaos%20at%20the%20Carnival%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--jim-henson-s-muppet-adventure-no-1-e-quot-chaos-at-the-carnival-e-quot--capa-80e064.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--jim-henson-s-muppet-adventure-no-1-e-quot-chaos-at-the-carnival-e-quot--banner-aabaa1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--jim-henson-s-muppet-adventure-no-1-e-quot-chaos-at-the-carnival-e-quot--logo-a560a2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--jim-henson-s-muppet-adventure-no-1-e-quot-chaos-at-the-carnival-e-quot--previa-6add7d.png",
+  "descricao": "Chaos at the Carnival é uma coleção de seis minijogos de arcade.\r\n\r\nPiggy foi &quot;pignapped&quot; pelo sinistro Dr. Grump; seus amigos Muppet vieram em socorro. Kermit, Gonzo, Fozzie e três outros personagens do programa infantil de TV entram na misteriosa feira de diversão de Grump em busca de seu companheiro cor-de-rosa. Eles devem enfrentar cinco carreiras em sucessão para enfrentar o Grumpasaurus no confronto final do carnaval.\r\n\r\n1. Túnel do Amor: Evite objetos na hidrovia\r\n2. Duck Hunt: Bata nos patos que passam com tomates\r\n3. Space Ride: aterre uma nave espacial na doca correta usando foguetes\r\n4. Pára-choques: corra pela pista e evite colidir com obstáculos\r\n5. Funhouse: Encontre um caminho através de um pequeno labirinto cheio de cães de guarda\r\n6. Batalha do Grumpasaurus: Agrade o Grumpasaurus para que ele ria de si mesmo",
+  "ano": 1990,
+  "generos": [
+    "Jogo casual"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Muppet Adventure - Chaos at the Carnival (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1703,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "80e064eb85b93e964a18d93a435ee12c",
+  "_ssMd5_logo": "a560a2a98c161dab4f05531f5d8f79bf",
+  "_ssMd5_previa": "6add7d2a12bf55424cb6a9c8e6a8c599",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "aabaa18a6b9faa9941ab20eacb9364a1",
+  "_ssMd5_cartucho": "b0d8a9e1278a042630745a52fca74e69",
+  "_ssMd5_caixa3d": "390644757daf44124a2b91911be03c4f"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Nuts & Milk",
+  "nome": "Nuts And Milk",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Hudson%20Soft/Nuts%20%26%20Milk%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nuts-and-milk--capa-951be1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nuts-and-milk--banner-ff1a3b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nuts-and-milk--logo-a8357b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nuts-and-milk--previa-abec79.png",
+  "descricao": "Neste arcade a jogabilidade é bastante simples, o herói, chamado &quot;Leite&quot; deve recolher todas as frutas da tela para libertar sua namorada (não me pergunte qual é o link) que é prisioneira de uma casa. Seu rival &quot;'Nuts'&quot; tentará afastá-lo de seu objetivo. Para pegar a fruta, Milk vai subir escadas e pular em diferentes plataformas. Dois modos de jogo estão incluídos, bem como um editor de níveis.",
+  "ano": 1984,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Nuts & Milk (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 18741,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "951be1f8444e5c7ebf243a465cb561c3",
+  "_ssMd5_logo": "a8357b04ae6b48ac534b22ca3efb90e9",
+  "_ssMd5_previa": "abec795d6cd9f780cba2cfbf0a3ba9f3",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "aea6b2f51e39b71d9b959595814f5aef",
+  "_ssMd5_banner": "ff1a3bee2247b33406ee0623cdda1815",
+  "_ssMd5_caixa3d": "20ea3ebfb6d268e63a3b034e83c77bc6"
 }

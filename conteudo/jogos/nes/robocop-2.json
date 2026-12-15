@@ -5,8 +5,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Ocean/RoboCop%202%20(USA)%20(Rev%20A).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/RoboCop%202%20(USA)%20(Rev%20A).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--robocop-2--capa-bdfa8e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--robocop-2--banner-c92718.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--robocop-2--logo-fc3101.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--robocop-2--previa-6e6d35.jpg",
+  "descricao": "RoboCop 2 é um jogo de plataforma baseado em missão. As missões têm vários objetivos, como destruir armas nucleares ou matar todos os inimigos. Se você não destruiu / matou o suficiente, será transportado para uma missão de treinamento, que é uma perspectiva em primeira pessoa. Se você também falhar no treinamento, deve ir para o início da missão anterior. A missão concluída com sucesso ou pontos suficientes marcados pelo treinamento permitem que você prossiga para a próxima etapa. Ao contrário do primeiro RoboCop, não há limite de tempo e você pode pular.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "RoboCop 2 (USA) (Rev 1).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1429,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "bdfa8ec8e9ca3dc490003f51391849c5",
+  "_ssMd5_logo": "fc31010bcac05f05773cd8d8ff36aee0",
+  "_ssMd5_banner": "c92718c8600a76d30cc4360dbb53c6bb",
+  "_ssMd5_previa": "6e6d3510864e2abc14233de69423e802",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "bc50d205119352e61001fef4aeac30b7",
+  "_ssMd5_caixa3d": "3eff9ca84ab94b3677cb5205c8b23079"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Monster in my Pocket",
+  "nome": "Monster in My Pocket",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20K-O/Monster%20in%20my%20Pocket%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--monster-in-my-pocket--capa-a11959.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--monster-in-my-pocket--banner-711e07.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--monster-in-my-pocket--logo-75ede7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--monster-in-my-pocket--previa-37a927.png",
+  "descricao": "O malvado Warlock quer dominar o mundo! Ele chama seus companheiros monstros para se juntarem a ele, mas vários recusam - e depois de lançar um feitiço de encolhimento que sai pela culatra e encolhe todos os monstros ao seu redor, transportando-os para diferentes casas em Los Angeles.\r\n\r\nWarlock não permitiu que sua diminuição de tamanho atrapalhasse a dominação mundial, então cabe ao Vampiro e ao Monstro pará-lo! Ao longo do caminho, os dois personagens terão que lutar contra os capangas de Warlock pelas ruas, esgotos, uma área de construção e até mesmo um jardim japonês.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Monster in my Pocket (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1994,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "a11959424d2a143cfa62ed248b41cae3",
+  "_ssMd5_logo": "75ede7b56c80e3d6a344d606c8a60042",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "ca134047d652ca403e407c933aaef09a",
+  "_ssMd5_banner": "711e07646005762118c9ff98e5d4ebb1",
+  "_ssMd5_previa": "37a92712f75c4edea23d84d1cf1df586",
+  "_ssMd5_caixa3d": "7aad3cd12879c23694ab0d88d59740f1"
 }

@@ -1,11 +1,35 @@
 {
-  "nome": "Mario Open Golf",
+  "nome": "NES Open Tournament Golf",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Mario%20Open%20Golf%20(Japan).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Mario/Mario%20Open%20Golf%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--nes-open-tournament-golf--capa-c12b2f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--nes-open-tournament-golf--banner-082d49.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--nes-open-tournament-golf--logo-08f76e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--nes-open-tournament-golf--previa-57d4f9.jpg",
+  "descricao": "No NES Open Tournament Golf, você pode jogar uma partida de golfe em um dos três campos diferentes. Um ou dois jogadores podem jogar nos EUA, no Japão ou no Reino Unido e escolher uma tacada ou partida. A jogabilidade é de dois pontos de vista, começando com uma visão aérea, permitindo que você configure a foto e escolha um taco, depois alterne para um ponto de vista 3D. Bater na bola usa o medidor de energia comum, onde o toque no botão inicia o medidor, toque no botão uma segunda vez para selecionar a quantidade de energia na tacada e toque no botão uma terceira vez para selecionar a quantidade de fatia ou gancho. Se você não conseguir terminar uma rodada em uma jogada, o NES Open Tournament Golf apresenta um back-up de bateria, permitindo que você salve o jogo e continue mais tarde",
+  "ano": 1991,
+  "generos": [
+    "Esporte",
+    "Esporte / Golfe"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Mario Open Golf (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1472,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "c12b2fb3ad4c4683c10ebcf4d296b37d",
+  "_ssMd5_logo": "08f76e02e7e5060d72696da472ed9325",
+  "_ssMd5_previa": "57d4f9bc6eb804d15bbd2724242e29d9",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "082d49eabbbc1226373f031d5e9c118c",
+  "_ssMd5_cartucho": "12dc08e9169a95fb8db1470d6815cc8c",
+  "_ssMd5_caixa3d": "e1edaad00f9dc74b9cb6975b7edc2f2f"
 }

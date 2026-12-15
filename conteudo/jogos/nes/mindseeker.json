@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Mindseeker%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mindseeker--capa-5c71cd.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mindseeker--banner-fee901.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mindseeker--logo-9ba6f8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--mindseeker--previa-ae03b4.png",
+  "descricao": "Mindseeker é um jogo de aventura da Namco que testa a percepção sensorial extra do jogador e a habilidade psíquica latente. Apresenta o médium da TV japonesa Masuaki Kiyota, mais conhecido em sua terra natal por um ato de entortar colheres semelhante ao do psíquico israelense Uri Geller.\r\nO jogador pode explorar o mundo usando dois comandos: sentir e sair. Sair simplesmente moverá o personagem do jogador para uma nova área, enquanto Sentir é como o jogador interage com os vários objetos e pessoas no mundo; para os propósitos do jogo, o termo &quot;sentir&quot; é análogo a &quot;sentir&quot;. O jogador também pode inserir seu próprio nome ao iniciar o jogo. Assim como os elementos do jogo de aventura, grande parte do jogo envolve minijogos projetados para testar a habilidade psíquica do jogador, como um jogo de cartas em que o jogador deve adivinhar qual símbolo aparecerá em seguida.",
+  "ano": 1989,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Mindseeker (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 88517,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_logo": "9ba6f80284b3ae6969ee95f782309819",
+  "_ssMd5_capa": "5c71cd778b29f738b5762e173497a6ea",
+  "_ssMd5_banner": "fee901a3c5d1cdac1380ca5d8aa8053d",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_previa": "ae03b49674f1f8f251a8e0ffe7b8b780",
+  "_ssMd5_cartucho": "011b0b8b7f41fb9a6e8ee42cd7b539c7",
+  "_ssMd5_caixa3d": "45f28d854eb5505f7ae82357f2c2ae9e"
 }

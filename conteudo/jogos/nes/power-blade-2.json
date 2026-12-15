@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Power%20Blade%202%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Most%20Expensive%20Games%20(2017)%20-%20PriceCharting.com/Power%20Blade%202%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--power-blade-2--capa-fb5b2c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--power-blade-2--banner-d896c6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--power-blade-2--logo-505d69.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--power-blade-2--previa-e0ba60.png",
+  "descricao": "Hora de afiar a lâmina! A NOVA é chamada de repente a agir contra um exército ciborgue. A Fundação Delta desenvolveu uma linha de robôs de combate que representam uma ameaça à segurança nacional. A NOVA foi escolhida para eliminar o perigo, destruindo a Fundação Delta - todos os cinco locais. Felizmente, ele estará usando trajes diferentes, que lhe permitem andar no teto, nadar longas distâncias e voar - sem mencionar o último traje secreto. E, claro, a NOVA estará empunhando o antigo Power Blade, uma arma de arte e ciência. Ele deve usar todas as suas habilidades e astúcia para derrotar essas máquinas de combate quase perfeitas!",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Power Blade 2 (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1670,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "fb5b2c64f7ca8fca75bba4b1da056dd8",
+  "_ssMd5_logo": "505d69d99045834a84d12c3eb2502cc2",
+  "_ssMd5_banner": "d896c6bbc7b1198b77402dbe28bcd973",
+  "_ssMd5_previa": "e0ba604cc497b0c11876dfd3bd8d49b3",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "7153f4c345760dca4670d5bb512e2121",
+  "_ssMd5_caixa3d": "fac5f66e60862f90364bf5e8c893df1d"
 }

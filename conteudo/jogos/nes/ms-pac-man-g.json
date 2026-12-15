@@ -1,10 +1,34 @@
 {
-  "nome": "Ms. Pac-Man G",
+  "nome": "Ms. Pac-Man (Tengen)",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20K-O/Ms.%20Pac-Man%20G%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ms-pac-man-tengen--capa-f16df7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ms-pac-man-tengen--banner-bfb7d5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ms-pac-man-tengen--logo-b97a5a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ms-pac-man-tengen--previa-06e30a.png",
+  "descricao": "Ms. Pac-Man on Nes é um jogo de arcade no qual você conduz uma pequena bola amarela por um labirinto infestado de fantasmas em sua perseguição. Depende de você escapar deles enquanto apanha os chicletes pelo caminho. Pegue powerups a fim de caçar os fantasmas na sua vez e devorá-los por um curto período de tempo. Mas tome cuidado com sua corrida aleatória!\r\nEsta é a sequela do famoso Pac-Man de 1981. Esta primeira versão publicada no NES pela Tengen em 1990 (em oposição à versão da Namco três anos depois) é a adaptação do jogo de arcade (em que labirintos maiores que o tamanho da tela) com diversas melhorias e opções como a escolha do tamanho dos labirintos, o uso de speed booster, a opção de 2 jogadores alternados ou simultâneos ou a dificuldade.\r\nAo contrário do jogo de arcade, o jogo termina após o nível 32 e oferece uma cena projetada para a ocasião. Esta adaptação NES é a mais próxima do jogo de arcade (em comparação com o sistema Master, Genesis / Megadrive e versões SNES).",
+  "ano": 1990,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Ms. Pac-Man G (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 112460,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "f16df7e23ab680dd713a749c82ce787f",
+  "_ssMd5_logo": "b97a5a69c08392a0271fcdcc7cd16c6f",
+  "_ssMd5_banner": "bfb7d5897bf360f4ab0fe01cb9d6f797",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_previa": "06e30a38e23399675bdf3013b8f601c1",
+  "_ssMd5_cartucho": "180ee2de13048232986208b53cded0a4",
+  "_ssMd5_caixa3d": "2960b1c70a53c4f2f0d900863932b0f4"
 }

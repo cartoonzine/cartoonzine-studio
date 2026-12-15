@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20R/Road%20Fighter%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--road-fighter--capa-fcdd88.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--road-fighter--banner-999691.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--road-fighter--logo-8c7bda.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--road-fighter--previa-20866a.png",
+  "descricao": "Entre no calor ardente da competição, enquanto se dirige para a glória que o espera na linha de chegada! Você vai precisar de todo o seu talento para se envolver nessa luta na estrada em ritmo acelerado. Você dirige uma máquina de corrida a velocidades de 400 km / h. Quando você começa, o som do seu motor ruge pela tranquila área residencial. Você entrou no mundo difícil das corridas. É um comício agitado, enquanto seu rival tenta bloquear o seu caminho para a vitória. É uma corrida de tempo e combustível limitados. Você encontrará manchas de óleo na estrada e grandes reboques de trator bloqueando seu caminho. Somente sua habilidade de dirigir pode levá-lo a esses obstáculos. Se você der uma volta, corte imediatamente o volante na direção oposta. Conseguir um carro de bônus ao longo do caminho reabastece seu suprimento de combustível. Boa sorte em sua corrida através da ponte, ao longo da estrada costeira e ao redor do curso íngreme e estreito da montanha!",
+  "ano": 1992,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Road Fighter (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1718,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "fcdd8830dfd1b9e50513d5f9c498adc8",
+  "_ssMd5_logo": "8c7bdad3f92f99c898faa94ecd0cfcb3",
+  "_ssMd5_previa": "20866a8d7d8341050523d80650bd13f4",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "9996913737e4e4a8bb085ba78ab64296",
+  "_ssMd5_cartucho": "7e8d366b046964272295d820dc5a3373",
+  "_ssMd5_caixa3d": "a19c717b1d00cf81fa23f6fbaf55ac3f"
 }

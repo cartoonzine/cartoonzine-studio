@@ -1,10 +1,33 @@
 {
-  "nome": "Phantom Air Mission",
+  "nome": "Flight of the Intruder",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Phantom%20Air%20Mission%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--flight-of-the-intruder--capa-98225c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--flight-of-the-intruder--banner-d372dc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--flight-of-the-intruder--logo-9faa7d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos--nes--flight-of-the-intruder--previa-0dbe8e.png",
+  "descricao": "Junte-se a &quot;Tiger&quot; Cole e &quot;Cool Hands&quot; Grafton enquanto comanda os Aviadores Navais dos EUA sobre o Vietnã. Enfrente MiGs, AAA e SAM e a natureza implacável da aviação de transporte. Configure o carregamento de cada avião para sua missão, planeje seu pacote de missões e voe suas missões. Comande várias seções de aviões e alterne entre elas à vontade. Quando terminar, você pode até tentar POUSAR em um porta-aviões.",
+  "ano": 1991,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Phantom Air Mission (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1880,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "98225c4aad7ab7bb94f25e96d1053243",
+  "_ssMd5_logo": "9faa7da81df780be90f8b472c11ab215",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "17bb494eb7e75a9e60d18df6f114050a",
+  "_ssMd5_banner": "d372dc3fd9850580ad6ace5e547b6fb1",
+  "_ssMd5_previa": "0dbe8e517ddaab6b09e537c1fc764cf4",
+  "_ssMd5_caixa3d": "6ac37dbdd2a21c959d13a53a615d1085"
 }

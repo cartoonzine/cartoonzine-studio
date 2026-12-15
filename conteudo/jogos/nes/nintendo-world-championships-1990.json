@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Competition%20Cart/Nintendo%20World%20Championships%201990%20(USA)%20(Competition%20Cart).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nintendo-world-championships-1990--capa-50d5ca.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nintendo-world-championships-1990--banner-3f968f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nintendo-world-championships-1990--logo-feeb3e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--nintendo-world-championships-1990--previa-76b749.png",
+  "descricao": "O famoso cartucho dourado da Nintendo. Foi usado em uma grande disputa nos Estados Unidos em 1990. O objetivo era somar o máximo de pontos em 3 jogos, em um determinado tempo. O cartucho contém Mario Bros, Rad Racer e Tetris. Não é muito interessante de jogar, mas se você topar com o jogo, aconselho a comprá-lo, pois é extremamente caro.",
+  "ano": 1990,
+  "generos": [
+    "Aventura",
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Nintendo World Championships 1990 (USA) (Competition Cart).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 18826,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "50d5ca956b0172d77fd00ddcd2c886b4",
+  "_ssMd5_logo": "feeb3e44392bbc05b0b83dbfea2bceeb",
+  "_ssMd5_previa": "76b749d56a0344f47683477f85945323",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_banner": "3f968fa084ade977ca89dcf1481db8f7",
+  "_ssMd5_cartucho": "3da17e15e1db5ce67852911c2125fdb8",
+  "_ssMd5_caixa3d": "d759e4eb1ccea81ffadb508438de4cfb"
 }

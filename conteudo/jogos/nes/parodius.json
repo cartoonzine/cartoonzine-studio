@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Parodius%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--parodius--capa-aaad66.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--parodius--banner-32db4d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--parodius--logo-27088c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--parodius--previa-6e9499.png",
+  "descricao": "Esta é principalmente a paródia de Gradius (Nemesis em alguns sistemas), com algum sabor de outros shoot-em-ups, como Twinbee. A série está disponível em várias plataformas.\r\n\r\nO jogo é um tiro de rolagem da direita para a esquerda. Você pode escolher entre 4 diferentes criaturas voadoras, com armas diferentes. Você deve terminar 7 etapas, cada uma com um chefe no final. Você pode começar em qualquer um, mas deve concluir todos os níveis para avançar para a fase final.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Parodius (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1500,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "aaad661d74a62fd475ad66758fb58a3b",
+  "_ssMd5_logo": "27088cf40e5c347eb1da8a5da5af6c7f",
+  "_ssMd5_previa": "6e94990a8f787e73a140fd2ff8a8935a",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "08d5cb4ee363202b56baff4885661e77",
+  "_ssMd5_banner": "32db4d62f962b96c63ca2ca1aa2c8dd6",
+  "_ssMd5_caixa3d": "6381f7901ccd0349e5835b622992dc95"
 }

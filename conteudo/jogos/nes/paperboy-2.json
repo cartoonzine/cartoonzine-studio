@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Paperboy%202%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--paperboy-2--capa-fdfcbb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--paperboy-2--banner-3210fa.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--paperboy-2--logo-d9b28f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--paperboy-2--previa-a4263d.png",
+  "descricao": "Você é um garoto de papel. Pegue sua bicicleta. Evite obstáculos na estrada, como cães, carros e basicamente tudo o que você pode imaginar. Inferno, algumas pessoas atiram bolas de canhão em você! E é melhor você ter certeza de apenas jogar papéis nas casas certas! (e para as pessoas, isso é divertido :)",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Ciclismo"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Paperboy 2 (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1582,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "fdfcbb96c74aab4108e1a66d30040630",
+  "_ssMd5_logo": "d9b28f7be3ee879a330bbc8701551260",
+  "_ssMd5_banner": "3210fa10f2be573718f42c0f8db4b53f",
+  "_ssMd5_previa": "a4263d1f08a89cf1c07b7266d562a9ca",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "831cae78d282cd650683cd6ec83d18cf",
+  "_ssMd5_caixa3d": "3f5125fc592c8c70662a582d54b44197"
 }

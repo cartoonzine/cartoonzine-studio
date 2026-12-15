@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Phantom%20Fighter%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--phantom-fighter--capa-fe742b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--phantom-fighter--banner-140860.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--phantom-fighter--logo-aed6c0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--phantom-fighter--previa-b27b7b.png",
+  "descricao": "Baseado no filme de Hong Kong de 1985, &quot;Mr. Vampire&quot;, Phantom Fighter coloca o jogador no papel de um guerreiro chinês que caminha com seu pupilo por várias cidades chinesas tomadas por fantasmas. Entre em cada casa e derrote-os usando uma variedade de movimentos de kung-fu. Depois de derrotar um fantasma, você receberá um presente especial que recupera sua energia ou aprimora suas habilidades de luta. Durante o jogo, você conversa com diferentes pessoas que o ajudam a entender o que está acontecendo. Fantasmas chineses malucos, Kyonshies, estão à solta, causando estragos em oito aldeias. Phantom Fighter e sua assistência incompetente são os únicos que podem salvar os aldeões desses fantasmas zumbis que ficam maiores e mais fortes conforme você melhora. Responda a questionários complicados para adquirir habilidades especiais do Mestre do Kung Fu. Então você pode cortar e chutar seu caminho para a vitória!",
+  "ano": 1990,
+  "generos": [
+    "Luta"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Phantom Fighter (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1896,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "fe742bdc1efc861cb24775d7faf4e1ce",
+  "_ssMd5_logo": "aed6c0216e0085289d6748cdb2c062ba",
+  "_ssMd5_previa": "b27b7bf7466a1cbb85e61143f1a5e6b7",
+  "_ssMd5_banner": "14086040deaa082f1281f719e32c0552",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "ad527cf388c33ba09186dd05982a4d47",
+  "_ssMd5_caixa3d": "ff508fe3816869729c30f51a3b24558a"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Orb-3D",
+  "nome": "Orb 3D",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20O/Orb-3D%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--orb-3d--capa-e32fe9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--orb-3d--banner-45a2d9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--orb-3d--logo-8ffe9a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--orb-3d--previa-105929.png",
+  "descricao": "O malvado bruxo espacial Krohn dominou o poder de controlar um buraco negro e planeja usar esse poder para controlar o universo. Você é um explorador em missão em um canto remoto do universo. Você acaba de ser transferido para lutar com Krohn, já que sua nave, a Millennium Orb, é a única nave espacial capaz de suportar o buraco negro de Krohn. Para derrotar Krohn, você deve passar por 30 câmaras diferentes bloqueando o caminho. No lado esquerdo e direito de cada câmara há campos de força que você deve manobrar para manter a esfera do milênio dentro da câmara.",
+  "ano": 1990,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Orb-3D (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-15",
+  "_ssRomEm": "2026-12-15",
+  "_ssId": 1855,
+  "_ssRegiaoOk": "2026-12-15",
+  "_ssMd5_capa": "e32fe95d066cb148eab46e7aa90fee2b",
+  "_ssMd5_logo": "8ffe9a76d22ea5509417d65fd82d5e7f",
+  "_ssMd5_banner": "45a2d90107a5ee4d59a88e4b04c4f9a3",
+  "_ssMd5_previa": "105929e133f2730398ec99305668b425",
+  "_ssCartEm": "2026-12-15",
+  "_ssPreviaEm": "2026-12-15",
+  "_ssMidiaOk": "2026-12-15",
+  "_ssMd5_cartucho": "bca9b95de81283a4004385e2bdf6436d",
+  "_ssMd5_caixa3d": "7f0d0a359122b7e1692e8b916124c60d"
 }
