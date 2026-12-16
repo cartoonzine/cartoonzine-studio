@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Light%20Gun%20Zapper/Space%20Shadow%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--space-shadow--capa-ccc2e7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--space-shadow--banner-383641.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--space-shadow--logo-7d45d5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--space-shadow--previa-f169bd.png",
+  "descricao": "Space Shadow é um shooter de ficção científica sobre trilhos que se inspira no clássico de terror de ficção científica de Ridley Scott, Alien. Este jogo foi lançado pela Bandai como um jogo embalado com a Hyper Shot Machine Gun, uma espécie de pistola uzi para NES.",
+  "ano": 1989,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Space Shadow (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 88668,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "ccc2e7088225cb547dbc9090341b4143",
+  "_ssMd5_logo": "7d45d5243fd1c90d4e008c9f5fb033de",
+  "_ssMd5_banner": "383641e5d7f66c225fecefa916679382",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "06e72c752c1f0ae244dab578ab3e1ae0",
+  "_ssMd5_previa": "f169bd6c215c30203ae49f8667dd5aec",
+  "_ssMd5_caixa3d": "24e8b368eacb6c0fa4b0c2cac066234d"
 }

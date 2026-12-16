@@ -1,11 +1,34 @@
 {
-  "nome": "Spider-Man - Return of the Sinister Six",
+  "nome": "Spider-Man : Return of the Sinister Six",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Spider-Man%20-%20Return%20of%20the%20Sinister%20Six%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Comic%20Book%20Based/Spider-Man%20-%20Return%20of%20the%20Sinister%20Six%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--spider-man-return-of-the-sinister-six--capa-c7654a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--spider-man-return-of-the-sinister-six--banner-d47f58.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--spider-man-return-of-the-sinister-six--logo-528887.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--spider-man-return-of-the-sinister-six--previa-61ce9a.png",
+  "descricao": "Da introdução do jogo:\r\n\r\n&quot;O Doutor Octopus está tramando a culminação de sua carreira criminosa ... para governar o mundo.\r\nEle reuniu os Seis Sinistros e com esses super-vilões juntos novamente, nada fica em seu caminho - exceto o Homem-Aranha! &quot;\r\n\r\nSpider-Man: Return of the Sinister Six é um jogo de rolagem lateral que coloca você no papel de Spidey ao longo de seis níveis contra Electro, Sandman, Mysterio, Vulture, Hobgoblin e Doctor Octopus, respectivamente. É necessário resolver alguns quebra-cabeças (como encontrar uma chave) para vencer alguns níveis. O Spidey pode pular, escalar paredes, socar, atirar teias para balançar (pressionando soco e pular juntos) e executar um chute de salto (pressionando o botão de soco duas vezes). Coletar cartuchos de teia permite que o Spidey atire projéteis de teia limitados.\r\n\r\nEmbora seja difícil de morrer, o Aranha tem apenas uma vida, não há itens para recarregar a vida (mas matar alguns caras o fará) e apenas um continuará.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Spider-Man - Return of the Sinister Six (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18868,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "c7654afd2e799b0db986c03e2f945600",
+  "_ssMd5_logo": "5288873ceacc30b973102fd86da1cfa3",
+  "_ssMd5_previa": "61ce9ae72ab5595da4a7aec9a96c701e",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "d47f5855ae30936e7c722602b36ca78a",
+  "_ssMd5_cartucho": "75f0e1c93d364dc26bef2d593078dc25",
+  "_ssMd5_caixa3d": "9541aa99b0084611d81601cd46634671"
 }

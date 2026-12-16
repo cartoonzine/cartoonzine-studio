@@ -1,10 +1,34 @@
 {
-  "nome": "Salamander",
+  "nome": "Life Force",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Salamander%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--life-force--capa-0df203.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--life-force--banner-6528e5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--life-force--logo-a38b2e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--life-force--previa-96da56.png",
+  "descricao": "Em uma parte distante do universo, uma criatura alienígena chamada Zelos nasceu. À medida que crescia, seu apetite aumentava e logo ele começou a devorar galáxias, planetas e estrelas às centenas. Agora seu planeta apareceu no caminho de Zelos, e cabe a você e a um parceiro voar para a batalha para salvar seu mundo. Life Force é um shooter repleto de ação baseado no jogo de arcade. Existem seis níveis que alternam entre rolagem lateral e vertical, cada um deles terminando com um poderoso guardião. Ao longo do jogo, destruir certos inimigos liberará power-ups que podem ser usados ​​para equipar sua nave com armas mais poderosas, velocidade extra e escudos. A jogabilidade é para um jogador ou dois jogadores simultaneamente.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Salamander (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1446,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "0df2031440982ed0521221f8aef795c5",
+  "_ssMd5_logo": "a38b2e0eee1249b912c8ff3891a6a713",
+  "_ssMd5_previa": "96da56ad56742971dce1dd09b6ccb070",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "6528e5ef110f897ad3c76d9a96fe9e55",
+  "_ssMd5_cartucho": "c01d901570eae09a3d08e449950ec0e5",
+  "_ssMd5_caixa3d": "2c1f1b4332874e18579caa24126d44c7"
 }

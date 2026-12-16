@@ -1,10 +1,33 @@
 {
-  "nome": "Stanley - The Search for Dr. Livingston",
+  "nome": "Stanley : The Search for Dr. Livingston",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Stanley%20-%20The%20Search%20for%20Dr.%20Livingston%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--stanley-the-search-for-dr-livingston--capa-299528.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--stanley-the-search-for-dr-livingston--banner-8064c2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--stanley-the-search-for-dr-livingston--logo-262a56.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--stanley-the-search-for-dr-livingston--previa-8fabe6.png",
+  "descricao": "O jogo se passa no Congo, na África, em 1870, e seu personagem principal é uma figura histórica. Você interpreta Henry M. Stanley (1841-1904), um repórter do jornal New York City, enviado por seus empregadores para relatar o trabalho do famoso explorador da África, Dr. Livingston. Infelizmente, o médico saiu sem você, odiando a imprensa e tudo relacionado a ela. Recentemente, ele desapareceu em algum lugar da selva do Congo, deixando apenas algumas notas. Aparentemente, ele estava em busca de redescobrir o lendário templo perdido do povo Amut, Am-Zutuk. Você decide seguir os passos dele, encontrar o Dr. Livingston e talvez aprender mais sobre as pessoas misteriosas de Amut e o templo.",
+  "ano": 1992,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Stanley - The Search for Dr. Livingston (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1899,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "2995289532cf50de096826de98880f85",
+  "_ssMd5_logo": "262a566d6b5aac76678f0948aece8641",
+  "_ssMd5_banner": "8064c2cd0dcf6af89acbde01b6f0193e",
+  "_ssMd5_previa": "8fabe6e38f3c5e0aec6acc3c60dde07f",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "1cb6ddaaaea08bf393340d446d1864f7",
+  "_ssMd5_caixa3d": "35905c4320e98fcd41cc1e9259d81bb6"
 }

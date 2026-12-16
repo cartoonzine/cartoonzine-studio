@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Snake's%20Revenge%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Snake's%20Revenge%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--snake-s-revenge--capa-01f896.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--snake-s-revenge--banner-6d28ae.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--snake-s-revenge--logo-bd0b75.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--snake-s-revenge--previa-25daf2.png",
+  "descricao": "Uma continuação não oficial de Metal Gear para NES, ambientada três anos após o incidente de Outer Heaven. A FOX-HOUND descobre que um grupo terrorista se apossou de uma base secreta contendo tanques Metal Gear produzidos em massa e um novo protótipo em desenvolvimento. O tenente Solid Snake é convocado novamente, contando com o apoio dos novatos Nick Myer e John Turner, para infiltrar-se na instalação inimiga.\r\nO jogador controla Snake em uma missão de infiltração, devendo evitar ser visto enquanto coleta armas e equipamentos. O jogo traz cenários variados como selva, armazém, trem, prisões e até um navio cargueiro. Além das armadilhas tradicionais, há novos perigos como refletores, girocópteros, sistemas de vedação de portas e homens-bomba. O jogador também pode interrogar oficiais inimigos com soro da verdade para obter informações e resgatar reféns. Além da visão aérea principal, o jogo inclui fases em rolagem lateral que dão mais ritmo de ação, mas sem abandonar a essência furtiva.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Snake's Revenge (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18864,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "01f896a55a10ead5e30ee66c1379caa1",
+  "_ssMd5_logo": "bd0b751707276c9733eeeaa9a06c61ce",
+  "_ssMd5_banner": "6d28ae44582324ef90cf6ea051882d56",
+  "_ssMd5_previa": "25daf2f9717990a8f83b7ac7c0d90f15",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "abaf536b0ca55087d6af5b8d9dbcb9d0",
+  "_ssMd5_caixa3d": "a4d1f4a4cb9afa16e56081745a8eef7d"
 }

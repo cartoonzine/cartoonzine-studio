@@ -1,9 +1,32 @@
 {
-  "nome": "Sonic The Hedgehog Improvement + Music and Graphics v1.1 FuriousHedgehog",
+  "nome": "Sonic The Hedgehog",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Sonic%20The%20Hedgehog%20(NES)%20Improvement%20%2B%20Music%20and%20Graphics%20v1.1%20FuriousHedgehog.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sonic-the-hedgehog--capa-f350f9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sonic-the-hedgehog--banner-348cf4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sonic-the-hedgehog--logo-ae83c5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sonic-the-hedgehog--previa-00d5db.png",
+  "descricao": "Sonic the Hedgehog é um hack ROM feito para Somari para NES. Foi criado pelo jabu em 20 de novembro de 2016. Em seguida, foi aprimorado pelo Ti e relançado em 1º de dezembro de 2016. A jogabilidade foi aprimorada e os efeitos sonoros não vão mais interromper a música.\r\nUma recriação não licenciada do jogo Sega Genesis de 1991 da Sega, Sonic the Hedgehog, o jogo foi vendido principalmente na Ásia, Rússia e outras regiões onde cartuchos NES pirateados foram distribuídos. Como no original, os jogadores se aventuram a derrotar o cientista louco Doutor Robotnik, que planeja transformar a população de animais da fictícia Ilha do Sul em robôs malvados.",
+  "ano": 2016,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Sonic The Hedgehog (NES) Improvement + Music and Graphics v1.1 FuriousHedgehog.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 214680,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "f350f9198407a1e3be46bdefa2527f25",
+  "_ssMd5_logo": "ae83c52b18e4b19e61bf29a16870e0b4",
+  "_ssMd5_banner": "348cf47c3d493d13c22dc64f65732ca9",
+  "_ssMd5_previa": "00d5dbee414cdb6feb200f761b1a5201",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "971714ab14ee019f1ea6a96bce7404ac",
+  "_ssMd5_caixa3d": "c2c75f9c6bef6c24b1c4a6d680c10db8"
 }

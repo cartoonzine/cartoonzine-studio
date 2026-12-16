@@ -1,10 +1,33 @@
 {
-  "nome": "Splatter House - Wanpaku Graffiti",
+  "nome": "Splatterhouse - Wanpaku Graffiti",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/Halloween%20Games/Splatter%20House%20-%20Wanpaku%20Graffiti%20(J)%20%5BT%2BEng2.0_Spinner8%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--splatterhouse-wanpaku-graffiti--capa-002e3b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--splatterhouse-wanpaku-graffiti--banner-296f18.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--splatterhouse-wanpaku-graffiti--logo-943081.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--splatterhouse-wanpaku-graffiti--previa-a1ad49.png",
+  "descricao": "Wanpaku Graffiti é o primeiro jogo do Splatterhouse a aparecer em um console doméstico. Não está claro como isso se encaixa na linha do tempo da série, mas começa com Jennifer lamentando o túmulo de Rick (seu namorado). Um raio atinge seu túmulo e ele ressuscita. Antes que ela possa se alegrar, outro raio atinge o túmulo ao lado dele e um jack-o-lantern aparece. Esse rei da abóbora sequestra Jennifer e Rick mal tem tempo para limpar a poeira de suas roupas antes de partir para resgatar sua namorada.",
+  "ano": 1989,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Splatter House - Wanpaku Graffiti (J) [T+Eng2.0_Spinner8].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1402,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "002e3b6838ef96657ddaf3ae168e9e44",
+  "_ssMd5_logo": "943081e640cfe0d0c184eee4b29d9f5d",
+  "_ssMd5_banner": "296f18d2bba624814fbab1254eebcbf7",
+  "_ssMd5_previa": "a1ad49cde7212dc3c3546cb238c9252b",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "fe3599d7d7ae3063d198701b2de2b4bf",
+  "_ssMd5_caixa3d": "d2c3613b1064fcd5e7cdfdaf9b0f857c"
 }

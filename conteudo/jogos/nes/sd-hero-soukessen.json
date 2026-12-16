@@ -1,10 +1,33 @@
 {
-  "nome": "SD Hero Soukessen",
+  "nome": "Sd Hero Soukessen - Taose! Aku No Gundan",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/SD%20Hero%20Soukessen%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sd-hero-soukessen-taose-aku-no-gundan--capa-7a31a5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sd-hero-soukessen-taose-aku-no-gundan--banner-6a3746.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sd-hero-soukessen-taose-aku-no-gundan--logo-5a46c9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sd-hero-soukessen-taose-aku-no-gundan--previa-98f622.png",
+  "descricao": "Um dia, Emmy estava cuidando de sua máquina gashapon (aquelas máquinas com garras), quando ela e sua máquina foram sequestradas pelo malvado Dark Brain. No entanto, os gashapons dos lendários heróis Ultraman, Gundam, Shaider e Kamen Rider, foram libertados da máquina. Agora os heróis precisam resgatar Emmy de Dark Brain.\r\neste é o mesmo Emmy das séries Great Battle e Super Robot Wars OG.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "SD Hero Soukessen (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 71505,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "7a31a5a2fde5ecca53f63fd3c1dc2f04",
+  "_ssMd5_logo": "5a46c95337f68cc6c8007d31b9b3ebc5",
+  "_ssMd5_banner": "6a374656014311889a1c8203142d43c9",
+  "_ssMd5_previa": "98f622eefa1ee47c8a80c264284d199b",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "7f59105ec3c0cfb5e2d608e56c2b3867",
+  "_ssMd5_caixa3d": "02738a633abda25d3161d98699bea9b5"
 }

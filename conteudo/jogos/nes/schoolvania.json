@@ -3,8 +3,22 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Schoolvania%20(Castlevania%20Hack).nes"
   ],
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--schoolvania--banner-26aa2a.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--schoolvania--logo-7257d0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--schoolvania--previa-f6e633.png",
   "versao": "Hack",
   "console": "nes",
+  "fundoImagem": "banner",
   "_romArquivo": "Schoolvania (Castlevania Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 455186,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssVideoEm": "2026-12-16",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_logo": "7257d05d63d0579a4c1521cd05d58896",
+  "_ssMd5_banner": "26aa2ac7a463e06b4c46a5738c2a77f1",
+  "_ssMd5_previa": "f6e633968e73c371b3f881b7c6b3a03d"
 }

@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Best%20Shoot%20'em%20Ups%20-%20Retro-Sanctuary.com/Silver%20Surfer%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Comic%20Book%20Based/Silver%20Surfer%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--silver-surfer--capa-948af1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--silver-surfer--banner-f6d6a5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--silver-surfer--logo-51f488.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--silver-surfer--previa-84313e.png",
+  "descricao": "O Surfista Prateado percorre o espaço como anunciador de Galactus, procurando novos planetas para ele se alimentar. No entanto, sua missão é interrompida por uma convocação de Galactus. O Surfista Prateado descobre que criaturas da Dimensão Mágica estão tentando invadir o universo e sua vinda terminará toda a vida. Prometendo detê-los, o Surfista Prateado deve montar as peças de um misterioso Dispositivo Cósmico e usá-lo para empurrá-las de volta. As peças do dispositivo estão atualmente nas mãos de algumas criaturas maliciosas: Reptyl, Mephisto, Skrull Emperor, Possessor e Firelord. O Surfista Prateado deve viajar para seus domínios e derrotá-los para obter peças do dispositivo.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Silver Surfer (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1546,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "948af12195a4fe76256333146097259f",
+  "_ssMd5_logo": "51f488a5e80be6a9dcfc1e6c9761ca0c",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_previa": "84313ee4105d5a2fa3884452c2301a2f",
+  "_ssMd5_cartucho": "17ea62defa1469ea1e916f7a3634f06b",
+  "_ssMd5_caixa3d": "898023c9e07fae86a49c1b2ae5f2cede",
+  "_ssMd5_banner": "f6d6a5d5544a1c54666a2fb34baabc27"
 }

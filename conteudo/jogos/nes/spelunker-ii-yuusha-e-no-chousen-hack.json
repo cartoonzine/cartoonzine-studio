@@ -1,9 +1,33 @@
 {
-  "nome": "Spelunker II - Yuusha e no Chousen hack",
+  "nome": "Spelunker 2 - Yuusha E No Chousen",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Spelunker%20II%20-%20Yuusha%20e%20no%20Chousen%20(Jaoan)%20hack.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--spelunker-2-yuusha-e-no-chousen--capa-307e7e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--spelunker-2-yuusha-e-no-chousen--banner-ba799d.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--spelunker-2-yuusha-e-no-chousen--logo-be9e36.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--spelunker-2-yuusha-e-no-chousen--previa-529335.png",
+  "descricao": "A bela Terra das Fadas é governada pelo demônio maligno Geyla há mil anos. Você é um espeleólogo sem nome que está à procura de tesouros.Você deve derrotar Geyla e libertar a Terra das Fadas. Mas você não tem certeza da sua motivação. Você deseja mesmo salvar o mundo ou está apenas interessado em recolher os tesouros enterrados nas cavernas das montanhas? Você tem um medidor especial chamado Toku que indicará exatamente o quanto você está interessado em salvar o mundo ou em pegar tesouros. Suas ações influenciarão o resultado da história ...\r\n\r\nO jogo é em plataforma com alguns elementos de RPG (como a capacidade de usar armas diferentes ou seguir um estilo ou comportamento específico). Você viaja pelo mundo através das florestas, campos e montanhas, atingindo ou matando inimigos, enfrentando chefes ferozes e descendo no subsolo, procurando tesouros. Há muitos perigos que esperam por você em sua jornada, incluindo campos de lava, fossas, etc.",
+  "ano": 1987,
+  "generos": [
+    "Jogos de RPG"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Spelunker II - Yuusha e no Chousen (Jaoan) hack.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1915,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "307e7ec173e48ed738cb2f911fe25ab0",
+  "_ssMd5_logo": "be9e36d8bd4da7fccd020bc35b9440e2",
+  "_ssMd5_banner": "ba799d7c7dba4f2910345a1c393174b4",
+  "_ssMd5_previa": "52933579f8427aca4540bb18b9f26adb",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "c61de1ad0ef85048cf04307a47936c4f",
+  "_ssMd5_caixa3d": "8acabd2fd5a33f590cfc7ac0893c8bda"
 }

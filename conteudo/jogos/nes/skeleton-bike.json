@@ -1,10 +1,33 @@
 {
-  "nome": "Skeleton Bike",
+  "nome": "Excitebike",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Skeleton%20Bike%20(Excitebike%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--excitebike--capa-cd0f44.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--excitebike--banner-8ab9a3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--excitebike--logo-8c0156.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--excitebike--previa-422ed5.png",
+  "descricao": "Corra sozinho contra o relógio ou compita com outros pilotos de motocross em 5 pistas cheias de longas retas, grandes saltos e obstáculos para vencer o campeonato Excitebike.\r\n\r\nCrie suas próprias pistas, colocando saltos e obstáculos de todos os tamanhos e formas diferentes na pista e escolhendo quantas voltas cada corrida terá, depois corra contra o relógio ou outros pilotos para ver como sua pista se sai na competição.",
+  "ano": 1985,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Skeleton Bike (Excitebike Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1371,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_logo": "8c01560279dd6a4880bf90a2bd080a44",
+  "_ssMd5_capa": "cd0f44cde6d749945aae1db4914c6ec4",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_previa": "422ed50d8f182078631f895bc2de87b2",
+  "_ssMd5_cartucho": "5e5402e0cd5fd47efb4f8a97f5e9c49b",
+  "_ssMd5_banner": "8ab9a3a157dd43a4ee66d5343f872d43",
+  "_ssMd5_caixa3d": "916f0db43681890b0b293178a739cb0c"
 }

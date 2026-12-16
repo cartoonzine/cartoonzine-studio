@@ -1,10 +1,33 @@
 {
-  "nome": "Son Son",
+  "nome": "Sonson",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Son%20Son%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sonson--capa-c562a0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sonson--banner-eeb17a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sonson--logo-681685.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sonson--previa-a20298.png",
+  "descricao": "Neste jogo, você desempenha o papel de Son Son ou Ton Ton enquanto tenta resgatar seus três amigos das garras de um bandido aleatório que os sequestrou bem na sua frente. Este jogo é uma aventura de rolagem lateral, onde o campo de jogo avança automaticamente e a tela é dividida em seis andares diferentes, todos preenchidos por inimigos ou obstáculos que o matarão se você os tocar; mas Son Son e Ton Ton atacam seus inimigos disparando pequenas balas contra eles com suas armas (uma bengala mágica e um forcado, respectivamente). O ataque deles também pode parar muitos projéteis inimigos! O personagem escolhido deve pular de um andar para o outro, evitando caçadores, morcegos, peixes, estátuas, insetos, moedas de caveira e bombardeiros loucos! À medida que avança, você pode pegar vários itens alimentares para aumentar sua pontuação. Limpar a tela dos inimigos também lhe renderá vários bônus pesados.",
+  "ano": 1986,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Son Son (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1811,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "c562a06dc08edd3d7875f7dae877a37b",
+  "_ssMd5_logo": "681685ca9491b0dccd058e5e72c473ce",
+  "_ssMd5_previa": "a202980cc77dffbe6fe9a2ea32a10c1c",
+  "_ssMd5_banner": "eeb17ae26faeb83de4dd4bae5a3b0017",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "ff218bea4b572e9716d6744b8dc440af",
+  "_ssMd5_caixa3d": "dc75e0f46dfecd02df87bbb4ca893443"
 }

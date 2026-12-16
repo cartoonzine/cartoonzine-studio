@@ -4,8 +4,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Skull%20%26%20Crossbones%20(USA)%20(Unl).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Skull%20%26%20Crossbones%20(USA)%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--skull-e-crossbones--capa-4d6e11.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--skull-e-crossbones--banner-ee6958.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--skull-e-crossbones--logo-6edd94.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--skull-e-crossbones--previa-dd43fb.png",
+  "descricao": "Skull & Crossbones é um NES não licenciado da Tengen, a marca Atari focada em jogos de computador e console. É inspirado no jogo de arcade Skull & Crossbones, mas a jogabilidade é diferente.\r\nPirate One Eye deve lutar contra piratas, ninjas e mortos-vivos em 6 níveis para resgatar uma princesa e roubar os poderes de um mago.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Tiro com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Skull & Crossbones (USA) (Unl).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18755,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_logo": "6edd94ef3285ed6c4cc939616e917073",
+  "_ssMd5_capa": "4d6e115de15c7c9a88c2c4000ca4982c",
+  "_ssMd5_banner": "ee6958cb2f40ada670cbebc9d988cca6",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_previa": "dd43fb19ba2ec51f6ddcb78ec99b6595",
+  "_ssMd5_cartucho": "83c64af7dcf2cfa9e2e08aa8121c6783",
+  "_ssMd5_caixa3d": "21f28e6b9e87678256e49c99850bb000"
 }

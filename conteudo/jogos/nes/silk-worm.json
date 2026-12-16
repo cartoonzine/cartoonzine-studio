@@ -1,13 +1,37 @@
 {
-  "nome": "Silk Worm",
+  "nome": "Silkworm",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Silk%20Worm%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Best%20Shoot%20'em%20Ups%20-%20Retro-Sanctuary.com/Silk%20Worm%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Silk%20Worm%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Silk%20Worm%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--silkworm--capa-ee5892.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--silkworm--banner-6b31d7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--silkworm--logo-6820a3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--silkworm--previa-5743ee.png",
+  "descricao": "Silkworm é um clássico jogo de tiro com rolagem horizontal baseado no jogo de arcade Tecmo de 1988. A principal diferença entre este jogo e muitos outros jogos de rolagem lateral é que você precisa estar em terra e no ar.\r\n\r\nO jogador 1 jogaria como um helicóptero, mas se um segundo jogador ingressasse no jogo, jogaria como um jipe. Ambos os jogadores teriam que se proteger, assim como a si mesmos. Após um certo número de mortes, um helicóptero &quot;ganso&quot; se formaria na tela. Se os jogadores conseguissem destruí-lo, eles receberiam um poder de armas. Isso continuaria durante todo o jogo (um &quot;ganso&quot; poderia aparecer mesmo no final do nível do vilão!).",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Silk Worm (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1735,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "ee5892e1335fe9fdc4b2a297a19fcdd5",
+  "_ssMd5_logo": "6820a34e9eebb0bd2b7ac6463aa4327f",
+  "_ssMd5_previa": "5743ee55c898578380512cef1d6730df",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "6b31d731b6c3b2577fe90e453a4d7431",
+  "_ssMd5_cartucho": "edf7cc587aad71f2b0138594635952c9",
+  "_ssMd5_caixa3d": "cfe780f35e3f6e9051b702a918984a56"
 }

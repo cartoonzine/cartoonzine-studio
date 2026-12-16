@@ -1,10 +1,34 @@
 {
-  "nome": "Senjou no Ookami",
+  "nome": "Commando",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Senjou%20no%20Ookami%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--commando--capa-207366.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--commando--banner-2106c0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--commando--logo-f9559c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--commando--previa-17732f.png",
+  "descricao": "Vários níveis aguardam seu comando super resistente nesta conversão de arcade. Armado com apenas um rifle padrão e algumas granadas, você deve enfrentar hordas de nazistas. Alguns estão vagando ao ar livre, enquanto outros escolheram esconderijos, dos quais você deve se aproximar de certos ângulos. Árvores, rios e pontes criam um terreno variado como combate e devem ser incorporados ao seu pensamento. Granadas extras podem ser coletadas e serão definitivamente necessárias, pois permitem matar a distância da forma e evitar alguns tiros inimigos.",
+  "ano": 1986,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Senjou no Ookami (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1493,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "20736656661b33e28852fd629e19fdd0",
+  "_ssMd5_logo": "f9559cc49df0ea22c79a6a4d4677d5ba",
+  "_ssMd5_previa": "17732fd2d17b8a2d224dd3d9c2b22e49",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "1e509e3efed9861b3fbdeb80f5f69b8c",
+  "_ssMd5_banner": "2106c0b434f50ba419f6c9dd391f1130",
+  "_ssMd5_caixa3d": "6671d716021e98bd5ed7e13701b13f05"
 }

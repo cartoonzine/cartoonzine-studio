@@ -1,10 +1,35 @@
 {
-  "nome": "SD Gundam - Gachapon Senshi 2.1 pr3",
+  "nome": "Sd Gundam - Gachapon Senshi 2 - Capsule Senki",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/SD%20Gundam%20-%20Gachapon%20Senshi%202.1%20pr3%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sd-gundam-gachapon-senshi-2-capsule-senki--capa-89b89a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sd-gundam-gachapon-senshi-2-capsule-senki--banner-6d199a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sd-gundam-gachapon-senshi-2-capsule-senki--logo-7ac2a9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sd-gundam-gachapon-senshi-2-capsule-senki--previa-d95578.png",
+  "descricao": "Este jogo é o segundo de uma série de jogos de estratégia para o Famicom baseado em Gundam. Seu objetivo é liderar seu exército de mechs para derrotar seus inimigos e conquistar terras. Desta vez, até 12 unidades podem se mover em um turno. Além disso, até sete fatores ocupados",
+  "ano": 1989,
+  "generos": [
+    "Estratégia",
+    "Jogos de RPG",
+    "RPG de Ação"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "SD Gundam - Gachapon Senshi 2.1 pr3 (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 71504,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "89b89a59848d37feaf78caf348d16ca1",
+  "_ssMd5_logo": "7ac2a9e38bf4a52763efef152f943273",
+  "_ssMd5_banner": "6d199a0933bf750c163cfc5a887b1f04",
+  "_ssMd5_previa": "d95578f2372db4fcc4c8512e2618c602",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "11029e94c62b19f907daff5da5997819",
+  "_ssMd5_caixa3d": "4f0c969fc8f2b9e4a43e200196a4790f"
 }

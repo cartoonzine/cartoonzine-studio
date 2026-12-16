@@ -1,11 +1,34 @@
 {
-  "nome": "Star Trek - 25th Anniversary",
+  "nome": "Star Trek : 25th Anniversary",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Star%20Trek%20-%2025th%20Anniversary%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Star%20Trek%20-%2025th%20Anniversary%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-trek-25th-anniversary--capa-68354b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-trek-25th-anniversary--banner-bb2073.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-trek-25th-anniversary--logo-d46d56.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-trek-25th-anniversary--previa-25bd24.png",
+  "descricao": "A empresa naval está em uma missão de 5 anos: explorar novos mundos estranhos, procurar novas vidas e novas civilizações, ousadamente ir aonde nenhum homem foi antes. Enquanto a Enterprise está investigando estranhos distúrbios gravitacionais, ela é arrastada para um buraco dimensional e acaba em um espaço desconhecido com motores de dobra quebrados. Agora, o capitão Kirk e sua tripulação devem tentar consertar o navio e encontrar um caminho de casa.",
+  "ano": 1992,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Star Trek - 25th Anniversary (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1592,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "68354bcec50b80bd59386af337fd761a",
+  "_ssMd5_logo": "d46d56b9b83590b84a0641a252ae1584",
+  "_ssMd5_banner": "bb207332e410f46b15c03b829ff3face",
+  "_ssMd5_previa": "25bd24f383a49ecb3d60242d8daabce1",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "4a267dd3a95dda3cff4fe07fa91c20b1",
+  "_ssMd5_caixa3d": "2c391e8a33ad087a34a7c482dcb44507"
 }

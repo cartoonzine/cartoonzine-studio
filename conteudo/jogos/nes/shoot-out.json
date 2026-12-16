@@ -3,8 +3,22 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Shoot%20Out%20(Duck%20Hunt%20Hack).nes"
   ],
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shoot-out--banner-933707.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shoot-out--logo-9d97f1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shoot-out--previa-a59e35.png",
   "versao": "Hack",
   "console": "nes",
+  "fundoImagem": "banner",
   "_romArquivo": "Shoot Out (Duck Hunt Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 121413,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssVideoEm": "2026-12-16",
+  "_ssMd5_logo": "9d97f1cf81a9327e1fc146059236b557",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "933707d91a7440bc6277d652119cb88a",
+  "_ssMd5_previa": "a59e35c92a5b4a545b90f5f86adf32ab"
 }

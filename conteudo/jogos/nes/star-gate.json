@@ -1,10 +1,34 @@
 {
-  "nome": "Star Gate",
+  "nome": "Defender II",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20HAL/Star%20Gate%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--defender-ii--capa-725b73.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--defender-ii--banner-96ab25.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--defender-ii--logo-65f967.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--defender-ii--previa-46a7eb.png",
+  "descricao": "Esta sequência adiciona novas naves inimigas à frota alienígena, como bombeiros, Yllabian Space Guppies (observe que Yllabian é baseado em &quot;Yllab&quot;, a palavra &quot;Bally&quot; soletrada para trás, uma cutucada amigável no então concorrente da Williams, Bally Midway), Dínamos e zumbidos espaciais. O navio Defender agora está equipado com um dispositivo de camuflagem Inviso, que torna o navio invulnerável quando ativado, mas tem uma carga limitada. Um portal estelar transportará a nave para qualquer humanóide com problemas. Agora existem dois estágios especiais, o Firebomber Showdown e o Yllabian Dogfight, que ocorrem a cada quinta e décima onda. Como no primeiro jogo, se todos os humanos forem capturados, o planeta explode e transforma todos os pousadores em mutantes.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Star Gate (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1262,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "725b73cd53e595f3bf1ed618902999bf",
+  "_ssMd5_logo": "65f9672e5298197399da2f89f599975a",
+  "_ssMd5_previa": "46a7eb11d6891d77cf9d311ad25588eb",
+  "_ssMd5_banner": "96ab2576db005ccadbb3e952f84e691c",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "81a4908eba07d7096c477a6909cd02bf",
+  "_ssMd5_caixa3d": "dd9dc9a81c8085c34f641f0910d024f4"
 }

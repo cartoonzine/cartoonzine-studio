@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Sega/Shinobi%20(USA)%20(Unl).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shinobi--capa-8939f0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shinobi--banner-896bc4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shinobi--logo-821130.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shinobi--previa-35fa98.png",
+  "descricao": "Você controla um ninja, Shinobi, que deve lutar por cada nível em busca de reféns que devem ser resgatados. Você tem shurikens, chutes e socos para se defender. Bem como a poderosa magia ninja que pode limpar a tela dos inimigos de uma só vez.\r\n\r\nCada nível é dividido em cenas menores e os reféns são guardados por grandes caras que jogam espadas. Cuidado com os capangas e ninjas inimigos armados.\r\n\r\nAtingir o final de cada nível, você estará lutando com um chefe. Estes variam de gigantes de 8 pés a helicópteros.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Shinobi (USA) (Unl).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1367,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "8939f0d9f5b2f71108390f0e3d58c64b",
+  "_ssMd5_logo": "8211300affecaaaaf58c904a677a32a4",
+  "_ssMd5_previa": "35fa989ac0acf9055e7096a3d4bb33dd",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "896bc4aa3e4f7e83c7659aa5ab521cf0",
+  "_ssMd5_cartucho": "2843ad22520dbf58ffc65b1cfaedbb09",
+  "_ssMd5_caixa3d": "69f97d7842a01ddb89bf857009372a30"
 }

@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Samurai%20Sword%20(Japan)%20%5Bb%5D.fds",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Samurai%20Sword%20(Japan)%20%5Bb%5D%5Bt-Eng%5D.fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--samurai-sword--capa-64c9b0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--samurai-sword--banner-140772.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--samurai-sword--logo-5bda62.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--samurai-sword--previa-abf2f7.png",
+  "descricao": "Samurai Sword is an adventure game developed and published by Capcom for the Famicom Disk System in Japan towards the end of 1988. The player is an unnamed hero who is promptly defeated by the game's antangonist Soron and whisked away before the moment of his demise in order to find a way to counter Soron's considerable magical might.\r\n\r\nWhile the game may resemble an RPG at first, it is actually a traditional Famicom adventure game, similar to Portopia Renzoku Satsujin Jiken or Princess Tomato in the Salad Kingdom. The player can select from a set of commands for the hero to follow such as looking around, talking to NPCs, picking up items and so on. While there are battles, they can only be resolved by finding the right command (often the right spell) rather than the standard RPG method of exchanging blows governed by various statistics.",
+  "ano": 1988,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Samurai Sword (Japan) [b].fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 88243,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "64c9b0427f2cac682c5df1c0e6dc225d",
+  "_ssMd5_logo": "5bda62ba33c2c8fcea7ab1dd6f076ef8",
+  "_ssMd5_banner": "1407726cada65072e260706ab4e71d7f",
+  "_ssMd5_previa": "abf2f7f24ae9de326783c1fe701a5bd2",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "bc2bb54ee6214a48623aecc32e8dd438",
+  "_ssMd5_caixa3d": "dd17daaae76e64396ceabc528e9ce47f"
 }

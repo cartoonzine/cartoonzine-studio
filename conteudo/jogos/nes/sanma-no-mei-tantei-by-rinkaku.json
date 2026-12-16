@@ -1,10 +1,33 @@
 {
-  "nome": "Sanma no Mei Tantei by Rinkaku",
+  "nome": "Sanma No Meitantei",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Sanma%20no%20Mei%20Tantei%20by%20Rinkaku%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sanma-no-meitantei--capa-d91fcf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sanma-no-meitantei--banner-2f1e79.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sanma-no-meitantei--logo-ba9c8f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--sanma-no-meitantei--previa-ac36aa.png",
+  "descricao": "Sanma no Meitantei lit. &quot;Great Detective Sanma&quot;) é um jogo de aventura e mistério de assassinato desenvolvido e publicado pela Namco para a Famicom em 1987. Na linha de Portopia Renzoku Satsujin Jiken, o jogador deve visitar vários locais associados à vítima de assassinato, para descobrir pistas que irão abra mais locais para encontrar mais pistas até que, finalmente, a identidade do assassino possa ser confirmada. O jogo é jogado inteiramente em japonês e nunca foi traduzido para o inglês. O resumo da história é que enquanto o presidente Yoshimoto dava uma festa em sua villa, Katsura Buntin foi encontrada morta no cofre. Além disso, o diamante &quot;Estrela da África&quot; ​​que foi roubado do cofre. Como assistente do detetive Sanma Akashiya, você deve ajudá-lo a determinar os autores do incidente. O jogo apresenta um minijogo que é uma paródia de Galaxian e contém efeitos sonoros de outros sucessos da Namco, como Dig Dug e Xevious",
+  "ano": 1987,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Sanma no Mei Tantei by Rinkaku (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 71496,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "d91fcfef84f814db69a1672a69148d12",
+  "_ssMd5_logo": "ba9c8f280f37ca80e8d4fcc76a6722d6",
+  "_ssMd5_previa": "ac36aada3df5f9761ba9d239ae8c4941",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "2f1e79e13762578cf2d72ae5623e3565",
+  "_ssMd5_cartucho": "38cb99461fc68289c0fee4687852a1e4",
+  "_ssMd5_caixa3d": "98704272debe88f5cbd84299b5b2a3b1"
 }

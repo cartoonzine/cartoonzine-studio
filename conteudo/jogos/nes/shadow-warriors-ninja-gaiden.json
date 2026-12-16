@@ -1,10 +1,33 @@
 {
-  "nome": "Shadow Warriors - Ninja Gaiden",
+  "nome": "Ninja Gaiden",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Shadow%20Warriors%20-%20Ninja%20Gaiden%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-gaiden--capa-206967.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-gaiden--banner-971d37.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-gaiden--logo-c5b696.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--ninja-gaiden--previa-13c80d.png",
+  "descricao": "Ninja Gaiden começa com uma animação cinematográfica em que 2 ninjas duelam até a morte; um desce. É revelado que o ninja condenado é o pai de Ryu Hayabusa. Quando Ryu fica sabendo disso, ele embarca em uma missão para descobrir quem matou seu pai e por quê. Esta busca o leva para a América para encontrar um arqueólogo com quem o pai de Ryu estava trabalhando. A partir daí, Ryu se envolve em uma conspiração maléfica e sobrenatural envolvendo um vilão chamado Jaquio, que tem planos de usar um antigo castelo e algumas relíquias para desencadear um terrível mal sobre o mundo.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Shadow Warriors - Ninja Gaiden (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18922,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "206967475f9aac6a1d0c349615262507",
+  "_ssMd5_logo": "c5b696d3d02c8ecc350b43ed0a1a9684",
+  "_ssMd5_previa": "13c80d80281692174ed131472047f2fa",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "971d375eb180dd2beeb7db0cd4a65ce4",
+  "_ssMd5_cartucho": "35c8635d9ff19a1570a1ce00ece414e0",
+  "_ssMd5_caixa3d": "1ccb36d08f7aa76554557d1135ac5928"
 }

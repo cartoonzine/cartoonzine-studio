@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Light%20Gun%20Zapper/Shooting%20Range%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shooting-range--capa-62ec53.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shooting-range--banner-551b6e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shooting-range--logo-1f4826.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shooting-range--previa-a45acf.png",
+  "descricao": "O objetivo é gravar os discos na tela para que você possa adquirir pontos suficientes para passar a pontuação do ponto de limpeza daquele estágio específico sem que seu tempo ou energia se esgote. Você pode escolher entre diferentes níveis de dificuldade. Eles afetam o tempo que você tem para concluir as etapas. Para o nível de dificuldade 1, você ganha 300 horas de jogo, o nível de dificuldade 2 fornece 250 e o terceiro nível de dificuldade apenas 200.\r\nOs itens que você pode atirar durante o jogo incluem uma ampulheta que aumenta o tempo em 50, um E que oferece 100 pontos + 1 barra de energia, um E em um quadrado branco que oferece 100 pontos + 2 barras de energia, um E reverso que fornece 1 Barra de energia e símbolo C ou W, ambos com apenas 100 pontos cada. Cada disco que você dispara acima de um inimigo vale entre 100-500 pontos.",
+  "ano": 1989,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Shooting Range (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18860,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "62ec53948ce00451e4de47b46371cf86",
+  "_ssMd5_logo": "1f4826844c0724b0b6a7788b3bb4b6b2",
+  "_ssMd5_banner": "551b6e3465b632d5c8f7a02737021dd1",
+  "_ssMd5_previa": "a45acfb1117d4bd7e0f3f753f7cc4ed0",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "71696ebab92bd6679b910fdf5a759480",
+  "_ssMd5_caixa3d": "94924b2cb3ab7c93e9f9d8faf573e2b6"
 }

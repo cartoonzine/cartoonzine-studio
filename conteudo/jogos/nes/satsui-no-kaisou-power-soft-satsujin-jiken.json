@@ -1,10 +1,33 @@
 {
-  "nome": "Satsui no Kaisou - Power Soft Satsujin Jiken",
+  "nome": "Satsui No Kaisou - Soft House Renzoku Satsujin Jiken",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20HAL/Satsui%20no%20Kaisou%20-%20Power%20Soft%20Satsujin%20Jiken%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--satsui-no-kaisou-soft-house-renzoku-satsujin-jiken--capa-fe0371.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--satsui-no-kaisou-soft-house-renzoku-satsujin-jiken--banner-e887de.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--satsui-no-kaisou-soft-house-renzoku-satsujin-jiken--logo-4b9307.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--satsui-no-kaisou-soft-house-renzoku-satsujin-jiken--previa-31b937.png",
+  "descricao": "Satsui no Kaisou: Soft House Renzoku Satsujin Jiken is a menu-based adventure game by Hyperware in which the player is a young man attempting to solve the murder of a successful software developer. Like in many Famicom adventure games, the player can gather clues by examining sites of interest, talking to various people and keeping track of the information they've gathered. As the case continues, more people working for the titular game company start dying and the player is given more murders to solve. Time is an important factor in the game as talking to right people and being in the right places at the right moments will prove instrumental towards solving the mystery. The President of the game company only gives the protagonist three days to solve the case before they get the police involved, giving the player a strict deadline. The game's writer will introduce himself just before the player is asked to identify the culprit, and provide the game's final opportunity to save. The game also has multiple endings, depending on what the player does after the murderer has been identified.",
+  "ano": 1988,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Satsui no Kaisou - Power Soft Satsujin Jiken (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 88635,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "fe0371776ca64de2553cbe02d1f4ad9c",
+  "_ssMd5_logo": "4b9307cfa4cb34dc614e29483e907386",
+  "_ssMd5_banner": "e887deb41dda434c94f078cfb51a2a33",
+  "_ssMd5_previa": "31b937b795911c8804ccb5a3f59e839a",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "63cece974267dd643af21387f7e74f5e",
+  "_ssMd5_caixa3d": "91e77dde5bdafbb2f6f228e68a614f42"
 }

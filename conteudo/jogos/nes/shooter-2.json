@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Shooter%202%20(Hogan's%20Alley%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shooter-2--capa-bfe015.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shooter-2--banner-c48b71.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shooter-2--logo-2d68ff.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--shooter-2--previa-1bd7c5.jpg",
+  "descricao": "PixelJunk Shooter 2 is a shooter available on the PSN for the Playstation 3. As in the first game, you still control an exploration ship that travels through underground levels to find lost survivors. To progress, you must exploit the environment and play with the properties of the different materials present, whether liquid or solid. This second opus also introduces new threats such as acid jets and darkness.",
+  "ano": 2011,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Shooter 2 (Hogan's Alley Hack).nes",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 26623,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "bfe015694edaa15ab172d32467860a76",
+  "_ssMd5_logo": "2d68ff0352daa910d26b28f2eef316ac",
+  "_ssMd5_banner": "c48b71a78778afde2c61d5fa6049b656",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_previa": "1bd7c5523a21de0e3ac416614187ab63",
+  "_ssMd5_caixa3d": "0d437f3c55526afdb0c3b8a08f2d925b",
+  "_ssMd5_cartucho": "dbef32e1f83fee397533b46d499aed62"
 }
