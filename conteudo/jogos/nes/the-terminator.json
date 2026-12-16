@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Terminator%2C%20The%20(USA%2C%20Europe).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Terminator%2C%20The%20(USA%2C%20Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-terminator--capa-782d9b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-terminator--banner-01912b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-terminator--logo-a21f04.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-terminator--previa-073897.png",
+  "descricao": "Bem como no filme, você assume o papel de Kyle Reese, um futuro viajante que retorna a L.A. para proteger a vida de Sarah Conner - a bela mulher que possui a chave para a sobrevivência da raça humana. Sua missão: ultrapassar e ser mais esperto que uma máquina assassina brutal conhecida como Terminator. Ele é gordo, é mau e é praticamente imparável - espero que você seja mais inteligente! O jogo possui 10 níveis principais baseados no mundo do filme.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Terminator, The (USA, Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18894,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "782d9bb8bbe5d84ae6c6a4b1563a9771",
+  "_ssMd5_logo": "a21f04639e8a0ab817bc444b6a1520b9",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "01912b2cee14350a623a34e8e2027810",
+  "_ssMd5_previa": "073897ae043226a2332f145638818c42",
+  "_ssMd5_cartucho": "0737af0b6a3d700c39e69e61fa6c6347",
+  "_ssMd5_caixa3d": "c837ca09b22bfefcf03b2ce5bb3c25f0"
 }

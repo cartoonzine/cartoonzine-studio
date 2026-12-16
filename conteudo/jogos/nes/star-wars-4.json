@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Star%20Wars%20(Battle%20City%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars--capa-2a1b68.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars--banner-5f9e8d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars--logo-7d1aa0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars--previa-341b36.png",
+  "descricao": "Somente as pessoas que fizeram o filme podem lhe trazer tanta ação e aventura ... Controle seus heróis favoritos de Star Wars - Luke Skywalker, Han Solo, Princesa Leia. Conte com a ajuda de Obi-Wan Kenobi, C-3PO e R2-D2. Enfrente e supere os bandidos intergalácticos - stormtroopers, jawas, banthas, caçadores de recompensas, dróides sinistros e muito mais. Explore os mundos espetaculares de Guerra nas Estrelas - do deserto de Tatooine ao espaçoporto de Mos Eisley até o interior da Estrela da Morte. E se você ficar muito, muito bom ... destrua a Estrela da Morte e salve a Aliança Rebelde de Darth Vader!",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Star Wars (Battle City Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1313,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "2a1b68bd1a1d594a65bba1228e74098f",
+  "_ssMd5_logo": "7d1aa0144b48b8deb42019ab643cd0f5",
+  "_ssMd5_previa": "341b367140119a47a6e5cfdc747c960f",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "5f9e8d286061d675318de4aef73cf1b1",
+  "_ssMd5_cartucho": "4042afb989d465dfa359f07f48fb3bc9",
+  "_ssMd5_caixa3d": "d9984c060c8f8acba958e9d1bcc79d5f"
 }

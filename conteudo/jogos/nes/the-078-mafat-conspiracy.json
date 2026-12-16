@@ -1,10 +1,33 @@
 {
-  "nome": "The 078 Mafat Conspiracy",
+  "nome": "The Mafat Conspiracy",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/078%20Mafat%20Conspiracy%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-mafat-conspiracy--capa-7544c6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-mafat-conspiracy--banner-18df5f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-mafat-conspiracy--logo-4d262e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-mafat-conspiracy--previa-479a9e.png",
+  "descricao": "Você joga como Golgo 13, também conhecido como Duke Togo, atirador de elite e assassino. Baseado em um personagem de várias histórias em quadrinhos de mangá, Golgo é um homem de negócios no final de uma arma. Preso no mundo da espionagem entre grupos como o FBI e a CIA, Golgo está constantemente em perigo mortal, e uma arma letal por si só.\r\n\r\nThe Mafat Conspiracy é a sequencia do jogo Top Secret Episode do NES. Neste capítulo, Golgo deve rastrear um satélite ausente do sistema de defesa a laser SDI, além de resgatar um cientista de ponta e impedir aqueles que usariam o satélite para chantagem e terror nas nações do mundo.\r\n\r\nEnquanto Golgo está ao ar livre, o jogo é uma brincadeira de rolagem lateral onde o jogador pode disparar e pular. Isso muda quando Golgo entra em um prédio, quando o jogo muda para um labirinto em 3D em primeira pessoa. Navegando pelos soldados passados ​​e entre os andares, Golgo coleta várias pistas para avançar no enredo. Há também uma sequência de direção e várias seqüências de atiradores, nas quais é necessária uma mira de precisão.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "078 Mafat Conspiracy, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1764,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "7544c6ae71323d891aca7f1591a503e9",
+  "_ssMd5_logo": "4d262ea7442c08eb894f5c87d609e089",
+  "_ssMd5_previa": "479a9e0b511e0eb3be3a3630a53d8ee3",
+  "_ssMd5_banner": "18df5f0bd3d1742be4afcb24958fd88a",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "d94763859bc9198f0ba103a6f2809e6d",
+  "_ssMd5_caixa3d": "0fcb10e602d58895d4bbaa304d759fae"
 }

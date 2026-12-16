@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20K/Krion%20Conquest%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-krion-conquest--capa-6bdfc6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-krion-conquest--banner-f49b85.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-krion-conquest--logo-9e9ee0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-krion-conquest--previa-611607.png",
+  "descricao": "O Império Krion escolheu o ano de 1999 para realizar uma invasão do Planeta terra. As defesas do planeta não eram páreo para os invasores de robôs alienígenas. Felizmente, uma bruxa chamada Francesca se encarregou de libertar sozinha a humanidade desse flagelo.\n\nA jogabilidade e o estilo artístico são fortemente influenciados pelos jogos NES Mega Man (alguns afirmam que os elementos são &quot;emprestados&quot; ou &quot;roubados&quot;, de fato). O jogo é um scroller lateral no qual a heroína pode exercer uma variedade de diferentes capacidades ofensivas (todas disponíveis desde o início do jogo), selecionáveis através de uma sub-tela em sua busca para eliminar onda após onda de invasores de robôs nos quatro níveis. Você também tem uma vassoura de alcance limitado à sua disposição para atravessar abismos e coisas do gênero.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Krion Conquest, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1784,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "6bdfc651439ee53dead760987bbca21e",
+  "_ssMd5_logo": "9e9ee039f11337116c77238e4e318920",
+  "_ssMd5_banner": "f49b85a2f991f717cc88c6dfea13d71f",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_previa": "6116075fc5685f0ece7cd93f05a2d770",
+  "_ssMd5_cartucho": "a6cb6d4b32f2374e9e5aeaa48f3fcea3",
+  "_ssMd5_caixa3d": "7d79c3e2b1fd383ff66ce9b307562a83"
 }

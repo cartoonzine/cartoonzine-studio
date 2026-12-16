@@ -1,10 +1,33 @@
 {
-  "nome": "The Legend of Prince Valiant",
+  "nome": "Legend Of Prince Valiant, The",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20L/Legend%20of%20Prince%20Valiant%2C%20The%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--legend-of-prince-valiant-the--capa-2b64eb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--legend-of-prince-valiant-the--banner-b35285.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--legend-of-prince-valiant-the--logo-1fe7e1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--legend-of-prince-valiant-the--previa-8864c0.png",
+  "descricao": "The Legend of Prince Valiant é um jogo de ação com rolagem lateral no qual o jogador assume o papel de Prince Valiant. O jogo é licenciado da série de televisão de mesmo nome, que por sua vez é baseada em uma série de quadrinhos mais antiga.\r\n\r\nComo Valiant, o jogador deve encontrar Camelot e ir em uma missão para o rei Arthur se tornar um cavaleiro.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Legend of Prince Valiant, The (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1375,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "2b64eb8be8162dd0818978ce403dfc45",
+  "_ssMd5_logo": "1fe7e1726898e1ea204cbb715e37284b",
+  "_ssMd5_previa": "8864c059fcce774c18fb836ec5badf7f",
+  "_ssMd5_banner": "b35285a34651ae9f60f3ada5eb375f5f",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "3c34b49db0101bebea80759737db59ab",
+  "_ssMd5_caixa3d": "9e8e066491276d132df4c1fc57f8c8a6"
 }

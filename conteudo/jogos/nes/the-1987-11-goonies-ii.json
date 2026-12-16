@@ -1,10 +1,34 @@
 {
-  "nome": "The 1987-11 Goonies II",
+  "nome": "The Goonies II",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201987/1987-11%20Goonies%20II%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-goonies-ii--capa-c9e948.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-goonies-ii--banner-4534fd.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-goonies-ii--logo-7409af.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-goonies-ii--previa-586a0b.png",
+  "descricao": "Filme lançado na década de 1980, um grupo de jovens formou uma gangue especial que se chamou &quot;The Goonies&quot;. A Nintendo aproveitou a popularidade do filme, lançando vários jogos com personagens e músicas, incluindo a música-tema de Cyndi Lauper. \r\n\r\nVocê joga com Mikie, um dos membros da gangue, cujo os amigos foram seqüestrados pela família Fratelli. Seus amigos e Annie devem ser resgatados, mas não vai ser fácil de esgueirar-se pelo esconderijo subterrâneo escuro e assustador, onde são mantidos. Você deve encontrar uma maneira de destruir seu computador principal e manter seus amigos vivos. \r\n\r\nMa Fratelli ou o primo louco Pipsqueak tentaram pará-lo! Ao iniciar o jogo, Mikie está armado apenas com um ioiô e a capacidade de saltar. À medida que o jogo avança, você encontrará um boomerang, uma arma de fogo, bombas, cocktails molotov e até mesmo um equipamento de mergulho para ajudá-lo. \r\n\r\nVocê vai lutar com cobras, aranhas, esqueletos, peixes comedores de homem, ao explorar um mundo enorme cheio de adegas, cavernas secretas e labirintos elaborados. Quando Mikie entra em uma sala, ele pode falar com o NPC e tentar encontrar itens escondidos,  e portas batendo nas paredes. Uma senha permite que você mantenha suas posses para o próximo jogo.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1987-11 Goonies II, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1437,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "c9e948d9bbeacefef8755acdae485ee0",
+  "_ssMd5_logo": "7409afcbb0b9e3f0f4b1dae32f1738d6",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "4534fd7ea1d390c76f4194fb60d2745d",
+  "_ssMd5_previa": "586a0bd7ed71e25794a3cc8f077d818a",
+  "_ssMd5_cartucho": "7785423e658203b2d7545ff9451d2df5",
+  "_ssMd5_caixa3d": "df3c8f35e08d6aa89b1616b3acbdb0cb"
 }

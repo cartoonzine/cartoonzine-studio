@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Three%20Stooges%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-three-stooges--capa-ce0285.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-three-stooges--banner-30ec86.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-three-stooges--logo-6c07d7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-three-stooges--previa-5f8596.png",
+  "descricao": "Estrelas da televisão e do cinema, e agora estrelas de seu próprio videogame. Junte-se a Moe, Larry e Curly (sem nenhuma ordem específica), que devem coletar US $ 5.000 para tentar salvar um orfanato e as crianças que vivem lá do malvado banqueiro, tudo isso enquanto mantém a torta longe de seus olhos. Apresentando designs de nível de plataforma baseados em cenas clássicas de Stooge de seus muitos episódios de TV e filmes e objetivos de nível revivendo muitas de suas travessuras, além de vozes Stooge originais e curiosidades de Stooge.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Three Stooges, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1942,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "ce028506bb03005e5888a2d37d197779",
+  "_ssMd5_logo": "6c07d7b4d00373dc8bb21568465af9d3",
+  "_ssMd5_banner": "30ec86cce3c2ad860f2b1cb80f0013c3",
+  "_ssMd5_previa": "5f859613bdd51b1c606f07e8ba9a796b",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "6f2b1fbe2c835456728d54a5745682cc",
+  "_ssMd5_caixa3d": "4259aa695f30e41ea47bf69d33eef6fe"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "The Quest of Ki",
+  "nome": "Ki No Bouken - The Quest Of Ki",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Quest%20of%20Ki%2C%20The%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ki-no-bouken-the-quest-of-ki--capa-dd1229.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ki-no-bouken-the-quest-of-ki--banner-977b2a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ki-no-bouken-the-quest-of-ki--logo-470be3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ki-no-bouken-the-quest-of-ki--previa-0fccb3.png",
+  "descricao": "O terceiro jogo da série Tower of Druaga é na verdade uma prequela do jogo original. Logo após o demônio Druaga roubar a haste de cristal azul, a deusa Ishtar envia a sacerdotisa Ki para recuperá-la, o jogador controla Ki até sua altura de 60 níveis de torre. Como no jogo original, ela deve encontrar a chave para sair de cada andar da torre em um tempo limitado. Mas ao contrário do original, este jogo é um jogo de plataforma, e o jogador controla um Ki desarmado que deve evitar as armadilhas da torre. Para voar alto, ela pode correr e pular, e ela continuará a subir enquanto o botão de pular for pressionado. Se ela bater no teto ao pular ou na parede quando estiver correndo, ela cairá no chão e ficará atordoada por um momento. Ki também encontrará baús com itens para ajudá-la (como correntes em níveis mais altos da torre ou asas que irão ajudá-la a controlá-lo), efeitos que durarão apenas até que ela deixe o solo onde os encontrou.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Quest of Ki, The (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18843,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "dd1229299dc879ace9d3237b6851030a",
+  "_ssMd5_logo": "470be35b791cb9bc15953bf5d88e04f5",
+  "_ssMd5_banner": "977b2a8d07f16d486d0442f24123f844",
+  "_ssMd5_previa": "0fccb31fc286d4a6c8bf3570674a44ac",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "84444ede6d7537c447eeb97624be90ce",
+  "_ssMd5_caixa3d": "1e0d2d9a8ae3d5563cf36025cba1d4f5"
 }

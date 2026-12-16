@@ -1,10 +1,34 @@
 {
-  "nome": "Super Mario USA",
+  "nome": "Super Mario Bros. 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Mario/Super%20Mario%20USA%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-mario-bros-2--capa-8eb8e3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-mario-bros-2--banner-5327fe.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-mario-bros-2--logo-d7daac.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--super-mario-bros-2--previa-736e7d.png",
+  "descricao": "Uma noite, Mario tem um sonho estranho, onde ele abre uma porta para outro mundo cheio de criaturas ainda mais estranhas e aterra então as de sua última aventura contra Bowser. Surpreendentemente, no dia seguinte, Mario, Luigi, Toad e a princesa tropeçam em uma caverna, o que leva ao mundo que estava no sonho de Mario.\r\n\r\nSubcon, a terra dos sonhos, está sob um feitiço maligno graças a Wart, então Mario e sua turma precisam salvar o dia. Novas criaturas para derrotar e muitas surpresas desagradáveis ​​aguardam.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Super Mario USA (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1248,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "8eb8e38826edacc140c36866fb5e269a",
+  "_ssMd5_logo": "d7daaced233bd0a9f0e8889b03fb961b",
+  "_ssMd5_previa": "736e7df0066fcca5d3b756f958e4d5bc",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "5327fe32fb6be4920222dbc472693ac2",
+  "_ssMd5_cartucho": "2821e59726d363ac7c743cc32f10697e",
+  "_ssMd5_caixa3d": "51b7cfd9fa2b187d57fbd849e9adfcf2"
 }

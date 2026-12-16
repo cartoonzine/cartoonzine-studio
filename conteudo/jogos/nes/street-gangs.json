@@ -1,10 +1,33 @@
 {
-  "nome": "Street Gangs",
+  "nome": "River City Ransom",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Street%20Gangs%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--river-city-ransom--capa-207bb5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--river-city-ransom--banner-3aa983.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--river-city-ransom--logo-0dfab1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--river-city-ransom--previa-9dacd1.png",
+  "descricao": "O malvado Slick sequestrou a namorada de Ryan e assumiu o ensino médio. O jogador é escalado como Ryan ou Alex (segundo jogador) e tem que lutar contra as gangues impiedosas de River City antes de confrontar Slick e libertar sua garota.\r\nRiver City Ransom é um beat-em-up similar ao Double Dragon. O jogador, ou jogadores, viajam pelos locais de River City, encontrando várias gangues ao longo do caminho. Os membros de gangues podem ser derrotados com socos e pontapés ou espancados com objetos espalhados. Após a sua derrota, os membros de gangues perdem dinheiro que Alex e Ryan podem gastar em shoppings para comprar itens que restauram a saúde e melhoram suas habilidades de combate. Os personagens principais têm estatísticas numéricas semelhantes a RPG que podem ser melhoradas dessa maneira, e também podem comprar livros para aprender manobras de combate. Para terminar o jogo, o (s) jogador (es) tem que encontrar e derrotar todos os chefes.",
+  "ano": 1990,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Street Gangs (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1329,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "207bb5cdc0d35781d99c1941ce4ac2cd",
+  "_ssMd5_logo": "0dfab12d69a838dcaaecb8477a391f5e",
+  "_ssMd5_previa": "9dacd1396960d8ccc7df570eeea8db2e",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "3aa9834df592c0cf440de25281c8ef0e",
+  "_ssMd5_cartucho": "a4a5df91b2cac7f90f8960381c8ec98e",
+  "_ssMd5_caixa3d": "309e6e1f9536e9acff6dfca5b36d99f3"
 }

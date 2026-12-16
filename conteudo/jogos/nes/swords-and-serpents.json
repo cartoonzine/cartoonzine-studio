@@ -7,8 +7,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Swords%20and%20Serpents%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%20Multitap%20(1-4%20Player)/Swords%20and%20Serpents%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--swords-and-serpents--capa-f541ac.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--swords-and-serpents--banner-bcf372.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--swords-and-serpents--logo-0630c6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--swords-and-serpents--previa-26578c.png",
+  "descricao": "Nas profundezas das masmorras havia os lendários tesouros de rubi. Muitas almas corajosas tentaram recuperá-las; tudo falhou. Mal sabiam o quão inúteis seriam suas missões - eles encontraram um destino horrível nas mãos de um horrível rei serpente. Seu grupo de campeões pode derrotar o dragão e reivindicar os tesouros de rubi? Ou você também será vencido?",
+  "ano": 1990,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Swords and Serpents (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1323,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "f541acbc1b1cca77c5b9b43f1b18fc2e",
+  "_ssMd5_logo": "0630c686409b40209e55e83e409a734f",
+  "_ssMd5_banner": "bcf37248cb3b099fc2a013a548538424",
+  "_ssMd5_previa": "26578c0116560b680a642bd1f6fa914f",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "4a7afbc60e1cb775be363ae3fb1693dd",
+  "_ssMd5_caixa3d": "ed1480f6a721deefa77c473a7d2d2efc"
 }

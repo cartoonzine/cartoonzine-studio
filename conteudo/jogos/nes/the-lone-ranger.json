@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Accesories%20%26%20Add-Ons/Light%20Gun%20Zapper/Lone%20Ranger%2C%20The%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Lone%20Ranger%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-lone-ranger--capa-f1239f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-lone-ranger--banner-9fd7b6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-lone-ranger--logo-575956.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-lone-ranger--previa-6d64d6.png",
+  "descricao": "The Lone Ranger é um jogo de ação inspirado em uma série de TV americana dos anos 1950. Neste jogo, você controla um vigilante mascarado, no Velho Oeste do século XIX, cujos companheiros foram assassinados por um malfeitor, Butch Cavendish, que também sequestrou o presidente do país. Cabe a você, sozinho, capturá-lo e entregá-lo às autoridades, após passar por 8 níveis repletos de inimigos, no tradicional estilo dos faroestes.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Lone Ranger, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1654,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "f1239f350e37e17de7acd0036a93272f",
+  "_ssMd5_logo": "57595664954d28dbf30dbb9ecd8147ed",
+  "_ssMd5_previa": "6d64d60434eda565ad4546ae89fc1df3",
+  "_ssMd5_banner": "9fd7b6eb6a85ceae39c00492fe68e5e9",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "fb8d6752fb6875c266118d5b6bfb918e",
+  "_ssMd5_caixa3d": "03828477c8c1c8be33890a6436fc18d7"
 }

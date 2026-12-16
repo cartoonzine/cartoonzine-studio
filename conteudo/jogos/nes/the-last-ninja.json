@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20L/Last%20Ninja%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-last-ninja--capa-11d97d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-last-ninja--banner-94ee39.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-last-ninja--logo-d79fd4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-last-ninja--previa-009887.png",
+  "descricao": "Em The Last Ninja você assume o papel de Armakuni, procurando Kusitoki em Manhattan . Através de seis estágios em 3D, você terá que usar suas habilidades de ninja como lutador e sábio para enfrentar seus inimigos e resolver os quebra-cabeças que impedem seu progresso. Você acumulará muitos tipos de armas e objetos ao longo do caminho, e seu uso pode diferir do óbvio. No final, você terá que mostrar a Kunitoki quem é o chefe de todos os séculos. Mostre a ele o que significa ser o último ninja.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Last Ninja, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 142052,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "11d97d639fec584a7a6840cd4dbb4f85",
+  "_ssMd5_logo": "d79fd453bfc3e92d41f7d315bc641b08",
+  "_ssMd5_previa": "009887bb9b0eb487e4df7da024962693",
+  "_ssMd5_banner": "94ee3968d529022687d417b05273c287",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "4e7e58e9ea2762e034bd748703b6926e",
+  "_ssMd5_caixa3d": "0d3e9ad72ef8ab46e2b6070023e6ba29"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "The Simpsons - Bartman Meets Radioactive Man",
+  "nome": "The Simpsons : Bartman Meets Radioactive Man",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Simpsons%2C%20The%20-%20Bartman%20Meets%20Radioactive%20Man%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bartman-meets-radioactive-man--capa-f42669.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bartman-meets-radioactive-man--banner-ccc5ce.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bartman-meets-radioactive-man--logo-8b4789.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bartman-meets-radioactive-man--previa-524776.png",
+  "descricao": "Bart Simpson está lendo os quadrinhos mais recentes sobre o Homem Radioativo, mas seu super-herói favorito não aparece nele. Quando ele está na última página, seu companheiro Fallout Boy aparece. Ele diz a Bart que ele é o único que pode salvar o Homem Radioativo que foi enviado para a Zona do Limbo, uma prisão misteriosa que gira em torno de um buraco negro. Bart se transforma em Bartman e ele tem que lutar contra três super-vilões para coletar os poderes perdidos do Homem Radioativo antes de enfrentar o cérebro Brain-O, o Magnífico.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Simpsons, The - Bartman Meets Radioactive Man (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1678,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "f426695ea6dcfedf1cfe872ff104797b",
+  "_ssMd5_logo": "8b4789686a59ffa56218023f3af71a45",
+  "_ssMd5_banner": "ccc5ced9f2b473195255fe89aaeac3b5",
+  "_ssMd5_previa": "524776545cfacb5a303c61c12e28a04f",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "69665e3f232be7b057d0bbbf63f00407",
+  "_ssMd5_caixa3d": "23f03918c025731a9d292be17fe242c0"
 }

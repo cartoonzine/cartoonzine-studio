@@ -1,10 +1,34 @@
 {
-  "nome": "Super C Hell",
+  "nome": "Super Contra X",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Super%20C%20Hell%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-contra-x--capa-b2e553.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-contra-x--banner-4d767f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-contra-x--logo-ffd461.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-contra-x--previa-8866b7.png",
+  "descricao": "Super Contra X é um hack baseado na série Contra, criada por Chengdu Tai Jing Da Dong Computer Co em algum momento dos anos 90.\nEste não é um clone completo de Contra ou de quaisquer jogos da série, mas tenta refazer o motor e usá-lo em níveis completamente diferentes. A maioria das armas desse jogo estão presentes, mas funcionam de forma diferente. A arma padrão é semelhante à original, mas, às vezes, pressionar o botão de disparo não dispara uma bala quando é devido a controles que não respondem. A metralhadora dispara mais devagar e não permite que você dispare enquanto pula. A arma espalhada só dispara em três direções e o laser é mais parecido com o de Contra 4, pois você pode disparar várias fotos na tela de uma vez e que as fotos não desaparecem quando você dispara repetidamente. Ocasionalmente, em certos pontos, o jogador pode morrer sem motivo. Muitos consideram o jogo incrivelmente difícil por causa de controles que não respondem.",
+  "ano": 1994,
+  "generos": [
+    "Tiro",
+    "Tiro / Run and Gun"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Super C Hell (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 124546,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "b2e553595b02f10e27a9af8ab9f03e8b",
+  "_ssMd5_logo": "ffd461a5beb67d1a1476c3e751c3a84f",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_previa": "8866b7460d4351b20d3acebd254e3171",
+  "_ssMd5_banner": "4d767f427e126611b16931556088ba71",
+  "_ssMd5_cartucho": "a0a6dec20176ec0fef2d4f021c0e651a",
+  "_ssMd5_caixa3d": "3e655ce11f987155c7de21b89c1dbb0d"
 }

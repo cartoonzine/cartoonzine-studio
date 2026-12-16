@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20U/Untouchables%2C%20The%20(USA)%20(Rev%202).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Untouchables%2C%20The%20(USA)%20(Rev%20B).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-untouchables--capa-56e391.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-untouchables--banner-02b338.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-untouchables--logo-faab3e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-untouchables--previa-2b8f15.png",
+  "descricao": "Enfrente a turba! As últimas seis excitantes sequências de ação colocam você no controle do esquadrão de elite de criminosos de Elliot Ness. Os tiroteios no beco, o ataque à fronteira, o confronto com a estação ferroviária e o busto de Warehouse, culminando no empolgante desfecho de um duelo no último piso enquanto você revive a existência de Ness em sua luta contra a retribuição de Capone! Os Intocáveis - viva uma lenda americana!",
+  "ano": 1991,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Untouchables, The (USA) (Rev 2).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18776,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "56e39152dc2a62ddee345ce9c3ca4753",
+  "_ssMd5_logo": "faab3efcdd6ffe261b78b8276ce6c211",
+  "_ssMd5_previa": "2b8f15dae3f15192540227f6cd3527da",
+  "_ssMd5_banner": "02b338ccd6e4792e30a2b377e9a3ea1d",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "2f9da9875d0df7216357096d47d4a5d3",
+  "_ssMd5_caixa3d": "8dcbae698ac3c6e61d3c97c355ed3ce9"
 }

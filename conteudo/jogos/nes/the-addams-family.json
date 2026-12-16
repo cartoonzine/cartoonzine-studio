@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Ocean/Addams%20Family%2C%20The%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Addams%20Family%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-addams-family--capa-bbca9f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-addams-family--banner-fb186d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-addams-family--logo-e0ee83.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-addams-family--previa-f7b595.png",
+  "descricao": "The Addams Family é um jogo de plataforma baseado no filme de mesmo nome. O jogador assume o papel de Gomez, que procura por seus familiares desaparecidos. Para encontrá-los, ele precisa explorar seis partes diferentes da mansão. A mecânica é simples: o jogador se move da esquerda para a direita enquanto salta e evita inimigos. Alguns deles podem ser derrotados pulando em suas cabeças.\r\n\r\nA principal diferença para as outras versões deste jogo é um design de nível único. Há também um medidor de vida que permite ser atingido com mais freqüência antes de morrer.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Addams Family, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1417,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "bbca9f189d84fdc9858b5a634e4bf423",
+  "_ssMd5_logo": "e0ee83f44cff1aa4b4a292f70cc7c3da",
+  "_ssMd5_banner": "fb186d88981ec488985eb030f0bac35d",
+  "_ssMd5_previa": "f7b59553cca5db1e7dd798ff7669a07d",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "dea51b38cd44e4c56729bf220e4b93ca",
+  "_ssMd5_caixa3d": "6adc0dc67bd12945fccd87f4ddb6e9db"
 }

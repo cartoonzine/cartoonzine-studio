@@ -3,8 +3,33 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Tetris%202%20%2B%20Bombliss%20(Japan)%20(Rev%201).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-2-bombliss--capa-b7e005.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-2-bombliss--banner-3fe182.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-2-bombliss--logo-8fede5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-2-bombliss--previa-0344c5.jpg",
+  "descricao": "Tetris 2 + BomBliss is one of the many versions of the famous soviet puzzle game. There are, naturally, two variations featured on this cartridge: regular Tetris with several modes, as well as a new game called BomBliss. Also included is a two-player battle version of regular Tetris.\n\nTetris mode includes three game types. First is A-Type, which is a standard endless mode that continually increases pace until the player loses. Next is B-Type, which is a race to 25 lines under increasingly tough conditions. Last is C-Type, which is similar to A-Type, but adds a continually-rising stack of garbage appearing from the bottom of the well.\n\nBomBliss is slightly different from regular Tetris. In each stage, the well is filled with a preset pattern of blocks and bombs. Completing a line will, unlike Tetris, not clear it. It will, however, activate any bombs within the completed line, which can then destroy the blocks. The goal is to clear the entire well of blocks.\n\nBomBliss also includes three different modes of play. Contest mode tasks the player with clearing out a preset field in as few blocks as possible; the top three scores for each stage are saved. Puzzle mode tasks the player with clearing a preset field with a preset sequence of pieces. Last, there is Construction mode, which allows the player to build their own puzzle stages.",
+  "ano": 1991,
+  "generos": [
+    "Quebra-cabeças",
+    "Estratégia",
+    "Quebra-cabeças / Queda"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Tetris 2 + Bombliss (Japan) (Rev 1).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 71545,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "b7e005d04ef37aafd54efb225a239fc0",
+  "_ssMd5_logo": "8fede5cfa6a4045e54397f791438f9ad",
+  "_ssMd5_banner": "3fe1820a1854ca40e34a73fa87834c5c",
+  "_ssMd5_previa": "0344c5848a4174507b8680b621bf0264",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "fc54fdc399139c3437c14831ed9e9d24",
+  "_ssMd5_caixa3d": "6d37e86cd1c0b0a74c072efa4e7d001c"
 }

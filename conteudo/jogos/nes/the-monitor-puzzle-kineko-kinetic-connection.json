@@ -1,10 +1,33 @@
 {
-  "nome": "The Monitor Puzzle Kineko - Kinetic Connection",
+  "nome": "Monitor Puzzle Kineko - Kinetic Connection",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20irem/Monitor%20Puzzle%20Kineko%2C%20The%20-%20Kinetic%20Connection%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--monitor-puzzle-kineko-kinetic-connection--capa-df86a5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--monitor-puzzle-kineko-kinetic-connection--banner-ff730d.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--monitor-puzzle-kineko-kinetic-connection--logo-9ac6ea.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--monitor-puzzle-kineko-kinetic-connection--previa-f0d15e.png",
+  "descricao": "A Disk Writer only release, The Monitor Puzzle Kinetic Connection - Kineco II is the sequel in which new puzzles are introduced. Like it's prequel the game challenges player to piece together ten images in a jigsaw puzzle like fashion. However, every piece is exactly the same size, and the images on the pieces move. Rather than using the shape of the edges to determine what pieces fit next to one another, you must use the animation on the pieces to determine their arrangement. When each puzzle begins, the pieces are also oriented randomly, so you may be required to flip them vertically or horizontally in order to complete the puzzle. There are 10 different animations, and you can choose between dividing the images into 16, 24, or 48 distinct pieces before attempting to solve the puzzle. Obviously, the fewer pieces, the easier it is to solve.",
+  "ano": 1986,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Monitor Puzzle Kineko, The - Kinetic Connection (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 88219,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "df86a5b9cefca38ce3f2f996f028d473",
+  "_ssMd5_logo": "9ac6eac7242c4043b87bc8f7c4f5b7e1",
+  "_ssMd5_banner": "ff730d4abb27f6928e2830ea49fd1e4a",
+  "_ssMd5_previa": "f0d15e9f245e141fe86b072dd34e5c3e",
+  "_ssMd5_cartucho": "eda99cd520bee5b244bafbf065e6ca78",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_caixa3d": "16f0665965042cc220d587faeaa78904"
 }

@@ -1,11 +1,34 @@
 {
-  "nome": "The Flintstones - The Rescue of Dino & Hoppy",
+  "nome": "The Flintstones : The Rescue of Dino & Hoppy",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20F/Flintstones%2C%20The%20-%20The%20Rescue%20of%20Dino%20%26%20Hoppy%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Taito/Flintstones%2C%20The%20-%20The%20Rescue%20of%20Dino%20%26%20Hoppy%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-flintstones-the-rescue-of-dino-e-hoppy--capa-5f462d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-flintstones-the-rescue-of-dino-e-hoppy--banner-81fb41.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-flintstones-the-rescue-of-dino-e-hoppy--logo-0a2f7c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-flintstones-the-rescue-of-dino-e-hoppy--previa-78504f.png",
+  "descricao": "Os Flintstones e os Rubbles estavam aproveitando um belo dia quando, de repente, alguém do futuro chamado Dr. Butler chegou e roubou seus animais de estimação, Dino e Hoppy! Butler planeja apresentar os animais de estimação em seu zoológico intergaláctico e, o que é pior, ele destruiu a máquina do tempo do Grande Gazoo para que ninguém pudesse detê-lo! Cabe ao homem das cavernas favorito de todos, Fred Flintstone, encontrar as peças da máquina do tempo e consertá-la, para que possam viajar para o futuro e enfrentar o Dr. Butler de uma vez por todas!",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Flintstones, The - The Rescue of Dino & Hoppy (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1512,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "5f462d7e709281dbd1f3e534d81a9743",
+  "_ssMd5_logo": "0a2f7ceb980224791ebc0758ce2b811b",
+  "_ssMd5_banner": "81fb41eb5ffaf8c29ce3429e955dd222",
+  "_ssMd5_previa": "78504f1e5429ce1760ce803b039d1065",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "9ccf314a1fde355be05d3b0ddaf43b74",
+  "_ssMd5_caixa3d": "12b600c65954126a1fdc19f8367efad4"
 }

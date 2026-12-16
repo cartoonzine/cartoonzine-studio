@@ -1,12 +1,35 @@
 {
-  "nome": "The Lion King",
+  "nome": "Lion King, The",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20L/Lion%20King%2C%20The%20(Europe).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Disney/Lion%20King%2C%20The%20(Europe).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Lion%20King%2C%20The%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--lion-king-the--capa-0c821b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--lion-king-the--banner-0011ce.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--lion-king-the--logo-ebb6e7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--lion-king-the--previa-41b3b6.png",
+  "descricao": "O filme da Disney de 1994, O Rei Leão, recebeu uma adaptação única nos sistemas Nintendo de 8 bits. Embora baseado na versão de 16 bits, adapta apenas alguns dos níveis diretamente do jogo, enquanto outros são completamente novos ou apenas baseados no conceito geral.",
+  "ano": 1995,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Lion King, The (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1332,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "0c821b332e66245722a28031a480af4b",
+  "_ssMd5_logo": "ebb6e7e2c8cde497821468acc9b53d9e",
+  "_ssMd5_banner": "0011cecccca33e2c9925342707f03862",
+  "_ssMd5_previa": "41b3b6e005c990a6e645f59e28b357f3",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "98ffc9fb9198fc70f9aff9d9d071046c",
+  "_ssMd5_caixa3d": "cb9cf6a36c8a07e347f800658a9812ad"
 }

@@ -1,9 +1,33 @@
 {
-  "nome": "The Monitor Puzzle - Kineko Vol. II - Kinetic Connection",
+  "nome": "Monitor Puzzle Kineko - Kinetic Connection Vol. 2, The",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20irem/Monitor%20Puzzle%2C%20The%20-%20Kineko%20Vol.%20II%20-%20Kinetic%20Connection%20(1987)(Irem%20Corp.).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--monitor-puzzle-kineko-kinetic-connection-vol-2-the--capa-63bf18.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--monitor-puzzle-kineko-kinetic-connection-vol-2-the--banner-191bbe.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--monitor-puzzle-kineko-kinetic-connection-vol-2-the--logo-95d1a4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--monitor-puzzle-kineko-kinetic-connection-vol-2-the--previa-26c790.png",
+  "descricao": "A Disk Writer only release, The Monitor Puzzle Kinetic Connection - Kineco II is the sequel in which new puzzles are introduced. Like it's prequel the game challenges player to piece together ten images in a jigsaw puzzle like fashion. However, every piece is exactly the same size, and the images on the pieces move. Rather than using the shape of the edges to determine what pieces fit next to one another, you must use the animation on the pieces to determine their arrangement. When each puzzle begins, the pieces are also oriented randomly, so you may be required to flip them vertically or horizontally in order to complete the puzzle. There are 10 different animations, and you can choose between dividing the images into 16, 24, or 48 distinct pieces before attempting to solve the puzzle. Obviously, the fewer pieces, the easier it is to solve.",
+  "ano": 1987,
+  "generos": [
+    "Quebra-cabeças"
+  ],
+  "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Monitor Puzzle, The - Kineko Vol. II - Kinetic Connection (1987)(Irem Corp.).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 98661,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "63bf18f87f1f46a0066dea83f9f142b7",
+  "_ssMd5_logo": "95d1a4cf80d306acbba47d294c12392d",
+  "_ssMd5_banner": "191bbe275d452f15f9c9c6755eb9d13e",
+  "_ssMd5_previa": "26c790b37b9accd45a72105f4dbc6a59",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "009dba9f881b387471cc732232ef701f",
+  "_ssMd5_caixa3d": "2dbe0a2af1f5e83ad2de5797843b0858"
 }

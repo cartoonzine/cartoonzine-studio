@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20irem/Super%20Lode%20Runner%20(Japan)%20%5Bb%5D.fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-lode-runner--capa-366232.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-lode-runner--banner-efc961.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-lode-runner--logo-7ede04.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-lode-runner--previa-c78710.png",
+  "descricao": "Douglas E. Smith's Lode Runner was introduced to Japan in 1983 on various popular Japanese home computer platforms, including the MSX, Sharp X1, and NEC PC family computers. Hudson Soft licensed the rights to bring the game to Nintendo's Famicom, and it was released in 1984 as one of the first 3rd party games ever made for the system and it was an incredible hit. Around the same time, Irem licensed the rights to produce an arcade version of Lode Runner which they also released in 1984, along with three other sequels through 1986. These arcade versions made a few tweaks to the original game play, and the final arcade game introduced a two player cooperative mode.\r\n\r\nIn 1987, Irem decided to package a number of select stages from all four of the arcade games into one title, and released it in disk format for the Famicom Disk System, entitled Super Lode Runner. Though the graphics were not quite as good as the arcade games, they were close, and Irem brought many of the game play changes to Famicom players, including the new two player mode. Irem released a sequel later on that same year. A different version of the game was released for the MSX with the same title.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Super Lode Runner (Japan) [b].fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 88253,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "3662328d45b274dd444c80771d8601bc",
+  "_ssMd5_logo": "7ede047b93064cb0c90f10c0ad00579e",
+  "_ssMd5_previa": "c7871079108d76d8678efa9a5bd9ceb6",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "efc961ac1dac7b6002e10790d1f3bca5",
+  "_ssMd5_cartucho": "bed872422d0f1643f5d54166f145a007",
+  "_ssMd5_caixa3d": "aad0b71c0f26b289a2bae05f8670aff8"
 }

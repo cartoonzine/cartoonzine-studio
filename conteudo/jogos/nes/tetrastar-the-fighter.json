@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Taito/Tetrastar%20-%20The%20Fighter%20(J)%20%5BT%2BEng1.00beta_Gaijin%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetrastar-the-fighter--capa-644e61.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetrastar-the-fighter--banner-5584ce.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetrastar-the-fighter--logo-115e9b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetrastar-the-fighter--previa-6e624f.png",
+  "descricao": "Tetrastar The Fighter is a 3D shooter by Home Data and published by Taito. In the year 2089, humanity forms an alliance with the intergalactic Baal empire but soon Earth finds out about the alien's true intentions. A group of resistance assembles the project Tetrastar to prepare for the potential upcoming threat. But the project lead by the general Nelson is soon put on hold and a short lived peace settles in. But the whole thing was nothing more than a hostile invasion and the Baal empire finally breaks the alliance and attacks Earth. The player's first mission is to prevent New York to be destroyed and then to retrieve Omega, the faithful robot navigator, to warp to the alien's mother world. The Tetrastar super fighter can move around the screen and fire a standard Vulcan gun. Special weapons become available later in the game from Bombs (WID), Homing Missiles (AAM), Napalm Bombs (NAP) and the powerful Bio Cannon (BIO) - they are accessible via the Select button and triggered by pressing A. They all come in limited quantities and must be refilled by picking up power-pods along the way. Tetrastar features nice stages and cutscenes between them unfold the game's episodic story.",
+  "ano": 1991,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Tetrastar - The Fighter (J) [T+Eng1.00beta_Gaijin].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 71544,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "644e61a8eb126f9acfc1ec6e89fca9cc",
+  "_ssMd5_logo": "115e9b615fe44849d34ac63aee2cb799",
+  "_ssMd5_banner": "5584ce5a0dc0731b3aefc321507561c7",
+  "_ssMd5_previa": "6e624f1254d5557cc01b7fe09b663cab",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "b50a2da47c293fb21e57210be699db32",
+  "_ssMd5_caixa3d": "df26dd879f933f64fa06917882c6d824"
 }

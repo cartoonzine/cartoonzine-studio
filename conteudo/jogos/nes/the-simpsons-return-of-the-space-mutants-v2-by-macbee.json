@@ -1,10 +1,33 @@
 {
-  "nome": "The Simpsons - Return of the Space Mutants V2 by Macbee",
+  "nome": "The Simpsons : Bart vs. the Space Mutants",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Simpsons%2C%20The%20-%20Return%20of%20the%20Space%20Mutants%20V2%20by%20Macbee%20(Swamp%20Thing%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bart-vs-the-space-mutants--capa-245859.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bart-vs-the-space-mutants--banner-d7267e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bart-vs-the-space-mutants--logo-3c106c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bart-vs-the-space-mutants--previa-9ca9c0.png",
+  "descricao": "Bart vs. The Space Mutants é um jogo de plataforma em que o jogador assume o papel de Bart Simpson (do programa de TV Os Simpsons) e deve impedir que os Space Mutants invadam Springfield.\r\n\r\nEm cada um dos cinco níveis, Bart deve coletar (ou se livrar) dos ingredientes que os Space Mutants planejam usar para construir sua máquina, como objetos roxos ou balões. Ele também tem que coletar &quot;provas&quot; suficientes da existência dos alienígenas (moedas marrons deixadas para trás quando são jogadas), para que seus familiares o ajudem quando ele conhecer um chefe (personagens como Nelson e Sideshow Bob). Isso não será fácil, pois os mutantes espaciais estão &quot;usando&quot; os corpos humanos como disfarce. Para descobrir quem são os verdadeiros mutantes espaciais, Bart deve usar suas especificações de raios-X.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Simpsons, The - Return of the Space Mutants V2 by Macbee (Swamp Thing Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1295,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "245859db62b8d08c3c286315c733f236",
+  "_ssMd5_logo": "3c106c907ec88f034055aacc2ae76713",
+  "_ssMd5_banner": "d7267ec40921be6697205427fe3d4a1d",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_previa": "9ca9c0b05e02495ea50eb7a7a5d62eea",
+  "_ssMd5_cartucho": "a92de7b107cfa39c2f2aad6040545138",
+  "_ssMd5_caixa3d": "3a0da8694af95e7376ecae3ba8fdde8e"
 }

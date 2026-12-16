@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20Y/Young%20Indiana%20Jones%20Chronicles%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-young-indiana-jones-chronicles--capa-9a746f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-young-indiana-jones-chronicles--banner-10548f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-young-indiana-jones-chronicles--logo-66eb20.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-young-indiana-jones-chronicles--previa-df2935.png",
+  "descricao": "The Young Indiana Jones Chronicles é baseado na série de televisão de mesmo nome, que por sua vez é baseada na franquia de filmes de Lucas / Spielberg, estrelada por Harrison Ford. Neste jogo, um jovem Indiana Jones embarca em aventuras de globetrotting nas quais reúne tesouros e brigas pelo que é bom e certo.\r\n\r\nO jogo apresenta ação de rolagem lateral, onde o jovem Indy trota pelo chão, pula, rasteja e pode coletar e empunhar uma variedade de armas contra inimigos copiosos no jogo. Indy começa com um chicote e pode encontrar armas como facas, granadas, pistolas, rifles e outras. Ele também pode coletar upgrades de chapéus que lhe permitem sofrer mais danos.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Young Indiana Jones Chronicles, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1507,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "9a746f472c4e5d992b2e165341f4312f",
+  "_ssMd5_logo": "66eb20fd043566e8fc43271fa3e84581",
+  "_ssMd5_banner": "10548fcdab86aef9b3fdf6c4a5d9c74f",
+  "_ssMd5_previa": "df293595f5f3c0dca5bcac71d6d85d65",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "d5fbfbfd0111e6940fd0a4171e2b7aea",
+  "_ssMd5_caixa3d": "793dccf7306ef0a988d90d01824cd11d"
 }

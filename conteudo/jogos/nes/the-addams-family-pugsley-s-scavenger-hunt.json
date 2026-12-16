@@ -1,10 +1,33 @@
 {
-  "nome": "The Addams Family - Pugsley's Scavenger Hunt",
+  "nome": "The Addams Family : Pugsley's Scavenger Hunt",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Addams%20Family%2C%20The%20-%20Pugsley's%20Scavenger%20Hunt%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-addams-family-pugsley-s-scavenger-hunt--capa-819706.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-addams-family-pugsley-s-scavenger-hunt--banner-e9039d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-addams-family-pugsley-s-scavenger-hunt--logo-7a3ca0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-addams-family-pugsley-s-scavenger-hunt--previa-706d8e.png",
+  "descricao": "The Addams Family: Pugsley's Scavenger Hunt é um jogo de plataforma de rolagem lateral baseado na segunda série de TV animada The Addams Family (1992). Toda a família Addams está sendo mantida em cativeiro por vários monstros em toda a mansão, e Pugsley precisa resgatá-los. Eles estão escondidos em várias partes da mansão que podem ser acessada em qualquer ordem. A jogabilidade segue os padrões usuais de plataformas: Pugsley se move da esquerda para a direita enquanto salta e evita inimigos.\r\n\r\nEsta versão do jogo é fortemente baseada na versão SNES da The Addams Family - possui o mesmo enredo com outro personagem principal e um design de nível quase idêntico. Outra diferença para a versão SNES deste jogo é que Pugsley só pode ser atingido duas vezess antes de morrer - mas há um power-up adicional que o torna mais rápido e dá a ele uma vida extra.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Addams Family, The - Pugsley's Scavenger Hunt (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18555,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "819706115fa84e0aab6a02e4aa1432da",
+  "_ssMd5_logo": "7a3ca0354239e42cac50729b61e49e8d",
+  "_ssMd5_banner": "e9039dfc851f892556388844b260be3a",
+  "_ssMd5_previa": "706d8edb4975f2cb097b73b78a5da278",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "e4e7b2dd5d47b6a245a682003c80f49e",
+  "_ssMd5_caixa3d": "a5177a2577d3f29ebb0d93653d7ee27e"
 }

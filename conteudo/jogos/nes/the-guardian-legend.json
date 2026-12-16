@@ -4,8 +4,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20G/Guardian%20Legend%2C%20The%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20irem/Guardian%20Legend%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-guardian-legend--capa-b8c38b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-guardian-legend--banner-a161e0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-guardian-legend--logo-a12fef.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-guardian-legend--previa-6ba489.png",
+  "descricao": "Num futuro distante, a Terra é um lugar pacífico, com muito poucas preocupações. Para garantir que continue assim, foi autorizado um projeto ultra secreto: a criação do traje do guardião. É uma armadura de voo que permite ao guardião sobreviver a qualquer ambiente. É uma coisa boa também, porque uma estação espacial gigante é vista em rota de colisão com a Terra.\r\n\r\nVocê assume o papel de guardião. Sua missão é ativar a autodestruição da estação e destruí-la antes que ela colide com a Terra. Ao viajar pela estação NAJU, você encontrará armaduras e armas melhores para ajudá-lo a derrotar ondas de inimigos. Você lutará pela estação em uma forma humana e também como um jato em determinadas áreas.",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Guardian Legend, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1496,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "b8c38bb85be81e913850c8b80f4a2aaf",
+  "_ssMd5_logo": "a12fef11d0e7926e914cd49ef88e73ea",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "a161e02112ae61e20302c9e3630a947d",
+  "_ssMd5_previa": "6ba489a7f690d9b82857bb2a5e2bf659",
+  "_ssMd5_cartucho": "e30c1dc269e6f2ee6c879e2922b58056",
+  "_ssMd5_caixa3d": "3108434fdbaca47c627d728a76289281"
 }

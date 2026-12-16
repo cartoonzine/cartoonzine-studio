@@ -1,10 +1,34 @@
 {
-  "nome": "The Mutant Virus - Crisis in a Computer World",
+  "nome": "The Mutant Virus : Crisis in a Computer World",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20M/Mutant%20Virus%2C%20The%20-%20Crisis%20in%20a%20Computer%20World%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-mutant-virus-crisis-in-a-computer-world--capa-c4dbee.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-mutant-virus-crisis-in-a-computer-world--banner-c4a1c9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-mutant-virus-crisis-in-a-computer-world--logo-bdb7e2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-mutant-virus-crisis-in-a-computer-world--previa-861fd5.png",
+  "descricao": "Em The Mutant Virus, você assume o papel de Ron Trainer, o melhor dos melhores no corpo de elite de Computer Master Debuggers. E recentemente, algo deu muito errado. O CPI, o Instituto Central de Programação, controla todos os computadores da cidade que, por sua vez, controlam tudo na própria cidade. Existem alguns bugs neste sistema e é seu trabalho se livrar deles e descobrir como eles chegaram lá. Você será miniaturizado e encaminhado para o computador com uma vacina, você terá que visitar todos os sistemas de computador infectados e usar a vacina para conter o vírus.",
+  "ano": 1992,
+  "generos": [
+    "Ação",
+    "Ação / Labirinto"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Mutant Virus, The - Crisis in a Computer World (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18820,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "c4dbee8c138f782c9257826f666f12e6",
+  "_ssMd5_logo": "bdb7e2153b34c33452b9b30779a03c77",
+  "_ssMd5_previa": "861fd5048813cc5f180469fea5919e45",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "f08bd8e5f422399924810d6ce9c32007",
+  "_ssMd5_banner": "c4a1c9a653660f4059964414671fa943",
+  "_ssMd5_caixa3d": "7c12a37df8fb594233de58d8ffbce43a"
 }

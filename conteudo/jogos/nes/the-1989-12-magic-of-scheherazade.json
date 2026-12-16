@@ -1,10 +1,33 @@
 {
-  "nome": "The 1989-12 Magic of Scheherazade",
+  "nome": "The Magic of Scheherazade",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Chronological/NES%201989/1989-12%20Magic%20of%20Scheherazade%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-magic-of-scheherazade--capa-21907d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-magic-of-scheherazade--banner-ffb3c1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-magic-of-scheherazade--logo-685582.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-magic-of-scheherazade--previa-be9558.png",
+  "descricao": "O mago maligno Sabaron convocou uma horda de demônios para invadir a Arábia. Um mágico corajoso tentou lutar com Sabaron, mas ficou preso nos buracos do tempo. Este mágico é você. Viajando por diferentes períodos de tempo, você terá que parar os planos malignos de Sabaron e resgatar a bela princesa Scheherazade que ele sequestrou.\r\n\r\n&quot;Magic of Scheherazade&quot; é uma mistura de estilos de RPG de combate baseados em ação e turnos. Vagando pela Arábia, você encontrará inimigos com quem lutará em tempo real, usando várias armas. Você também será atacado por inimigos com quem se envolverá em um combate estratégico de partido contra partido. Você pode escolher entre três classes de personagens: Lutador, Santo e Mago. Cada classe tem suas próprias habilidades especiais que você usará em batalhas e também durante a exploração do mundo do jogo.",
+  "ano": 1989,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "1989-12 Magic of Scheherazade, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1697,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "21907dc979eaf8dd89439a654a5c53c4",
+  "_ssMd5_logo": "685582602558715d97f317fdec3ed3fc",
+  "_ssMd5_previa": "be955890ba0a802ab1cc4732ad7c4911",
+  "_ssMd5_banner": "ffb3c195efe244df4641558a3b465401",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "6910abd1c4e8cd72af56e0ea0dd31cfe",
+  "_ssMd5_caixa3d": "231414a5ac10d957000c16cdb11d4eec"
 }

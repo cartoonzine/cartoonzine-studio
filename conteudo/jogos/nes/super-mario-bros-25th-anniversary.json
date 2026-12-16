@@ -1,10 +1,30 @@
 {
-  "nome": "Super Mario Bros. - 25th Anniversary",
+  "nome": "25th Anniversary Super Mario Bros.",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/Virtual%20Console/Super%20Mario%20Bros.%20-%2025th%20Anniversary%20(Japan)%20(En)%20(Virtual%20Console).nes"
   ],
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--25th-anniversary-super-mario-bros--banner-29247f.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--25th-anniversary-super-mario-bros--logo-a418c4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--25th-anniversary-super-mario-bros--previa-d1fd76.png",
+  "descricao": "Available only in Japan and Australia, this special edition of Super Mario Bros. on Virtual Console came pre-installed on the red Wii console bundles released on November 11, 2010. Super Mario Brothers 25th Anniversary Edition introduced two changes: The &quot;?&quot; on each Question Block was replaced with a &quot;25,&quot; and the copyright date on the title screen was changed from &quot;1985&quot; to &quot;1985-2010.&quot; Though Nintendo's Japanese website called the game &quot;Super Mario Brothers 25th Anniversary Edition,&quot; one of their screenshots showed an alternate title of &quot;25th Anniversary SUPER MARIO BROS.&quot; on the Wii Channel info screen.",
+  "ano": 2010,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Super Mario Bros. - 25th Anniversary (Japan) (En) (Virtual Console).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 455204,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssVideoEm": "2026-12-16",
+  "_ssMd5_logo": "a418c4f2c1e69bdf3336c1a37e91a5dc",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "29247f9f53ea4b9b1fc15a51085147ba",
+  "_ssMd5_previa": "d1fd7618c89ad246d9a1309004ad4880"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "The Jetsons - Cogswell's Caper",
+  "nome": "The Jetsons : Cogswell's Caper!",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20J/Jetsons%2C%20The%20-%20Cogswell's%20Caper%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-jetsons-cogswell-s-caper--capa-d046ab.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-jetsons-cogswell-s-caper--banner-87e0d0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-jetsons-cogswell-s-caper--logo-a92708.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-jetsons-cogswell-s-caper--previa-47810b.png",
+  "descricao": "The Jetsons: Cogwell's Caper é baseado na conhecida animação Jetsons de Hanna-Barbera. Nesta aventura spin-off, George Jetson é incumbido por seu empregador a pôr fim aos esquemas de lucro da empresa rival da Cogswell. Para fazer isso, George deve pular de um local para outro em seu jato e conquistar cada nível usando os recursos disponíveis, bem como com a assistência dos outros personagens da franquia Jetson.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Jetsons, The - Cogswell's Caper (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1837,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "d046ab184efa8aeb9673b008f9258bc0",
+  "_ssMd5_logo": "a92708aa567bc54f89b0e652cf8c2bc1",
+  "_ssMd5_banner": "87e0d0006339895bb857b951c78d1a51",
+  "_ssMd5_previa": "47810b24b7c64c9d760dd120299862f6",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "b10145bb909f1e4723c7759acf71f318",
+  "_ssMd5_caixa3d": "e3d24a99871fb48d388ed83326442bef"
 }

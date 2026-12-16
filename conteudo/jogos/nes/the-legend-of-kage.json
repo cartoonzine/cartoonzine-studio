@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20L/Legend%20of%20Kage%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-legend-of-kage--capa-e1672d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-legend-of-kage--banner-db626b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-legend-of-kage--logo-039203.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-legend-of-kage--previa-b155b3.png",
+  "descricao": "Você interpreta Kage, um ninja habilidoso em busca de resgatar a princesa Kiri das mãos do senhor da guerra Yoshi. Armado apenas com uma espada e 'facas estelares', você deve abrir caminho através de incontáveis capangas e chefes ocasionais para concluir sua tarefa. Os níveis incluem a floresta, o fosso, dentro e fora do castelo. Esses níveis se repetem à medida que as estações mudam. A jogabilidade é de rolagem lateral. Os movimentos de Kage incluem a habilidade de pular extremamente alto no ar, agarrar e escalar árvores, bloquear e atacar com sua espada e lançar shuriken. O jogo pode ser um desafio às vezes, porque o jogador morre em um golpe. 2 jogadores são suportados, mas devem se revezar.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Combate com rolagem"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Legend of Kage, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1923,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "e1672d4f0b8211327655d1eb3970f8c3",
+  "_ssMd5_logo": "0392033bc634c23a6fb21a7e0c0eb17f",
+  "_ssMd5_previa": "b155b34af0c9407b1be08edb39cf1f78",
+  "_ssMd5_banner": "db626b92b857970e6974c2fe882589d4",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "581c3d5d80461ea8d8cae94c00b27c58",
+  "_ssMd5_caixa3d": "9f82bc772a75fb62876be0fce26acf56"
 }

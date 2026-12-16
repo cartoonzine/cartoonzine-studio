@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20A/Adventures%20of%20Gilligan's%20Island%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-adventures-of-gilligan-s-island--capa-9be7f2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-adventures-of-gilligan-s-island--banner-e44e51.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-adventures-of-gilligan-s-island--logo-913f96.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-adventures-of-gilligan-s-island--previa-14f896.png",
+  "descricao": "A Ilha de Gilligan em Nes é um jogo de aventura. Você é o capitão que deseja explorar uma ilha com seu amigo Gilligan, controlado por computador. Evite armadilhas, ravinas, converse com os habitantes locais para obter informações e resolva quebra-cabeças.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Adventures of Gilligan's Island, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18556,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "9be7f211c7fddbb7f91fd7314a3b66a7",
+  "_ssMd5_logo": "913f96bf7f6a740ddb365d7f28d7ea89",
+  "_ssMd5_banner": "e44e517a7a6ed7aafd6efd2d2788ab8e",
+  "_ssMd5_previa": "14f89612d74f691a00a88504f02de39c",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "d65e2b4e18b55dde0723f45e06c9c832",
+  "_ssMd5_caixa3d": "647bd58f68b926b83caed50ab41d8968"
 }

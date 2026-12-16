@@ -1,11 +1,35 @@
 {
-  "nome": "Tetris Flash",
+  "nome": "Tetris 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Tetris%20Flash%20(Japan).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Tetris%20Flash%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-2--capa-f9aedf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-2--banner-14a42c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-2--logo-d0ba5f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-2--previa-471c1d.png",
+  "descricao": "Ao contrário do Tetris original, o Tetris 2 permite limpar o campo de blocos de uma maneira diferente. Cada campo de jogo começa com pontos coloridos diferentes (neste caso, preto, cinza e branco), com uma de cada cor piscando. Os blocos são compostos das mesmas três cores e, combinando blocos da mesma cor por cima ou ao lado do ponto, o ponto e esses blocos serão apagados da tela. Se você apagar um ponto piscante, todos os pontos correspondentes da mesma cor serão apagados. Para completar a rodada, limpe os pontos, não os blocos.",
+  "ano": 1993,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Queda"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Tetris Flash (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1614,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "f9aedf57eb9daf452f9ceefdd5d00525",
+  "_ssMd5_logo": "d0ba5fb6488ea466177793ec2d7592a3",
+  "_ssMd5_previa": "471c1df906502ff5bc2333017a64983b",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "14a42c54bfc98675999ada2a36e47742",
+  "_ssMd5_cartucho": "8da9967b4af22860d9fa6a5babcac55b",
+  "_ssMd5_caixa3d": "7dd5fa43c2c2be07ea5912a08bffa003"
 }

@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Super%20Mario%20Bros.%20%2B%20Duck%20Hunt%20%2B%20World%20Class%20Track%20Meet%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-mario-bros-duck-hunt-world-class-track-meet--capa-74c3c0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-mario-bros-duck-hunt-world-class-track-meet--banner-7c269b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-mario-bros-duck-hunt-world-class-track-meet--logo-73602b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-mario-bros-duck-hunt-world-class-track-meet--previa-19f2d3.png",
+  "descricao": "Esta compilação de jogo apresenta Super Mario Bros., Duck Hunt e World Class Track Meet.",
+  "ano": 1988,
+  "generos": [
+    "Compilação"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 6,
+  "fundoImagem": "banner",
   "_romArquivo": "Super Mario Bros. + Duck Hunt + World Class Track Meet (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 94351,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "74c3c079a21e05d282d5cbed163ae9ac",
+  "_ssMd5_logo": "73602b2587020fe4f9c3dbc06df6e273",
+  "_ssMd5_previa": "19f2d3ca24a3fa38a36facab56262a14",
+  "_ssMd5_banner": "7c269b8a97ed9a40751d755549fb0473",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "901bd1d665bf3e202d3b8b3b8ad0beed",
+  "_ssMd5_caixa3d": "07cac13657e38c55825c935d91cd2112"
 }

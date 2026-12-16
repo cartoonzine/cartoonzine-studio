@@ -1,10 +1,33 @@
 {
-  "nome": "The Simpsons - Bart vs. the World",
+  "nome": "The Simpsons : Bart vs. the World",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Simpsons%2C%20The%20-%20Bart%20vs.%20the%20World%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bart-vs-the-world--capa-c66320.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bart-vs-the-world--banner-9dcc5d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bart-vs-the-world--logo-0627b8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-simpsons-bart-vs-the-world--previa-7b3ca0.png",
+  "descricao": "Este jogo é realmente uma compilação de jogos menores pertencentes a diferentes gêneros. Krusty, o palhaço, aparece no início do jogo e apresenta um menu com cinco jogos para jogar (um dos quais não está disponível desde o início): Um jogo de pular e correr, em que Bart deve encontrar uma saída em um navio, enquanto inimigos atiram nele e tentam impedi-lo de alcançar a saída; um jogo de cartas, onde você tem cinco tentativas para encontrar cartas ocultas em um tabuleiro; um simples quebra-cabeça; uma série de perguntas triviais sobre os Simpsons; e, finalmente, um jogo de plataforma-skate (disponível somente após a conclusão do nível do navio). Escusado será dizer que todos os jogos estão conectados à famosa série de TV &quot;Os Simpsons&quot;.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Simpsons, The - Bart vs. the World (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1543,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_logo": "0627b8e0221a91fa22c5737016982a11",
+  "_ssMd5_capa": "c66320defd763a5d50a74575bce5f8cb",
+  "_ssMd5_previa": "7b3ca01eff8a9471c09f2c8fb16bf7ab",
+  "_ssMd5_banner": "9dcc5d9dcc73a86e376ef7147a8ce514",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "d24915c4c32b6471b64947272c62e3ee",
+  "_ssMd5_caixa3d": "08e01951c96959e729b60287e06508c1"
 }

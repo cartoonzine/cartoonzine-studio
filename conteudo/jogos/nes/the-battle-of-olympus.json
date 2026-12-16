@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20B/Battle%20of%20Olympus%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-battle-of-olympus--capa-50b523.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-battle-of-olympus--banner-61993a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-battle-of-olympus--logo-26ae92.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-battle-of-olympus--previa-678654.png",
+  "descricao": "Este jogo é muito parecido com Zelda II: Link's Adventure transformada na Grécia antiga. Você interpreta Orfeu, cuja namorada, Helene, foi sequestrada pelo governante demoníaco do submundo chamado Hades. Então começa a jornada.\n\nAssim como em Zelda II, há um mapa de cima para baixo da Grécia com cidades e outros locais para explorar. Cada uma delas tem seções de rolagem lateral nas quais Orfeu abre caminho entre os lacaios de Hades. Existem vários itens necessários para passar ao próximo local, incluindo espadas, escudos e cristais. Existem três fragmentos de amor ocultos; Orfeu tem que encontrá-los antes que ele possa entrar no Tártaro e lutar contra Hades para salvar sua amada Helene.\n\nOs monstros do jogo também são baseados na mitologia grega e é muito divertido enfrentar ciclopes, minotauros e pegasus.",
+  "ano": 1989,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Battle of Olympus, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1310,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "50b523478150207f1d2ec103f9346a16",
+  "_ssMd5_logo": "26ae92e88aed29866ffe6e4e1520d78c",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_previa": "678654359dbcfdc1ecdd9a2005d0da64",
+  "_ssMd5_banner": "61993a44f93853958408e075e15c90fe",
+  "_ssMd5_cartucho": "fe71e09814a6e6c6fd1fdd7ee0a9bc29",
+  "_ssMd5_caixa3d": "942ec93ded2c70a8ae73e8cc07466eb8"
 }

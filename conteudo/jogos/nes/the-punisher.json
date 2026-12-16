@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20P/Punisher%2C%20The%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Comic%20Book%20Based/Punisher%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-punisher--capa-83fa7c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-punisher--banner-e4842c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-punisher--logo-0464d5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-punisher--previa-37592c.png",
+  "descricao": "A versão NES de The Punisher é um jogo de tiro nos trilhos atrás de Frank Castle, enquanto ele troca tiros com as gangues de alguns de seus inimigos clássicos. Além de ser um dos poucos atiradores ferroviários da NES, o jogo apresenta uma quantidade incomum de itens destrutíveis em seus níveis. Você também tem a capacidade de mover Frank para a esquerda ou direita da tela para evitar o fogo recebido, ou manter pressionado o botão de disparo para travá-lo no lugar e mover o cursor de mira.",
+  "ano": 1990,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Punisher, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1599,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "83fa7ca5cfd65c6e781a420818759e94",
+  "_ssMd5_logo": "0464d5bba5e5bf5307b1118a92506690",
+  "_ssMd5_banner": "e4842cc04b4d15cc88364313ee4ea664",
+  "_ssMd5_previa": "37592c46f66c66ce359e2ec9a9375724",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "c957c821e03b31769be2da8f0755b126",
+  "_ssMd5_caixa3d": "4b6707a25dd26f0e60359821e6136f2e"
 }

@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20I/Immortal%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-immortal--capa-70a2ff.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-immortal--banner-076f7e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-immortal--logo-2c0247.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-immortal--previa-d80279.png",
+  "descricao": "The Immortal é um RPG isométrico onde você guia um mago que está preso num labirinto com criaturas sinistras. O jogo tem uma violência gráfica que assusta até hoje, onde se pode esmagar a cabeça de inimigos ou corta-los ao meio. O jogo é cheio de amuletos, magias e truques, além de muita ação.\r\n\r\nO jogador controla um feiticeiro, sem nome, aprendiz de Mordamir. O feiticeiro enfrenta várias criaturas mortais e armadilhas em uma masmorra, onde a cada fase vai descobrindo mais detalhes sobre a história de sua jornada e encontrando novos aliados, itens e perigos.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Immortal, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1348,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "70a2ff7f4782a4e38f77bdb65d76705b",
+  "_ssMd5_logo": "2c0247afddb252810803ecb68fdb2341",
+  "_ssMd5_banner": "076f7ea71c4f286d3011128b497d8885",
+  "_ssMd5_previa": "d802799c4320880035eebc0a9477db61",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "8d13f38d8b07cc41f4d70d52dffbe01b",
+  "_ssMd5_caixa3d": "4dc1a80b924a9afad0606913799357e0"
 }

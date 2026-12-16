@@ -6,8 +6,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Uncanny%20X-Men%2C%20The%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Uncanny%20X-Men%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-uncanny-x-men--capa-fa607e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-uncanny-x-men--banner-f4e1ff.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-uncanny-x-men--logo-fda6ab.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--nes--the-uncanny-x-men--previa-7c77f0.png",
+  "descricao": "Professor Xavier e seus Fabulosos X-Men são tudo no caminho da agitação causada por Magneto e seus comparsas. Os X-Men: Wolverine, Ciclope, Tempestade, Colosso, Homem de Gelo e Noturno, estão prontos para lutar contra Magneto.\r\nFabulosos X-Men é um jogo de ação visto de cima. Os jogadores começam escolhendo dois X-Men da lista (o segundo controlado por outro jogador ou pelo computador) e selecionam um dos cinco níveis, incluindo um nível de treino. O objetivo em cada nível é alcançar o &quot;Centro de comando&quot; escondido e destruí-lo. Todos os X-Men compartilham habilidades semelhantes, podendo se mover em qualquer direção, pular e atacar. Metade dos personagens (Tempestade, Homem de Gelo, Ciclope) tem ataques de longo alcance, enquanto a outra metade (Wolverine, Noturno, Colosso) deve chegar a curta distância para dar um soco nos inimigos. Cada X-Men só pode sustentar um certo número de acertos antes de ser derrotado. Se ambos os X-Men caírem em batalha, os jogadores poderão escolher mais dois para tentar o nível novamente até que todos os X-Men estejam esgotados.\r\nOs power-ups que incluem um &quot;S&quot; interrompem o tempo, produzem invencibilidade por um curto período de tempo e restauram sua saúde. Há também o &quot;Magnet Power-down&quot; que torna os X-Men imóveis por um curto período de tempo.",
+  "ano": 1989,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Uncanny X-Men, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1618,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "fa607e9b25b43179a0b4190f2e8eb5da",
+  "_ssMd5_logo": "fda6ab232c7f4a776a095093e1248a7d",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_previa": "7c77f08fefbd2b150b463cb2cd07579a",
+  "_ssMd5_banner": "f4e1ff9d97a08ee73894ec2ac2a49f6c",
+  "_ssMd5_cartucho": "e521f045ab75bf30e57a19faab424193",
+  "_ssMd5_caixa3d": "ec3dd9f71ccce88c007b3d4645db2c17"
 }

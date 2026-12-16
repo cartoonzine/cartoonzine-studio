@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20T-Z/Tenchi%20Wo%20Kurau%20II%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tenchi-wo-kurau-ii--capa-07c1cf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tenchi-wo-kurau-ii--banner-61d0c2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tenchi-wo-kurau-ii--logo-467a22.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tenchi-wo-kurau-ii--previa-7f4c5c.png",
+  "descricao": "Warriors of Fate é um beat 'em up horizontal produzido pela Capcom, lançado pela primeira vez como um jogo de arcade operado por moedas em 1992 e depois portado para o Sega Saturn e Sony PlayStation. É o terceiro jogo da Capcom baseado no mangá Tenchi wo Kurau, seguindo Dynasty Wars e Destiny of a Emperor.",
+  "ano": 1992,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 3,
+  "fundoImagem": "banner",
   "_romArquivo": "Tenchi Wo Kurau II (Hack).nes",
-  "_nomeDoArquivo": true
+  "_nomeDoArquivo": true,
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 44111,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "07c1cff4408d746f7eae617313b6e8de",
+  "_ssMd5_logo": "467a221f7fed8889d90ca2caf24bbe74",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "61d0c2efdd13ec4371d71a3bf4c855c7",
+  "_ssMd5_caixa3d": "86f840ff1584db8c4580236d49af6dc0",
+  "_ssMd5_previa": "7f4c5c22116bbaa37e0cb90d7711b56d"
 }

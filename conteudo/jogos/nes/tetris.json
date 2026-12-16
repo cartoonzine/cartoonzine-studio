@@ -1,10 +1,34 @@
 {
-  "nome": "Tetris",
+  "nome": "Tetris (bulletproof)",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Tetris%20(Bulletproof)%20(Japan)%20(Rev%202).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-bulletproof--capa-c83bb9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-bulletproof--banner-415f0e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-bulletproof--logo-1f065b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tetris-bulletproof--previa-f82564.png",
+  "descricao": "A versão do Tetris lançada no Japão para a Famicom é significativamente diferente da versão do Tetris lançada para o NES no resto do mundo. Desenvolvido pela empresa Bullet Proof Software de Henk Roger, o jogo apresenta um manuseio incomum que o torna uma das conversões de Tetris menos populares neste console (incluindo a versão não licenciada de Tengen). Além dos controles, esta versão do Tetris também é especial, sendo garantidas &quot;vidas&quot; ao jogador, que ele deve usar antes do final do jogo. O jogador deve completar 25 linhas antes de passar para o próximo nível.",
+  "ano": 1988,
+  "generos": [
+    "Quebra-cabeças",
+    "Quebra-cabeças / Queda"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Tetris (Bulletproof) (Japan) (Rev 2).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 189653,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "c83bb987ff6a98fe563082c2a1443815",
+  "_ssMd5_logo": "1f065b48245847637e52ba8a4f323118",
+  "_ssMd5_banner": "415f0e5a6cbce910a2ddea8ae3b74945",
+  "_ssMd5_previa": "f82564e538b3bbd979c1b3e5d42a1864",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "3ac8f27a18dc4cfb96cad2949a873244",
+  "_ssMd5_caixa3d": "1ba77aa48966b80ad7ac3928257d36a0"
 }

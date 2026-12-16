@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20H/Hunt%20for%20Red%20October%2C%20The%20(USA)%20(Rev%201).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Hunt%20for%20Red%20October%2C%20The%20(USA)%20(Rev%20A).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-hunt-for-red-october--capa-dd1813.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-hunt-for-red-october--banner-b7449e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-hunt-for-red-october--logo-7dc38f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-hunt-for-red-october--previa-397066.png",
+  "descricao": "Com base no filme de mesmo nome, a União Soviética está construindo em segredo um submarino da classe Typhoon com capacidade de ataque nuclear. Esta máquina de guerra foi nomeada Outubro Vermelho. Enquanto em teste, o capitão Marko Ramius seqüestrou o submarino junto com sua tripulação. Eles planejam desertar para os Estados Unidos. Naturalmente, não se deve permitir que essa arma caia nos planos americanos e, portanto, são emitidas ordens entre as forças soviéticas para destruir o Outubro Vermelho.",
+  "ano": 1991,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Hunt for Red October, The (USA) (Rev 1).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1522,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "dd18136713dfb28eade56e13bbc603a9",
+  "_ssMd5_logo": "7dc38f0e00fd066a661b98a4ca5baf07",
+  "_ssMd5_banner": "b7449ea56f770e80bfed248481cd45e7",
+  "_ssMd5_previa": "3970667ba60911b88054fae5e4179a3a",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "c4163fcb54a351aebb2107f0edbe06e7",
+  "_ssMd5_caixa3d": "69e442624dc24bf9dfadf48729fc74df"
 }

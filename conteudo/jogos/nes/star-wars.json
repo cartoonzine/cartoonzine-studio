@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Star%20Wars%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Star%20Wars%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars--capa-d4c005.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars--banner-5f9e8d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars--logo-7d1aa0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars--previa-341b36.png",
+  "descricao": "Somente as pessoas que fizeram o filme podem lhe trazer tanta ação e aventura ... Controle seus heróis favoritos de Star Wars - Luke Skywalker, Han Solo, Princesa Leia. Conte com a ajuda de Obi-Wan Kenobi, C-3PO e R2-D2. Enfrente e supere os bandidos intergalácticos - stormtroopers, jawas, banthas, caçadores de recompensas, dróides sinistros e muito mais. Explore os mundos espetaculares de Guerra nas Estrelas - do deserto de Tatooine ao espaçoporto de Mos Eisley até o interior da Estrela da Morte. E se você ficar muito, muito bom ... destrua a Estrela da Morte e salve a Aliança Rebelde de Darth Vader!",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Star Wars (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1313,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "d4c0050015dfb6c623f2243ba04dfcd0",
+  "_ssMd5_logo": "7d1aa0144b48b8deb42019ab643cd0f5",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "c9e14107f170740a24053f2e5444b81b",
+  "_ssMd5_previa": "341b367140119a47a6e5cfdc747c960f",
+  "_ssMd5_banner": "5f9e8d286061d675318de4aef73cf1b1",
+  "_ssMd5_caixa3d": "d28cf8868ffd7813cad8aea1e41c55c6"
 }

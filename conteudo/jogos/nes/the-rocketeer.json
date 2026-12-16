@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20R/Rocketeer%2C%20The%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Rocketeer%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-rocketeer--capa-6e9057.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-rocketeer--banner-9e13fc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-rocketeer--logo-18b183.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-rocketeer--previa-a29406.png",
+  "descricao": "O Rocketeer é baseado no filme da Disney de 1991 com o mesmo nome. Os nazistas estão tentando roubar um jet pack experimental que, presumivelmente, lhes dará uma vantagem estratégica na guerra moderna com o objetivo de dominar o mundo. Cabe ao herói vestir o jet pack e o capacete para parar os nazistas e manter o mundo seguro.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Rocketeer, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1612,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "6e90575e9d77ff48f1ddc230d25d94d0",
+  "_ssMd5_logo": "18b183f034ac433f1161eff5d7c6fb67",
+  "_ssMd5_previa": "a294066d0cadd9fa74b5b99a6eb5642c",
+  "_ssMd5_banner": "9e13fc89de3f1d237ebb9912cb7b2448",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "b468a5f49e0e1b773db180e73a93c9a8",
+  "_ssMd5_caixa3d": "12ef9be8e2f63e5626ae556d8f7eb6a7"
 }

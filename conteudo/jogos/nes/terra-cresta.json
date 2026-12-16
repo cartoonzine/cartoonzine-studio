@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Terra%20Cresta%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--terra-cresta--capa-692d62.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--terra-cresta--banner-632176.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--terra-cresta--logo-07e219.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--terra-cresta--previa-44c75b.png",
+  "descricao": "Uma sequência de Moon Cresta, Terra Cresta é um shoot 'em up de rolagem vertical lançado em 1985, editado e desenvolvido por Nichibutsu.\nO jogador está pilotando uma pequena nave espacial. Durante o jogo o jogador pode coletar vários módulos que se fixarão em sua nave, permitindo-lhe atirar em várias direções ao mesmo tempo e assim tornando-a cada vez mais poderosa. O módulo final transforma a nave em uma Fênix, que então se torna invulnerável por um período de tempo.\n Também é possível usar o segundo botão para separar os módulos da nave e poder atirar em várias direções. Jogo com 3 vidas. Também é possível jogar 2 alternadamente.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Terra Cresta (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18768,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "692d624aef6377daeb72899bdcaf2ec6",
+  "_ssMd5_logo": "07e219878e58350f4f844b2bb3b0bd08",
+  "_ssMd5_previa": "44c75bcfc6d4e8feb8b2847e30498d62",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "6321769fc585d997ba090c90490369b9",
+  "_ssMd5_cartucho": "b4da216b736105fd701b8ef2ca2a8ad5",
+  "_ssMd5_caixa3d": "05a45d3569d6ca54e6d3d683386c9174"
 }

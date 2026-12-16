@@ -1,10 +1,33 @@
 {
-  "nome": "The 081 Little Mermaid",
+  "nome": "Disney's The Little Mermaid",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/081%20Little%20Mermaid%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-the-little-mermaid--capa-237c65.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-the-little-mermaid--banner-76bb9b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-the-little-mermaid--logo-c7d217.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--disney-s-the-little-mermaid--previa-7e0132.png",
+  "descricao": "Nesta versão de A Pequena Sereia da Disney, você joga como Ariel, a sereia.\n\nAriel já conheceu Eric, e eles planejam se casar, mas a bruxa do mar Ursala assumiu o controle do oceano! Então Ariel (depois de explicar o que está acontecendo com Eric) se torna uma sereia mais uma vez e parte para resgatar o mar.\n\nO jogo acontece de uma vista lateral e Ariel (nadando na maioria das vezes, mas pulando na terra ocasionalmente) pode atirar bolhas para prender seus inimigos e depois jogá-los um contra o outro. Ela também pode cavar na areia para encontrar tesouros e apanhar conchas do mar para ajudá-la a abrir o peito.\n\nO tesouro que ela encontra na areia geralmente é apenas pontos de bônus, mas o tesouro que você encontra nos baús aumentará o poder e o alcance da sua bolha.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "081 Little Mermaid, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1487,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "237c65089633a8189870e21bc3649a69",
+  "_ssMd5_logo": "c7d2178e0e1e3fa82ad73c109a0bf885",
+  "_ssMd5_previa": "7e01329a1d060c40aebf7bb0ec08bf64",
+  "_ssMd5_banner": "76bb9b170b45778904158e494f6f251b",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "7f97dee1a7a13fd6622cb39552e84278",
+  "_ssMd5_caixa3d": "01874cf90615fc68e6a8bdd6da2c2150"
 }

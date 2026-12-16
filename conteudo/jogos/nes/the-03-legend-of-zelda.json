@@ -1,10 +1,33 @@
 {
-  "nome": "The 03 Legend of Zelda",
+  "nome": "The Legend of Zelda",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%2010%20RPG's%20-%20Ranker.com/03%20Legend%20of%20Zelda%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-legend-of-zelda--capa-d68d13.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-legend-of-zelda--banner-bd6029.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-legend-of-zelda--logo-a3e16b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--the-legend-of-zelda--previa-0efc57.png",
+  "descricao": "Bem-vindo à LENDA DE ZELDA. Onde o único som que você ouvirá será seu próprio coração batendo enquanto corre através de florestas, lagos, montanhas e perigosos labirintos na tentativa de restaurar a paz ao reino de Hyrule. Ao longo do caminho, você será desafiado por Tektites, Wizzrobes e um exército infindável de impiedosas criaturas que não medirão esforços para impedi-lo de encontrar os fragmentos perdidos da Triforça da Sabedoria. Mas não se desespere. Com um pouco de sorte e muita coragem, você vencerá seus adversários, reunirá os fragmentos da Triforça e revelará o segredo da LENDA DE ZELDA!",
+  "ano": 1987,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "03 Legend of Zelda, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1250,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "d68d1365a40719b6bafc5c28eb353a39",
+  "_ssMd5_logo": "a3e16bc6d0f209d0f8da855a98519d85",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "bd60291b32b2cc030fd267632591b28f",
+  "_ssMd5_previa": "0efc57fb85a6ba381311ac52be9b6b3c",
+  "_ssMd5_cartucho": "33ec58eafb4191358bccc25dc311a08b",
+  "_ssMd5_caixa3d": "95a2e126a3e0a58e6a1014b7711d3854"
 }

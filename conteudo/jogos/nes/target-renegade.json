@@ -1,11 +1,34 @@
 {
-  "nome": "Target - Renegade",
+  "nome": "Target Renegade",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Target%20-%20Renegade%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Ocean/Target%20Renegade%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--target-renegade--capa-a0f46a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--target-renegade--banner-efccc4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--target-renegade--logo-91ed7a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--target-renegade--previa-7fd8b1.png",
+  "descricao": "O Sr. Big está de volta à cidade e desta vez capturou seu irmão! Ele está detido na Big's Pig Pen, localizada no lado superior da cidade. O problema é que todas as gangues da cidade estão procurando por você. Agora depende de você vencer as probabilidades e resgatar seu irmão. Você inicia o jogo armado apenas com os punhos e, ao longo do caminho, existem algumas armas adicionais, como tacos de beisebol ou latas de lixo. A jogabilidade é um jogo de ação de rolagem lateral no estilo arcade para um jogador.",
+  "ano": 1990,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Target - Renegade (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1846,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "a0f46a73f86604744c56cab5af25e511",
+  "_ssMd5_logo": "91ed7a825ca1ee2ec37596411cacf29a",
+  "_ssMd5_previa": "7fd8b13d51b0d2910b1487ed73ce3b1e",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "efccc49af759fac62de3a3ea1aa7f589",
+  "_ssMd5_cartucho": "993fbc4c9130cbefd593279ef71e63ff",
+  "_ssMd5_caixa3d": "44ab91e41e60987d5711885861f5be05"
 }

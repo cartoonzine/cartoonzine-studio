@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Disney/Jungle%20Book%2C%20The%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Jungle%20Book%2C%20The%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-jungle-book--capa-d8c30e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-jungle-book--banner-d7ac44.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-jungle-book--logo-345d96.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-jungle-book--previa-fb0b0e.png",
+  "descricao": "The Jungle Book on NES é a adaptação do filme da Disney de 1967, ele próprio baseado no livro escrito por Rudyard Kipling. Você joga como Mowgli e tem que coletar frutas, escalar árvores e lutar contra inimigos da história como Sher Khan. O jogo permite que você mergulhe de volta no mundo de um dos clássicos da Disney, encontrando todos os seus personagens e cenários.",
+  "ano": 1994,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Jungle Book, The (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 71347,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "d8c30e64130899d815c40ebcdcce527d",
+  "_ssMd5_logo": "345d96903f621f8cb8d6783608ae1194",
+  "_ssMd5_previa": "fb0b0e99398d4eaf31ecf58c650b75a7",
+  "_ssMd5_banner": "d7ac44e760d2c28ebadf7fc08a0567b7",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "9ab6c17fed65ce0133dca1e2c790c258",
+  "_ssMd5_caixa3d": "c78d26b443c93410e58496544c1e95c2"
 }

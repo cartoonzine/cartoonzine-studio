@@ -1,11 +1,34 @@
 {
-  "nome": "Star Wars - The Empire Strikes Back",
+  "nome": "Star Wars : The Empire Strikes Back",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Star%20Wars%20-%20The%20Empire%20Strikes%20Back%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Star%20Wars%20-%20The%20Empire%20Strikes%20Back%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars-the-empire-strikes-back--capa-3870c9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars-the-empire-strikes-back--banner-aaa64f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars-the-empire-strikes-back--logo-c91bbc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--star-wars-the-empire-strikes-back--previa-ae1eb1.png",
+  "descricao": "Baseado no filme, a história é basicamente a mesma. Você joga como Luke Skywalker e, usando suas habilidades de blaster, sabre de luz e poder de força, deve viajar por Hoth, Echo Base, Dagobah, Bespin e Cloud City. Inimigos como Darth Vader e Boba Fett aparecerão ao longo do caminho, enquanto R2, Yoda e Obi-Wan parecem dar dicas sobre a fraqueza do inimigo. Também fique de olho nas coisas que você não verá no filme, como tentar vencer o Slave 1 (navio de Boba Fett) e lutar contra a Cloud Cars.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Star Wars - The Empire Strikes Back (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1405,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "3870c9b85f252af527090b57c7303c33",
+  "_ssMd5_logo": "c91bbc7136f444bc04c9f53d11a9b3b5",
+  "_ssMd5_previa": "ae1eb1c586d077dcffd5f69ff79f8617",
+  "_ssMd5_banner": "aaa64ff82c2454e632342297d44395d0",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "3cfd17d6c6404943b7620207106a6063",
+  "_ssMd5_caixa3d": "8345bad3bd6a8e542ed4116e9b9cf4a2"
 }

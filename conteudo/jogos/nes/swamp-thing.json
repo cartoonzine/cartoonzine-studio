@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20S/Swamp%20Thing%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--swamp-thing--capa-291d16.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--swamp-thing--banner-c6b1ed.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--swamp-thing--logo-ca34f2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--swamp-thing--previa-942993.png",
+  "descricao": "Swamp Thing é baseado na DC Comics de mesmo nome. Nas profundezas dos pântanos da Louisiana, um Dr. Holland está trabalhando arduamente em uma fórmula de crescimento para plantas. Seu patrocinador, entretanto, tem idéias diferentes para a tecnologia e incendeia o laboratório. O pobre médico é queimado e coberto com fórmula e dentro dos pântanos organicamente ricos de Bayou ... ele se torna o Coisa do Pântano.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Swamp Thing (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18766,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "291d16cb9513aa6a267be6d904fb9870",
+  "_ssMd5_logo": "ca34f2af530e3033d892493cd51c33a5",
+  "_ssMd5_previa": "9429930d47b1668850389ceba105b596",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_banner": "c6b1ed01d8cf7f4f314638393aaee817",
+  "_ssMd5_cartucho": "850c779ee2f349b87682a26137f04dfa",
+  "_ssMd5_caixa3d": "2e54c0893d43a31a7c9d54a4d1443f6b"
 }

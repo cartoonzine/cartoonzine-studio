@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Tenkaichi%20Bushi%20-%20Keru%20Naguuru%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tenkaichi-bushi-keru-naguuru--capa-042c69.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tenkaichi-bushi-keru-naguuru--banner-ade97d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tenkaichi-bushi-keru-naguuru--logo-f58803.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--nes--tenkaichi-bushi-keru-naguuru--previa-f2418c.png",
+  "descricao": "Tenkaichi Bushi é um jogo de luta individual de artes marciais ambientado na China antiga.\r\n\r\nUsando gráficos 2D de rolagem lateral com um design distinto de desenho animado, o jogador assume o controle de um único lutador enquanto tenta derrotar seu oponente em batalhas de um turno. O combate é controlado com um único botão de ataque que pode desencadear todos os tipos de movimentos quando pressionado em conjunto com as setas direcionais. Esses movimentos variam de lutador para lutador, pois os jogadores podem escolher entre 15 lutadores diferentes, cada um com suas próprias estatísticas e movimentos, e então competir contra os outros para ver quem tem a honra de se tornar um Grande Mestre.",
+  "ano": 1989,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Tenkaichi Bushi - Keru Naguuru (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18892,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "042c697b1730a01a738bc119da0637dc",
+  "_ssMd5_logo": "f58803e066a90b679baaa12528d6a4a4",
+  "_ssMd5_banner": "ade97d9563e64c03cf0966b361b2d6c8",
+  "_ssMd5_previa": "f2418cfc8ee98fb013818e99173d1cd4",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "cd493296c81dc2b446b9465ce3e8358f",
+  "_ssMd5_caixa3d": "3c3e0f4d88debc5fd588ceb779d5dbfe"
 }

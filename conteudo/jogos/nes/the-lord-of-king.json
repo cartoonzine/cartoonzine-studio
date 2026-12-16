@@ -1,10 +1,33 @@
 {
-  "nome": "The Lord of King",
+  "nome": "Astyanax",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20L/Lord%20of%20King%2C%20The%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--astyanax--capa-f577b7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos--nes--astyanax--banner-a84378.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--astyanax--logo-5d5060.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--astyanax--previa-7e6e5e.png",
+  "descricao": "Você é Astyanax, um garoto de dezesseis anos que tem o mesmo sonho noite após noite: uma princesa pedindo ajuda. Uma tarde, você é convocado para o mundo de Remnia por Cutie, uma duende, para salvar a princesa do reino. Você é o escolhido mencionado pelas profecias deles!\r\n\r\nSim, este é o seu cenário típico de história de fantasia. Você deve salvar o reino da horda maligna de Blackhorn! Ao longo do caminho, você encontrará poderes que o tornarão mais fortes e atualizarão sua arma; e você também pode desencadear ataques mágicos que atingem todos os inimigos na tela.",
+  "ano": 1990,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Lord of King, The (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1587,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "f577b768c643e797eaa88dca70a1e37e",
+  "_ssMd5_logo": "5d506002202ac7bc202bf93335773a09",
+  "_ssMd5_previa": "7e6e5e0fe1fdd8371642dcf467940087",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "8aa0096d0a592f493bebd17350f00800",
+  "_ssMd5_banner": "a8437834be6ae0507602bfd5303a308e",
+  "_ssMd5_caixa3d": "6e9948d06e3316485532a481b82900a2"
 }

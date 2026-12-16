@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Mario/Super%20Mario%20Bros.%203%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-mario-bros-3--capa-8c5671.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-mario-bros-3--banner-0cf3ed.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-mario-bros-3--logo-d14805.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--super-mario-bros-3--previa-d54788.png",
+  "descricao": "Bowser está de volta e, junto com os filhos de Bowser, quer estragar o dia de Mario mais uma vez.\r\n\r\nDesta vez, junto com a prenda da princesa, a equipe de Bowser também pegou as varinhas mágicas dos reis de cada terra e as transformou em criaturas.\r\nCabe a Mario e Luigi recuperar as varinhas mágicas, derrotar Bowser e salvar a princesa antes do dia terminar.\r\n\r\nVelhos e novos power-ups abundam em cada nível para os Mario Brothers, incluindo o retorno do Super Mushroom e Fire Flower, além dos novos power-ups, incluindo o traje de sapo, a flauta de dobra e o mais importante de tudo, a folha , que permite ao jogador voar e atacar inimigos com seu rabo.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Super Mario Bros. 3 (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 1246,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "8c5671857c85fdc3cd91451c9a20cd97",
+  "_ssMd5_logo": "d14805dad4470ce6d2c254a8e716d0cc",
+  "_ssMd5_banner": "0cf3eddce34aa7b84cfa52932321af90",
+  "_ssMd5_previa": "d54788ffed6d84a92568c31bfaf1f69a",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "169c9213ca6ad0fad4e1f76b4a0f53c2",
+  "_ssMd5_caixa3d": "e964dd3f75838b68d3af4d3a4c76ecea"
 }

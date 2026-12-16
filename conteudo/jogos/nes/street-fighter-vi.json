@@ -1,10 +1,33 @@
 {
-  "nome": "Street Fighter VI",
+  "nome": "Street Fighter 2",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20S/Street%20Fighter%20VI%20(Nude%20Chun-%20Li%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--street-fighter-2--capa-ee4988.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--street-fighter-2--banner-6088f9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--street-fighter-2--logo-d4f4c2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--street-fighter-2--previa-72576f.png",
+  "descricao": "Street Fighter II: The World Warrior é uma versão não licenciada do jogo de luta de mesmo nome. O jogo é uma versão simplificada do Street Fighter II original. O jogador pode escolher entre 4 personagens: Ryu, Chun-Li, Guile e Zangief. Também há Vega (M. Bison nos territórios ocidentais) como o chefe final, embora seu nome seja digitado incorretamente como &quot;Viga&quot; neste jogo. Todos eles têm seus movimentos (embora o Spinning Piledriver de Zangief pareça estar faltando). Como na versão original, o jogador luta por meio de outros personagens selecionáveis ​​(aqui em uma ordem predefinida), eventualmente chegando à batalha final com M.Bison / Vega. O jogador só tem um continuar, ao contrário do jogo oficial.",
+  "ano": 1992,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Street Fighter VI (Nude Chun- Li Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 143329,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "ee4988497d421a57476c0010e6619feb",
+  "_ssMd5_logo": "d4f4c285e70b916c8881ffb76c1f457e",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_caixa3d": "175ee37cb9a587e29872e469ec4cc8d3",
+  "_ssMd5_cartucho": "517f8db7540244ea58e68b502a883c82",
+  "_ssMd5_banner": "6088f986e7e8b782eab0bdbabb3962aa",
+  "_ssMd5_previa": "72576fb4b108a71b0329636ffd42c026"
 }

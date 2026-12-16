@@ -4,8 +4,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Best%20Shoot%20'em%20Ups%20-%20Retro-Sanctuary.com/Summer%20Carnival%20'92%20-%20Recca%20(J)%20%5BT%2BEng1.00_AGTP%5D.nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Games%20That%20Pushed%20the%20Hardware%20Limits%20-%20Racketboy.com/Summer%20Carnival%20'92%20-%20Recca%20(J)%20%5BT%2BEng1.00_AGTP%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--summer-carnival-92-recca--capa-46f3d2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--summer-carnival-92-recca--banner-75ccad.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--summer-carnival-92-recca--logo-259580.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos--nes--summer-carnival-92-recca--previa-a2aab6.png",
+  "descricao": "Concebido como uma entrada para uma competição de desenvolvimento de jogos, este jogo seria mais tarde publicado pela Naxat Soft em 1992. Este tiro frenético dispara o sistema Famicom e os reflexos do jogador com enormes quantidades de inimigos, mantendo uma jogabilidade suave e rápida! Além de uma campanha single player, também há modos de ataque de pontuação e ataque de tempo disponíveis.",
+  "ano": 1992,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Summer Carnival '92 - Recca (J) [T+Eng1.00_AGTP].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-16",
+  "_ssRomEm": "2026-12-16",
+  "_ssId": 18875,
+  "_ssRegiaoOk": "2026-12-16",
+  "_ssMd5_capa": "46f3d283622779de80cb1bcb2cdcff93",
+  "_ssMd5_logo": "2595807c712240f9236502b8a1e5a369",
+  "_ssMd5_banner": "75ccad549154fa51d9876fd37ee65c8f",
+  "_ssMd5_previa": "a2aab66acdb9ed3429a0f0a8e8e89c3a",
+  "_ssCartEm": "2026-12-16",
+  "_ssPreviaEm": "2026-12-16",
+  "_ssMidiaOk": "2026-12-16",
+  "_ssMd5_cartucho": "2462257297c66f1dde84feda5ce68a5a",
+  "_ssMd5_caixa3d": "d729098106c7746bc316e7ca093c89df"
 }
