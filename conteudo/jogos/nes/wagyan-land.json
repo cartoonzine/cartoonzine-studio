@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Wagyan%20Land%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wagyan-land--capa-78c1ce.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wagyan-land--banner-1ecadb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wagyan-land--logo-b32814.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wagyan-land--previa-f7cc6e.png",
+  "descricao": "Wagan Land is a platform game series released produced by Namco (now Namco Bandai Games) that has been sold exclusively in Japan.\r\n\r\nThe series stars Wagan, a mysterious creature resembling a green mechanical dinosaur who must protect his homeland of Wagan Land from the mad scientist Dr. Devil. The games features standard side-scrolling stages where the player must reach the goal, as well as boss encounter where the player must compete in a mini-game such as concentration and shiritori. \r\n\r\nThe objective of the game is to reach the end of each action scene by making the best use of Wagan's sound wave attacks and jumping ability. The player must confront a boss at the end of certain stages, but instead of actually fighting the boss in battle, the player is challenged to a mini-game where they must score more points than their opponent. The graphics in this installment featured simple backgrounds with bright colors. The boss theme that was later used in Wagan Land 2 and Super Wagan Land was first used in this installment for the shiritori and concentration mini-games.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Wagyan Land (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 71563,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "78c1ce3bfadfc585a62f2948203be66e",
+  "_ssMd5_logo": "b328149b5e8ea3c7de1d0688c5a2c047",
+  "_ssMd5_banner": "1ecadbd3976d3ab2f04bf26390e74ba3",
+  "_ssMd5_previa": "f7cc6e4a269da91d06dea053a6539243",
+  "_ssMd5_cartucho": "eec7e1718c442c1b8a66495c6b279826",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "eabbbf0cfff4ba4e675fe02b04277ce3"
 }

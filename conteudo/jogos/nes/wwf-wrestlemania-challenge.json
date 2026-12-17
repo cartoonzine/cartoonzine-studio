@@ -4,8 +4,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20W/WWF%20Wrestlemania%20Challenge%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Rare/WWF%20Wrestlemania%20Challenge%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-wrestlemania-challenge--capa-0987b4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-wrestlemania-challenge--banner-b21e41.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-wrestlemania-challenge--logo-f22524.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-wrestlemania-challenge--previa-9c0027.png",
+  "descricao": "Este jogo apresenta muitos dos grandes nomes da WWF, como Ravishing Rick Rude, The Big Boss Man, Andre The Giant, &quot;The Macho Man&quot; Randy Savage, Hulk Hogan, &quot;Hacksaw&quot; Jim Duggan, Brutus &quot;The Barber&quot; Beefcake e The Ultimo guerreiro. Você pode seguir uma pequena carreira tentando se tornar o campeão da WWF Wrestling jogando como você. Também há play-offs um a um. Tag equipes de 2 vs. 2 também são outra opção. A série de sobreviventes é onde 3 lutadores enfrentam 3 lutadores, e o último time que está em pé após a eliminação do outro é o vencedor.",
+  "ano": 1990,
+  "generos": [
+    "Esporte",
+    "Esporte / Combate"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "WWF Wrestlemania Challenge (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1506,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "0987b44cd7f1b44274c12cee656f34ff",
+  "_ssMd5_logo": "f22524a2bdff4edcb5444ba2e765feac",
+  "_ssMd5_banner": "b21e4162cc5546f0f6064845d89cbbee",
+  "_ssMd5_previa": "9c0027e9d5ca11ca32784b55bef73271",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "834058753fedf47243abc47a48a59673",
+  "_ssMd5_caixa3d": "967508f96c95a3d998c2d44d60ad2742"
 }

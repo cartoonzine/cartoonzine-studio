@@ -1,11 +1,34 @@
 {
-  "nome": "Transformers - More Than Meets the Eye",
+  "nome": "Transformers - The Headmasters",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20T-Z/Transformers%20-%20More%20Than%20Meets%20the%20Eye%20(Pac-Man%20Hack).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20T-Z/Transformers%20-%20More%20Than%20Meets%20the%20Eye%20(Transformers%20-%20Comvoy%20no%20Nazo%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--transformers-the-headmasters--capa-b2741c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--transformers-the-headmasters--banner-42d39a.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--transformers-the-headmasters--logo-5f32bf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--transformers-the-headmasters--previa-276469.png",
+  "descricao": "Transformers: The Headmasters is a 1987 Family Computer Disk System game by Takara based on the popular cartoon series of the same name and released only in Japan. The game stars the Autobot Headmasters as the protagonists and playable characters. The game is infamous for its high level of difficulty and off-key background music.\r\n\r\nYou play as one of the Autobot Headmaster through four planets, fighting the Decepticons. Unlike it predecessor, Transformers: Convoy no Nazo, players cannot switch between robot and vehicle mode. Instead, each level contains an initial vehicle mode stage, followed by a robot mode stage. Players start out with only Chromedome. They can switch between Autobots at any time, but only if that Autobot has been collected. Players must rescue them throughout the game, as they will be flown in by helicopter in the vehicle mode stage, or found in one of the rooms of the robot mode stage. Since Headmasters was developed for the FDS, it contains a save game feature similar to those found in early The Legend of Zelda and Metroid games.",
+  "ano": 1987,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Transformers - More Than Meets the Eye (Pac-Man Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 98693,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "b2741c9c4a7e61540c5aa9b01cb87267",
+  "_ssMd5_logo": "5f32bf66111842f2c2f87d72c5f98777",
+  "_ssMd5_banner": "42d39aefb92484665b013c8f21bb88ee",
+  "_ssMd5_previa": "27646994320bef3ab02ffd8f2a7a4896",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "86ec3fa2d8819f82b795d420f06fc345",
+  "_ssMd5_caixa3d": "1a88aba618f34d44f3cdf87cf9c5796f"
 }

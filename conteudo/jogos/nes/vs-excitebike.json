@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Vs.%20Excitebike%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--vs-excitebike--capa-7faaf4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--vs-excitebike--banner-a65bcc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--vs-excitebike--logo-777b00.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--vs-excitebike--previa-239d33.png",
+  "descricao": "Vs. Excitebike is a motorcross racing simulation game developed by Nintendo as a sequel to Excitebike for the Famicom Disk System. It was also released in the arcades but the Famicom Disk System is arguably better with additional features.  It comes with some improved features, including a simultaneous two player mode that the original game lacked, and an improved track save system (the tracks were saved to the writable portion of the disk). The music is completely different; none of the songs from the original game are present in this version, and a background theme is played during gameplay. There is also a new bonus round that has you jumping over trucks.",
+  "ano": 1988,
+  "generos": [
+    "Corrida, Pilotagem",
+    "Corrida, Pilotagem / Moto"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Vs. Excitebike (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 88266,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "7faaf4f0d15e36c5cbbb596abd9764c4",
+  "_ssMd5_logo": "777b00be72c966481a12c19725be9217",
+  "_ssMd5_banner": "a65bcc310d644f1ae33666bf78213e7e",
+  "_ssMd5_previa": "239d33753b68e544900e583ceb294c38",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "9113c8f44c927292aceefa19bad95cb4",
+  "_ssMd5_caixa3d": "e6c3582a79426ddf27d1521aa4b42635"
 }

@@ -6,8 +6,32 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/2%20Player%20Co-Op/Twin%20Cobra%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%202%20Player%20Co-Op/Twin%20Cobra%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twin-cobra--capa-9f6ee8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twin-cobra--banner-5a6f6f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twin-cobra--logo-e0ea25.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twin-cobra--previa-06b1f9.png",
+  "descricao": "Conversão do jogo original do Toaplan, esta conversão é baseada na versão japonesa para 1 jogador (Ultimate Tiger).\r\n\r\nVocê pilotou o helicóptero de assalto TC-17 Twin Cobra para combater as forças do comandante Anziga, o líder míope da nação de Kaban. Seu trabalho é voar para Kaban e destruir toda a base militar do comandante Anziga.\r\n\r\nVocê lutará contra pequenos helicópteros, tanques e armas estacionárias, derrotará os grandes helicópteros para obter power-ups. Ao escolher ícones coloridos (azul, amarelo, vermelho ou verde), você pode mudar para diferentes tipos de armas. O azul é um tiro espalhado para a frente, o amarelo é um tiro em quatro direções, o vermelho é um tiro a laser amplo para a frente e o verde é um tiro a laser contínuo para a frente.\r\n\r\nNo final de cada seção, você pousa em um navio transportador e conta seus bônus.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Twin Cobra (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1881,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "9f6ee82ed8a70392dd275a40053c299b",
+  "_ssMd5_logo": "e0ea25ba2153a3f6e5437c93fb24f507",
+  "_ssMd5_previa": "06b1f9fdb06d1df17edf98c5e215cfcc",
+  "_ssMd5_banner": "5a6f6fa22c3f60c525aa48f8772b7720",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "d5ab7da0a6c29931bc61031f2bddb5f2",
+  "_ssMd5_caixa3d": "9854a9796e04eb1323e1969aa0532a0a"
 }

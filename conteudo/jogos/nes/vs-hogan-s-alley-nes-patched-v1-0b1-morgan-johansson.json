@@ -1,9 +1,32 @@
 {
-  "nome": "VS. Hogan's Alley NES Patched v1.0b1 Morgan Johansson",
+  "nome": "Hogan's Alley",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/2%20Nintendo%20VS.%20System%20Arcade/VS.%20Hogan's%20Alley%20(VS)%20NES%20Patched%20v1.0b1%20%5BFIX%5D%20Morgan%20Johansson.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--hogan-s-alley--capa-0bb0fc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--hogan-s-alley--banner-891c2f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--hogan-s-alley--logo-37d145.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--hogan-s-alley--previa-0d14ff.png",
+  "descricao": "Este jogo envolve o uso do Nintendo Light Zapper e não possui, de fato, nenhum enredo. Você está na delegacia praticando tiro ao alvo, com três alvos ao mesmo tempo com pelo menos uma pessoa inocente ou em um beco com alvos bons e ruins nas janelas e andando na calçada. Depois, há o Trick Shot, onde você atira nas latas, tentando fazê-las aterrissar em um espaço para ganhar pontos, ou pelo menos não deixá-las cair no chão.",
+  "ano": 1985,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "VS. Hogan's Alley (VS) NES Patched v1.0b1 [FIX] Morgan Johansson.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1564,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "0bb0fcad909d223ce3bccbde46253ef5",
+  "_ssMd5_logo": "37d14533a1c405919ed2ccb6f060879f",
+  "_ssMd5_banner": "891c2f5b40b9b753caf36a18aba8b597",
+  "_ssMd5_previa": "0d14ffb029301df2f8b81bc9a9075a83",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "4ac39d06368d4804cc352224d584e7af",
+  "_ssMd5_caixa3d": "038c314c0a8e9562efea01710f62b2ab"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Todos Contra TCHECO 2.0 by Macbee",
+  "nome": "Rockin' Kats",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20T-Z/Todos%20Contra%20TCHECO%202.0%20by%20Macbee%20(Rockin'%20Kats%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--rockin-kats--capa-786659.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--rockin-kats--banner-0e9510.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--rockin-kats--logo-51f56c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--rockin-kats--previa-80aa27.png",
+  "descricao": "Willy é um jovem gato de jazz que atende pelo nome de &quot;The Rockin 'Kat&quot;. Sua namorada, Jill, foi sequestrada por Mugy, o chefe do crime local.\n\nNeste jogo de rolagem lateral, você deve ajudar Rockin 'Kat Willy para salvar sua namorada através de 7 etapas. Cada estágio é um programa de TV transmitido através de diferentes canais de um aparelho de TV, e você deve escolher qual canal deseja reproduzir. Através dos canais, Willy será enviado para diferentes programas temáticos, como filmes ocidentais, filmes de gangster, etc, além de alguns canais bônus.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Todos Contra TCHECO 2.0 by Macbee (Rockin' Kats Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1857,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "786659add4f7143430bdf49baf67dd31",
+  "_ssMd5_logo": "51f56c7a3504d1553bdcc9b84f0476c4",
+  "_ssMd5_banner": "0e9510eee3741da29716eedf517010f6",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_previa": "80aa272fb398ac1d5fb3d99cc2c4e38e",
+  "_ssMd5_cartucho": "aa96218cd760aefb35c1f4581335ff02",
+  "_ssMd5_caixa3d": "f0094303dacf57c249cdb8442a7a0a14"
 }

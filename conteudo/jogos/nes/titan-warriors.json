@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Titan%20Warriors%20(USA)%20(Proto).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--titan-warriors--capa-164aba.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--titan-warriors--banner-ce6af0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--titan-warriors--logo-cf6a23.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--titan-warriors--previa-ea11f5.png",
+  "descricao": "Titan Warriors é um shoot them up cancelado que foi desenvolvido pela Capcom para o NES / Famicom, em 1988. O jogo era para ser uma sequência de Vulgus, um shooter arcade desenvolvido e publicado pela Capcom no Japão em 1984.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "Protótipo",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Titan Warriors (USA) (Proto).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 88554,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "164aba6b1e9dafe11c05fbe9c0fa71dc",
+  "_ssMd5_logo": "cf6a236f371dc30245425e20bf5f3bd8",
+  "_ssMd5_banner": "ce6af0b58c47252bcb0db08b54af99dc",
+  "_ssMd5_previa": "ea11f5d9beefb179f856c3b2ed989595",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "a8afb55dba3c57308b19947b03e988c9",
+  "_ssMd5_caixa3d": "ee4270767382eeb7caa8f08c20d61a4f"
 }

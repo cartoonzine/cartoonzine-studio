@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20W/Whomp%20'Em%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--whomp-em--capa-2f5a98.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--whomp-em--banner-0bc652.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--whomp-em--logo-6bb07f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--whomp-em--previa-6a9817.png",
+  "descricao": "Whomp 'Em conta a história de um pequeno índio nativo americano chamado Soaring Eagle, que está em uma missão para encher sua bolsa mágica com totens. Esses totens são guardados por chefes temíveis no final de diferentes ambientes espalhados por todo o país. Cada totem dá à Soaring Eagle um novo poder para ajudá-lo a completar sua jornada.\r\n\r\nWhomp 'Em é um jogo de plataformas de rolagem lateral. O herói pode correr, pular e atacar com sua lança. Não apenas ele pode apontar para a frente com sua lança, mas também pode voar para cima ou para baixo enquanto pula. Além disso, ele pode usar sua lança para se defender de ataques vindos de cima.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Whomp 'Em (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1859,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "2f5a98cd8e4c65e99062112dcc5f3624",
+  "_ssMd5_logo": "6bb07f97b640da7a76bed5f7fea0c2c3",
+  "_ssMd5_banner": "0bc652cef04902da0154555bbb4e0f00",
+  "_ssMd5_previa": "6a98176df7e911e802321c47b6f496d8",
+  "_ssMd5_cartucho": "bf56fae161683adca456cc30a814d0fc",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "9b3a2a24c5f45d727970ea68e35d0a2f"
 }

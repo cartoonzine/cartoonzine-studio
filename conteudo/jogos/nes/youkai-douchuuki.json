@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Youkai%20Douchuuki%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--youkai-douchuuki--capa-18efa1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--youkai-douchuuki--banner-71e8f2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--youkai-douchuuki--logo-bfd411.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--youkai-douchuuki--previa-054dd7.png",
+  "descricao": "O jogador controla um menino chamado Tarosuke, que viaja através de &quot;Jigoku&quot; (o conceito japonês de Inferno) lutando contra &quot;yokai&quot; (monstros japoneses míticos) em seu caminho para seu destino final, conforme determinado por Buda. Ele destrói seus inimigos disparando pequenas balas Ki, que podem ser carregadas para aumentar seu poder; no entanto, se sobrecarregado, ele fica incapaz de se mover ou lutar por alguns segundos. Durante as batalhas contra chefes, Tarosuke se ajoelha em um santuário para Buda e ora, convocando &quot;Monmotaro&quot; (não deve ser confundido com &quot;MomotarÅ&quot;), um espírito que flutua no ar e joga bolas de energia sobre o chefe e quaisquer lacaios que ele tenha. Assim que o chefe for derrotado, Tarosuke vai para a próxima fase.",
+  "ano": 1988,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Youkai Douchuuki (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 78580,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "18efa145664d26ff58ef367111de0c96",
+  "_ssMd5_logo": "bfd41109331186a3d73dafd74b1f4586",
+  "_ssMd5_banner": "71e8f2b53567b924b6e7933d20da8f02",
+  "_ssMd5_previa": "054dd72132104c056347885084d4c0ca",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "617a060b1ebedf7653799f1c51b3be95",
+  "_ssMd5_caixa3d": "9853c13e6e55320848949b39046fe010"
 }

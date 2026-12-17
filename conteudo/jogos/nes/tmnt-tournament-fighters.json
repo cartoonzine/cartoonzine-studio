@@ -1,10 +1,33 @@
 {
-  "nome": "TMNT - Tournament Fighters",
+  "nome": "Teenage Mutant Ninja Turtles : Tournament Fighters",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20T-Z/TMNT%20-%20Tournament%20Fighters%20(Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--teenage-mutant-ninja-turtles-tournament-fighters--capa-04960b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--teenage-mutant-ninja-turtles-tournament-fighters--banner-af6768.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--teenage-mutant-ninja-turtles-tournament-fighters--logo-d73885.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--teenage-mutant-ninja-turtles-tournament-fighters--previa-1079a3.png",
+  "descricao": "[Este item foi dividido e as informações podem não estar completas com precisão. Os usuários são avisados ​​de que informações incorretas podem aparecer na descrição que não se aplica a esta plataforma e precisam ser revisadas]\r\n\r\nO jogo apresenta as 4 tartarugas originais dos jogos anteriores da série, bem como outros lutadores.\r\n\r\nO jogo está muito na tradição das séries Mortal Kombat ou Street Fighter, colocando você contra os adversários um de cada vez. Alguns lutadores (além das tartarugas) serão familiares, como o Casey Jones, ou mesmo o Shredder.",
+  "ano": 1994,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "TMNT - Tournament Fighters (Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1345,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "04960ba012bae4468cc825a9dde08c25",
+  "_ssMd5_logo": "d7388575da433504baa2131f8a571ac9",
+  "_ssMd5_banner": "af6768bc61a1a6965b4335943c7d2748",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_previa": "1079a3656df49b8af388567198454978",
+  "_ssMd5_cartucho": "5b8399cb4cebb296a78ff32af9d1ed3f",
+  "_ssMd5_caixa3d": "af8a513ad137e711a59fc1faa6f92adf"
 }

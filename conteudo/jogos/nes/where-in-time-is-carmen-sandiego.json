@@ -1,10 +1,33 @@
 {
-  "nome": "Where in Time Is Carmen Sandiego",
+  "nome": "Where in Time is Carmen Sandiego?",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20W/Where%20in%20Time%20Is%20Carmen%20Sandiego%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--where-in-time-is-carmen-sandiego--capa-2feb1a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--where-in-time-is-carmen-sandiego--banner-e74a55.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--where-in-time-is-carmen-sandiego--logo-370aaf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--where-in-time-is-carmen-sandiego--previa-b2791e.png",
+  "descricao": "Carmen Sandiego e sua turma estão soltos mais uma vez, e é o trabalho dos jogadores capturá-la! Desta vez, o jogador não só precisa descobrir onde está, mas também quando está. Viajando para vários locais, eles precisam reunir pistas, interrogando testemunhas e procurando locais para fechar e capturar Carmen Sandiego. Incluído no jogo está a The New America Desk Encyclopedia para ajudar a tornar as pistas mais significativas (e agir como uma forma de proteção contra cópia!).",
+  "ano": 1991,
+  "generos": [
+    "Educacional"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Where in Time Is Carmen Sandiego (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1687,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "2feb1a9e4aff794082cec43403d767e4",
+  "_ssMd5_logo": "370aaf0369b0a94d39dd1aeb9d835fac",
+  "_ssMd5_banner": "e74a55fc153b83a4f93b000bb36e251d",
+  "_ssMd5_previa": "b2791e9358398562ba4c59f052b03ed7",
+  "_ssMd5_cartucho": "be354479eda4099aab33a3e0fb80f826",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "f9103cbc17714f84c2c93db6bc6e54e0"
 }

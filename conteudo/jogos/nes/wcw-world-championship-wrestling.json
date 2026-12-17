@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20W/WCW%20World%20Championship%20Wrestling%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wcw-world-championship-wrestling--capa-d3e05b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wcw-world-championship-wrestling--banner-167616.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wcw-world-championship-wrestling--logo-bedcd1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wcw-world-championship-wrestling--previa-eed42b.png",
+  "descricao": "WCW: World Championship Wrestling é um jogo de luta isométrica da National Wrestling Alliance.\r\nOs jogadores podem optar por participar de partidas de um ou dois jogadores como lutas individuais a 1vs1 ou equipes de tag 2vs2. Ao selecionar um modo, os jogadores escolhem seus personagens dentre os doze lutadores da liga da NWA. Os personagens licenciados incluem: Rick Flair (&quot;Nature Boy&quot;), Sting, Lex Luger (&quot;Pacote Total&quot;), Mike Rotunda, Road Warrior Hawk, Road Warrior Animal, Steve Williams (&quot;Dr. Morte&quot;), Kevin Sullivan (&quot; Gamemaster &quot;), Ricky Steamboat (&quot; O Dragão &quot;), Ric Steiner (&quot; Dogface Gremlin &quot;), Eddie Gilbert (&quot; Hotstuff &quot;) e Michael PS Hayes. Cada lutador tem habilidades únicas não compartilhadas pelos outros, incluindo movimentos de finalização e arremesso de corda.",
+  "ano": 1990,
+  "generos": [
+    "Esporte",
+    "Esporte / Luta Livre"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "WCW World Championship Wrestling (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1730,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "d3e05b2073c07962cb620d59cae3b946",
+  "_ssMd5_logo": "bedcd11e1d41ecd28b3acee5cbfc7e38",
+  "_ssMd5_banner": "16761629e8560487d7bc364fe0dd4bb1",
+  "_ssMd5_previa": "eed42be457e907d3640cf1df91488d99",
+  "_ssMd5_cartucho": "cf2b55489e2a7c8a666659d65505d7bd",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "1700a84e68be09627bde67ba0565910e"
 }

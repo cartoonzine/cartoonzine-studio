@@ -3,8 +3,32 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20W/WWF%20King%20of%20the%20Ring%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-king-of-the-ring--capa-c5ccb9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-king-of-the-ring--banner-1124b4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-king-of-the-ring--logo-075753.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-king-of-the-ring--previa-820b5e.png",
+  "descricao": "WWF King of the Ring Outro clone de luta livre lançado nos dias com algumas pequenas diferenças, como classificações de habilidades, o que lhe dá uma sensação estratégica. Existem nove lutadores no total - Hulk Hogan, Randy Savage, Lex Luger, o falecido Yokozuna, Razor Ramon, Bret Hart, Shawn Michaels, o falecido Sr. Perfeito e, em um toque, o nono lutador que o jogador pode criar com atributos personalizados. O jogo apresenta partidas individuais, partidas de campeonatos, partidas de tag team e o torneio King of the Ring.",
+  "ano": 1993,
+  "generos": [
+    "Esporte",
+    "Esporte / Combate"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "WWF King of the Ring (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1688,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "c5ccb9599bcbc15b8084e209c5b606a1",
+  "_ssMd5_logo": "075753ced9467e0df6021589d1aaa9e2",
+  "_ssMd5_banner": "1124b4f999a16163370700b2feefc857",
+  "_ssMd5_previa": "820b5e3a0ae9dab247fde6c28bc0a93d",
+  "_ssMd5_cartucho": "923a90866ef1b31886fb098e451008c3",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "d373d3fc2b308a37a354cc6aa8e5a93e"
 }

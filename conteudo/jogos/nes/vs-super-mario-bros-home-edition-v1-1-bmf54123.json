@@ -1,10 +1,33 @@
 {
-  "nome": "VS. Super Mario Bros. Home Edition v1.1 BMF54123",
+  "nome": "Mario Bros. Classic",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/2%20Nintendo%20VS.%20System%20Arcade/VS.%20Super%20Mario%20Bros.%20Home%20Edition%20(Hack)%20v1.1%20BMF54123.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--mario-bros-classic--capa-328b2e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--mario-bros-classic--banner-2931b8.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--mario-bros-classic--logo-7ec87d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--mario-bros-classic--previa-923f61.png",
+  "descricao": "Este é um remake do jogo NES de 1983 &quot;Mario Bros.&quot; Mas, apesar do original, esta versão tem um controle mais refinado e intervalos de cena mais semelhantes à versão original do Arcade. Este jogo só foi lançado na Europa como parte da &quot;Série Clássica&quot;.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "VS. Super Mario Bros. Home Edition (Hack) v1.1 BMF54123.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 189438,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "328b2ec827a7121b5a6ab8e495a48f0e",
+  "_ssMd5_logo": "7ec87d6d4232bb83a9057850e3deca47",
+  "_ssMd5_previa": "923f61b143c7b9445bc3096ed4efa5c7",
+  "_ssMd5_banner": "2931b8540da5e96ef0bed945df83b2ce",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "ff965e34ed281910be6520dce1d235b6",
+  "_ssMd5_caixa3d": "058370f7420a7f17c9504e5427296341"
 }

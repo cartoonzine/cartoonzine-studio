@@ -1,9 +1,33 @@
 {
-  "nome": "VS. Ice Climber NES Patched v2.0b Morgan Johansson",
+  "nome": "Ice Climber",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/2%20Nintendo%20VS.%20System%20Arcade/VS.%20Ice%20Climber%20(VS)%20NES%20Patched%20v2.0b%20%5BFIX%5D%20Morgan%20Johansson.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ice-climber--capa-cf6a6d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ice-climber--banner-5a6dc0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ice-climber--logo-e41faf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ice-climber--previa-adeafb.png",
+  "descricao": "No Ice Climber, um ou dois jogadores precisam subir no topo de 32 montanhas diferentes. Cada montanha é dividida em oito níveis de plataformas, juntamente com um estágio de bônus no topo. Tentando impedi-lo de progredir para cima, existem diferentes criaturas, que variam de ursos polares a condores, além de paisagens traiçoeiras com pingentes caindo, plataformas móveis e pisos gelados. Para ajudar, sua única arma é um martelo que pode ser usado para nocautear os inimigos, além de quebrar tijolos nas plataformas, para dar a você espaço para saltar para o próximo nível. Quando você finalmente chegar ao topo, é hora de passar para o próximo nível mais difícil.",
+  "ano": 1985,
+  "generos": [
+    "Plataforma",
+    "Plataforma / Corre e Pula"
+  ],
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "VS. Ice Climber (VS) NES Patched v2.0b [FIX] Morgan Johansson.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1356,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "cf6a6d16ebe66b4c8575728ffdae0286",
+  "_ssMd5_logo": "e41fafc7c29aecd059fc0b0b2bdedd06",
+  "_ssMd5_banner": "5a6dc036312d2777f8ae8556057711fd",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_previa": "adeafb5174bea23e05c2b3f2795235ef",
+  "_ssMd5_cartucho": "38fd92c134a2084c56e037c4469ccaa3",
+  "_ssMd5_caixa3d": "6c344a92c890b9ea82b0080fcff1b8a5"
 }

@@ -6,8 +6,33 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Publisher%20Nintendo/Wario's%20Woods%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Mario/Wario's%20Woods%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wario-s-woods--capa-fce5b7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wario-s-woods--banner-ae444e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wario-s-woods--logo-1bb423.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wario-s-woods--previa-f1abf3.png",
+  "descricao": "Cabe ao Toad manter a floresta segura neste novo Quebra-cabeças!\r\nToad está de volta em sua própria grande aventura com o desafio de Tetris. Depende de você e Toad manter a paz no Reino dos Cogumelos - e isso significa superar o perverso Wario!\r\nMonstros, duendes e bombas caem do céu cada vez mais rápido quando Wario os atira na floresta. Toad deve lutar para pegar e alinhar as peças do quebra-cabeça caindo para eliminar o domínio maligno de Wario. Se você gosta de Tetris, este jogo é para você!\r\n- Escolha ação para um ou dois jogadores!\r\n- Corra no campo para alinhar peças de quebra-cabeça e bombas!\r\n- Muitos níveis, de desafiador a estressante!",
+  "ano": 1994,
+  "generos": [
+    "Quebra-cabeças",
+    "Estratégia",
+    "Quebra-cabeças / Queda"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Wario's Woods (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1285,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "fce5b70221ecc06c23091e04a41c6862",
+  "_ssMd5_logo": "1bb42300c060c18a4abbc774fb0ef42c",
+  "_ssMd5_banner": "ae444ecaf7deb62240017d57204f7d6e",
+  "_ssMd5_previa": "f1abf3a905da5786383aa50689c948f4",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "c9049a3733e51a4600d4527fb62c74ac",
+  "_ssMd5_caixa3d": "7ec3e537529dd29d12c14a9ae29018b9"
 }

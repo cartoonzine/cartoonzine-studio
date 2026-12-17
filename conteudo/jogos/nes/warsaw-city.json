@@ -1,10 +1,33 @@
 {
-  "nome": "Warsaw City",
+  "nome": "Battle City",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20T-Z/Warsaw%20City%20(Battle%20City%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--battle-city--capa-e1d1a0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--battle-city--banner-37c6da.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--battle-city--logo-bf98e6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--battle-city--previa-8d9d12.png",
+  "descricao": "Controle um tanque versátil em arenas repletas de inimigos com a missão de defender sua base enquanto derrota todo mundo.",
+  "ano": 1985,
+  "generos": [
+    "Tiro"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Warsaw City (Battle City Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1660,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "e1d1a074cbe03c8e6a13192272639155",
+  "_ssMd5_logo": "bf98e66c9122241f905cb60aa3c84f85",
+  "_ssMd5_banner": "37c6da6d41988e28e1b02ff9e90fcab6",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_previa": "8d9d12c6c1536d27b41d020e78f46ad4",
+  "_ssMd5_cartucho": "f9abff93f2207b820d23ca6a70e23d58",
+  "_ssMd5_caixa3d": "57268bb2cccc637617d354ecf4b5a04b"
 }

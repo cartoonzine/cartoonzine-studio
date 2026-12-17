@@ -3,8 +3,33 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Times%20of%20Lore%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--times-of-lore--capa-0c172b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--times-of-lore--banner-83e795.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--times-of-lore--logo-e72a22.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--times-of-lore--previa-2afbaf.png",
+  "descricao": "Um RPG de ação simples após as aventuras de um jovem guerreiro (bárbaro forte, cavaleiro blindado ou valquíria rápida) para ajudar um reino enfraquecido por várias ameaças e recuperar Artefatos especiais que uma vez tornaram o reino forte.\n\nA jogabilidade consiste em mover seu personagem em tempo real por vários terrenos, como florestas, cidades e masmorras. O jogador reúne itens básicos, como saúde e poções mágicas, e armas cada vez mais poderosas à medida que avança na história. As conversas são tratadas através de frases-chave. O combate também é em tempo real, contra alguns tipos de criaturas (esqueletos, orcs, malandros) dos quais pode haver vários odores.",
+  "ano": 1991,
+  "generos": [
+    "Aventura",
+    "Jogos de RPG",
+    "RPG de Ação"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Times of Lore (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1809,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "0c172b943453ddf726d392a0cfbc264c",
+  "_ssMd5_logo": "e72a2261ade307bf811f596818c5438a",
+  "_ssMd5_banner": "83e7950345654419be2aeafde88e8ac0",
+  "_ssMd5_previa": "2afbafd5bb30314d0c1adeb7f9f1fb93",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "ed52388044629fb561e575ed316408b7",
+  "_ssMd5_caixa3d": "d3515d28cfd242ec5174f2519f8140ad"
 }

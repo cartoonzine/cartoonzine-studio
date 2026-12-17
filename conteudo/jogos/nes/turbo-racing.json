@@ -1,10 +1,33 @@
 {
-  "nome": "Turbo Racing",
+  "nome": "Al Unser Jr. Turbo Racing",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Turbo%20Racing%20(Europe).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--al-unser-jr-turbo-racing--capa-7f5ce2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--al-unser-jr-turbo-racing--banner-bf531a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--al-unser-jr-turbo-racing--logo-194675.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--al-unser-jr-turbo-racing--previa-1217bb.png",
+  "descricao": "Ao contrário de seu homônimo, o piloto da IndyCar Al Unser Jr., este jogo retrata corridas de Fórmula 1. Uma temporada consiste em dezesseis corridas, cada uma consistindo em treinos ilimitados, uma volta de qualificação e a corrida real (a posição inicial depende do resultado da qualificação). Claro que o objetivo é ganhar o campeonato obtendo resultados de corrida bem-sucedidos. Esses resultados também alteram a quantidade de &quot;pontos de configuração&quot;, que representam a qualidade do carro, que os jogadores podem usar antes da próxima corrida. Além do campeonato, há também um modo de contra-relógio disponível (com ou sem oponentes de IA).",
+  "ano": 1990,
+  "generos": [
+    "Corrida, Pilotagem"
+  ],
   "versao": "Europa",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Turbo Racing (Europe).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 18563,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "7f5ce285931a97055c77ad0d570a79a1",
+  "_ssMd5_logo": "19467501938fad8e47215acb4fffd0b9",
+  "_ssMd5_previa": "1217bb7cca7e88e0c70982612621289c",
+  "_ssMd5_banner": "bf531a327c5b743c2ca2ed189498737d",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "e8fa852f8901fa17d5dff863a5183dcc",
+  "_ssMd5_caixa3d": "8d8cfbd6567b6e5665388d029f58e223"
 }

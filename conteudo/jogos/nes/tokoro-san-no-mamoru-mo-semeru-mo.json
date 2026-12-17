@@ -1,10 +1,33 @@
 {
-  "nome": "Tokoro San no Mamoru mo Semeru mo",
+  "nome": "Tokoro-san No Mamoru Mo Semeru Mo",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20T-Z/Tokoro%20San%20no%20Mamoru%20mo%20Semeru%20mo%20(Saitama%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tokoro-san-no-mamoru-mo-semeru-mo--capa-338d35.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tokoro-san-no-mamoru-mo-semeru-mo--banner-910399.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tokoro-san-no-mamoru-mo-semeru-mo--logo-e3c3c4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tokoro-san-no-mamoru-mo-semeru-mo--previa-3ee0ea.png",
+  "descricao": "Apresentando a celebridade japonesa &quot;Tokoro-san&quot; como protagonista, este é um jogo comum de pular e correr. Para salvar um bebê, Tokoro-san deve atravessar Tóquio, armado apenas com uma pistola d'água. Nasties bonitos que parecem criaturas fantásticas correm para ele e devem ser abatidos. Outros saem de buracos no solo abaixo de plataformas em colapso, e certos monstros irão, quando disparados, fugir de Tokoro-san e derrubar todos os monstros em seu caminho. Atirar com a pistola vai usar a reserva de água, o que diminuirá o alcance dos tiros. Deixar os inimigos sozinhos quando possível é, portanto, uma boa estratégia. Quando Tokoro-san entra em uma casa, uma batalha de chefe deve ser travada antes que ele possa escolher um caminho para outros distritos da cidade. Quando o jogador é atingido muitas vezes por monstros ou a pistola d'água fica sem água, o jogo termina.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Tokoro San no Mamoru mo Semeru mo (Saitama Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 18772,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "338d3565fd752930cb24cd7a8cbd5d05",
+  "_ssMd5_logo": "e3c3c49f1b40dbd250c81f87cfa4f9a2",
+  "_ssMd5_banner": "9103992b6586cf36dda0e28c5dd60178",
+  "_ssMd5_previa": "3ee0eaf7d9eb9141faefdd950c80b118",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "4bc54fba65b819afbe82440cf64f1343",
+  "_ssMd5_caixa3d": "69c13e06b2f351272aa7098e66ef4e3b"
 }

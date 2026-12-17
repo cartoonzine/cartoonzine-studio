@@ -1,10 +1,33 @@
 {
-  "nome": "Ultima - Quest of the Avatar",
+  "nome": "Ultima : Quest of the Avatar",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20U/Ultima%20-%20Quest%20of%20the%20Avatar%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ultima-quest-of-the-avatar--capa-ff169c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ultima-quest-of-the-avatar--banner-b88732.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ultima-quest-of-the-avatar--logo-cd7631.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ultima-quest-of-the-avatar--previa-e6e72b.png",
+  "descricao": "Após a derrota da tríade do mal nos três últimos jogos Ultima, o mundo de Sosaria mudou além do reconhecimento: os continentes subiram e afundaram, e novas cidades foram construídas, anunciando o advento de uma civilização diferente. Unificado pelo reinado do",
+  "ano": 1990,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ultima - Quest of the Avatar (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1486,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "ff169cc142a99a297fee6cc703df223c",
+  "_ssMd5_logo": "cd7631fdd91e579b5927f614d5e17e5a",
+  "_ssMd5_banner": "b887324961ece83381b81ab0eab9a515",
+  "_ssMd5_previa": "e6e72b1141f2a112146ba842fb37dc22",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "10d173ab4d3dff3a09ee923f5409f062",
+  "_ssMd5_caixa3d": "91126439ce11a72250e5b4a6e280ed72"
 }

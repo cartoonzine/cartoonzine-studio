@@ -1,10 +1,33 @@
 {
-  "nome": "Wanpaku Duck Yume Bouken",
+  "nome": "Disney's DuckTales",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Wanpaku%20Duck%20Yume%20Bouken%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--disney-s-ducktales--capa-c31971.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--disney-s-ducktales--banner-731695.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--disney-s-ducktales--logo-a7f78c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--disney-s-ducktales--previa-c775c0.png",
+  "descricao": "Duck Tales é um jogo de plataforma tradicional em que o jogador assume o papel de ganancioso Tio Patinhas em busca de tesouros em todo o mundo. Ele conta com seus três sobrinhos e outros personagens de Duck Tales para ajudá-lo em sua busca por lugares inóspitos como a Floresta Amazônica, as Minas Africanas, o Himalaia, a Transilvânia (onde ele conhece o Pato Drácula) e até a Lua.\r\n\r\nCada um deles reserva o velho pato muitas aventuras, diferentes inimigos e quartos escondidos.\r\n\r\nO jogo apresenta uma jogabilidade de plataforma de rolagem lateral 2D muito semelhante ao Mega Man. Os gráficos são coloridos e caricaturais, a música lembra os jogadores da série de TV e os controles são muito simples.",
+  "ano": 1989,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Wanpaku Duck Yume Bouken (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1263,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "c31971af0afdcaa38f7c0868ebac86fb",
+  "_ssMd5_logo": "a7f78cf10e5e22d45412d263682972d4",
+  "_ssMd5_previa": "c775c04135e1163416726f63e189e008",
+  "_ssMd5_banner": "731695d12e35dd41176f5e0c2cf9595e",
+  "_ssMd5_cartucho": "af83341a6f2c2ffa9b1a3b79b85bce36",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "fe2c08f98dd39f435e5a6e8b37fef7e3"
 }

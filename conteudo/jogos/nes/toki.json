@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Toki%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--toki--capa-4b1f39.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--toki--banner-fa7e6d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--toki--logo-4bbc10.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--toki--previa-cdfa92.png",
+  "descricao": "O herói do jogo é um jovem homem da selva chamado Toki. Um dia, o malvado mago Dr. Stark sequestra sua namorada Wanda. Quando Toki tenta salvá-la, ele se transforma em um macaco! Agora Toki tem que encontrar o Dr. Stark em seu palácio, para resgatar Wanda e se tornar um ser humano novamente!\r\n\r\nÉ um jogo de plataforma com vários níveis: selva, subaquática, cavernas vulcânicas, gelo ... As únicas armas de Toki são cuspir nos inimigos ou pulando neles e colidindo com eles. Existem muitas possibilidades para atualizar sua &quot;arma&quot; cuspidora; por exemplo, se ele encontrar uma atualização, ele pode cuspir bolas de fogo.\r\n\r\nEste jogo é portado a partir de uma versão mais antiga do arcade.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Toki (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1341,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "4b1f3900ae48274a706b3f419657f5f5",
+  "_ssMd5_logo": "4bbc10e22b6af336a8842835a007fac4",
+  "_ssMd5_previa": "cdfa9233759c7d53d864561fbc886a5f",
+  "_ssMd5_banner": "fa7e6d3b8e83c8ee583f3f7e9ada2aba",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "702d7a31800f57a7eb411998895eaf27",
+  "_ssMd5_caixa3d": "ba7dc3188b54746ab8891ee7c9c988b9"
 }

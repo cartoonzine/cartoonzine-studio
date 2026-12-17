@@ -1,10 +1,33 @@
 {
-  "nome": "Valkyrie no Bouken - Toki no Kagi Densetsu",
+  "nome": "Valkyrie No Bouken - Toki No Kagi Densetsu",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Valkyrie%20no%20Bouken%20-%20Toki%20no%20Kagi%20Densetsu%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--valkyrie-no-bouken-toki-no-kagi-densetsu--capa-cd48fa.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--valkyrie-no-bouken-toki-no-kagi-densetsu--banner-82ed44.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--valkyrie-no-bouken-toki-no-kagi-densetsu--logo-68c074.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--valkyrie-no-bouken-toki-no-kagi-densetsu--previa-398d74.png",
+  "descricao": "Um híbrido de RPG de ação e clone de Zelda, que o interpreta como uma Valquíria que tenta livrar as terras mágicas de Valhalla do mal e recuperar a chave mágica do tempo, roubada por um deus louco.\r\n\r\nA jogabilidade segue as mesmas regras de RPG de ação de cima para baixo que Zelda, com detalhes adicionais, como uma barra de vida para a maioria dos inimigos e diferentes atualizações de status ao subir de nível, dependendo da sua escolha de signo e grupo sanguíneo. Você pode comprar armas e equipamentos para facilitar sua vida (e resolver alguns dos quebra-cabeças do jogo que exigem itens específicos), mas a maior parte do jogo gira em torno de explorar o mundo do jogo e cortar o máximo de bandidos possível.",
+  "ano": 1986,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Valkyrie no Bouken - Toki no Kagi Densetsu (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1501,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "cd48fa353c09fea226ddbc3a8fb5453f",
+  "_ssMd5_logo": "68c074afb29685ae04a6713e82260c21",
+  "_ssMd5_banner": "82ed44051a8b2270ca89ba212c589bb5",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_previa": "398d7467a799cfaea149b5307cc72809",
+  "_ssMd5_caixa3d": "75307d5f855551f3397977504b75c54a",
+  "_ssMd5_cartucho": "999d4a372dafa9c8143fc207a5a0f9cb"
 }

@@ -1,10 +1,33 @@
 {
-  "nome": "Zelda no Densetsu 1 - The Hyrule Fantasy",
+  "nome": "The Legend of Zelda",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Zelda%20no%20Densetsu%201%20-%20The%20Hyrule%20Fantasy%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-legend-of-zelda--capa-d6a395.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-legend-of-zelda--banner-bd6029.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-legend-of-zelda--logo-dfe5db.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--the-legend-of-zelda--previa-464f87.png",
+  "descricao": "Bem-vindo à LENDA DE ZELDA. Onde o único som que você ouvirá será seu próprio coração batendo enquanto corre através de florestas, lagos, montanhas e perigosos labirintos na tentativa de restaurar a paz ao reino de Hyrule. Ao longo do caminho, você será desafiado por Tektites, Wizzrobes e um exército infindável de impiedosas criaturas que não medirão esforços para impedi-lo de encontrar os fragmentos perdidos da Triforça da Sabedoria. Mas não se desespere. Com um pouco de sorte e muita coragem, você vencerá seus adversários, reunirá os fragmentos da Triforça e revelará o segredo da LENDA DE ZELDA!",
+  "ano": 1987,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Zelda no Densetsu 1 - The Hyrule Fantasy (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1250,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "d6a395ab327e32bb6e489277de827b18",
+  "_ssMd5_logo": "dfe5db5af21aa31d66240c251ceff0b2",
+  "_ssMd5_previa": "464f87b46f08f026807214b42317e999",
+  "_ssMd5_banner": "bd60291b32b2cc030fd267632591b28f",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "365d3fc4911866b41d09846c1d0b3528",
+  "_ssMd5_caixa3d": "e36f5336825da3f875c1312d2942e3b8"
 }

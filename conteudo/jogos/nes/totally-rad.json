@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Totally%20Rad%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--totally-rad--capa-4b7b3e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--totally-rad--banner-dc8496.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--totally-rad--logo-b3b3e7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--totally-rad--previa-d9617e.png",
+  "descricao": "Totally Rad é um jogo de ação e aventura em que você joga Jake, um aspirante a mágico que está sendo treinado pelo mestre mágico Zebediah. Um dia, durante seu treinamento, Jake é atacado de surpresa por inimigos desconhecidos que sequestram Allison, sua namorada. Então, Jake tem que salvá-la e descobrir o que está por trás desse ataque.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Totally Rad (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1511,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "4b7b3ef0b32be7dc51d5ee30727dbeaa",
+  "_ssMd5_logo": "b3b3e767aedc62f37459906e8afadf62",
+  "_ssMd5_banner": "dc8496ea8b4a7bac6756fc63a5a142cc",
+  "_ssMd5_previa": "d9617ea8b6eccdddba25762819effc3a",
+  "_ssMd5_cartucho": "ad29def77c02008c0a825839f7b57450",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "efbdb25c914d7e29e1160b4a098d6f26"
 }

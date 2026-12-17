@@ -1,10 +1,33 @@
 {
-  "nome": "zJPN-Nekketsu Kakutou Densetsu",
+  "nome": "Nekketsu Kakutou Densetsu",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%20Multitap%20(1-4%20Player)/zJPN-Nekketsu%20Kakutou%20Densetsu%20(J)%20%5BT-Eng%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--nekketsu-kakutou-densetsu--capa-f7fe7e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--nekketsu-kakutou-densetsu--banner-7d3728.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--nekketsu-kakutou-densetsu--logo-ba2685.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--nekketsu-kakutou-densetsu--previa-918c0a.png",
+  "descricao": "Seu outro dia na escola em Nekketsu High e o astro da série Kunio encontram uma nota em seu armário o desafiando para um torneio secreto de artes marciais. Com certeza, Kunio e seu amigo Riki aceitam o desafio e partem com a esperança de se tornar os grandes campeões da cidade.\r\n\r\nKakuto Densetsu é outro beat'em de rolagem lateral em 2D na série Nekketsu High, apresentando a mesma jogabilidade que envolve derrotar seus inimigos em níveis de rolagem lateral com uma combinação de socos, chutes e movimentos especiais. As diferenças neste título, no entanto, são que todo o jogo é apresentado como lutas de torneios 2 contra 2 em arenas sem rolagem, nas quais seu time deve chegar ao final da vitória e avançar para a próxima rodada. Você pode jogar com o bom e velho Kunio ou criar seu próprio personagem e melhorar suas estatísticas à medida que ele segue o padrão Nekketsu High fashion, e você pode jogar sozinho com um parceiro controlado pela IA ou com um amigo (você também pode jogar 4- jogador battle royale no modo Vs).",
+  "ano": 1999,
+  "generos": [
+    "Luta"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "zJPN-Nekketsu Kakutou Densetsu (J) [T-Eng].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1758,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "f7fe7e4e004e4f503d96b75ae40f9475",
+  "_ssMd5_logo": "ba2685d20e88905e74052724e6352725",
+  "_ssMd5_banner": "7d372800c663cee5eafd8ce4cb97168b",
+  "_ssMd5_previa": "918c0a71fe9f8377e8acf8158ba28f56",
+  "_ssMd5_cartucho": "7722bf42f7b8ce632cd2ef26e240bd99",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "b43c0d2dceb2ad2dcd6971cad45f932e"
 }

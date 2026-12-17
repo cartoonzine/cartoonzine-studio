@@ -1,10 +1,34 @@
 {
-  "nome": "WWF Wrestlemania - Steel Cage Challenge",
+  "nome": "WWF WrestleMania : Steel Cage Challenge",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20W/WWF%20Wrestlemania%20-%20Steel%20Cage%20Challenge%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-wrestlemania-steel-cage-challenge--capa-bc4606.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-wrestlemania-steel-cage-challenge--banner-3cb794.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-wrestlemania-steel-cage-challenge--logo-07fa82.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wwf-wrestlemania-steel-cage-challenge--previa-2c4c89.png",
+  "descricao": "O jogo apresenta várias estrelas famosas da WWF, como &quot;Macho Man&quot;, Randy Savage, Bret &quot;Hitman&quot; Hart, The Mountie, The Undertaker, Irwin R. Schyster, &quot;Million Dollar Man&quot; Ted DiBiase, Sid Justice, &quot;Rowdy&quot; Roddy Piper , Jake &quot;The Snake&quot; Roberts e, claro, a lenda do wrestling Hulk Hogan.\r\n\r\nTodos os lutadores podem executar seus famosos movimentos de assinatura e ter pontos fortes e fracos individuais. Os modos de jogo incluem um modo de carreira e vários modos para dois jogadores, incluindo o nome que desafia a gaiola de aço.",
+  "ano": 1992,
+  "generos": [
+    "Esporte",
+    "Esporte / Combate"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "WWF Wrestlemania - Steel Cage Challenge (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1601,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "bc4606a0456b893a6170d42f9c225cb5",
+  "_ssMd5_logo": "07fa823fe2791102ac7ebfe2ee5992d8",
+  "_ssMd5_banner": "3cb794fc0daebbc3dd29be6de18f6a11",
+  "_ssMd5_previa": "2c4c8909e09b7f25ed8d241e24b08e34",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "a84d397e5a86d1047de6024cdec4e4cf",
+  "_ssMd5_caixa3d": "cead725bcabfbcda6c883c198b264dc7"
 }

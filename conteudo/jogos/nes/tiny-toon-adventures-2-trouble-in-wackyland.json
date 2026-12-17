@@ -1,11 +1,34 @@
 {
-  "nome": "Tiny Toon Adventures 2 - Trouble in Wackyland",
+  "nome": "Tiny Toon Adventures 2 : Trouble in Wackyland",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Tiny%20Toon%20Adventures%202%20-%20Trouble%20in%20Wackyland%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/Tiny%20Toon%20Adventures%202%20-%20Trouble%20in%20Wackyland%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tiny-toon-adventures-2-trouble-in-wackyland--capa-047214.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tiny-toon-adventures-2-trouble-in-wackyland--banner-30df1d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tiny-toon-adventures-2-trouble-in-wackyland--logo-1fac9d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tiny-toon-adventures-2-trouble-in-wackyland--previa-cab133.png",
+  "descricao": "Pernalonga recebe um convite para um parque de diversões recém-inaugurado. Ele aceita de bom grado, sem saber que esse convite é uma armadilha. Agora ele e seus amigos precisam superar todos os obstáculos e sobreviver na Wackyland ...\r\n\r\n&quot;Trouble in Wackyland&quot; consiste em vários mini-jogos que você pode concluir em qualquer ordem. Você precisa alcançar o motor de um trem em um jogo de plataforma com rolagem lateral padrão, manter o equilíbrio em uma prancha de madeira enquanto mergulha em cachoeiras perigosas, competir em torneios de carros de brinquedo etc. Depois de ganhar bilhetes suficientes, você pode acessar o Castelo que está atrás do parque de diversões.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Tiny Toon Adventures 2 - Trouble in Wackyland (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1705,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "0472146618e91c9d97cc5790d5936dbe",
+  "_ssMd5_logo": "1fac9daef0f0eee7b34daadb6acf0f62",
+  "_ssMd5_banner": "30df1d7b0d339e0ef481fb195a4066f7",
+  "_ssMd5_previa": "cab1336031ce821ea3e656cc8e8fb129",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "93b70434d367cdb99237f3c7bac0ba7b",
+  "_ssMd5_caixa3d": "a2ee6d80b6a72be9d5ddfc510805d983"
 }

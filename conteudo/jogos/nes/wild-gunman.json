@@ -8,8 +8,41 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Publisher%20Nintendo/Wild%20Gunman%20(Japan%2C%20USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Miscellaneous/Nintendo%20Black%20Box%20Games/Wild%20Gunman%20(Japan%2C%20USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wild-gunman--capa-05d91e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wild-gunman--banner-6291eb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wild-gunman--logo-099986.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wild-gunman--previa-7a05d0.png",
+  "descricao": "Jogo único. Um pouco no espírito de Lucky Luke, você não deve atirar mais rápido que sua sombra, mas seu oponente. Muito divertido por 5 ou 10 minutos, mas ainda original, especialmente para a época!",
+  "ano": 1988,
+  "generos": [
+    "Tiro com Lightgun"
+  ],
   "versao": "Mundial",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Wild Gunman (World) (Rev 1).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 18780,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "05d91e800695f6a28a9fdbb1d210156b",
+  "_ssMd5_logo": "0999867cc0a0968448ca0dfa892e1313",
+  "_ssMd5_banner": "6291eb9e8487656e994b6298533f6102",
+  "_ssCartEm": "2026-12-17",
+  "_ssMd5_previa": "7a05d05be14dcfd018414a22259821a2",
+  "_ssMd5_cartucho": "eb21dad621565dd6fd6e429ecba4d421",
+  "_ssMd5_caixa3d": "f59aa37cb3147989e1e82c3cd6ee1e87",
+  "_ssCartsEm": "2026-12-17",
+  "_ssCartsRegs": "jp,wor",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wild-gunman--cartucho-jp-2b4c8f.png"
+  },
+  "_ssMd5_cartucho_jp": "2b4c8f248aa6c02a158d0ff0a63c7ef4",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wild-gunman--caixa3d-jp-c5d41c.png"
+  },
+  "_ssMd5_caixa3d_jp": "c5d41cab6112d6c3ca2fe68460888dcd"
 }

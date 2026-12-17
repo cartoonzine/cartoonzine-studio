@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Tombs%20%26%20Treasure%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tombs-e-treasure--capa-0a4f35.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tombs-e-treasure--banner-907d76.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tombs-e-treasure--logo-9a0f96.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tombs-e-treasure--previa-554101.png",
+  "descricao": "Enquanto explora a América Central, o professor Ime desapareceu. Ele era conhecido pela última vez por estar indo para o túmulo maia de Chichen Iza. Você lidera duas crianças na busca pelo professor.\r\n\r\nEste é uma aventura de apontar e clicar. Os botões direcionais movem um ponteiro na tela. Você poderá interagir com itens e opções depois de escolher em uma lista de palavras-chave, como: procurar, usar e obter. O recurso de salvar usa senhas para continuar seu progresso.",
+  "ano": 1991,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Tombs & Treasure (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1943,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "0a4f3524e96fe8f2d9131f11c1873edf",
+  "_ssMd5_logo": "9a0f96e50788b98cab63f22acc4b7dea",
+  "_ssMd5_previa": "554101bea6899969a5ebb878d2d7f10f",
+  "_ssMd5_banner": "907d768b2e98862eab450ced3b26985f",
+  "_ssMd5_cartucho": "fd1bfe0f7552ed8140d2decb7294a9ed",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "5235af0b2a0965af9fc373f77511cf07"
 }

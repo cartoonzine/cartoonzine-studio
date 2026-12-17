@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20W/Wolverine%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Comic%20Book%20Based/Wolverine%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wolverine--capa-5baf0d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wolverine--banner-108c51.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wolverine--logo-f2fd30.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wolverine--previa-846467.png",
+  "descricao": "Em busca de seu passado, Arma X, Wolverine percorre as ruas de Tóquio e também os meandros do complexo no qual ele passa por seus transplantes, mas isso não será fácil, já que seu antigo inimigo Sabre Tooth o enfrentará com armadilhas e lacaios. para retardá-lo.",
+  "ano": 1991,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Wolverine (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 18781,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "5baf0d1b29dd522d54435549d903e8aa",
+  "_ssMd5_logo": "f2fd30cf255de85a9f850b7f606d3d29",
+  "_ssMd5_banner": "108c511869f1daf2136db5a758e6f655",
+  "_ssMd5_previa": "84646781e7ba3b862e0890ac565d697c",
+  "_ssMd5_cartucho": "b25f072a34aa87110474eb346a818279",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "10da8102b4674188457a72f5541212b7"
 }

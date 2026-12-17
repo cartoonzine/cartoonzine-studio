@@ -1,10 +1,34 @@
 {
-  "nome": "Uchuu Keibitai SDF",
+  "nome": "Uchuu Keibitai Sdf",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20HAL/Uchuu%20Keibitai%20SDF%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--uchuu-keibitai-sdf--capa-4703ac.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--uchuu-keibitai-sdf--banner-30d9e9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--uchuu-keibitai-sdf--logo-428ac7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--uchuu-keibitai-sdf--previa-cecf22.png",
+  "descricao": "Space Defense Force SDF é um jogo de tiro espacial com rolagem vertical. Embora role verticalmente, você também recebe algum movimento horizontal. A ação não é frenética, mas o jogo ainda é um pouco difícil devido às ondas de ataque inimigas apertadas e a possibilidade de levar um tiro nas costas. Por esse motivo, você não deve deixar os inimigos passarem ilesos, pois eles podem atirar em você de fora da tela. Em alguns pontos, as cápsulas energizadas se materializarão no espaço. Eles vão conceder a você não apenas maior poder de fogo, mas também servir como uma armadura reconfigurável, que é o principal ponto de venda do SDF. A armadura pode ser movida de sua frente para suas costas e, embora seja movida em um grande arco, ela destruirá todos os inimigos que atingir. Quando preso na parte traseira, ele também concederá um pequeno aumento de velocidade. Aprender a usar a armadura é a chave para sobreviver neste jogo.",
+  "ano": 1990,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Uchuu Keibitai SDF (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 18774,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "4703acfc1792d47beb5e821c528c7ebe",
+  "_ssMd5_logo": "428ac75fd3ae5f08bbc07bb93b4631a9",
+  "_ssMd5_previa": "cecf2226b2382a2ebb8b80de14a37efe",
+  "_ssMd5_banner": "30d9e91111bb4db269050ec9d6c55f18",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "7d09e5c93cda73b869dc7b09e0ec68f8",
+  "_ssMd5_caixa3d": "bf6fbe59f63b3faaace02659d991fea2"
 }

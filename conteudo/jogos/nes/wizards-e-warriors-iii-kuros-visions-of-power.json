@@ -1,11 +1,34 @@
 {
-  "nome": "Wizards & Warriors III - Kuros...Visions of Power",
+  "nome": "Wizards & Warriors III : Kuros...Visions of Power",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20W/Wizards%20%26%20Warriors%20III%20-%20Kuros...Visions%20of%20Power%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Rare/Wizards%20%26%20Warriors%20III%20-%20Kuros...Visions%20of%20Power%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wizards-e-warriors-iii-kuros-visions-of-power--capa-8d4d3c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wizards-e-warriors-iii-kuros-visions-of-power--banner-34f6d0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wizards-e-warriors-iii-kuros-visions-of-power--logo-54900c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wizards-e-warriors-iii-kuros-visions-of-power--previa-6f27e4.png",
+  "descricao": "A terceira parte de Wizards & Warriors para o NES divulga durante a introdução que o malvado mago Malkil não foi realmente vencido no final do segundo jogo. De fato, após a poderosa batalha com o herói Kuros, Malkil retirou-se para um reino de castelo independente nas proximidades e conduziu uma aquisição hostil. Kuros entra em cena e deve tentar aliviar Malkil de seu domínio ilícito do reino, de seus súditos e, principalmente, de suas princesas.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Wizards & Warriors III - Kuros...Visions of Power (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1457,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "8d4d3c3ae039e9588666b032a2c8a283",
+  "_ssMd5_logo": "54900ca7ae53dc33c0c2233121ff00ac",
+  "_ssMd5_previa": "6f27e46989bbe2a53ba7c31892f0ab4e",
+  "_ssMd5_banner": "34f6d088fc58c67d30e3a3290429f043",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "62f89b42c854b604a9140029d835c140",
+  "_ssMd5_caixa3d": "e067f9166205237a20c71954806db703"
 }

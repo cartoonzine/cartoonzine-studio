@@ -1,10 +1,33 @@
 {
-  "nome": "Tower of Zalaga",
+  "nome": "Tower Of Druaga, The",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20T-Z/Tower%20of%20Zalaga%20(Tower%20of%20Druaga%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tower-of-druaga-the--capa-1c8ed6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tower-of-druaga-the--banner-a602c4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tower-of-druaga-the--logo-f61bce.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--tower-of-druaga-the--previa-2dbf6a.png",
+  "descricao": "Você controla um cavaleiro heroico, que na realidade é o príncipe Gilgamesh, na aventura para resgatar a donzela prisioneira do demônio Druaga. Suas aramas são uma espada e um escudo para atacar e defender.\r\nVocê se move pelos andares, que são construídos como labirintos, procurando pela chave que abre a saída para o próximo nível.\r\nobjetos podem ser encontrados ao matar os inimigos.",
+  "ano": 1985,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Tower of Zalaga (Tower of Druaga Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 18899,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "1c8ed6fad45cbd3b4e9630720a3f6228",
+  "_ssMd5_logo": "f61bcea06d8e1cce3981abcf2af8b56c",
+  "_ssMd5_banner": "a602c46776c962a7fce321f9eabd84d3",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_previa": "2dbf6aaf82b4257c80898800861e8b79",
+  "_ssMd5_cartucho": "046d86614a35481cec681ba2e7453ced",
+  "_ssMd5_caixa3d": "94136f97fca2d337a18c4cf726f74fe4"
 }

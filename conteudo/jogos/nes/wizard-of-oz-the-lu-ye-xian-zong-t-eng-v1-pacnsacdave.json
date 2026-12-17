@@ -1,9 +1,32 @@
 {
-  "nome": "Wizard of Oz, The Lu Ye Xian Zong T+Eng v1 pacnsacdave",
+  "nome": "Lu Ye Xian Zong",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Wizard%20of%20Oz%2C%20The%20Lu%20Ye%20Xian%20Zong%20(C)%20T%2BEng%20v1%20pacnsacdave.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--lu-ye-xian-zong--capa-060462.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--lu-ye-xian-zong--banner-4a431f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--lu-ye-xian-zong--logo-a6e4f8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--lu-ye-xian-zong--previa-c3ee6a.png",
+  "descricao": "Um jogo de plataforma bastante padrão em que o jogador tem que guiar os personagens do filme (Dorothy é o único personagem jogável no início, enquanto outros aparecem mais tarde), cada um com suas próprias habilidades.",
+  "ano": 1996,
+  "generos": [
+    "Plataforma"
+  ],
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Wizard of Oz, The Lu Ye Xian Zong (C) T+Eng v1 pacnsacdave.nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 143323,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "060462d727a5df3795150d74ca1defa1",
+  "_ssMd5_logo": "a6e4f89e25d66b2ce244ea4b2ece4b81",
+  "_ssMd5_previa": "c3ee6ae32036bc74f39c7ccbc59ae030",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "1631e83d7108c0acb7c5034abd6b4ba7",
+  "_ssMd5_banner": "4a431f72741f3ff5207f140cbc378632",
+  "_ssMd5_caixa3d": "ea7c5b79ee379b6a6aeb0d2c478d341c"
 }

@@ -6,8 +6,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Publisher%20Nintendo/Yoshi%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Mario/Yoshi%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--yoshi--capa-ca6843.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--yoshi--banner-f0f016.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--yoshi--logo-75034d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--yoshi--previa-13efe7.png",
+  "descricao": "Uma invasão de quebra-cabeças no ar! Está chovendo Goombas, Bloobers e Boo Buddies! Você tem que ajudar Mario a lidar com a invasão aérea! Quando as criaturas caírem, pegue-as em bandejas. Alterne e embaralhe para salvar o dia! Empilhe dois tipos e ambos desaparecem. Ou capture todo o grupo entre as cascas de ovos. Quando as cascas de ovos combinam, a Yoshi sai e a sua pontuação aumenta! A ação esquenta conforme os personagens caem cada vez mais rápido. Se suas pilhas ficarem muito altas, o jogo acabou. Escolha o seu nível de dificuldade e jogue para obter uma pontuação alta ou desafie um amigo em um confronto direto! Se você gosta do Dr. Mario, mas está pronto para um novo tipo de desafio, vai adorar este jogo de quebra-cabeças de ação rápido!",
+  "ano": 1992,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Yoshi (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1388,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "ca6843b1a6dbc324ede1bc57b2faaa0d",
+  "_ssMd5_logo": "75034d38f1bfde126f14a8df42a027bd",
+  "_ssMd5_previa": "13efe7dd423cf0e827692651608d1f27",
+  "_ssMd5_banner": "f0f016109af40abe4eae305eedd17273",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "d811475c3162d25d7cb88d3a88e8d797",
+  "_ssMd5_caixa3d": "f54cd23672f3ddc37f2422039d2635cd"
 }

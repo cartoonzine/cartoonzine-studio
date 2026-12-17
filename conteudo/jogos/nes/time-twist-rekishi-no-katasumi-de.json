@@ -1,10 +1,33 @@
 {
-  "nome": "Time Twist - Rekishi no Katasumi de",
+  "nome": "Time Twist - Rekishi No Katasumi De... - Kouhen",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Nintendo/Time%20Twist%20-%20Rekishi%20no%20Katasumi%20de%20(Japan).fds"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--time-twist-rekishi-no-katasumi-de-kouhen--capa-f20158.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--time-twist-rekishi-no-katasumi-de-kouhen--banner-5f136a.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--time-twist-rekishi-no-katasumi-de-kouhen--logo-771244.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--time-twist-rekishi-no-katasumi-de-kouhen--previa-28e20a.png",
+  "descricao": "The player is a disembodied ghost, trying to recover his body, which has been taken by a demon. The demon wreaks havoc and destruction throughout the story. The player has at his disposal the unique ability to possess various animals.\r\nTime Twist would be the latest game developed by Nintendo for the Famicom Disk System.",
+  "ano": 1991,
+  "generos": [
+    "Aventura"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Time Twist - Rekishi no Katasumi de (Japan).fds",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 98688,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "f2015878ff9ced726f82bae193c45910",
+  "_ssMd5_logo": "7712447477b164b882f62e1dfcc66cab",
+  "_ssMd5_banner": "5f136a67ae6da45b753efa8cb4ef650b",
+  "_ssMd5_previa": "28e20aa9daea9a06613fa0ed3f8ed2be",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "a4ce0320988b44a38baa4cbb017b6000",
+  "_ssMd5_caixa3d": "b7c2737dc950564ad74f36902c1c7b32"
 }

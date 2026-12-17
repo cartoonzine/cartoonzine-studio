@@ -1,10 +1,33 @@
 {
-  "nome": "Ultima - Warriors of Destiny",
+  "nome": "Ultima : Warriors of Destiny",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20U/Ultima%20-%20Warriors%20of%20Destiny%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ultima-warriors-of-destiny--capa-49393e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ultima-warriors-of-destiny--banner-a558c0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ultima-warriors-of-destiny--logo-24d346.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--ultima-warriors-of-destiny--previa-109247.png",
+  "descricao": "O Ultima V usa o básico do mecanismo Ultima IV, uma perspectiva aérea da Britannia ou de uma das muitas cidades ou masmorras, que usa uma visualização 3D com bússola. Muitas ações são expandidas, incluindo muito mais interatividade no mundo e personagens muito mais profundos do que os NPCs 'letreiros' de Ultima IV.\n\nEm Ultima V, você, o Avatar e o Herói da Britannia, é chamado de volta para lidar com uma nova ameaça - o tirano Blackthorn, que, após o desaparecimento de Lord British, agora governa a terra, impondo as virtudes à vontade do povo. , corrompendo seu significado no processo. Atrás de Blackthorn estão os Senhores das Sombras, antítese dos três Princípios. Seu significado e origem são explorados mais tarde no jogo, completando um mundo imersivo e um enredo muito significativo.",
+  "ano": 1993,
+  "generos": [
+    "Jogos de RPG"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ultima - Warriors of Destiny (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1794,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "49393ef1f7d34f84a28a9c5d144f5e7a",
+  "_ssMd5_logo": "24d346fc5fa7e82643c42a17f77276e7",
+  "_ssMd5_banner": "a558c0fe89621d058a9d9ac0a22c6c4f",
+  "_ssMd5_previa": "1092474df3d08c478c3acf491bebcde8",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "f704862d5586766613c5d108733b39db",
+  "_ssMd5_caixa3d": "9bea97d38c21deca589e7dbcddac5048"
 }

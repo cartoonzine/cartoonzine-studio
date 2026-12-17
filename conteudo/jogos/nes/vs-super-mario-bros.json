@@ -1,9 +1,25 @@
 {
-  "nome": "VS. Super Mario Bros.",
+  "nome": "VS Super Mario Bros",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Mario/VS.%20Super%20Mario%20Bros.%20(VS).nes"
   ],
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--vs-super-mario-bros--banner-18ed2e.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--vs-super-mario-bros--logo-795118.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--vs-super-mario-bros--previa-8a5669.png",
+  "descricao": "Released for Nintendo's VS. Arcade cabinet series, VS. Super Mario Bros. was a &quot;Hard mode&quot; version of the original.\r\nFeaturing more enemies, fewer power ups, altered/new levels, and a three digit coin counter needed 200 coins for a 1-up.",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "VS. Super Mario Bros. (VS).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 455222,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_logo": "795118be5ad8a1e9e29bdecc9f80b3ed",
+  "_ssVideoEm": "2026-12-17",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_banner": "18ed2e67a7695ac670d66b99285e08e4",
+  "_ssMd5_previa": "8a5669ce4f722ffd35ff8cd33626fa5f"
 }

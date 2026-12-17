@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Total%20Recall%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Total%20Recall%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--total-recall--capa-d7eb34.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--total-recall--banner-c087e5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--total-recall--logo-81461d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--total-recall--previa-3844ce.png",
+  "descricao": "Baseado no filme de 1990 de Schwarzenegger de mesmo nome, o Total Recall for the NES geralmente adere à trama do filme em seus nove níveis. Ao contrário das várias iterações para PC, este título foi criado pela Interplay e publicado pela Acclaim.\r\n\r\nOs jogadores controlam Doug Quaid enquanto ele atravessa a Terra e Marte em busca de suas memórias roubadas e das partes responsáveis. Uma coleção de policiais, soldados e criaturas tentará detê-lo. O ataque padrão de Quaid é um soco forte, embora as armas possam ser derrubadas de alguns guardas e apanhadas para uso. Cortes entre determinados níveis contam a trama do filme e apresentam semelhanças com os atores do filme (incluindo Arnold).",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Total Recall (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1370,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "d7eb34bf0c1cf8446e994a4a6f771c98",
+  "_ssMd5_logo": "81461d2188b820189a864aae3d090871",
+  "_ssMd5_previa": "3844ced8ce7c179acd64953d697a1c1f",
+  "_ssMd5_banner": "c087e512019a9106406e0238fa373d11",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "ca95ba5b0d2850af7814912eb5c1e513",
+  "_ssMd5_caixa3d": "25e49a501aeaa9690c58cd1940ce8661"
 }

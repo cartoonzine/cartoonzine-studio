@@ -5,8 +5,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/2%20PlayChoice-10%20Arcade/Yo!%20Noid%20(PC10)%20%5B!%5D.nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Capcom/Yo!%20Noid%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--yo-noid--capa-7cb27a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--yo-noid--banner-2155c9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--yo-noid--logo-af7eb6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--yo-noid--previa-c16523.png",
+  "descricao": "Ou, como um ioiô salvou o novo ioiô! Quem tem orelhas de abano, um terno peludo e um sorriso cheio de dentes e hilariante? É Yo! NOID, o engraçadinho que masturba pizzas daqueles comerciais de pizza da Domino's Pizza. Ele precisará de todos os truques em seu chapéu felpudo para enganar os malandros que estão invadindo Nova York com macacões e travessuras! Yo! NOID pula, patina e escala os arranha-céus, destruindo uma gangue de patifes em constante mudança! Um misterioso sósia do NOID está por trás da brincadeira, e o verdadeiro NOID precisa detê-lo! O que poderia tornar o NOID tão sério? A recompensa é um suprimento vitalício de sua comida favorita! -14 níveis de diversão! -Invenções inacreditáveis ​​misturam o NOID em Nova York! -Conheça o seu caminho através de concursos de comer pizza!",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Yo! Noid (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1547,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "7cb27a04a0b4235436df1d39760963d6",
+  "_ssMd5_logo": "af7eb67938e4932cbf0b4b8ea9ce8502",
+  "_ssMd5_previa": "c16523652b1c73e478da8be4729aa3cb",
+  "_ssMd5_banner": "2155c9cbda1c09306e71bf4af799d0ab",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "d88ba6a4b87a405e1908307d94a4f707",
+  "_ssMd5_caixa3d": "ad543ceb3983426c4ae31b9118369b6f"
 }

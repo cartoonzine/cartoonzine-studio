@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20W/Wizards%20%26%20Warriors%20(USA)%20(Rev%201).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Rare/Wizards%20%26%20Warriors%20(USA)%20(Rev%20A).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wizards-e-warriors--capa-665678.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wizards-e-warriors--banner-b2c19d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wizards-e-warriors--logo-55544e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wizards-e-warriors--previa-5466c8.png",
+  "descricao": "Você é Kuros, um poderoso cavaleiro que entra na floresta de Elrond.\r\nA lenda diz que um mago poderoso chamado Malkil ficou completamente louco durante seus anos e transformou sua poderosa magia para o lado sombrio.\r\nMalkil tem sua base no castelo IronSpire, onde ele aprisionou uma jovem e bela princesa. Cabe a Kuros salvar a princesa de uma vez por todas.",
+  "ano": 1987,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Wizards & Warriors (USA) (Rev 1).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1390,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "66567877404455fc93277725c5630cf6",
+  "_ssMd5_logo": "55544e6ad8df4e517796b9c90a6d9d46",
+  "_ssMd5_banner": "b2c19de1bfff37a35ac77477fa188bdc",
+  "_ssMd5_previa": "5466c8f1e55dceb0fd77b64a28bb84fd",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "20575f4d478954adfd989212867aeb4e",
+  "_ssMd5_caixa3d": "b3571a4217e1bb0c3cf8b4bf33eab3c1"
 }

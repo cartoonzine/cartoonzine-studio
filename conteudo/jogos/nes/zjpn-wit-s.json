@@ -1,10 +1,33 @@
 {
-  "nome": "zJPN-Wit's",
+  "nome": "Wit's",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%20Multitap%20(1-4%20Player)/zJPN-Wit's%20(J)%20%5BT%2BEng1.00_Suicidal%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wit-s--capa-31dec7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wit-s--banner-e481f9.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wit-s--logo-bbe7bc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wit-s--previa-fc692f.png",
+  "descricao": "Um jogo ou espécie de skatista deixa uma barreira atrás de sua passagem e deve tentar travar seu oponente um pouco como na luta de motos do filme Tron.\nVocê tem que derrotar os cinco oponentes em qualquer ordem que quiser para poder bloquear o inimigo final e último, dr. Sagacidade.",
+  "ano": 1990,
+  "generos": [
+    "Quebra-cabeças"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "zJPN-Wit's (J) [T+Eng1.00_Suicidal].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 88472,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "31dec726ce87a8c6a14ae93648cbbcc8",
+  "_ssMd5_logo": "bbe7bc5701cdde9fc9f3c6deace8396f",
+  "_ssMd5_banner": "e481f9f0a452e5a8a671d9c4d4446fcb",
+  "_ssMd5_previa": "fc692f417d1a2fce581adcfb73e6806c",
+  "_ssMd5_cartucho": "34fb8827859a81ddaaaaf8a8b42e4dff",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "f02962ebe3473047c798b99c84007fae"
 }

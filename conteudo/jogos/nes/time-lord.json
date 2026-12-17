@@ -4,8 +4,31 @@
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/1%20All%20Games%20-%20A-Z/All%20Games%20-%20T/Time%20Lord%20(USA).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Rare/Time%20Lord%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--time-lord--capa-a03909.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--time-lord--banner-b0ebbf.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--time-lord--logo-6085e7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--time-lord--previa-abc88b.png",
+  "descricao": "In this game you play the role of a time lord who has to travel through time in order to stop time travelling aliens from changing the earths history. The Game play involves you fighting off aliens who are dressed like the people from the various time period that you are in. The weapons at your disposal vary depending on what point in time you are in. In order to travel to another time zone you must find 5 orbs which are carefully hidden around each level and require some puzzle solving and platform jumping to get to. Time in this game runs by very fast and you inly have until the year 3000 to complete the game otherwise the world will be blown up.",
+  "ano": 1990,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Time Lord (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1537,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "a03909217912e6579199a4e7c31d2a37",
+  "_ssMd5_logo": "6085e763130d609123351d40f8bc875d",
+  "_ssMd5_banner": "b0ebbff15fe6907abed2bff63ced8dce",
+  "_ssMd5_cartucho": "33e0ccb0c49e5ea7dc1c74269b680019",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_previa": "abc88ba82740833f94f42d21ac54c9d8",
+  "_ssMd5_caixa3d": "596da80902a8a805507b6877a2193955"
 }

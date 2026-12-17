@@ -1,10 +1,33 @@
 {
-  "nome": "zJPN-Downtown - Nekketsu Koushin Kyoku - Soreyuke Daiundoukai",
+  "nome": "Downtown Nekketsu Koushinkyoku - Soreyuke Daiundoukai",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Multiplayer/Sort%20By%20-%20Multitap%20(1-4%20Player)/zJPN-Downtown%20-%20Nekketsu%20Koushin%20Kyoku%20-%20Soreyuke%20Daiundoukai%20(J)%20%5BT%2BEng.15_Disconnected%5D.nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--downtown-nekketsu-koushinkyoku-soreyuke-daiundoukai--capa-3094c7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--downtown-nekketsu-koushinkyoku-soreyuke-daiundoukai--banner-3b523c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--downtown-nekketsu-koushinkyoku-soreyuke-daiundoukai--logo-aacfab.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--downtown-nekketsu-koushinkyoku-soreyuke-daiundoukai--previa-397aa6.png",
+  "descricao": "Mais um dia no Nekketsu High, outro torneio de gangues ... mas desta vez é diferente! Um diretor de escola rico colocou um desafio para todas as gangues escolares competirem em um curso especial de obstáculos composto por 4 desafios diferentes que você e sua equipe devem superar. O primeiro na fila é uma corrida pelas ruas da cidade (e telhados), a próxima é uma pista de obstáculos repleta de perigos, depois um desafio de saltos no qual você tem que quebrar uma série de bolas de metal e finalmente um torneio de luta total.\r\nO jogo usa o mesmo mecanismo e mecânica básica de jogo em outros jogos do Nekketsu High, com a única mudança sendo os objetivos que você deve completar para limpar cada etapa. Vendo como os personagens são membros de gangues, lutar e vencer seus oponentes pode ser uma maneira viável de vencer os desafios, então várias armas e power-ups também podem ser encontrados nos cursos.",
+  "ano": 1990,
+  "generos": [
+    "Briga de rua"
+  ],
   "versao": "Tradução Inglês",
   "console": "nes",
+  "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "zJPN-Downtown - Nekketsu Koushin Kyoku - Soreyuke Daiundoukai (J) [T+Eng.15_Disconnected].nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 18645,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "3094c77b8124fee21fdcd9afe67da090",
+  "_ssMd5_logo": "aacfabcbc9da4e24785708fab75f6604",
+  "_ssMd5_previa": "397aa64b79725dab8476fc0ceb655e87",
+  "_ssMd5_banner": "3b523cc6f278fb37572894348d4dfe30",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "642d6c6b39f1d336d5e81172a33061e6",
+  "_ssMd5_caixa3d": "c7095bf93764c4f99bf59fd13ac3808a"
 }

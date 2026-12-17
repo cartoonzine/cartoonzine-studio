@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Wagyan%20Land%203%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wagyan-land-3--capa-8b4bf8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wagyan-land-3--banner-299ef3.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wagyan-land-3--logo-1014e9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wagyan-land-3--previa-cdcdd7.png",
+  "descricao": "The game configuration changes from Wagan Land: the location changes from previous games to a space city where we meet the &quot; Hisopiso family &quot;, a distant relative of the Wagan family. Due to the change in physics in space, Wagan's jumping ability increases and there are stages where the player can walk upside down or under the roof. This installment also introduces a 2-player mode in which the player can control any of the main characters. The end of this game serves as a cliffhanger for the next installment, Super Wagan Land 2.",
+  "ano": 1992,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Wagyan Land 3 (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 88466,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "8b4bf83bbdd34d9355231f12966ccc1a",
+  "_ssMd5_logo": "1014e9f4d5b0740610bb25b803dcad25",
+  "_ssMd5_banner": "299ef3de4d4a79473d6618c47d0999e2",
+  "_ssMd5_previa": "cdcdd772da03e15187fe1929bef7b459",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "21cbc103622678f440705b6b2b899dfa",
+  "_ssMd5_caixa3d": "abd45491d3f6464c69855a9578714ed6"
 }

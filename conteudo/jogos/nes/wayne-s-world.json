@@ -3,8 +3,31 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Franchise/Movie%20Based/Wayne's%20World%20(USA).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wayne-s-world--capa-5cafef.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wayne-s-world--banner-240b21.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wayne-s-world--logo-688ccb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--wayne-s-world--previa-55324d.png",
+  "descricao": "Wayne's World é um jogo de aventura baseado no filme com o mesmo nome. O jogo em si é uma aventura clássica de apontar e clicar, e não deve ser confundido com o jogo de plataforma baseado no filme. Você joga com Wayne e Garth e pode alternar entre eles a qualquer momento. O enredo é simples; Na tentativa de salvar seu programa de TV, Wayne e Garth decidem realizar uma pizza-thon (um programa de caridade com um tema de pizza) para arrecadar dinheiro. Para poder segurar a pizza, Wayne e Garth devem embarcar em várias missões para coletar itens e contratar as pessoas necessárias para o show. A aventura inclui participar de riscos para bebês, juntar-se à gangue de motoqueiros e assar pizza. Os gráficos estão em 2D e o som contém várias amostras do filme.",
+  "ano": 1993,
+  "generos": [
+    "Plataforma"
+  ],
   "versao": "EUA",
   "console": "nes",
+  "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Wayne's World (USA).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1711,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "5cafefeccf343d768093d854a1859692",
+  "_ssMd5_logo": "688ccb5304464dd2ab21f3fe677a46f0",
+  "_ssMd5_banner": "240b2131dc5e074aec3fbfe29808d2b8",
+  "_ssMd5_previa": "55324d760fc78084486b0fceec7b7422",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "1cc972edb9cfbdce83f2425a1eb765ec",
+  "_ssMd5_caixa3d": "8f9b92fb2606efc7295a54fc25fcb2e2"
 }

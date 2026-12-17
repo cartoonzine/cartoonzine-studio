@@ -1,10 +1,33 @@
 {
-  "nome": "TwinBee 3 - Poko Poko Daimaou",
+  "nome": "Twinbee 3 - Poko Poko Daimao",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Konami%20-%20Ultra/TwinBee%203%20-%20Poko%20Poko%20Daimaou%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twinbee-3-poko-poko-daimao--capa-3844d6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twinbee-3-poko-poko-daimao--banner-577182.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twinbee-3-poko-poko-daimao--logo-0aafc9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twinbee-3-poko-poko-daimao--previa-4f2042.png",
+  "descricao": "Terceiro jogo da série Twinbee de fofos surreais de rolagem vertical. Mais uma vez, você assume o papel de Twinbee ou Winbee (Gwinbee foi sequestrado pelo chefe final) enquanto eles voam pelo reino da fantasia, disparando o inferno fora de seus ... uhm ... inimigos, ou sejam eles quais forem.\r\n\r\nComo em outros jogos da série, você pode ganhar poderes depois de derrotar certas quantidades de inimigos, disparando nos sinos mágicos que eles deixam para trás, dependendo da quantidade de vezes que você os dispara, eles mudam de cor e, portanto, dão poderes diferentes, como várias fotos, opções etc.\r\n\r\nSe energizado corretamente, os dois navios podem se unir para executar um ataque de limpeza de tela, e você pode escolher seu estágio inicial entre qualquer um dos quatro primeiros estágios (o quinto e o último restante bloqueado até que você limpe todos os outros).",
+  "ano": 1989,
+  "generos": [
+    "Shoot'em Up"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "TwinBee 3 - Poko Poko Daimaou (Japan).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1958,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "3844d6bf9d9cc5a6ebbb465e1dc3ccbf",
+  "_ssMd5_logo": "0aafc9293b55581eb50f0ed7bdc2c01c",
+  "_ssMd5_banner": "57718203b459cb16b42586703dda5329",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_previa": "4f20420dc831dabbafda139b4df23e61",
+  "_ssMd5_cartucho": "5682514f367d81b78f0428fc244920bb",
+  "_ssMd5_caixa3d": "34c07e554013c7dfa1fe26afa70e5a41"
 }

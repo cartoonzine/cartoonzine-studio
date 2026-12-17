@@ -1,11 +1,35 @@
 {
-  "nome": "Xevious",
+  "nome": "Xevious : The Avenger",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Xevious%20(Japan)%20(En)%20(Rev%201).nes",
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Developer/Developer%20Namco/Xevious%20(Japan).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--xevious-the-avenger--capa-b31898.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--xevious-the-avenger--banner-8ddb7f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--xevious-the-avenger--logo-a123da.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--xevious-the-avenger--previa-a268e5.png",
+  "descricao": "É descoberto que os alienígenas reais na terra são seres humanos, e os implacáveis ​​Xevions querem seu planeta de volta; mas sem nós. Nossa única defesa é o protótipo do avião de combate Solvalou. Com este avião, podemos combater os mortais Domogram Rovers; as frotas de patrulha toróide e os esquadrões da morte de Zoshi.\r\n\r\nXevious é um jogo de tiro com rolagem vertical, baseado no co-op de 1982 com o mesmo nome. Foi inovador por ter sido o primeiro atirador de rolagem vertical a apresentar ataques de dois níveis; terra e ar.",
+  "ano": 1988,
+  "generos": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertical"
+  ],
   "versao": "Japão",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Xevious (Japan) (En) (Rev 1).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1578,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "b31898b1b2b819bd49e640d11fd6efb1",
+  "_ssMd5_logo": "a123da4a48367a2b2ac907995249719c",
+  "_ssMd5_banner": "8ddb7fddd5ca9f2446bce70b04c06430",
+  "_ssMd5_cartucho": "2dd426d2b59b69d32e5528bff143eeae",
+  "_ssMd5_previa": "a268e535bda6e417101a2961b5e5a31f",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_caixa3d": "21eb2a706d7965c6f4f288b17485c164"
 }

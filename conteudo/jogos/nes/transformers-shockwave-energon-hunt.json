@@ -1,10 +1,33 @@
 {
-  "nome": "Transformers - Shockwave-Energon Hunt",
+  "nome": "Shockwave",
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/4%20Hacks/Hacks%20T-Z/Transformers%20-%20Shockwave-Energon%20Hunt%20(Shockwave%20Hack).nes"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--shockwave--capa-09d4e6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--shockwave--banner-1f0d06.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--shockwave--logo-3386f1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--shockwave--previa-b7f82d.png",
+  "descricao": "Em Shockwave, você precisa recuperar poderosos cristais deixados para trás pela raça Tarian. Os Rastons também estão atrás dos cristais, o que coloca um curto prazo na missão. Você está armado apenas com um traje espacial e uma pistola de ondas de choque. Para recuperar os cristais, você precisará encontrar seu caminho através de inúmeros labirintos. Blocos no labirinto podem ser movidos com a pistola de ondas de choque. Quando você bate em um bloco com a pistola, isso moverá os blocos adjacentes ao golpe em vez do próprio bloco. Se vários blocos estiverem alinhados, a onda de choque continuará percorrendo os blocos até que o caminho seja limpo e um bloco possa ser movido.",
+  "ano": 1991,
+  "generos": [
+    "Estratégia"
+  ],
   "versao": "Hack",
   "console": "nes",
+  "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Transformers - Shockwave-Energon Hunt (Shockwave Hack).nes",
-  "_nomeDoArquivo": true
+  "_ssEm": "2026-12-17",
+  "_ssRomEm": "2026-12-17",
+  "_ssId": 1808,
+  "_ssRegiaoOk": "2026-12-17",
+  "_ssMd5_capa": "09d4e654ef15aa15148e2b3835d58674",
+  "_ssMd5_logo": "3386f15b551504ef6d569bb4fdd3805f",
+  "_ssMd5_banner": "1f0d060c663d227824da79aca669ee65",
+  "_ssMd5_previa": "b7f82d5ee0940eca3a2eb428dd77f5ec",
+  "_ssCartEm": "2026-12-17",
+  "_ssPreviaEm": "2026-12-17",
+  "_ssMidiaOk": "2026-12-17",
+  "_ssMd5_cartucho": "dca1259d33fb6136826847bc3e3b8b37",
+  "_ssMd5_caixa3d": "41bca230feb26ab60a942f5156db4239"
 }
