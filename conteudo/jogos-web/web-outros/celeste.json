@@ -7,7 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-outros--celeste--banner.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-outros--celeste--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-outros--celeste--video.mp4",
-  "descricao": "A simple, though somewhat challenging platformer with 8 levels.",
+  "descricao": "Ajuda a Madeline a sobreviver aos seus demónios interiores no Monte Celeste. Este jogo foi criado à mão pelos criadores de TowerFall\r\nOs controlos são simples e acessíveis: basta saltar, correr no ar e subir, mas o desafio é particularmente difícil. Mas terás de dominar toda a profundidade do jogo, o que transforma cada fracasso numa lição. Os rápidos respawns encorajam-te a escalar para descobrir os mistérios da montanha e enfrentar todos os seus perigos.\r\nÉ isso mesmo, Madeline. Respira fundo. Tu és capaz.",
   "ano": 2018,
   "generos": [
     "Plataforma"
@@ -16,7 +16,11 @@
   "jogadores": 1,
   "fundoImagem": "banner",
   "_rascunho": true,
-  "_ssEm": "2026-11-14",
-  "_ssId": 195244,
-  "_ssPreviaEm": "2026-11-14"
+  "_ssEm": "2026-12-18",
+  "_ssId": 216684,
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18"
 }
