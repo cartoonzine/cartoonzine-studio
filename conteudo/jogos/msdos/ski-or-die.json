@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ski-or-die--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ski-or-die--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ski-or-die--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--ski-or-die--previa-1e6325.png",
   "fonte": "https://archive.org/details/msdos_Ski_or_Die_1990",
   "descricao": "Jogo de MS-DOS · Sports, Tricks / Stunts (1990), de Electronic Arts. Do acervo do Internet Archive.",
   "ano": 1990,
@@ -20,7 +21,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 170647,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "1e6325f80ab3ea00e321fbd417929cca",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "f43593e7673f962c09b4902086ea409d",
+  "_ssMd5_caixa3d": "3b955fe2880cf9874ed31b90714815de"
 }

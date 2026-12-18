@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--indiana-jones-and-the-last-crusade--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--indiana-jones-and-the-last-crusade--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--indiana-jones-and-the-last-crusade--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--indiana-jones-and-the-last-crusade--previa-032079.png",
   "fonte": "https://archive.org/details/msdos_Indiana_Jones_and_The_Last_Crusade_1989",
   "descricao": "Jogo de MS-DOS · Adventure, Graphic Adventure, Puzzle (1989), de Lucasfilm Games LLC. Do acervo do Internet Archive.",
   "ano": 1989,
@@ -21,7 +22,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 99961,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "0320794745a5ae49d1dc4390602d0786",
+  "_ssMd5_cartucho": "ee732619ab6da237b79a18ce188a6421",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_caixa3d": "9f185b04c2afbcc3ecee08ca346cf7fd"
 }

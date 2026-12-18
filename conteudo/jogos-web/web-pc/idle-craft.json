@@ -3,6 +3,10 @@
   "links": [
     "https://html-classic.itch.zone/html/19379689-2355583/index.html?v=1794392367"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--idle-craft--capa-9f01d8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--idle-craft--banner-a43267.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--idle-craft--logo-1f6db8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--idle-craft--previa-4c3525.png",
   "descricao": "ISLANDER is an idle crafting game inspired by games such as Forager and Minecraft. Use your pickaxe to mine any and all materials you can find, and craft your way off the islands.",
   "ano": 2020,
   "generos": [
@@ -11,9 +15,19 @@
   ],
   "console": "web-pc",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_rascunho": true,
   "_completadoEm": "2026-12-06",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 229821,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "9f01d86175d77b094fc79401979490bc",
+  "_ssMd5_logo": "1f6db87ffab8cff0cd30350e4de36ca8",
+  "_ssMd5_banner": "a4326778bd6b433b8f6b1cf7fb4a9f98",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "4c3525eadfa5fa27dffb1a28c391a8bf",
+  "_ssMd5_cartucho": "1d6b7892f3121b939bd4288698202583",
+  "_ssMd5_caixa3d": "4df0aceb2635e592f2cda79c4ad6e630"
 }

@@ -7,6 +7,7 @@
   "banner": "https://cdn2.steamgriddb.com/hero/508087c9dd886b6a1a82cb805c2ee328.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simfarm--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--simfarm--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--simfarm--previa-a59382.png",
   "fonte": "https://archive.org/details/msdos_SimFarm_1993",
   "descricao": "Jogo de MS-DOS · Simulation, Strategy (1993), de Leaping Lizard Software. Do acervo do Internet Archive.",
   "ano": 1993,
@@ -20,7 +21,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 158644,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "a59382c1efe720d06ad19e87bde3a083",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "939a97a309df7ba881f56ed69ca9eacf",
+  "_ssMd5_caixa3d": "78d7205c7fc6e962874cb72f4a7324cd"
 }

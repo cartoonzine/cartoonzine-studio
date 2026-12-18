@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-deserted-pirate-s-hideout--banner.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-deserted-pirate-s-hideout--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--dangerous-dave-in-the-deserted-pirate-s-hideout--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--dangerous-dave-in-the-deserted-pirate-s-hideout--previa-b6f3de.png",
   "fonte": "https://archive.org/details/msdos_Dangerous_Dave_in_the_Deserted_Pirates_Hideout_1990",
   "descricao": "Jogo de MS-DOS · Action, Platform, Puzzle (1990), de Uptime Disk Monthly. Do acervo do Internet Archive.",
   "ano": 1990,
@@ -21,7 +22,13 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 187523,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "b6f3de3fdda954c07f27877814dea54a",
+  "_ssMd5_caixa3d": "4b577d2bc5b68e5f43fb3fb27705adbe"
 }

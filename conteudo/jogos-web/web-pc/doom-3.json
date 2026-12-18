@@ -3,9 +3,10 @@
   "links": [
     "https://gn-math.dev/?id=626"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4c6f6719bec50eb89ca7b85756c3d27c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/4299f209da83da82b711f1d631cc607b.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f80bf05527157a8c2a7bb63b22f49aaa.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--doom-3--capa-371c4b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--doom-3--banner-69ea3a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--doom-3--logo-215b47.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--doom-3--previa-bbe891.jpg",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "repo": "https://github.com/web-ports/doom-3",
   "descricao": "Doom 3 is set on Mars in 2145, where a military-industrial conglomerate has set up a scientific research facility into fields such as teleportation, biological research, and advanced weapons design. The teleportation experiments open a gateway to Hell, resulting in a catastrophic invasion of the Mars base by demons. The player controls a space marine who fights through the base to stop the demons attacking Mars and reaching Earth.",
@@ -22,7 +23,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 292428,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "371c4b74ad53dbf261fd58966f8f94d7",
+  "_ssMd5_logo": "215b47c5fd63e20856cb0546c9166228",
+  "_ssMd5_banner": "69ea3a2801b674ae8107714a6110e3d6",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "bbe891d58f588df0d07da6c87f55faa6",
+  "_ssMd5_cartucho": "4fbd031a6370e9d630eeea74abed8e9f",
+  "_ssMd5_caixa3d": "813b1a87422836bd62fc6c7103f2f5d3"
 }

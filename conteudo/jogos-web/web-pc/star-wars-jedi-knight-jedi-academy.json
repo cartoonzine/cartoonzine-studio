@@ -3,9 +3,10 @@
   "links": [
     "https://jk.q3js.com"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b3d97fc266bb8892b7d48aadd19aca31.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/ab2481c9f93d0ed3033a3281d865ccb2.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/67e103b0761e60683e83c559be18d40c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--star-wars-jedi-knight-jedi-academy--capa-8a2a8c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--star-wars-jedi-knight-jedi-academy--banner-84735f.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--star-wars-jedi-knight-jedi-academy--logo-563e79.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--star-wars-jedi-knight-jedi-academy--previa-4d2864.jpg",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "O clássico multijogadores online chega à Nintendo Switch com controlos modernizados! Joga na pele de um novo estudante, ansioso para aprender os caminhos da Força com o Mestre Jedi Luke Skywalker.\r\nParticipa em combates online para até 16 jogadores em seis modos multijogadores, que incluem Siege, Capture the Flag e Free for All.\r\nEdita a tua personagem escolhendo o aspeto e o género antes de entrares na Academia para aprenderes sobre o poder e os perigos da Força.\r\nConstrói o teu próprio Sabre de Luz, da empunhadura ao feixe. Ao progredires, descobre o poder de empunhar dois Sabres de Luz ou o supremo Sabre de Luz de dois feixes, famoso por ser usado por Darth Maul.\r\nInterage com personagens famosas do mundo STAR WARS em vários locais clássicos e faz a escolha definitiva: lutar pelo bem e pela liberdade no lado da luz, ou seguir o caminho do poder e do mal para o lado sombrio.",
   "ano": 2020,
@@ -19,7 +20,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 427889,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "8a2a8cfaa5caee2e5a80fe916ff30a0d",
+  "_ssMd5_logo": "563e79e549ce26523a6569ca00b527c3",
+  "_ssMd5_banner": "84735fa38463507542f7250ee11b66ef",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "4d2864125548f1d57c7a61ed182b4b59",
+  "_ssMd5_cartucho": "b5f082195000fff6c9b90ce5c9db88c9",
+  "_ssMd5_caixa3d": "0d444cd805291ba9f0a3523aa6ab8734"
 }

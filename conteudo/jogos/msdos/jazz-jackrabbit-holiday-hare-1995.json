@@ -6,6 +6,7 @@
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit-holiday-hare-1995--capa.png",
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit-holiday-hare-1995--banner.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit-holiday-hare-1995--logo.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--jazz-jackrabbit-holiday-hare-1995--previa-b5639c.png",
   "fonte": "https://archive.org/details/msdos_Jazz_Jackrabbit_-_Holiday_Hare_1995_1995",
   "descricao": "Jogo de MS-DOS · Action, Platform, Shooter (1995), de Epic MegaGames. Do acervo do Internet Archive.",
   "ano": 1995,
@@ -19,7 +20,13 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 187943,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "b5639c6d0065a44825840763d7a0cd70",
+  "_ssMd5_caixa3d": "475736d94597ff5cfbce649917cb62aa"
 }

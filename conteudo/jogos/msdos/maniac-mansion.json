@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--maniac-mansion--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--maniac-mansion--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--maniac-mansion--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--msdos--maniac-mansion--previa-7f031f.png",
   "fonte": "https://archive.org/details/msdos_Maniac_Mansion_1987",
   "descricao": "Jogo de MS-DOS · Adventure, Graphic Adventure, Puzzle (1987), de Lucasfilm Games LLC. Do acervo do Internet Archive.",
   "ano": 1987,
@@ -21,7 +22,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 99767,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "7f031fb34d20ef93b2f526f6f934cb7e",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "9233ca9444fec7121bee79c731b04d65",
+  "_ssMd5_caixa3d": "b32dbeda1d057c3ee76e3d15887f9904"
 }

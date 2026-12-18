@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lode-runner--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lode-runner--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lode-runner--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--msdos--lode-runner--previa-82bab5.png",
   "fonte": "https://archive.org/details/msdos_Lode_Runner_1983_1983",
   "descricao": "Jogo de MS-DOS · Action, Puzzle, Platform (1983), de Brøderbund Software. Do acervo do Internet Archive.",
   "ano": 1983,
@@ -21,7 +22,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 188056,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "82bab5f7bf41e18170d87b986ea4e430",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "a1c6ef8d084a69330db19af4647d131c",
+  "_ssMd5_caixa3d": "c31e457ece8172dc56406591a9f31319"
 }

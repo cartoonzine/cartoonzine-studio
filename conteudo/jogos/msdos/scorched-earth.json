@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--scorched-earth--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--scorched-earth--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--scorched-earth--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--scorched-earth--previa-3e0544.png",
   "fonte": "https://archive.org/details/msdos_Scorched_Earth_1991",
   "descricao": "É a guerra total em Scorched Earth, um &quot;shooter&quot; simples mas emocionante! Tu e até nove amigos podem lutar por montes e vales, destruindo-se uns aos outros nesta batalha de tanques por turnos.\r\nNo início de cada ronda, cada jogador compra o seu próprio armamento e, se quiser, escudos e pára-quedas para se defender e proteger de quedas longas. Depois, é hora da batalha! Aponta o teu canhão, tendo em conta a trajectória e o vento, e dispara as tuas armas para tentar eliminar os teus adversários. \r\nA variedade de armas é o verdadeiro ponto alto do jogo. Estas incluem as clássicas bombas nucleares, bombas de fragmentação, napalm ....",
   "ano": 1991,
@@ -18,7 +19,13 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 157083,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "3e05443b2e151afd49fcba03cfeeb9d9",
+  "_ssMd5_cartucho": "9b28905bd670a6dc5cd95c5608902711"
 }

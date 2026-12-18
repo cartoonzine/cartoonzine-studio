@@ -6,6 +6,7 @@
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--empire-deluxe--capa.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--empire-deluxe--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--empire-deluxe--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--empire-deluxe--previa-5e95bf.png",
   "fonte": "https://archive.org/details/msdos_Empire_Deluxe_1993",
   "descricao": "Jogo de MS-DOS · Strategy/Tactics (1993), de White Wolf Productions. Do acervo do Internet Archive.",
   "ano": 1993,
@@ -16,7 +17,14 @@
   "console": "msdos",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-12-06",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 157660,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "5e95bf6dc39ed6807acac5fddec3d1c1",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "753b88cfce27edd60cf5d54545e7c6ef",
+  "_ssMd5_caixa3d": "d5b3d3454b04db8245863a27e8645d8b"
 }

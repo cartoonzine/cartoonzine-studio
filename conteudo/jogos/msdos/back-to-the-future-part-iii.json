@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--back-to-the-future-part-iii--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--back-to-the-future-part-iii--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--back-to-the-future-part-iii--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--back-to-the-future-part-iii--previa-ad1441.png",
   "fonte": "https://archive.org/details/msdos_Back_to_the_Future_Part_III_1991",
   "descricao": "Jogo de MS-DOS · Action, Arcade (1991), de Probe Software Ltd.. Do acervo do Internet Archive.",
   "ano": 1991,
@@ -19,7 +20,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 187217,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "ad14413cb4b8698a1be541dc2947b8a2",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "dbfce11ec38524b31b584415aeb1c477",
+  "_ssMd5_caixa3d": "3ff3bd1869563db1980e032da68f99eb"
 }

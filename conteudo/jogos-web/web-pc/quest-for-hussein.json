@@ -4,8 +4,9 @@
     "https://rgc.zone/ports/8789-quest-hussein/run.html"
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/688c12c655956c135adc7564d36e48fe.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd6b73b67c77edeaff94e24b961119dd.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/122915b6774a4467be946ddae541af52.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--quest-for-hussein--banner-556b32.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--quest-for-hussein--logo-332067.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--quest-for-hussein--previa-3cc670.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "Another release from Jesse Petrilla in the same vein as the &quot;Quest for Bin Laden&quot;. This is another FPS shooter with stolen assets from other popular FPS games, this time featuring the fight against Saddam Hussein.",
   "ano": 2002,
@@ -15,7 +16,14 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 469427,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_logo": "33206723cf2d5716ce8498dc87ab7c11",
+  "_ssVideoEm": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "3cc670da7505b6ae67083b217dc98151",
+  "_ssMd5_banner": "556b321925d1031e338b5ea7d21b92e5"
 }

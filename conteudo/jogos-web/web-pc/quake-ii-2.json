@@ -3,9 +3,10 @@
   "links": [
     "https://rgc.zone/ports/Q2web/index.html"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5e26badb3867ac7f26d3624ca39a9df4.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/c2ea9ab296477ed6346856f41c9aa5da.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f874885e6c1552dfc93fc4ad9b3b3d5c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--quake-ii--capa-a51ae2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--quake-ii--banner-3bd8fd.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--quake-ii--logo-a60c43.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--quake-ii--previa-73b5c1.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "A sequel in name only, this follow up to id's 1996 Quake, is a first-person shooter revolving around the Earth-Strogg war. The Strogg alien race threatens the Earth, but Earth has launched a counter-offensive, Operation Alien Overlord. Overlord takes the battle to the Strogg homeworld with the ultimate objective of securing their capital city and killing their ruler.\r\n\r\nAs a FPS, Quake II contains a variety of weapons including the fall back Blaster, the Railgun, and the secret BFG10K. Health, armor, and ammunition pick-ups can be found during levels, as can the classic Quake's Quad Damage power-up. Game play involves mowing down alien opponents as the player progresses through levels, completing in-game objectives. Quake II also comes with multiplayer support for Deathmatches.",
   "ano": 1997,
@@ -21,7 +22,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 329980,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_logo": "a60c435525888c9cfb1cb68e9aab2380",
+  "_ssMd5_capa": "a51ae25c8777ac23df3ac1f4108b2b07",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_banner": "3bd8fd994445caabc4e67edf3bdc845e",
+  "_ssMd5_previa": "73b5c1c96d98722f0a3d13f8dbf9a064",
+  "_ssMd5_cartucho": "b4bb15562a47a3a0310dc1bd5f08b1f7",
+  "_ssMd5_caixa3d": "29e41ff700d59b7959af6cf5d61d2cd6"
 }

@@ -6,6 +6,7 @@
   "capa": "https://archive.org/services/img/msdos_Oregon_Trail_Deluxe_The_1992",
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail-deluxe--banner.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail-deluxe--logo.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--the-oregon-trail-deluxe--previa-11dca6.png",
   "fonte": "https://archive.org/details/msdos_Oregon_Trail_Deluxe_The_1992",
   "descricao": "As a covered wagon party of pioneers, you head out west from Independence, MI to the Willamette River and valley in Oregon. You first must stock up on provisions, and then, while traveling, make decisions such as when to rest, how much food to eat, etc. The Oregon Trail incorporates strategy and planning ahead along with discovery and adventure as well as action (hunting and floating down the Dalles river).",
   "ano": 1992,
@@ -16,7 +17,13 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 156912,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "11dca6bd4bc66b8ce390394c22bb9830",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "c2dd0bde01aed1ca5787d50d1177a2dc"
 }

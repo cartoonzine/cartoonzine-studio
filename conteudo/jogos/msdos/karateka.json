@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--karateka--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--karateka--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--karateka--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--msdos--karateka--previa-dec92f.png",
   "fonte": "https://archive.org/details/msdos_Karateka_1986",
   "descricao": "Jogo de MS-DOS · Action, Beat 'em up / Brawler, Martial Arts (1986), de Brøderbund Software. Do acervo do Internet Archive.",
   "ano": 1986,
@@ -21,7 +22,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 187982,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "dec92fc2856a21b3fc9f9b7e080629e8",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "66ef832369a4a31f9a65be39130215b1",
+  "_ssMd5_caixa3d": "760f1013ffcdbb9abf675c04093472cd"
 }

@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--sonic-the-fighters--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--sonic-the-fighters--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--sonic-the-fighters--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-arcade--sonic-the-fighters--previa-533c72.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "Sonic the Fighters é um jogo de luta 3D, com personagens da franquia Sonic the Hedgehog. A história é que o Doutor Eggman construiu o Death Egg II, uma nova versão de sua instalação que apareceu nos jogos anteriores. Impedí-lo exige as Chaos Emeralds e várias pessoas, incluindo heróis como Sonic the Hedgehog e Miles &quot;Tails&quot; Prower participam de um torneio de luta para reuní-las. No total, existem oito personagens jogáveis e dois chefões (Metal Sonic e Dr. Eggman). \r\n\r\nA jogabilidade é típica de um jogo de luta, 1 contra 1 em uma melhor de 3. Os jogadores usam saltos, socos, pontapés e armas especiais. Bean the Dynamite, por exemplo, um pato que faz sua estréia no universo Sonic, usa bombas. O bloqueio é feito usando uma quantidade limitada de barreiras. Toda a ação é ilustrada de uma maneira cômica, como seria de esperar de um jogo do Sonic. Uma rodada é ganha quando um jogador consegue esgotar a saúde de um oponente, a menos que o tempo se esgote, caso em que o personagem com mais saúde restante é o vencedor. Os ambientes são arenas 3D fechadas, mas a jogabilidade é principalmente 2D, permitindo manobras de esquiva limitadas.",
   "ano": 1996,
@@ -21,7 +22,14 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 37480,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "533c725b5d6ab5911bd214737099f084",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "fd6fb84282d0617464484e23a3e5e5df",
+  "_ssMd5_caixa3d": "c7614024fd2cf26578989525653ec674"
 }

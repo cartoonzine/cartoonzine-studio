@@ -3,9 +3,10 @@
   "links": [
     "https://gn-math.dev/?id=585"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/838b5a042f1761ef0b5981585a0a7f38.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/8c8a58fa97c205ff222de3685497742c.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/36c7cd34a5ba68f6e324133e2bff2a04.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--fallout--capa-b2e4eb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--fallout--banner-8b1ca1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--fallout--logo-a500b4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--fallout--previa-318565.jpg",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "repo": "https://github.com/midzer/fallout1-ce",
   "descricao": "Set in the aftermath of a world-wide nuclear war, Fallout will challenge you to survive in an unknown and dangerous world. You will take the role of a Vault-dweller, a person who has grown up in a secluded, underground survival Vault. Circumstances arise that force you to go Outside - to a strange world 80 years after the end of modern civilization. A world of mutants, radiation, gangs and violence.\r\n\r\nYour immediate task is to find a replacement for the broken water purification controller chip. Without that chip, your fellow Vault dwellers are doomed to dehydration or will be forced to leave the safety of the Vault for the Outside.\r\n\r\nThe core of the game revolves around your character. Fallout uses a skill-based system to allow you to fine tune your character. As you gain experience (roughly half from combat, the other half from solving adventure seeds and non-combat events), your character will grow as you determine. Combat in Fallout is tactical turn-based. You can take as much time as you need to make decisions. Choose from different types of attacks, with a variety of weapons and attack skills.",
@@ -20,7 +21,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 297186,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "b2e4eb377cc72c9c295564a1d8009be5",
+  "_ssMd5_logo": "a500b4155a20eda4e430858dd4414f69",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_banner": "8b1ca1781bc87fbb5b37c501da1cd98f",
+  "_ssMd5_previa": "318565220a8604e1e60b721fe55d0ab3",
+  "_ssMd5_cartucho": "1fc853a7ff2c414fceb2b03fbf648ca8",
+  "_ssMd5_caixa3d": "f5bc5714109b054ce04c642601807a17"
 }

@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--daytona-usa--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--daytona-usa--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--daytona-usa--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-arcade--daytona-usa--previa-625864.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "repo": "https://github.com/johannruiz/Daytona-USA-Web",
   "descricao": "Daytona USA é um jogo de corrida para arcades lançado pela Sega em 1993. Tomando por base a estrutura básica apresentada no jogo Virtua Racing de 1992, aproveitou-se de uma plataforma mais moderna para apresentar os gráficos com maior fluidez vistos até então. Sucesso de crítica, é considerado por muitos o jogo para arcades mais bem sucedido de todos os tempos.",
@@ -21,7 +22,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 37453,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "62586441ecf12ad127b8fb21f53ed54c",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "0cf9c8fba884fcec3279f1f167a9c284",
+  "_ssMd5_caixa3d": "f91e12022435c9b01c3be0d0d056051a"
 }

@@ -6,6 +6,7 @@
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nuclear-war--capa.png",
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nuclear-war--banner.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nuclear-war--logo.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--nuclear-war--previa-9e73a0.png",
   "fonte": "https://archive.org/details/msdos_Nuclear_War_1989",
   "descricao": "Jogo de MS-DOS · Strategy/Tactics (1989), de New World Computing. Do acervo do Internet Archive.",
   "ano": 1989,
@@ -17,7 +18,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 157898,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "9e73a04c2e73b620676240b4419d275b",
+  "_ssMd5_cartucho": "a6cf6cec47eabfc68faa0814bb3af3bc",
+  "_ssMd5_caixa3d": "70ed14bfaf4f16a87af254e45329c003"
 }

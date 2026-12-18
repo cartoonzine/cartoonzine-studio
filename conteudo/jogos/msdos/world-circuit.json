@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--world-circuit--banner.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--world-circuit--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--world-circuit--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--world-circuit--previa-086fd5.png",
   "fonte": "https://archive.org/details/msdos_World_Circuit_1992",
   "descricao": "Jogo de MS-DOS · Racing / Driving, Simulation, Vehicle Simulator (1992), de MicroProse Ltd.. Do acervo do Internet Archive.",
   "ano": 1992,
@@ -20,7 +21,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 171151,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "086fd51b41cf738f4ad9e858c71a1bcf",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "08872fc052731b15b8f6473d0f400cf1",
+  "_ssMd5_caixa3d": "799759513a3cb1980a916615078be30e"
 }

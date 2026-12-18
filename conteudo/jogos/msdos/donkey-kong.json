@@ -6,6 +6,7 @@
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--donkey-kong--capa.png",
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--donkey-kong--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--donkey-kong--logo.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--donkey-kong--previa-9b79b3.png",
   "fonte": "https://archive.org/details/msdos_Donkey_Kong_1983",
   "descricao": "Jogo de MS-DOS · Action, Arcade, Platform (1983), de Nintendo Co., Ltd.. Do acervo do Internet Archive.",
   "ano": 1983,
@@ -20,7 +21,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 187590,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "9b79b39999aa7ee25eb1c304f26ef8bb",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "2f5e8c3d695ba6fc096fd611a74bb8cd",
+  "_ssMd5_caixa3d": "10501dc56e547a9e9805a0b2511ed96b"
 }

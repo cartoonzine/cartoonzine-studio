@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--carmageddon-max-pack--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--carmageddon-max-pack--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--carmageddon-max-pack--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--carmageddon-max-pack--previa-2a4548.png",
   "fonte": "https://archive.org/details/msdos_Carmageddon_Max_Pack_1998",
   "descricao": "This compilation contains:\r\n\r\nCarmageddon (base game)\r\nCarmageddon: Splat Pack (expansion)",
   "ano": 1998,
@@ -17,7 +18,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 170544,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "2a4548c1373fbd29ba2b9674790a89c2",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "2ff0f0d8efa4bd70d12a1c4ad5daac64",
+  "_ssMd5_caixa3d": "c6988942a330a817b7e2f6a94a2e3d49"
 }

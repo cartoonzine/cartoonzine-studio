@@ -3,9 +3,10 @@
   "links": [
     "https://gn-math.dev/?id=590"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/850dc71b17efabd2c38aa16820445433.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/c9b61a2292fc05f975d48146c584ffcc.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/155f4603b76e476b3e0dec9a1d5b4c50.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--sonic-mania--capa-a846a1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--sonic-mania--banner-0409a4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--sonic-mania--logo-86be82.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--sonic-mania--previa-026b7b.jpg",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "repo": "https://github.com/VinMannie/SonicManiaWeb",
   "descricao": "Experience the ultimate celebration of past and future in Sonic Mania, an all-new 2D Sonic adventure running at a crisp 60FPS with stunning HD retro-style graphics. Multiple playable characters give you the ability to go explosively fast as Sonic, soar as Tails, or power through tough obstacles with Knuckles' brute strength. You can re-live the Sonic of the past with an exciting new twist on classic zones while fighting against new bosses and Dr. Eggman's evil robot army. Go head-to-head with players in Competition Mode or play in Co-Op Mode with a friend. Sonic Mania was developed by Christian Whitehead, Headcannon, and PagodaWest Games in collaboration with Sonic Team. Welcome to Sonic Mania",
@@ -21,7 +22,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 339870,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "a846a1b72e7205e9f53d26eecc6408b7",
+  "_ssMd5_logo": "86be82b1f471e6dd7c1bc307b7fe5a6f",
+  "_ssMd5_banner": "0409a438b5e99c105e893f88b35b15d0",
+  "_ssMd5_previa": "026b7b049eac669b4f8af2f306493bfe",
+  "_ssMd5_cartucho": "095478464d392cfe64fb9f0c6c96c2a6",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_caixa3d": "ebd7c0b95b29f901f6b90a68d512702a"
 }

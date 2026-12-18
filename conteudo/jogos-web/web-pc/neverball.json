@@ -5,7 +5,8 @@
   ],
   "capa": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9ugw.jpg",
   "banner": "https://images.igdb.com/igdb/image/upload/t_720p/sc80i3.webp",
-  "logo": "https://cdn2.steamgriddb.com/logo/a8ac75aabbfbe4781b90184495fb6a99.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--neverball--logo-b16546.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--neverball--previa-57e6fa.jpg",
   "site": "https://neverball.org",
   "fonte": "https://github.com/cartoonzine/cartoonzine-jogos",
   "repo": "https://github.com/Neverball/neverball",
@@ -22,7 +23,13 @@
   "fundoImagem": "banner",
   "posFundo": 0,
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 322494,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_logo": "b16546f5c329eb9407933730d7ba284e",
+  "_ssMd5_previa": "57e6fafec0c92e80334eebe4217d3303"
 }

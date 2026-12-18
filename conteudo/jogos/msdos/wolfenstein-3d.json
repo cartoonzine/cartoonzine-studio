@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--wolfenstein-3d--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--wolfenstein-3d--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--wolfenstein-3d--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--wolfenstein-3d--previa-de45b3.png",
   "fonte": "https://archive.org/details/msdos_Wolfenstein_3D_1992",
   "descricao": "Em Wolfenstein 3D, o jogo é visto pelo ponto de vista do protagonista William &quot;B.J.&quot; Blazkowicz. O jogador circula pelos labirínticos níveis em busca de um elevador que serve de saída, matando inimigos com um arsenal de quatro armas (uma pistola, uma metralhadora, uma metralhadora giratória e uma Faca). Itens incluem comida e kit de primeiros socorros para restaurar saúde, chaves para abrir portas trancadas, e tesouros para acumular pontos. O jogador tem até 9 vidas (encontradas pelos níveis e conseguidas acumulando 40,000 pontos), e se morrer recomeça o nível com apenas uma pistola e oito balas. Certas paredes quando pressionadas com o botão de abrir portas revelam passagens escondidas, normalmente com itens mas também levando a fases secretas (uma em cada episódio - a do episódio 3 é uma paródia de Pac-Man).",
   "ano": 1992,
@@ -20,7 +21,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 152368,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "de45b3013d44d63925e86fb1800679a8",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "3d14b4161e1c20bebf65c0a4befe4b22",
+  "_ssMd5_caixa3d": "83de70a5b1b49b935a25f1e75146638f"
 }

@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--dungeon-keeper--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--dungeon-keeper--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--dungeon-keeper--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-dos--dungeon-keeper--previa-711ddc.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "Dungeon Keeper takes real-time strategy into a fantasy setting. You command a dungeon and its hellish minions, and must take them to glory against the hated good guys. You must use your gold to build a fortress and weapons to attack. \n\nAs well as being able to rotate the 3D view, and control the light source, you can enter the direct viewpoints of your men, to see life through their eyes (one character's mode goes into black and white for this).",
   "ano": 1997,
@@ -20,7 +21,14 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 155668,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "711ddc0667a3779cb7e80ee468840776",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "3be19665993d5748de5169053ff73863",
+  "_ssMd5_caixa3d": "daca14191684b2ebd015daa71b5f586b"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://ovz-game-production.up.railway.app"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/cc96d0754de7d47e9a9a709eb2cd451f.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/e7023ba77a45f7e84c5ee8a28dd63585.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f7d90eaf20a3c676e36710d069f8d8b8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--call-of-duty-modern-warfare-2--capa-a2bbfe.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--call-of-duty-modern-warfare-2--banner-8d676b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--call-of-duty-modern-warfare-2--logo-7b3769.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--call-of-duty-modern-warfare-2--previa-480dd5.jpg",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "Call of Duty: Modern Warfare 2's single-player-campaign called &quot;For the Record&quot; begins five years after the events in Call of Duty 4: Modern Warfare. The world is once again at the brink of destruction. The Russians, originally defeated by the Americans, make Zhakaev a hero and threaten once again the peace on earth. Worse: they get help by a known terrorist who tries everything to let escalate the tension into a full-scale-war. In the middle: the player. During his missions he will slip into the shoes of PFC. Joseph Allen, Sgt. Gary &quot;Roach&quot; Sanderson who is a member of Task-Force 141 and the hero of the first game, Captain &quot;Soap&quot; McTavish – leader of said task-force.",
   "ano": 2009,
@@ -20,7 +21,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 282326,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "a2bbfea256a8dc47f8bcc153b835d615",
+  "_ssMd5_logo": "7b376989870b8bb8e016334723f91357",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_banner": "8d676b9228d1b215687efdfde219f79f",
+  "_ssMd5_previa": "480dd5fa1db661bbb596716e14b81bb6",
+  "_ssMd5_cartucho": "d429c0cfb4448ecf92d8d8830fe37d45",
+  "_ssMd5_caixa3d": "fd41bdfeb6b16caa256dd06b329b160e"
 }

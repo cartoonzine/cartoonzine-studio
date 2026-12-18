@@ -6,6 +6,7 @@
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-wolfenstein--capa.png",
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-wolfenstein--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--castle-wolfenstein--logo.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--castle-wolfenstein--previa-3bd862.png",
   "fonte": "https://archive.org/details/msdos_Castle_Wolfenstein_1984",
   "descricao": "Jogo de MS-DOS · Action, Shooter, Stealth (1984), de Muse Software. Do acervo do Internet Archive.",
   "ano": 1984,
@@ -19,7 +20,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 187396,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "3bd86226606aa0f32abd3af33ea0e108",
+  "_ssMd5_cartucho": "06a78963f3f290b8849c597a9feeec6a",
+  "_ssMd5_caixa3d": "3804faf947603e737e1882fc33e012b3"
 }

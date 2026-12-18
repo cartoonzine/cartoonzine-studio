@@ -6,6 +6,7 @@
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ferrari-formula-one--capa.png",
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ferrari-formula-one--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ferrari-formula-one--logo.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--ferrari-formula-one--previa-a56e10.png",
   "fonte": "https://archive.org/details/msdos_Ferrari_Formula_One_1989",
   "descricao": "Jogo de MS-DOS · Racing / Driving, Simulation, Vehicle Simulator (1989), de Electronic Arts. Do acervo do Internet Archive.",
   "ano": 1989,
@@ -19,7 +20,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 171725,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "a56e107db7333cdf4856b427e645e067",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "cba68465971c2a71e0a7901c50b0a81b",
+  "_ssMd5_caixa3d": "31a02b7c9321c0ecdbce6c1fd1de6304"
 }

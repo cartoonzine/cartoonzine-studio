@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--jazz-jackrabbit--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--jazz-jackrabbit--previa-e2c5d1.png",
   "fonte": "https://archive.org/details/msdos_Jazz_Jackrabbit_1994",
   "descricao": "Jogo de MS-DOS · Action, Platform, Shooter (1994), de Epic MegaGames. Do acervo do Internet Archive.",
   "ano": 1994,
@@ -21,7 +22,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 155675,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "e2c5d1832a9ea909ac8051c8e9c07642",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "60ada34419a219a4c41a65932114cb42",
+  "_ssMd5_caixa3d": "0a28d7c6176c2798a5f1c3db1fd2471e"
 }

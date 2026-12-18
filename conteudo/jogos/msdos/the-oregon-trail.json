@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--the-oregon-trail--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--the-oregon-trail--previa-685591.png",
   "fonte": "https://archive.org/details/msdos_Oregon_Trail_The_1990",
   "descricao": "Em uma caravana de pioneiros, você seguirá para o oeste de Independence, Michigan, até o rio Willamette no vale de Oregon. Você deve estocar provisões e durante a viagem, tomar decisões chave como quando descansar, racionar comida, entre outras. The Oregon Trail incorpora estratégia e planejamento com exploração e aventura, assim como ação (caçando para sobreviver e a descida no rio Dalles).",
   "ano": 1990,
@@ -19,7 +20,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 156982,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "685591796e566761c4744bef671ae6b5",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "6000192d86dc9f2558e92a53dfc886b0",
+  "_ssMd5_caixa3d": "99d4471efc94fadb323c6733192ac651"
 }

@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--duke-nukem-3d--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--duke-nukem-3d--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--duke-nukem-3d--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-dos--duke-nukem-3d--previa-5f216b.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "repo": "https://github.com/midzer/BelgianChocolateDuke3D",
   "descricao": "A Jogabilidade consiste em o jogador se mover pelos níveis, eliminando inimigos e resolvendo pequenos puzzles até que o se ache uma saída para outro nível.\r\n\r\nO jogador possui algumas habilidades especiais, tais não existiam nos jogos da época. Era possível se abaixar ou pular, nadar e voar, além de poder mirar verticalmente nos inimigos/objetos no cenário utilizando mouse ou teclado. Também é utilizado um sistema de inventário semelhante ao de Hexen e Heretic, onde alguns itens poderiam ser armazenados para serem usados apenas quando fora necessário.",
@@ -22,7 +23,14 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 108792,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "5f216bf8851b7abcb924f417263143dc",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "26524e30fe174161d16d87c80c992f80",
+  "_ssMd5_caixa3d": "e0fefe7a6608d2188fbd676b75ee5be8"
 }

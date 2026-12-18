@@ -3,9 +3,10 @@
   "links": [
     "https://openttdonline.com/play/"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/97a526b684cc715accc1738d57ec0bc2.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/1905aedab9bf2477edc068a355bba31a.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/da422e857721f964a2550ba7b98f29a6.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos-web--web-remakes--openttd--capa-087c69.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos-web--web-remakes--openttd--banner-7b33ba.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos-web--web-remakes--openttd--logo-f60886.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos-web--web-remakes--openttd--previa-59e13a.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "repo": "https://github.com/OpenTTD/OpenTTD",
   "descricao": "OpenTTD (&quot;Open Transport Tycoon Deluxe&quot;) is a freeware, open-source remake of the traffic simulator from 1995. It greatly expands the original game, featuring lots of new additions and maps several times larger in size. The version available requires separate graphics and sounds resource files to work. The player can use the assets from the original game, or download the free custom sets created specifically for the remake.\r\n\r\nThe main objective remains the same, to create and maintain a complex infrastructure of transport units and connect the industry installations of a region. The map is randomly generated at the start, where several initial parameters can be tweaked to produce unique environments. Custom maps and scenarios can also be built with the integrated editor.",
@@ -19,7 +20,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-16",
+  "_ssEm": "2026-12-18",
   "_ssId": 324508,
-  "_ssPreviaEm": "2026-11-16"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "087c6921b48336c90cc811f2018457f5",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_logo": "f608865bd2d57a40f5161a09f7e59d14",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_banner": "7b33bab9ed14d9315920a277637e0f03",
+  "_ssMd5_caixa3d": "62db17428f67cecb6a50655355b8c3c2",
+  "_ssMd5_previa": "59e13a04317df2fe3d1c0ef13ead9e79"
 }

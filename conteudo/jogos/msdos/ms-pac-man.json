@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ms-pac-man--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ms-pac-man--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--ms-pac-man--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--ms-pac-man--previa-6b4954.png",
   "fonte": "https://archive.org/details/msdos_Ms._Pac-Man_1983",
   "descricao": "Jogo de MS-DOS · Action, Arcade (1983), de Midway Mfg. Co., General Computer Corporation. Do acervo do Internet Archive.",
   "ano": 1983,
@@ -20,7 +21,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 188183,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "6b49545fa63e491f0a9e4282047d324a",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "a5bb035522b8e314f4c456fd6939f711",
+  "_ssMd5_caixa3d": "9bee90a65b4e5107204c1ade08d4c30a"
 }

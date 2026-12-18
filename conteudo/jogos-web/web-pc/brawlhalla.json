@@ -3,9 +3,10 @@
   "links": [
     "https://truffled.lol/games/brawlhalla/index.html"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/820b5138a91b4a3ef9a7024cbbcc9af9.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/4ffdf96aa5173b68aa3ab0bdea4125f0.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/d436cae949c81b9970593a225df2d479.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--brawlhalla--capa-4c279b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--brawlhalla--banner-6a9104.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--brawlhalla--logo-78b75f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--brawlhalla--previa-893e2f.jpg",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "Brawlhalla: An eternal battle arena where the greatest warriors in history brawl to prove who's the best that ever was, is, or will be. Every match is an epic test of skill, speed, and strength, and every victory brings additional glory and bragging rights to the winners.\r\n\r\nThese slugfests are salted with powerful weapons and gadgets. Fighters scramble to grab swords, axes, hammers, blasters, rocket lances and more! Every weapon changes your play style and your options. Gadgets like mines, bombs, and spiked spheres add even more danger into the mix, letting fighters change the course of battle with a well timed-throw or carefully laid trap.",
   "ano": 2014,
@@ -20,7 +21,15 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 281166,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "4c279ba285d098dbce0dea352204e51a",
+  "_ssMd5_logo": "78b75fe0478334f79e09673ffbd47fb1",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_banner": "6a9104b1a15a29b0f75c2f3324ef7669",
+  "_ssMd5_caixa3d": "74d7877e705d30fb2c9e913a8e8bfc9d",
+  "_ssMd5_previa": "893e2f29b94c9b2a32937bed1aafccf4"
 }

@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monkey-island-2-lechuck-s-revenge--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monkey-island-2-lechuck-s-revenge--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--monkey-island-2-lechuck-s-revenge--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--monkey-island-2-lechuck-s-revenge--previa-f1827d.png",
   "fonte": "https://archive.org/details/msdos_Monkey_Island_2_-_LeChucks_Revenge_1991",
   "descricao": "Jogo de MS-DOS · Adventure, Graphic Adventure, Puzzle (1991), de Lucasfilm Games LLC. Do acervo do Internet Archive.",
   "ano": 1991,
@@ -21,7 +22,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 99779,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "f1827dfe7298dab8b1293f542d195db1",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "42b2cd657105da8e0c486989b7c52181",
+  "_ssMd5_caixa3d": "82718c962c118de9929b81d7f5d49ce7"
 }

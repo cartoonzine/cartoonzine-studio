@@ -5,8 +5,9 @@
   ],
   "capa": "https://images.launchbox-app.com//1f51c08a-3c0c-48ea-82a5-810454b95c87.jpg",
   "banner": "https://images.launchbox-app.com//ff60ab0c-64d5-491c-88de-932645577851.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/a15612aee1f0b2fdf1768df0d2688bd1.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--stardew-valley--logo-9b09b1.png",
   "video": "http://cdn.akamai.steamstatic.com/steam/apps/256660296/movie_max.webm?t=1454099186",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--stardew-valley--previa-6863cf.png",
   "descricao": "Stardew Valley é um videogame RPG de simulação desenvolvido por Eric \"ConcernedApe\" Barone. Os jogadores assumem o papel de um personagem que herda a fazenda dilapidada de seu falecido avô em um lugar conhecido como Stardew Valley. O jogo foi lançado para Windows em fevereiro de 2016 antes de ser portado para outras plataformas. Stardew Valley é aberto, permitindo aos jogadores cultivar, criar gado, pescar, cozinhar, minerar, forragear e socializar com os habitantes da cidade, incluindo a capacidade de casar e ter filhos. Ele permite que até quatro jogadores joguem online juntos.\n\nBarone desenvolveu Stardew Valley sozinho ao longo de quatro anos e meio. Ele foi fortemente inspirado pela série Story of Seasons e pelo jogo Harvest Moon, com acréscimos para resolver algumas das deficiências desses jogos. Ele usou isso como um exercício para melhorar suas próprias habilidades de programação e design de jogos. O estúdio britânico Chucklefish abordou Barone no meio do desenvolvimento com a oferta de publicar o jogo, permitindo que ele se concentrasse mais em completá-lo.\n\nStardew Valley foi citado como um dos maiores videogames de todos os tempos, com elogios direcionados à sua música, personagens e qualidades relaxantes. Yasuhiro Wada, o criador de Story of Seasons, também elogiou o jogo por reter a liberdade que entradas posteriores de sua série haviam perdido. O jogo foi um sucesso comercial, vendendo mais de 41 milhões de cópias até dezembro de 2024.",
   "ano": 2016,
   "generos": [
@@ -22,9 +23,17 @@
   "posFundo": 100,
   "destaque": true,
   "bannerVideo": "http://cdn.akamai.steamstatic.com/steam/apps/256660296/movie_max.webm?t=1454099186",
+  "destaqueOrdem": 7,
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 341554,
-  "_ssPreviaEm": "2026-11-17",
-  "destaqueOrdem": 7
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_logo": "9b09b177c156bf77c1a02215751970e0",
+  "_ssMd5_previa": "6863cf67c118e80ddd2c883f5b072ddc",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "2e4fc73ffe5854658ef92eb6fb24c58d",
+  "_ssMd5_caixa3d": "987d378bef11721bf55ea018f0bfa163"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://tf2.riddy.workers.dev/"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f64230dace882ba8b2d14ebfd24dc0a3.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/c6e9701b682ec8f4cc3f8923c1dbb1f8.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/44b4596c7a979aa7e4fc820c07fd78fe.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-pc--team-fortress-2--capa-aaaacc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-pc--team-fortress-2--banner-30c137.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-pc--team-fortress-2--logo-94905d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-pc--team-fortress-2--previa-391f38.jpg",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "Team Fortress 2 is the successor of Team Fortress Classic and is also a class-based multiplayer team shooter.\r\n\r\nThe game features nine classes which cover all the classics from the original game including the Heavy Weapons Guy, the Pyro and the Spy. Each class has a different set of weapons and abilities. While the Heavy Weapons Guy has his mini-gun and moves slowly over the map, the medic stays in the background and uses his healing beam to assist the Heavy. If he does so long enough the medic can then trigger an Übercharge which makes both targets invulnerable for a few seconds. The spy is instead more of a loner and disguises himself as the enemy in order to infiltrate them and make instant melee-kills.",
   "ano": 2007,
@@ -20,7 +21,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 345592,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "aaaacc5a249b4c80659261cfb1722c9b",
+  "_ssMd5_logo": "94905d4777c4f0c4c197841e869ac503",
+  "_ssMd5_banner": "30c137fc059f7f962aba25a4794c25c1",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "391f38584a5889ac46185a78d2a70301",
+  "_ssMd5_cartucho": "992514077fd4a8b3036f8258cc4be14e",
+  "_ssMd5_caixa3d": "bf04e6d5ccf2bb69ac0e65d0137313c0"
 }

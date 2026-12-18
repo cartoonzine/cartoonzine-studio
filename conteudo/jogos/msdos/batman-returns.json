@@ -7,6 +7,7 @@
   "banner": "https://images.launchbox-app.com//ac591503-062d-4b29-a4d8-62bc10d1459f.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--batman-returns--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--batman-returns--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--batman-returns--previa-cba33c.png",
   "fonte": "https://archive.org/details/msdos_Batman_Returns_1993",
   "descricao": "Jogo de MS-DOS · Action, Platform (1993), de Malibu Interactive. Do acervo do Internet Archive.",
   "ano": 1993,
@@ -22,7 +23,14 @@
   "bannerSkin": "arcade",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 156547,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "cba33cec1a5a46100208fd8bfb958786",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "a6232217a307b2137dfaabda5addaf63",
+  "_ssMd5_caixa3d": "f8e3851a45df552ac7b94c212da5e57d"
 }

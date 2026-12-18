@@ -5,7 +5,8 @@
   ],
   "capa": "https://cdn.mobygames.com/covers/6495734-hurrican-windows-front-cover.jpg",
   "banner": "https://img.utdstc.com/screen/9ef/4bf/9ef4bf99b593acaec7b710c7d3cbf5379ff06ccb60713975cbe4e2d4f131fa65:600",
-  "logo": "https://cdn2.steamgriddb.com/logo/16c989e0260cba02ec82e25dfeda3c57.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--hurrican--logo-b9645a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--hurrican--previa-ac769c.png",
   "site": "https://github.com/HurricanGame/Hurrican",
   "fonte": "https://github.com/cartoonzine/cartoonzine-jogos",
   "repo": "https://github.com/HurricanGame/Hurrican",
@@ -24,7 +25,13 @@
   "posFundo": 100,
   "_origem": "prateleira:cartoonzine-jogos",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 307580,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_logo": "b9645ae1aef3e7481f1aa90f87cdd9d1",
+  "_ssMd5_previa": "ac769c59bb0c1a38a750d3a8e424187b",
+  "_ssMd5_caixa3d": "36dedfc018334c12d68912e4e6327b0d"
 }

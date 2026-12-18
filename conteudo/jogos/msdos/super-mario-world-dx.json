@@ -6,6 +6,7 @@
   "capa": "https://archive.org/services/img/msdos_Super_Mario_World_DX_2002",
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--super-mario-world-dx--banner.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--super-mario-world-dx--logo.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--super-mario-world-dx--previa-f059d2.png",
   "fonte": "https://archive.org/details/msdos_Super_Mario_World_DX_2002",
   "descricao": "Super Mario World DX is a Super Mario game released in 2002 by Roland Kuns from BB Software, which has good graphics and sound effects. In this game, you have only five levels available for playing and your main goal is to collect as many coins as possible, in order to get a higher score. In this DOS platform game, you have to defense against a big boss and destroy question blocks.",
   "ano": 2002,
@@ -13,7 +14,12 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 188699,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "f059d23c0e6b598f566f668403692f66"
 }

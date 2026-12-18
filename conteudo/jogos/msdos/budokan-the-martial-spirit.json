@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--budokan-the-martial-spirit--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--budokan-the-martial-spirit--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--budokan-the-martial-spirit--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--budokan-the-martial-spirit--previa-f36c76.png",
   "fonte": "https://archive.org/details/msdos_Budokan_The_Martial_Spirit_1989",
   "descricao": "Jogo de MS-DOS · Simulation, Sports, Martial Arts (1989), de Electronic Arts. Do acervo do Internet Archive.",
   "ano": 1989,
@@ -21,7 +22,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 171786,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "f36c76176fcf743dbdc8380a36bfece2",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "155dd36158a648df0991097fd3fed0b6",
+  "_ssMd5_caixa3d": "cc74b4e39af2ccf2a23792d8a2523157"
 }

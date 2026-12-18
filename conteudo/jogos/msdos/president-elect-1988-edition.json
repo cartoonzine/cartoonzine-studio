@@ -6,6 +6,7 @@
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--president-elect-1988-edition--capa.png",
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--president-elect-1988-edition--banner.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--president-elect-1988-edition--logo.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--president-elect-1988-edition--previa-3d1366.png",
   "fonte": "https://archive.org/details/msdos_President_Elect_-_1988_Edition_1987",
   "descricao": "Jogo de MS-DOS · Simulation, Strategy/Tactics (1987), de Strategic Simulations. Do acervo do Internet Archive.",
   "ano": 1987,
@@ -18,7 +19,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 157981,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "3d136693e39573325e134b72aca8388c",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "5428bbf86ac42439ec531ecba9b7660b",
+  "_ssMd5_caixa3d": "29fb3b73c61a95c1f36ef3ba2a44178b"
 }

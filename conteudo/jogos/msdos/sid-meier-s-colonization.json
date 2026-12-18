@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--sid-meier-s-colonization--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--sid-meier-s-colonization--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--sid-meier-s-colonization--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--sid-meier-s-colonization--previa-f33985.png",
   "fonte": "https://archive.org/details/msdos_Sid_Meiers_Colonization_1994",
   "descricao": "Jogo de MS-DOS · Simulation, Strategy/Tactics, 4X (1994), de MicroProse Software. Do acervo do Internet Archive.",
   "ano": 1994,
@@ -21,7 +22,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 157800,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "f3398598681ce9832eb928d89b1c56b6",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "e42e27050b769ab4c28a980097932270",
+  "_ssMd5_caixa3d": "17ba439d8958e6a5cc1f7b217ae62ff8"
 }

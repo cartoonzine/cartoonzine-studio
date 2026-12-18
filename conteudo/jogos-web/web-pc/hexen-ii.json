@@ -3,9 +3,10 @@
   "links": [
     "https://dos.zone/hexen-2-fteqw/"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/dc62df457085974550d1ad13e5cb1830.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/cdad431591373e47eba5ab6c984c2b55.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/8735c937a659ef5138a7f5bd7bf59ae6.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--hexen-ii--capa-72660b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--hexen-ii--banner-8702ce.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--hexen-ii--logo-cb6aa1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--hexen-ii--previa-51a8c7.jpg",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "The world of Thyrion was continuously conquered by the demon brothers known as the Serpent Riders. After two of them were defeated, the oldest and most powerful of the three, Eidolon, is the only one that stands between slavery and liberation. A lone hero must first defeat his generals, the Four Horsemen of the Apocalypse, and finally bring the fight to Eidolon himself.\r\n\r\nHexen II is the third game in the Heretic and Hexen series. Like its predecessors, it is a medieval fantasy-themed first-person shooter. Similarly to Hexen, the player can choose between different character classes - Paladin, Crusader, Assassin, and Necromancer (four as opposed to three in Hexen).",
   "ano": 2007,
@@ -20,7 +21,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 306022,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "72660b43a2f7e3e8b0fc5f41f148ec28",
+  "_ssMd5_logo": "cb6aa1c846af361f121ee5fbf29d5f1f",
+  "_ssMd5_banner": "8702cefc14bf4f54df26b33351c5337c",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "51a8c7a5fb92a4e4b691fc2c9e16a7f5",
+  "_ssMd5_cartucho": "4d26d8aaaca55fe58086a69f98abd6ce",
+  "_ssMd5_caixa3d": "449648f250a7044063aedc4146a383fb"
 }

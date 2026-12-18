@@ -7,6 +7,7 @@
   "banner": "https://images.launchbox-app.com//fa3f20a2-5032-480a-bb59-8c5ffcfddde3.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--double-dragon--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--double-dragon--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--double-dragon--previa-0604f0.png",
   "fonte": "https://archive.org/details/msdos_Double_Dragon_1988",
   "descricao": "Jogo de MS-DOS · Action, Arcade, Beat 'em up / Brawler (1988), de Technos Japan Corp.. Do acervo do Internet Archive.",
   "ano": 1988,
@@ -21,7 +22,14 @@
   "posFundo": 58,
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 187595,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "0604f0bc067b0ba48df4ee21e72e618d",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "d1147abae8fbb17628a18faa25cf5678",
+  "_ssMd5_caixa3d": "4a0e9d6195116d94c50c882e8b867be5"
 }

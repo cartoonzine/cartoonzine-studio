@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nam-1965-1975--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nam-1965-1975--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--nam-1965-1975--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--msdos--nam-1965-1975--previa-55d127.png",
   "fonte": "https://archive.org/details/msdos_Nam_1965-1975_1991",
   "descricao": "'Nam 1965-1975 is a strategy game set during the Vietnam war. The player takes the role of both the President of the United States and the commander-in-chief, and the goal of the game is to prevent the South of Vietnam to fall in the hands of the Vietcong, managing its military resources and preventing the public opinion to reject the war. As President, the player has to manage the military resources, and as Commander in chief they can take direct decisions on the terrain, such as tactics or engaging enemies. \nThe game offers five different scenarios: Khe Sanh, Tet Offensive, 1975 offensive, Nixon and Johnson. The first three are some of the most decisive battles during the conflict, whereas choosing &quot;Nixon&quot; or &quot;Johnson&quot; changes the year (1964 or 1968) in which the player starts playing.",
   "ano": 1991,
@@ -21,7 +22,14 @@
   "posFundo": 43,
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 157052,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "55d127eeb2ceb9a2d03f821015c862d6",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "0482128f296eaaeece6549eddbabdecb",
+  "_ssMd5_caixa3d": "72ef66c41fd5d37c818a67f9e8e21531"
 }

@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--centurion-defender-of-rome--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--centurion-defender-of-rome--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--centurion-defender-of-rome--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--centurion-defender-of-rome--previa-31a5e7.png",
   "fonte": "https://archive.org/details/msdos_Centurion_-_Defender_of_Rome_1990",
   "descricao": "Jogo de MS-DOS · Strategy/Tactics (1990), de Bits of Magic. Do acervo do Internet Archive.",
   "ano": 1990,
@@ -19,7 +20,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 158268,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "31a5e78ee68a7f54349e0cf2673e8f13",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "7140846d46b5d16c201c8146f6f76b75",
+  "_ssMd5_caixa3d": "fed8f1dc20b88d9b3726475da6009b2c"
 }

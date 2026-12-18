@@ -3,9 +3,10 @@
   "links": [
     "https://m1stermo.github.io/gta2/"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c336e823d31280b5ded5f32cdaa0fe0c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/7504adad8bb96320eb3afdd4df6e1f60.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/41b91e10770cd11978002012d62c1eec.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--grand-theft-auto-2--capa-1cd09c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--grand-theft-auto-2--banner-b6db84.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--grand-theft-auto-2--logo-ab013c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--grand-theft-auto-2--previa-317f7f.jpg",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "Grand Theft Auto is back. The cars are faster. The streets are busier. The bad guys are nastier. The police are angrier. And now, the FBI and the Army are getting involved...\r\nSeven ruthless gangs are involved in a ruthless power struggle and it is up to you to make a name for yourself.\r\nRespect is earned, not given.",
   "ano": 1999,
@@ -20,7 +21,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 302882,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_logo": "ab013cc25b917633ae7b3d2284c2e58d",
+  "_ssMd5_capa": "1cd09c19b38216311403aa86dc5bac14",
+  "_ssMd5_banner": "b6db848536c0af526b2e22548842c0a0",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "317f7fd5d02137b3cbaadb5b90cc444f",
+  "_ssMd5_cartucho": "b17ea85d5774e0e96626b8515880384f",
+  "_ssMd5_caixa3d": "d54ab58f66eefd09c1bfbb5f4af2327a"
 }

@@ -4,9 +4,10 @@
     "https://rgc.zone/ports/castlewolf/index.html",
     "https://wwasm.m-h.org.uk/"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/376fa4e9db29db031e42237b552e0dd1.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/e517564e98c2825803fdf00b6c0d9ee7.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/d68a18275455ae3eaa2c291eebb46e6d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--return-to-castle-wolfenstein--capa-ae96d4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--return-to-castle-wolfenstein--banner-171a65.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--return-to-castle-wolfenstein--logo-75bf1d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--return-to-castle-wolfenstein--previa-a6833e.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "repo": "https://github.com/GMH-Code/Wwasm",
   "descricao": "Two secret agents are captured while they are investigating Nazi Germany's occult activities in Castle Wolfenstein. Agent One is subsequently tortured to death by his interrogator, but B.J. Blazkowicz manages to escape his cell by killing the guard.\r\n\r\nReturn to Castle Wolfenstein is a reboot of Wolfenstein 3D. The game puts the player in the combat boots of Blazkowicz, who will first have to escape the castle and report back to his superiors, and afterwards restart the hunt for the SS Paranormal Division.",
@@ -22,7 +23,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 332064,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "ae96d4e1e77e72a2331a540837cb9350",
+  "_ssMd5_logo": "75bf1dad7d1516b0b019174a77a2ef54",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_banner": "171a6558826b1a45dbcebd9599da7951",
+  "_ssMd5_previa": "a6833ef402e64784f472aacbf6b56e5e",
+  "_ssMd5_cartucho": "903b4e89351cba3d13096f7046fc0558",
+  "_ssMd5_caixa3d": "a0da380bc18cda08823c8a870a46bb6d"
 }

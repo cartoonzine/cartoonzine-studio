@@ -3,9 +3,10 @@
   "links": [
     "https://gn-math.dev/?id=263"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1580cb083169e06b7e5af0481196b674.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/8cca6e1f00335c0d496ed52b24f23f9e.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/504b7f668328dab60570f03ecfe47918.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--quake-iii-arena--capa-9a7d2a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--quake-iii-arena--banner-c28f7f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--quake-iii-arena--logo-67bd0e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--quake-iii-arena--previa-291813.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "Mate ou Morra!\r\nEnfrente 4 ou mais jogadores nos emocionantes modos Split, Quad-Screen e Internet Gameplay (disponível a partir de 2001).\r\nEscolha um entre mais de 30 guerreiros e teste seus nervos na mais violenta e alucinante batalha virtual!\r\nGráficos e efeitos sonoros incríveis!\r\nMais de 30 arenas de combate, algumas delas especialmente projetadas para o Dreamcast!\r\nBatalhe nos modos Free-for-all, Team Deathmatch, Capture the Flag e Tournament!",
   "ano": 2000,
@@ -20,7 +21,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-17",
+  "_ssEm": "2026-12-18",
   "_ssId": 13509,
-  "_ssPreviaEm": "2026-11-17"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "9a7d2aea3b7eae6fe02202bae361f8b8",
+  "_ssMd5_logo": "67bd0eb95eacf852d3363bb32a4d2bce",
+  "_ssMd5_banner": "c28f7f55796484333389ffc5f6003cb9",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "29181360410083729fd9f6ad5249c583",
+  "_ssMd5_cartucho": "c9010729186bff747a54d317c268df3e",
+  "_ssMd5_caixa3d": "3aa0d7ed49c9101066aa56953258d0e3"
 }

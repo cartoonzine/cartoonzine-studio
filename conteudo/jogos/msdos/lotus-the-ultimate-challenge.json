@@ -7,6 +7,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lotus-the-ultimate-challenge--banner.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lotus-the-ultimate-challenge--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--lotus-the-ultimate-challenge--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--msdos--lotus-the-ultimate-challenge--previa-decc6c.png",
   "fonte": "https://archive.org/details/msdos_Lotus_-_The_Ultimate_Challenge_1993",
   "descricao": "Jogo de MS-DOS · Racing / Driving, Arcade (1993), de Magnetic Fields (Software Design) Ltd.. Do acervo do Internet Archive.",
   "ano": 1993,
@@ -20,7 +21,14 @@
   "fundoImagem": "banner",
   "_origem": "auto:Internet Archive MS-DOS",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 170760,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssMd5_previa": "decc6cfdbde242d1041d843b9692d14f",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_cartucho": "df008108199458126f348393bc86a0c3",
+  "_ssMd5_caixa3d": "3f926d7ed11b670a17fd66d830632dec"
 }

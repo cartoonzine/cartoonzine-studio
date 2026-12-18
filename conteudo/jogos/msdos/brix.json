@@ -7,6 +7,7 @@
   "banner": "https://images.launchbox-app.com/ec51a18f-8159-4447-a3f8-053f4545938e.png",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--brix--logo.png",
   "video": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos--msdos--brix--video.mp4",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--msdos--brix--previa-51467b.png",
   "descricao": "Brix é um jogo de quebra-cabeça para MS-DOS , desenvolvido por Michael Riedel e produzido e publicado em 1991. Uma versão atualizada com gráficos e som aprimorados foi publicada pela Epic MegaGames em 1992. É um clone de Puzznic , da Taito , e, portanto, apresenta fortes semelhanças gráficas e algumas de jogabilidade com Plotting , também produzido pela Taito. \nUma versão aprimorada, Brix 2 Deluxe , foi lançada junto com a versão da Epic MegaGames, com dezenas de novos níveis e um editor de níveis.",
   "ano": 1992,
   "generos": [
@@ -17,7 +18,12 @@
   "fundoImagem": "banner",
   "posFundo": 87,
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-18",
   "_ssId": 157648,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssVideoEm": "2026-12-18",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_previa": "51467bccf8f796d77899d7169e9b3f85"
 }
