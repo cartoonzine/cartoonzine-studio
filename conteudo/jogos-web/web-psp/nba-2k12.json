@@ -3,9 +3,10 @@
   "links": [
     "https://nba2k12.online/"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9fb9a13aa928890f82c2396269e21acf.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/1b31a4f23c784d5b162a3066fa9aaf4f.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/ff6a45350791d8eeadcf9666c7848835.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos-web--web-psp--nba-2k12--capa-02eece.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos-web--web-psp--nba-2k12--banner-fe83d9.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos-web--web-psp--nba-2k12--logo-129ec1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos-web--web-psp--nba-2k12--previa-e2a2c5.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "descricao": "NBA 2K12 is a basketball video game developed by Visual Concepts and published by 2K Sports. It was released on October 4, 2011 for Xbox 360, PlayStation 2, PlayStation 3, PlayStation Portable, Microsoft Windows, Wii and for the first time on iOS iPhone and iPad. For the first time in the series, buyers choose among three covers, featuring Larry Bird, Magic Johnson and Michael Jordan.[1][2] It is the thirteenth installment in the NBA 2K series, the first in the series to have &quot;built-in&quot; support of 3D for PlayStation 3 and Xbox 360 versions, and the first to include motion controls using the PlayStation Move. NBA 2K12 is the successor to video game NBA 2K11, and the predecessor to NBA 2K13 in the NBA 2K series.",
   "ano": 2011,
@@ -20,7 +21,15 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-16",
+  "_ssEm": "2026-12-18",
   "_ssId": 27888,
-  "_ssPreviaEm": "2026-11-16"
+  "_ssPreviaEm": "2026-12-18",
+  "_ssRegiaoOk": "2026-12-18",
+  "_ssMd5_capa": "02eece0e1e63256f8841d1c7235a8c00",
+  "_ssMd5_logo": "129ec147a52673f0d746a7fba03bbb3b",
+  "_ssCartEm": "2026-12-18",
+  "_ssMidiaOk": "2026-12-18",
+  "_ssMd5_banner": "fe83d91d0703a1240ac997bf4bf2c4e2",
+  "_ssMd5_previa": "e2a2c529b621b472eb4082ddd6237afd",
+  "_ssMd5_caixa3d": "58a5da46b28b64cc50cda624dd1fc4e6"
 }
