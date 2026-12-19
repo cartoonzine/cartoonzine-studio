@@ -3,9 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/007%20Shitou%20-%20The%20Duel%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/26d23256fb6fae3033b3567a07b25bea.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--james-bond-007-the-duel--capa-8a463f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ed956bfb0106a30ad63434f487922f00.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/16a81d9d2b9b2114a138e3a0ceaae7ff.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--james-bond-007-the-duel--logo-e6358a.png",
   "descricao": "Uma aventura com muita ação, charme e perigo! Os filmes de James Bond fazem muito sucesso há anos, mas você não se contenta em apenas assistir, não é? Agora você é um agente secreto a serviço da Rainha da Inglaterra, inteligente, corajoso, e rodeado pelo jet-set internacional!\n\nO louco Professor Gravemar atacou um centro secreto de lançamento de satélites em uma pequena ilha do Caribe. Com os cientistas sob seu controle, este lunático está construindo satélites especiais para dominar o mundo. E para evitar problemas com o nosso herói, ele criou uma máquina que duplicou os piores inimigos de Bond de todos os tempos.\n\nA ilha está repleta de reféns desesperados, e a sua missão será salvá-los, destruindo também a base de operações do Professor. Para ajudá-lo, seu amigo Q escondeu armas especiais em diferentes pontos da ilha. Mas nesta aventura as armas nâo bastam: é preciso muita rapidez para se livrar dos guardas e encarar os antigos vilões. Boa sorte, agente!",
   "ano": 1993,
   "generos": [
@@ -17,9 +17,18 @@
   "fundoImagem": "banner",
   "_romArquivo": "007 Shitou - The Duel (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 190,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-19",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_capa": "8a463fe112ca62630dd06e69c5779725",
+  "_ssMd5_cartucho": "00455f1ca6bb361459641f3a86175327",
+  "_ssMd5_logo": "e6358abbd313eb8b6d046f023693e9e2",
+  "_ssMd5_caixa3d": "bf34f1652fcbc24eb96babd6415070d3"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/014%20Crisis%20Force%20%5BT%2BEng_S.Crusaders%5D.nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/7476834901c2e8eb59a198079955b177.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/e0016afc42709b4c3ce12d8d8593fc42.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/fda634a65d6ea993f27e5b4623ab9eee.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--crisis-force--capa-3e9129.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--crisis-force--banner-da51bf.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--crisis-force--logo-b06c4a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--crisis-force--previa-0208ea.png",
   "descricao": "O ano é 199x e um exército de robôs invadiu a cidade de Tóquio. Um menino e uma menina (que permanecem sem nome) embarcam em seus navios para combater a ameaça.\r\n\r\nEste é um jogo de tiro em rolagem vertical, visto de cima, onde o jogador pilota um navio de combate através de sete níveis de ação intensa de tiro. Cada nível atira inimigos e balas no navio do jogador, terminando com uma luta contra o chefe, exceto por um que, em vez disso, é um nível de ataque do chefe. O jogo permite que dois jogadores joguem ao mesmo tempo.",
   "ano": 1991,
   "generos": [
@@ -17,9 +18,18 @@
   "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "014 Crisis Force [T+Eng_S.Crusaders].nes",
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 1834,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssMd5_capa": "3e912954d5ada23b86c5a875e4d65c2f",
+  "_ssMd5_logo": "b06c4aed65e8f526caacf34c44a3b1df",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_previa": "0208eaa22cf3e675963007a4e07b6471",
+  "_ssMd5_banner": "da51bf82f81a6488509e310c2ef1ead2",
+  "_ssMd5_cartucho": "542978ee12a172f535245afb8f94baa1",
+  "_ssMd5_caixa3d": "d64241be9b002e9e3ba3bbc325af94bc"
 }

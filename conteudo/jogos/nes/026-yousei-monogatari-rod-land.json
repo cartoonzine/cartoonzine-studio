@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20satoshimatrix.wordpress.com/026%20Yousei%20Monogatari%20-%20Rod%20Land%20(Japan).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/fad8f97b7936f6458d6ba8b5abbaa471.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/69a51eb82d1e05b00d1fcc0c56fdd7de.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/049eca9721c958b68495a1f95710dd66.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--rod-land--capa-4b0f14.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--rod-land--banner-6e2ed1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--rod-land--logo-20f439.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--rod-land--previa-cf4eac.png",
   "descricao": "Tendo uma visão bastante literal do termo &quot;humor tapa-pau&quot;, Rodland apresenta duas fadas chamadas Tam e Rit, cuja missão é resgatar sua mãe que foi capturada e levada para um castelo.\r\n\r\nExistem 40 telas para limpar, todas cheias de bandidos, que são descartados agarrando-os com um bastão e virando-os de um lado para o outro para causar danos. Os hits não precisam ser infligidos ao mesmo tempo, pois é possível liberá-los para afastá-los.\r\n\r\nQuando morto, cada bandido libera algum tipo de extra, variando de bônus de pontos a vários dispositivos que podem ser usados ​​para matar outros inimigos.",
   "ano": 1993,
   "generos": [
@@ -16,9 +17,18 @@
   "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "026 Yousei Monogatari - Rod Land (Japan).nes",
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 1790,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssMd5_capa": "4b0f14c554258c222aa71dfa9d9f86b0",
+  "_ssMd5_logo": "20f439f1d812636e5f95b9073052b913",
+  "_ssMd5_previa": "cf4eac80a38d92ea9bf32cb3356690c4",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_cartucho": "486e6ae009213c6af18e89e9560e9a3d",
+  "_ssMd5_banner": "6e2ed18773dc0cbe69811cec11f70334",
+  "_ssMd5_caixa3d": "d476f56df9bf42a44a3ef0a199fa6633"
 }

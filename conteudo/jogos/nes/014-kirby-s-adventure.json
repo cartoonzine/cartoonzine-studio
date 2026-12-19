@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/014%20Kirby's%20Adventure%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/549fbcedc81aeae88e6f566545d7baf3.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/cbb6a3b884f4f88b3a8e3d44c636cbd8.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/de3c1a733c9c51de130bc7ae775fd930.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--kirby-s-adventure--capa-8711ba.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--kirby-s-adventure--banner-4c7519.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--kirby-s-adventure--logo-2386c7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--kirby-s-adventure--previa-e79736.png",
   "descricao": "Kirby's Adventure é um jogo de ação/plataforma de rolagem horizontal. Nele, você controla a bolinha rosa Kirby, explorando numerosas e coloridas terras com uma variedade de inimigos para derrotar. Para ajudar em sua aventura, Kirby possui a habilidade de engolir inimigos e cuspi-los como projéteis. Além disso, certos inimigos podem ser engolidos e ter a sua habilidade absorvida (por exemplo, Kirby pode ganhar uma espada, disparar lasers ou até mesmo voar pelas fases). Existem sete localidades diferentes, cada uma dividida em múltiplas fases e, algumas vezes, contendo alguns minijogos bônus. O jogo possui opção de salvar o seu progresso, dispensando o uso de passwords.",
   "ano": 1993,
   "generos": [
@@ -16,9 +17,18 @@
   "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "014 Kirby's Adventure (USA).nes",
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 1279,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssMd5_capa": "8711ba72518cf7139bdc50bdc976b250",
+  "_ssMd5_logo": "2386c74a0db2196546fcd4a49aeba702",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_previa": "e7973621d268f3046950c48a9aad08a3",
+  "_ssMd5_banner": "4c7519cd35b4b46c2cdf95720b6affe8",
+  "_ssMd5_cartucho": "465f807bb9c221167443d46f5833a363",
+  "_ssMd5_caixa3d": "ed386db5ebdbdc3c94fc6ff6b1a46190"
 }

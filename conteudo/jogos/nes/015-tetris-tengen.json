@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/015%20Tetris%20(USA)%20Tengen%20(Unl).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5ccb7389cb4410b32053f241def4a9af.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/7f5a17b792b687fc4c227a5c5e569dd8.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f0a94cc746c82ccf258040d541a2e15e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--tetris-the-soviet-mind-game--capa-829e17.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--tetris-the-soviet-mind-game--banner-4a1ba5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--tetris-the-soviet-mind-game--logo-62849f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--tetris-the-soviet-mind-game--previa-1387e5.png",
   "descricao": "O drama em torno de Tetris é uma das sagas mais lendárias da história do NES. A Tengen, uma desenvolvedora de jogos associada à Atari, começou a publicar jogos oficiais do NES em 1988. Durante esse período, a empresa trabalhou rapidamente nos bastidores para contornar o infame dispositivo de bloqueio da Nintendo que impedia que cartuchos não oficiais fossem lançados em seu console. Quando a Tengen lançou seus primeiros jogos não oficiais usando sua nova tecnologia, a Nintendo rapidamente a seguiu. Este foi apenas o começo da rivalidade Tengen/Nintendo. Ignorando a reivindicação da Nintendo ao nome Tetris nos Estados Unidos um ano depois, a Tengen lançou sua própria versão do jogo de quebra-cabeça mais famoso do mundo em um cartucho não oficial e desbloqueado. Tengen Tetris foi retirado das prateleiras quase imediatamente quando foi revelado que o domínio da Nintendo sobre o nome Tetris nos Estados Unidos era legítimo. Infelizmente, quase todos concordam que a versão do jogo da Tengen era muito superior à da Nintendo, incluindo até mesmo um modo para dois jogadores que faltava na versão. Hoje, o jogo conhecido como Tengen Tetris é um título raro de se ter na coleção, mas é um jogo que vale a pena ter. Afinal, Tetris é um dos jogos mais clássicos não só do NES, mas de todos os tempos.",
   "ano": 1989,
   "generos": [
@@ -17,9 +18,18 @@
   "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "015 Tetris (USA) Tengen (Unl).nes",
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 102109,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssMd5_capa": "829e17da6008ab7871a0b8b5fabad531",
+  "_ssMd5_logo": "62849f7d6fed5ff1b679c1cf8005cdd0",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_previa": "1387e597b6228d6b42205c67820eee15",
+  "_ssMd5_banner": "4a1ba55ff0d3c2ffdf3b6dbf942ee6eb",
+  "_ssMd5_cartucho": "938987251c9036117af6a1dd2e616c2e",
+  "_ssMd5_caixa3d": "ba247ef5e9eb037cac51a3e4d908c310"
 }

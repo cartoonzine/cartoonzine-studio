@@ -29,6 +29,14 @@
    "console": "megadrive",
    "players": 1,
    "core": "segaMD",
+   "carts": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--alisia-dragoon--cartucho-jp-2b3beb.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--alisia-dragoon--cartucho-us-3e0fd6.png"
+   },
+   "box3ds": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--alisia-dragoon--caixa3d-jp-ae4c61.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--alisia-dragoon--caixa3d-us-476d74.png"
+   },
    "nomeBase": "Alisia Dragoon",
    "regiao": "eu",
    "versao": "Europa"

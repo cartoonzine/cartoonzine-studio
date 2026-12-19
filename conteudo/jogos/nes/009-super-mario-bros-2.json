@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20GameFAQs.com/009%20Super%20Mario%20Bros.%202%20(USA).nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5e0572877d887071182fe81f03c510d7.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/c8e4029058b8e6f376e0cb4f8f366b17.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f18a6d1cde4b205199de8729a6637b42.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--super-mario-bros-2--capa-026854.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--super-mario-bros-2--banner-f65558.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--super-mario-bros-2--logo-4bf8e5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--super-mario-bros-2--previa-c4a862.png",
   "descricao": "Uma noite, Mario tem um sonho estranho, onde ele abre uma porta para outro mundo cheio de criaturas ainda mais estranhas e aterra então as de sua última aventura contra Bowser. Surpreendentemente, no dia seguinte, Mario, Luigi, Toad e a princesa tropeçam em uma caverna, o que leva ao mundo que estava no sonho de Mario.\r\n\r\nSubcon, a terra dos sonhos, está sob um feitiço maligno graças a Wart, então Mario e sua turma precisam salvar o dia. Novas criaturas para derrotar e muitas surpresas desagradáveis ​​aguardam.",
   "ano": 1988,
   "generos": [
@@ -17,9 +18,18 @@
   "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "009 Super Mario Bros. 2 (USA).nes",
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
-  "_ssId": 1248,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
+  "_ssId": 1270,
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssMd5_capa": "0268541b63ab41f3a79fc38eb65c8e33",
+  "_ssMd5_logo": "4bf8e51035595ceaf1bfee00f3284261",
+  "_ssMd5_previa": "c4a86271c507e9ad4342f60e54765d75",
+  "_ssMd5_banner": "f655581db8da83a14821eb92ec2e2585",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_cartucho": "4a21b41f9caa0431b3945b82b5c2b6fb",
+  "_ssMd5_caixa3d": "58a0ccc284c2b198744f6500b9d83d10"
 }

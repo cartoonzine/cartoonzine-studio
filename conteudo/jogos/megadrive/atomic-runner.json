@@ -4,7 +4,7 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Atomic%20Runner%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Atomic%20Runner%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/777dd3ef95ce3ffbf54c4fa75dbca4b0.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--atomic-runner--capa-97369a.png",
   "banner": "https://cdn2.steamgriddb.com/hero/86e83c8aff60c6628c78b708a045e184.jpg",
   "logo": "https://cdn2.steamgriddb.com/logo/73551d91f9caef395e7878a758b3b040.png",
   "descricao": "O protagonista é o Atomic Runner, filho de um cientista, que usa um traje cibernético muito parecido ao de Samus Aran, do jogo Metroid.\r\n\r\nNa concepção original, como Chelnov, ele era um minerador que sofreu envenenamento radioativo e ganhou diversos poderes especiais. Interessante é que a palavra Chelnov é muito semelhante a Chernobyl, e o símbolo da foice e martelo chegam a aparecer no jogo. O presidente da Data East porém desmentiu qualquer referência, afirmando que Chelnov era primo de Karnov",
@@ -18,9 +18,27 @@
   "fundoImagem": "banner",
   "_romArquivo": "Atomic Runner (EU).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 272,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-19",
+  "_ssMd5_capa": "97369a7c5880766370a06bf19c5dd978",
+  "_ssCartEm": "2026-12-19",
+  "_ssCartsEm": "2026-12-19",
+  "_ssCartsRegs": "eu,us",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_cartucho": "ced960a31e683812327a95ed29de782a",
+  "_ssMd5_caixa3d": "b6411a2638c363eac8f10412c59ecd3c",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--atomic-runner--cartucho-us-f97e60.png"
+  },
+  "_ssMd5_cartucho_us": "f97e60606805ce0a2cd67660f605ba5e",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--atomic-runner--caixa3d-us-dfbaf5.png"
+  },
+  "_ssMd5_caixa3d_us": "dfbaf5957add2cc6a971c31c220585e9"
 }

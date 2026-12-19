@@ -3,8 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bass%20Masters%20Classic%20-%20Pro%20Edition%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ac4a34f7353a557a1cdcd68f50d076a8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--bass-masters-classic-pro-edition--capa-a2fb13.png",
   "logo": "https://cdn2.steamgriddb.com/logo/c9692e6592bc697bcfb17968c3888538.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--bass-masters-classic-pro-edition--previa-0b64cb.png",
   "descricao": "Este jogo é basicamente uma atualização para Bass Masters Classic. As atualizações envolvem a adição de 6 pescadores profissionais, cinco lagos diferentes em vez de quatro, uma linha ampliada de diferentes equipamentos de pesca, 2 configurações de nível de dificuldade, uma função de zoom, lagos maiores e novas faixas de música.",
   "ano": 1996,
   "generos": [
@@ -16,9 +17,18 @@
   "jogadores": 1,
   "_romArquivo": "Bass Masters Classic - Pro Edition (US).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 727,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-19",
+  "_ssMd5_capa": "a2fb131a3cb3bde4994ee8d648550da4",
+  "_ssMd5_previa": "0b64cbd4adf7ebbd99caf2b73c188702",
+  "_ssMd5_cartucho": "a68c400ba7e4a95c6815607dc94549d7",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_caixa3d": "59ea29c7d42dbd361df2c770183bd442"
 }

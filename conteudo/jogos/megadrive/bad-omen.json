@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bad%20Omen%20(JP%20-%20KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/96f88e2ac4e50e31b264141abbdc51f0.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--devilish-the-next-possession--capa-c300e3.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e4cca6676486b7bfa6287b6a1b98065a.png",
   "logo": "https://cdn2.steamgriddb.com/logo/e6e23936f2d0414c639133d8b9721135.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--devilish-the-next-possession--previa-92a550.png",
   "descricao": "O primeiro jogo da Genki é um jogo de paddle/pong com uma história de fundo. Era uma vez um príncipe e uma princesa que se amavam. Mas o malvado demônio ciumento chamado &quot;Y&quot; os transforma em &quot;raquetes&quot; de pedra. De repente, uma esfera azul caiu do céu, tornando-se a bola que as raquetes podem agora empurrar para frente, superando obstáculos e derrotando demônios.\r\n\r\nDevilish é diferente de outros jogos de &quot;raquetes&quot;, permitindo que você jogue com duas raquetes. A inferior se comporta como um raquete comum - você a usa para evitar que a bola caia. A parte superior pode se mover e girar, permitindo que você acerte a bola de diferentes ângulos e de diferentes partes da tela. Você avança através das fases, destruindo tijolos e inimigos, subindo até que o chefão da fase apareça.",
   "ano": 1992,
   "generos": [
@@ -18,9 +19,18 @@
   "fundoImagem": "banner",
   "_romArquivo": "Bad Omen (JP - KR).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 409,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-19",
+  "_ssMd5_previa": "92a5500da276a93178929d64b834b1ab",
+  "_ssMd5_capa": "c300e336cb3f07c987e03ee509848e12",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_cartucho": "206c21ba51890347b039d839a358fd85",
+  "_ssMd5_caixa3d": "ee4755ca933e03f4e0ef1630670eb6dc"
 }

@@ -6,7 +6,7 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Altered%20Beast%20(US%20-%20EU)%20(Sega%203D%20Classics%20Collection).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Altered%20Beast%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ee059057cc300befbff60fe65c7ceea5.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--altered-beast--capa-a12631.png",
   "banner": "https://cdn2.steamgriddb.com/hero/e225f54774a1fa1358ba9f23b2809ad5.png",
   "logo": "https://cdn2.steamgriddb.com/logo/3d888043a179cc3414d569db712d8846.png",
   "descricao": "Uma aventura clássica em um tempo no qual deuses e guerreiros dividiam o controle do mundo. Em Altered Beast você será um lutador enviado por Zeus para resgatar sua filha Athena, seqüestrada pelo terrível Neff.\r\nCom a capacidade de transformar-se em criaturas mitológicas com super poderes, você terá muitos perigos para enfrentar. Encontre três Bolas do Espírito e, como um lobisomem, use suas garras e dentes para despedaçar seus inimigos.\r\nNas fases seguintes, voe como o Homem-Dragão e encare os desafios de cavernas como o Homem-Urso. Use a força e agilidade do Homem-Tigre para entrar na fortaleza do demônio Neff, e no final o Lobisomem Dourado poderá mostrar quem é o melhor. Você é capaz de vencer esta batalha da mitologia? Só Zeus sabe!",
@@ -20,9 +20,27 @@
   "fundoImagem": "banner",
   "_romArquivo": "Altered Beast (JP - US) (Rev-A).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 15,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-19",
+  "_ssCartEm": "2026-12-19",
+  "_ssMd5_capa": "a126310b5c3eb4b22bc0fe8a9c5b7bdd",
+  "_ssMd5_cartucho": "1d95efd3d82ad133da293f3fce576a44",
+  "_ssCartsEm": "2026-12-19",
+  "_ssCartsRegs": "jp,us",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_caixa3d": "66272691aa54f291c1a2d7e17babdeea",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--altered-beast--cartucho-us-e6c623.png"
+  },
+  "_ssMd5_cartucho_us": "e6c623212dd46a962bb65b4def18d11d",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--altered-beast--caixa3d-us-e77a95.png"
+  },
+  "_ssMd5_caixa3d_us": "e77a95353b95b27e66b163912c017289"
 }

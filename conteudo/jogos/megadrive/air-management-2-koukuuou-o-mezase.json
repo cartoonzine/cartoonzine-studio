@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Air%20Management%202%20-%20Koukuuou%20o%20Mezase%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2c1f1dc8545074ef21f97c9c8feab6b1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--aerobiz-supersonic--capa-8847d5.png",
   "banner": "https://cdn2.steamgriddb.com/hero/ee093e243f436cd6b2ef659819a144dd.png",
   "logo": "https://cdn2.steamgriddb.com/logo/bf6fa0621305fedd240bb357f745e23d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--aerobiz-supersonic--previa-b38281.png",
   "descricao": "Você acabou de ser eleito como o CEO de uma nova companhia aérea que deve competir contra outras 3 companhias aéreas para o domínio global. Crie novas rotas, compre negócios e gerencie todos os seus recursos, incluindo aviões, fluxos de caixa e representantes da empresa.\r\n\r\nA premissa básica do jogo é a mesma do Aerobiz original, mas desta vez você tem mais aviões para escolher, mais aeroportos da cidade abrangendo mais de 7 diferentes regiões globais e 4 diferentes cenários de períodos de tempo completos com relações políticas historicamente precisas e eventos.\r\n\r\nVocê tem o que é preciso para fazer a sua empresa voar alto? Ou colocará tudo a perder?",
   "ano": 1994,
   "generos": [
@@ -18,9 +19,18 @@
   "fundoImagem": "banner",
   "_romArquivo": "Air Management 2 - Koukuuou o Mezase (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 537,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssVideoEm": "2026-12-19",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_previa": "b38281db5a9a8c9c4994fdc31658a03c",
+  "_ssMd5_capa": "8847d5f5fbfbf16a5f35414f346cf886",
+  "_ssMd5_cartucho": "cf429e1048b3c474fc9df0656d3a02dd",
+  "_ssMd5_caixa3d": "ffcba4c44622fcdcc146616431d49a52"
 }

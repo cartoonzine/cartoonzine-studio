@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/nintendo-entertainment-system-nes-roms-europeusa_meta/nintendo-entertainment-system-nes-roms-europeusa/3%20Game%20Series%20Collections/Best-Of%20Lists/Top%20100%20List%20-%20Retro-Sanctuary.com/008%20Contra%20%5BT%2BEng_S.Crusaders%5D.nes"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5851fa1539ff0e83bb2a8292bd40eaa5.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/f93f4793c2783325b8b6e96c21f3ce5e.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b9009beb804fa097c04d226a8ba5102e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--contra--capa-b31814.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--contra--banner-a3e468.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--contra--logo-15a2ad.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--nes--contra--previa-2f126b.png",
   "descricao": "No ano de 2631, um pequeno meteorito caiu no arquipélago de Galuga, localizado a 20 quilômetros a nordeste da costa da Nova Zelândia. Dois anos depois, o grupo terrorista conhecido como Red Falcon capturou a ilha que estava em preparação para uma invasão alienígena. Os marines terrestres enviaram dois membros da unidade elite Contra, Bill Rizer e Lance Bean, para neutralizar os terroristas. \r\n\r\nControlando Bill(jogador 1) ou Lance(jogador 2), o jogador deverá chegar ao final de cada fase, atirando em tudo que estiver ao alcance, evitando o fogo dos inimigos. O jogador pode melhorar seu rifle padrão com uma das quatro diferentes armas, incluindo o poderoso S(spread shot).",
   "ano": 1988,
   "generos": [
@@ -17,9 +18,18 @@
   "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "008 Contra [T+Eng_S.Crusaders].nes",
-  "_ssEm": "2026-12-07",
-  "_ssRomEm": "2026-12-07",
+  "_ssEm": "2026-12-19",
+  "_ssRomEm": "2026-12-19",
   "_ssId": 18624,
-  "_ssPreviaEm": "2026-12-07",
-  "_completadoEm": "2026-12-07"
+  "_ssPreviaEm": "2026-12-19",
+  "_completadoEm": "2026-12-07",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssMd5_capa": "b31814e62736f25e394c06b5269671a5",
+  "_ssMd5_logo": "15a2ad847785f867980ac3843d52a048",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_previa": "2f126bd9c6dae94dc19097253bf82839",
+  "_ssMd5_banner": "a3e468d550162793e64103683a1887d8",
+  "_ssMd5_cartucho": "32b8932d8232fd01b9be3053e29a0514",
+  "_ssMd5_caixa3d": "780f0f80dad9fc9da9fcd9c58370c619"
 }

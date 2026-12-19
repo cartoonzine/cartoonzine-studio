@@ -3,9 +3,10 @@
   "links": [
     "https://mitchellhynes.com/halo/halo.html"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/09a146c8d1cfdbdb54ceb60ede93cdab.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/1a6d2e708873df49ad05540c37e8d36a.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/d56b9fc4b0f1be8871f5e1c40c0067e7.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-xbox--halo-combat-evolved--capa-97121f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-xbox--halo-combat-evolved--banner-f4f4e2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-xbox--halo-combat-evolved--logo-8c00fe.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-xbox--halo-combat-evolved--previa-378ed1.png",
   "fonte": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports",
   "repo": "https://github.com/ecumene/web-halo",
   "descricao": "Humanity is the midst of a long war against an alien alliance called the Covenant who have been wiping out colony after colony. You hero is Master Chief, who is given no name beyond his rank in the game itself. He is stationed on the Pillar of Autumn, a ship which, per protocol make a jump in a random direction to retreat to avoid revealing the location of Earth. They find themselves at the titular Halo, a planet-sized ring of mysterious origin and function with the Covenant on their heels. Master Chief must repel the Covenant assault and discover the secrets of Halo with the assistance of the female AI Cortana who lives in his suit and gives missions.",
@@ -21,7 +22,16 @@
   "_rascunho": true,
   "_origem": "auto:Ultimate Catalog of Web Game Ports",
   "_completadoEm": "2026-11-11",
-  "_ssEm": "2026-11-18",
+  "_ssEm": "2026-12-19",
   "_ssId": 14615,
-  "_ssPreviaEm": "2026-11-18"
+  "_ssPreviaEm": "2026-12-19",
+  "_ssRegiaoOk": "2026-12-19",
+  "_ssMd5_capa": "97121ff7c379fb5732a0d700eecf1845",
+  "_ssMd5_logo": "8c00fed75f101337bab6f2788c018b13",
+  "_ssMd5_banner": "f4f4e2601191c37e040f96e21d299b69",
+  "_ssCartEm": "2026-12-19",
+  "_ssMidiaOk": "2026-12-19",
+  "_ssMd5_previa": "378ed1eb16c38575cf492a155b653b9b",
+  "_ssMd5_cartucho": "d6774627214aa1aa556a257659e8c658",
+  "_ssMd5_caixa3d": "da569b29674ec64aef504fee61d984de"
 }
