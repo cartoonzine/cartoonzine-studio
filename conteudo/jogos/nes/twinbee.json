@@ -8,7 +8,7 @@
   "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twinbee--banner-1f9b95.jpg",
   "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twinbee--logo-a5863f.png",
   "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-9/jogos--nes--twinbee--previa-02bbc2.png",
-  "descricao": "TwinBee can be played by up to 2-players simultaneously. The player takes control of a cartoon-like anthropomorphic spacecraft, with Player 1 taking control of TwinBee, the titular ship, while Player 2 controls WinBee. The game controls consists of a joystick and two buttons: one for shooting enemies in the air and the other for dropping bombs to ground enemies (similarly to Xevious).\r\n\r\nThe player's primary power-ups are bells that can be uncovered by shooting at the floating clouds where they're hidden. If the player continues shooting the bell after it appears, it will change into one of four other colors: the regular yellow bells only grant bonus points, the white bell will upgrade the player's gun into a twin cannon, the blue bell increases the player's speed (for up to five speed levels), the green bell will allow the player to create image copies of its ship for additional firepower, and the red bell will provide the player's ship a barrier that allows it to sustain more damage. The green and red bells cannot be combined together. Other power-ups can also be retrieved from ground enemies such as an alternate bell that gives the player's ship a three-way gun, a star which eliminates all on-screen enemies.\r\n\r\nAs with other games of the same genre, getting shot by a single enemy bullet will cause the player to lose a life. However, if the bullet only strikes either side of the ship instead, the player's ship will only lose one of its arms. If the player's ship loses both arms, it will lose the ability to throw bombs and the player must wait for an ambulance to arrive. The player must navigate their ship to the ambulance to repair their arms. However, if the player's ship loses both arms for the second time, no ambulance will arrive.\r\n\r\nIf two players are playing at the same time, they can align their ships vertically or horizontally together to perform more powerful attacks",
+  "descricao": "TwinBee é um atirador de rolagem vertical. Os jogadores controlam naves espaciais semelhantes a desenhos animados com braços antropomórficos, o jogador um sendo TwinBee e o jogador dois sendo WinBee. As naves espaciais podem ser movidas em todas as 8 direções, com um botão para atirar regularmente em inimigos voadores e um botão para lançar bombas terrestres.",
   "ano": 1988,
   "generos": [
     "Shoot'em Up"
@@ -18,17 +18,17 @@
   "jogadores": 2,
   "fundoImagem": "banner",
   "_romArquivo": "TwinBee (Japan) (Disk Writer).fds",
-  "_ssEm": "2026-12-17",
-  "_ssRomEm": "2026-12-17",
-  "_ssId": 88263,
-  "_ssRegiaoOk": "2026-12-17",
+  "_ssEm": "2026-12-20",
+  "_ssRomEm": "2026-12-20",
+  "_ssId": 18905,
+  "_ssRegiaoOk": "2026-12-20",
   "_ssMd5_capa": "b494d90b14aa01bf12dcb001ffd971e9",
   "_ssMd5_logo": "a5863f28571e3736561e0d61ec0a173f",
   "_ssMd5_banner": "1f9b95922fbb5724efdd76fb19249166",
   "_ssMd5_previa": "02bbc2aa528517e3fb7bf82b8d1820d1",
-  "_ssCartEm": "2026-12-17",
-  "_ssPreviaEm": "2026-12-17",
-  "_ssMidiaOk": "2026-12-17",
-  "_ssMd5_cartucho": "53b8bab68af8047c5744e82bfd764274",
-  "_ssMd5_caixa3d": "ce82be61cccb5295bf1f4d22dcc6ac61"
+  "_ssCartEm": "2026-12-20",
+  "_ssPreviaEm": "2026-12-20",
+  "_ssMidiaOk": "2026-12-20",
+  "_ssMd5_cartucho": "e3514c932500926687343a5869e25559",
+  "_ssMd5_caixa3d": "4d15fb3b9229013c79a6774a6e576c4b"
 }
