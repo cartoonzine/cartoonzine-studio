@@ -9,6 +9,7 @@
     "Suspense",
     "RPG"
    ],
+   "added": "2026-12-25",
    "destaque": true,
    "destaqueOrdem": 2,
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--among-us--logo-9cfe81.png",
@@ -43,7 +44,7 @@
     "Tiro",
     "Guerra"
    ],
-   "added": "2026-11-06",
+   "added": "2026-12-25",
    "destaque": true,
    "destaqueOrdem": 4,
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/4e714dc795dc50b932e2a837e3efc472.png",
@@ -73,6 +74,7 @@
     "Ação",
     "Tiro"
    ],
+   "added": "2026-12-25",
    "destaque": true,
    "destaqueOrdem": 6,
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--duke-nukem-3d--logo.png",
@@ -109,6 +111,7 @@
     "Simulação",
     "role-playing"
    ],
+   "added": "2026-12-25",
    "destaque": true,
    "destaqueOrdem": 7,
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--stardew-valley--logo-9b09b1.png",
@@ -143,7 +146,7 @@
     "aventura",
     "construção e gerenciamento em mundo aberto ."
    ],
-   "added": "2026-11-06",
+   "added": "2026-12-25",
    "destaque": true,
    "destaqueOrdem": 8,
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-pc--terraria--logo-4cb853.png",
@@ -175,6 +178,7 @@
     "Plataforma",
     "Tiro"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/121892a5b8bf3e390a83dc0af8d5b3fd.png",
    "logo": "https://cdn2.steamgriddb.com/logo/121892a5b8bf3e390a83dc0af8d5b3fd.png",
    "bgImg": "banner",
@@ -202,6 +206,7 @@
     "Ação",
     "Plataforma"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--abuse--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--abuse--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--abuse--logo.png",
@@ -229,6 +234,7 @@
   {
    "title": "Ages of Conflict",
    "desc": "Port para navegador · wasm.rip",
+   "added": "2026-12-25",
    "bgImg": "banner",
    "bgPosY": 1,
    "studio": "jogos-web/web-indie/ages-of-conflict",
@@ -252,6 +258,7 @@
    "genre": [
     "Plataforma"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--alley-cat--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--alley-cat--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--alley-cat--logo.png",
@@ -277,6 +284,7 @@
   {
    "title": "Amanda The Adventurer",
    "desc": "Port para navegador · gn-math.github.io",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/2e6d8d70bfa9f6e15b1ff9908216aebf.png",
    "logo": "https://cdn2.steamgriddb.com/logo/2e6d8d70bfa9f6e15b1ff9908216aebf.png",
    "bgImg": "banner",
@@ -302,6 +310,7 @@
    "genre": [
     "Simulação"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--among-us--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--among-us--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--among-us--logo.png",
@@ -331,6 +340,7 @@
    "genre": [
     "Quebra-cabeças"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-outros--angry-birds-2--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-outros--angry-birds-2--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-outros--angry-birds-2--logo.png",
@@ -355,6 +365,7 @@
   },
   {
    "title": "arco",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/2906675f674db117fd0eed6bf3270923.png",
    "logo": "https://cdn2.steamgriddb.com/logo/2906675f674db117fd0eed6bf3270923.png",
    "bgImg": "banner",
@@ -379,7 +390,7 @@
     "Shoot 'Em Up",
     "Navinha"
    ],
-   "added": "2026-11-05",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/a918ac07ad91bcb420d84ed823623c10.png",
    "logo": "https://cdn2.steamgriddb.com/logo/a918ac07ad91bcb420d84ed823623c10.png",
    "bgImg": "banner",
@@ -400,6 +411,7 @@
   {
    "title": "Atlantis: The Lost Tales",
    "desc": "Port para navegador · ripleyxlr8.github.io",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/3bc34021d83bfb53cec7a5b12ea95753.png",
    "logo": "https://cdn2.steamgriddb.com/logo/3bc34021d83bfb53cec7a5b12ea95753.png",
    "bgImg": "banner",
@@ -426,7 +438,7 @@
     "Tiro",
     "Guerra"
    ],
-   "added": "2026-11-05",
+   "added": "2026-12-25",
    "studio": "jogos-web/web-indie/bananabread",
    "url": "https://kripken.github.io/BananaBread/cube2/bb.html",
    "console": "web-indie",
@@ -447,6 +459,7 @@
     "Ação",
     "Ação / Labirinto"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos-web--web-remakes--battle-city--logo-99cebf.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-8/jogos-web--web-remakes--battle-city--logo-99cebf.png",
    "bgImg": "banner",
@@ -471,7 +484,7 @@
    "title": "Bombermaaan",
    "desc": "Bombermaaan is inspired on the classic Bomberman game ported for the web. Jogo livre (GPL-3.0), hospedado sem propaganda no Cartoonzine Jogos.",
    "year": 2023,
-   "added": "2026-11-06",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/afb79a9be5cd9762572a008088d3153e.png",
    "logo": "https://cdn2.steamgriddb.com/logo/afb79a9be5cd9762572a008088d3153e.png",
    "bgImg": "banner",
@@ -501,6 +514,7 @@
     "Briga",
     "ação"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--brawlhalla--logo-78b75f.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--brawlhalla--logo-78b75f.png",
    "bgImg": "banner",
@@ -523,7 +537,7 @@
   },
   {
    "title": "Bunny Hop lol",
-   "added": "2026-11-06",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/772fc0e304e1b17271d3c9c8a816bab9.png",
    "logo": "https://cdn2.steamgriddb.com/logo/772fc0e304e1b17271d3c9c8a816bab9.png",
    "bgImg": "banner",
@@ -545,6 +559,7 @@
   {
    "title": "Call of Duty Web Collection",
    "desc": "Port para navegador · cod-webports.pages.dev",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/1820c4b6fcbf5be5758bffe24c41fa6a.png",
    "logo": "https://cdn2.steamgriddb.com/logo/1820c4b6fcbf5be5758bffe24c41fa6a.png",
    "bgImg": "banner",
@@ -569,6 +584,7 @@
    "genre": [
     "Briga de rua"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-xbox360--castle-crashers--logo-6acada.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-xbox360--castle-crashers--logo-6acada.png",
    "bgImg": "banner",
@@ -595,6 +611,7 @@
    "genre": [
     "Plataforma"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--cave-story--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--cave-story--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-indie--cave-story--logo.png",
@@ -629,6 +646,7 @@
     "Tiro",
     "Guerra"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/13d429db192fbc7b5cabf9b936cf78e1.png",
    "logo": "https://cdn2.steamgriddb.com/logo/13d429db192fbc7b5cabf9b936cf78e1.png",
    "bgImg": "banner",
@@ -655,6 +673,7 @@
     "Plataforma",
     "Tiro"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://gamesdb-images.launchbox.gg/r2_7da76d1c-0c68-469b-ba6f-93ab5d52ee5d.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256894191/movie_max_vp9.webm?t=1656595223",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-7/jogos-web--web-pc--cuphead--logo-542806.png",
@@ -686,7 +705,7 @@
   },
   {
    "title": "Cyberpunk 2077 - Browser",
-   "added": "2026-11-06",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/2b2e7393b05b5b52af65bf2ed7f4ad4f.png",
    "logo": "https://cdn2.steamgriddb.com/logo/2b2e7393b05b5b52af65bf2ed7f4ad4f.png",
    "bgImg": "banner",
@@ -713,6 +732,7 @@
     "Corrida, Pilotagem",
     "Corrida em 3ª pessoa"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--daytona-usa--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--daytona-usa--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--daytona-usa--logo.png",
@@ -744,6 +764,7 @@
     "Visual Novel",
     "Terror"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://images.launchbox-app.com//3e063167-4a84-4009-9ea7-0859f0f12214.png",
    "preview": "http://cdn.akamai.steamstatic.com/steam/apps/256841082/movie_max_vp9.webm?t=1625791341",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--doki-doki-literature-club--logo-7ce58a.png",
@@ -769,6 +790,7 @@
   {
    "title": "Doom (joeheyming, classic and mods)",
    "desc": "Port para navegador · joeheyming.github.io",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/6a3b6ffa5dbf8a5abcad2135e5bc77d9.png",
    "logo": "https://cdn2.steamgriddb.com/logo/6a3b6ffa5dbf8a5abcad2135e5bc77d9.png",
    "bgImg": "banner",
@@ -793,6 +815,7 @@
    "genre": [
     "Puzzle"
    ],
+   "added": "2026-12-25",
    "studio": "jogos-web/web-remakes/freegemas",
    "url": "https://cartoonzine.github.io/cartoonzine-jogos/freegemas/",
    "thumb": "https://cartoonzine.github.io/cartoonzine-jogos/capas/freegemas.jpg",
@@ -813,6 +836,7 @@
   {
    "title": "God of War: Chains of Olympus",
    "desc": "Port para navegador · godofwarchains.online",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/863ae4a798069192865306197bff9428.png",
    "logo": "https://cdn2.steamgriddb.com/logo/863ae4a798069192865306197bff9428.png",
    "bgImg": "banner",
@@ -839,6 +863,7 @@
     "Racing",
     "simulador de carro"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-ps2--gran-turismo-4--logo.png",
@@ -865,7 +890,7 @@
    "title": "GTA3Web",
    "desc": "webport of gta 3/gta iii by woahhcrackers. Jogo livre (sem licença), hospedado sem propaganda no Cartoonzine Jogos.",
    "year": 2026,
-   "added": "2026-11-07",
+   "added": "2026-12-25",
    "bgImg": "banner",
    "bgPosY": 0,
    "studio": "jogos-web/web-pc/gta3web",
@@ -888,6 +913,7 @@
   {
    "title": "Heroes of Might and Magic II (fheroes2, rgc.zone)",
    "desc": "Port para navegador · rgc.zone",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/d08155e24a46d6bbdac6c849cd26564f.png",
    "logo": "https://cdn2.steamgriddb.com/logo/d08155e24a46d6bbdac6c849cd26564f.png",
    "bgImg": "banner",
@@ -913,7 +939,7 @@
     "Ação",
     "Plataforma"
    ],
-   "added": "2026-11-05",
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--hurrican--logo-b9645a.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--hurrican--logo-b9645a.png",
    "bgImg": "banner",
@@ -945,6 +971,7 @@
     "Plataforma",
     "Multiplayer"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--jump-n-bump--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--jump-n-bump--logo.png",
    "studio": "jogos-web/web-dos/jump-n-bump",
@@ -973,6 +1000,7 @@
    "genre": [
     "Aventura"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--lego-island--logo-172bde.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--lego-island--logo-172bde.png",
    "bgImg": "banner",
@@ -1000,6 +1028,7 @@
     "Luta",
     "Luta / Versus"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--marvel-vs-capcom-2--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--marvel-vs-capcom-2--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-arcade--marvel-vs-capcom-2--logo.png",
@@ -1024,6 +1053,7 @@
    "title": "Maze of Galious",
    "desc": "Originally a Konami game for the MSX computer system. Jogo livre (GPL-2.0), hospedado sem propaganda no Cartoonzine Jogos.",
    "year": 2025,
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/0ba182b15b32ed456fbbcd29c28e72b0.png",
    "logo": "https://cdn2.steamgriddb.com/logo/0ba182b15b32ed456fbbcd29c28e72b0.png",
    "bgImg": "banner",
@@ -1047,6 +1077,7 @@
   },
   {
    "title": "meteor 60 seconds",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/d8d855c465198499868fb2b566ebee8d.png",
    "logo": "https://cdn2.steamgriddb.com/logo/d8d855c465198499868fb2b566ebee8d.png",
    "bgImg": "banner",
@@ -1069,6 +1100,7 @@
    "genre": [
     "Plataforma de aventura sandbox"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://images.launchbox-app.com//e313fed4-ade9-46fb-965e-bd90c9158680.png",
    "logo": "https://cdn2.steamgriddb.com/logo/90915208c601cc8c86ad01250ee90c12.png",
    "bgImg": "banner",
@@ -1093,6 +1125,7 @@
   {
    "title": "Minecraft Story Mode",
    "desc": "Port para navegador · mcsm-web.pages.dev",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/f4be00279ee2e0a53eafdaa94a151e2c.png",
    "preview": "https://images.launchbox-app.com//b01c371a-c728-4136-ba15-9304485eda43.jpg",
    "logo": "https://cdn2.steamgriddb.com/logo/f4be00279ee2e0a53eafdaa94a151e2c.png",
@@ -1122,6 +1155,7 @@
     "Puzzle",
     "Habilidade"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--neverball--logo-b16546.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-6/jogos-web--web-pc--neverball--logo-b16546.png",
    "bgImg": "banner",
@@ -1152,7 +1186,7 @@
     "Tiro",
     "Nave"
    ],
-   "added": "2026-11-05",
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-pc--powermanga--logo.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-pc--powermanga--logo.png",
    "bgImg": "banner",
@@ -1184,6 +1218,7 @@
     "Tiro",
     "Tiro / Tiro em 1ª pessoa"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--shadow-warrior--logo.png",
    "preview": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--shadow-warrior--video.mp4",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos/jogos-web--web-dos--shadow-warrior--logo.png",
@@ -1214,6 +1249,7 @@
     "Esporte",
     "Esporte / Skate"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-fangames--skate-3--logo-13cfaa.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-fangames--skate-3--logo-13cfaa.png",
    "bgImg": "banner",
@@ -1240,6 +1276,7 @@
     "Plataforma",
     "Plataforma / Corre e Pula com rolagem"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://images.launchbox-app.com//bdb3c23d-e5e6-4f00-9b3b-8e2e65332868.png",
    "logo": "https://cdn2.steamgriddb.com/logo/59353e05a88e9b4e71bc0b989a81d75a.png",
    "bgImg": "banner",
@@ -1265,6 +1302,7 @@
    "genre": [
     "Plataforma"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-xbox360--sonic-the-hedgehog-4-episode-i--logo-d1d74c.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos-web--web-xbox360--sonic-the-hedgehog-4-episode-i--logo-d1d74c.png",
    "bgImg": "banner",
@@ -1287,6 +1325,7 @@
   {
    "title": "Street Fighter III: 3rd Strike",
    "desc": "Port para navegador · streetfighter3.online",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/22cf8d98dca2b9de5052ae9253bddef3.png",
    "logo": "https://cdn2.steamgriddb.com/logo/22cf8d98dca2b9de5052ae9253bddef3.png",
    "bgImg": "banner",
@@ -1312,7 +1351,7 @@
     "Musical",
     "Ritmo"
    ],
-   "added": "2026-11-05",
+   "added": "2026-12-25",
    "bannerlogo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--taiko-no-tatsujin--logo-8ed211.png",
    "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos-web--web-pc--taiko-no-tatsujin--logo-8ed211.png",
    "bgImg": "banner",
@@ -1335,6 +1374,7 @@
   },
   {
    "title": "The Simpsons: Hit & Run",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/1b12d60e85a7a2d7c03b9daad3d1959f.png",
    "logo": "https://cdn2.steamgriddb.com/logo/1b12d60e85a7a2d7c03b9daad3d1959f.png",
    "bgImg": "banner",
@@ -1361,6 +1401,7 @@
     "Tiro",
     "Nave"
    ],
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/858846e5d0a6816af8a75fe6fda40ca1.png",
    "logo": "https://cdn2.steamgriddb.com/logo/858846e5d0a6816af8a75fe6fda40ca1.png",
    "bgImg": "banner",
@@ -1394,6 +1435,7 @@
     "Arcade",
     "Tiro"
    ],
+   "added": "2026-12-25",
    "studio": "jogos-web/web-remakes/vectoroids",
    "url": "https://cartoonzine.github.io/cartoonzine-jogos/vectoroids/",
    "thumb": "https://cartoonzine.github.io/cartoonzine-jogos/capas/vectoroids.jpg",
@@ -1415,6 +1457,7 @@
   {
    "title": "Virtual On: Cyber Troopers",
    "desc": "Port para navegador · solid7s.github.io",
+   "added": "2026-12-25",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/03258e6ca69527cccd5313e56401d8fa.png",
    "logo": "https://cdn2.steamgriddb.com/logo/03258e6ca69527cccd5313e56401d8fa.png",
    "bgImg": "banner",
@@ -1440,6 +1483,7 @@
     "Arcade",
     "Tiro"
    ],
+   "added": "2026-12-25",
    "studio": "jogos-web/web-remakes/xgalaga",
    "url": "https://cartoonzine.github.io/cartoonzine-jogos/xgalaga/",
    "thumb": "https://cartoonzine.github.io/cartoonzine-jogos/capas/xgalaga.jpg",
