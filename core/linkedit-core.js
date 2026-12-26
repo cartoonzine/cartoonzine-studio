@@ -1533,7 +1533,10 @@
                 if (f.bannerVideo) o.preview = f.bannerVideo;
                 if (f.bannerSkin) o.bannerSkin = f.bannerSkin;
                 if (f.bannerFx) o.bannerFx = f.bannerFx;
-                if (f.fundoImagem === 'banner') o.bgImg = 'banner';
+                // 🎞️ fundo do topo: banner se tiver; a capa só se escolhida à mão na Ficha
+                //    (ou no envio, com "🎞 banner no fundo do topo" desmarcado)
+                if (f.fundoImagem === 'capa') delete o.bgImg;
+                else if (f.fundoImagem === 'banner' || (o.bannerThumb && !(pref && pref.fundo === false))) o.bgImg = 'banner';
                 if (Number.isFinite(+f.posFundo) && f.posFundo !== '') o.bgPosY = Math.max(0, Math.min(100, Math.round(+f.posFundo)));
                 if (f.destaque) o.destaque = true;
                 if (f.tmdb) { o.tmdbId = String(f.tmdb).split('/').pop(); o.tmdbTipo = String(f.tmdb).split('/')[0]; delete o.tmdbPorNome; }   // escolhido à mão: confiável

@@ -992,7 +992,7 @@
         };
         const mexerApp = (it, app) => {      // grupo / jogo: grava os ajustes no próprio jogo
             for (const [k, v] of Object.entries(app)) {
-                if (k === 'fundoImagem') { if (v === 'banner') it.fundoImagem = 'banner'; else delete it.fundoImagem; }
+                if (k === 'fundoImagem') { if (v === 'banner' || v === 'capa') it.fundoImagem = v; else delete it.fundoImagem; }
                 else it[k] = v;
             }
         };
@@ -1428,7 +1428,8 @@
             case 'temporadas':
                 return `<div class="cheio" id="temporadas-box"></div>`;
             case 'seletorFundo': {
-                const ban = valor === 'banner', ok = !!(item && item.bannerOk);
+                // vazio = automático: com banner aparece 🎞️ Banner marcado; 🖼️ Capa só quando escolhida à mão
+                const ban = valor === 'banner' || (valor !== 'capa' && !!(item && item.banner)), ok = !!(item && item.bannerOk);
                 return `<div class="cheio">${rot}<div class="pos-topo"><div class="seg-fundo" role="radiogroup" aria-label="${esc(c.rotulo)}">
                     <label><input type="radio" name="${id}" data-k="${c.k}" value="capa" ${ban ? '' : 'checked'}><span>🖼️ Capa</span></label>
                     <label><input type="radio" name="${id}" data-k="${c.k}" value="banner" ${ban ? 'checked' : ''}><span>🎞️ Banner</span></label>
@@ -1454,7 +1455,10 @@
         for (const c of campos) {
             if (c.tipo === 'seletorFundo') {
                 const r = raiz.querySelector(`[data-k="${c.k}"]:checked`);
+                // 'capa' só fica gravado se houver banner (senão é o automático: quando o banner chegar, ele vira o fundo)
+                const temBanner = !!((raiz.querySelector('[data-k="banner"]:not([type="radio"])') || {}).value || '').trim();
                 if (r && r.value === 'banner') out[c.k] = 'banner';
+                else if (r && r.value === 'capa' && temBanner) out[c.k] = 'capa';
                 const ok = raiz.querySelector('.pos-ok-in'); if (ok && ok.checked) out.bannerOk = true;
                 continue;
             }
@@ -2106,7 +2110,7 @@
                 const caminho = caminhoSC(col, k), o = ordem.get(caminho);
                 // capa/banner separados e o fundo do topo (🖼️ Banner fixo) só vêm no índice novo do robô
                 return { caminho, nome, ano: ano || undefined, capa: img(capa) || img(im), banner: img(banner) || (temBanner ? img(im) : undefined), eps: eps || undefined,
-                    posFundo: pos == null ? undefined : pos, fundoImagem: bgBanner ? 'banner' : undefined,
+                    posFundo: pos == null ? undefined : pos, fundoImagem: bgBanner ? 'banner' : undefined,   // (o 🖼️ Banner fixo lê o 'capa' escolhido à mão do sidechain/fundos.json)
                     destaque: o ? true : undefined, destaqueOrdem: o && o < 1e6 ? o : undefined, _sc: { k, col } };
             });
             vit.sc.porCaminho = new Map(vit.sc.itens.map(i => [i.caminho, i]));

@@ -234,7 +234,11 @@ test('TMDB automático do envio: "só o que falta" mantém a thumb da lista; ban
     assert.equal(o.thumb, 'https://lista/matrix.jpg'); assert.equal(o.bannerThumb, 'https://tmdb/fundo.jpg'); assert.equal(o.bgImg, 'banner');
     assert.equal(o.imdbId, 'tt0133093'); assert.equal(o.imdbRating, 8.7); assert.equal(o.rating, 8.7);
     e.tmdbModo = 'tudo'; e.tmdbFundo = false; o = it();
-    assert.equal(o.thumb, 'https://tmdb/capa.jpg'); assert.ok(!o.bgImg);
+    assert.equal(o.thumb, 'https://tmdb/capa.jpg'); assert.ok(!o.bgImg);   // "🎞 banner no fundo do topo" desmarcado no envio
+    e.tmdbFundo = true; e.ajustes[L.chaveSC(cs[0])] = { ficha: { fundoImagem: 'capa' } }; o = it();
+    assert.ok(!o.bgImg);                                                    // capa escolhida à mão na Ficha manda
+    delete e.ajustes[L.chaveSC(cs[0])]; delete cs[0].ficha; e.tmdbModo = 'falta'; o = it();
+    assert.equal(o.bgImg, 'banner');
 });
 
 test('robô: só os campos escolhidos do TMDB saem no JSON', () => {

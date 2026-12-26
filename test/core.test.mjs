@@ -547,14 +547,17 @@ test('posição da capa no fundo do topo: 0–100, vazio = centro; vai para o ap
     assert.equal(C.paraCloud(C.normalizarItem({ nome: 'J', console: 'snes', links: ['https://r.x/j.sfc'], posFundo: 70 }, jogo), jogo, 'j', config).bgPosY, 70);
 });
 
-test('imagem do fundo do topo: capa (padrão) ou banner; vai para o app como bgImg', () => {
+test('imagem do fundo do topo: com banner usa o banner; capa só se escolhida à mão; vai para o app como bgImg', () => {
     const filmes = config.colecoes.find(c => c.tipo === 'video');
-    const mk = (extra) => C.paraCloud(C.normalizarItem(Object.assign({ nome: 'X', links: ['https://v.x/a.mp4'], capa: 'https://i.x/c.jpg', banner: 'https://i.x/b.jpg' }, extra), filmes), filmes, 'x', config);
+    const mk = (extra, semBanner) => C.paraCloud(C.normalizarItem(Object.assign({ nome: 'X', links: ['https://v.x/a.mp4'], capa: 'https://i.x/c.jpg' }, semBanner ? {} : { banner: 'https://i.x/b.jpg' }, extra), filmes), filmes, 'x', config);
     assert.equal(mk({ fundoImagem: 'banner' }).bgImg, 'banner');
-    assert.equal('bgImg' in mk({ fundoImagem: 'capa' }), false);
-    assert.equal('bgImg' in mk({}), false);
-    assert.equal('bgImg' in mk({ fundoImagem: 'outra' }), false);
+    assert.equal(mk({}).bgImg, 'banner');                                  // automático: tem banner → banner
+    assert.equal(mk({ fundoImagem: 'outra' }).bgImg, 'banner');
+    assert.equal('bgImg' in mk({ fundoImagem: 'capa' }), false);           // capa escolhida à mão
+    assert.equal('bgImg' in mk({}, true), false);                          // sem banner → capa
     assert.equal(C.normalizarItem({ nome: 'X', fundoImagem: 'banner' }, filmes).fundoImagem, 'banner');
+    assert.equal(C.normalizarItem({ nome: 'X', fundoImagem: 'capa' }, filmes).fundoImagem, 'capa');
+    assert.equal(C.normalizarItem({ nome: 'X', fundoImagem: 'outra' }, filmes).fundoImagem, undefined);
     const campos = C.TIPOS.video.campos.map(c => c.k);
     assert.ok(campos.indexOf('fundoImagem') === campos.indexOf('posFundo') - 1);   // o seletor fica logo acima da prévia
 });

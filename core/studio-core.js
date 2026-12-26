@@ -1777,7 +1777,7 @@
     const CAMPOS_COMUNS_MIDIA = [
         { k: 'capa', rotulo: 'Capa (imagem vertical)', tipo: 'url', imagem: true },
         { k: 'banner', rotulo: 'Banner (imagem horizontal)', tipo: 'url', imagem: true },
-        { k: 'fundoImagem', rotulo: 'Imagem do fundo do topo', tipo: 'seletorFundo', dica: 'qual imagem vira o fundo do topo da tela no app · sem banner, usa a capa' },
+        { k: 'fundoImagem', rotulo: 'Imagem do fundo do topo', tipo: 'seletorFundo', dica: 'com banner, o fundo do topo usa o banner; sem banner, a capa · escolha 🖼️ Capa só se quiser a capa mesmo tendo banner' },
         { k: 'posFundo', rotulo: 'Posição da imagem no fundo do topo', tipo: 'posicao', de: 'capa', dica: 'no app a imagem vira o fundo do topo da tela, cortada na horizontal: arraste a imagem (ou use a barra) até mostrar a melhor parte · vazio = centro' },
         { k: 'descricao', rotulo: 'Sinopse', tipo: 'textarea' },
         { k: 'ano', rotulo: 'Ano', tipo: 'numero' },
@@ -1957,7 +1957,8 @@
         const jog = inteiro(b.jogadores);
         if (jog) out.jogadores = jog;
         for (const k of ['volume', 'paginas']) { const n = inteiro(b[k]); if (n) out[k] = n; }
-        if (b.fundoImagem === 'banner') out.fundoImagem = 'banner';   // capa é o padrão (não precisa gravar)
+        // 🎞️ fundo do topo: vazio = automático (banner se tiver, senão capa) · 'capa' = capa mesmo tendo banner · 'banner'
+        if (b.fundoImagem === 'banner' || b.fundoImagem === 'capa') out.fundoImagem = b.fundoImagem;
         if (b.bannerOk === true || b.bannerOk === 'true') out.bannerOk = true;   // 🟢 banner do topo já ajustado (só no Studio, não vai para o app)
         const pf = parseFloat(b.posFundo);                 // 0 (topo da imagem) até 100 (pé); vazio = centro
         if (Number.isFinite(pf)) out.posFundo = Math.max(0, Math.min(100, Math.round(pf)));
@@ -2117,7 +2118,7 @@
             bannerlogo: item.bannerLogo, preview: item.bannerVideo,
             logo: item.bannerLogo,                           // filmes/séries: o CZ-HUD e o banner leem "logo" (PNG do título)
             bannerSkin: item.bannerSkin, bannerFx: item.bannerFx,
-            bgImg: item.fundoImagem === 'banner' ? 'banner' : undefined,   // fundo do topo: o banner no lugar da capa
+            bgImg: fundoComBanner(item) ? 'banner' : undefined,   // fundo do topo: banner se tiver (a capa só se escolhida à mão)
             bgPosY: item.posFundo,                         // altura da imagem no fundo do topo (0–100 %)
             studio: chave
         };
@@ -2244,6 +2245,13 @@
      * skin e efeito do banner. Só preenche o que o jogo NÃO tem (o que foi posto no jogo ou no grupo vale mais).
      * config._estilosArtes = estilos-artes.json (lerConfig põe; no painel, o Studio põe).
      */
+    // 🎞️ REGRA DO FUNDO DO TOPO: com banner, o topo usa o banner; sem banner, a capa.
+    //    A capa só fica no topo, mesmo havendo banner, quando o item diz fundoImagem: 'capa' (escolhido à mão).
+    function fundoComBanner(item) {
+        if (!item) return false;
+        if (item.fundoImagem === 'capa') return false;
+        return item.fundoImagem === 'banner' || !!item.banner;
+    }
     const AJUSTES_APP = ['fundoImagem', 'posFundo', 'bannerSkin', 'bannerFx'];
     function aplicarEstiloApp(item, colecao, config) {
         if (!colecao || colecao.tipo !== 'jogo' || !config || !config._estilosArtes || !item.console) return item;
@@ -2541,7 +2549,7 @@
             imdb: item.imdb,
             soPC: item.soPC ? true : undefined,
             bannerOk: item.bannerOk ? true : undefined,
-            fundoImagem: item.fundoImagem === 'banner' ? 'banner' : undefined,
+            fundoImagem: item.fundoImagem === 'banner' || item.fundoImagem === 'capa' ? item.fundoImagem : undefined,
             posFundo: item.posFundo,
             rascunho: item._rascunho ? true : undefined,
             auto: item._origem ? true : undefined
@@ -2690,6 +2698,6 @@
         codigoPais, bandeira, traduzirCategoria, normalizarItem, validarItem, limparVazios,
         caminhoItem, colecaoDoCaminho, slugLivre, serializar,
         paraCloud, compilarColecao, opcoesDe, mesclarSemSobrescrever, coreDoConsole, CORE_PADRAO,
-        consoleWeb, aparelhosDoConsole, consolesDaColecao, todosConsoles, APARELHOS_APP, cardsJogosPublicar, novoSistemaWeb, inserirSistemaNoTexto, sistemaWebDoNome, lerCatalogoWebPorts, LICENCAS_WEB, ENGINES_WEB, CONTROLES_WEB, PESOS_WEB
+        fundoComBanner, consoleWeb, aparelhosDoConsole, consolesDaColecao, todosConsoles, APARELHOS_APP, cardsJogosPublicar, novoSistemaWeb, inserirSistemaNoTexto, sistemaWebDoNome, lerCatalogoWebPorts, LICENCAS_WEB, ENGINES_WEB, CONTROLES_WEB, PESOS_WEB
     };
 });
