@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-26T02:37:50.576Z",
+  "geradoEm": "2026-12-26T07:32:41.070Z",
   "colecoes": [
     {
       "colecao": "cartoons",
@@ -130,7 +130,7 @@
     {
       "colecao": "jogos",
       "total": 3231,
-      "publicados": 1969,
+      "publicados": 1970,
       "erros": [],
       "avisos": [
         {
@@ -207,10 +207,6 @@
         },
         {
           "caminho": "conteudo/jogos/megadrive/aero-blasters.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
-          "caminho": "conteudo/jogos/megadrive/aero-the-acro-bat-2.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
@@ -5190,7 +5186,7 @@
         "nds": 0,
         "gbc": 0,
         "gba": 0,
-        "megadrive": 5,
+        "megadrive": 6,
         "mastersystem": 0,
         "gamegear": 0,
         "segacd": 0,
@@ -5231,7 +5227,7 @@
     {
       "colecao": "jogos-web",
       "total": 731,
-      "publicados": 55,
+      "publicados": 56,
       "erros": [
         {
           "caminho": "conteudo/jogos-web/outros/capuchin.json",
@@ -6812,10 +6808,6 @@
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
         {
-          "caminho": "conteudo/jogos-web/web-outros/hollow-knight.json",
-          "msg": "rascunho (_rascunho: true) — não publicado"
-        },
-        {
           "caminho": "conteudo/jogos-web/web-outros/hotline-miami.json",
           "msg": "rascunho (_rascunho: true) — não publicado"
         },
@@ -7944,7 +7936,7 @@
         "web-fangames": 1,
         "web-indie": 8,
         "web-remakes": 5,
-        "web-pc": 24,
+        "web-pc": 25,
         "web-n64": 0,
         "web-gamecube": 0,
         "web-wii": 0,

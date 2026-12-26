@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "atualizado": "2026-12-26T02:37:51.320Z",
+ "atualizado": "2026-12-26T07:32:41.804Z",
  "aparelhos": [
   "tv",
   "tvbox",
@@ -96,7 +96,7 @@
   "megadrive": {
    "nome": "Mega Drive",
    "origem": "retro",
-   "publicados": 5,
+   "publicados": 6,
    "ligado": true,
    "aparelhos": [
     "tv",
@@ -564,7 +564,7 @@
   "web-pc": {
    "nome": "PC",
    "origem": "web",
-   "publicados": 24,
+   "publicados": 25,
    "ligado": true,
    "aparelhos": [
     "tv",

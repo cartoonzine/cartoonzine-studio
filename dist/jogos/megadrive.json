@@ -3,13 +3,41 @@
  "nome": "Mega Drive",
  "games": [
   {
+   "title": "Aero the Acro-Bat 2 (Europa)",
+   "desc": "Na sequência de Aero the Acro-Bat você tem que derrotar o malvado industrialista Edgar Ektor mais uma vez. Ele está de volta e de novo com idéias ruins, então você - no papel de Aero - tem que encontrá-lo e destruí-lo antes que ele realize seu diabólico &quot;Plano B&quot;. Como no último jogo, você tem que pular, escapar de obstáculos letais e progredir no tempo. Este jogo apresenta mais movimentos para o Aero, mais mecanismos para usar e mais itens para colecionar.",
+   "year": 1995,
+   "genre": [
+    "Plataforma"
+   ],
+   "added": "2026-12-26",
+   "bannerlogo": "https://cdn2.steamgriddb.com/logo/8e442169207ea63ab845124efb1143e3.png",
+   "preview": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/aero-the-acro-bat-2--video-85ef1a.mp4",
+   "logo": "https://cdn2.steamgriddb.com/logo/8e442169207ea63ab845124efb1143e3.png",
+   "bgImg": "banner",
+   "studio": "jogos/megadrive/aero-the-acro-bat-2",
+   "url": "https://archive.org/download/CentralArquivista-Mega-Drive/Aero%20the%20Acro-Bat%202%20(EU).md",
+   "mirrors": [
+    "https://archive.org/download/CentralArquivista-Mega-Drive/Aero%20the%20Acro-Bat%202%20(US).md"
+   ],
+   "thumb": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/aero-the-acro-bat-2--capa-b54bcd.png",
+   "bannerThumb": "https://cdn2.steamgriddb.com/hero/1e921f5116329f5833a059a5f7aede2c.png",
+   "video": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/aero-the-acro-bat-2--video-85ef1a.mp4",
+   "previewThumb": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/aero-the-acro-bat-2--previa-9a38b2.png",
+   "console": "megadrive",
+   "players": 1,
+   "core": "segaMD",
+   "nomeBase": "Aero the Acro-Bat 2",
+   "regiao": "eu",
+   "versao": "Europa"
+  },
+  {
    "title": "Alisia Dragoon (Europa)",
    "desc": "Quando era anda criança Alisia passou pelo pior período de sua vida: o assassinato de seu pai. Até hoje terríveis pesadelos permeiam as suas noites. O responsável por essa horrenda maldade foi o maléfico feiticeiro Baidour.\nNo dia da tragédia Alisia jurou: &quot;Baldour se arrependerá por ter causado tanto sofrimento&quot;. Entretanto, para que ela possa cumprir com a sua palavra terá que vencer batalhões de terríveis bárbaros, monstruosas centopéias venenosas e esquadrões de gnomos alados.\nContará somente com seus poderes mágicos e com uma das quatro criaturas amigas que ajudarão a protegê-la. Será que eia conseguirá destruir o casulo aonde Baldour descansa antes que ele acorde? Acreditamos que sim, pois ela é durona, guerreira e perigosa: ela é Alisia Dragoon!",
    "year": 1992,
    "genre": [
     "Plataforma"
    ],
-   "added": "2026-12-25",
+   "added": "2026-12-26",
    "bannerlogo": "https://cdn2.steamgriddb.com/logo/2367a2216a3ec74c8c6dd02123836612.png",
    "preview": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/alisia-dragoon--video-3a194f.mp4",
    "logo": "https://cdn2.steamgriddb.com/logo/2367a2216a3ec74c8c6dd02123836612.png",
@@ -48,7 +76,7 @@
    "genre": [
     "Briga de rua"
    ],
-   "added": "2026-12-25",
+   "added": "2026-12-26",
    "bannerlogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/battletoads-double-dragon--logo-209c05.png",
    "preview": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/battletoads-double-dragon--video-d84819.mp4",
    "logo": "https://cdn2.steamgriddb.com/logo/05aa634c4f32bf3fb30d0fde384831ff.png",
@@ -74,7 +102,7 @@
    "genre": [
     "Corrida, Pilotagem"
    ],
-   "added": "2026-12-25",
+   "added": "2026-12-26",
    "bannerlogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/virtua-racing--logo-b32247.png",
    "preview": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/virtua-racing--video-647661.mp4",
    "logo": "https://cdn2.steamgriddb.com/logo/97250eb3250c1fa40a321076d5be217d.png",
@@ -113,7 +141,7 @@
     "Tiro",
     "Tiro / Run and Gun"
    ],
-   "added": "2026-12-25",
+   "added": "2026-12-26",
    "bannerlogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/xenocrisis--logo-f88571.png",
    "preview": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/xenocrisis--video-c7c5ad.mp4",
    "logo": "https://cdn2.steamgriddb.com/logo/899e0b68a9c29f71e128a380cbb0c64e.png",
@@ -139,7 +167,7 @@
    "genre": [
     "Aventura"
    ],
-   "added": "2026-12-25",
+   "added": "2026-12-26",
    "bannerlogo": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--logo-f39db4.png",
    "preview": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/yu-yu-hakusho-gaiden--video-b04913.mp4",
    "logo": "https://cdn2.steamgriddb.com/logo/3f56a7eb56c0b4598fc22a65a4035bf5.png",
