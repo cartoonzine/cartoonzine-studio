@@ -24,6 +24,67 @@
     "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-animes-3.json"
   },
   {
+    "nome": "TVzine - Canais (Studio) · Sidechain BR",
+    "tipo": "tvzine_worker",
+    "prefixoId": "TV_SCBR",
+    "_colecao": "sidechain",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-canais-br.json",
+    "pais": "br",
+    "paisExclusivo": true
+  },
+  {
+    "nome": "TVzine - Canais (Studio) · Sidechain ES",
+    "tipo": "tvzine_worker",
+    "prefixoId": "TV_SCES",
+    "_colecao": "sidechain",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-canais-es.json",
+    "pais": "es",
+    "paisExclusivo": true
+  },
+  {
+    "nome": "TVzine - Canais (Studio) · Sidechain IT",
+    "tipo": "tvzine_worker",
+    "prefixoId": "TV_SCIT",
+    "_colecao": "sidechain",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-canais-it.json",
+    "pais": "it",
+    "paisExclusivo": true
+  },
+  {
+    "nome": "TVzine - Canais (Studio) · Sidechain",
+    "tipo": "tvzine_worker",
+    "prefixoId": "TV_SC",
+    "_colecao": "sidechain",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-canais-mundo.json"
+  },
+  {
+    "nome": "TVzine - Canais (Studio) · Sidechain PE",
+    "tipo": "tvzine_worker",
+    "prefixoId": "TV_SCPE",
+    "_colecao": "sidechain",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-canais-pe.json",
+    "pais": "pe",
+    "paisExclusivo": true
+  },
+  {
+    "nome": "TVzine - Canais (Studio) · Sidechain PT",
+    "tipo": "tvzine_worker",
+    "prefixoId": "TV_SCPT",
+    "_colecao": "sidechain",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-canais-pt.json",
+    "pais": "pt",
+    "paisExclusivo": true
+  },
+  {
+    "nome": "TVzine - Canais (Studio) · Sidechain SV",
+    "tipo": "tvzine_worker",
+    "prefixoId": "TV_SCSV",
+    "_colecao": "sidechain",
+    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-canais-sv.json",
+    "pais": "sv",
+    "paisExclusivo": true
+  },
+  {
     "nome": "Cartoons VOD · Sidechain · parte 1/2",
     "tipo": "vod_json",
     "prefixoId": "VOD_CRT_SC",
