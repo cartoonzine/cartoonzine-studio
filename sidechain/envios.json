@@ -196,7 +196,32 @@
             "SÉRIES | LIONSGATE",
             "SÉRIES | PORTUGUESAS",
             "SÉRIES | PLUTOTV",
-            "SÉRIES | AMC PLUS"
+            "SÉRIES | AMC PLUS",
+            "Dorama",
+            "Netflix",
+            "Amazon Prime Video",
+            "Outras Produtoras",
+            "Max",
+            "Disney Plus",
+            "Globoplay",
+            "Discovery Plus",
+            "Novelas",
+            "Apple TV Plus",
+            "Paramount",
+            "Star Plus",
+            "Turcas",
+            "Mexicanas",
+            "DirecTV",
+            "Brasil Paralelo",
+            "Funimation Now",
+            "SBT",
+            "Claro video",
+            "Lionsgate",
+            "Indianas",
+            "PlutoTV",
+            "AMC Plus",
+            "Portuguesas",
+            "Docu"
           ]
         },
         {
@@ -229,7 +254,31 @@
             "FILMES | Oscar 2025",
             "Cinema",
             "FILMES | Oscar 2024",
-            "FILMES | Animação"
+            "FILMES | Animação",
+            "Legendados",
+            "Drama",
+            "Comedia",
+            "Acao",
+            "4K",
+            "Terror",
+            "Animacao",
+            "Nacionais",
+            "Lancamentos",
+            "Suspense",
+            "Romance",
+            "Ficcao",
+            "Fantasia",
+            "Crime",
+            "Natalino",
+            "Faroeste",
+            "Guerra",
+            "Religiosos",
+            "Família",
+            "Aventura",
+            "Infantis",
+            "Oscar 2025",
+            "Reels Shorts",
+            "Oscar 2024"
           ]
         },
         {
@@ -239,7 +288,8 @@
           },
           "grupos": [
             "SÉRIES | CRUNCHYROLL",
-            "SÉRIES | FUNIMATION NOW"
+            "SÉRIES | FUNIMATION NOW",
+            "Crunchyroll"
           ]
         }
       ],
@@ -64877,6 +64927,54 @@
             "tmdb": "",
             "nota": ""
           }
+        },
+        "n:c i c central de inteligencia cearense|": {
+          "ficha": {
+            "selo": "",
+            "capa": "",
+            "banner": "",
+            "previa": "",
+            "fundoImagem": "banner",
+            "posFundo": 21,
+            "bannerOk": true,
+            "descricao": "",
+            "generos": "",
+            "classificacao": "",
+            "bannerLogo": "",
+            "bannerVideo": "",
+            "bannerSkin": "",
+            "bannerFx": "",
+            "destaque": "",
+            "imdb": "",
+            "notaImdb": "",
+            "votosImdb": "",
+            "tmdb": "",
+            "nota": ""
+          }
+        },
+        "n:do amor ninguem foge|": {
+          "ficha": {
+            "selo": "",
+            "capa": "",
+            "banner": "",
+            "previa": "",
+            "fundoImagem": "banner",
+            "posFundo": 46,
+            "bannerOk": true,
+            "descricao": "",
+            "generos": "",
+            "classificacao": "",
+            "bannerLogo": "",
+            "bannerVideo": "",
+            "bannerSkin": "",
+            "bannerFx": "",
+            "destaque": "",
+            "imdb": "",
+            "notaImdb": "",
+            "votosImdb": "",
+            "tmdb": "",
+            "nota": ""
+          }
         }
       },
       "gruposRevisados": {
@@ -65740,6 +65838,31 @@
         },
         "a noiva do antigo mago o menino do oeste e o cavaleiro da tempestade azul": {
           "posFundo": 26
+        },
+        "flack": {
+          "fundoImagem": "banner",
+          "posFundo": 42,
+          "bannerOk": true
+        },
+        "channel zero": {
+          "fundoImagem": "banner",
+          "posFundo": 46,
+          "bannerOk": true
+        },
+        "90 dias de volta pra pista": {
+          "fundoImagem": "banner",
+          "posFundo": 37,
+          "bannerOk": true
+        },
+        "inferno sobre rodas": {
+          "fundoImagem": "banner",
+          "posFundo": 3,
+          "bannerOk": true
+        },
+        "this is going to hurt": {
+          "fundoImagem": "banner",
+          "posFundo": 9,
+          "bannerOk": true
         }
       },
       "criadoEm": "2026-11-21T18:30:47.516Z",
