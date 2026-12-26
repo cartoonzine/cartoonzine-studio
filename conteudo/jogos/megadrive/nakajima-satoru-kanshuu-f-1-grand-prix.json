@@ -3,7 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nakajima%20Satoru%20Kanshuu%20-%20F-1%20Grand%20Prix%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6cc5f250cf69e0d30c9d33b3caf0db3d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nakajima-satoru-kanshuu-f1-grand-prix--capa-ba83e8.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nakajima-satoru-kanshuu-f1-grand-prix--logo-4e8a32.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nakajima-satoru-kanshuu-f1-grand-prix--previa-5d3644.png",
   "descricao": "O primeiro japonês a fazer parte do circuito mundial de Fórmula 1, Satoru Nakajima, é a estrela deste jogo de corrida que traz de volta a temporada 1991 da categoria. Com visão top-down, o jogador pode configurar seu carro em vários aspectos antes de cada corrida, como a aceleração, velocidade máxima, pneus e aerodinâmica.",
   "ano": 1991,
   "generos": [
@@ -15,15 +17,18 @@
   "_romArquivo": "Nakajima Satoru Kanshuu - F-1 Grand Prix (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1121,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "56cbb4ae4551964ad9c3d1b806b606f4",
-  "_ssMd5_caixa3d": "72696f421f2d62f3ca78862bbda3dd0e"
+  "_ssMd5_caixa3d": "72696f421f2d62f3ca78862bbda3dd0e",
+  "_ssMd5_logo": "4e8a32b8df94305e05982514e0e6f129",
+  "_ssMd5_capa": "ba83e874300f93374324af24e6346c93",
+  "_ssMd5_previa": "5d36440e5a6a781b119d30b840314571"
 }

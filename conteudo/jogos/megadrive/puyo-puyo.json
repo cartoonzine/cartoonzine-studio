@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Puyo%20Puyo%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/80d066c42f2ae18584651636980dfb40.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/5e876bfea81a39e42e3019fe17303d52.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/5c4673bce4320da5b54cf78055e59098.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--puyo-puyo--capa-9f00cd.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--puyo-puyo--banner-f2ab2b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--puyo-puyo--logo-91be4a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--puyo-puyo--previa-ebb626.png",
   "descricao": "Este é um quebra-cabeça de peças em queda, Puyo Puyo foi originado no sistema MSX e mais tarde transformado em uma versão  de arcade. Pegue quatro puyos da mesma cor tocando um ao outro para fazê-los desaparecer. Se mais puyos da mesma cor estiverem conectados, eles também desaparecerão. Este jogo pode ser jogado simultaneamente por dois jogadores para um jogo competitivo. Impeça seu oponente fazendo várias combinações de puyo.",
   "ano": 1992,
   "generos": [
@@ -19,15 +20,19 @@
   "_romArquivo": "Puyo Puyo (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 243,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "9786d83a8dfc1e6b8a69552c6e2ccfb1",
-  "_ssMd5_caixa3d": "d3c9562cbc970e84b0ea7230dfbe203b"
+  "_ssMd5_caixa3d": "d3c9562cbc970e84b0ea7230dfbe203b",
+  "_ssMd5_logo": "91be4a75890a8ca4267ff56a8540b88e",
+  "_ssMd5_capa": "9f00cd758cb3a62b2b78d4ae75da2b06",
+  "_ssMd5_banner": "f2ab2b815ff99ad17304ee5c0b3ede0e",
+  "_ssMd5_previa": "ebb626200d627db0de6610d71e51a6d8"
 }

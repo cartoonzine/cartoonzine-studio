@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Power%20Drive%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/cd2ca0f42ab4de0f346e05ed35e4ea3c.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/b301379d7315758fd2761ff4ed74b61a.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/200d3e88de65f0ab6da950cac60d7e87.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--power-drive--capa-ae9980.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--power-drive--banner-698d8f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--power-drive--logo-c6acc2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--power-drive--previa-90f99a.png",
   "descricao": "Pintou a luz vermelha! Vai pintar a verde! O barulho dos motores é ensurdecedor! Foi dada a largada!!! Aperte os cintos e pise fundo na mais emocionante competição de rallys do mundo. Ultrapassagens, derrapagens, colisões e manobras que vão desafiar a leis da física.\r\n\r\n48 cursos em 8 diferentes lugares do mundo: Monte Carlo, Kenya, Austrália, Suécia, Finlândia, Grã-Bretanha, Arizona e Córsica. Pilote durante o dia ou na escuridão da noite por florestas traiçoeiras e desertos, guiando sobre o gelo, areia e pedregulhos. 6 tipos de carros envenenados divididos em três diferentes classes de competição:\r\nGrupo 1: Mini Cooper, Fiat Cinuecento\r\nGrupo 2: Vauxhall Atra GTE, Renault Clio\r\nGrupo 3: Escort Cosworth, Toyota Celica\r\nAcabou? Não, tudo isso com a opção de jogo em português.",
   "ano": 1994,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Power Drive (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 347,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "508e99bda64e37bf9e693219df12c226",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "3990f6a6f769de917e8f240efeccc85f"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "3990f6a6f769de917e8f240efeccc85f",
+  "_ssMd5_capa": "ae9980340bc8056daeb938c2d9c64bb9",
+  "_ssMd5_logo": "c6acc242e6c2f7151d05184ab7516799",
+  "_ssMd5_banner": "698d8f1d95ac96fec55f1284f5c2adc6",
+  "_ssMd5_previa": "90f99a299d44b44e57e3c0ae822cc4aa"
 }

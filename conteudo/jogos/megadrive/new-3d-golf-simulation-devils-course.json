@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/New%203D%20Golf%20Simulation%20-%20Devils%20Course%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--new-3d-golf-simulation-devil-s-course--capa-8251b4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--new-3d-golf-simulation-devil-s-course--banner-ffd198.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--new-3d-golf-simulation-devil-s-course--logo-858894.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--new-3d-golf-simulation-devil-s-course--previa-5505a5.png",
   "descricao": "New 3D Golf Simulation: Devil's Course é um simulador de golfe com ambientação 3D em que até quatro jogadores poderão competir em quatro modos de jogo, todos disputados em cenários poligonais com montanhas, depressões e vários objetos que estão lá com a única função de dificultar a travessia pelos 18 buracos que compõem o curso inteiro.",
   "ano": 1994,
   "generos": [
@@ -12,18 +16,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "New 3D Golf Simulation - Devils Course (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1128,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "bd06124601ed6266a0f7e67495c99504",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "5faf048567f3d5f0559c23612279ae89"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "5faf048567f3d5f0559c23612279ae89",
+  "_ssMd5_logo": "8588942c144cd252a0de5181cf8bff56",
+  "_ssMd5_capa": "8251b45ebe571a00eaa6ef6e3e5c6401",
+  "_ssMd5_banner": "ffd198610d42e3a49869a5fd462856aa",
+  "_ssMd5_previa": "5505a58a358d1d875b0206007bbcc8ac"
 }

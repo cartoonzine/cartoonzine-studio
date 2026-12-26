@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Road%20Rash%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Road%20Rash%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--road-rash--capa-2dce1e.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/fcd95bd51c91dfb5ae0184a7ae82bdc9.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/fb12595fe3e3854389114b43d8cbc620.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--road-rash--capa-dd637d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--road-rash--banner-7a58db.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--road-rash--logo-4115b5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--road-rash--previa-6ba076.png",
   "descricao": "Sem limite de velocidade! Pilote uma incrível moto de corrida pelas estradas da Califórnia. Esquive-se de vacas, poças de óleo e carros que vêm em sua direção!\nSem regras! Disfaça-se de 15 outros motociclistas que estão em seu caminho. Não! Você não entendeu! Não é ultrapasse-os... é chute-os, derrube-os! Aqui vale tudo!! Serão 5 corridas em cada nível e ao final de cada uma delas você ganhará uma certa quantia de dinheiro. Para quê? Para comprar motocicletas ainda mais velozes! Vamos lá! Entre para a mais ilegal, perigosa e emocionante corrida de sua vida!",
   "ano": 1991,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Road Rash (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 119,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "2dce1e0da14e2f750d8d69be675e175f",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "dd637d9059f06ddb19f65e13792ebcc5",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "ffeae3733159ac66597b467fec5e75eb",
-  "_ssMd5_caixa3d": "94a915c4f2546794c5a3276116660b1a"
+  "_ssMd5_caixa3d": "94a915c4f2546794c5a3276116660b1a",
+  "_ssMd5_logo": "4115b52f4fe73e9e2cd1ab7d1af183f0",
+  "_ssMd5_banner": "7a58db83eb2768c5c17b9a1040e312c8",
+  "_ssMd5_previa": "6ba076a6de494ac417ecf239a20e184e",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--road-rash--cartucho-us-b5e108.png"
+  },
+  "_ssMd5_cartucho_us": "b5e10829afd3fcdbc7508aa29cd194e1",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--road-rash--caixa3d-us-7fa2cc.png"
+  },
+  "_ssMd5_caixa3d_us": "7fa2cc17c5626eaf8d768815fb1b74ab"
 }

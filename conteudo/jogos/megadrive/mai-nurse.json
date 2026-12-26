@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Mai%20Nurse%20(WR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mai-nurse--capa-7eb0bb.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mai-nurse--logo-873bba.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mai-nurse--previa-6219a2.png",
   "descricao": "Ajude Mai a se livrar dos vírus usando as pílulas, alinhe 4 locais da mesma cor na horizontal ou na vertical para destruí-los e avançar pelos níveis nesse clássico jogo de quebra-cabeças!",
   "ano": 2024,
   "generos": [
@@ -13,14 +16,17 @@
   "_romArquivo": "Mai Nurse (WR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 542840,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "250bb19750b9da1a5f65d184f970d936"
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssVideoEm": "2026-12-26",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "250bb19750b9da1a5f65d184f970d936",
+  "_ssMd5_capa": "7eb0bbd91312ed9918e9ce88585d5bcb",
+  "_ssMd5_logo": "873bba6efa0d3fc99d0286b82d20c347",
+  "_ssMd5_previa": "6219a2f99ed461251e8b707390575bbd"
 }

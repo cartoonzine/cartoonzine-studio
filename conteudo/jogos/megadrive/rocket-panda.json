@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Rocket%20Panda%20(US).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--rocket-panda--capa-8cd0eb.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--rocket-panda--logo-d9aef3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--rocket-panda--previa-84cc8a.png",
   "descricao": "The evil Biscuit Head has invaded Biscuit Land, home of not just Rocket Panda but his small furry band of Badgers as well. The Badgers have been kidnapped and a menagerie of enemies have taken over the land and it's up to Rocket Panda to deftly fly to the rescue!\r\n\r\nIn this fun jetpack adventure, assume the role of Rocket Panda as you guide him through a terrifyingly tasty world of dangerous mazes, looking out for Flying Pigs, Mines, Toasters, Tanks, and UFOs! Help Rocket Panda rescue Badgers that are hidden in the maze, who would follow our hero acting as limited shields!",
   "ano": 2024,
   "generos": [
@@ -14,15 +17,18 @@
   "_romArquivo": "Rocket Panda (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 553028,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssVideoEm": "2026-12-26",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "f75a9613a862b31fa5e50b6b2cec527e",
-  "_ssMd5_caixa3d": "ef4685d238b04ac7cfefe5553781028f"
+  "_ssMd5_caixa3d": "ef4685d238b04ac7cfefe5553781028f",
+  "_ssMd5_capa": "8cd0ebb02fa2eaad31859cc68ecd9eed",
+  "_ssMd5_logo": "d9aef32bec5c20e6ce4620f9c0420b0d",
+  "_ssMd5_previa": "84cc8ad865ce5413f892bb006835319a"
 }

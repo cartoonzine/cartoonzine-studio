@@ -4,10 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rampart%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rampart%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rampart--capa-385437.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/95707521a2caeeaf3192033a2af7eb9f.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b9b3187438d5d627957e965cb25f407d.png",
-  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rampart--previa-ab36ec.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--rampart--capa-4fe323.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--rampart--banner-0f6b0a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--rampart--logo-60c398.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--rampart--previa-2f0cad.png",
   "descricao": "Em Rampart, você poderá se tornar um guerreiro medieval respeitado por todo o seu povo. Nesse jogo que mistura estratégia com quebra-cabeça, você tem a missão de criar poderosas fortalezas para seu vilarejo e tropas de defesas para proteger o local. A missão é conquistar os campos inimigos, provendo a guerra e a destruição. O jogo requer paciência e muito planejamento em cada movimento para você não ser surpreendido.",
   "ano": 1991,
   "generos": [
@@ -20,17 +20,29 @@
   "_romArquivo": "Rampart (JP - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 315,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "3854378c444d8151e8288dd5ef8f6e07",
-  "_ssMd5_previa": "ab36ec82a8b035fcd250ec2a9e948513",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "4fe3234c51f300ae0140a9d3bb4811c7",
+  "_ssMd5_previa": "2f0cadb734c1b06c915c5801f69a0768",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "cf240f32f45311bc042205362753aa7b",
-  "_ssMd5_caixa3d": "df6378420150669c4866291b4d366a51"
+  "_ssMd5_caixa3d": "df6378420150669c4866291b4d366a51",
+  "_ssMd5_logo": "60c398773841ad3b9737e8068b26da93",
+  "_ssMd5_banner": "0f6b0a7a56e7fc6ea74acbcfaf30ae30",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rampart--cartucho-us-582580.png"
+  },
+  "_ssMd5_cartucho_us": "58258014662bbce6d9ba762163289933",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rampart--caixa3d-us-cee770.png"
+  },
+  "_ssMd5_caixa3d_us": "cee77030d9ca8f566a537a2c76778f16"
 }

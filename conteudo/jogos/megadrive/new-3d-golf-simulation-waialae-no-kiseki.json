@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/New%203D%20Golf%20Simulation%20-%20Waialae%20no%20Kiseki%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--new-3d-golf-simulation-waialae-no-kiseki--capa-aa63fc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--new-3d-golf-simulation-waialae-no-kiseki--banner-5bda12.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--new-3d-golf-simulation-waialae-no-kiseki--logo-a32e0e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--new-3d-golf-simulation-waialae-no-kiseki--previa-ad9e5a.png",
   "descricao": "Lançado exclusivamente no mercado japonês, New 3D Golf Simulation: Waialae no Kiseki coloca o jogador no Havaí, no famoso Waialae Country Club, em partidas de golfe com até quatro jogadores. São quatro modos de jogo principais divididos em diversas opções de disputa em que a jogabilidade envolve definir a direção e a potência da tacada. Após a rodada, você terá a informação em jardas da tacada, dando a vez para o adversário seguir na partida. Na tela de jogo você terá informações do campo, da bolinha e da distância em jardas da bola até o buraco.",
   "ano": 1994,
   "generos": [
@@ -12,18 +16,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "New 3D Golf Simulation - Waialae no Kiseki (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1131,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "39c60bd563bc31819d563862e771e9e8",
-  "_ssMd5_caixa3d": "d67d5b289a7c11400ac728d6daa76428"
+  "_ssMd5_caixa3d": "d67d5b289a7c11400ac728d6daa76428",
+  "_ssMd5_capa": "aa63fcb21b3c9101595f51b328c76061",
+  "_ssMd5_logo": "a32e0e91d7cc6e928ddfd6351e4bb0e9",
+  "_ssMd5_previa": "ad9e5ac8f85e5027fd4244cb0b99f41e",
+  "_ssMd5_banner": "5bda12c4d628e58e0f504d2672bc4890"
 }

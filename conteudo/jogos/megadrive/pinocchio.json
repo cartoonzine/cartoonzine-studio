@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pinocchio%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pinocchio%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pinocchio--capa-de0c8f.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/b1211abafb24dcd0eea6ef6e8f4790a6.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/3e22101dc25625f4c82a984ce2dd0353.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pinocchio--capa-faa0e4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pinocchio--banner-216e42.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pinocchio--logo-26e751.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pinocchio--previa-2e592a.png",
   "descricao": "AJUDE PINÓQUIO A SE TORNAR UM MENINO DE VERDADE!\r\nCriado por Gepeto, Pinóquio foi trazido à vida pela magia da Fada Azul. Junte-se ao menino de madeira e seu inseparável amigo - o Grilo Falante - embarcando numa inesquecível aventura. Ajude-o a aprender as vantagens de falar sempre a verdade. Apenas sua coragem e seu desejo de se tornar um garoto de verdade poderão tornar seu sonho realidade.\r\n\r\n- Manobre uma montanha russa com percursos perigosíssimos na Ilha dos Prazeres.\r\n- Pule de balão em balão para conseguir escapar de seus inimigos.\r\n- Resgate Gepeto da barriga de uma baleia gigantesca.\r\n- Desbrave os mares para trazer seus amigos de volta sãos e salvos.",
   "ano": 1995,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Pinocchio (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 189,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "de0c8f88915c1ce23d10941c80152da0",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "faa0e456d72cc5756d64386ea77d5011",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "4d41f9032f5aaf0c87806595e2e7f67d",
-  "_ssMd5_caixa3d": "c63ccffa640566a40aa6b23df799b038"
+  "_ssMd5_caixa3d": "c63ccffa640566a40aa6b23df799b038",
+  "_ssMd5_logo": "26e75110ec3cb9f53e5bf5d58e62effe",
+  "_ssMd5_banner": "216e42faf6e59ab1b454e39987ea1ad6",
+  "_ssMd5_previa": "2e592aef41a551a025a17bc00ad25168",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pinocchio--cartucho-us-bf772d.png"
+  },
+  "_ssMd5_cartucho_us": "bf772d11267aef61d4780fc12f28f052",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pinocchio--caixa3d-us-a44582.png"
+  },
+  "_ssMd5_caixa3d_us": "a445827f3d6fdac0d5736b1aed89783c"
 }

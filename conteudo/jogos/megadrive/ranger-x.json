@@ -6,8 +6,9 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ranger%20X%20(US).md"
   ],
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--ranger-x--capa-f52f7b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/daef4108aa4d503e5236ca711dfc182c.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/020fb369eaa0a6d8be9cbb9f8d52410f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ranger-x--banner-0c281d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--ranger-x--logo-4d269d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ranger-x--previa-e14824.png",
   "descricao": "O Ranger X foi lançado bem tarde na vida do megadrive. Vindo de um desenvolvedor desconhecido, foi lançado com pouca propaganda, mas se tornou uma das melhores demonstrações do que o genesis/megadrive é capaz de fazer. O jogo é um shooter de rolagem lateral. Você controla um grande mech (robô). Apesar de controlar apenas o mech principal, o jogador pode atirar tanto para frente quanto para trás usando diferentes botões. O mech também pode usar seu pacote de foguetes para impulsionar o solo e pairar por um tempo curto. Os níveis não são necessariamente da esquerda para a direita (embora na maior parte, eles são) e o jogo é uma mistura interessante de jogo de plataforma e shoot-em-up.",
   "ano": 1993,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Ranger X (US) (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 227,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
   "_ssMd5_capa": "f52f7b7fd2ab119b75ec46b0a390743d",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "805c63bd8d273cb9a674f0b9916c607a",
-  "_ssMd5_caixa3d": "227b24728da787325ea7e34bf24bc27f"
+  "_ssMd5_caixa3d": "227b24728da787325ea7e34bf24bc27f",
+  "_ssMd5_logo": "4d269d95f5e485f3fdf0ba3f3b4badca",
+  "_ssMd5_banner": "0c281dbaab61b927c68a19c4f16ded66",
+  "_ssMd5_previa": "e148244017d43b317e1a029871348328",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--ranger-x--cartucho-eu-da9cd0.png"
+  },
+  "_ssMd5_cartucho_eu": "da9cd0f25f82a34306810c089b6e4d4c",
+  "_caixas3d": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--ranger-x--caixa3d-eu-37be05.png"
+  },
+  "_ssMd5_caixa3d_eu": "37be05b3272e2d8ad211b1600bce1a7b"
 }

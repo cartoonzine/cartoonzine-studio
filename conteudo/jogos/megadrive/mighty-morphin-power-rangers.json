@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mighty%20Morphin%20Power%20Rangers%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mighty%20Morphin%20Power%20Rangers%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mighty-morphin-power-rangers--capa-0b732f.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/21d0b8282307c94ca527bddbe04b5168.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/de8a3ed278e460fbf67355f99a6a865f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mighty-morphin-power-rangers--capa-f783de.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mighty-morphin-power-rangers--banner-feb3e7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mighty-morphin-power-rangers--logo-85cec6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mighty-morphin-power-rangers--previa-18077d.png",
   "descricao": "Se você é daqueles que ficam grudados na tela da TV assistindo aos filmes dos Power Rangers, não perca tempo. Chegou a sua chance de se juntar a esse grupo de super-heróis em sua luta contra a terrível Rita Repulsa. Prove que você também é capaz de se tornar um Power Ranger. Ou, se não tiver coragem suficiente, continue apenas assistindo a toda esta aventura. A escolha é sua!\n\n- Enfrente inimigos ferozes preparados para destruí-lo. Você terá que passar pelo Ranger Verde e pelo mortífero DRAGONZORD para salvar o Planeta Terra.\n- Escolha o seu Power Ranger favorito: o Vermelho, o Preto, o Azul, o Rosa ou o Amarelo.\n- Lute e pense como um Power Ranger para conseguir sobreviver.\n- Se preferir desafie seus amigos e descubra quem é o melhor Power Ranger.",
   "ano": 1994,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "Mighty Morphin Power Rangers (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 123,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "0b732f09b538d37621562a17cdf60757",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "f783deba00f062d9d5ddc2fab580bcf9",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "3141f901517cb080605f4573762f0b8c",
-  "_ssMd5_caixa3d": "a7b89073e2d5bb0b50f1207f3517283b"
+  "_ssMd5_caixa3d": "a7b89073e2d5bb0b50f1207f3517283b",
+  "_ssMd5_logo": "85cec68ab1d83b03b8aecc6b90abfa84",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mighty-morphin-power-rangers--cartucho-us-2a65ae.png"
+  },
+  "_ssMd5_cartucho_us": "2a65ae117685036739c6fc6a0eebea15",
+  "_ssMd5_previa": "18077d33b1ba127e93f0614eca1056a3",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mighty-morphin-power-rangers--caixa3d-us-b4c8cc.png"
+  },
+  "_ssMd5_caixa3d_us": "b4c8cc6e2f70b4bc06e0bc3e79905120",
+  "_ssMd5_banner": "feb3e7b3885dee618f29c7a52e212c52"
 }

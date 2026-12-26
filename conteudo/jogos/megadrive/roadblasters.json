@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/RoadBlasters%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/RoadBlasters%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--roadblasters--capa-667f6c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/98dad8d267920635fc39a486ecb3c6d0.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/af4c3de9272a80f660d076a204e88c43.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--roadblasters--capa-fac67f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--roadblasters--banner-9524b3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--roadblasters--logo-617193.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--roadblasters--previa-5e2d7d.png",
   "descricao": "Vindo diretamente dos arcades, RoadBlasters coloca o jogador em uma sociedade sem lei. Você deve pilotar um super carro equipado com metralhadoras e precisa se proteger dos inimigos mandando bala em todos os carros. A aceleração é automática e é preciso apenas se preocupar com as curvas e com a gasolina. O jogo envolve ultrapassar 50 checkpoints, que garantirão mais combustíveis. A cada explosão do seu carro, um pouco de combustível será perdido, dificultando a sua missão.",
   "ano": 1991,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "RoadBlasters (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 607,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "667f6c57a55c0db941aa64f1841c3671",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "fac67feeac31bab1cdb4ce1311eb33a4",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "f2f4e6663204b4fe6e3e7a0ac1f7bd1b",
-  "_ssMd5_caixa3d": "bb6f3225b1dd3f54006e9ab1af36a802"
+  "_ssMd5_caixa3d": "bb6f3225b1dd3f54006e9ab1af36a802",
+  "_ssMd5_logo": "61719331ad896380f6b9ad8501b210ef",
+  "_ssMd5_banner": "9524b353d523a515f11828e58cf89bc0",
+  "_ssMd5_previa": "5e2d7dfb87165aed56d94c10e20433e8",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--roadblasters--cartucho-us-c63964.png"
+  },
+  "_ssMd5_cartucho_us": "c63964d88bbdc7e28d25cc8d45807426",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--roadblasters--caixa3d-us-7295c6.png"
+  },
+  "_ssMd5_caixa3d_us": "7295c6273260a73e4a6e6d6d0f33d811"
 }

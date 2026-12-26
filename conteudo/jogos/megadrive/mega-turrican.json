@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Turrican%20(US%20-%20EU)%20(Virtual%20Console).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Turrican%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mega-turrican--capa-dda835.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/c36214df5bdf67eaf55e6620f468b0ec.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/5458ddfd38e3d8bd01d4db5519a004ec.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-turrican--capa-8bdde4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-turrican--banner-04c87e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-turrican--logo-de61bd.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-turrican--previa-85269a.png",
   "descricao": "O vilão &quot;The Machine&quot;, metade máquina e metade homem, reaparece após um longo período de inatividade. Sedento pelo caos, ele destrói dezenas de planetas e escraviza centenas de pessaos.\r\nBrian McGuire mal pode acreditar nas notícias. Anos atrás, ele venceu The Machine e foi o único sobrevivente de uma luta que custou a vida de todos os seus companheiros da espaçonave Avalon 1. Agora, ao receber um desesperado pedido de socorro de uma jovem que vê seu planeta ser tomado por The Machine. Bren parte mais uma vez para combater o vilão.\r\nVestindo o traje bélico Turrican, o jogador terá que sobreviver às adversidades de cinco mundos diferentes, cada um com três áreas. Todos os mundos apresentam gráficos detalhados e encontros eletrizantes com chefes. A ação é intensa o tempo inteiro, com muitos inimigos, tiros e explosões. Em uma certa área, o jogador mergulha na água e continua avançando e atirando mesmo submerso, chegando inclusive a enfrentar o chefe debaixo d'água.\r\nVencer tantos desafios seria impossível sem um bom arsenal. Bren conta com três tipos diferentes de tiro e com um gancho especial que pode ser lançado contra elementos do cenário para que o herói se balance e atinja plataformas distantes. Ele também pode se transformar em uma esfera e rolar pelo chão soltando explosivos.\r\nEmbora tenha sido criado para o Mega Drive, Mega Turrican custou a encontrar uma publisher interessada em distribuí-lo. O jogo acabou sendo portado para os computadores Amiga primeiro, onde recebeu o título de Turrican 3: Payment Day. Só depois que a versão de Amiga foi lançada, a Data East se prontificou a distribuir o jogo para Mega Drive.\r\nEmbalado por uma excelente trilha sonora (o que já é tradição na franquia), Mega Turrican é um dos jogos de ação mais intensos e gratificantes do Mega Drive.",
   "ano": 1994,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Mega Turrican (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 231,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_capa": "dda83510dc5d0e51ae7f38eefb311948",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_capa": "8bdde4ee76244f29bf8a46503c7acf5c",
   "_ssMd5_cartucho": "a31ce031654bc66c43dc5b482c71389e",
-  "_ssMd5_caixa3d": "04d68a67ce1917ab87c9301210727c9a"
+  "_ssMd5_caixa3d": "04d68a67ce1917ab87c9301210727c9a",
+  "_ssMd5_logo": "de61bd5542431d6d9a94aa30700a4d63",
+  "_ssMd5_previa": "85269a98c040e381501a223bc6f765c2",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-turrican--caixa3d-us-6707fe.png"
+  },
+  "_ssMd5_caixa3d_us": "6707feb6426c3ed6944fdc1363453496",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-turrican--cartucho-us-49a0a2.png"
+  },
+  "_ssMd5_cartucho_us": "49a0a2db9905355583d44248f6f08248",
+  "_ssMd5_banner": "04c87e0263377a058c27745b4aa7e9e3"
 }

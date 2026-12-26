@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Raiden%20Trad%20(JP%20-%20US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--raiden-trad--capa-7aed37.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/d4876889b3cda3d24e5b7cd6ccfb93f1.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/e4975f4a4b48593bae064581a28005b5.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--raiden-trad--capa-9108b8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--raiden-trad--banner-c0c694.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--raiden-trad--logo-c93212.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--raiden-trad--previa-633c29.png",
   "descricao": "Estamos no ano de 2029. O mundo é atacado por estranhos seres de outro planeta que ameaçam acabar com a raça humana.\nAssustados, os diversos países resolver unir suas forças para tentar deter os inimigos. Os melhores cientistas mergulham em pesquisas e analisam os destroços dos aviões inimigos que foram atacados. O resultado é a criação de una incrível nave bombardeira com poderes jamais vistos ou imaginados!\n\nEntretanto, somente uma pessoa conseguirá pilotar uma nave tão potente e sofisticada: VOCÊ! Ela está pronta para decolar então, coloque os seus nervos no lugar e enfrente este grande desafio, pois o mundo agora depende de RAIDEN TRAD!",
   "ano": 1993,
   "generos": [
@@ -19,16 +20,19 @@
   "_romArquivo": "Raiden Trad (JP - US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 587,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_capa": "7aed375b04b713153922909aa0161908",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_capa": "9108b89f5e5767bd871bd03bbee256b4",
   "_ssMd5_cartucho": "8dc2a6331425b39995493e1017f1dc32",
-  "_ssMd5_caixa3d": "d955c56edea54901c0cc707d3c2fb85c"
+  "_ssMd5_caixa3d": "d955c56edea54901c0cc707d3c2fb85c",
+  "_ssMd5_logo": "c93212685a0c75a95d6f28182f6cbf59",
+  "_ssMd5_previa": "633c2957ab4324a41595e2aead39c5c6",
+  "_ssMd5_banner": "c0c6940ad4cf2d036dfa97446d0bb7b4"
 }

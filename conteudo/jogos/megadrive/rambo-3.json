@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rambo%203%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Rambo%203%20(US%20-%20EU%20-%20KR)%20(Rev-A).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rambo-iii--capa-2076cf.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/40a714d9a14f5b477a247edde975e727.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/d1f79aa0b0da3a72f530e67e2cf8d2ce.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rambo-iii--capa-1ab689.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--rambo-iii--banner-720c9d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rambo-iii--logo-08e174.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--rambo-iii--previa-3ac10c.png",
   "descricao": "Rambo está de volta! De arco e flecha na mão e a metralhadora pronta para atirar, em mais uma missão alucinante!\nDesta vez ele deve salvar seu velho amigo Coronel Trautman. O exército inimigo capturou-o para conseguir obter informações secretas, e durante o interrogatório colocaram tropas, tanques e helicópteros para anular qualquer possibilidade de salvamento.\n\nRambo deve esconder-se enquanto ataca os inimigos. Se ele for descoberto terá de usar sua metralhadora e bomba relógio, para mandar todos para o espaço. Ele também está armado com sua metralhadora explosiva, que pode destruir um tanque com um só tiro.\n\nConseguirá Rambo transpor o labirinto da prisão antes da primeira bomba explodir? Poderá ele destruir o arsenal inimigo antes de uma granada de mão colocá-lo fora do caminho? Será ele capaz de vencer o maligno helicóptero Hind num dificílimo combate homem-máquina?\n\nSão 6 campos de batalha diferentes, e Rambo não medirá esforços para salvar seu amigo. Nada poderá detê-lo.",
   "ano": 1989,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Rambo 3 (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 145,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "2076cf5e7e2e36e369f98d7fa50591ad",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "1ab689045d327187bf6547a0c81b6312",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "85b37db064b17cd1bcab2859c1d54c49",
-  "_ssMd5_caixa3d": "828cf54ecbe97f2afb05512c50768083"
+  "_ssMd5_caixa3d": "828cf54ecbe97f2afb05512c50768083",
+  "_ssMd5_logo": "08e17427b3f2b53ba2e83fc315352847",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--rambo-iii--cartucho-us-0029c9.png"
+  },
+  "_ssMd5_cartucho_us": "0029c9c50db035c437f33c2d3f8c3d44",
+  "_ssMd5_previa": "3ac10ca41700a3d44be2874ef67a03c8",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--rambo-iii--caixa3d-us-29c5b9.png"
+  },
+  "_ssMd5_caixa3d_us": "29c5b94daf178e5cc114a541403e12c6",
+  "_ssMd5_banner": "720c9d36e77fa618861ae78a4906e742"
 }

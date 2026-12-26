@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pyramid%20Magic%20Special%20(JP)%20(SegaNet).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/7245a1f47c93f5e86b5455ab1584f262.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/562349ff823569877f0937b1bfc481ec.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pyramid-magic-special--capa-a880ec.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pyramid-magic-special--banner-a6bf3d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pyramid-magic-special--logo-c09675.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pyramid-magic-special--previa-23291a.png",
   "descricao": "Pyramid Magic Special é um jogo de plataforma e quebra-cabeça para o Sega Mega Drive, lançado exclusivamente no Japão através do serviço Sega Game Toshokan.\n\nQuer mais Pyramid Magic? Pyramid Magic Special evita a história bastante fina da série e simplesmente oferece mais quebra-cabeças para resolver. Como sempre, o jogador é escalado como um explorador em busca de um tesouro escondido, que deve passar por cada sala, coletando todas as chaves, sem se prender ou se esmagar no processo. Esta versão oferece outros 35 quebra-cabeças para resolver. Esses novos quebra-cabeças são excepcionalmente desafiadores, projetados para aqueles que acharam os outros títulos muito fáceis, e o jogador recebe até três passes em vez dos dois habituais.",
   "ano": 1991,
   "generos": [
@@ -13,17 +15,22 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Pyramid Magic Special (JP) (SegaNet).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1166,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "634062743037cb50fff8326eaf5f6808"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "634062743037cb50fff8326eaf5f6808",
+  "_ssMd5_logo": "c09675fbe582c2c08309e5cdbe36dd26",
+  "_ssMd5_capa": "a880ec1683f92f4805d7ad9c03dfbae2",
+  "_ssMd5_banner": "a6bf3d7dccda14bb8865bccf29d089da",
+  "_ssMd5_previa": "23291a7b412adf5ac936850168775f38"
 }

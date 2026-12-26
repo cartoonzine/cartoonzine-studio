@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sansan%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sansan--capa-c1c64b.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sansan--logo-325120.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sansan--previa-feed94.png",
   "descricao": "Sansan é um serviço online que permite que as pessoas que vivem no Japão joguem o abstrato jogo de estratégia Go com outros assinantes pela Internet em um PC com Windows. No entanto, no seu lançamento em 1994, uma versão para o Sega Mega Drive também foi disponibilizada. Esta versão do jogo permite que os jogadores que possuem um Sega Mega Modem se conectem em uma linha de 33.3kbps ou ISDN para jogar com outros membros que possuam um ID Sansan. No entanto, a partir de 2011, não há servidores Sansan compatíveis com o Mega Drive. Uma versão local de dois jogadores do jogo também está incluída para jogar.\r\n\r\nPor alguma razão, a versão de Mega Drive não durou muito tempo - é um dos jogos mais raros e mais procurados do Mega Drive; O arquivo oficial da SEGA do Japão não o lista (apesar da Sansan Co., Ltd. ter o código T-147 da T-series) e uma ROM não foi lançada até fevereiro de 2011. A versão para PC do Windows do serviço continua até hoje.",
   "ano": 1994,
   "generos": [
@@ -15,15 +18,18 @@
   "_romArquivo": "Sansan (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 18425,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
   "_ssMd5_cartucho": "257523cfdcc3062af081cc15ff4eaecd",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "5bf0c3e0cfe2e33951e25bdabe9e3144"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "5bf0c3e0cfe2e33951e25bdabe9e3144",
+  "_ssMd5_logo": "32512038232aaaf037b1f77a8ad8d043",
+  "_ssMd5_capa": "c1c64b8d9dadae02964e4b5ad97551cb",
+  "_ssMd5_previa": "feed94d748764e1a9ea9900c3f261bd1"
 }

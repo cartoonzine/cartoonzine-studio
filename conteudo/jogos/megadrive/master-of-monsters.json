@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Master%20of%20Monsters%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Master%20of%20Monsters%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--master-of-monsters--capa-a9150b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/73c4c72ff493676848b5488d1cbe234b.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/bc6e732eff91ce310cc339f25490b771.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--master-of-monsters--capa-fa7886.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--master-of-monsters--banner-ad4463.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--master-of-monsters--logo-602216.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--master-of-monsters--previa-2d0f87.png",
   "descricao": "O mestre dos feiticeiros faleceu, dando início a uma disputa pelo poder. Cinco feiticeiros lutam para dominar as terras que ele deixou, invocando monstros incrivelmente poderosos em uma batalha que vai entrar para a história.\nNeste jogo de estratégia por turnos, os feiticeiros devem mover suas tropas monstruosas em um mapa dividido em hexágonos. Cada feiticeiro pode utilizar feitiços e criaturas diferentes e cada criatura tem suas particularidades. Os lagartos, por exemplo, movem-se melhor sobre a água. É importante conquistar torres no mapa para aumentar a quantidade de monstros que você pode invocar.",
   "ano": 1991,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "Master of Monsters (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 580,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "a9150b9752ab140a8b17d6b158ac0254",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "fa78865653d9f5bd5d395d116f2691bc",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "313039df0d439814808623346eb33f6d",
-  "_ssMd5_caixa3d": "ac42a31f14f04ebbab448f098f6719ff"
+  "_ssMd5_caixa3d": "ac42a31f14f04ebbab448f098f6719ff",
+  "_ssMd5_logo": "602216a1d86221aa1f343924d334fd9f",
+  "_ssMd5_banner": "ad4463cdd99eb12a491e9e1bd7c5f934",
+  "_ssMd5_previa": "2d0f87e59d28ba5377a17e110984ee8b",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--master-of-monsters--cartucho-us-518161.png"
+  },
+  "_ssMd5_cartucho_us": "5181617d564b9d5d48858dff20d6e9d4",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--master-of-monsters--caixa3d-us-65f238.png"
+  },
+  "_ssMd5_caixa3d_us": "65f23801dd6dd26e5a77d6f4b17c9717"
 }

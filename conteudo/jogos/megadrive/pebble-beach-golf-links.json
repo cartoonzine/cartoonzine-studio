@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pebble%20Beach%20Golf%20Links%20(US)%20(Rev-A)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pebble%20Beach%20Golf%20Links%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pebble-beach-golf-links--capa-96927a.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/4c03ca5c4fff62a145fd13ee5dca3a0f.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/a3cf6b51ac04a41f0875755cca6fdc5e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pebble-beach-golf-links--capa-7e5313.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pebble-beach-golf-links--banner-819979.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pebble-beach-golf-links--logo-c9d896.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pebble-beach-golf-links--previa-e497c1.png",
   "descricao": "O histórico circuito de Pebble Beach localizado na Califórnia teve sua representação digital para estrelar nos video games. O campo foi o palco do US Open de 1992 e traz um cenário perfeito para praticar o cadenciado jogo de golfe. O jogo vem com uma bateria especial que salva seus progressos durante a partida, descartando o uso dos temíveis passwords. A jogabilidade oferece todas as movimentações clássicas do esporte, com direito a uma ajudinha do seu parceiro Caddy.",
   "ano": 1994,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Pebble Beach Golf Links (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1130,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_capa": "96927aafcff289e29ca318da91c2422a",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_capa": "7e5313612e27577ffd6eee2fee5bb87e",
   "_ssMd5_cartucho": "60a15843b84087d17318502561ad9926",
-  "_ssMd5_caixa3d": "7aafc5e559dbb77d59be54a391a61055"
+  "_ssMd5_caixa3d": "7aafc5e559dbb77d59be54a391a61055",
+  "_ssMd5_logo": "c9d896d0a02c0a40147915e04f551825",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_ssMd5_banner": "8199794672090ccb2fd9325519fb121e",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pebble-beach-golf-links--cartucho-us-f0d7f0.png"
+  },
+  "_ssMd5_cartucho_us": "f0d7f0b30e0d025a974188dbd3dd78b8",
+  "_ssMd5_previa": "e497c17ca9f979acf655359473668d41",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pebble-beach-golf-links--caixa3d-us-ee5650.png"
+  },
+  "_ssMd5_caixa3d_us": "ee565083d29613c136538d1af289c36c"
 }

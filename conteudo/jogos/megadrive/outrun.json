@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/OutRun%20(US%20-%20EU)%20(Sega%20Smash%20Pack).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/OutRun%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrun--capa-0045b0.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/4d7e0d72898ae7ea3593eb5ebf20c744.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/59be87529097e488e3b631d6a4c62bc7.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrun--capa-fe592b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrun--banner-fb7b18.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrun--logo-35542e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrun--previa-99f16b.png",
   "descricao": "Pise fundo no acelerador, aumente o volume do rádio e largue para esta emocionante corrida! Seu carro é vermelho e envenenado e quem está ao seu lado é aquela gatinha que você sempre sonhou levar para dar um passeio! Você vai percorrer lugares incríveis, como praias e montanhas, mas não se deixe hipnotizar pela beleza das paisagens! Uma vez que vence quem chegar primeiro, procure elaborar os melhores trajetos. E se a velocidade for tanta que você não conseguir fazer a curva, mantenha os pulsos firmes e vá mais devagar. Out Run não é somente um teste para ver quem dirige mais rápido. É muito mais! É um teste para ver quem possui a melhor estratégia, quem melhor sabe a hora de reduzir e acelerar!",
   "ano": 1991,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "OutRun (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 162,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "0045b09571b9d028d90d739d7f957c93",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "fe592b56453cb0468c80b3461912fde9",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "44d96dc1bc48e89dfef6ae216619dcb1",
-  "_ssMd5_caixa3d": "9bddcaa8a7018b52846b26dbb2071b2b"
+  "_ssMd5_caixa3d": "9bddcaa8a7018b52846b26dbb2071b2b",
+  "_ssMd5_logo": "35542e60d6b3134e3c82fc369d009be0",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_ssMd5_previa": "99f16b4270908ab67906ffd6911254b2",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrun--caixa3d-us-f375df.png"
+  },
+  "_ssMd5_caixa3d_us": "f375df7e5ed453be8c7693376d0bea35",
+  "_ssMd5_banner": "fb7b182a9b3813570699342fa61cf6a5",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrun--cartucho-us-c65dfb.png"
+  },
+  "_ssMd5_cartucho_us": "c65dfb6dd2887b0cd683959cc1846042"
 }

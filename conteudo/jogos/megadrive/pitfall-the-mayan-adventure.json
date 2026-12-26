@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pitfall%20-%20The%20Mayan%20Adventure%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pitfall%20-%20The%20Mayan%20Adventure%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pitfall-the-mayan-adventure--capa-b47169.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/e3c586bec59ecb0430e34fb6bc37fb8d.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/36e425d506a15b14cec0d71abfb2ac44.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pitfall-the-mayan-adventure--capa-5a799f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pitfall-the-mayan-adventure--banner-326add.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pitfall-the-mayan-adventure--logo-b6fd17.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pitfall-the-mayan-adventure--previa-876a94.png",
   "descricao": "Harry Jr. Fui capturado pelo espírito de um guerreiro Maia diabólico. Preciso de ajuda o mais rápido possível! Continue a jornada como planejado anteriormente, através de florestas tropicais e minas abandonadas, passando por cachoeiras e ruínas. Cuidado... o império Maia está protegido por armadilhas e inimigos mortais. Pense rápido e mova-se ainda mais rápido. Apresse-se !!! Meu tempo está se esgotan.... Pitfall Harry\r\n\r\nBalance nos cipós, dê uma volta num carro de uma mina abandonada enquanto você se aventura por cinco mundos de muita ação. Escondida neste jogo está a versão original completa de Pitfall. Fique esperto com os sinistros gárgulas, com os crocodilos mortais, esqueletos fantasmas e armadilhas letais.",
   "ano": 1994,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Pitfall - The Mayan Adventure (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 249,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "b471691618356839b49b8a352e913029",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "5a799f4e0238dce3a239a3f0d9927b60",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "6eaac10ad466f5ffdf175f06892350e4",
-  "_ssMd5_caixa3d": "ff9b341b5333551bb5629bec45ab93eb"
+  "_ssMd5_caixa3d": "ff9b341b5333551bb5629bec45ab93eb",
+  "_ssMd5_logo": "b6fd176bf89fda485e8d6c60b4c13bb9",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_ssMd5_previa": "876a94ac162cef3cf5b1cc5db931694b",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pitfall-the-mayan-adventure--cartucho-us-56db20.png"
+  },
+  "_ssMd5_cartucho_us": "56db204fa95e6cbf9c3f8b6c4594980d",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pitfall-the-mayan-adventure--caixa3d-us-c92262.png"
+  },
+  "_ssMd5_caixa3d_us": "c92262d7f5c8951d1c1b762f35cb3993",
+  "_ssMd5_banner": "326add97f722795250e032cec91b9e98"
 }

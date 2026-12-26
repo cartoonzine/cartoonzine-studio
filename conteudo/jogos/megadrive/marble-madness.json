@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marble%20Madness%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marble%20Madness%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--marble-madness--capa-7bf0ba.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/af014918c07f6d322fd757f24de6858a.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/71a58e8cb75904f24cde464161c3e766.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marble-madness--capa-e890a8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marble-madness--banner-f27ed6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marble-madness--logo-06c2f3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marble-madness--previa-938d81.png",
   "descricao": "Um port do jogo de arcade. A idéia é enganosamente simples: Guie uma bola de gude por um caminho sem atingir nenhum obstáculo ou desviar do curso. O jogo é visto de uma perspectiva isométrica, o que torna mais difícil manter o foco na direção que a bola deve seguir. Há corredores apertados para seguir e inimigos para evitar. Existe um modo de 2 jogadores no qual os jogadores devem correr até o final; do contrário, você está correndo contra o relógio.",
   "ano": 1991,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Marble Madness (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 428,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "7bf0ba1edeac8912284d8098c0052780",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "e890a821dee36c0ad186d87970fb7a5b",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "6240400522eba23c64252f0f656621e7",
-  "_ssMd5_caixa3d": "ef8cfd9142b597c6131ace20e12f4a7e"
+  "_ssMd5_caixa3d": "ef8cfd9142b597c6131ace20e12f4a7e",
+  "_ssMd5_logo": "06c2f3f7b111932989b556c0d5caffe4",
+  "_ssMd5_banner": "f27ed6ca3b9fd304bd303b1051c2c4b8",
+  "_ssMd5_previa": "938d8162a3c5c9460acb7b23e5c939f6",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marble-madness--cartucho-us-206023.png"
+  },
+  "_ssMd5_cartucho_us": "2060233129abf622cfdbe1bcb35f2ccc",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marble-madness--caixa3d-us-ba987b.png"
+  },
+  "_ssMd5_caixa3d_us": "ba987b3adc48ac84318a392dfd08e81b"
 }

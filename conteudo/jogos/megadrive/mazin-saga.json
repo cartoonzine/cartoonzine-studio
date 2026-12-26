@@ -5,8 +5,9 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mazin%20Saga%20(JP%20-%20KR).md"
   ],
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mazin-saga-mutant-fighter--capa-66a2f2.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/038f67f2f9387537ac27877b23db7f9c.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/972bc654898c1dd7d37aa2609fabee79.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mazin-saga-mutant-fighter--banner-c6197a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mazin-saga-mutant-fighter--logo-362749.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mazin-saga-mutant-fighter--previa-ba2cca.png",
   "descricao": "A história se passa em 1999, onde uma Besta Biológica com o nome de Inferno Godkaiser reinou suprema sobre a Terra, depois que um holocausto nuclear e biológico desfigurou a maioria da população e formou um exército chamado Força da Máscara de Aço. Os sobreviventes fugiram para o subsolo e são constantemente atacados pela horda dessa Besta até que um dia um cientista chamado Kabuto cria um mech, o Mazinger-Z, que pode ser usado contra os monstros. É aqui que o jogador assume o controle do protagonista e pilota a ação na tentativa de recuperar a Terra. A jogabilidade é um jogo de hack-n-slash. Os inimigos consistem em animais mutantes, como cães e besouros, bem como os soldados da Besta Biológica, que podem variar de soldados regulares, lutadores femininos e até ninjas. Existem cinco níveis ao todo (Tóquio, Ásia, Europa, Nova York e Egito) divididos em três etapas com um mini-chefe e um chefe principal que o jogador deve derrotar para avançar para o próximo nível. Há também itens espalhados pelos níveis que darão ao jogador pontos extras, recargas de saúde, uma vida extra e até um breve período de invencibilidade.",
   "ano": 1993,
   "generos": [
@@ -19,16 +20,27 @@
   "_romArquivo": "Mazin Saga (AS).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 18405,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_capa": "66a2f23d9ff432e31e5855a3b609781e",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "093f68d1e9448832e122fe96729bd7d0",
-  "_ssMd5_caixa3d": "f0981f8c9cc021ec62bf5bbc5ff46c10"
+  "_ssMd5_caixa3d": "f0981f8c9cc021ec62bf5bbc5ff46c10",
+  "_ssMd5_logo": "362749f85144e8de7c9c810c165d40f2",
+  "_ssMd5_banner": "c6197adc17277d8da944e9247afe8343",
+  "_ssMd5_previa": "ba2ccaf9de0f47e7dda1c85c4f08f1ac",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mazin-saga-mutant-fighter--cartucho-jp-8b1728.png"
+  },
+  "_ssMd5_cartucho_jp": "8b172827a69409e8a054a813b4196925",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mazin-saga-mutant-fighter--caixa3d-jp-b37a85.png"
+  },
+  "_ssMd5_caixa3d_jp": "b37a8588fdf9662be0863dc5ab5a0c52"
 }

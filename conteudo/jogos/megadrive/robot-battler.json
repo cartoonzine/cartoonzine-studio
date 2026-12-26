@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Robot%20Battler%20(JP)%20(SegaNet).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/299c0e6b8590408f55aa58c14252f6a5.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/9e6317bf53d92822bd5c36dd5cfab5e7.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/26a22624501118d7e3fc0c11e948d63a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--robot-wreckage--capa-d2ade3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--robot-wreckage--banner-0925a7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--robot-wreckage--logo-ca96ad.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--robot-wreckage--previa-205877.png",
   "descricao": "Robot Battler é um simples jogo de simulação de ação para o Sega Mega Drive, lançado exclusivamente no Japão através do serviço Sega Game Toshokan, onde o jogador constrói um robô e o coloca contra o outro. Ao construir seu robô, o jogador deve primeiro distribuir pontos para cinco estatísticas diferentes, e então também pode comprar armas e partes do corpo. Quando a configuração estiver concluída, é hora de ir para a batalha.\r\n\r\nO jogador controla diretamente o robô em batalha, movendo-o pela arena e atacando com suas armas (se houver alguma equipada). O uso das armas esgotará a energia do robô, embora o contato direto entre os dois robôs danifique ambos, e seja um ataque viável se a energia for esgotada. Se o robô do jogador for vitorioso, pontos de atributos adicionais e dinheiro são ganhos, e o jogador passa para a próxima luta.",
   "ano": 1991,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Robot Battler (JP) (SegaNet).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1168,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
   "_ssMd5_cartucho": "332dccc95105e48c07ab1787e7b4c747",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "250bd677eb5c199e25d637a2d2d303fb"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "250bd677eb5c199e25d637a2d2d303fb",
+  "_ssMd5_capa": "d2ade355b07623e802e10dc034bf9d09",
+  "_ssMd5_logo": "ca96adb36028a42b50cc286732a932c0",
+  "_ssMd5_banner": "0925a7d4b76b580a0387594b74c68141",
+  "_ssMd5_previa": "205877a10b2f93a8f74d54367222cf5c"
 }

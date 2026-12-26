@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Outback%20Joey%20(US).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outback-joey--capa-030e51.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outback-joey--logo-4578a2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outback-joey--previa-cef0f6.png",
   "descricao": "Joey, um canguru, vive com sua família no norte da Austrália. Sua vida pacífica é interrompida pela invasão de um grupo de caçadores furtivos que levam vários membros de sua família, então Joey parte para uma viagem para trazê-los de volta. O Outback Joey é o único jogo lançado para o Treinador Pessoal de Batidas do Coração, um sistema de fitness baseado em Sega Genesis. Usando um sensor de pulso e pastilhas de controle de jogo montadas em uma bicicleta ergométrica, um ciclista de escadas, uma esteira ou uma máquina de esqui, os jogadores têm que se exercitar enquanto jogam um jogo de plataforma 2D de outra forma tradicional. O batimento cardíaco do jogador está diretamente ligado à velocidade do jogador no jogo, com um batimento cardíaco saudável permitindo que ele se mova mais rápido e um batimento cardíaco em repouso diminuindo sua velocidade para um slog. Os jogadores podem criar um perfil com seu nome, idade e sexo, e seus dados de saúde são rastreados persistentemente ao longo do tempo para permitir que eles acompanhem seu progresso.",
   "ano": 1993,
   "generos": [
@@ -14,15 +17,18 @@
   "_romArquivo": "Outback Joey (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 368040,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "8f3ecc08bd6a9c872598d8e4128bb119",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "9522e9b653dfebd3424c3e7ff672c2eb"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "9522e9b653dfebd3424c3e7ff672c2eb",
+  "_ssMd5_capa": "030e51ed201cd4bc58390535f789bce4",
+  "_ssMd5_logo": "4578a230706ee1385841e6790ea67f3d",
+  "_ssMd5_previa": "cef0f6352e4699a35cc0e3b31da4a202"
 }

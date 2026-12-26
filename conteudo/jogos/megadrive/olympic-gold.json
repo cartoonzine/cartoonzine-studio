@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Olympic%20Gold%20(JP%20-%20US%20-%20KR)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Olympic%20Gold%20(JP%20-%20US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--olympic-gold--capa-29b923.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/650c398bdddf916e77d6e7b7f7ff3804.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/cd57e5dad5fb29f6f4fab87acdba961c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--olympic-gold--capa-bec17c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--olympic-gold--banner-8a7aab.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--olympic-gold--logo-5c2bb2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--olympic-gold--previa-19a3d1.png",
   "descricao": "Bem-vindo à Olimpíada de Barcelona de 1992 !! Esta é a sua chance de sentir todas as emoções de participar do maior evento esportivo do planeta! Você precisará de muita força e garra para receber a honra máxima: uma medalha de ouro olímpica. Qual é a sua especialidade? 100 metros rasos, arremesso de martelo, arco-e-flecha, salto com vara, nado livre, saltos ornamentais ou 110 metros com barreiras? Para quem é bom em todas estas categorias, há a Olimpíada Completa. Mas as opções não param por aí: você também pode escolher uma Mini-Olimpíada com as modalidades que proferir ou uma sessão de treinos para se aperfeiçoar. Tudo em grande estilo, com cerimônia de abertura e encerramento, entrega de medalhas com direito a hino e tudo mais... Boa sorte, campeão !!",
   "ano": 1992,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Olympic Gold (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 300,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "29b923a3dee0df7e9634eec693ba3c75",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "bec17c9a52bea5aa47007e941e3d839e",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "b3384e8d3d6ee95a003a5c8080ce360d",
-  "_ssMd5_caixa3d": "9d42bca4ae2a6cef361fd2ef462a6d5f"
+  "_ssMd5_caixa3d": "9d42bca4ae2a6cef361fd2ef462a6d5f",
+  "_ssMd5_logo": "5c2bb214ea769efaf392c82fd40f3159",
+  "_ssMd5_banner": "8a7aab67e61e31ee7b0e14f32952cb66",
+  "_ssMd5_previa": "19a3d12473bebc553359febf55aa698d",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,jp",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--olympic-gold--cartucho-jp-c7865e.png"
+  },
+  "_ssMd5_cartucho_jp": "c7865efc9a245bc738c2037ab869d0b6",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--olympic-gold--caixa3d-jp-d89210.png"
+  },
+  "_ssMd5_caixa3d_jp": "d8921077c0c4507bdcf80e626602e15d"
 }

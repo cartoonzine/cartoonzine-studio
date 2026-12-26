@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Metal%20Fangs%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--metal-fangs--capa-cf7ad6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--metal-fangs--banner-9d0ec5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--metal-fangs--logo-a0f8ed.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--metal-fangs--previa-a0510a.png",
   "descricao": "Neste jogo de corrida futurista, você começa montando uma equipe com quatro pilotos, cada um com características específicas, e depois equipa os veículos com armas e acessórios adquiridos em uma loja. Quando a corrida começa, o piloto automático cuida de todas as curvas para você, embora seja possível usar o direcional para corrigir a rota e fechar outros carros. A ideia é que o jogador fique livre para atacar os adversários sem se preocupar em bater. A corrida em si é uma operação de gerenciamento, onde se está sempre alternando para outros carros da equipe para atacar ou defender-se.",
   "ano": 1993,
   "generos": [
@@ -11,18 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Metal Fangs (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 739,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "ab7012105a5a5a5adac0214837bf6033",
-  "_ssMd5_caixa3d": "3fdc679300ade17ba990d80f20ef05e3"
+  "_ssMd5_caixa3d": "3fdc679300ade17ba990d80f20ef05e3",
+  "_ssMd5_capa": "cf7ad699d07c09a25b54ecb19c48e9d3",
+  "_ssMd5_logo": "a0f8ed43d87d0dbd957f2f06fb71684a",
+  "_ssMd5_previa": "a0510a03fa34a10eaa12bf5364d68db1",
+  "_ssMd5_banner": "9d0ec5cd76c4a1a9158fe47b3bf81207"
 }

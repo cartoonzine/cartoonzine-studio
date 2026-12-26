@@ -3,7 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Real%20Bout%20-%20Fatal%20Fury%20Genesis%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/347e6fe061e7fa01aff215ad37716b4e.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--real-bout-fatal-fury-genesis--capa-5c34b1.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--real-bout-fatal-fury-genesis--logo-07f3bb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--real-bout-fatal-fury-genesis--previa-d565ed.png",
   "descricao": "Real Bout Fatal Fury Genesis é um port homebrew feito por fãs do clássico arcade de 1997 da SNK, Real Bout Fatal Fury Special. O jogo cabe em um enorme espaço de cartucho de 40 Megabits (5 Megabytes) para acomodar recursos de alta qualidade. Ele inclui os modos padrão Arcade, Survivor, Versus, Training (apresentando um estágio de grade único) e um modo Conquest. Devido aos limites de cartucho do Sega Genesis em comparação com as placas de arcade, algumas modificações foram feitas. O port de Genesis reduz a lista de 19 para 9 personagens principais (excluindo lutadores como Andy Bogard, Duck King e Tung Fu Rue). Ele inclui as versões EX de Terry, Joe, Mai e Blue Mary, ao lado da variante Omega de Wolfgang Krauser. Para manter as coisas inéditas, o desenvolvedor adicionou um estágio personalizado totalmente novo apresentando Hattori Hanzo da série Samurai Shodown da SNK. As lutas são restritas a um único plano 2D (removendo o sistema de saltos de cenário em múltiplos planos dos jogos originais).",
   "ano": 2024,
   "generos": [
@@ -14,14 +16,17 @@
   "_romArquivo": "Real Bout - Fatal Fury Genesis (WR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 539186,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "8a7220d815a02ff73f10458763530da4"
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssVideoEm": "2026-12-26",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "8a7220d815a02ff73f10458763530da4",
+  "_ssMd5_capa": "5c34b124124061074225b599e02cd516",
+  "_ssMd5_logo": "07f3bb4f6b3dbd93dd891230a971edd1",
+  "_ssMd5_previa": "d565edcc8c8f2657f66422a6a42c9526"
 }

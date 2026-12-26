@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/NHK%20Taiga%20Drama%20-%20Taiheiki%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nhk-taiga-drama-taiheiki--capa-ef5d96.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nhk-taiga-drama-taiheiki--logo-f3ca19.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nhk-taiga-drama-taiheiki--previa-88075f.png",
   "descricao": "NHK Taiga Drama é uma produção televisiva japonesa com atores reais criada pela emissora NHK e que aborda passagens históricas do Japão em formato de seriado semanal. Taiheiki - Crônica da Grande Paz -, envolve um período da história do Japão entre os anos de 1319 e 1367. O jogo de estratégia conta essas passagens e coloca o jogador junto aos líderes da Corte do Norte e do Imperador Go-Daigo pertencente à Corte do Sul. Você precisa conduzir a história a favor do seu povo, conseguindo aliados e conquistando territórios. Batalhas políticas e militares estarão esperando por você nessa aventura.",
   "ano": 1991,
   "generos": [
@@ -14,15 +17,18 @@
   "_romArquivo": "NHK Taiga Drama - Taiheiki (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 39839,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "ba6f13431d7c1e188c826693575032de",
-  "_ssMd5_caixa3d": "770b0f333f4fb28ea7787eb4d6ff15db"
+  "_ssMd5_caixa3d": "770b0f333f4fb28ea7787eb4d6ff15db",
+  "_ssMd5_capa": "ef5d960344f78967697fad9bd59e523b",
+  "_ssMd5_logo": "f3ca19977178a6ecff090655451953c6",
+  "_ssMd5_previa": "88075f038e186264b672c8373ed00a81"
 }

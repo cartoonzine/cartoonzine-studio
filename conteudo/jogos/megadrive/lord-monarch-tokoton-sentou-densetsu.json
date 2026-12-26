@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Lord%20Monarch%20-%20Tokoton%20Sentou%20Densetsu%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--lord-monarch-tokoton-sentou-densetsu--capa-6167dc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--lord-monarch-tokoton-sentou-densetsu--banner-461d5f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--lord-monarch-tokoton-sentou-densetsu--logo-a52d1b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--lord-monarch-tokoton-sentou-densetsu--previa-e7c181.png",
   "descricao": "Você é o príncipe Alfred, o filho do grande rei de Monarch. Desde que você tem sido um menino bastante fresco e preguiçoso, o rei decide fortalecê-lo enviando-o para a batalha. Você tem agora dezesseis anos e precisa provar que é digno de ser o príncipe de Monarch! Este é um jogo de guerra de estratégia. Você comanda um exército e pode realizar várias ações, como enviar tropas, fortalecer sua posição, aliar-se a outro governante, etc. Há limites de tempo para suas operações estratégicas durante as quais você terá que derrotar o inimigo. A versão do Genesis apresenta gráficos estilo anime, interface ligeiramente diferente e um enredo elaborado que estava ausente na versão original do SNES.",
   "ano": 1994,
   "generos": [
@@ -11,18 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Lord Monarch - Tokoton Sentou Densetsu (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1103,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "f184161e07606ce35467c0bd8a70f383",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "6b13d522489e912c8e6f70e28214216a"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "6b13d522489e912c8e6f70e28214216a",
+  "_ssMd5_capa": "6167dcb79d2183b676e7efead170ba1d",
+  "_ssMd5_logo": "a52d1b3a35dc1dd85dc56aaf46cfbb2a",
+  "_ssMd5_banner": "461d5f5ed2b70519de97da9d56478b98",
+  "_ssMd5_previa": "e7c181a29af5b8ebd889eca700f8c2fa"
 }

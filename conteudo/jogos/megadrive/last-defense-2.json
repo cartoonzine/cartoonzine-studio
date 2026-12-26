@@ -3,7 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Last%20Defense%202%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/847de688275ade51e4433abfb3931efd.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--last-defense-2--capa-0d63bf.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--last-defense-2--logo-c3aef2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--last-defense-2--previa-bcafbd.png",
   "ano": 2025,
   "generos": [
     "Shoot'em Up"
@@ -13,14 +15,17 @@
   "_romArquivo": "Last Defense 2 (WR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 564318,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "5aff8f1c081d18a1023dbf36509529be"
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssVideoEm": "2026-12-26",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "5aff8f1c081d18a1023dbf36509529be",
+  "_ssMd5_capa": "0d63bf8f94f295141f01cd372bdedffe",
+  "_ssMd5_logo": "c3aef235f7810770450f38b7e681ab5b",
+  "_ssMd5_previa": "bcafbd053092bedb52bee34ec9b8006e"
 }

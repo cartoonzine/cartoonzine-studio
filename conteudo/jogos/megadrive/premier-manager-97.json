@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Premier%20Manager%2097%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/81ebcb2af4268f632176ce5ca1c4c27f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--premier-manager-97--capa-a9d140.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--premier-manager-97--banner-7bf2f5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--premier-manager-97--logo-5883d5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--premier-manager-97--previa-b8e6bf.png",
   "descricao": "Atualização da temporada 95/96 do simulador de gerenciamento de times de futebol. Você terá à disposição mais de 1500 jogadores e terá como missão levar seu modesto time à liga principal inglesa. Essa versão traz cenas animadas para fazer o jogador se sentir dentro de campo, ou quase, afinal de contas sua missão será gerencial e não poderá entrar em campo para resolver os problemas.",
   "ano": 1997,
   "generos": [
@@ -13,18 +16,23 @@
   "versao": "Europa",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Premier Manager 97 (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1154,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "88851c985b6b6500e90e0af0f7c5fa56",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "5f4fe246754a0eddb5c9a355b4208b56"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "5f4fe246754a0eddb5c9a355b4208b56",
+  "_ssMd5_capa": "a9d1403e7453da4f9193b10b2f1be3ee",
+  "_ssMd5_logo": "5883d5df5759ae686a58842bc7aa7fcd",
+  "_ssMd5_banner": "7bf2f5098c82089313dc38a492978584",
+  "_ssMd5_previa": "b8e6bfc313b4177583a598eadf315112"
 }

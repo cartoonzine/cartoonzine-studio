@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Premier%20Manager%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/81ebcb2af4268f632176ce5ca1c4c27f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--premier-manager--capa-268646.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--premier-manager--banner-004e38.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--premier-manager--logo-5265b3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--premier-manager--previa-11e2d0.png",
   "descricao": "Para os amantes do futebol que sempre tiveram o sonho de gerir clubes em busca do estrelato, Premier Manager é o seu jogo. A missão do jogador é conduzir sua equipe ao longo das divisões da liga inglesa de futebol. O jogo conta com bateria especial para guardar os avanços e também traz uma completa de lista de jogadores e atributos da temporada 95/96 para você fazer as melhores escolhas.",
   "ano": 1995,
   "generos": [
@@ -13,18 +16,23 @@
   "versao": "Europa",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Premier Manager (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1153,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "e4b7b3833300f6096de5f77d2f4282d5",
-  "_ssMd5_caixa3d": "dd3fa8f05dcdb02f2d52f5c33d0adacc"
+  "_ssMd5_caixa3d": "dd3fa8f05dcdb02f2d52f5c33d0adacc",
+  "_ssMd5_logo": "5265b3255bdaa8f3aae96203e33662fb",
+  "_ssMd5_capa": "268646df44a3710f0c02b5e7260e198e",
+  "_ssMd5_previa": "11e2d04aa2a4192a28eaadfcaf59ba95",
+  "_ssMd5_banner": "004e38cc59c9599ba3a1f1e2695536f9"
 }

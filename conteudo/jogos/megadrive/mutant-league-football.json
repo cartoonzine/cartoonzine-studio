@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mutant%20League%20Football%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mutant%20League%20Football%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mutant-league-football--capa-4cb5e3.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/31c9eeef3aef03d31b13a9be85faab94.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/2a384b15e8016b260de6ef70a54dbd22.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mutant-league-football--capa-8e76eb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mutant-league-football--banner-987b2e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mutant-league-football--logo-c2622f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mutant-league-football--previa-0ae011.png",
   "descricao": "Futurista, guerra intergaláctica disfarçada de futebol americano, Mutant League Football foi um dos jogos de futebol mais exclusivos que já atingiu o mercado de jogos. É uma mistura única de esportes e ficção científica.\r\nEscolha entre dezesseis equipes, incluindo três equipes All-Star. Existem cinco níveis de dificuldade e o modo de jogo rápido e lento. Um modo de torneio aguarda aqueles que querem algo mais do que um jogo rápido contra o computador ou um amigo.\r\nExistem dezenas de campos diferentes para jogar, todos com suas próprias peculiaridades especiais. O Hellfield está cheio de minas e fogueiras para pôr fim a um corredor descuidado, enquanto The Pen é uma lâmina de gelo escorregadio.",
   "ano": 1993,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Mutant League Football (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 500,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "4cb5e317ae8c8fcfa8ea6e252ebceb47",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "8e76eb0cdffc2ec62cfef809303c49d9",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "d14c99eeb65907ced759d54d3d80d634",
-  "_ssMd5_caixa3d": "9b30a4eca28a2effdd023566d8a13743"
+  "_ssMd5_caixa3d": "9b30a4eca28a2effdd023566d8a13743",
+  "_ssMd5_logo": "c2622fbeb8337e7f0f8e681019988f2b",
+  "_ssMd5_banner": "987b2e978a174d8459c25c62975ddf5b",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_ssMd5_previa": "0ae011fd3d068e814590c002f1bf8c87",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mutant-league-football--caixa3d-us-bccdf1.png"
+  },
+  "_ssMd5_caixa3d_us": "bccdf142b58170159a2a0a82893b8b62",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mutant-league-football--cartucho-us-41fcee.png"
+  },
+  "_ssMd5_cartucho_us": "41fcee0f58d6b6d4a495fe008de6c373"
 }

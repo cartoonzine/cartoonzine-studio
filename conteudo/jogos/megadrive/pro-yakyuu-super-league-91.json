@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pro%20Yakyuu%20Super%20League%2091%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5f6b02d88ea6aa37bfd72ee1b554bf6f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pro-yakyuu-super-league-91--capa-ffad2e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pro-yakyuu-super-league-91--banner-3824ec.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pro-yakyuu-super-league-91--logo-2c1424.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pro-yakyuu-super-league-91--previa-08093c.png",
   "descricao": "Super League '91 é um jogo de simulação de beisebol e a continuação de Super League (também conhecido como Tommy Lasorda Baseball). O jogo é jogado da mesma maneira que seu predecessor, e inclui os modos de jogo Pennant Race, Open (Exhibition) e All Pro.\r\n\r\nAo contrário de seu predecessor, esta versão apresenta uma licença oficial da NPB e, portanto, inclui todas as 12 equipes das Ligas da Central e do Pacífico, completas com nomes de jogadores e estatísticas da temporada de 1991.\r\n\r\nUma versão retrabalhada do jogo que inclui comentários em áudio e equipes da MLB foi lançada internacionalmente como Sports Talk Baseball.",
   "ano": 1991,
   "generos": [
@@ -13,18 +16,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Pro Yakyuu Super League 91 (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1159,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
   "_ssMd5_cartucho": "b8a7f395b29840f17a3e01a8e3f0f625",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "c644f1d15783dee6d5bc8b0294f41f19"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "c644f1d15783dee6d5bc8b0294f41f19",
+  "_ssMd5_capa": "ffad2e6b5f4b149306552dd9875ec134",
+  "_ssMd5_logo": "2c142483e74c2ce45dd96bdfce463b7a",
+  "_ssMd5_banner": "3824ec05362fed9693836d17bee3e2d0",
+  "_ssMd5_previa": "08093c99f5386ddc3f684b5c4b59ebc0"
 }

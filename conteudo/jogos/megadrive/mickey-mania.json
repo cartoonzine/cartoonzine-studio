@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mickey%20Mania%20(EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mickey-mania-the-timeless-adventures-of-mickey-mouse--capa-495873.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/aecdc8f8d2f85f5fe32c15d6bef0a010.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f9b146a31e4930ef3a802cf05015ec81.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mickey-mania-the-timeless-adventures-of-mickey-mouse--capa-86678c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mickey-mania-the-timeless-adventures-of-mickey-mouse--banner-8930e2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mickey-mania-the-timeless-adventures-of-mickey-mouse--logo-cb8196.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mickey-mania-the-timeless-adventures-of-mickey-mouse--previa-bc0cc9.png",
   "descricao": "Embarque em uma aventura por seis desenhos clássicos de Mickey Mouse neste jogo criado para celebrar os 65 anos do personagem. Foi a primeira vez que desenhistas da Disney criaram as animações de Mickey para um jogo de video game.\r\nO jogo começa com &quot;O Vapor Willie&quot;, desenho de estreia do camundongo. Assim como o desenho, a fase é em preto e branco e os personagens seguem o estilo da época. As outras fases levam Mickey aos desenhos O Cientista Louco, Caçadores de Alces (com uma impressionante sequência em que os alces correm contra a tela), Os Fantasmas Solitários e O Príncipe e o Mendigo.",
   "ano": 1994,
   "generos": [
@@ -18,16 +19,19 @@
   "_romArquivo": "Mickey Mania (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 37,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_capa": "49587355b4809bcfe41df217c3303e13",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_capa": "86678c623110992dc029222a3cbd9f04",
   "_ssMd5_cartucho": "bea86e65d469a3214eadce1affed2a9b",
-  "_ssMd5_caixa3d": "acca3d495c039a3a02d235e7b784c2b8"
+  "_ssMd5_caixa3d": "acca3d495c039a3a02d235e7b784c2b8",
+  "_ssMd5_logo": "cb81964a15ef1126c02e4c286b20ebcd",
+  "_ssMd5_previa": "bc0cc9b548a8afb64b23091f2cb9c413",
+  "_ssMd5_banner": "8930e2a88b168c59a616a6d2100b70e0"
 }

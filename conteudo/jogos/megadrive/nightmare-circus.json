@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nightmare%20Circus%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/377b7d09ab705701859e446aac6ea511.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/4c49c0a6ec8d92e83abc3105dd5cc180.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/3a0826d5e5996730fa93b2c1484c0409.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nightmare-circus--capa-db4440.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nightmare-circus--banner-827a06.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nightmare-circus--logo-53b624.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nightmare-circus--previa-ec7f63.png",
   "descricao": "O maníaco Jester ressuscitou o Parque de diversões Del Diablo das chamas do inferno. Agora, aterrorizantes demônios rondam o parque espalhando medo e destruição onde antigamente existiam crianças e muita diversão.\r\nSomente Raven, um índio nativo com poderes místicos e telepáticos, pode derrotar Jester e seus seguidores neste parque de diversões. Bem diversão não é a palavra mais apropriada para definir este lugar...\r\n\r\n- Detone seus inimigos com mais de 100 movimentos: socos, chutes, combos e muitas magias.\r\n- 4 maneiras diferentes de jogar: participe da aventura sozinho, ou com um parceiro; controle Jester e sua legião do mal ou escolha um dos 18 lutadores e entre num torneio sangrento.",
   "ano": 1996,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Nightmare Circus (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1134,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "a24afb50e2f59cb5bcdcc41051a8bc16",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "23fd2d213a458d711de100a507022436"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "23fd2d213a458d711de100a507022436",
+  "_ssMd5_capa": "db4440da8f7e37f97a2a8e17f35d7a18",
+  "_ssMd5_logo": "53b624511089f391385a73c9d98cd2ec",
+  "_ssMd5_banner": "827a06f578ad2c0c1aecc2fefe1315a9",
+  "_ssMd5_previa": "ec7f63ef9b7d99348564482900f10343"
 }

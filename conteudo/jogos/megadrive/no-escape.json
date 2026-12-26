@@ -4,7 +4,8 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/No%20Escape%20(US).md"
   ],
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--no-escape--capa-df695c.png",
-  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--no-escape--previa-1e3d3f.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--no-escape--logo-fcbeb6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--no-escape--previa-24105a.png",
   "descricao": "O jogador precisa encarar uma perseguição frenética em meio a uma densa floresta cheia de perigos. Em No Escape, você encarna o personagem Robbins, que se encontra preso na colônia Absollon e está livre para &quot;passear&quot; pela ilha, mas nada de fugir dela. O jogo traz movimentos realistas por parte do protagonista, que precisa se pendurar em cipós, escalar montes de terra e, claro, fugir dos nativos nada receptivos à sua presença. A missão é lutar com as mãos e com a cabeça, porque o confronto direto não é recomendável. Com um mapa da saída, a sua grande missão é escapar deste inferno.",
   "ano": 1994,
   "generos": [
@@ -16,17 +17,18 @@
   "_romArquivo": "No Escape (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1135,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_capa": "df695cef66b6f87433ca3396fc4e1cf0",
-  "_ssMd5_previa": "1e3d3fe6dbf86172a03b936e6e38d55b",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_previa": "24105a120923136985c5ccd5070bb4ce",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "2de2e4c02a629aa534e6043ec338fe80",
-  "_ssMd5_caixa3d": "b3fd84f25d941b93d420288156472c77"
+  "_ssMd5_caixa3d": "b3fd84f25d941b93d420288156472c77",
+  "_ssMd5_logo": "fcbeb61e76b725dca70f60c2403c6be5"
 }

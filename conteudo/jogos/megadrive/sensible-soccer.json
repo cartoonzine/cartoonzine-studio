@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sensible%20Soccer%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/678024c5d218f4108ff701b0606071a6.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/eceb5067b02a08dd221f4503c7e9f64a.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/ee8c3d01a0cd20eb211478f55ab861e8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sensible-soccer-european-champions--capa-bd7c5e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sensible-soccer-european-champions--banner-3dbb97.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sensible-soccer-european-champions--logo-2cfdab.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sensible-soccer-european-champions--previa-2ec659.png",
   "descricao": "Nesse lançamento exclusivo nas regiões PAL, você poderá escolher defender o seu clube favorito (dentre quase 60 clubes europeus tradicionais disponíveis) para encarar os modos: amistoso, cup, league, euro superleague e UEFA Cup. Se optar pelas seleções, 40 delas do território europeu estarão à sua disposição para encarar os mesmos modos de jogo. A visão da partida é superior e coloca os jogadores bem pequenininhos na disputa da bola.",
   "ano": 1994,
   "generos": [
@@ -19,15 +20,19 @@
   "_romArquivo": "Sensible Soccer (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 511,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "8466f15fb1f310f8881adfda63582e62",
-  "_ssMd5_caixa3d": "51ec73e257005f138d962f4a2a4fcf07"
+  "_ssMd5_caixa3d": "51ec73e257005f138d962f4a2a4fcf07",
+  "_ssMd5_capa": "bd7c5edfbd05485df52f9c501904ceab",
+  "_ssMd5_logo": "2cfdab60e3df331f6d852e1d8e5736f1",
+  "_ssMd5_banner": "3dbb97631035311ea59c42c90b5a4a71",
+  "_ssMd5_previa": "2ec65942dd430efbc281f66c85753d3a"
 }

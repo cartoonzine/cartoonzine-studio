@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nobunaga%20no%20Yabou%20-%20Haouden%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d31a11e03728c31016232dcee05ebae3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nobunaga-no-yabou-haouden--capa-4dfaed.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nobunaga-no-yabou-haouden--banner-778659.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nobunaga-no-yabou-haouden--logo-e1a753.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nobunaga-no-yabou-haouden--previa-f2e90b.png",
   "descricao": "Diferentemente da primeira versão da série de estratégia com batalhas em tempo real inspiradas na época do shogun Oda Nobunaga, na qual os campos feudais e as províncias eram alvos da guerra, em Haouden iremos formar um exército para dominarmos os poderosos castelos dos senhores feudais japoneses. A batalha segue em turnos e desafia o jogador a planejar metodicamente seu exército para romper as fronteiras dos adversários. Até oito jogadores podem particpar alternadamente desta grande aventura pela história do Japão.",
   "ano": 1994,
   "generos": [
@@ -12,18 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 8,
+  "fundoImagem": "banner",
   "_romArquivo": "Nobunaga no Yabou - Haouden (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 120710,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "a953515b5682c1171ace6000a94ae0b4",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "b403c92105589cd6073bb9c69d317ef4"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "b403c92105589cd6073bb9c69d317ef4",
+  "_ssMd5_capa": "4dfaed42426093a7034d484605e86e20",
+  "_ssMd5_logo": "e1a7533d4e8dfc717a5f114fc0601630",
+  "_ssMd5_banner": "7786598924811c7fe92d832f17e9780e",
+  "_ssMd5_previa": "f2e90b535cca35ba43447d0b33de2ec1"
 }

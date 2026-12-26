@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pyramid%20Magic%202%20(JP)%20(SegaNet).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/7245a1f47c93f5e86b5455ab1584f262.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/562349ff823569877f0937b1bfc481ec.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pyramid-magic-2--capa-13743a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pyramid-magic-2--banner-5f1e1c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pyramid-magic-2--logo-99c483.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pyramid-magic-2--previa-3d7a2a.png",
   "descricao": "Pyramid Magic II é uma continuação direta do primeiro jogo. Na sala final do primeiro título, o intrépido jovem explorador encontra uma tábua de pedra, que o direciona para outra parte da pirâmide. Ele deve agora fazer o seu caminho de volta através da pirâmide, mais uma vez em busca do tesouro. Os elementos de jogabilidade são idênticos ao primeiro jogo: recolher as chaves e chegar à saída de cada sala sem esmagar ou aprisionar o explorador. A capacidade de pular dois estágios retorna e há 35 novos quebra-cabeças para resolver.",
   "ano": 1991,
   "generos": [
@@ -13,17 +15,22 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Pyramid Magic 2 (JP) (SegaNet).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1164,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "c6a56f50b035d8bcfd8995ad5e3ce7f8"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "c6a56f50b035d8bcfd8995ad5e3ce7f8",
+  "_ssMd5_capa": "13743a3d4add610cc4703d19103e2974",
+  "_ssMd5_logo": "99c48377a9325a643918420aa47663cf",
+  "_ssMd5_banner": "5f1e1cb19864c41ca54aa7be2cb7f919",
+  "_ssMd5_previa": "3d7a2a69a1912c05a988075071d088a5"
 }

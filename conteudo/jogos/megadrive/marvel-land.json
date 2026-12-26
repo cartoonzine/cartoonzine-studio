@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marvel%20Land%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Marvel%20Land%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--marvel-land--capa-752863.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/642ae2b5f2879e5c0a11703cc3c121d4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marvel-land--capa-4a1d62.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marvel-land--banner-0880f2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marvel-land--logo-027c20.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marvel-land--previa-010caf.png",
   "descricao": "Homens-dragão, fadas e outras criaturas coexistiam em paz no Reino de Coni, mas, um dia, Mole torna-se rei do submundo e sequestra a princesa Wondra e as fadas protetoras de Coni para, em seguida, invadir o imenso parque de diversões no centro do reino: Marvel Land. Cabe ao jovem Talmit resgatá-los e derrotar o rei Mole.\nO parque é palco de boa parte da ação. Talmit pega carona na montanha-russa e salta sobre as cabines da roda gigante enquanto coleta sorvetes e refrigerantes. São cinco mundos no total e cada chefe deve ser derrotado em um minigame diferente, incluindo o clássico pedra, papel e tesoura.",
   "ano": 1991,
   "generos": [
@@ -14,19 +16,33 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Marvel Land (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 381,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "752863cd22f1bbfaf45a6e8cf2cb7c83",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "4a1d6230d30944cbfc865890a60ef757",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "f05b161d2c1740835a7c963fa2ac124c",
-  "_ssMd5_caixa3d": "a3b1dd31ca926598d4669370ec78c551"
+  "_ssMd5_caixa3d": "a3b1dd31ca926598d4669370ec78c551",
+  "_ssMd5_logo": "027c2065f9a206595506447892ff79a6",
+  "_ssMd5_previa": "010caf120ae407e51611ffa4222a4fcf",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marvel-land--cartucho-us-fcd0d8.png"
+  },
+  "_ssMd5_cartucho_us": "fcd0d8061a7a0a904be3751d09bdc5b5",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--marvel-land--caixa3d-us-a4ea5d.png"
+  },
+  "_ssMd5_caixa3d_us": "a4ea5d04425413131d33f53d1f549692",
+  "_ssMd5_banner": "0880f2e9e3cf7d8c3441da45e0400cbd"
 }

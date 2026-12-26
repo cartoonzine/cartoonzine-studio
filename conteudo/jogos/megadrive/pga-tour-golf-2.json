@@ -5,7 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/PGA%20Tour%20Golf%202%20(US%20-%20EU)%20(Rev-A).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/PGA%20Tour%20Golf%202%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pga-tour-golf-ii--capa-f4bfe6.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pga-tour-golf-ii--capa-40c5f1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pga-tour-golf-ii--banner-81db4a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pga-tour-golf-ii--logo-b0e44d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pga-tour-golf-ii--previa-2bd44c.png",
   "descricao": "Esta versão é exclusiva do Mega Drive e trouxe diversas adições especiais. Podemos iniciar pelo número de jogadores, que são 60 no total, assim como novos campos de jogo com jogadas aprimoradas para melhorar a imersão e o desafio da partida. Temos novas condições do tempo, como velocidade do vento, e também um aprimoramento das câmeras, que irão acompanhar as jogadas de pertinho. A bateria continua salvando seus progressos e as estatísticas de jogo. Dispute os torneios e seja o rei dos campos de golfe.",
   "ano": 1992,
   "generos": [
@@ -15,19 +18,33 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "PGA Tour Golf 2 (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 700,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "f4bfe6de78078d7ec6f32831c1add323",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "40c5f1abd46a041e590996812d7a81dc",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "f5c433ab2a34af77662ac6ef92adc590",
-  "_ssMd5_caixa3d": "8a9857ce9f20888406b8dc54167424ae"
+  "_ssMd5_caixa3d": "8a9857ce9f20888406b8dc54167424ae",
+  "_ssMd5_logo": "b0e44df16cf21e1deeb12dee8d12f7ba",
+  "_ssMd5_banner": "81db4a81034d803882add52462f42e05",
+  "_ssMd5_previa": "2bd44c101fc14bf371744ee758238288",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pga-tour-golf-ii--cartucho-us-682688.png"
+  },
+  "_ssMd5_cartucho_us": "682688d22c2fa4fbfae4e2add32b8fda",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pga-tour-golf-ii--caixa3d-us-19bf42.png"
+  },
+  "_ssMd5_caixa3d_us": "19bf42b0f2ddc51600322fcff4d67304"
 }

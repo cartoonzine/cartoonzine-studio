@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pense%20Bem%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pense-bem--capa-fcf2a9.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pense-bem--logo-7004f7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pense-bem--previa-1dfb46.png",
   "descricao": "Lembra-se do pequeno computador com perguntas e respostas? Pois é, agora o jogo está disponível para console. São dez temas diferentes para você demonstrar os seus conhecimentos, incluindo o desafio com perguntas difíceis. Ao fim de cada jogo, você recebe uma senha e pode utilizar ela para aumentar sua nota desafio. Mostre que você é bom.",
   "ano": 2003,
   "generos": [
@@ -15,15 +18,18 @@
   "_romArquivo": "Pense Bem (BR) (Mega Drive 4).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 189118,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "7066e499af2cde21a1144b57dff4b4c1",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "b20ee8ad4f9fd76a42c9d130024ae5a9"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "b20ee8ad4f9fd76a42c9d130024ae5a9",
+  "_ssMd5_capa": "fcf2a9ad1bc63a1847bc49e9acf32be4",
+  "_ssMd5_logo": "7004f7843a8c768acac141a77b3980d0",
+  "_ssMd5_previa": "1dfb46bf5bd395431735766f3adf3234"
 }

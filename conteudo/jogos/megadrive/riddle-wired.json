@@ -5,7 +5,8 @@
   ],
   "capa": "https://cdn2.steamgriddb.com/grid/23598b7172e29fffe38a3627c60c5ec2.png",
   "banner": "https://cdn2.steamgriddb.com/hero/2a12b41adeedc754b55ec468d1a41d09.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/bac6ab6f28645db5cbbbbf00ed123f36.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--riddle-wired-quiz-dokusen-kigy-no-hkai--logo-412047.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--riddle-wired-quiz-dokusen-kigy-no-hkai--previa-867584.png",
   "descricao": "Riddle Wired é um jogo de quiz para o Sega Mega Drive, lançado exclusivamente no Japão através do serviço Sega Game Toshokan.\n\nUm grupo terrorista assumiu o controle de um satélite armado e está atacando todas as nações da Terra. Sua missão: infiltrar e recapturar o satélite... respondendo a perguntas triviais. Riddle Wired é um jogo de perguntas em estilo japonês, e apesar do cenário, a totalidade do jogo consiste em responder a questões gerais de conhecimento. O jogador enfrentará uma série de oponentes diferentes durante a missão, e cada um fará uma série de perguntas para o jogador na chamada &quot;Quiz Battle&quot;. Se o jogador responder corretamente, o inimigo perderá HP; se não, o jogador perderá HP. Se o HP do inimigo for drenado, o jogador passa para a próxima fase, mas se todo o HP acabar, o jogo termina. Um ou dois jogadores podem jogar simultaneamente.",
   "ano": 1991,
   "generos": [
@@ -19,13 +20,15 @@
   "_romArquivo": "Riddle Wired (JP) (SegaNet).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 18421,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_logo": "4120478ae8d022a7c96050eb1d8f0cfa",
+  "_ssMd5_previa": "867584c9457634c0de6cfeeae34226b0"
 }

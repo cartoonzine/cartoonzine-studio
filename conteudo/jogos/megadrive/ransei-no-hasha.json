@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ransei%20no%20Hasha%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--ransei-no-hasha--capa-8b1162.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--ransei-no-hasha--banner-8f56c4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--ransei-no-hasha--logo-cce5a0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--ransei-no-hasha--previa-763d12.png",
   "descricao": "O gênero estratégia encontrou um lar no Mega Drive no início dos anos 90 no Japão e esse lançamento da Asmik busca reverenciar a estratégia de combate que foi tão bem difundida pela Koei. A mecânica de jogo em Ransei no Hasha é semelhante à de outros jogos do gênero: você precisa conquistar todo o país em pequenos passos. É necessário construir uma sociedade forte para conseguir avançar pelos territórios e conquistar um a um.",
   "ano": 1991,
   "generos": [
@@ -11,18 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ransei no Hasha (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 39841,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "f7313b6e03989e8ad4808e73fae4f22f",
-  "_ssMd5_caixa3d": "d487200d7a52681804d3cb3226382499"
+  "_ssMd5_caixa3d": "d487200d7a52681804d3cb3226382499",
+  "_ssMd5_logo": "cce5a0e57bc64e64fa64843afaddee7d",
+  "_ssMd5_capa": "8b1162a232885fa36052b1ffc80443fc",
+  "_ssMd5_banner": "8f56c4893e01d19671350923005a30ab",
+  "_ssMd5_previa": "763d1224d3266bb4fad552d4320ae0ad"
 }

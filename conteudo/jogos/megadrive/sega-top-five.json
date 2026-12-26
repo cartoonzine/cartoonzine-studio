@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sega%20Top%20Five%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e267dc37faa941dfed6701a9e9409bce.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sega-top-five--capa-1b49d1.png",
   "banner": "https://cdn2.steamgriddb.com/hero/80b733be944328a3f36e837f31ee50bd.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f971bd34040cde31c1ae7a64b3d43016.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sega-top-five--logo-31485f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sega-top-five--previa-326087.png",
   "descricao": "Um Simulador de vôo. Uma corrida de fórmula 1. A Copa do Mundo de futebol. Uma aventura com guerreiros ninja. Um jogo de estratégia com pássaros, gatos e lagartos. 5 jogos das mais variadas categorias em um só cartucho. O difícil será escolher qual deles jogar primeiro!",
   "ano": 1997,
   "generos": [
@@ -18,15 +19,18 @@
   "_romArquivo": "Sega Top Five (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 125230,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "c9818ddc4b9b3ef537af4ed06cf65a56",
-  "_ssMd5_caixa3d": "be432b82acbe9d6aef9b2b14e3c88036"
+  "_ssMd5_caixa3d": "be432b82acbe9d6aef9b2b14e3c88036",
+  "_ssMd5_logo": "31485f40c11fb4879d96c3eb5b4c47ab",
+  "_ssMd5_capa": "1b49d11ff91eeacd5d07f5567656bb11",
+  "_ssMd5_previa": "326087079b7514b2957b6d77370f0aa7"
 }

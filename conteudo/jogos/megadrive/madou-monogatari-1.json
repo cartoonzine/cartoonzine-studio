@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Madou%20Monogatari%201%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1a3c11b1e33b52fca1ca0a2f1029ae9f.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/04126a47ac3ffb55c31045fd1523f70b.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/fed62472cc8053345eaf05d42d179023.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--madou-monogatari-i--capa-c9f59c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--madou-monogatari-i--banner-f625b3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--madou-monogatari-i--logo-a18b05.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--madou-monogatari-i--previa-995f6d.png",
   "descricao": "Arle está prestes a concluir seu treinamento como feiticeira. Mas antes, o teste final: atravessar a Torre de Satã, repleta de inimigos e quebra-cabeças que vão testar seu poder e sua inteligência.\r\nMunida de diversos feitiços e contando com a ajuda de amigos, Arle explora o labirinto da Torre em 3D. Diferente de outros RPGs, não há estatísticas ou menus. Nos combates em tempo real, o jogador segura um botão e faz sequências no direcional para usar magias. A saúde dos personagens é indicada não por números, mas por suas expressões faciais. Foi o último jogo lançado oficialmente para o Mega Drive no Japão.",
   "ano": 1996,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Madou Monogatari 1 (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 656,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "c49ab6984a3404e205a7371ede6d8581",
-  "_ssMd5_caixa3d": "ef1b5bc70eef0cbeb9e50d741b9cb310"
+  "_ssMd5_caixa3d": "ef1b5bc70eef0cbeb9e50d741b9cb310",
+  "_ssMd5_capa": "c9f59cc06d5ba6cf19de0f10390cc677",
+  "_ssMd5_logo": "a18b05fc3c24d5a94b74c5d9f1dcd12b",
+  "_ssMd5_previa": "995f6de8b409dfee5352f9c4ee51d361",
+  "_ssMd5_banner": "f625b39931a27b0ca7c039b2c2e0aca5"
 }

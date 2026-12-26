@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Live%2095%20(KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/NBA%20Live%2095%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nba-live-95--capa-b9f016.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/3d9636a7d2fe6df44eca21e18c8e8c5d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nba-live-95--capa-7f6f11.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nba-live-95--banner-a6c518.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nba-live-95--logo-49c524.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nba-live-95--previa-10866f.png",
   "descricao": "Agora você não precisa mais ficar usando bonés e camisetas de seus ídolos da NBA. Você terá o privilégio de jogar ao lado dos maiores jogadores de basquete do mundo na mais nova e emocionante versão do campeonato profissional americano: NBA LIVE 95.\r\n\r\n- Perspectiva em 30 graus dando uma melhor visão da quadra e dos jogadores.\r\n- Animações detalhadas incluindo &quot;jumps&quot;, tocos, enterradas, bandejas, roubadas de bola, rebotes, etc...\r\n- Botão turbo para dar piques em direção à cesta.\r\n- Placar completo mostrando os boletins das outras partidas do campeonato, o nome dos jogadores e várias outras informações.\r\n- Use o TEAM PLAYER para jogar uma excitante partida com mais de três amigos.\r\n- Vários modos de jogo: amistosos, temporada, playoffs. Tudo isto com uma bateria incluída para salvar seus jogos, estatísticas e nomes.\r\n- São 27 times da NBA, cada um com seu verdadeiro estilo de jogo; 2 times All Stars e 4 times montados por você.",
   "ano": 1994,
   "generos": [
@@ -15,19 +17,33 @@
   "versao": "Coreia",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "NBA Live 95 (KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 365,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "b9f01646bac9e6d0dce6d1698afc275a",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "7f6f117e5481b3ec5716a796ba1edde1",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "e522653a1f28d463d26d59da958ce95c",
-  "_ssMd5_caixa3d": "95a69329bc05fd7c39d29ecc6d11fbac"
+  "_ssMd5_caixa3d": "95a69329bc05fd7c39d29ecc6d11fbac",
+  "_ssMd5_logo": "49c524490314106ea2437e7235f17353",
+  "_ssMd5_banner": "a6c5183106fa9517efcef808d5ed0f1d",
+  "_ssMd5_previa": "10866fb9a4f60953b9172fe8b907db17",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "kr,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nba-live-95--cartucho-us-8c0b78.png"
+  },
+  "_ssMd5_cartucho_us": "8c0b7823544206c6ac17c1dbca749a5d",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--nba-live-95--caixa3d-us-0ba1f1.png"
+  },
+  "_ssMd5_caixa3d_us": "0ba1f1e5f017c6150bf9c4dc224ab040"
 }

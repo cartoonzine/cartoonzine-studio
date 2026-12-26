@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Games%206%20(EU).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-games-6--capa-03dbb0.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-games-6--logo-f921b3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-games-6--previa-8ad529.png",
   "descricao": "Mega Games 6 é uma compilação de seis jogos do Sega Mega Drive, distribuídos com alguns consoles europeus Mega Drive II em 1995. Na verdade, é uma combinação de dois jogos de pacote anteriores, Mega Games 1 e Mega Games 2. Foi seguido por Mega Games 6 Vol. 2 e Mega Games 6 Vol. 3.\nJogos inclusos:\n\n1. Columnsnn2. Golden Axenn3. Super Hang-Onnn4. Streets of Ragenn5. The Revenge of Shinobinn6. World Cup Italia '90",
   "ano": 1995,
   "generos": [
@@ -14,15 +17,18 @@
   "_romArquivo": "Mega Games 6 (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1110,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "426c839efcb1f26f419dbe779e7a4026",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "c253bfa0fa88020fe397583e37979699"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "c253bfa0fa88020fe397583e37979699",
+  "_ssMd5_capa": "03dbb0d3e167db1f0a144f8c6296adf3",
+  "_ssMd5_logo": "f921b3eef5d289fd19d1aa01bc71f5a6",
+  "_ssMd5_previa": "8ad52982a9b752135b64cbfc785455dc"
 }

@@ -4,10 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/OutRunners%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/OutRunners%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrunners--capa-b631da.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/0447295cb25beec0b5b7e0b4be301aad.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/118d579a49f315ad23ee0ef10f564bdc.png",
-  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrunners--previa-b51edf.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrunners--capa-25bfb6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrunners--banner-b05189.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrunners--logo-7b6eb2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrunners--previa-483eae.png",
   "descricao": "OutRunners é uma sequencia do clássico de arcade OutRun. Ele coloca você atrás do volante de oito carros de corrida diferentes, com o objetivo de ser o primeiro em um torneio mundial de corridas cross-country. No final de cada fase você pode escolher entre diferentes rotas de ramificação que determinam qual será o seu próximo estágio, e assim as diferentes rotas determinam qual finalização você terá (se conseguir derrotar os outros jogadores). OutRunners coloca uma grande ênfase na jogabilidade competitiva com você sempre correndo contra outro carro, seja um IA ou controlado por um humano em um modo multijogador de tela dividida.",
   "ano": 1994,
   "generos": [
@@ -20,17 +20,29 @@
   "_romArquivo": "OutRunners (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 470,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "b631daa8cc85dec90cd7b621f8cfcb1c",
-  "_ssMd5_previa": "b51edfce4df5ddf75f1539871f6dc208",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "25bfb62398874dc55459a3ac48a6fc15",
+  "_ssMd5_previa": "483eae8840a742760e3669b113ee5eb6",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "2a95b9e84a727abc81db87621fee9ed5",
-  "_ssMd5_caixa3d": "87ae3cd2ff30dbc79ea9459e178a6789"
+  "_ssMd5_caixa3d": "87ae3cd2ff30dbc79ea9459e178a6789",
+  "_ssMd5_logo": "7b6eb273075aa2bb7908ef0df690296a",
+  "_ssMd5_banner": "b05189c4b6eb2105b17b25098704a2cc",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrunners--cartucho-us-56fbcd.png"
+  },
+  "_ssMd5_cartucho_us": "56fbcdbe87581d6af542dedde489ac8e",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--outrunners--caixa3d-us-98c053.png"
+  },
+  "_ssMd5_caixa3d_us": "98c0537cfaa675f1c1ddd7ecb981aa61"
 }

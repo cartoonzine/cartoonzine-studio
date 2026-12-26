@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Les%20Schtroumpfs%20Autour%20du%20Monde%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/bc23abf47361e3558625a20fc40b1118.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--schtroumpfs-autour-du-monde-les--capa-e8e802.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--schtroumpfs-autour-du-monde-les--banner-c07ab4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--schtroumpfs-autour-du-monde-les--logo-6feab4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--schtroumpfs-autour-du-monde-les--previa-f2bac7.png",
   "descricao": "Com o sucesso feito pelo primeiro jogo na geração 16-bit, obviamente que a desenvolvedora Infogrames iria atrás de desenvolver mais um título. Travel the World ou Smurfs 2 é a continuação direta do jogo anterior e adapta os últimos episódios da série das criaturas azuis. Na história, Smurfette acaba quebrando um poderoso cristal capaz de levar seu usuário para qualquer parte do mundo. Quebrado em diversas partes, é responsabilidade dos Smurfs reunir os fragmentos espalhados em diversos locais do mundo e reuni-los novamente. Mais um jogo plataforma, com uma grande ênfase na exploração, sendo que o jogador pode evitar enfrentar diretamente os inimigos.",
   "ano": 1996,
   "generos": [
@@ -12,18 +15,23 @@
   "versao": "Europa",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Les Schtroumpfs Autour du Monde (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 206,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "53770efcdd6371c7488d62824fbfdb8a",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "a98ac23f96f7182ab59fd8d382eb80f2"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "a98ac23f96f7182ab59fd8d382eb80f2",
+  "_ssMd5_capa": "e8e80285fb903eeb6938672c6caf0932",
+  "_ssMd5_logo": "6feab499fbde9764a8128e1f1329e756",
+  "_ssMd5_banner": "c07ab42f7d68f88e2b928461db382cd2",
+  "_ssMd5_previa": "f2bac76f3714c59aca151b7af12f2347"
 }

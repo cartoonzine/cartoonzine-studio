@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Man%20-%20The%20Wily%20Wars%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Man%20-%20The%20Wily%20Wars%20(US)%20(Genesis%20Mini).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--mega-man-the-wily-wars--capa-9913b2.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/de4d4ada2968c13a4eb3d7f023fd42a6.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/8e28d75dc475a11671dab21ec2b63f4f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-man-the-wily-wars--capa-3d9bcb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-man-the-wily-wars--banner-29d4bd.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-man-the-wily-wars--logo-a1926f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-man-the-wily-wars--previa-969ed0.png",
   "descricao": "Depois de ter falhado tantas vezes e visto seus planos frustrados pelo Mega Man, o Dr. Wily decide, usando a tecnologia do Escumador do Tempo, que ele roubou há relativamente pouco tempo, construir sua própria máquina do tempo. Dr. Wily se teletransporta para o passado restaurando todos os seus robôs derrotados e começa a causar o caos alterando o passado. Dr. Light, preocupado que Wily finalmente completará suas ambições, apressadamente faz uma máquina do tempo experimental para Mega Man, que é enviado ao passado e tem que reviver as primeiras 3 guerras que o Dr. Wily causou e restaurar a continuidade do tempo.",
   "ano": 1994,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Mega Man - The Wily Wars (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 151,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "9913b2ccaf015f5dfe4189370aebda42",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "3d9bcbfd66ada0c37aebbdefc24b4e83",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "ad87c38b70b431f6ea4b2c7f777ad556",
-  "_ssMd5_caixa3d": "0776d6a9b425508263766fadcc7b083c"
+  "_ssMd5_caixa3d": "0776d6a9b425508263766fadcc7b083c",
+  "_ssMd5_logo": "a1926fea337f140131296b79e18c4c15",
+  "_ssMd5_banner": "29d4bd9e6b90c13b38505b5b53114bbd",
+  "_ssMd5_previa": "969ed0fc922e06fda633bb4cc7fbd80d",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-man-the-wily-wars--cartucho-us-0e76d7.png"
+  },
+  "_ssMd5_cartucho_us": "0e76d796ea4013ecaa4af263ce00d6b5",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-man-the-wily-wars--caixa3d-us-52ca91.png"
+  },
+  "_ssMd5_caixa3d_us": "52ca91f578c2164fdeaf9d67bba58294"
 }

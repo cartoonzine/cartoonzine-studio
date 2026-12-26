@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Osomatsu-kun%20Hachamecha%20Gekijou%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/09cf1f7e6b2545e7c1799027a102243d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--osomatsu-kun-hachamecha-gekijou--capa-d85870.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--osomatsu-kun-hachamecha-gekijou--banner-a94523.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--osomatsu-kun-hachamecha-gekijou--logo-c5c2ed.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--osomatsu-kun-hachamecha-gekijou--previa-7808b4.png",
   "descricao": "Um dos jogos lançados no primeiro ano de vida do Mega Drive no Japão, Osomatsu-kun é originário dos mangás e seu criador é Fujio Akatsuka. A missão do jogador é controlar Osomatsu em três fases munido apenas de seu estilingue de curto alcance. Será preciso encontrar os minichefes e os próprios guardiões do local para avançar na aventura e conseguir assim aumentar os pontos de vida, a força do estilingue e a resistência de Osomatsu. É possível comprar power-ups em lojas durante a jornada e jogar partidinhas bônus nos caça-níqueis presentes ali.",
   "ano": 1988,
   "generos": [
@@ -12,18 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Osomatsu-kun Hachamecha Gekijou (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1138,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "41a65db05619d9ccf3dab0b27177e495",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "6a135acf480b6438799b8d49c68e1df5"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "6a135acf480b6438799b8d49c68e1df5",
+  "_ssMd5_capa": "d8587069be7e9e1fcff0d601e3ba04e1",
+  "_ssMd5_logo": "c5c2ed0737fb04e7b07a9fb6d5535e19",
+  "_ssMd5_banner": "a9452388b92ae7e39d557f34869b698b",
+  "_ssMd5_previa": "7808b456c0f57f460a97ff2e3e310c1c"
 }

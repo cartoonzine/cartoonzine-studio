@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pete%20Sampras%20Tennis%20(US%20-%20EU)%20(J-Cart).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Pete%20Sampras%20Tennis%20(US%20-%20EU)%20(Rev-1)%20(J-Cart).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pete-sampras-tennis--capa-11fd71.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/27184a444bdf1106fc1a4fa9a57223be.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f95156726ffce023e26b74b63b9b7691.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pete-sampras-tennis--capa-3b1ac9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pete-sampras-tennis--banner-485c62.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--pete-sampras-tennis--logo-72c9a0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pete-sampras-tennis--previa-03d792.png",
   "descricao": "O super tenista americano Pete Sampras assinou o cartucho baseado no esporte e trouxe um lançamento de qualidade ao Mega Drive. Apenas Sampras está representado de forma real dentre os demais tenistas do jogo, mas os atributos que fazem valer o equilíbrio entre eles está presente, fazendo o jogador estudar bem os pontos fortes e fracos de cada um para escolher o seu preferido. Todos os botões do Mega têm um papel crucial na recepção das jogadas, aumentando o leque de opções dentro do jogo. Como novidade, a Codemasters colocou no cartucho o sistema J-Cart, com dois plugues extras para partidas de até quatro jogadores.",
   "ano": 1994,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Pete Sampras Tennis (EU) (Rev-2).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 371,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "11fd71979f85d2e8c242606e021a0916",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "3b1ac922c2eee0fff71bbe7d9c39df97",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "5accfddf097d8fff2aa1880e9329b22e",
-  "_ssMd5_caixa3d": "88571dfc0f46172ceb9a310fb9a0a2bf"
+  "_ssMd5_caixa3d": "88571dfc0f46172ceb9a310fb9a0a2bf",
+  "_ssMd5_logo": "72c9a0637c474eeed2498170150e665b",
+  "_ssMd5_banner": "485c62f91bdddb6fe2bd426c6f00e550",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pete-sampras-tennis--cartucho-us-611f32.png"
+  },
+  "_ssMd5_cartucho_us": "611f32a210da5bd998f3fa5d72d79068",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--pete-sampras-tennis--caixa3d-us-f514be.png"
+  },
+  "_ssMd5_caixa3d_us": "f514beb08a6ab74ca1cbbedbbd95cd26",
+  "_ssMd5_previa": "03d792690b4081da4a40f1c5d91f4d1b"
 }

@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Games%202%20(EU).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-games-2--capa-d1b771.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-games-2--logo-f5729c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-games-2--previa-5b8bd2.png",
   "descricao": "Mega Games é uma compilação de três volumes de jogos da Sega comercializados na Europa. Este volume 2 contém:nn1. Golden Axe nn2. Streets of Rage nn3. The Revenge of Shinobi",
   "ano": 1993,
   "generos": [
@@ -14,15 +17,18 @@
   "_romArquivo": "Mega Games 2 (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 440,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "22fa8f133f6c8a082dc64367a14b8316",
-  "_ssMd5_caixa3d": "d61cb5f6d7ec6725995075c25d29b601"
+  "_ssMd5_caixa3d": "d61cb5f6d7ec6725995075c25d29b601",
+  "_ssMd5_logo": "f5729c3f76c1b381c215113f605c5c5b",
+  "_ssMd5_previa": "5b8bd26367c188e0810df9fe050eb7bf",
+  "_ssMd5_capa": "d1b7718d47e0550ee9612c8ba2c22bc5"
 }

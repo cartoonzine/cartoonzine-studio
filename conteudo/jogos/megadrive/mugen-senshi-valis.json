@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mugen%20Senshi%20Valis%20(JP).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--valis--capa-d745d9.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/792f83b2c89888dfe4fa1711f49807dd.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/c69c588fac7cfc01d640ac3fa7228efa.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--valis--capa-5f1805.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--valis--banner-c67a27.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--valis--logo-7298c3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--valis--previa-69c272.png",
   "descricao": "Yuko Ahso foi outrora uma estudante comum do ensino secundário. Ou pelo menos a sua vida era vulgar. O seu amigo Reiko namorou com um Rei das Trevas chamado Rogles, e desapareceu. Imediatamente, monstros atacaram-na. Ela pensava que ia morrer de certeza, mas uma espada mística chamada Valis apareceu perante ela. Usando a espada, Yuko defendeu-se contra os monstros, e foi transportada para uma terra estranha, onde lhe foi dito que era a guerreira escolhida de Valis e que tinha de derrotar Rogles, ou tanto o mundo humano como o mundo dos sonhos seriam atirados para o caos.\r\nValis: The Fantasm Soldier é um jogo de plataforma de scrolling lateral. Yuko pode saltar e atacar inimigos com a sua espada Valis, que pode ser melhorada e utilizada como arma à distância, recolhendo power-ups encontrados nos níveis. Ela também pode encontrar e usar itens que lhe dão ataques poderosos ou invencibilidade temporária.",
   "ano": 1991,
   "generos": [
@@ -19,16 +20,19 @@
   "_romArquivo": "Mugen Senshi Valis (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 585,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "d745d99c638e2d8f16b93b2b071e61d8",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "5f18054b948b787a909106361d4d22f4",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "8a0999404bd80317eafbc65a0d9bc642",
-  "_ssMd5_caixa3d": "5c2a35000c3f6e864cd38afa266ecfa4"
+  "_ssMd5_caixa3d": "5c2a35000c3f6e864cd38afa266ecfa4",
+  "_ssMd5_logo": "7298c381abaaa357fe769f239b1dff9f",
+  "_ssMd5_banner": "c67a2788b2761ce4f927d57c67ec35bd",
+  "_ssMd5_previa": "69c2721edfb77b8c0d6791cdfa67dd41"
 }

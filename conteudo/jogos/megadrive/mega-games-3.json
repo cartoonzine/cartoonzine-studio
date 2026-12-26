@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Mega%20Games%203%20(EU%20-%20AS).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-games-3--capa-bd3ebd.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-games-3--logo-e0e9c7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--mega-games-3--previa-242ada.png",
   "descricao": "Mega Games 3 é uma compilação lançada para o Sega Mega Drive apenas na Europa em 1993. Foi a última de três compilações semelhantes e foi distribuída apenas com consoles Sega Mega Drive II.\n\nJogos inclusos:nn1. Alien Stormnn2. Super Thunder Bladenn3. Super Monaco GP",
   "ano": 1993,
   "generos": [
@@ -15,15 +18,18 @@
   "_romArquivo": "Mega Games 3 (EU - AS).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1108,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "49286d19c6ea654668fe6f517521c2a7",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "9e1c26dc812e11bc6a603746d17bb04a"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "9e1c26dc812e11bc6a603746d17bb04a",
+  "_ssMd5_logo": "e0e9c7412477e212df1903ba4155f626",
+  "_ssMd5_capa": "bd3ebd958483b2b3137bd6610bb48216",
+  "_ssMd5_previa": "242ada41f237f11934cd38291443b505"
 }

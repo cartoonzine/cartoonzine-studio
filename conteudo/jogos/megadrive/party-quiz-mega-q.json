@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Party%20Quiz%20Mega%20Q%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--party-quiz-mega-q--capa-00a9ce.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--party-quiz-mega-q--logo-5ba66a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--party-quiz-mega-q--previa-bf98e4.png",
   "descricao": "Você foi convidado a participar de um programa de perguntas e respostas com mais quatro participantes. O desafio é responder corretamente as questões para conseguir pontos, pois caso a resposta seja incorreta você perderá pontos, então a cautela é a grande chave. É possível apostar sua pontuação contra os competidores e escolher gêneros específicos de perguntas. Ao final, se você vencer, o jogador irá encarar o Time Attack Quiz, onde as perguntas precisarão ser respondidas em um tempo limitado.",
   "ano": 1993,
   "generos": [
@@ -13,15 +16,18 @@
   "_romArquivo": "Party Quiz Mega Q (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 39000,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "f07467a4750a73b98405bc5196ad52bb",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "29f72afcb3ac436009bd9812e09b752f"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "29f72afcb3ac436009bd9812e09b752f",
+  "_ssMd5_capa": "00a9ce7c1c8bb4cbec1da2cf6fdbe8fc",
+  "_ssMd5_logo": "5ba66ae972a2be80f416f79cfef8dfa6",
+  "_ssMd5_previa": "bf98e47b7d1f6a3489a6ec8f4b01dd05"
 }

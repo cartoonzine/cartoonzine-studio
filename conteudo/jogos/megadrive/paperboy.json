@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Paperboy%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Paperboy%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--paperboy--capa-891635.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/bdd7fe70283020085fc375b88f431fb5.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/e1a8df8dc1935b26de67b0954a03117e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--paperboy--capa-5ec902.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--paperboy--banner-8e7a11.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--paperboy--logo-3b50e3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--paperboy--previa-a4374a.png",
   "descricao": "Baseado no jogo de arcade, o objetivo do Paperboy é entregar os jornais aos seus clientes, causando o máximo de dano possível às casas de seus não-clientes. Para tornar as coisas mais difíceis, inúmeros obstáculos entram no seu caminho, incluindo trabalhadores da construção civil, pneus desgovernados, skatistas, cães e gatos, carros e até mesmo um furacão ocasional.",
   "ano": 1992,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Paperboy (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 250,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "8916355bb61f33f5aaa9f3ee157c322e",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "5ec9025b65075a7a3dbb1f5e5a49aaec",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "c811de22d08009d51c38bb59996f2fa0",
-  "_ssMd5_caixa3d": "31bd68cd0cd2c7c80d83d8bc7fc03a80"
+  "_ssMd5_caixa3d": "31bd68cd0cd2c7c80d83d8bc7fc03a80",
+  "_ssMd5_logo": "3b50e3fa99d46090fb58d278ecc3b850",
+  "_ssMd5_banner": "8e7a11549fc027b9410b35f56d578d25",
+  "_ssMd5_previa": "a4374a2121a21c176384c9c21154c7a6",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--paperboy--cartucho-us-fc82e6.png"
+  },
+  "_ssMd5_cartucho_us": "fc82e60ec1d223b2d5f87fab7cbf0bfb",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--paperboy--caixa3d-us-796eea.png"
+  },
+  "_ssMd5_caixa3d_us": "796eeaa6b568f2fd95272d1fd9f6a3c9"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Medal%20City%20(JP)%20(SegaNet).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/65882ceeb151dbf75aee38dbb481b2b3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--medal-city--capa-1cb593.png",
   "banner": "https://cdn2.steamgriddb.com/hero/3a8794e291d4a6e906041d31c82fb8af.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/7afe305244da2cd6e8bc208cd8a7635d.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--medal-city--logo-24b4bb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--medal-city--previa-3c702b.png",
   "descricao": "Medal City é um jogo de cartas para o Sega Mega Drive, lançado exclusivamente no Japão em 1991, através do serviço Sega Game Toshokan. Você escolhe entre três jogos de azar; Poker, Blackjack e Slots. O objetivo de cada jogo (tirando o poker) é ganhar mais de 100.000 medalhas. Você então verá o final do jogo (exceto poker, já que o jogo nunca termina).",
   "ano": 1991,
   "generos": [
@@ -19,15 +20,18 @@
   "_romArquivo": "Medal City (JP) (SegaNet).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 39011,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "cb1949f7d5d132c69d8c7febf8c7bebc",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "a256e5611f62a8628cc734ca500198e7"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "a256e5611f62a8628cc734ca500198e7",
+  "_ssMd5_capa": "1cb593817d13fe531dccba808ae6fa91",
+  "_ssMd5_logo": "24b4bb5f853a98b20e92eb89cdfc8338",
+  "_ssMd5_previa": "3c702b0ea0c791aa56cbb4e5ca15d561"
 }

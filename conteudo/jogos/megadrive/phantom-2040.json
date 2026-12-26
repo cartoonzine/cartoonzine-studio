@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phantom%202040%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Phantom%202040%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--phantom-2040--capa-3c060e.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/6968240043185f65f22097299b865f6b.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/47060dfad0287968d7a4a022691b7f53.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--phantom-2040--capa-b1c292.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--phantom-2040--banner-d1d6c2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--phantom-2040--logo-03fa38.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--phantom-2040--previa-43f57c.png",
   "descricao": "Mais um grande super-herói sai diretamente dos quadrinhos e dos desenhos animados para o Mega Drive.\r\nAs indústrias Maximum estão realizando perigosas experiências com o objetivo de dominar o mundo. Usando sua coragem, habilidade e conhecimentos da selva, nosso herói é o único capaz de salvar o mundo da destruição total.\r\nAjude o Fantasma na aventura mais perigosa de sua vida ou, quem sabe, de sua morte!\r\n\r\n- Personagens e cenários semelhantes aos dos quadrinhos e dos desenhos animados.\r\n- Detone seus inimigos com 14 tipos de armas diferentes e 5 itens especiais.\r\n- Utilize duas armas ao mesmo tempo para dobrar suas chances de sobrevivência.\r\n- Explore mais de 60 fases sensacionais e descubra um dos 20 finais possíveis do jogo.",
   "ano": 1995,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "Phantom 2040 (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 187,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "3c060eb52ad2b5b6e8015db74feaeed6",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "b1c29237216424efa8830e28d81ce3e6",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "314da1ece9326151c99c747fc9ee8b3d",
-  "_ssMd5_caixa3d": "a53be0a7b35e7952a90aea7eecc48076"
+  "_ssMd5_caixa3d": "a53be0a7b35e7952a90aea7eecc48076",
+  "_ssMd5_logo": "03fa38c78e3db43d680eb93add7c77e7",
+  "_ssMd5_banner": "d1d6c27f4b9a96981d19e6013a9548d5",
+  "_ssMd5_previa": "43f57c96bbdfc1a7e4a57ef3cfbbbd95",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--phantom-2040--cartucho-us-a5900d.png"
+  },
+  "_ssMd5_cartucho_us": "a5900d93c7843d8d1681dc8fcde4b415",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--phantom-2040--caixa3d-us-84d4a6.png"
+  },
+  "_ssMd5_caixa3d_us": "84d4a651b6b97b2ea4f0465dcf9ed278"
 }
