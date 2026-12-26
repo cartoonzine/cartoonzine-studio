@@ -3,7 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hyokkori%20Hyoutan-jima%20-%20Daitouryou%20wo%20Mezase!%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2bcee94f697c826500ec6d711252c917.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hyokkori-hyoutanjima-daitouryou-wo-mezase--capa-1f36d5.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hyokkori-hyoutanjima-daitouryou-wo-mezase--logo-fafa18.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--hyokkori-hyoutanjima-daitouryou-wo-mezase--previa-aee5e5.png",
   "descricao": "Hyokkori Hyoutanjima: Daitouryou wo Mezase! (&quot;Almeje a Presidência!&quot;) é um jogo de tabuleiro para até quatro jogadores baseado em um programa infantil da TV japonesa NHK, em que quatro dos personagens do show resolvem se tornar presidentes da ilha em que vivem. Basicamente, o jogo é a campanha presidencial e quem se sair vitorioso será o próximo presidente. Uma contagem de pontos é o que decide o campeão e tudo vai depender do número de casas que cada um andar em sua vez de jogar.",
   "ano": 1992,
   "generos": [
@@ -15,15 +17,18 @@
   "_romArquivo": "Hyokkori Hyoutan-jima - Daitouryou wo Mezase! (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 18393,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "c5e3ad0c5f8f0e8218c15909a0ab5125",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "3756139d6d6fddd34e0d69d36695c908"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "3756139d6d6fddd34e0d69d36695c908",
+  "_ssMd5_capa": "1f36d5d4275fce64a95dfab63a48695b",
+  "_ssMd5_logo": "fafa18ce13ddfe112e7e9c2c3361b282",
+  "_ssMd5_previa": "aee5e507e430e762427e8e4e083a2679"
 }

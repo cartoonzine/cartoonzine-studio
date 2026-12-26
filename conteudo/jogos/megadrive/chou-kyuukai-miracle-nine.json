@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chou%20Kyuukai%20Miracle%20Nine%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a9e550d572eed95b02a74fb64abea42b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/6f325c0757f8c981d95f4392dad1101f.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/3b5d4919c43697e04ae8f965bc07acd1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chou-kyuukai-miracle-nine--capa-5f1149.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chou-kyuukai-miracle-nine--banner-dd9c1e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chou-kyuukai-miracle-nine--logo-a2ca3a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chou-kyuukai-miracle-nine--previa-3ef080.png",
   "descricao": "Chou Kyuukai Miracle Nine é um rápido jogo de baseball de estilo arcade, semelhante à série Power Pro da Konami. O jogo tem um estilo visual super deformado, bem como o título da Konami, e também possui uma licença oficial da NPB, o que significa que inclui as 12 equipes da Liga Central e do Pacifico e as listagens de jogadores completas da temporada de 1995.\r\n\r\nO jogo oferece um modo &quot;Pennant&quot; da temporada completa, bem como partidas All-Star e Exibição para um ou dois jogadores. Você também pode optar por assistir o controle do computador das duas equipes. O jogo também permite uma partida simplificada por jogador, bem como jogos mais curtos com apenas três jogos do batedor.",
   "ano": 1995,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Chou Kyuukai Miracle Nine (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1034,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "a2ca3a01a87833c0a5378b2493b53a5a",
+  "_ssMd5_capa": "5f114943e62b1fe40ad279a292e38bfd",
+  "_ssMd5_banner": "dd9c1efdb41c997034dbe54ec98a2d45",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "3ef08081b056dc12b4ebbb37c3b77757",
+  "_ssMd5_cartucho": "0ae11351413672f9618e3333e35ce2b7",
+  "_ssMd5_caixa3d": "d2b1f50864d8a3653d2bc8cd6cafe798"
 }

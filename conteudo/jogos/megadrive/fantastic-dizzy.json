@@ -4,8 +4,9 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fantastic%20Dizzy%20(US%20-%20EU).md"
   ],
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fantastic-dizzy--capa-c0ed48.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/94660adf7659580d61a5a858295fb921.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/1bdd95f6a5e3fba9b2de21a16c8e651a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fantastic-dizzy--banner-a71a9d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fantastic-dizzy--logo-09294c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fantastic-dizzy--previa-87db16.png",
   "descricao": "Fantastic Dizzy é um jogo de aventura em que o jogador irá explorar, em uma ambientação de rolagem lateral com plataformas, diversas localidades atrás de itens que serão usados para a resolução de dezenas de quebra-cabeças que devem ser resolvidos para que o herói Dizzy possa alcançar o topo da torre Cloud Castle, onde sua namorada foi aprisionada.",
   "ano": 1993,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Fantastic Dizzy (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 301,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssMd5_capa": "c0ed4857f92e4cee92ad7642aba594c4",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "6a522e01b13b65f4e8771a8cd6d0fa10",
   "_ssMd5_caixa3d": "737872f92e1304156469d7021afe6023",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "09294c8bd1345d6f173509178e89aa06",
+  "_ssMd5_banner": "a71a9d03278ec1cd33d0e8606044df05",
+  "_ssMd5_previa": "87db160be08f96f8c5ed6f36674f94bd"
 }

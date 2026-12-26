@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Doraemon%20-%20Yume%20Dorobou%20to%207%20Nin%20no%20Gozans%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/bda7069a6ac3481b27c9986c9bc51e49.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/b164250f03b08804a9697111ba542f21.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/bb319a954eef4a99b72e60f9b295f123.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--doraemon-yume-dorobou-to-7-nin-no-gozans--capa-29c696.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--doraemon-yume-dorobou-to-7-nin-no-gozans--banner-b634c2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--doraemon-yume-dorobou-to-7-nin-no-gozans--logo-b5fab2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--doraemon-yume-dorobou-to-7-nin-no-gozans--previa-90ceab.png",
   "descricao": "Um ladrão de sonhos veio e roubou os sonhos de todas as crianças, os usando para criar seu próprio paraíso pessoal onde ninguém pode passar. As crianças não podem continuar sem seus sonhos, e alguém precisa salvá-las... e esse alguém é Doraemon, o gato azul mecânico do futuro! Para encontrar seus amigos que ficaram inconscientes, Doraemon voa pelo céu e persegue o ladrão de sonhos em seu mundo dos sonhos.\r\n\r\nDoraemon: Yume Dorobou para 7-nin no Gozans (&quot;Doraemon: O Ladrão de Sonhos e os Sete Gozans&quot;) é um jogo de plataforma de ação baseado no popular desenho animado infantil Doraemon. Doraemon deve passar por cada uma das sete paisagens do sonho, atordoar os inimigos com uma pistola d'água, tirá-los do caminho e coletar moedas e estrelas. Ele pode correr e pular, e até mesmo agitar os braços para estender o alcance de seus saltos.",
   "ano": 1993,
   "generos": [
@@ -17,11 +18,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Doraemon - Yume Dorobou to 7 Nin no Gozans (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1050,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "29c696290816c71fa3b551993913dab7",
+  "_ssMd5_logo": "b5fab259015bc6e9587367a4364aaf57",
+  "_ssMd5_banner": "b634c2b98b8655034bb1559b6f4fe8f4",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "90ceabb31c3d030691c0cf406dd17d11",
+  "_ssMd5_cartucho": "0a2894e77a6978a6133524de346ec47d",
+  "_ssMd5_caixa3d": "a74595bf7da3789d246de5c2257b0077"
 }

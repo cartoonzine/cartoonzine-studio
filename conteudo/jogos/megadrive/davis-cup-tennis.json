@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Davis%20Cup%20Tennis%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/02324a9c8b92a21a2ff33bf976e6345c.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f08458d1ea270604755f74908de270a8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--davis-cup-tennis--capa-71b428.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--davis-cup-tennis--banner-212b3d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--davis-cup-tennis--logo-8d0d0f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--davis-cup-tennis--previa-d22300.png",
   "descricao": "A Copa Davis é um evento anual de equipes internacionais de tênis masculino. Os países participantes, compostos por diferentes jogadores, competem em partidas individuais e de duplas. O campeonato inteiro foi disponibilizado neste jogo, e os jogos são jogados usando uma perspectiva de terceira pessoa.\n\nExistem diferentes tipos de quadras e níveis de dificuldade. Além do campeonato, você também pode praticar, entrar em torneios ou jogar partidas de exibição. Trabalhe junto com um amigo como equipe ou participe de partidas individuais. Além dos golpes familiares, o tempo é importante para determinar a quantidade de spin.",
   "ano": 1993,
   "generos": [
@@ -14,13 +16,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Davis Cup Tennis (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 551,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "8d0d0fea9630827dbf15b89cf3ced2c8",
+  "_ssMd5_capa": "71b428e2fb3d84886d2ea7074602c52a",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "d22300fd2c655ef7b55ee09f861d37d4",
+  "_ssMd5_caixa3d": "a43509835be8d117ec193928aacbed30",
+  "_ssMd5_cartucho": "7738bff70e5d1dd41403c35c168f76b6",
+  "_ssMd5_banner": "212b3d00b03ce27c8542a7375d884d24"
 }

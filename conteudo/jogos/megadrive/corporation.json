@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Corporation%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1be0a2d12f74277f13facc31b9dbf754.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/f9bfdeabc93f416927ea2badd6936fb9.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cyber-cop--capa-391308.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cyber-cop--banner-18a356.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cyber-cop--logo-7a68e8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cyber-cop--previa-4e8e20.png",
   "descricao": "Infiltre-se nas defesas futuristas da poderosa Corporação com a missão de desmascarar suas experiências diabólicas em Mutação Genética. E preste atenção se Freddy aparecer!\n\nUm jogo de tiro em primeira pessoa que exige que você pense ao invés de apenas atacar qualquer coisa que se mexa. Esse jogo precedeu o Wolfenstein 3D por vários anos e, embora as paredes não fossem de raycast, mas polígonos de preenchimento sólido, ainda era uma das primeiras simulações para abordar um ponto de vista humano com liberdade de movimento completa de 360 graus.",
   "ano": 1992,
   "generos": [
@@ -14,13 +16,23 @@
   "versao": "Europa",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Corporation (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 38955,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "391308449214f6ca975c997326015632",
+  "_ssMd5_logo": "7a68e808b6c70fc0e9ffb5c54d417c82",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "4e8e2036a38fe3ad0d5a0d01e8a614ad",
+  "_ssMd5_cartucho": "6f593c2557839f7575ac0f9e027897a1",
+  "_ssMd5_caixa3d": "5fe0e140bf66a9323af9b56179797208",
+  "_ssMd5_banner": "18a356765f5a20d32a5390f7498d0942"
 }

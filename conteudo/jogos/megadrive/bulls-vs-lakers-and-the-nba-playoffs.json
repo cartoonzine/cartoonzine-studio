@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bulls%20vs%20Lakers%20and%20the%20NBA%20Playoffs%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/59f0b9e9677879f66b7c4ba3d1ac0763.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/e3c5a2c6b6a78a9b57e604a42bbc602c.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/fd7a5cc4cfed46fa0905ea330837d177.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--bulls-vs-lakers-and-the-nba-playoffs--capa-8cb5a0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--bulls-vs-lakers-and-the-nba-playoffs--banner-095768.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--bulls-vs-lakers-and-the-nba-playoffs--logo-dc2544.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--bulls-vs-lakers-and-the-nba-playoffs--previa-45bfab.png",
   "descricao": "A sequela do jogo de basquete da EA Sports &quot;Lakers versus Celtics and the NBA Playoffs&quot;. A principal jogabilidade do original é complementada com uma variedade de novos recursos, incluindo:\r\n\r\nTodas as 16 equipes das eliminatórias da NBA de 1992 (até 8 em Lakers vs. Celtics), além das Equipes All-Star do Leste e Oeste, além de quadras com logotipos/cores oficiais das equipes. As listagens são baseadas na temporada de 1990/1991.\r\nEstatísticas de jogo do jogador atualizadas enquanto o jogo está em andamento.\r\nUm modo de Replay Instantâneo.\r\nNovos &quot;movimentos típicos&quot; (signature move) para jogadores populares.\r\nControles de defesa e passes aprimorados e um medidor de tiro de falta.\r\nAs opções para multiplayer incluem modos cooperativos e de mano a mano.",
   "ano": 1992,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Bulls vs Lakers and the NBA Playoffs (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 742,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "dc2544a9a84dbfb5f42ca8529214293a",
+  "_ssMd5_capa": "8cb5a0e501ff19e24e00837d8c16e121",
+  "_ssMd5_banner": "095768221e16dfdb3676520c925b3e32",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "45bfab8629ad7979af3e5f97f7dd26b5",
+  "_ssMd5_cartucho": "9d655f1ed38519e970248c58ce41c2f6",
+  "_ssMd5_caixa3d": "8b38c93118fbd074d763e954b2f82444"
 }

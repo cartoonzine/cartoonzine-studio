@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Crude%20Buster%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--two-crude-dudes--capa-130fe9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--two-crude-dudes--banner-18ff15.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--two-crude-dudes--logo-1ef545.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--two-crude-dudes--previa-115ad8.png",
   "descricao": "Há vinte anos, a cidade de Nova Iorque sofria um poderoso ataque nuclear. No presente, um cientista resolve colocar suas mutações nas ruas, mas dois cruéis lutadores de rua não deixarão que a invasão tenha êxito. A jogabilidade envolve progredir lateralmente na tela e confrontar os inimigos: você poderá desferir socos e chutes, saltar e agarrar objetos para arremessar contra os inimigos e facilitar a batalha. Serão seis fases de muita ação onde os jogadores precisarão vencer todos os inimigos para avançar ao próximo estágio.",
   "ano": 1992,
   "generos": [
@@ -11,13 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Crude Buster (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 382,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "130fe922bbdf9d8d6f2f8da8ce113ce3",
+  "_ssMd5_logo": "1ef545ed723afab5058c2fd1a4cc9500",
+  "_ssMd5_banner": "18ff1560b6de0f90e7da5bfc194d25f8",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "ed475e65354d14a82042deab0d79b0d1",
+  "_ssMd5_caixa3d": "e5a11aa3fcd73230564ccb94347c85a8",
+  "_ssMd5_previa": "115ad8cb2a99588201d9560eaee8e9cb"
 }

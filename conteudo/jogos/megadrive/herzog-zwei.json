@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Herzog%20Zwei%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Herzog%20Zwei%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--herzog-zwei--capa-ef6fa8.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/caf14d79a71090573d8741986b4ae1a4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/096ce33c96792e289516407eb29b62bb.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--herzog-zwei--capa-8d39e3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--herzog-zwei--banner-80f563.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--herzog-zwei--logo-c9aa74.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--herzog-zwei--previa-a69552.png",
   "descricao": "A premissa é que duas forças opostas estão em combate uma com a outra. Cada jogador controla um avião a jato que passa pela tela e pode se transformar em um soldado terrestre. Estes soldados podem ferir as unidades inimigas, mas não podem afetar as bases. Para ocupar bases espalhadas pelo mapa (e, por fim, a base inimiga), os jogadores devem comprar novas unidades e transportá-las para certas posições. Desta forma, o jogador age mais como um transporte e gerenciamento de diferentes tipos de unidades do que um personagem de combate. Se o avião for destruído, ele será reiniciado no local da base do jogador. Como mencionado anteriormente, um nível está completo quando a base de cada lado é perdida para as forças opostas.",
   "ano": 1988,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "Herzog Zwei (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 397,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "ef6fa814880aadff7141f4f2087b24af",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "8d39e359ad41d210e6ba43de788810e4",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "131aaef7753aabffb7ee57a01e7eae59",
-  "_ssMd5_caixa3d": "cc95e8de6d2c47547c8af88d159c69c3"
+  "_ssMd5_caixa3d": "cc95e8de6d2c47547c8af88d159c69c3",
+  "_ssMd5_logo": "c9aa7401e7edb0c24775dfc164d3a3af",
+  "_ssMd5_banner": "80f563b77cb5061d7fc2c3bb5c78fbc9",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--herzog-zwei--cartucho-us-5da66c.png"
+  },
+  "_ssMd5_cartucho_us": "5da66cef6b90e7fc6f85ff6f5bace5dd",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--herzog-zwei--caixa3d-us-5a96fa.png"
+  },
+  "_ssMd5_caixa3d_us": "5a96fa7dd725d9490d3734231287b27b",
+  "_ssMd5_previa": "a6955266185a8478b4d3ecd1c7752f62"
 }

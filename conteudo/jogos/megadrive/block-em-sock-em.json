@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Block%20em%20Sock%20em%20(WR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--block-em-sock-em--capa-e5bf6f.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--block-em-sock-em--logo-c1b4b8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--block-em-sock-em--previa-c1abb9.png",
   "ano": 2022,
   "generos": [
     "Quebra-cabeças"
@@ -11,10 +14,17 @@
   "_romArquivo": "Block em Sock em (WR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 562920,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssVideoEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "e5bf6f9ad29aea1bf50530013054d9fc",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_logo": "c1b4b84cdea2ae0888cc82eb837ae888",
+  "_ssMd5_previa": "c1abb9c369aff78e13031d500556233e",
+  "_ssMd5_caixa3d": "054c00a877e88fa42d203c3f4fc22ae3"
 }

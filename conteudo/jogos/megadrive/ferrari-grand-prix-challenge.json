@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ferrari%20Grand%20Prix%20Challenge%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ferrari%20Grand%20Prix%20Challenge%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ferrari-grand-prix-challenge--capa-3e432d.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/1b1aaf466f0bd1ebc4d91f0c42abfddf.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f8e533347b0b2ac127391faaaae71357.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ferrari-grand-prix-challenge--capa-001732.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ferrari-grand-prix-challenge--banner-0fe72b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ferrari-grand-prix-challenge--logo-046c35.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ferrari-grand-prix-challenge--previa-f54385.png",
   "descricao": "Mais uma vez, Satoru Nakajima desembarca como personagem principal de um game de Fórmula 1 para Mega Drive. Em Ferrari Grand Prix Challenge, o jogador irá pilotar seu veloz F1 por 20 circuitos, sendo 16 deles, pistas oficiais da temporada 1992 da categoria. O jogo conta com equipes e pilotos oficiais e vários modos de jogo, como exibição, versus em tela dividida e campeonato completo, onde inclusive, antes de cada corrida, existe a prova de qualificação.",
   "ano": 1992,
   "generos": [
@@ -19,15 +20,29 @@
   "_romArquivo": "Ferrari Grand Prix Challenge (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 441,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "3e432d775b849f7f05e9e8311eaf7304",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "001732c2db904e00ff8e5e359c59fb92",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "34e9539aa120ca389db8b8ea27f6fbfd",
   "_ssMd5_caixa3d": "2581e3da4f7d1fc0e56857a11c619533",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "046c351959888dbfac9b723452bd47a4",
+  "_ssMd5_banner": "0fe72bc72d08d18263cf041a02e656b9",
+  "_ssMd5_previa": "f543855b9e7aa8d92c02b30e9398c919",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ferrari-grand-prix-challenge--cartucho-us-af2cc3.png"
+  },
+  "_ssMd5_cartucho_us": "af2cc3836684a96f5f183a4c4bfe72da",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ferrari-grand-prix-challenge--caixa3d-us-d68982.png"
+  },
+  "_ssMd5_caixa3d_us": "d689825f59116e55be0809f2b1a89698"
 }

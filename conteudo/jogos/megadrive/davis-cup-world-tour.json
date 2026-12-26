@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Davis%20Cup%20World%20Tour%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/02324a9c8b92a21a2ff33bf976e6345c.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f08458d1ea270604755f74908de270a8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--davis-cup-tennis--capa-51bf5a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--davis-cup-tennis--banner-212b3d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--davis-cup-tennis--logo-8d0d0f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--davis-cup-tennis--previa-191925.png",
   "descricao": "A Copa Davis é um evento anual de equipes internacionais de tênis masculino. Os países participantes, compostos por diferentes jogadores, competem em partidas individuais e de duplas. O campeonato inteiro foi disponibilizado neste jogo, e os jogos são jogados usando uma perspectiva de terceira pessoa.\n\nExistem diferentes tipos de quadras e níveis de dificuldade. Além do campeonato, você também pode praticar, entrar em torneios ou jogar partidas de exibição. Trabalhe junto com um amigo como equipe ou participe de partidas individuais. Além dos golpes familiares, o tempo é importante para determinar a quantidade de spin.",
   "ano": 1993,
   "generos": [
@@ -14,13 +16,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Davis Cup World Tour (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 551,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "51bf5ad9cf237eb76e5d898169078a48",
+  "_ssMd5_logo": "8d0d0fea9630827dbf15b89cf3ced2c8",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "9ebf95263f1f26ab1215942873b65ac3",
+  "_ssMd5_cartucho": "83588f19e03151b7aee520625f03e50a",
+  "_ssMd5_previa": "19192528ff2c6e94b59146d82da09435",
+  "_ssMd5_banner": "212b3d00b03ce27c8542a7375d884d24"
 }

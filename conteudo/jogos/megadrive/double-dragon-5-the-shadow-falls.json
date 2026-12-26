@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Double%20Dragon%205%20-%20The%20Shadow%20Falls%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/aeb3c9ae699f8dae1e9d9a6378f85b6f.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/9077ce55ba293bab4278d5e5e47a9106.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/b98e2557db8a08dcece0938f7a249e38.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-v-the-shadow-falls--capa-6b9aa3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-v-the-shadow-falls--banner-ed3eef.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-v-the-shadow-falls--logo-d6ebf5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-v-the-shadow-falls--previa-abb7d2.png",
   "descricao": "Double Dragon retorna, desta vez como um jogo de luta, aos moldes de Street Fighter. Ele não continua o enredo da série, mas é baseado na série animada Double Dragon, que é vagamente baseada no jogo arcade original, Jimmy e Billy e uma série de outros personagens lutam em um torneio de lutadores.\r\n\r\nO Mestre das Sombras, que criou um vírus mortal com o qual planeja destruir o mundo, está esperando por você no final do caminho para a vitória. Você terá que lutar contra muitos personagens malignos antes de enfrentar o Mestre das Sombras. Derrote-o e o mundo estará salvo para outro dia.",
   "ano": 1994,
   "generos": [
@@ -17,11 +18,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Double Dragon 5 - The Shadow Falls (US).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 352,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "d6ebf51437472116d901ac4568e967b7",
+  "_ssMd5_capa": "6b9aa3a944b828f0b6032473b0349ae7",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "e876fe03142fdb08bcae1bd49349025e",
+  "_ssMd5_caixa3d": "92c4a145eb52e41684091f0d8b36c434",
+  "_ssMd5_previa": "abb7d2f3b27b3da8d34b5af45052e0f3",
+  "_ssMd5_banner": "ed3eefada7b1c80521db8b60c3b36275"
 }

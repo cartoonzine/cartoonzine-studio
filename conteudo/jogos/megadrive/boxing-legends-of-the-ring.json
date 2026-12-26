@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Boxing%20Legends%20of%20the%20Ring%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4c09eb40e1bee440039e38fd73e128ce.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--boxing-legends-of-the-ring--capa-312950.png",
   "banner": "https://cdn2.steamgriddb.com/hero/08a945fc5e35ae662b681eeedbfaa1da.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/47d980252dd7c0054cbf6ee1b1e6c8b4.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--boxing-legends-of-the-ring--logo-09cb3e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--boxing-legends-of-the-ring--previa-ce3fc2.png",
   "descricao": "Boxing Legends of the Ring é um simulador de boxe que coloca você frente a frente com grandes ícones da história do esporte, como Sugar Ray Leonard e Roberto Durán. O título apresenta o modo Career, onde o objetivo principal é criar um lutador, treinar seus atributos e subir no ranking mundial para conquistar o cinturão. As mecânicas fundamentais utilizam uma perspectiva pseudo-3D atrás do ombro, focando na precisão de golpes, esquivas e no gerenciamento da barra de energia e resistência. Cada oponente possui padrões de ataque e fraquezas distintas, exigindo estratégia tática durante os rounds. O jogo também oferece o modo Exhibition para combates rápidos e disputas multijogador local.",
   "ano": 1993,
   "generos": [
@@ -19,10 +20,18 @@
   "_romArquivo": "Boxing Legends of the Ring (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1028,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "09cb3e1fc40bc3bc842ff2516580aba1",
+  "_ssMd5_capa": "31295081f1b03f56042d656a46eebc46",
+  "_ssMd5_previa": "ce3fc23e40aa8f28b29990f0d92551d0",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "6e9748b20aaad40413be9a78cb486169",
+  "_ssMd5_caixa3d": "8ab18171149b3a9bed60ba4e5be43fa4"
 }

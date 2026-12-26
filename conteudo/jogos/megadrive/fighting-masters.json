@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fighting%20Masters%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fighting%20Masters%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fighting-masters--capa-0beaee.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/e71724f2e5114f51bb81c1403e09a142.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fighting-masters--capa-85ea95.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--fighting-masters--banner-e38663.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--fighting-masters--logo-667475.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--fighting-masters--previa-9799dc.png",
   "descricao": "Para tentarem escapar de uma supernova, 12 sistemas estelares mandam seus representantes para um torneio de luta organizado por uma raça de seres superiores, cujo prêmio para o vencedor será a proteção de seu planeta natal. Fighting Masters é um jogo de luta onde 12 alienígenas se enfrentam em batalhas em modo torneio ou em modo versus para 2 jogadores.",
   "ano": 1992,
   "generos": [
@@ -14,18 +16,33 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Fighting Masters (JP - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 396,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "0beaeeb48f87dfc9fe3dbc1be8d1d276",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "85ea959b337f0053f87685ab630d9d6f",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "d702084643c30f93e4e73a21fe9c07ec",
   "_ssMd5_caixa3d": "134dd8fa6b1873efb9ed53914d311126",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "667475158f2fe16b47942e1c66aa8df9",
+  "_ssMd5_previa": "9799dc326bc0096126b96b88407ac76c",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fighting-masters--cartucho-us-829acc.png"
+  },
+  "_ssMd5_cartucho_us": "829accf1deeffb2e5c980f1a85dff2e5",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fighting-masters--caixa3d-us-2e0f79.png"
+  },
+  "_ssMd5_caixa3d_us": "2e0f795e5031d642a0ede71fb72b1b16",
+  "_ssMd5_banner": "e386634fc8aba7f1c4a6804c9e3cc91e"
 }

@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dragons%20Eye%20Plus%20-%20Shanghai%203%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-s-eye-plus-shanghai-3--capa-c4c322.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-s-eye-plus-shanghai-3--logo-b1c9db.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-s-eye-plus-shanghai-3--previa-774186.png",
   "descricao": "Dragon's Eye é uma conversão do famoso jogo de tabuleiro de combinação de azulejos conhecido internacionalmente como Shanghai, e é muito semelhante ao Shanghai II: Dragon's Eye. O jogo apresenta versões de Shanghai e Dragon's Eye para um ou dois jogadores, uma dúzia de layouts de azulejos com dois conjuntos de peças (um conjunto tradicional de mahjong e um conjunto de fantasia medieval) e várias outras opções de jogo, incluindo dicas.",
   "ano": 1991,
   "generos": [
@@ -14,11 +17,19 @@
   "jogadores": 2,
   "_romArquivo": "Dragons Eye Plus - Shanghai 3 (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 18379,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "c4c322eda9477e7a66f73f9ade59f415",
+  "_ssMd5_logo": "b1c9dbefe5ff275856d15ca3928aa465",
+  "_ssMd5_previa": "774186d24769573f657cce148acd1c48",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "5eb8b7ec413be66ca7b20d3dc692452e",
+  "_ssMd5_caixa3d": "8d6f46eee26e39348b2f644762889895"
 }

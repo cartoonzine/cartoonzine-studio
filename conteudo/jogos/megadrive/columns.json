@@ -6,9 +6,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Columns%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Columns%20(WR)%20(Sega%20Ages).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8bf4a891762f8fbd20be532d407cc174.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/4cbace718a6d34d099a0a7fc63b576f0.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/172fd0d638b3282151bd8f3d652cb640.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--columns--capa-7d71b9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--columns--banner-aa842a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--columns--logo-8f7464.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--columns--previa-4ac8b3.png",
   "descricao": "Viaje através do tempo e enfrente o grande desafio de Columns, o passatempo favorito dos mercadores fenícios. Neste jogo fascinante, você deve juntar as peças coloridas que vão caindo, formando colunas verticais, horizontais e até diagonais.\r\nA medida que você vai jogando, as peças começam a cair com velocidade cada vez maior, tornando o jogo ainda mais vibrante. Você não pode perder tempo, pois se as pedras chegarem ao topo da tela você não terá a mínima chance.\r\n0 relógio está contra você, use toda sua habilidade e planeje a melhor estratégia. Jogue sozinho ou chame um amigo para disputar com você.\r\nColumns, o jogo fácil de aprender e difícil de largar!",
   "ano": 1990,
   "generos": [
@@ -22,10 +23,29 @@
   "_romArquivo": "Columns (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 264,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "7d71b9c1dfeb86ef423fc7750f6d3651",
+  "_ssMd5_logo": "8f7464466acb2f686d4e0c1d9b9cee2f",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_previa": "4ac8b32bca8e964fb536579b5182daf4",
+  "_ssMd5_cartucho": "3c106204bd26b8199d56f585440daf21",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "36b36b37b3c9d0b5b1a7dcae762beae7",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--columns--cartucho-us-d32b56.png"
+  },
+  "_ssMd5_cartucho_us": "d32b561978a523669b255dcc4aaaf41a",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--columns--caixa3d-us-b8dbea.png"
+  },
+  "_ssMd5_caixa3d_us": "b8dbea9f538249c947dbabc113f88f5a",
+  "_ssMd5_banner": "aa842a8da9ce452fbf6f03fdbd4f117c"
 }

@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gambler%20Jiko%20Chuushinha%20-%20Katayama%20Masayuki%20no%20Mahjong%20Doujou%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--gambler-jiko-chuushinha-katayama-masayuki-no-mahjong-doujou--capa-8baf80.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--gambler-jiko-chuushinha-katayama-masayuki-no-mahjong-doujou--banner-dff8f3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--gambler-jiko-chuushinha-katayama-masayuki-no-mahjong-doujou--logo-a5bd00.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--gambler-jiko-chuushinha-katayama-masayuki-no-mahjong-doujou--previa-c176a9.png",
   "descricao": "Gambler Jiko Chuushinha: Katayama Masayuki no Mahjong Doujou é um tradicional jogo de mahjong de 4 jogadores baseado no mangá de Masayuki Katayama, um dos muitos produzidos pela Game Arts ao longo dos anos. O jogo oferece um modo de jogo livre e um modo de história alegre que segue os personagens de Katayama, um grupo de estudantes que jogam mahjong para resolver suas diferenças. Há também um modo &quot;Mahjong Dojo&quot; que questiona você sobre aspectos do jogo, a fim de ajudá-lo a aprender a jogar melhor.",
   "ano": 1990,
   "generos": [
@@ -12,17 +16,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Gambler Jiko Chuushinha - Katayama Masayuki no Mahjong Doujou (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 18457,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "b13c489de5a46f728e32021b0999b38d",
   "_ssMd5_caixa3d": "02bfc486043d076de530fc3a1321f22e",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "8baf8000f54473fb05d1e9376a9bba50",
+  "_ssMd5_logo": "a5bd00afa1ab3d6e89fe59739d426b0f",
+  "_ssMd5_banner": "dff8f3e8e181d9e7537c45898cf7f717",
+  "_ssMd5_previa": "c176a96b1e6e4bd69695e3cc6f9fa6bc"
 }

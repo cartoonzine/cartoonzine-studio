@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Final%20Blow%20(JP).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--james-buster-douglas-knockout-boxing--capa-3c27ec.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/0395b98de9a261e0dbc630e72b6bf183.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--james-buster-douglas-knockout-boxing--capa-e79172.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--james-buster-douglas-knockout-boxing--banner-8b3152.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--james-buster-douglas-knockout-boxing--logo-9244e8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--james-buster-douglas-knockout-boxing--previa-f4a325.png",
   "descricao": "Originalmente batizado como Final Blow no Japão, a SEGA resolveu aproveitar a fama meteórica do boxeador James Buster Douglas para colocá-lo como principal personagem deste jogo no lançamento ocidental, que acabou, assim, herdando também o nome do pugilista no novo título. Trata-se de um jogo de boxe de movimentação lateral, com os modos carreira, para um jogador, e exibição, para até dois.\nA versão de Mega Drive não deve ser confundida com o jogo de Master System de mesmo nome, que é completamente diferente.",
   "ano": 1990,
   "generos": [
@@ -14,18 +16,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Final Blow (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 614,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "3c27ec2028e6fc31b5259cc04bceeb43",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "e7917266966a96e637a264577c063b6c",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "34b965019418f485a8971d7e2fa66aa6",
   "_ssMd5_caixa3d": "49ec42321b02a28a7674651a3f80e56b",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "9244e804c82e61413934af8ac2f4c28a",
+  "_ssMd5_banner": "8b31527c422290cd63556e81047d83da",
+  "_ssMd5_previa": "f4a325503c86133f6b75d1e2fb4e974a"
 }

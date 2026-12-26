@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Desert%20Strike%20-%20Wangan%20Sakusen%20(JP%20-%20KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f03923abada8ac4917edee2c9d817a71.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/172a0351dd06161e7774ba5a3abe865b.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/0df5fcb5ab87cc8dd75a36baadb6f3f1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--desert-strike-return-to-the-gulf--capa-e1c3b8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--desert-strike-return-to-the-gulf--banner-deb09d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--desert-strike-return-to-the-gulf--logo-551fa1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--desert-strike-return-to-the-gulf--previa-588093.png",
   "descricao": "Se você acha que a Guerra do Golfo está terminada, se engana, pois inesperadamente um louco assumiu o poder no Oriente Médio. A comunidade internacional conhece muito pouco sobre este chantagista, mas possui evidências suficientes de suas habilidades militares para considerar muito seriamente suas ameaças.\r\nVocê foi escolhido pelo Presidente dos Estados Unidos para realizar uma série de perigosas campanhas aéreas no deserto a fim de esmagar de uma vez por todas, este inimigo hostil.\r\nA guerra é dura e cheia de perigos constantes, mas você não irá enfrentar sozinho esta difícil batalha: seu co-piloto estará sempre ao seu lado, responsabilizando-se pela munição e pelas operações de guindaste. Assim, escolha-o bem, porque com isto será mais provável que você consiga livrar o mundo dos horrores da Terceira Guerra Mundial!!!",
   "ano": 1992,
   "generos": [
@@ -17,11 +18,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Desert Strike - Wangan Sakusen (JP - KR).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 63,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "e1c3b827fca62be06e4f4d43fe027af5",
+  "_ssMd5_logo": "551fa114d608f24d958b9c7b20aa5ba0",
+  "_ssMd5_banner": "deb09d4a99f48337d38f0a30afbc6a13",
+  "_ssMd5_previa": "588093225ccd3a151e32121062d4ca8c",
+  "_ssMd5_cartucho": "12742f4ac61fdce24bbce5fe6908359d",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "2fd91430474076f7232a9faf1fc1791e"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/California%20Games%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/7b298f3b3b0b9abbdd66731a055fe26a.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/531a7cd663a71126b81fb5a68f6d62dc.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/0164681a5e7cab55bfaa89e9c524c9f0.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--jogos-de-verao--capa-e8e7b6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--jogos-de-verao--banner-ec0a8d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--jogos-de-verao--logo-cce422.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--jogos-de-verao--previa-6bd690.png",
   "descricao": "O verão chegou e não existe época melhor para se praticar alguns esportes muito radicais: surf, skate, bicicross, footbag e patinação! E também não existe lugar melhor para isso do que a Califórnia. É para lá que você vai...\r\nPegue sua prancha reme, e drope as mais perfeitas ondas! Com o skate, faça suas manobras no perigoso half-pipe. Exercite o seu pé com o fabuloso footbag e deslizando sobre os patins. Pedale sem parar sua bicicross e mostre como você é fera no assunto!\r\nSão cinco opções de esportes e para até nove corajosos! Entre nesta e entre rápido antes que o verão acabe!",
   "ano": 1991,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "California Games (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 348,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "e8e7b6d0a4f3f157d5e94a2f1a4081b1",
+  "_ssMd5_logo": "cce4220da86eacf111b350434c9b0bbe",
+  "_ssMd5_banner": "ec0a8d0c7b0defa7f150b8b07d5fc8a6",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "41005bcf826183994e245b994357577b",
+  "_ssMd5_caixa3d": "db59e756219177abed78f51c92fcdf20",
+  "_ssMd5_previa": "6bd69010619f0139613f60c63db504e4"
 }

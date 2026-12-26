@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Demolition%20Man%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3eb40f9f2618ae1d75dfef20df35002e.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/d5873360bcb11868e074da394e7e1fd8.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/02567caa1db3675f90a53fd5b2740a32.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--demolition-man--capa-cf0eb9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--demolition-man--banner-e24ec2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--demolition-man--logo-00df1b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--demolition-man--previa-65b402.png",
   "descricao": "Um policial durão. Um criminoso psicopata. Uma missão: conseguir matar antes de morrer. Dois homens entraram no futuro trazendo com eles os valores brutais de um mundo que já não existe mais. Você é John Spartan, acusado de ser o principal responsável pela morte de vários reféns no passado. Agora, livre da prisão de segurança máxima de San Angeles, você é a única esperança da polícia para deter Simon Phoenix, seu antigo rival que agora está foragido. Nos cinemas Sylvester Stallone, ou melhor, Demolidor (Demolition Man) levou a melhor! No Mega Drive? Bem, isto só depende de você.\r\n\r\nDemolition Man é um jogo de ação para o Sega Mega Drive baseado no filme de 1993 &quot;O Demolidor&quot;.",
   "ano": 1995,
   "generos": [
@@ -17,11 +18,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Demolition Man (US - EU).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 245,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "00df1b0281a7451ad8f5ed57c0fb104d",
+  "_ssMd5_capa": "cf0eb9f37a0ff98ab8ecfdabfd61bc19",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "4575b146473fdde8ddf261eab382489b",
+  "_ssMd5_caixa3d": "8dc358246b872eab4ea476e5804f6505",
+  "_ssMd5_previa": "65b40238829bbd1e913bc29300bfc220",
+  "_ssMd5_banner": "e24ec2e82c39b41c2c47248cc350e383"
 }

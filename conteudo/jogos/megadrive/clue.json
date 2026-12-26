@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Clue%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/77018e74ee931fad4eeaa4de72c26b74.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/e1d4b23fb807f2a1de063bfb84a468d4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--clue--capa-864943.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--clue--banner-7909e3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--clue--logo-bf0219.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--clue--previa-a0c5a6.png",
   "descricao": "Baseado no jogo de tabuleiro Clue (Detetive no Brasil). Um assassinato ocorreu em uma mansão. Você joga como um dos 6 suspeitos neste caso. Você tem que descobrir quem cometeu o crime e com que arma e onde na mansão ocorreu. Existem 5 níveis de dificuldade que, basicamente, lhe dão menos informações quanto mais difícil o nível.",
   "ano": 1992,
   "generos": [
@@ -13,13 +15,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 6,
+  "fundoImagem": "banner",
   "_romArquivo": "Clue (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 549,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "8649439943518688ee30ea34cddbf8ef",
+  "_ssMd5_logo": "bf0219ed90c2a3f678a20f86ac6561f4",
+  "_ssMd5_banner": "7909e337514e45b373cc257dda7585e7",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "b231947894aa9b73db14a5cc416f7d1f",
+  "_ssMd5_previa": "a0c5a647ebe692c8ae6a6218a80e60a4",
+  "_ssMd5_caixa3d": "8287cb5910fac51ca967cb6f01b71223"
 }

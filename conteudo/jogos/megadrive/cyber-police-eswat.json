@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cyber%20Police%20-%20ESWAT%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/42f5e114ede67cfe2f6b17e556585281.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/ae98e3391c4268302e0e8f97c3c005bb.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/82c04dc6225e97782704775949a97ea3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--e-swat--capa-efe71f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--e-swat--banner-d17124.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--e-swat--logo-dbfa69.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--e-swat--previa-25347b.png",
   "descricao": "Você está olhando para E.Y.E., a mais poderosa organização terrorista. Mas você é o maior defensor da paz do planeta. Dizime a linha de combate inimiga com sua super metralhadora. Incinere os bandidos com seu lançador de chamas. Você começa como um soldado comum, e à medida que o combate avança vai se tornando cada vez mais poderoso, até se tornar um membro especial da E-SWAT.\r\n\r\nAtaque ferozmente! Aniquile helicópteros, máquinas e robôs maníacos. Sinta o perigo (e o cheiro) dos esgotos subterrâneos habitados por criaturas malignas, prontas para a destruição total. Enfrente os monstros biônicos, e prepare-se para a batalha final! Serão 8 missões, e o combate será cruel. Você terá armas high tech, mas também precisará de muita garra para vencer! E-SWAT conta com sua ajuda. O que você está esperando?",
   "ano": 1991,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Cyber Police - ESWAT (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 103616,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "efe71f62a88c991265729e34525e756b",
+  "_ssMd5_logo": "dbfa69317dba365bcc6ba01b5f30803c",
+  "_ssMd5_banner": "d17124656a1e35b3b170af3c89457dfc",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "7aadcfc1151dfe4320c7e0d15005a4c8",
+  "_ssMd5_previa": "25347b12d8e07929d5445c3be1c7c300",
+  "_ssMd5_cartucho": "a4bf618e2011e23aed9650170687b927"
 }

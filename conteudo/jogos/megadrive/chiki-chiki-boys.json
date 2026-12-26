@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chiki%20Chiki%20Boys%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chiki%20Chiki%20Boys%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/7f91c6ccb8219e71017cb71ea8d48963.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/60e02fd9633a6c2500d5d0fc371f21e0.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/0189eee3401cf07ec0bb15b54859d25e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chiki-chiki-boys--capa-28d5f7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chiki-chiki-boys--banner-1fb918.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chiki-chiki-boys--logo-9e36a0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chiki-chiki-boys--previa-bceabd.png",
   "descricao": "Ninguém na pacifica cidade de Alurea estava preparado quando os monstros atacaram. Criaturas sombrias e repugnantes infestaram o lugar, destruindo todos os seus habitantes. Bem, quase todos...\r\nNaquele mesmo dia a Rainha deu a luz a gêmeos! Hoje os filhos do Rei Chiki Chiki estão crescidos e prontos para dar um fim naqueles que um dia massacraram a sua cidade.\r\nEscolha entre ser Chiki Boy 1, mestre espadachim como o pai, ou Chiki Boy 2 que, semelhante à mãe. tornou-se um grande conhecedor de magias. Salve os três mundos - Terra, Ar e Água - na ordem que preferir. O importante é cumprir o seu objetivo final: trazer a paz de volta à sua terra e devolver o reino aos seus verdadeiros herdeiros!",
   "ano": 1993,
   "generos": [
@@ -20,10 +21,29 @@
   "_romArquivo": "Chiki Chiki Boys (JP - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 320,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "9e36a041bd682791ec3b2b593bb41baf",
+  "_ssMd5_capa": "28d5f7fbb4db7e4f126a532a37466b52",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_cartucho": "042bc940bb9ac0fa878f0fb2e2a349b9",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "f415559201e35a8888c6484e1c3eb6e7",
+  "_ssMd5_banner": "1fb918879d18de4ee2984878fe70eb01",
+  "_ssMd5_previa": "bceabdbe50e21ffa308ac0bef6d6d01e",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chiki-chiki-boys--caixa3d-us-afff36.png"
+  },
+  "_ssMd5_caixa3d_us": "afff362dcd0858106d126beaa5470bcc",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chiki-chiki-boys--cartucho-us-863473.png"
+  },
+  "_ssMd5_cartucho_us": "8634738715fca1780f86b34661e931b5"
 }

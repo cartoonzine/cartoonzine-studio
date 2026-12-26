@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/College%20Footballs%20National%20Championship%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/64ef5c1864c15c6625f19bc89e80e17d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--college-football-s-national-championship--capa-1f0a0b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--college-football-s-national-championship--banner-e69809.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--college-football-s-national-championship--logo-feca01.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--college-football-s-national-championship--previa-2562c5.png",
   "descricao": "Lançado ao mesmo tempo que &quot;Bill Walsh College Football 95&quot;, este jogo de futebol americano não foi licenciado e não apresentou nenhum grande nome para ele. Foi considerado um clone do &quot;NFL Football '94 Starring Joe Montana&quot;, apenas uma versão atualizada, mas agora com equipes universitárias. Possui 32 potenciais universitárias de quatro grandes divisões, permitindo que você jogue jogos de exibição ou que lhe permita competir em um torneio para alcançar o 1º lugar do ranking, ao contrário de competir em uma temporada para obtê-lo. Também tem a opção de jogar no Team Player, permitindo que você controle quatro jogadores ao mesmo tempo.",
   "ano": 1994,
   "generos": [
@@ -13,13 +16,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "College Footballs National Championship (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1036,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "feca016d3e64101df3b54e17c9482881",
+  "_ssMd5_capa": "1f0a0b509bcf6218195ff58f548bd052",
+  "_ssMd5_banner": "e69809706d4ab6e5e5222c5a9af6de83",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "2562c54ae942ea3b8d940f7accf0f074",
+  "_ssMd5_cartucho": "d86ecfcaa308e1e137bc796e57148de4",
+  "_ssMd5_caixa3d": "a9c9d2e9412d254372b7daf1b360a060"
 }

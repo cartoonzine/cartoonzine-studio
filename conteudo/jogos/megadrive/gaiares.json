@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Gaiares%20(JP%20-%20US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--gaiares--capa-de9020.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/d24589391509652df4271534189b61b3.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/5999d574e8875e9a4f7e6aeddbfd4899.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--gaiares--capa-3b52d0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--gaiares--banner-77df53.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--gaiares--logo-533759.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--gaiares--previa-4e8dc7.png",
   "descricao": "É o ano 300x. A Terra foi devastada por humanos negligenciados, deixando um terreno baldio inabitável e poluído. Os terroristas do espaço Gulfer, planejam colher a poluição para fazer uma espécie de arma de lixo. Os mocinhos, os Leezaluth, não estão felizes com isso, então eles decidem que precisam pilotar a Terra antes que Gulfer faça isso. Eles dão à Terra um ultimato: destruir o Gulfer ou os Leezaluth destroem a Terra. Para ajudá-los, Leezaluth dá ao último herói da Terra, Dan, uma arma especial: o sistema TOZ. Por que os Leezaluth não prendem Gulfer eles mesmos? Não está exatamente claro. Então, nós temos a premissa de um shooter de deslocamento lateral. A atração principal aqui é o sistema TOZ. O TOZ é um orbe que segue sua nave e você pode atirar nas naves inimigas para absorver suas armas. Usando o TOZ, Dan vai lutar através de 8 fases cheias de inimigos e chefes realmente grandes.",
   "ano": 1990,
   "generos": [
@@ -19,15 +20,19 @@
   "_romArquivo": "Gaiares (JP - US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 172,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "de9020faa980831b991f27cb039eaf90",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "3b52d09dafb12ccb3775403d55d73fac",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "b97df92607db12dd61f08471e9b39106",
   "_ssMd5_caixa3d": "0f92a40f2667d6c5d0910ae274ed64fe",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "533759fbf19d02dc0e1dd149816c7013",
+  "_ssMd5_banner": "77df5356f5d6423eb0c1e529d7c68271",
+  "_ssMd5_previa": "4e8dc7218872f6e04a9db2e2ffd96fa7"
 }

@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chavez%202%20(MX).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f0ba269226ab26179069aca662e63820.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/8b2ba82a5be582b5c7a5080f419ae8dc.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chavez-ii--capa-b5537c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chavez-ii--banner-cf244f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chavez-ii--logo-cfaa90.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chavez-ii--previa-dc752d.png",
   "descricao": "Versão mexicana de &quot;Boxing Legends of The Ring&quot;, &quot;Chavez II&quot; é a sequela de &quot;Chavez&quot;, onde mais uma vez o jogador pode escolher entre nove boxeadores de ficção, incluindo o homônimo do jogo, Julio Cesar Chavez. Eles podem optar por participar de uma Exibição onde podem escolher qualquer lutador ou em Carreira e lutar até o topo do ranking para levar o Chavez a se tornar o Campeão do Mundo.\r\n\r\nA jogabilidade é uma perspectiva visão por trás do jogador que utiliza uma variedade de socos que vão desde cruzados regulares até &quot;Super Socos&quot; que exigem drenar o vigor do lutador, mas será mais devastador para os adversários. Os jogadores também podem criar seu próprio boxeador e o idioma do jogo é apenas em espanhol, incluindo comentários no jogo.",
   "ano": 1993,
   "generos": [
@@ -13,13 +15,23 @@
   ],
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Chavez 2 (MX).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 152481,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "b5537c5d75e0e7ea0a258d801df82320",
+  "_ssMd5_logo": "cfaa90097dd60161ccf20d677aac31ce",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "dc752d4cd85e64b26834272ced95e8b0",
+  "_ssMd5_cartucho": "1846a12f78c3dc8676ae61b4ef1fa471",
+  "_ssMd5_caixa3d": "15743a16e8d202130ca281a9c0ee63a8",
+  "_ssMd5_banner": "cf244f22a765b3e2e7126ea6abf2d38a"
 }

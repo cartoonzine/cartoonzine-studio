@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Canhao%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--canhao--capa-7f6990.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--canhao--logo-55b7a0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--canhao--previa-e93c9b.png",
   "descricao": "Teste sua pontaria!\r\nAperte o botão A, B ou C uma vez para fixar a mira do canhão, e outra vez para definir a força e atirar uma bala.\r\nA seta no meio da tela indica a direção e intensidade do vento, preste atenção pois ele pode mudar a trajetória da bala. Se você tiver sorte, talvez não tenha vento para você se preocupar!\r\nVocê pode jogar sozinho contra o Mega Drive ou desafiar um amigo para uma partida de dois jogadores.\r\nJogo de ação. O game não foi vendido em mídia física, mas lançado apenas na memória de alguns modelos do console Mega Drive vendidos no Brasil, como o Sega TecToy Super Mega Drive 3 com 71 jogos na memória. Jogo lançado exclusivamente no Mega Drive.",
   "ano": 2005,
   "generos": [
@@ -15,10 +18,18 @@
   "_romArquivo": "Canhao (BR) (Mega Drive 4).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 189123,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "55b7a0413a9ceda8744586dc528dc095",
+  "_ssMd5_capa": "7f6990134157517eb8d193b5ba74ca13",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "e93c9b350c8952e27b50388177b06a86",
+  "_ssMd5_caixa3d": "e4900d21f434c8b920df3bb77829e980",
+  "_ssMd5_cartucho": "446bf3b17fee61cb3f5c52fd1c4ce51f"
 }

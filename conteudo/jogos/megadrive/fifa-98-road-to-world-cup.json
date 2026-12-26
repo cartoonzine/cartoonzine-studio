@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/FIFA%2098%20-%20Road%20to%20World%20Cup%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/fd822c3218e21794ba031ccae20f82a4.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/2638be9dd1ea3d5c4ae72f102ab8eaad.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/39eeb760ae969ac68b500e302c683bca.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fifa-road-to-world-cup-98--capa-19fe2c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fifa-road-to-world-cup-98--banner-fc0830.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fifa-road-to-world-cup-98--logo-dcce2a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fifa-road-to-world-cup-98--previa-7acb6f.png",
   "descricao": "172 seleções competindo pelas suas correspondentes eliminatórias para a Copa do Mundo de 1998 e mais 11 ligas nacionais com os melhores times do mundo: assim é FIFA 98: Road to World Cup, um jogo com licença oficial da FIFA que traz um modo multiplayer avassalador para até quatro jogadores simultâneos e muitas melhorias em relação aos títulos anteriores, como jogabilidade mais rápida e I.A aprimorada.",
   "ano": 1997,
   "generos": [
@@ -19,14 +20,19 @@
   "_romArquivo": "FIFA 98 - Road to World Cup (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 124,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssMd5_cartucho": "7594a6e58d96a6ed1f034a00e4bc9a8f",
+  "_ssMd5_cartucho": "a48d8a2861852a10e204f2cfd3b13860",
   "_ssMd5_caixa3d": "d26d7304d734a3c769793ac2d303297c",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "19fe2c2f201745058625abd61a2b63be",
+  "_ssMd5_logo": "dcce2a786d69ce4dbab02e0b07bcf231",
+  "_ssMd5_banner": "fc0830884329060324abd30ced5d1473",
+  "_ssMd5_previa": "7acb6f0295123967f9b4b97420037f26"
 }

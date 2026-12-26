@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Double%20Dragon%202%20-%20The%20Revenge%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f6d49f4d032763d60265b1aa50cf537e.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/8f2e65c2d5797956636c41203cf99426.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/0df6570042b58ec026e899f45b8e840a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-2-the-revenge--capa-5191af.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-2-the-revenge--banner-93c9ca.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-2-the-revenge--logo-bb3703.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-2-the-revenge--previa-c93d79.png",
   "descricao": "A adorável Marian foi resgatada das garras da gangue Guerreiros Negros por Billy & Jimmy Lee no primeiro jogo do Double Dragon, mas agora a gangue a matou em represália à sua derrota inicial. Os Dragões devem agora embarcar em uma missão para vingar sua morte e derrotar os Guerreiros Negros pela segunda e última vez.\r\n\r\nA versão arcade original de &quot;Double Dragon II&quot; foi essencialmente uma versão melhorada do primeiro jogo. Além de oferecer áudio e visuais renovados, bem como novas armadilhas, movimentos e personagens inimigos, o &quot;Double Dragon II&quot; descartou os botões convencionais de soco e chute em favor de um sistema de ataque orientado à direção semelhante ao do beat 'em up original da Technos &quot;Renegade&quot;.",
   "ano": 1991,
   "generos": [
@@ -17,11 +18,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Double Dragon 2 - The Revenge (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 177,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "5191af4f66408981273df04e78bf3408",
+  "_ssMd5_logo": "bb37030867917d67662fe792adba2274",
+  "_ssMd5_banner": "93c9ca1d3c865a41328d31cb9a0bb090",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "c93d79d675bf472ed018cc80f42b6e58",
+  "_ssMd5_caixa3d": "a457f705ce426f636fa8908cce45a6ae",
+  "_ssMd5_cartucho": "39e3f2314b7eaeb7f152720c6ced645f"
 }

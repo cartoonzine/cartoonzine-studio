@@ -3,8 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Honoo%20no%20Toukyuuji%20-%20Dodge%20Danpei%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0ad1f4189d43213808a28a406977554c.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/e9ce6cda1926225d3344957ee24abf91.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--honoo-no-toukyuuji-dodge-danpei--capa-141294.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--honoo-no-toukyuuji-dodge-danpei--logo-66265e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--honoo-no-toukyuuji-dodge-danpei--previa-aeaaff.png",
   "descricao": "Honoo No Toukyuuji Dodge Danpei é um jogo de queimado (dodgeball, no exterior) baseado no animê/mangá de mesmo nome criado por Tetsuhiro Koshita. O jogo é mostrado de perfil em visão inclinada e o jogador toma controle de um time de 4 personagens, sendo um principal e três de suporte, que terão que acertar os jogadores do time oponente de várias maneiras possíveis, inclusive com arremessos especiais bem difíceis de serem esquivados. Em modo versus, dois amigos podem disputar partidas de exibição, e no modo campeonato, até 6 pessoas podem escolher seus times para jogar.",
   "ano": 1992,
   "generos": [
@@ -17,15 +18,18 @@
   "_romArquivo": "Honoo no Toukyuuji - Dodge Danpei (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 18392,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
   "_ssMd5_cartucho": "49547d544f1c68bae6c8f163de957284",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "35ef780d9c46a2503410972dbcd32412"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "35ef780d9c46a2503410972dbcd32412",
+  "_ssMd5_logo": "66265e0379c29c4644cb2926a65cc41a",
+  "_ssMd5_capa": "141294f3891d587750ba3eb387143b4a",
+  "_ssMd5_previa": "aeaaff87038bc784e7f11accd98e2239"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Crue%20Ball%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/475f0f874233971a148955f61a9a70c3.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crue-ball-heavy-metal-pinball--capa-da25b0.png",
   "banner": "https://cdn2.steamgriddb.com/hero/45175cbfb3fb9f9d79b0fbc19f61377b.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/f1073ececc1cb427bc9a42faac136c0f.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crue-ball-heavy-metal-pinball--logo-379dd1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crue-ball-heavy-metal-pinball--previa-78aaa7.png",
   "descricao": "Atenção moçada: o maior concerto de Fliperama com Rock Pesado está prestes a começar! Você acaba de comprar um ingresso para uma festa inesquecível, muita música e diversão estão à sua espera.\r\nMas como sempre você ouvirá: &quot;Abaixe este Som!&quot; Destrua estes intragáveis anti-metaleiros, que só sabem chiar! Acabe com um bando de criaturas asquerosas e inimigos caretas que não gostam de uma boa música.\r\nAproveite, Crüe Ball lhe dará uma passagem (sem escalas!) para dentro do Fliperama, através de nove destruidores níveis de volume. Segure esta grande oportunidade e mostre a todos o Poder do Metal!!\r\n\r\nCrüe Ball é um jogo de pinball baseado no supergrupo de glam-rock Motley Crüe. O jogo apresenta versões em estilo Mega Drive das músicas &quot;Live Wire&quot;, &quot;Dr. Feelgood&quot; e &quot;Home Sweet Home&quot;.",
   "ano": 1991,
   "generos": [
@@ -18,10 +19,17 @@
   "_romArquivo": "Crue Ball (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 407,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "da25b0da95a6807b1d1fd73542abb705",
+  "_ssMd5_logo": "379dd120e8fd306c624550da1e762ba3",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_previa": "78aaa7d29a6a09bc94f4fea9046c2fbf",
+  "_ssMd5_cartucho": "4f78bff82b0a52e7a59672fc9800b01c",
+  "_ssMd5_caixa3d": "fea18903c4c41ab081a229bc6543efe9"
 }

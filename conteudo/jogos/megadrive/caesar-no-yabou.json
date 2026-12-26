@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Caesar%20no%20Yabou%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/dde80df92d7c87b16e7f5590a1988884.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/bc95e434ccce6fb6f5c77e387545ecb6.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/5c75765a72526e13a1a511b39cc7691c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--warrior-of-rome--capa-a389e0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--warrior-of-rome--banner-3fc7cf.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--warrior-of-rome--logo-62aced.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--warrior-of-rome--previa-322822.png",
   "descricao": "Warrior of Rome, também conhecido como Ambition of Caesar or Caesar no Yabou é um videogame de estratégia de guerra em tempo real para o Mega Drive, feito pela Micronet em 1991. O jogo é ambientado nas legiões romanas de Júlio César. Teve uma continuação conhecida como Warrior of Rome II.",
   "ano": 1991,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Caesar no Yabou (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 685,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "62aced73d9a2852a56ec85a576dc8474",
+  "_ssMd5_capa": "a389e0d85bddd5f1b6350ac79dd32d5c",
+  "_ssMd5_banner": "3fc7cf2131c600a5849d226283b1eebe",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "b8127a238db4db9e6e7516c25e10dbe5",
+  "_ssMd5_caixa3d": "c1d864d3ba4d941675fa14f06db36ef7",
+  "_ssMd5_previa": "3228229b80c7cb0e8f68e14ec99d35a0"
 }

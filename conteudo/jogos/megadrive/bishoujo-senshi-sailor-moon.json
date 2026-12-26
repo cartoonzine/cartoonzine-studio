@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bishoujo%20Senshi%20Sailor%20Moon%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/55be359052ca70e45a379325b839f305.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/9e3e4cf1277809df9ed84c0fff455f1b.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/6cb7ef7b3c015ae490e31cb5a3039d08.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bishoujo-senshi-sailor-moon--capa-65384a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bishoujo-senshi-sailor-moon--banner-0bff59.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bishoujo-senshi-sailor-moon--logo-e0c3fc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bishoujo-senshi-sailor-moon--previa-dd63a5.png",
   "descricao": "O jogo é baseado na popular série mangá/anime de mesmo nome. A heroína da série é uma estudante de 14 anos chamada Serena (Usagi na versão japonesa). Um dia ela encontra uma gata mágica chamada Luna, que diz a ela que foi escolhida para ser uma lutadora Sailor Moon, para encontrar o reino perdido da Princesa da Lua e lutar contra as forças das trevas lideradas pela malvada Rainha Beryl. Esta adaptação da história é um jogo beat-'em-up. Você pode controlar a própria Serena ou um de seus companheiros de Sailor Moon. Cada garota tem diferentes forças e ataques especiais. Você avança no jogo movendo-se em uma plataforma e derrotando os inimigos que encontrar. Você não pode seguir em frente sem derrotar todos os inimigos que continuam vindo até você.",
   "ano": 1994,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Bishoujo Senshi Sailor Moon (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 273,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "e0c3fcd1477df7788372e7649e6c99b1",
+  "_ssMd5_capa": "65384a0c436cd3631d88d0841ac3c7de",
+  "_ssMd5_banner": "0bff593435bcede099d419d33bd7aff2",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "fda5ab40a9291836af8f22189850cfa9",
+  "_ssMd5_caixa3d": "ca59efc1004f59f4c9b8b676a3162fba",
+  "_ssMd5_previa": "dd63a5d0dfb33ef2a340981275daee1a"
 }

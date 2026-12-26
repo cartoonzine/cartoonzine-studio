@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bill%20Walsh%20College%20Football%2095%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b9a622e378c5b374ef146bdc65efab02.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bill-walsh-college-football-95--capa-e62f56.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bill-walsh-college-football-95--banner-58cd11.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bill-walsh-college-football-95--logo-d47983.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bill-walsh-college-football-95--previa-fa85e6.png",
   "descricao": "Bill Walsh College Football 95 foi um dos muitos jogos de futebol lançados pela Electronic Arts no dia. Sequela de &quot;Bill Walsh College Football&quot; este jogo foi um pouco diferente, pois inclui uma temporada completa de equipes e estatísticas de jogador, rankings semanais e um modo de passagem sem janelas. Possui 38 equipes potênciais, como Florida State, Texas e Notre Dame para citar algumas. Há muitas partidas ofensivas e defensivas, em mais de onze formações ofensivas diferentes com cerca de oito opções por peça e seis diferentes formações defensivas.\r\n\r\nO jogo é aprovado pelo falecido Bill Walsh, ex-treinador profissional e universitário que venceu três Super Bowls.",
   "ano": 1994,
   "generos": [
@@ -13,13 +16,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Bill Walsh College Football 95 (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 729,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "e62f56f9de8b5ae11df5cfeb9c9fab8a",
+  "_ssMd5_logo": "d47983add4b098522cdb3976d3ab3050",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "fa85e62e8d2c70b19189688e4ed26b98",
+  "_ssMd5_caixa3d": "cea9aad62c1521824f884e2b70c09663",
+  "_ssMd5_cartucho": "eb6eb06b76f889602dcfeb952916d58e",
+  "_ssMd5_banner": "58cd115ed383827f41f55f7c2882f39d"
 }

@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Exo%20Squad%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Exo%20Squad%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--exo-squad--capa-f0da4b.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b8645aab12b6ba5e561fccefbf46cc0c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--exo-squad--capa-ec1bd6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--exo-squad--banner-5c500e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--exo-squad--logo-c9db81.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--exo-squad--previa-ff7965.png",
   "descricao": "ExoSquad é um jogo de ação para Mega drive da série animada de mesmo nome. Controle os membros de ExoSquad através de várias missões que seguem a história ou opte por um modo versus onde você enfrenta outro membro da unidade até vencer.",
   "ano": 1995,
   "generos": [
@@ -15,18 +17,33 @@
   "versao": "Europa",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Exo Squad (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 385,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "f0da4b6162e575a414954f8e44682dbf",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "ec1bd6a370fdd3235350971064b0e5af",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "361e9a5f231c18ad112a821cea2f230a",
   "_ssMd5_caixa3d": "dfc6ae1f5d7e88576097661d13bbb713",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "c9db810f8f0e27b7c519da6e0a0932e8",
+  "_ssMd5_banner": "5c500ead29bd5683e24ae177d40c0179",
+  "_ssMd5_previa": "ff79653b336628d663d550e5d7efd144",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--exo-squad--cartucho-us-cf4d86.png"
+  },
+  "_ssMd5_cartucho_us": "cf4d8661d64f7fe33183d47e120f2c8a",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--exo-squad--caixa3d-us-83b611.png"
+  },
+  "_ssMd5_caixa3d_us": "83b611fa5d472367ecaba68a529ff6c2"
 }

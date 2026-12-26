@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cosmic%20Spacehead%20(EU)%20(Rev-1).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cosmic%20Spacehead%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ced17100990de8151cfb09b71d35ade0.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/7d9f0a59588d364b73949d0853e45f19.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4769d940a4d2103ca18fbe965059c41e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cosmic-spacehead--capa-339fd5.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cosmic-spacehead--banner-991153.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cosmic-spacehead--logo-898fdf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cosmic-spacehead--previa-85b4c8.png",
   "descricao": "Linus caiu em um planeta distante chamado Terra, e voltou para casa novamente. O problema é que ninguém acredita em sua história do planeta que ele descobriu! Seu trabalho é ajudar Linus a voltar ao planeta Terra para tirar algumas fotos para convencer seus amigos. A jogabilidade consiste em duas partes, uma ação de aventura e arcade. No modo aventura, você pode explorar terras, encontrar objetos e conversar com pessoas. As sentenças podem ser construídas usando o ponteiro para selecionar ações ou objetos na tela (isso é semelhante à interface da LucasArts usada em jogos como Maniac Mansion). Alcançar muitos novos locais envolve o modo de ação, onde você precisará atravessar paisagens traiçoeiras e fugir de criaturas perigosas. Esta parte se parece com um jogo de plataforma de rolagem lateral. Depois de terminar uma sequência de ação, você não precisará fazer isso novamente caso decida revisitar um local. Sempre que desejar, você pode receber um password permitindo que você continue o jogo mais tarde a partir do mesmo ponto.",
   "ano": 1993,
   "generos": [
@@ -19,10 +20,29 @@
   "_romArquivo": "Cosmic Spacehead (EU) (Rev-1).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 548,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "339fd5bf0f8596a3a832debb66f42731",
+  "_ssMd5_logo": "898fdfda140031e798be05e6f381fa9c",
+  "_ssMd5_banner": "99115312edd30823966010a4c587adc6",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_previa": "85b4c822006d072319572f2b7c523c74",
+  "_ssMd5_cartucho": "5bf683f0516b89db9e0c29d31499bd75",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "69e8d2f623072dfae983c97ad65ee833",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cosmic-spacehead--cartucho-us-51ced3.png"
+  },
+  "_ssMd5_cartucho_us": "51ced379f657b32a5816f06b651b09cf",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cosmic-spacehead--caixa3d-us-e17afa.png"
+  },
+  "_ssMd5_caixa3d_us": "e17afa8f3fd0742d7fbf95e0dd0dd096"
 }

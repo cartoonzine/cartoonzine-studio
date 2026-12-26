@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Battle%20Mania%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a80cba401ff0f6ca36dbc6751ddd949d.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/4af0e3f08d279f5e0fa660bc86b70c78.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b369d61cbc6cec3d9fd68600c58ee431.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--trouble-shooter--capa-a970fb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--trouble-shooter--banner-83f605.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--trouble-shooter--logo-4092da.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--trouble-shooter--previa-0151ef.png",
   "descricao": "O filho do Rei Frederick e herdeiro do trono, o Príncipe Eldon, foi sequestrado pelo Blackball, um malvado grupo armado militar. Quando o desastre internacional parecia iminente, o coronel Patch chama o &quot;Trouble Shooter&quot; para cuidar do Blackball e seus malignos lacaios robóticos. Jogue como Madison e sua fiel ajudante Crystal nesta aventura de ação shoot-'em-up que leva você através de 5 fases do domínio de Blackball até a própria mente criminosa. Madison será capaz de derrotar Blackball e resgatar o Príncipe Eldon a tempo?",
   "ano": 1991,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Battle Mania (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 313,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "a970fba7a719ecd606db9257da83c5b9",
+  "_ssMd5_logo": "4092dac649dc8669f7508b9bf447d0a7",
+  "_ssMd5_banner": "83f605938fb264c426d3e4d7612e9859",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "0151ef35d3cfb674a6f33110819be0bd",
+  "_ssMd5_cartucho": "70e6a2e0b01a55c6d14e97a1947404a9",
+  "_ssMd5_caixa3d": "c411be92b6580adffdae38c23a22355d"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Devilish%20-%20The%20Next%20Possession%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/96f88e2ac4e50e31b264141abbdc51f0.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/e4cca6676486b7bfa6287b6a1b98065a.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/e6e23936f2d0414c639133d8b9721135.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--devilish-the-next-possession--capa-c300e3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--devilish-the-next-possession--banner-6fe8d0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--devilish-the-next-possession--logo-b7748c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--devilish-the-next-possession--previa-8d1cc1.png",
   "descricao": "O primeiro jogo da Genki é um jogo de paddle/pong com uma história de fundo. Era uma vez um príncipe e uma princesa que se amavam. Mas o malvado demônio ciumento chamado &quot;Y&quot; os transforma em &quot;raquetes&quot; de pedra. De repente, uma esfera azul caiu do céu, tornando-se a bola que as raquetes podem agora empurrar para frente, superando obstáculos e derrotando demônios.\r\n\r\nDevilish é diferente de outros jogos de &quot;raquetes&quot;, permitindo que você jogue com duas raquetes. A inferior se comporta como um raquete comum - você a usa para evitar que a bola caia. A parte superior pode se mover e girar, permitindo que você acerte a bola de diferentes ângulos e de diferentes partes da tela. Você avança através das fases, destruindo tijolos e inimigos, subindo até que o chefão da fase apareça.",
   "ano": 1992,
   "generos": [
@@ -18,11 +19,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Devilish - The Next Possession (US).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 409,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "b7748cab344883d39de09794e1bf4375",
+  "_ssMd5_capa": "c300e336cb3f07c987e03ee509848e12",
+  "_ssMd5_banner": "6fe8d0dd01936c343956aa1bee577675",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "8d1cc1c66ddb601e3ed569842217b3e6",
+  "_ssMd5_cartucho": "ffd40e5e3cd17e5de699861f57cd2a16",
+  "_ssMd5_caixa3d": "25fab3ff4722db99ae42c47042eb6251"
 }

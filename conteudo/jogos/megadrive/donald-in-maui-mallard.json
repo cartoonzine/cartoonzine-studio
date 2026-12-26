@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Donald%20in%20Maui%20Mallard%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Donald%20in%20Maui%20Mallard%20(EU)%20(Rev-A).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3aced2fdd639b3e6c4cda8d32c218edc.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/0fd044c19e22a3eb5eed99fe7bbb7bf5.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/88b5280a44fa9c0682bd336346bec6b1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--donald-in-maui-mallard--capa-57ca23.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--donald-in-maui-mallard--banner-8fc552.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--donald-in-maui-mallard--logo-2e6ad1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--donald-in-maui-mallard--previa-70f7ce.png",
   "descricao": "O poderoso artefato místico &quot;Shabuhm Shabuhm&quot; desapareceu misteriosamente.\r\nSe, ao amanhecer da próxima lua cheia, ele não for devolvido ao seu devido lugar, espíritos vudus se erguerão das trevas e destruirão toda ilha.\r\nSomente o Pato Donald, como o detetive particular Maui Mallard, poderá reaver o talismã roubado e restaurar a paz. Esta aventura tropical e a alta qualidade das animações dos estúdios Disney Interactive, fazem deste jogo um verdadeiro clássico dos video games.",
   "ano": 1995,
   "generos": [
@@ -18,11 +19,30 @@
   "fundoImagem": "banner",
   "_romArquivo": "Donald in Maui Mallard (BR).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 70,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "57ca23eaf585301663640327fd4b062e",
+  "_ssMd5_logo": "2e6ad1c47c386d2ea88eff4d009aa026",
+  "_ssMd5_banner": "8fc552d2c4627fa66b122f8f08e0808e",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_previa": "70f7ce342d631a672d42fbbf6c5fec45",
+  "_ssMd5_cartucho": "1c36b9f1f7effb5310356cd86d8dc9f7",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "br,eu",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "a0130fceb6fe22494d9455d8022f13f6",
+  "_cartuchos": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--donald-in-maui-mallard--cartucho-eu-5dfea8.png"
+  },
+  "_ssMd5_cartucho_eu": "5dfea8c8b07450ddc85aa343350f469a",
+  "_caixas3d": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--donald-in-maui-mallard--caixa3d-eu-8df690.png"
+  },
+  "_ssMd5_caixa3d_eu": "8df69010f0460013ebfedc9b5db6db4c"
 }

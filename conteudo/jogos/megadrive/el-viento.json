@@ -5,10 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/El.Viento%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/El%20Viento%20(US)%20(BR).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--el-viento--capa-20a74b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/bf96708cdf085ba206fc100ee802b4bb.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4397a09c4cb35e85a293b857c53c00ca.png",
-  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--el-viento--previa-59ca9e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--el-viento--capa-3bbfc2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--el-viento--banner-312aca.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--el-viento--logo-1ae786.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--el-viento--previa-43cb77.png",
   "descricao": "Em 1930, em Nova York, um culto sombrio planeja a ressurreição de seu mestre, o Príncipe Negro Hastur, a fim de controlar toda Nova York e o mundo. A máfia está do lado deles, financiando seus projetos sombrios e rituais necessários para trazer seu mestre das trevas para o mundo deles.\r\n\r\nO único que pode impedi-los é uma jovem garota chamada Annet... nascida da amaldiçoada linhagem de Hastur, ainda contra seus planos. Sua única arma: um bumerangue místico conhecido como El Viento...\r\n\r\nComo Annet, você vai enfrentar a máfia, navegando através de esgotos, cavernas e edifícios, coletando itens bônus ao longo do caminho.\r\n\r\nEl Viento é um jogo de plataforma de ação de 1991 desenvolvido pela Wolf Team para o Sega Mega Drive e publicado exclusivamente nos EUA e no Japão pela Renovation. É o primeiro jogo a ser lançado na trilogia, seguido por Earnest Evans e Anetto Futatabi.\r\n\r\nUm lançamento no Reino Unido, programado para ser distribuído pela Ubisoft por £44,99 em novembro de 1991, foi planejado, mas cancelado por razões desconhecidas.",
   "ano": 1991,
   "generos": [
@@ -22,16 +22,29 @@
   "_romArquivo": "El.Viento (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 389,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "20a74b87aba0a2d5e6fecfa9294f2cdf",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "3bbfc29b43265334dc65527c314d0980",
   "_ssVideoEm": "2026-12-08",
-  "_ssMd5_previa": "59ca9e6d09f128ed8fb6089feeea3d6e",
+  "_ssMd5_previa": "43cb77296cd93e92977c71e588306c4f",
   "_ssMd5_cartucho": "1bc3516da414b61c9f90fa9d63f8a911",
   "_ssMd5_caixa3d": "14efb41db8fd779b4894b43173b3944d",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "1ae786e25401e04d7344e462a2990e19",
+  "_ssMd5_banner": "312aca0840f668a22bc8b2d32a1cd0f9",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--el-viento--cartucho-us-1e35bf.png"
+  },
+  "_ssMd5_cartucho_us": "1e35bf483e9cd6b489bfa3e2cdb7013f",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--el-viento--caixa3d-us-81fb1f.png"
+  },
+  "_ssMd5_caixa3d_us": "81fb1f1058c0f1e5a9dcc00dd16eac9d"
 }

@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ferias%20Frustradas%20do%20Pica%20Pau%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/dc9a324c1975c7f03f65e6ccd6fb9e3f.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/60df09fbc0e95a8d56ddbe5da179f829.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ferias-frustradas-do-pica-pau--capa-d1f40d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ferias-frustradas-do-pica-pau--banner-2dd94c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ferias-frustradas-do-pica-pau--logo-06e908.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ferias-frustradas-do-pica-pau--previa-4658b4.png",
   "descricao": "Final de ano, as provas acabaram, as aulas também. O clima era perfeito para uma grande e divertida viagem de férias. As coisas já estavam todas nas malas: a TV, o som, as comidas...\nToda a turma estava pronta para o que parecia ser uma longa, porém, prazerosa viagem às montanhas. No meio do percurso, uma parada para uma fotografia de recordação: que péssima ideia!!!\nDepois do &quot;click&quot; e do &quot;flash&quot; da câmera, todos haviam sumido, deixando o Pica Pau desesperado com o desaparecimento de seus colegas. Isto só poderia ser mais um truque sujo do Zeca Urubu.\nAjude o personagem mais travesso e irônico dos desenhos animados da TV. Com uma diferença, agora é você quem dará as bicadas.\n\nPica-Pau pode pular, correr apertando duas vezes pra frente e bicar (pra cima, pra baixo, pra esquerda ou pra direita dependendo de onde você está e que direção é apertada) para derrotar inimigos que podem ser combinados com o botão de pulo se o jogador estiver fora de alcance. Há itens para ajudar durante a aventura, como um foguete para guiá-lo, um chifre para acordar Leôncio e um pincel.",
   "ano": 1996,
   "generos": [
@@ -13,17 +15,23 @@
   "versao": "Brasil",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Ferias Frustradas do Pica Pau (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1061,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "30a08ccd89f50fabbe5fc8edb76b7e9f",
   "_ssMd5_caixa3d": "c066e52e939d5032a5e3a664c0ad12a8",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "d1f40dda510506336cb51b4136934cf0",
+  "_ssMd5_logo": "06e90892144dd543cdcc390595058969",
+  "_ssMd5_banner": "2dd94c8447d77a20df2c880c7d05f56f",
+  "_ssMd5_previa": "4658b4116bebfe500c230207b67dacd0"
 }

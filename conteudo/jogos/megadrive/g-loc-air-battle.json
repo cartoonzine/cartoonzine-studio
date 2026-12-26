@@ -5,8 +5,9 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/G-LOC%20-%20Air%20Battle%20(WR).md"
   ],
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--g-loc-air-battle--capa-2f44b1.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/416f5b47f5885ae27e3a55f3bc5dc847.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/822d89cbb5bfba186f2eb78a8b3156e8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--g-loc-air-battle--banner-8f4b6d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--g-loc-air-battle--logo-cf4190.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--g-loc-air-battle--previa-97bf8c.png",
   "descricao": "&quot;Citizens Defence Force&quot; não confia nas Nações Unidas para manter a paz no mundo conturbado do século XXI. Eles confiscaram uma horda de aviões e navios de guerra e, como leal à ONU, cabe-te a ti abatê-los. \r\nO jogo está dividido em várias fases, elas próprias divididas em sub-fases em terra e no mar, cada uma com um limite de tempo rigoroso e um número alvo de aviões a abater.  Tens mísseis e armas normais à tua disposição. Os aviões podem sobreviver a alguns embates.\r\nSe não conseguires completar uma secção no tempo previsto, perdes uma vida, mas o número de aviões abatidos anteriormente não é reposto, o que torna a segunda tentativa mais fácil. Se destruíres mais inimigos, terás acesso a aviões melhores.",
   "ano": 1993,
   "generos": [
@@ -19,15 +20,19 @@
   "_romArquivo": "G-LOC - Air Battle (WR) (Sega Channel).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 414,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssMd5_capa": "2f44b18c0448228a4b1b6ea4ce79b72a",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "3816bcd5816f6e0324b3ea1a33e50fba",
   "_ssMd5_caixa3d": "bcd390cfb1031451728d9b48d11609c5",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "cf4190a4e769dccd115a41a4fc8259a4",
+  "_ssMd5_banner": "8f4b6d24ed6a43641ef80aad0c64c430",
+  "_ssMd5_previa": "97bf8c8750d696ae4f13ed2efa235d6c"
 }

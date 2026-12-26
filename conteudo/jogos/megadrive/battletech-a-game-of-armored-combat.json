@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Battletech%20-%20A%20Game%20of%20Armored%20Combat%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8723cab321d765a712e8aafb463336d8.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/2315bbb5fcfea3f27447cc12be090a6f.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/0c08c9a2d2855dbc244a177f7ba2bfaf.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battletech-a-game-of-armored-combat--capa-d3c1db.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battletech-a-game-of-armored-combat--banner-ccb5c6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battletech-a-game-of-armored-combat--logo-4df775.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battletech-a-game-of-armored-combat--previa-3adf63.png",
   "descricao": "Assuma o controle de um Mad Cat 'Mech enquanto você lança seu caminho através de várias fases de caos mecanizados. Use metralhadoras, lança-foguetes, mísseis teleguiados, lança-chamas, minas e bombas atômicas para derrotar a ameaça inimiga invasora. As diferentes fases têm diferentes terrenos, como neve, gelo e pântanos, que afetam o progresso do seu 'Mech. Você também pode destruir os Mechs menores dos inimigos pisando neles.\nBattletech: A Game of Armored Combat é um jogo de ação top down lançado para o Sega Mega Drive exclusivamente na América do Norte. Pertence ao universo MechWarrior.",
   "ano": 1994,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Battletech - A Game of Armored Combat (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 615,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "4df7754c42d7f3b050bc7185ccf12917",
+  "_ssMd5_capa": "d3c1db1e4ba05c13905e193a8cfee572",
+  "_ssMd5_banner": "ccb5c6ba381920b89d0f53e05d0f23b3",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "3adf631ac1ae67a34d75b94427ac653a",
+  "_ssMd5_cartucho": "d4d39bf9e1934c32a2d3729f70a5a961",
+  "_ssMd5_caixa3d": "970349ed6a4b1fc1f8577e1a3a98238e"
 }

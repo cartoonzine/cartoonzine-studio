@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Double%20Dribble%20-%20The%20Playoff%20Edition%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4a4f0fe7f441b9d59bd60f32f88f2e47.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/7c948a6237104a9551f3f49e51b30ba1.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/772e5fb884f6c15057b1d3ed9a8cf8b2.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--double-dribble-the-playoff-edition--capa-76937f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--double-dribble-the-playoff-edition--banner-cdc0ea.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dribble-the-playoff-edition--logo-8be995.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dribble-the-playoff-edition--previa-2e6288.png",
   "descricao": "Mais um jogo de basquete para a grande biblioteca de jogos de esporte do Mega Drive. Em Double Dribble: The Playoff Edition, o jogador pode escolher dentre 16 times compostos por jogadores fictícios para jogar partidas de exibição e playoffs, esta última modalidade, com suporte a password. No modo multiplayer, o jogo suporta até 8 jogadores simultâneos com o uso de dois multitaps Sega Team Player Adapters.",
   "ano": 1994,
   "generos": [
@@ -18,11 +19,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Double Dribble - The Playoff Edition (US).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 670,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "76937f2fcef28dff3b720d1eeaf4fb18",
+  "_ssMd5_logo": "8be99587047ddeff5544924c0b94c646",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "2e6288c51da729431058260abdb719be",
+  "_ssMd5_cartucho": "f739bd7ea2daa83b7a4674a9bbe9eba3",
+  "_ssMd5_caixa3d": "29ccff87c1d1f92d3d572eda6fcabe7d",
+  "_ssMd5_banner": "cdc0ea1991b18fc52c78c08fc71e1883"
 }

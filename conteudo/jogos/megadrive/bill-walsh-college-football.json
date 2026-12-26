@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bill%20Walsh%20College%20Football%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3d26c330c0597498d61a5769fb2638cd.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/2f3d395c85afc8dbef9679a64fba2115.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bill-walsh-college-football--capa-9c3de1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bill-walsh-college-football--banner-409989.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bill-walsh-college-football--logo-39affd.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bill-walsh-college-football--previa-83f22f.png",
   "descricao": "O jogo possui 24 equipes de futebol americano universitário da temporada de 1993 e 24 das equipes universitárias de todos os tempos desde 1978. Os modos de jogo incluem exibição, eliminatórias e eliminatórias de todos os tempos.\r\n\r\nO playbook consiste em 56 jogos ofensivos e 52 jogos defensivos. Na ofensiva, os corredores podem mergulhar, girar e cercar. Além disso, o passe é tratada por ter os receptores em suas próprias caixas com janelas. Quando na defesa, os defensores podem mergulhar no transportador de bola e levantar as mãos para bloquear chutes ou interceptar passes.\r\n\r\nO jogo também possui quatro condições climáticas (claro, ventoso, chuva e neve) e três trimestres diferentes (20, 40 e 60 minutos).",
   "ano": 1993,
   "generos": [
@@ -14,13 +16,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Bill Walsh College Football (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 747,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "9c3de1e65da7484f60a6ba088fd16363",
+  "_ssMd5_logo": "39affdbb4453305dd892d709ba2883a3",
+  "_ssMd5_banner": "4099892380e8961593952e37549dbb51",
+  "_ssMd5_previa": "83f22f32abe9d9349ccc741c7a9e6a95",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "c8eba043cda3d3c899f3ca1b6e60630f",
+  "_ssMd5_caixa3d": "5922eb79963eb23507a1138d2365fc60"
 }

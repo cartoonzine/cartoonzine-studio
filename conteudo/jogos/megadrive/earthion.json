@@ -26,8 +26,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Earthion%20(US)%20(Ver-5.3.0%20-%20Fix).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Earthion%20(US)%20(Ver-5.3.0).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1382980e32116c861245fd5ac9820dc2.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/94c52c22e9daa36a5c8da95c2a3575d1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--earthion--capa-686f37.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--earthion--banner-9a8131.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--earthion--logo-c79b2a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--earthion--previa-62fea7.png",
   "descricao": "Volte às origens dos games 16-bit com Earthion, o novo shoot 'em up da Ancient!\r\n\r\nCom os recursos da Terra esgotados e o meio ambiente em colapso, a maior parte da humanidade fugiu para Marte. Porém, quando invasores hostis atacam a Terra, não resta escolha: é lutar ou desaparecer. No papel da pesquisadora ambiental Azusa Takanashi, você pilota o caça espacial de ponta YK-IIA e lidera o contra-ataque mais importante da história humana — perder não é opção.\r\n\r\nO jogo traz oito fases cheias de ação, com visuais impressionantes, gameplay frenético, efeitos especiais marcantes e uma trilha sonora poderosa composta pelo lendário Yuzo Koshiro, mantendo a tensão lá em cima enquanto você luta para salvar o futuro da humanidade.",
   "ano": 2025,
   "generos": [
@@ -36,17 +38,33 @@
   "versao": "Brasil",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Earthion (BR) (1.8.0).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 493865,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "0e062a0d859ceb0917a9b8fe53574723",
   "_ssMd5_caixa3d": "adf6271bc6d8f47e262305517d4fd48c",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "686f37696252f8da0ed3781541ce9970",
+  "_ssMd5_logo": "c79b2ad6458cffe4b225757c93ebd89b",
+  "_ssMd5_banner": "9a8131de4e3683dcb97937d392d141e3",
+  "_ssMd5_previa": "62fea774f500a6bed929096dc708390e",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "br,jp,us",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--earthion--caixa3d-jp-989ee1.png"
+  },
+  "_ssMd5_caixa3d_jp": "989ee13a177b79fee676f78d1106f6da",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--earthion--cartucho-us-0e062a.png"
+  },
+  "_ssMd5_cartucho_us": "0e062a0d859ceb0917a9b8fe53574723"
 }

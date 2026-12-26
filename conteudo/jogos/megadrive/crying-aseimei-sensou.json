@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Crying%20-%20Aseimei%20Sensou%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--bio-hazard-battle--capa-01d618.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--bio-hazard-battle--banner-01de00.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--bio-hazard-battle--logo-5c9a1d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--bio-hazard-battle--previa-8c763c.png",
   "descricao": "A civilização no planeta Avaron é, de longe, mais avançada do que a Terra. As pessoas desenvolveram criaturas biogênicas especiais - moscas gigantes, caranguejos e outros animais. Infelizmente, esses monstros se rebelaram contra os Avaronianos e ameaçaram conquistar o planeta. Depende de você salvar o planeta Avaron da invasão!\r\n\r\n&quot;Bio-Hazard Battle&quot; é um shooter espacial com rolagem horizontal. Você pode escolher uma das quatro naves, cada uma com seus próprios ataques. Durante o jogo, você pode atualizar as armas das suas naves coletando esferas coloridas flutuantes. Você pode armazenar até três armas diferentes ao mesmo tempo, executando ataques em diferentes direções.",
   "ano": 1992,
   "generos": [
@@ -12,13 +16,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Crying - Aseimei Sensou (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 152,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "5c9a1dad1a105574bb849b84316a09b0",
+  "_ssMd5_capa": "01d618b8d8812c42721f631327f104ce",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "8c763c714fb875b7642da61f1bea1898",
+  "_ssMd5_cartucho": "b663d89754463d65d27f097bc12fd746",
+  "_ssMd5_caixa3d": "e06c3166691f77a404357bf54fb4493b",
+  "_ssMd5_banner": "01de004876234161e6b3a04d9ef59307"
 }

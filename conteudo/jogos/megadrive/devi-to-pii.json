@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Devi%20to%20Pii%20(JP)%20(Mega%20Drive%20Mini%202).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--devi-to-pii--capa-f0f2e0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--devi-to-pii--banner-72a99d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--devi-to-pii--logo-6565d0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--devi-to-pii--previa-7869dd.png",
   "descricao": "Devi & Pii is a 2022 action game developed and published by Sega for the Sega Genesis. The player uses two paddles to save angels known as &quot;Pii&quot; while battling against &quot;Devi&quot; that attempt to stop them. It is one of the sixty games included in the Sega Genesis Mini 2 dedicated console, and is one of several games released exclusively for the system.",
   "ano": 2022,
   "generos": [
@@ -11,13 +15,22 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Devi to Pii (JP) (Mega Drive Mini 2).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 481691,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "f0f2e0775539a30cda58f47b38b82465",
+  "_ssMd5_logo": "6565d0750cd5008afd8d84041b032d6f",
+  "_ssMd5_banner": "72a99dc8ee6918969a2f597663ba981c",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "341fce234d27eafa9c563ecde55b9d9f",
+  "_ssMd5_previa": "7869dd13c22c8e8135e5883e8d12c210"
 }

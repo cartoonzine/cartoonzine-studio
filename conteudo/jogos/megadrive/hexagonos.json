@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hexagonos%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--hexagono--capa-ae4160.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--hexagono--logo-ef4a57.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--hexagono--previa-8cdf54.png",
   "descricao": "Jogo de tabuleiro. O game não foi vendido em mídia física, mas lançado apenas na memória de alguns modelos do console Mega Drive vendidos no Brasil, como o Sega Tec Toy Super Mega Drive 3 com 71 jogos na memória. Jogo lançado exclusivamente no Mega Drive.",
   "ano": 2005,
   "generos": [
@@ -14,14 +17,17 @@
   "_romArquivo": "Hexagonos (BR) (Mega Drive 4).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 189119,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
-  "_ssMd5_caixa3d": "6ecea821fe7e98b4863f8930b4a548cd"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "6ecea821fe7e98b4863f8930b4a548cd",
+  "_ssMd5_capa": "ae4160d9d58466684e57c05c7b1019d2",
+  "_ssMd5_logo": "ef4a572c11ac82b022aa39fc89dd31ab",
+  "_ssMd5_previa": "8cdf5400db4923482750d08ff1d61443"
 }

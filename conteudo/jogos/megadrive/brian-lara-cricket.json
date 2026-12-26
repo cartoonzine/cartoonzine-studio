@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Brian%20Lara%20Cricket%20(AU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Brian%20Lara%20Cricket%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/86a0def8cc003b22386f8a7326256607.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/3d47cfcbeb05718274c74e0bf12768b1.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/c5fef3dcb868d5f42dbf93bcba194bc3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--brian-lara-cricket--capa-ed6c65.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--brian-lara-cricket--banner-b73680.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--brian-lara-cricket--logo-821965.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--brian-lara-cricket--previa-6defa4.png",
   "descricao": "Brian Lara Cricket é um jogo de críquete de 1995 para o Sega Mega Drive criado pela Audiogenic Software e Codemasters lançado exclusivamente na Europa. .\r\n\r\nEnquanto Brian Lara Cricket foi o primeiro jogo de críquete a ser aprovado por Brian Lara, a sua engine de jogo deriva do lançamento do jogo de 1993 &quot;Graham Gooch World Class Cricket&quot; para Amiga, Atari ST e IBM PC (ele mesmo é uma pseudo-sequela do jogo de 1985 &quot;Graham Gooch's Test Cricket&quot;).\r\n\r\nCom exceção da imagem de Brian Lara, o jogo não possui uma licença de qualquer jogador de críquete oficial, então usa jogadores de fictícios.",
   "ano": 1995,
   "generos": [
@@ -18,10 +19,27 @@
   "_romArquivo": "Brian Lara Cricket (AU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 573,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "ed6c6529fa633b916c8e71033d86bda9",
+  "_ssMd5_logo": "821965448bc7b199708f957684184eb6",
+  "_ssMd5_banner": "b73680fe3d737f14bfab73c95f9cb055",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_previa": "6defa488a34b56892ed1560525d72bd1",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "370fdabb59e206a570e2fe65e5be07d0",
+  "_ssMd5_cartucho": "b1b0d4999a85066fdfdb608934533ae7",
+  "_caixas3d": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--brian-lara-cricket--caixa3d-eu-370fda.png"
+  },
+  "_ssMd5_caixa3d_eu": "370fdabb59e206a570e2fe65e5be07d0",
+  "_cartuchos": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--brian-lara-cricket--cartucho-eu-f8372c.png"
+  },
+  "_ssMd5_cartucho_eu": "f8372c1804cce3a91c9ead8577406dde"
 }

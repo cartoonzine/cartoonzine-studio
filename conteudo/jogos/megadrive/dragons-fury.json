@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dragons%20Fury%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/99374900f0449f347f44710595fe4b1d.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/84e618ddb6aedd7566b837569ca0875f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-s-fury--capa-6c5e9f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-s-fury--banner-f85a73.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-s-fury--logo-e6eb46.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-s-fury--previa-2e3e30.png",
   "descricao": "Imagine um jogo de aventura no formato de pinball e você terá Dragon's Fury. Seu herói é uma pequena bola de prata e seu campo de batalha é uma máquina de pinball de três níveis. Usando sua bola, você pode derrotar monstros, acumular pontos e entrar nas fases bônus. Se você jogar com habilidade suficiente, poderá acionar todos os tipos de bônus de acumulação de pontos. Se você conseguir um bilhão de pontos, você pode lutar contra o chefão e ver o final do jogo.",
   "ano": 1992,
   "generos": [
@@ -13,13 +15,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragons Fury (US - EU).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 160,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "6c5e9f2f92230822f440dffce794ea6d",
+  "_ssMd5_logo": "e6eb463fe957b0b4a8893f6ba02bbba1",
+  "_ssMd5_banner": "f85a73a57061237969d4360cf5d12616",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "eb528486ed9a8fc42023ee139e21e82d",
+  "_ssMd5_caixa3d": "c0123f9b9555ad90c961497b2849cf06",
+  "_ssMd5_previa": "2e3e3042ce8f9aedc6c2a1f35f1cbb24"
 }

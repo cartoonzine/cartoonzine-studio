@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chakan%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Chakan%20(US%20-%20EU)%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3de3f6ebe3f7554a6d7dfa7f594b7202.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/9eb8fa96eba106cb46386b868b9fbdcb.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/5592ac79b01cc0548f8a58114a011955.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chakan--capa-ac7c01.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chakan--banner-7888b2.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chakan--logo-3f01d6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chakan--previa-9963ba.png",
   "descricao": "Muitos anos se passaram desde que minha arrogância me condenou a esta vida que agora levo. Sofro por um dia ter sido tão valente e combatido a própria morte na busca do grande prêmio: ser um homem eterno!\r\nApós 20 tortuosas vidas, preciso desesperadamente descansar. Mas para conseguir a paz necessito vivenciar o inferno. Tudo aquilo que rasteja, anda ou voa, terá que sentir o peso da minha espada. Tudo que se encontra vivo precisará morrer em minhas mãos.\r\nPara um objetivo tão sangrento conto somente com minhas espadas e meus conhecimentos em alquimia. Eles terão que ser suficientes para destruir todas as criaturas deste mundo. Somente assim serei libertado desta agonia que me tortura a cada dia e poderei simplesmente... morrer em paz!",
   "ano": 1992,
   "generos": [
@@ -20,10 +21,19 @@
   "_romArquivo": "Chakan (US - EU) (Sega Channel).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 133,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "3f01d674bfcf1d5513553b5d64587c2d",
+  "_ssMd5_capa": "ac7c01561a7d0afc8c597a7585d55c99",
+  "_ssMd5_banner": "7888b20adc4ec5050ac1b778f19ac804",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "4b3f25cd229126b1ec05101371944004",
+  "_ssMd5_cartucho": "d4ac7c360b8d9bd23e641590536e3031",
+  "_ssMd5_previa": "9963ba18523dfc5968266122225ce455"
 }

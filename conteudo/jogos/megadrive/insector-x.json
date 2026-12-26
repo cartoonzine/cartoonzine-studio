@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Insector%20X%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Insector%20X%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--insector-x--capa-88b40b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/08027f325b385cf6df38c8bf89f6ebd2.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/21cb1476287433e4d32cda7f20196c6a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--insector-x--capa-5fe58c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--insector-x--banner-c9b79f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--insector-x--logo-5d1a3d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--insector-x--previa-b75318.png",
   "descricao": "Depois de tantas guerras, os homens desapareceram da face da Terra. O planeia inteiro ficou para os insetos. O único remanescente da nossa espécie deve agora combater todos eles. Para ser menos reconhecido, ele se equipou para se parecer com um inseto também.\nEle sobrevoará as ruínas do nosso planeta combatendo estes pequenos seres. Seu principal armamento não será um spray mas sim eficientes armas laser. E os inimigos não dão simples picadas, mas atiram e matam.\nVoe com ele e veja como os insetos podem ser ainda nais nocivos do que você pensava!",
   "ano": 1990,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Insector X (JP - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 478,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "88b40b31b67733c755aacf4efdbd97cd",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "5fe58c127606c9ee3e09f1ef0c6031ac",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "d9c401ec0cd4f4bad94032904dff4985",
-  "_ssMd5_caixa3d": "54e94973e6eeebd537874a7878bb3d1a"
+  "_ssMd5_caixa3d": "54e94973e6eeebd537874a7878bb3d1a",
+  "_ssMd5_logo": "5d1a3d5b1951715db8fee32e7ccd70ea",
+  "_ssMd5_banner": "c9b79f942c5f5068c7cd516c2807ebb1",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_ssMd5_previa": "b753184f05e175a6955e3fb8f1a5697d",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--insector-x--cartucho-us-ba6b1c.png"
+  },
+  "_ssMd5_cartucho_us": "ba6b1c39b15c66ab619e6cc2a2ec379c",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--insector-x--caixa3d-us-47face.png"
+  },
+  "_ssMd5_caixa3d_us": "47face7a11ee94b9024d96d207d47151"
 }

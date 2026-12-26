@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dick%20Vitales%20Awesome%2C%20Baby!%20College%20Hoops%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4099b47c5baf9424d29b3519d29f7e46.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/571064165ebaea8f38b14c42d27e6865.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b5385961c08290e3097e9e4784c65807.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dick-vitale-s-awesome-baby-college-hoops--capa-80d0e3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dick-vitale-s-awesome-baby-college-hoops--banner-26a8eb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dick-vitale-s-awesome-baby-college-hoops--logo-437907.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dick-vitale-s-awesome-baby-college-hoops--previa-a559b8.png",
   "descricao": "Dick Vitale, o famoso treinador e comentarista de basquete universitário, emprestou sua voz única a este jogo para o Sega Mega Drive. Existem quatro níveis de profundidade para o comentário. Outro aspecto da licença é que a variedade de estratégias e formações ofensivas e defensivas para o uso do jogador e da IA são retiradas das páginas do livro de estratégia do técnico Vitale.\r\n\r\nO jogo apresenta uma perspectiva pseudo-3D de 3/4 semelhante à disponível no console SNES no Modo 7. Há 32 times universitários para escolher em quatro conferências, e os jogos são jogados pelas regras oficiais da NCAA. Os modos de jogo disponíveis incluem Jogo Simples, 2-on-2, Slamfest (um simples concurso de enterradas) e Torneio. A IA pode assumir o controle da defesa e o jogo pode ser jogado sem regras de falta.",
   "ano": 1994,
   "generos": [
@@ -18,11 +19,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Dick Vitales Awesome, Baby! College Hoops (US).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1047,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "437907f4b2e92aba0712c3bfb97530b2",
+  "_ssMd5_capa": "80d0e357e884c41442da0195d21fb935",
+  "_ssMd5_banner": "26a8eb48f6dd58393f9e82daa5023082",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "a559b855190b3b7b96eeb7e642fec521",
+  "_ssMd5_cartucho": "6778c2b490663027da5ae22c86fa3155",
+  "_ssMd5_caixa3d": "39791c142ff228bbd882727109117755"
 }

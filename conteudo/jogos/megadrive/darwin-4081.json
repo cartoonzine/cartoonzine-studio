@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Darwin%204081%20(JP%20-%20KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b8e73ec00c67d7b918483881aad8420f.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/cd104144865dfdc44c8eada8deefe352.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/c8735cd626f650edda58c2aded2ceed4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--darwin-4081--capa-90f2cf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--darwin-4081--banner-7e207b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--darwin-4081--logo-5ded9b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--darwin-4081--previa-ad1344.png",
   "descricao": "Lakya é uma civilização tecnologicamente avançada em um planeta distante da nossa própria galáxia. Os habitantes do planeta, sem saber, libertaram a força vital do planeta, Evol. Enquanto Evol se afasta de Lakya, ela alcança um planeta chamado Cokyo, cujos habitantes a usam para atacar e invadir Lakya. Agora, os guerreiros de Lakya devem lutar contra o exército invasor usando o próprio Evol.\n\nDarwin 4081 é um shoot'em up de rolagem vertical baseado no arcade &quot;Super Real Darwin&quot; de 1987 da Data East. A principal atração do jogo é a capacidade de evoluir sua nave em uma ampla variedade de formas diferentes, cada uma com suas próprias habilidades de ataque, coletando DNA derrubado pelos inimigos. Outros aprimoramentos aumentarão a velocidade da nave, darão a você uma objeto que segue sua nave ou até aumentarão o poder de suas bombas inteligentes. O jogo apresenta um design de arte futurista surreal apropriado ao seu título.",
   "ano": 1990,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Darwin 4081 (JP - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1043,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "90f2cfba45fa61d54302ad7285ae9445",
+  "_ssMd5_logo": "5ded9bf6d5954eeaecffba1310a179a4",
+  "_ssMd5_banner": "7e207b978d0a0f142f90509f528b29a1",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "b24a8fd2b9c4915c788cdedcd80edd56",
+  "_ssMd5_caixa3d": "b6e3f5c21ebb4d2cf5f67a6b9a7e2a7c",
+  "_ssMd5_previa": "ad1344fb41d973bed40e84132ea1eca4"
 }

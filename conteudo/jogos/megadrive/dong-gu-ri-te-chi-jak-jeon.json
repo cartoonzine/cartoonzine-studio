@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dong%20Gu%20Ri%20Te%20Chi%20Jak%20Jeon%20(KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a662ca88a074f175f029638d8e37a1a6.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/1211f0aa22b0518fcf1694d875ff259e.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/74c6b0cef2b73bba9ac5310a4bec5b4d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dr-robotnik-s-mean-bean-machine--capa-7fa331.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dr-robotnik-s-mean-bean-machine--banner-fff006.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dr-robotnik-s-mean-bean-machine--logo-2c804e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dr-robotnik-s-mean-bean-machine--previa-299354.png",
   "descricao": "Dr. Robotnik's Mean Bean Machine é uma versão de Puyo Puyo com uma história que envolve os personagens dos jogos de Sonic the Hedgehog. O malvado Dr. Robotnik decide transformar os cidadãos de Beanville em robôs. Cabe ao jogador salvá-los de sua desgraça. O jogador coloca pares de feijões nas masmorras, tentando criar grupos de quatro em cores correspondentes. Ele ou ela deve desafiar os robôs do Dr. Robotnik a uma batalha e derrotá-los, e eventualmente enfrentar o próprio Robotnik.",
   "ano": 1993,
   "generos": [
@@ -17,11 +18,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Dong Gu Ri Te Chi Jak Jeon (KR).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 71,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "7fa33179fe9d596a75851316c3e5c2ab",
+  "_ssMd5_logo": "2c804e0e370317b666a5b94ff641ec49",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "6b2c8163d19f345cf687b23f70376fb9",
+  "_ssMd5_previa": "299354d155748a66b311a077be3a538e",
+  "_ssMd5_banner": "fff006cf5275cfab522b8f8774ca13b3",
+  "_ssMd5_caixa3d": "eb428fafc84d384dd08bf0f4d0ed1395"
 }

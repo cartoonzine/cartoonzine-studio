@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Best%20of%20the%20Best%20-%20Championship%20Karate%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3a4a50283032dd92888b0607d67bb76a.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/80e586cbaa133952ac92d63d967ce9b7.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/6a14a740d22dc687d749167c3325d776.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--best-of-the-best-championship-karate--capa-97f2eb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--best-of-the-best-championship-karate--banner-a89c4f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--best-of-the-best-championship-karate--logo-db7f04.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--best-of-the-best-championship-karate--previa-734f6b.png",
   "descricao": "Best of the Best Championship Karate é um realista jogo de luta. Depois de escolher seu lutador por seus parâmetros (força, vigor e resistência), você pode escolher entre 55 movimentos diferentes. Depois você pode treinar seu lutador em uma academia antes das lutas reais. Para dominar o jogo, é preciso alternar treinamentos e lutas, pois o treinamento melhora vigor, força e resistência. Tenha cuidado, perder uma luta reduz esses parâmetros, então você precisa estar pronto antes de entrar no ringue!",
   "ano": 1993,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Best of the Best - Championship Karate (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 480,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "db7f04766957c9c756ed6fec7cb032a0",
+  "_ssMd5_capa": "97f2eb468fc554e5a66bfc75825e92ed",
+  "_ssMd5_banner": "a89c4f60789a9ce9c2c7257ec5a70877",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "734f6b9cb669061c7d373a0756075d3e",
+  "_ssMd5_cartucho": "bd834a08cce65858365bcec7df4de4ee",
+  "_ssMd5_caixa3d": "ba9032fa3c254a24ee9d4a943aec182f"
 }

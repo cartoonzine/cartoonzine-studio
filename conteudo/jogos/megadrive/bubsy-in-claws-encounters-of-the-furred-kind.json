@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bubsy%20in%20-%20Claws%20Encounters%20of%20the%20Furred%20Kind%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/021f3f147bb763073c430964d62ffa0f.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/884a06e5988eb41cfbd466142929bffe.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/d460714d921ae13103d1231664e4df28.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--bubsy-in-claws-encounters-of-the-furred-kind--capa-915325.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--bubsy-in-claws-encounters-of-the-furred-kind--banner-2d851e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--bubsy-in-claws-encounters-of-the-furred-kind--logo-199a13.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--bubsy-in-claws-encounters-of-the-furred-kind--previa-0991a6.png",
   "descricao": "Bubsy in Claws Encounters of the Furred Kind é um jogo de plataforma para o Sega Mega Drive lançado pela Accolade em 1993. É o primeiro da série Bubsy the Bobcat, e foi lançado no auge da &quot;guerra de mascotes&quot; nas quais mascotes de empresas como Sonic e Mario estrelavam populares video games.\r\n\r\nBubsy foi criado por Michael Berlyn, e durante a produção foi divulgado para ser &quot;o próximo Sonic the Hedgehog&quot;, apenas para receber críticas mistas de críticos. No entanto, gerou várias sequências, incluindo Bubsy II, e um piloto foi feito para uma série de desenho animado com o personagem.\r\n\r\nNeste jogo de ação de 15 fases, o jogador é Bubsy, the bobcat, que tem que derrotar os Woolies, os alienígenas que roubam novelos de lã. Existem cinco locais diferentes, como selva, oeste selvagem, etc., onde o jogador tem que pular e pousar em seus inimigos para matá-los. Cada vez que termina a fase, o jogador tem que derrotar o chefão, que fica em um nave alienígena.",
   "ano": 1993,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Bubsy in - Claws Encounters of the Furred Kind (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 279,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "915325816eabeecb6ed8a09858fff2bb",
+  "_ssMd5_logo": "199a13acca69ce0af77c910a4a0721c6",
+  "_ssMd5_banner": "2d851e19a37b37c5a87e46795558c1b5",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "59f4d7eab5a4b7024b674c6a51feaddd",
+  "_ssMd5_previa": "0991a60c1ea2cc6bc6b58f3da259c233",
+  "_ssMd5_caixa3d": "2d34a20905f1c20e78f495014d9fa023"
 }

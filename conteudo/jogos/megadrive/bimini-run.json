@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bimini%20Run%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/32e0a18fb35892a696a8c8f8fb791c77.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/3d785623be45a644c66a1632ed688914.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bimini-run--capa-c5f3d2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bimini-run--banner-6f79e5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bimini-run--logo-d312c6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bimini-run--previa-eaafd1.png",
   "descricao": "Você é Kenji Ohara, um especialista em barco a motor. O malvado Dr. Orca sequestrou sua irmã Kim. Juntamente com sua melhor amiga Luka, você deve encontrar seu esconderijo em uma ilha deserta e resgatar sua irmã de suas garras. Mas isso não será fácil, pois o Dr. Orca enviou seus capangas para detê-lo!\r\n\r\nEste é um jogo de ação de vela. Você navega em seu barco a motor de uma visão em perspectiva de terceira pessoa, aumentando e diminuindo sua velocidade, evitando iates e outros obstáculos e derrubando os inimigos que estão tentando detê-lo.",
   "ano": 1990,
   "generos": [
@@ -14,13 +16,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Bimini Run (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1025,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "c5f3d2a0c313d0e69fb168127e4f3c7e",
+  "_ssMd5_logo": "d312c6f1d9e28e3f57ecd38dfc69fa91",
+  "_ssMd5_banner": "6f79e5c83eed460133a54955ea6584a9",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "eaafd1a689e40ce2d60c9caa841d517f",
+  "_ssMd5_cartucho": "4c87ce4ce7928253281e41d789b8611f",
+  "_ssMd5_caixa3d": "372a144d1a8fd8171c054fbd5a06c251"
 }

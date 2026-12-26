@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Domine%20o%20Territorio%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--domine-o-territorio--capa-eb7ba3.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--domine-o-territorio--logo-f9b825.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--domine-o-territorio--previa-5b8b84.png",
   "descricao": "Exploda seus adversários!\r\nMas cuidado para não explodir os itens, eles podem ser úteis!\r\nJogo de labirinto inspirado no modo batalha da franquia Bomberman. O game não foi vendido em mídia física, mas lançado apenas na memória de alguns modelos do console Mega Drive vendidos no Brasil, como o Sega TecToy Super Mega Drive 3 com 71 jogos na memória. Jogo lançado exclusivamente no Mega Drive.",
   "ano": 2005,
   "generos": [
@@ -14,11 +17,18 @@
   "jogadores": 2,
   "_romArquivo": "Domine o Territorio (BR) (Mega Drive 4).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 189114,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "eb7ba318399ea8f6421158d130fccc50",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_logo": "f9b825dace13882e8606c3a1845d70b7",
+  "_ssMd5_caixa3d": "1c73b6ca3b60b078238cf5d4e7353c59",
+  "_ssMd5_previa": "5b8b846d9635973af1232756a6cdab95"
 }

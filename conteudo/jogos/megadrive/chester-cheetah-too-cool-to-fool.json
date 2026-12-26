@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chester%20Cheetah%20-%20Too%20Cool%20to%20Fool%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/710a5cc13aa9b7d786914df166c7a0b7.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/60e11e719d0e6c00bdf984132bf13270.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/9470d56d6789ad43c2ad7d97d4707e2e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chester-cheetah-too-cool-to-fool--capa-19c30a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chester-cheetah-too-cool-to-fool--banner-5ef7b0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chester-cheetah-too-cool-to-fool--logo-77eb45.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chester-cheetah-too-cool-to-fool--previa-450955.png",
   "descricao": "O herói do jogo é o mascote da Frito-Lay (Elma Chips no Brasil), Chester the Cheetah. Chester deixa pacificamente um zoológico com outros animais, até que o grande bruto, Mean Eugene, rouba sua amada lambreta. O que é pior, sem saber como usar a lambreta, Mean Eugene a quebrou em pedaços e os jogou fora. Agora cabe à Cheetah viajar pelo jardim zoológico e recuperar partes de sua lambreta.\r\n\r\nO jogo é composto por fases de plataforma. Em cada fase há uma parte da lambreta escondida, que Chester precisa recuperar antes de poder sair da fase. No caminho, existem várias criaturas que tentarão eliminar Chester e obstáculos a serem evitados. Chester pode correr e atordoar inimigos saltando em suas cabeças.",
   "ano": 1993,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Chester Cheetah - Too Cool to Fool (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 376,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "19c30a0ef49c082e1dc4302944719711",
+  "_ssMd5_logo": "77eb452bf36bf4f13c538d90a8348251",
+  "_ssMd5_banner": "5ef7b0c251666d716186d48c055b04e2",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "45095521697416baf9b5dba792b10d56",
+  "_ssMd5_caixa3d": "0a0d5e2c4a45057fe2b26dc2d4b659a7",
+  "_ssMd5_cartucho": "2694efd034d76fcf90a79245b602033e"
 }

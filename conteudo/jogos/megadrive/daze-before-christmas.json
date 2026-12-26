@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Daze%20Before%20Christmas%20(AU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9632b8deacae19bdf0507ffa7950fe08.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/22dcf0f4f3413489593f19a6b7c3a25d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--daze-before-christmas--capa-e9c69c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--daze-before-christmas--banner-1c8d73.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--daze-before-christmas--logo-78255a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--daze-before-christmas--previa-0a15f9.png",
   "descricao": "Pensa num perrengue na véspera de Natal! O Papai Noel tava de boa quando um Boneco de Neve do mal decidiu estragar a festa, sequestrando os elfos e sumindo com as renas. Agora, o bom velhinho tem que correr pelas fases usando magia pra transformar rato gigante e brinquedo pirata em presente de Natal. Mas o detalhe mais irado é: se o Noel tomar uma xícara de café perdida pelo cenário, ele &quot;vira o bicho&quot;! Ele se transforma no &quot;Anti-Noel&quot;, uma versão azul e encapetada que fica invencível e sai descendo o sarrafo na vilania usando o próprio saco de presentes. Salvar o Natal nunca foi tão porradeiro!",
   "ano": 1994,
   "generos": [
@@ -12,13 +14,23 @@
   ],
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Daze Before Christmas (AU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1045,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "e9c69c0e45dc1f873ddf2d2640af8527",
+  "_ssMd5_logo": "78255a015a1acd7f18bcfabe8e3b7a37",
+  "_ssMd5_banner": "1c8d737a2d4c64fd85a88c8e89c87a39",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "0a15f9bdaffcb7440e5228d93144c004",
+  "_ssMd5_cartucho": "d50ad8e588d7ea460d48f84d724270f2",
+  "_ssMd5_caixa3d": "d2b537789bb3d09fa4e51823aff02794"
 }

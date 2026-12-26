@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Forca%20Alienigena%20(BR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--forca-alienigena--capa-0f641a.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--forca-alienigena--logo-051c04.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--forca-alienigena--previa-95b509.png",
   "descricao": "Jogo de tiro estilo Space Invaders. O game não foi vendido em mídia física, mas lançado apenas na memória de alguns modelos do console Mega Drive vendidos no Brasil, como o Sega Tec Toy Super Mega Drive 3 com 71 jogos na memória. Jogo lançado exclusivamente no Mega Drive.",
   "ano": 2002,
   "generos": [
@@ -15,14 +18,18 @@
   "_romArquivo": "Forca Alienigena (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 189122,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "519cd77c5e6a3c9d503faeb129f5344f",
   "_ssMd5_caixa3d": "da8cef640d5418a4372e05d356deb2f5",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "051c04a9a862ce42e621fd921a22a731",
+  "_ssMd5_capa": "0f641ad297f31518345a49a4ffca400f",
+  "_ssMd5_previa": "95b50913d90a1ca908184849af64bcbf"
 }

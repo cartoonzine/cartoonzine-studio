@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Elemental%20Master%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Elemental%20Master%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--elemental-master--capa-a32876.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/00ccd2509099f53e1338cd732b9cbbb7.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/71004d4eb5f021f96164c74bdcd1c0c5.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--elemental-master--capa-227ce0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--elemental-master--banner-9324d4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--elemental-master--logo-6fa3bb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--elemental-master--previa-0d26f5.png",
   "descricao": "Em Elemental Master, você controla um guerreiro místico chamado Laden por cenários de rolagem vertical, onde os inimigos vão descendo a tela na intenção de impedir que o herói chegue até o local onde está o vilão do jogo, seu irmão Roki. Elemental Master é basicamente um shoot 'em up com power-ups e tudo mais, com a diferença que ao invés de uma nave, temos um guerreiro que corre em direção ao seu destino.",
   "ano": 1993,
   "generos": [
@@ -20,15 +21,29 @@
   "_romArquivo": "Elemental Master (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 426,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "a3287673be1c4785be06047971ad406a",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "227ce00e1dc8334b272784d298665118",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "0df3a5536bee6f48c9f04ce5ad4f2f38",
   "_ssMd5_caixa3d": "853f80ff0f898fb3a582a0de7ac83ee7",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "6fa3bb34d6b619d4661c7246ee36a5bd",
+  "_ssMd5_banner": "9324d4b7a0b88a9ae1ef86c72870264c",
+  "_ssMd5_previa": "0d26f56c75307bb5801a06d07d65cebc",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--elemental-master--cartucho-us-5f1180.png"
+  },
+  "_ssMd5_cartucho_us": "5f1180dc8548935eb978a42012b81b55",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--elemental-master--caixa3d-us-e16676.png"
+  },
+  "_ssMd5_caixa3d_us": "e16676ab8c840807586d64ef1e6a92b9"
 }

@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Captain%20America%20and%20the%20Avengers%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Captain%20America%20and%20the%20Avengers%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b6c29b32ba3e1f2aaa20084072c81347.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/11401e6da31846fa116ee7c465cbfdb2.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/3d98ceed3d2937a5e819cd5b239220a3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--captain-america-and-the-avengers--capa-627996.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--captain-america-and-the-avengers--banner-c48177.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--captain-america-and-the-avengers--logo-b3cd89.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--captain-america-and-the-avengers--previa-705178.png",
   "descricao": "A Terra está novamente em perigo! O terrível Caveira Vermelha conseguiu um aparelho controlador de mentes e agora é o mestre dos maiores vilões do mundo. Mas isso não vai ficar assim, vai?\r\nClaro que não. Alguém precisa detê-los, e para isso somente uma super equipe. Lógico, os famosos heróis dos quadrinhos e desenhos animados: Homem de Ferro, Visão, e Falcão que, liderados pelo poderoso Capitão América, formam os Vingadores. Mas o problema é maior do que se imaginava. Os vilões espalhados pelo planeta são só para despistar os nossos heróis!\r\nO verdadeiro plano do Caveira Vermelha é ainda mais cruel. O malvado, porém muito esperto, está construindo na Lua um canhão laser gigante para dominar a Terra! Escolha seu herói favorito, e enfrente as mais incríveis batalhas livrando-se dos vilões e depois encarando de frente o Caveira Vermelha e seu canhão lunar, em 5 fases emocionantes. Coragem, o planeta precisa de ajuda, e agora você é um Vingador!",
   "ano": 1992,
   "generos": [
@@ -19,10 +20,29 @@
   "_romArquivo": "Captain America and the Avengers (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 258,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "627996cb89cc33ec6499148fb44505c5",
+  "_ssMd5_logo": "b3cd8911af6529a475daa866e165fc55",
+  "_ssMd5_banner": "c481778a866e6b46fca7f1da737b1d30",
+  "_ssCartEm": "2026-12-26",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "7a00851e93caf2c7c017d4e95057a7fc",
+  "_ssMd5_previa": "70517856ff02eb53c4fb90a413d13377",
+  "_ssMd5_cartucho": "f5f731827d014421aba40c706a10e5e7",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--captain-america-and-the-avengers--caixa3d-us-585a29.png"
+  },
+  "_ssMd5_caixa3d_us": "585a29722acf0a69c3df6bea5f059d17",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--captain-america-and-the-avengers--cartucho-us-c52545.png"
+  },
+  "_ssMd5_cartucho_us": "c52545dad68fffb1bca614de09802040"
 }

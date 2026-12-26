@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Blockout%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/612ad34f88e19cc7e8f1391b409d5be9.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/7dc5541ac8b4184135758af965b0be00.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/fc14f949c1baf821079b6e2b9b22f553.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blockout--capa-b62c64.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blockout--banner-e8e9ea.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blockout--logo-70cf7d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blockout--previa-b0f32d.png",
   "descricao": "Bem-vindo ao Blockout, este incomparável jogo de estratégia, cuja ação se desenvolve em três dimensões! São várias figuras tridimensionais que aparecem no alto de um poço e vão caindo lentamente. Você precisa articulá-las para que se encaixem perfeitamente no fundo do poço, preenchendo um dos níveis. Cada nível completo desaparece, dando mais espaço para as manobras das próximas figuras.\r\nNão permita que seu poço chegue ao limite! Crie novos desafios mudando a configuração. Chame um amigo para participar da disputa entre dois jogadores!\r\nBlockout é para aqueles que apreciam grandes desafios. Não perca tempo e mostre o grande estrategista que você é!",
   "ano": 1991,
   "generos": [
@@ -17,10 +18,19 @@
   "_romArquivo": "Blockout (WR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1027,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "b62c64b0e68a6c4793f0645e3e7bfa76",
+  "_ssMd5_logo": "70cf7d0f4626f555f5f989cc6e703fcd",
+  "_ssMd5_banner": "e8e9eacb8f5b65459ff189d07e728974",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "b0f32d7d6285922c08b39e0be7f11f94",
+  "_ssMd5_cartucho": "7a8a1867e62cbf0e1d7795def873e083",
+  "_ssMd5_caixa3d": "c681ead5e450b55f95a6ee3d8b93708b"
 }

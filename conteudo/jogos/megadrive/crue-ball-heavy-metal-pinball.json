@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Crue%20Ball%20-%20Heavy%20Metal%20Pinball%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/475f0f874233971a148955f61a9a70c3.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/45175cbfb3fb9f9d79b0fbc19f61377b.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/f1073ececc1cb427bc9a42faac136c0f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crue-ball-heavy-metal-pinball--capa-24eae1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crue-ball-heavy-metal-pinball--banner-e47ebc.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crue-ball-heavy-metal-pinball--logo-5287eb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crue-ball-heavy-metal-pinball--previa-4959ae.png",
   "descricao": "Atenção moçada: o maior concerto de Fliperama com Rock Pesado está prestes a começar! Você acaba de comprar um ingresso para uma festa inesquecível, muita música e diversão estão à sua espera.\r\nMas como sempre você ouvirá: &quot;Abaixe este Som!&quot; Destrua estes intragáveis anti-metaleiros, que só sabem chiar! Acabe com um bando de criaturas asquerosas e inimigos caretas que não gostam de uma boa música.\r\nAproveite, Crüe Ball lhe dará uma passagem (sem escalas!) para dentro do Fliperama, através de nove destruidores níveis de volume. Segure esta grande oportunidade e mostre a todos o Poder do Metal!!\r\n\r\nCrüe Ball é um jogo de pinball baseado no supergrupo de glam-rock Motley Crüe. O jogo apresenta versões em estilo Mega Drive das músicas &quot;Live Wire&quot;, &quot;Dr. Feelgood&quot; e &quot;Home Sweet Home&quot;.",
   "ano": 1991,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Crue Ball - Heavy Metal Pinball (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 407,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "24eae13631a4bf0ef167d3a6d8b8e393",
+  "_ssMd5_logo": "5287eb99cbe65a79af048f31ba009e5e",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "0d0dc7132539552f79d1950b427d2c84",
+  "_ssMd5_caixa3d": "ad0c4945829a076717e68c0810a536be",
+  "_ssMd5_previa": "4959ae003c9134fd6838b2d8f4112e11",
+  "_ssMd5_banner": "e47ebc33323285b94b3b09048275815f"
 }

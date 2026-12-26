@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cyborg%20Justice%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3262900441caa5db22d744e9ad7cbc85.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/8a5c9fdbbf89ed766d943835e8908bf8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cyborg-justice--capa-5dc442.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cyborg-justice--banner-e02d16.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cyborg-justice--logo-7aa8a7.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cyborg-justice--previa-27f875.png",
   "descricao": "Como um agente da Unidade Galáctica você estava numa patrulha de rotina quando tudo aconteceu. Sua nave começou a rodopiar, os controles não obedeciam e mesmo toda a sua habilidade não foi suficiente. Você foi atingido! Escuridão total... isso é tudo que você consegue lembrar.\nHoje, sem saber porque, você é um escravo ciborgue. É uma máquina. Mas a toda hora pensamentos estranhos o atordoam, você não se sente um robô de verdade. De repente tudo veio à tona: uma cirurgia! Eles substituíram partes de seu corpo, inclusive seu cérebro, por uma massa de metal.\nAgora você é um ciborgue com memória, com sede de vingança! E com um trunfo nas mãos: você pode se remodelar inteiramente, escolhendo entre mais de 200 combinações de troncos, pernas e mãos. Somente equipado com a mas alta tecnologia você conseguirá vencer ciborgues inimigos que obedecem ordens: &quot;Encontrar e destruir!&quot;",
   "ano": 1993,
   "generos": [
@@ -13,13 +15,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Cyborg Justice (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 425,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "5dc442abb19b7754aa17266226c70ddc",
+  "_ssMd5_logo": "7aa8a726c498763a9d743a46071f7b70",
+  "_ssMd5_banner": "e02d167af162f4137b2cc733834ba3f5",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "27f87582fcddcf9b2fae585f2fdeb726",
+  "_ssMd5_cartucho": "15c83d8b58cecdd1cd78431e7e5049a3",
+  "_ssMd5_caixa3d": "8c54ff681fac4434aeee1de84393710b"
 }

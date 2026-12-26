@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Combat%20Cars%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a9fdb5bf3da99203c23c9052608c1b1a.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/aafa97ecf2b7e9f1f6e822455a90c17f.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/fa8f585bed5e3e790f72ab230e2271de.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--combat-cars--capa-591d86.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--combat-cars--banner-f58f67.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--combat-cars--logo-b28ca8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--combat-cars--previa-b39499.png",
   "descricao": "Combat Cars é um jogo de corrida em que o jogador não só compete com outros carros, tentando ultrapassá-los, mas também usa todos os tipos de armas e dispositivos para danificar seus oponentes. No começo do jogo, o jogador pode escolher um dos oito personagens disponíveis. Cada personagem tem seus pontos fortes e fracos (velocidade, manuseio de carros, etc.), além de armas exclusivas. As armas incluem uma arma simples, poças de cola que podem ser largadas para prender outros carros, mísseis teleguiados e outros. Existem 24 pistas diferentes disponíveis no jogo. O jogador deve completá-las de forma linear e, quando o tempo acabar, o jogo acaba.",
   "ano": 1994,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Combat Cars (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 659,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "b28ca8bab4f6870ef27fe088e1894bab",
+  "_ssMd5_capa": "591d8639b1639890f28e8773ad441a69",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "b3949984a17d2d7f9812a965ac7bdf5d",
+  "_ssMd5_cartucho": "408d2485b38cbf8ec7f694a744cb4872",
+  "_ssMd5_caixa3d": "f447e737836355e61c32b99bb79168d2",
+  "_ssMd5_banner": "f58f674f7b7b5e6acd61793b88c859c3"
 }

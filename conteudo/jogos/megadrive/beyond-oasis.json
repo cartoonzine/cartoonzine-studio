@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Beyond%20Oasis%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Beyond%20Oasis%20(US)%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5312cacba8c7e2867a6e95fa21f42c1b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/27a1e0e31bf1a18797d26f7796f1ae4e.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/2c80e4c2aa0e5a13968afd4ede98bb83.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--a-lenda-de-thor-o-sucessor-da-luz--capa-979225.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--a-lenda-de-thor-o-sucessor-da-luz--banner-3cb424.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--a-lenda-de-thor-o-sucessor-da-luz--logo-48b3d2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--a-lenda-de-thor-o-sucessor-da-luz--previa-71a45c.png",
   "descricao": "Embarque em uma jornada atemporal de descobertas e aventuras em um dos RPGs de ação mais épicos da SEGA. Invoque espíritos elementais com o poder de um bracelete mágico para enfrentar um mal antigo que surgiu nas suas terras. De fortalezas nas montanhas às terras das sombras escuras, perigo e aventura aguardam a cada esquina?",
   "ano": 1995,
   "generos": [
@@ -20,10 +21,19 @@
   "_romArquivo": "Beyond Oasis (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 24,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "48b3d26806b4dfcff7d1d71bf9cdcd7d",
+  "_ssMd5_capa": "979225b5036731de218906455e151d43",
+  "_ssMd5_banner": "3cb424ca94a55f739a3b63c516c2b144",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "71a45c0e8cb2b0aeab8127c0fba64411",
+  "_ssMd5_cartucho": "0423d67a5102a0c3d49e5238ed2388d5",
+  "_ssMd5_caixa3d": "d2e04829261f822b17af71b25f8956d1"
 }

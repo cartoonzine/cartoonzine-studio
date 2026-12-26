@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dino%20Dinis%20Soccer%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ca9b68d44a0358d7df1d873c659345c5.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/bfeb001eb5a0b3162d945f1b9cdcb912.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dino-dini-s-soccer--capa-83d0e7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dino-dini-s-soccer--banner-021667.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dino-dini-s-soccer--logo-6369b6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dino-dini-s-soccer--previa-7da4f5.png",
   "descricao": "Embora este jogo de futebol seja baseado no &quot;Goal&quot;, ele apresenta um método de controle muito diferente, com a bola colada ao pé para facilitar a corrida com a bola. O jogo é visto de cima e jogado para cima e para baixo no campo, sem a opção de gol da esquerda para a direita. Os jogos podem ter entre 2 e 20 minutos, e o scanner que mostra as posições dos jogadores do resto do campo pode ser movido, redimensionado ou desativado.\r\n\r\nO jogo apresenta uma variedade de torneios, incluindo a Copa do Mundo e suas eliminatórias, e o Campeonato Europeu, ou partidas individuais, bem como a possibilidade de configurar uma liga ou copa de acordo com suas próprias especificações. Apenas equipes internacionais estão incluídas, embora seus nomes possam ser personalizados. Ao contrário da maioria dos jogos de futebol da época, as etnias dos jogadores são representadas com precisão.",
   "ano": 1994,
   "generos": [
@@ -13,13 +15,23 @@
   ],
   "versao": "Europa",
   "console": "megadrive",
+  "fundoImagem": "banner",
   "_romArquivo": "Dino Dinis Soccer (EU).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 677,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "83d0e7916aea6a4c168bd1ec152d5e3a",
+  "_ssMd5_logo": "6369b6155f68a6e75438c575858545c1",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "7da4f56c795859d33284c9c20c30ca55",
+  "_ssMd5_cartucho": "875e19d46637b111d36ccd08618ae6bf",
+  "_ssMd5_caixa3d": "6a64c94214b430576579271179459cbc",
+  "_ssMd5_banner": "021667fbaa77f632e3125537bef64b15"
 }

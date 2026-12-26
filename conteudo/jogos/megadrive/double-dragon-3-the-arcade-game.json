@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Double%20Dragon%203%20-%20The%20Arcade%20Game%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3353e617e6d60084c6363ea9d4bb93b7.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/6426bbcaffc93edb2288cc9228cd43bd.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/02cf64979c1c620c588be62874497cd5.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-3-the-arcade-game--capa-f86a28.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-3-the-arcade-game--banner-6cee00.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-3-the-arcade-game--logo-e6fd4f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--double-dragon-3-the-arcade-game--previa-019e25.png",
   "descricao": "O último jogo da trilogia.\r\n\r\nBilly e Jimmy Lee estão retornando do treino de artes marciais quando o caminho deles se cruza com uma cartomante. Ela fala para eles sobre um terrível mal no Egito, o maior adversário deles até então, e como as Pedras Rosetta podem ajudá-los.\r\n\r\nEste jogo possui lojas de armas onde Billy e Jimmy podem comprar power-ups, truques, energia e vidas extras para ajudá-los em sua jornada.\r\n\r\nPower-ups fazem Billy e Jimmy ficar com o dobro do tamanho, aumenta o seu dano e a distancia de seus ataques.\r\n\r\nOs gráficos dos personagens mudaram, saindo de um visual cartoonesco para um visual mais realístico.",
   "ano": 1993,
   "generos": [
@@ -17,11 +18,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Double Dragon 3 - The Arcade Game (US - EU).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 240,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "e6fd4f6e7eac171d0082106669c7a9a8",
+  "_ssMd5_banner": "6cee00f3cf3d955b7707b6d6f1a15942",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "019e2543ad65d55a4871a6d596cfa9d2",
+  "_ssMd5_capa": "f86a28394ac72a5e2e7c3d2034477b1a",
+  "_ssMd5_cartucho": "d1a9ba26f589208f1a306639e6c8b3ba",
+  "_ssMd5_caixa3d": "9d1cc2ddd5ef7aade74e1c462fff3e93"
 }

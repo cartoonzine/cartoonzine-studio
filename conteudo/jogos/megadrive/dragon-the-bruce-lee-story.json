@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dragon%20-%20The%20Bruce%20Lee%20Story%20(US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Dragon%20-%20The%20Bruce%20Lee%20Story%20(US)%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c9acaef6b57fa517210b9e457c013c2f.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/b7cfaaa6f2479eda8b35e808b25ae132.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/9d17240565c4c3d23c03f6a914ed22ba.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-the-bruce-lee-story--capa-e9195c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-the-bruce-lee-story--banner-cb1640.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-the-bruce-lee-story--logo-30b405.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-the-bruce-lee-story--previa-512b3a.png",
   "descricao": "Qual o primeiro e maior lutador de Artes Marciais do cinema?\r\nSe você respondeu Bruce Lee é porque entende tudo sobre artes marciais. Se você errou... bem, você ainda tem a chance de aprender alguma coisa neste jogo sensacional.\r\nEm Dragon você participará de várias lutas reproduzindo o filme que retrata a história de Bruce Lee. Misturando os seus dotes físicos com os segredos das artes marciais, você enfrentará lutadores que parecem humanos mas que lutam como animais.\r\nDescubra os segredos do maior lutador de todos os tempos. Isto, é claro se você conseguir chegar até o final!",
   "ano": 1994,
   "generos": [
@@ -19,11 +20,30 @@
   "fundoImagem": "banner",
   "_romArquivo": "Dragon - The Bruce Lee Story (EU).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 91,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "30b405c04e3c08f9ba61d1bf99c06efe",
+  "_ssMd5_capa": "e9195c2e2dd33f866fc2b0b90285c141",
+  "_ssMd5_banner": "cb1640bf956fb83233eec054fa5e3810",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_cartucho": "77ca64062f3f2858c99ba97e641a4989",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "512b3ade4f3e115f33e593b06a297c57",
+  "_ssMd5_caixa3d": "7f00022c2f52b44bdab42ee598e0aeed",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-the-bruce-lee-story--cartucho-us-2eaf1c.png"
+  },
+  "_ssMd5_cartucho_us": "2eaf1c2192ba313dbf5ad92ada356e4a",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-the-bruce-lee-story--caixa3d-us-b7c301.png"
+  },
+  "_ssMd5_caixa3d_us": "b7c30166bc82c91c42e6e1910276640a"
 }

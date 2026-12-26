@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Indiana%20Jones%20and%20the%20Last%20Crusade%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Indiana%20Jones%20and%20the%20Last%20Crusade%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--indiana-jones-and-the-last-crusade--capa-e596b4.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/9a0ee0a9e7a42d2d69b8f86b3a0756b1.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/489d2e63af438bd79fa555e00ba73e2a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--indiana-jones-and-the-last-crusade--capa-68cd98.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--indiana-jones-and-the-last-crusade--banner-74a3ad.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--indiana-jones-and-the-last-crusade--logo-9c19a1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--indiana-jones-and-the-last-crusade--previa-91c420.png",
   "descricao": "Indiana Jones, o mais aventureiro dos heróis, não se cansa mesmo! Desta vez ele está obstinado em encontrar o maior de todos os tesouros: o Santo Graal.\nO mistério que envolvia o desaparecimento deste tesouro sagrado fascinou o pai de Indiana. Encontrá-lo, mais do que saciar sua incrível sede por perigo, representa realizar este velho sonho de família e ajudar a história da humanidade.\nAlgumas coisas são imprescindíveis para que a missão obtenha êxito: punhos fortes, espírito de aventura e muita coragem. Nosso herói tem tudo isto, mas e você? Ande sobre um trem em movimento, escape de um gigante Zepelim, lute contra o relógio! Os dias de um herói são sempre muito agitados. Você verá...",
   "ano": 1992,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "Indiana Jones and the Last Crusade (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 183,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "e596b4bd85f9fd226e96f6be0c84ca2b",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "68cd98b51a5c9b3188e2d151ffb6de34",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "2c105502ebfe146412258019ef00dd3f",
-  "_ssMd5_caixa3d": "650d56f5a34a1b6f80c80d9f0510de2f"
+  "_ssMd5_caixa3d": "650d56f5a34a1b6f80c80d9f0510de2f",
+  "_ssMd5_logo": "9c19a1e46b174cdd7ae716dc04168420",
+  "_ssMd5_banner": "74a3ad45e8644d5b0f3c831cc7456a5b",
+  "_ssMd5_previa": "91c4203b88d52c5def1f3dbc5a27a4b0",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--indiana-jones-and-the-last-crusade--cartucho-us-40fd40.png"
+  },
+  "_ssMd5_cartucho_us": "40fd4061cb6bff640aee6c53c33c07dd",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--indiana-jones-and-the-last-crusade--caixa3d-us-ed91c6.png"
+  },
+  "_ssMd5_caixa3d_us": "ed91c65fb10908af380cd9569e08a796"
 }

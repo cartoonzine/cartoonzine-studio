@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20the%20Dolphin%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ecco%20the%20Dolphin%20(US%20-%20EU%20-%20KR).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ecco-the-dolphin--capa-944ff6.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/c0410c653460d525550e95c900d6b644.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/6fb52e71b837628ac16539c1ff911667.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ecco-the-dolphin--capa-07604f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ecco-the-dolphin--banner-566300.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ecco-the-dolphin--logo-76195b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--ecco-the-dolphin--previa-1feb70.png",
   "descricao": "Viaje no tempo junto com o golfinho Ecco, no único jogo que poderia se chamar de &quot;simulador de golfinho&quot;. Na verdade, você pode fazer praticamente tudo que um golfinho típico faz, incluindo comer peixe, emergir para respirar, usar seu sonar biológico e, claro, saltar da água para surpreender seus amigos.\r\n\r\nO enredo é realmente mais profundo do que se pode pensar olhando para a ilustração da caixa. Como Ecco, você é o único golfinho que conseguiu escapar de um gigante redemoinho que sugou todo o seu casulo. As cinco estrelas brilhantes na sua testa mostram que você é o escolhido para salvá-las. Mas essa tarefa não será fácil, pois você terá que viajar através do tempo e do espaço com a máquina do tempo da Atlântida, e encontrar o Asterita místico para derrotar a Rainha Vortex.",
   "ano": 1992,
   "generos": [
@@ -19,15 +20,29 @@
   "_romArquivo": "Ecco the Dolphin (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 26,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "944ff6abd115fbd73ffe6d7d7e72a25b",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "07604f8b5634ff8ad5c9754313e11917",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "cb23f21ff1893b8f8db3a40c185e3599",
   "_ssMd5_caixa3d": "b7e832c121f511ebcf032be9bc998782",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "76195b20a9fdfa69e784f8f1b78b6135",
+  "_ssMd5_banner": "566300f2a1ab02d07d4e53a047507d07",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ecco-the-dolphin--cartucho-us-0e78eb.png"
+  },
+  "_ssMd5_cartucho_us": "0e78eb2795f8e6182297546cc89a2360",
+  "_ssMd5_previa": "1feb707e3910c0db6a47d6d5e44a20c7",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--ecco-the-dolphin--caixa3d-us-5d917e.png"
+  },
+  "_ssMd5_caixa3d_us": "5d917e92ddfc0296845350181be046f6"
 }

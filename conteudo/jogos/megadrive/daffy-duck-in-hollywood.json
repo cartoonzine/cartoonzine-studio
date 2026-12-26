@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Daffy%20Duck%20in%20Hollywood%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b253fc96ffb1591e2e428648851ad8c0.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/7d44b04f88ac48f99b4eb6a1f02274f9.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/d600c8056abee0014b4b1a8ad1b57750.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--daffy-duck-in-hollywood--capa-88f6c4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--daffy-duck-in-hollywood--banner-9115d3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--daffy-duck-in-hollywood--logo-488452.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--daffy-duck-in-hollywood--previa-305da3.png",
   "descricao": "Eufrazino Puxa-Briga chamou o detetive particular Patolino para tentar recuperar seus preciosos prêmios dourados de filmes. O maligno Professor Duckbrain roubou os prêmios e quer um milhão de dólares para devolvê-los. Patolino pegou sua fiel arma de bolhas e deve explorar os sets de filmagem e recuperar os prêmios. Os mundos dos filmes temáticos variam de horror a faroeste e selva a ficção científica. Ao longo do caminho, Patolino pode ligar sua pistola de bolhas para disparar diferentes tipos de bolhas. Inimigos são derrotados, capturando-os em bolhas e permitindo que eles flutuem para longe. Você também pode obter a ajuda de uma fada madrinha, que voará com você e o protegerá. As cenas são improvisadas com dinamite que deve ser desativado antes de fazer BOOM!",
   "ano": 1994,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Daffy Duck in Hollywood (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 274,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "88f6c4ffea61ea69201a22b7a58db097",
+  "_ssMd5_logo": "4884522c025e8a46ee3ef1e81a27414c",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_banner": "9115d38f3152750b9854c2c3c1771a6e",
+  "_ssMd5_previa": "305da31ecc24e6c3b780ea649893b253",
+  "_ssMd5_cartucho": "f9c1ac7c0e61c3af64180cd41ecdd7bb",
+  "_ssMd5_caixa3d": "f431180974d3c8682e6944862191cc4d"
 }

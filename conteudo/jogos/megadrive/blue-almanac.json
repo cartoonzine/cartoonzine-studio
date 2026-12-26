@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Blue%20Almanac%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c7a5de3b6e92a05697373906039a7e8c.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/6fbf0a5376a259dfe496b01168c6b0ab.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--star-odyssey--capa-207bc3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--star-odyssey--banner-7c6f37.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--star-odyssey--logo-6b1b44.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--star-odyssey--previa-2f94f2.png",
   "descricao": "Jamais publicado fora do Japão até 22 de junho de 2011 onde foi lançado mundialmente pela Super Fighter Team com o nome de Star Odyssey, Blue Almanac é um RPG que baseia sua narrativa em ficção científica. A história conta que num determinado momento a humanidade vai deixar a Terra e vai partir para outros planetas. Você encarna um jovem sobrevivente de um acidente com sua nave espacial que porventura precisou se refugiar em segurança em outro planeta. A aventura começa quando o protagonista decide vir à Terra. A ação é semelhante a outros RPGs, com batalhas aleatórias em perspectiva lateral para os combates.",
   "ano": 1991,
   "generos": [
@@ -13,13 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Blue Almanac (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1191,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "6b1b44417eadf3cfcf6fbc6d74a9a027",
+  "_ssMd5_capa": "207bc3f1d3996601b51ed83ad391e13a",
+  "_ssMd5_banner": "7c6f37646e1d0b905d79718fd9b4a396",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "2f94f20822554a950da8b19a8003688d",
+  "_ssMd5_cartucho": "a5dd5b4856e582ba6a0fdc6163936607",
+  "_ssMd5_caixa3d": "4972ab5fe1ca5ec3a5681c10cb76defe"
 }

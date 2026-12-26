@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cool%20Spot%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cool%20Spot%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/091079d1b3a9ba6ebd800051147f6010.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/a754755f2a61296cf1dd3bf588312c18.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/3d36c07721a0a5a96436d6c536a132ec.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cool-spot--capa-15ebed.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cool-spot--banner-f2adfd.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cool-spot--logo-5ea8cc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cool-spot--previa-739b33.png",
   "descricao": "Cool Spot é um colorido jogo de plataforma 2D que apresenta o mascote da 7-Up como protagonista principal. O objetivo do jogo é bastante simples e direto. O personagem do jogador tem que coletar um número suficiente de pontos legais em cada fase, a fim de encontrar e resgatar seus amigos não legais Spot capturados e completar o jogo.",
   "ano": 1994,
   "generos": [
@@ -20,10 +21,33 @@
   "_romArquivo": "Cool Spot (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 104,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "15ebed460454656490011acc855ef368",
+  "_ssMd5_logo": "5ea8cc797ba2b8e8cfa104884307e813",
+  "_ssMd5_banner": "f2adfd5f380a428bcf368bb5aa8ad3bc",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_previa": "739b33033b835679222bffee47050550",
+  "_ssMd5_cartucho": "c7214c03d12f9bcfe4e5d6d85c391544",
+  "_ssMd5_caixa3d": "ae6ac54d97fed1784642c6fd3860297c",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cool-spot--cartucho-jp-f2d1c8.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cool-spot--cartucho-us-8d6fbf.png"
+  },
+  "_ssMd5_cartucho_jp": "f2d1c8d0b4b4ff69a86c502e948e3fbd",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,jp,us",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho_us": "8d6fbf8894874bcbc3cd5449b739e4cb",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cool-spot--caixa3d-jp-d72179.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cool-spot--caixa3d-us-2cc3d6.png"
+  },
+  "_ssMd5_caixa3d_jp": "d7217926e260b6192ca6ef7db79da179",
+  "_ssMd5_caixa3d_us": "2cc3d6d0dc14bd58db172a80c6a2bb04"
 }

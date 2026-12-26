@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Crayon%20Shin-chan%20-%20Arashi%20o%20Yobu%20Enji%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c665a0bc1907634f901a957c245b74b9.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/164debb72dc56faed1ca2260611f1e24.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crayon-shin-chan-arashi-o-yobu-enji--capa-e4f810.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crayon-shin-chan-arashi-o-yobu-enji--banner-130529.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crayon-shin-chan-arashi-o-yobu-enji--logo-c5036b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--crayon-shin-chan-arashi-o-yobu-enji--previa-a04a84.png",
   "descricao": "Shinnosuke Nohara, de cinco anos, é o epítome da criança barulhenta: estrondoso e inadequado, irritante para os pais, e hilário para os espectadores. Shin-chan está sempre se metendo em problemas com seus pais e dizendo coisas bizarras ou ofensivas para todos que ele conhece. De vez em quando, porém, ele tentará fazer o que sua mãe quer que ele faça, mas na maioria das vezes ele não entenderá e simplesmente confundirá seus pais.\n\nArashi wo Yobu Enji (&quot;Um Jardim de Infância Chamado Tempestade&quot;) é um dos muitos jogos baseados no mangá e anime criados por Yoshito Usui. Em quatro fases, cada uma composta de cinco áreas, Shin-chan deve explorar sua vizinhança procurando por um objeto específico. Ele pode entrar nas casas para pedir informações às pessoas, mas muitas vezes acaba simplesmente insultando-as. Ele também deve evitar ou derrubar as outras crianças na vizinhança, e tem várias cartas de habilidade que ele pode usar para ajudá-lo, o que pode lhe dar uma pistola d'água ou reabastecer sua saúde. Depois de encontrar o que está procurando, Shin-chan irá para a próxima área.\n\nTambém está incluído um modo de minigame com oito minigames diferentes, como um concurso de sopro de bolhas, uma corrida de três pernas e uma busca desesperada por roupas antes da escola. O jogo inteiro, incluindo os minigames, estão cheios de diálogos que contêm o mesmo humor do material original.",
   "ano": 1994,
   "generos": [
@@ -13,13 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Crayon Shin-chan - Arashi o Yobu Enji (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1040,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "e4f81033ae6d4c9191fdcee007ddc721",
+  "_ssMd5_logo": "c5036b0fa366a2f76f7b8362cc86bd41",
+  "_ssMd5_banner": "130529422d3129d07864cf0eabde36cc",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "0350819f634ddf3a4c5651043794f914",
+  "_ssMd5_previa": "a04a84f9dee0a663515eb76a07cd9e8c",
+  "_ssMd5_caixa3d": "92b7aa6d8ebf43de6786bdd1d9dd88a0"
 }

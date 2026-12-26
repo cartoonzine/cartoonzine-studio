@@ -4,6 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Body%20Count%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Body%20Count%20(EU).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--body-count--capa-de255a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--body-count--banner-805b69.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--body-count--logo-f70f28.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--body-count--previa-5d2a30.png",
   "descricao": "Você acredita em discos voadores? E em um alienígena com 3 metros e meio de altura pilotando uma super moto e com uma bazuca apontada na direção da sua testa? É melhor nem parar para analisar a situação. Carregue sua arma e fogo nele!\r\nEstes simpáticos seres vieram para a Terra na pacata noite de 30 de novembro de 1999. Em uma tração de segundo, milhões de humanos foram mortos e todos os outros escravizados. Ou melhor, todos menos um! Os aliens estão dispostos a roubar todo o minério do planeta, fugir, e depois explodir a Terra em pequenos pedacinhos para guardar de recordação.\r\nVocê, Jon Steadman, é a única esperança de salvação da humanidade. Prepare seu joystick ou sua Menacer e encare este desafio. Não pode sobrar nem um ETzinho sequer. Será que os alienígenas acreditam em granadas voadoras?",
   "ano": 1994,
   "generos": [
@@ -13,13 +17,33 @@
   "versao": "Brasil",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Body Count (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 492,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "de255ae20827dcd250f1bced5dbd1153",
+  "_ssMd5_logo": "f70f28fdb03a6ea4c351240cb0fb6b20",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_previa": "5d2a30188524a04d9239020c96711faf",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "br,eu",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "bba30a4ace182d315fcf11f572688164",
+  "_ssMd5_caixa3d": "3d974e2b197581a097ab4520072295fa",
+  "_cartuchos": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--body-count--cartucho-eu-dd349e.png"
+  },
+  "_ssMd5_cartucho_eu": "dd349e80914d6b6e3cb7586da843873f",
+  "_caixas3d": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--body-count--caixa3d-eu-718d9e.png"
+  },
+  "_ssMd5_caixa3d_eu": "718d9e56fd316519a009cec83e6ba219",
+  "_ssMd5_banner": "805b69f1d54df4e3ee738b61ec58db0c"
 }

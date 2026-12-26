@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cadash%20(US%20-%20KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/d1f1d4a4101dca1bb9e91d21d1da37f3.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/4d9c8d2d7462eeeb8ca3c70e57285c71.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/38e68b65e943486cc689f7417af4df18.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cadash--capa-c4beae.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cadash--banner-e69387.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cadash--logo-1202cf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cadash--previa-131fc8.png",
   "descricao": "Problemas ocorrem no reino de Dilsarl: a jovem e bela princesa Salasa foi sequestrada pelo malvado arqui-mago Balrog. O rei procura ajuda dos quatro melhores guerreiros do país. A tarefa é clara, mas não tão simples: encontre Balrog, destrua seus malignos asseclas e outros monstros que vagam pela terra e resgatem a princesa.\r\n\r\nCadash é um jogo de RPG de ação de plataforma. O jogador escolhe uma das duas classes de personagens no início do jogo: lutador ou mago. O protagonista lança seu caminho através de masmorras, atacando fisicamente ou lançando feitiços (como mago). Como em jogos de plataformas comuns, há lugares onde o jogador precisa pular, agachar ou escalar. O protagonista ganha experiência ao derrotar monstros, e seu nível aumenta ao verdadeiro estilo de RPG.",
   "ano": 1992,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Cadash (US - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 260,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "1202cfc38054fb434cf7390e9ca32e2e",
+  "_ssMd5_capa": "c4beae04d2305e50bf07a785af032db6",
+  "_ssMd5_banner": "e69387304d893bb9d5034195dea7fbf0",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "131fc8a4cc2783a5d576a255bf8e0b10",
+  "_ssMd5_cartucho": "9826a01df146196b049f10a4d5ef0a69",
+  "_ssMd5_caixa3d": "ccdddc294f4a300c10dd129c4b6063ec"
 }

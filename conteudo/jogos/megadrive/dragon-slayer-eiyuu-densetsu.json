@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dragon%20Slayer%20-%20Eiyuu%20Densetsu%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-slayer-eiyuu-densetsu--capa-bc00b1.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-slayer-eiyuu-densetsu--logo-b6e231.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-slayer-eiyuu-densetsu--previa-333544.png",
   "descricao": "Dragon Slayer: Eiyuu Densetsu (Dragon Slayer: The Legend of Heroes) conta a história de um jovem príncipe chamado Selios. Um dia, seu antigo professor Raiyas o envia para uma caverna próxima para recuperar uma arma mágica. Quando o príncipe retorna, ele encontra a casa atacada por monstros. Raiyas diz a ele para procurar ajuda no castelo de um barão, cujo país sempre foi aliado deles há muito tempo. No entanto, o barão trai a confiança de Selios e o aprisiona. O jovem príncipe consegue escapar, mas sem a possibilidade de voltar ele não tem escolha senão vagar pela terra, tentando encontrar companheiros confiáveis que o ajudariam a salvar seu país.\r\n\r\nEste é um tradicional RPG japonês de temática medieval com combate baseado em turnos visto de perspectiva em primeira pessoa (como nos jogos Dragon Quest). Os inimigos são semi-aleatórios: aparecem do nada e atacam de repente, mas são visíveis na tela e, se você fugir de uma batalha, eles ainda estarão lá para persegui-lo.",
   "ano": 1994,
   "generos": [
@@ -13,11 +16,19 @@
   "jogadores": 1,
   "_romArquivo": "Dragon Slayer - Eiyuu Densetsu (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 18380,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "bc00b1eabd1321a9c9aba9cb3844895f",
+  "_ssMd5_logo": "b6e2319e0bc4e5c2e3525b1515ef1dea",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "bd3435006bb85cc0f6fae7d31059fbbf",
+  "_ssMd5_caixa3d": "e4515f002ba717e715d832d5d8791347",
+  "_ssMd5_previa": "3335446c578761b375a664ba8ed5d036"
 }

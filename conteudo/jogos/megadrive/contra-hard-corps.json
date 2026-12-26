@@ -6,9 +6,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Contra%20-%20Hard%20Corps%20(WR)%20(Contra%20Anniversary%20Collection).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Contra%20-%20Hard%20Corps%20(US%20-%20KR)%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/21a0cf0088e7e13ca2a8ee316ed1ed2e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--contra-hard-corps--capa-edd18f.png",
   "banner": "https://cdn2.steamgriddb.com/hero/6d8baf465e25dcb5f546646ee3f9c000.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/919635985f213275b60878669bba0be0.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--contra-hard-corps--logo-5114c9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--contra-hard-corps--previa-100b8d.png",
   "descricao": "Uma facção militar criminosa roubou uma célula alienígena remanescente da Alien War ocorrida no último game da franquia, Contra III, e planeja com ela ressuscitar e clonar um alien chamado Red Falcon, o mais perigoso ser que já existiu. Assim, o jogador é apresentado então aos Hard Corps, uma organização militar de defesa terrestre que conta com quatro soldados altamente treinados em técnicas e operações especiais de contenção alienígena e, na pele de um deles, deverá passar por diversas e dificílimas etapas de modo a impedir que os criminosos consigam realizar seus planos, algo que pode colocar o planeta inteiro em perigo.",
   "ano": 1994,
   "generos": [
@@ -22,10 +23,17 @@
   "_romArquivo": "Contra - Hard Corps (US - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 69,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "5114c99efcd084cdd0ab5b1e329a10a7",
+  "_ssMd5_capa": "edd18f124a0d6bc57b36d30bd1e51782",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_cartucho": "5299b1de745161eccd22ad59612f2842",
+  "_ssMd5_previa": "100b8d9099f6c9ae40d8a9e0e1f09b5a",
+  "_ssMd5_caixa3d": "c4739dcc1793f0f618c5344302d4ed2a"
 }

@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Battlemaster%20(US).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battlemaster--capa-adc7cf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battlemaster--banner-a67e1a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battlemaster--logo-396ac1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battlemaster--previa-14da59.png",
   "descricao": "Um inicial jogo de estratégia de combate baseado em esquadrão estabelecido em um mundo de fantasia estilo medieval.\n\nO jogador decide qual raça quer jogar (Humano, Orc, Anão ou Elfo) cada uma com seus próprios pontos fortes e fracos. É então uma questão de eliminar as áreas dos adversários e encontrar itens para melhorar suas habilidades de personagem e dos companheiros.\n\nHá muitas armadilhas para evitar e a morte é uma constante no qual a maioria das pessoas acharia o jogo muito difícil.\n\nO jogo mais próximo para compará-lo seria Rage Of Mages, embora tenha mais um foco de RPG/RTT (táticas em tempo real) em oposição à &quot;ação de esquadrão&quot;, mas tem semelhanças estéticas e um tema de luta de fantasia baseado em esquadrões .\n\nA jogabilidade para líder é orientada para a ação, com um menu que permite Negociar/Viajar/Reunir Tropas, trocar formações ou usar itens. O líder ataca com os botões Melee e Projectile. Algumas classes são mais confiáveis como colegas de equipe do que outras. &quot;Negociar&quot; permite que você compre (mas não venda) itens, ou compre um Passe Seguro (ignore a área).",
   "ano": 1991,
   "generos": [
@@ -11,13 +15,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Battlemaster (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1023,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "adc7cf0d7dc504364b3e9cd4c882f9b1",
+  "_ssMd5_logo": "396ac1a038a84bbcd92c9c704912a03c",
+  "_ssMd5_banner": "a67e1a5726ad32ae4627b4622a99c370",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "14da59527b23b7c540606cf2bd92831b",
+  "_ssMd5_caixa3d": "e4d156f9e15137c21693e68bc9a19d64",
+  "_ssMd5_cartucho": "2f268be08fa48796b82f0b9b79ec8133"
 }

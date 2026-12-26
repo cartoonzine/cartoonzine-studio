@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dino%20Land%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/00482236bd782c9b2ab19540f914ead0.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b15e15a8df939ec84b77a0dcedafc246.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dino-land--capa-ddb3e7.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dino-land--banner-1545c6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dino-land--logo-9e48f0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dino-land--previa-5fcba3.png",
   "descricao": "Dino Land é uma jogo de pinball com temática de dinossauro. Você basicamente tem que atirar em seu pinball em alvos de dinossauros. Conforme você avança, você ganha mais pontos depois de ter acertado todos os alvos de dinossauros na mesa. Existem 4 mesas de pinball, uma no chão com criaturas terrestres, uma no ar que representa criaturas voadoras, uma do mar que tem criaturas do mar e uma de chefe onde você está tentando salvar sua namorada do chefão.",
   "ano": 1991,
   "generos": [
@@ -13,13 +15,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Dino Land (US).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 593,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "ddb3e7cc2be693dbb2781559ca61ee6b",
+  "_ssMd5_logo": "9e48f006a1e827e73642102849779cf1",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "734552d864c91262f4298304f4882d56",
+  "_ssMd5_cartucho": "0eefe25471eadf054d60928dfe09c65e",
+  "_ssMd5_previa": "5fcba3c95100342830ba2b6774be1278",
+  "_ssMd5_banner": "1545c6eb7c98b2ab2a87b30da7395ce1"
 }

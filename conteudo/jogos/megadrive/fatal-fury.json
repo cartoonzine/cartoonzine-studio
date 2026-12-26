@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fatal%20Fury%20(EU%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fatal%20Fury%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fatal-fury--capa-6dcd99.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/6ff05e7bfb82a4d50e29b052214a0c53.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/fdf0ac71ca479e1beaeed369d67aec38.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fatal-fury--capa-55adf6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fatal-fury--banner-5fd0d1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fatal-fury--logo-58d9c6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fatal-fury--previa-b6754f.png",
   "descricao": "South Town. Uma cidade onde somente três palavras importam: violência, dinheiro e poder. Todas nas mãos de um vilão impiedoso: Geese Howard. Anos atrás a ganância de Geese tirou a vida de um famoso mestre das artes marciais. A partir deste momento a vingança passou a ser o maior desejo dos dois principais seguidores deste mestre: seus filhos. Os irmãos Terry e Andy Bogard chamaram um amigo, Joe Higashi, especialista em Muai Thai, para juntos acabarem com Geese. E a oportunidade surgiu: um torneio no qual o vencedor será o Rei dos Lutadores. E os perdedores não serão mais nada! Escolha entre 9 lutadores diferentes, com habilidades de luta e magias incríveis, e prepare-se para enfrentar as maiores feras em 6 pontos da cidade. Dois modos de jogo: Championship e Street Fight. E um único modo de vingar o mestre Bogard: a vitória!",
   "ano": 1993,
   "generos": [
@@ -20,15 +21,29 @@
   "_romArquivo": "Fatal Fury (EU - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 153,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "6dcd9946a9aad6b30444c35fd1ddf396",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "55adf6c206854edb4b37f797aa0d2b6d",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "596f5522bf7e84ee79fde6e89a764c70",
   "_ssMd5_caixa3d": "f7e77ef920ee735a918e5a8c70e82eb3",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "58d9c65ec6d02d371f11a0982119e961",
+  "_ssMd5_banner": "5fd0d1a6cbc4ceef1a3a232561ec9c3a",
+  "_ssMd5_previa": "b6754f48c477eeaf3d066e944fb332f1",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fatal-fury--caixa3d-us-fe737e.png"
+  },
+  "_ssMd5_caixa3d_us": "fe737e8a4b78b8048b0ea07bb186a457",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--fatal-fury--cartucho-us-e7b1ac.png"
+  },
+  "_ssMd5_cartucho_us": "e7b1ac9350f9e6596bbe9d98022d951d"
 }

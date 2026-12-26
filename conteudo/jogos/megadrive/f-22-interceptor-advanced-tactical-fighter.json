@@ -5,8 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/F-22%20Interceptor%20-%20Advanced%20Tactical%20Fighter%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/F-22%20Interceptor%20-%20Advanced%20Tactical%20Fighter%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--f-22-interceptor--capa-79df08.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/5ea1c761c62307c1fc6041a3189ededd.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--f-22-interceptor--capa-190040.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--f-22-interceptor--banner-cffb22.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--f-22-interceptor--logo-41c49a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--f-22-interceptor--previa-4eec8b.png",
   "descricao": "A Força dos Estados Unidos não terá o F-22 até o final do ano 2.000. Mas você poderá tê-lo agora! Segure o seu controle e entre numa nova dimensão, através de incríveis gráficos 3D! Experiente a real sensação de pilotar uma incrível aeronave, enquanto trava batalhas tanto na terra, quanto no ar, ou no mar! Serão mais de 100 missões em 4 zonas de combate: E.U.A.. Coréia, Arábia Saudita e até União Soviética! Você enfrentará mais de 20 inimigos diferentes, mas estará armado com os mais avançados equipamentos tecnológicos! E se isto ainda for pouco desafio para você. crie suas próprias missões, determinando todos os detalhes. Levante vôo com F-22, sinta todas as emoções de um verdadeiro simulador. Você estará correndo um único risco: nunca mais querer aterrissar!",
   "ano": 1991,
   "generos": [
@@ -16,18 +18,33 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "F-22 Interceptor - Advanced Tactical Fighter (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 340,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "79df08acf245e61f385954e4c7242366",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "190040acaf9b2ba0dd10cfb13fc621e4",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "df3e42638ff2d61a256719f74b0ead5f",
   "_ssMd5_caixa3d": "8bed3031b68134e749a1bd033b0666f2",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "41c49a7cb5e6a9e0ee758f300dccdfe9",
+  "_ssMd5_banner": "cffb2218b8fb3d40af2f4c89f73ac7c5",
+  "_ssMd5_previa": "4eec8babcfc633ad310f4968854a6383",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--f-22-interceptor--cartucho-us-779d76.png"
+  },
+  "_ssMd5_cartucho_us": "779d76eed893a882ecede9584c97dea2",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--f-22-interceptor--caixa3d-us-1343e7.png"
+  },
+  "_ssMd5_caixa3d_us": "1343e784340c29c7a1203fcffd7ed89c"
 }

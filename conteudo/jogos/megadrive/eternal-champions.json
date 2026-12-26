@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Eternal%20Champions%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Eternal%20Champions%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--eternal-champions--capa-186380.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/a630084b00c44035229929fe6cb11dfe.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/f29fa72991dafa0ab83a053e89b9866a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--eternal-champions--capa-ae64a6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--eternal-champions--banner-abfebb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--eternal-champions--logo-60c621.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--eternal-champions--previa-0c2ddd.png",
   "descricao": "&quot;Eu sou o Eterno Campeão, responsável por este vasto complexo de luta. Meu objetivo é estabelecer o equilíbrio na Terra. Mas infelizmente, por um fatídico acontecimento, 9 indivíduos foram mortos antes da hora certa. Eu observei suas curtas vidas e esperei ansiosamente pelo momento de dar-lhes uma nova chance. Tristemente, eu só poderei conceder a um deles o presente da vida. Por esta razão a competição deve começar...&quot; \r\n\r\nVocê quer ser o grande vitorioso? Então escolha seu lutador, com base em 11 diferentes estilos de artes marciais e comece a treinar. Quando estiver pronto, decida o cenário da batalha, a sua duração e a velocidade da ação. E se quiser um desafio de verdade, entre no Torneio e enfrente até 32 jogadores! Se a vitória for surpreendente, assista-a novamente através do replay. E que vença o melhor!",
   "ano": 1993,
   "generos": [
@@ -21,15 +22,33 @@
   "_romArquivo": "Eternal Champions (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 83,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "186380f18d80205f00e924a51b86b06b",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "ae64a6bd9c515a12c65aa952f682d776",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "897ba6cbf8cfddcb4e8b9f4696f3a067",
   "_ssMd5_caixa3d": "beae71c14d8f97d7dc411dcf959ce0cd",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "60c62110650be07ccfc0a9bad48ad155",
+  "_ssMd5_banner": "abfebb4b60679a477691f0eaa1fbba37",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--eternal-champions--cartucho-jp-772ed3.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--eternal-champions--cartucho-us-2e098f.png"
+  },
+  "_ssMd5_cartucho_jp": "772ed3026bc5747f06bcb728facafa9d",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,jp,us",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--eternal-champions--caixa3d-jp-8aaf0c.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--eternal-champions--caixa3d-us-df68a5.png"
+  },
+  "_ssMd5_caixa3d_jp": "8aaf0cc23ae25dd5c36685c0ff8ded14",
+  "_ssMd5_cartucho_us": "2e098fbcf0434fd8e5d2805ceaf63883",
+  "_ssMd5_caixa3d_us": "df68a5dfce3197e7967049dc7af12b08",
+  "_ssMd5_previa": "0c2ddd9b39ba80bfe4443edf42e469f4"
 }

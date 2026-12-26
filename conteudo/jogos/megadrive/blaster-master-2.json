@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Blaster%20Master%202%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/15db28be5dfbd903fbca1a773f175a2d.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/57e2526f8bebd62193728472ad388694.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/0c3bb6e84241f4b6a68bc7f88a1156e9.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blaster-master-2--capa-b33578.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blaster-master-2--banner-2bf371.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blaster-master-2--logo-db6056.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blaster-master-2--previa-b3c7ee.png",
   "descricao": "Blaster Master 2 é uma sequela direta do jogo de NES &quot;Blaster Master&quot;. Foi lançado exclusivamente para o Sega Mega Drive em 1993, apenas na América do Norte.\r\n\r\nAlgum tempo se passou desde que o menino Jason e o seu tanque Sophia derrotaram o malvado Plutonium Boss e seus capangas radioativos subterrâneos mutantes. No entanto, nem tudo está bem. Parece que um dos capangas do Plutonium Boss sobreviveu. Ele destruiu Sophia e agora está usando suas partes para subir à superfície da Terra e conquistá-la. Jason constrói um novo tanque Sophia e está preparado para defender seu planeta!\r\n\r\nEste é um jogo de plataforma de ação. Você controla Sophia que pode rolar, pular e disparar dois tipos diferentes de ataques contra inimigos. Sendo um tanque, Sophia não pode realizar algumas ações (como subir escadas), muitas vezes Jason terá que deixar o tanque e lutar pelo caminho através da fase sozinho.",
   "ano": 1993,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Blaster Master 2 (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 628,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "b33578e19b399619dd791954b737700b",
+  "_ssMd5_logo": "db6056805113023e3d944f6f3825c518",
+  "_ssMd5_banner": "2bf3712feba3e8b6dd7105b2bf22f976",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "b3c7eef6e23061760262b514ad400869",
+  "_ssMd5_cartucho": "c9da4c6b0014251c3cd2c81d8d7055d6",
+  "_ssMd5_caixa3d": "242a03431140e8087bbd40998b8c0633"
 }

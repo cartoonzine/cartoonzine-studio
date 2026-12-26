@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Beauty%20and%20the%20Beast%20-%20Belles%20Quest%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e4e621e8ee7c3a9c758b03f997b9acd5.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/0efe43f9b6c9bb23648530082d2dcf4a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--beauty-and-the-beast-belle-s-quest--capa-be1aa6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--beauty-and-the-beast-belle-s-quest--banner-201273.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--beauty-and-the-beast-belle-s-quest--logo-4afbe3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--beauty-and-the-beast-belle-s-quest--previa-eb0a75.png",
   "descricao": "Jogue como Bela de &quot;A Bela e a Fera&quot; da Disney e (vagamente) siga a história do filme animado. Salte e desvie dos obstáculos, que podem vir em formas de pássaros, ratos, morcegos, etc.\r\n\r\nAlém disso, a &quot;bela&quot; interaje com seus personagens de apoio, que o leva desde o início como uma garota da aldeia, até a dança final com o príncipe na sala do baile.",
   "ano": 1993,
   "generos": [
@@ -13,13 +15,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Beauty and the Beast - Belles Quest (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 179,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "be1aa664fc2d079d0f18c0d4bb0cc266",
+  "_ssMd5_logo": "4afbe306a5b37b95abde99763c3ad449",
+  "_ssMd5_banner": "201273a2bb77388e139381343ab77c5d",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "eb0a75bbe8a2112b937b955ca90a1680",
+  "_ssMd5_cartucho": "9d92a1e1edf207173af5a4f3ac425273",
+  "_ssMd5_caixa3d": "08ab6bf27415f4f80968b7aa134e9ffb"
 }

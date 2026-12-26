@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dynamite%20Headdy%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dynamite%20Headdy%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--dynamite-headdy--capa-865ab4.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/64eec0c3fb6b12c43f51ec9e9c773fed.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/b49732e7c77fbc9badd37b4f49960698.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--dynamite-headdy--capa-a3f2bf.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dynamite-headdy--banner-57b489.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dynamite-headdy--logo-ae6e18.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dynamite-headdy--previa-4e8743.png",
   "descricao": "VOCÊ PRECISA USAR A CABEÇA!\nDynamite Headdy está em apuros! Dark Demon está disposto a tornar todos os habitantes do mundo seus servos demoníacos. Se você der uma mãozinha pode não adiantar muito, mas se você usar a cabeça...\nNada de trocar de armas. Que tal trocar a cabeça? São mais de 15 modelos disponíveis, entre eles a Cabeça de Vácuo, capaz de sugar os inimigos, e a Cabeça Foguete, capaz de fazer Dynamite voar e disparar raios laser!\nPasse por locais perigosos, ataque inimigos e dê um show de basquete na fase bônus. Como? O que é mesmo que você tem sobre o pescoço, hein? Então USE!\nDivirta-se com fases incríveis e cenários radicais. Ação e estratégia levarão você a finais surpreendentes!\nMergulhe de... bom, você já sabe, não é?nnBoa Sorte!",
   "ano": 1994,
   "generos": [
@@ -19,15 +20,29 @@
   "_romArquivo": "Dynamite Headdy (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 157,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssMd5_capa": "865ab4d1a45eca94878d86ce44d22d35",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssMd5_capa": "a3f2bfc8592316f2989c9f392ff56e22",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "8e2e53a9360076ecdbf344399cd61bb8",
   "_ssMd5_caixa3d": "28009a56f36631f359c5c25bb0a8cd7c",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "ae6e18c401c3126201d716b60d001920",
+  "_ssMd5_previa": "4e874392a4aa96991ce06c803cc65d95",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--dynamite-headdy--cartucho-us-6f65f6.png"
+  },
+  "_ssMd5_cartucho_us": "6f65f6f886ff0122f8cafc75b2e52cb2",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--dynamite-headdy--caixa3d-us-e7d63c.png"
+  },
+  "_ssMd5_caixa3d_us": "e7d63cb3f84dfb27187896f3297e10ab",
+  "_ssMd5_banner": "57b489a3a671abbaf3c2c270d4a44bed"
 }

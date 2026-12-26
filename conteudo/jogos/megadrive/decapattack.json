@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/DEcapAttack%20(US%20-%20EU%20-%20KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/856589a5cbc83357bf800a7b8864dc89.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/8f3db33bb3a5ed3e9a8f7a9336563bd1.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/0d2ac0e8224a99eb05a741574188a823.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--decapattack--capa-c1c886.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--decapattack--banner-3a865f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--decapattack--logo-78368f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--decapattack--previa-4224bd.png",
   "descricao": "As coisas parecem estar ficando loucas em Body Island! Max D. Cap assumiu o controle da ilha em formato de corpo, picando-a em pedacinhos. Mas Dr. Frank N. Stein já anunciou que isto não vai ficar assim!\nHá muito já se sabia que ele criava estranhos seres para suas experiências. E Chuck D. Head, o monstro de duas cabeças, foi quem ele destinou para lutar contra o exército de Max D. Cap, colecionar moedas, encontrar e usar as poções mágicas da ilha.\nTodo o exército inimigo é composto por criaturas bizarras recrutadas do próprio Dr. Frank! E por todo lado da ilha não falta o perigo. Você não está entendendo nada? Ninguém na ilha está também! Tudo o que sabemos é que uma ótima recompensa espera por quem reconstituir os pedaços de Body Island. E quem é que resiste a recompensas?",
   "ano": 1991,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "DEcapAttack (US - EU - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1046,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "78368fa7e640074878b89eaa9e62ddd5",
+  "_ssMd5_capa": "c1c8862065e668fa5282b9170b8b9367",
+  "_ssMd5_banner": "3a865f0d2ef8be9a95e3542b3ffe1656",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "4df84c5e49adafae235e552dc637e53e",
+  "_ssMd5_caixa3d": "4ff27682afe9e8a37bf4800b65ec8135",
+  "_ssMd5_previa": "4224bd5c5f57275bb9aa6556fbf15970"
 }

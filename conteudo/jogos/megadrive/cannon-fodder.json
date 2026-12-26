@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cannon%20Fodder%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a5b7343f3b6103bbc8b57f6158b561e7.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/7684e5225ab986f6b32ed950eec5621d.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/31ea4d7f6224981d94a3c33b0a028a7c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cannon-fodder--capa-780b5b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cannon-fodder--banner-c9f065.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cannon-fodder--logo-a84d6d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cannon-fodder--previa-267caa.png",
   "descricao": "Guie uma equipe de até seis soldados através de 72 fases de combate neste híbrido de ação/estratégia top-down, melhor pensado como cruzamento de &quot;Lemmings&quot; com &quot;Commando&quot; com &quot;Dune 2&quot;. Os personagens são controlados indiretamente usando o cursor, enquanto você ativa cada soldado ou grupo deles, os destacando, você movê-los para um ponto específico ou para que eles disparem armas contra um inimigo. Você também pode retirar granadas ou foguetes, que podem ser usados para destruir grupos de inimigos, edifícios ou alguns veículos.\r\n\r\nCada missão tem um objetivo específico, e alguns veículos como os tanques que tornam as coisas mais fáceis ao serem usados. Suas tropas podem atravessar a água, mas não podem disparar dentro dela, então encontrar e controlar as pontes é muitas vezes crucial. Você pode usar o arranjo de árvores para encontrar esconderijos para disparar, e deve estar atento aos soldados da CPU também fazendo isso.",
   "ano": 1994,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Cannon Fodder (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 241,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "a84d6d2c5a297a7630c6e4a31d1a2e29",
+  "_ssMd5_capa": "780b5b0b7b14dc5e07b0877e9ea3a673",
+  "_ssMd5_banner": "c9f065323e4d228623605ae83c6d9c3f",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "4a0ab287c80b8b75f2632dcb17c1c7d2",
+  "_ssMd5_caixa3d": "df2908ea52062f9f5cb6920cd28aa1fe",
+  "_ssMd5_previa": "267caa55cd5c0badd4521c4e9e7b8f68"
 }

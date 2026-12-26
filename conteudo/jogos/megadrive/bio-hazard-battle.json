@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bio%20Hazard%20Battle%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f87e273817712dac06394f0c9c4883a0.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/ca7a0705c064681211516393a0feb40f.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/cec0a5642ade5e8570f892aa0cf7c41d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bio-hazard-battle--capa-deb1ca.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bio-hazard-battle--banner-01de00.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bio-hazard-battle--logo-19cf03.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--bio-hazard-battle--previa-dca555.png",
   "descricao": "A civilização no planeta Avaron é, de longe, mais avançada do que a Terra. As pessoas desenvolveram criaturas biogênicas especiais - moscas gigantes, caranguejos e outros animais. Infelizmente, esses monstros se rebelaram contra os Avaronianos e ameaçaram conquistar o planeta. Depende de você salvar o planeta Avaron da invasão!\r\n\r\n&quot;Bio-Hazard Battle&quot; é um shooter espacial com rolagem horizontal. Você pode escolher uma das quatro naves, cada uma com seus próprios ataques. Durante o jogo, você pode atualizar as armas das suas naves coletando esferas coloridas flutuantes. Você pode armazenar até três armas diferentes ao mesmo tempo, executando ataques em diferentes direções.",
   "ano": 1992,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Bio Hazard Battle (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 152,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "deb1ca7cda5969bfc95dfa0016a3ae1d",
+  "_ssMd5_logo": "19cf03267d2429dec3021d856db2b0e4",
+  "_ssMd5_banner": "01de004876234161e6b3a04d9ef59307",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "dca5553458547787f63287a5e078f7e7",
+  "_ssMd5_caixa3d": "f64fc2ef9022d6877fc5be0a47511e66",
+  "_ssMd5_cartucho": "cdd4726f09d0d0e9739ceb1aee866466"
 }

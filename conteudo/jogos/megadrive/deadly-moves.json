@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Deadly%20Moves%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/8cac8f7a52be8fe5af655331eedf622c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--deadly-moves--capa-3e7563.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--deadly-moves--banner-da2566.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--deadly-moves--logo-0a5b27.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--deadly-moves--previa-6a8c26.png",
   "descricao": "Você é Joe, um jovem americano que tem secretamente treinado para se tornar um poderoso lutador. Um dia, ele conhece um antigo artista marcial que lhe diz que deveria viajar pelo mundo todo para conhecer outros professores e aprender com eles. Durante suas viagens, Joe encontra muitos outros lutadores, e tem que se tornar mais e mais habilidoso para provar que ele é o maior lutador do mundo.\n\nAo contrário da maioria dos outros jogos de luta, você pode controlar apenas um personagem (Joe) no modo single-player. No modo para dois jogadores, você pode escolher lutar como qualquer um dos sete lutadores disponíveis e também escolher um cenário. O jogo funciona como um jogo de luta 2D padrão: você pode dar socos, chutes e pular em seus oponentes, mas as lutas não são inteiramente 2D, já que você também pode dar alguns passos na vertical.",
   "ano": 1992,
   "generos": [
@@ -12,13 +15,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Deadly Moves (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 642,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "0a5b27f3a247c6d80d83de43dfe8091a",
+  "_ssMd5_capa": "3e7563e5c5e5a1d77601834a6734ed50",
+  "_ssMd5_banner": "da2566e0f64394d0ca5d2375e9d7c8b1",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "6a8c26cc52aa7d2ed18d72bb27cc4b42",
+  "_ssMd5_cartucho": "77394ebe90a71075a95a2902b6380ef8",
+  "_ssMd5_caixa3d": "d3d5bea0be37e1adc7f8210cec5da73c"
 }

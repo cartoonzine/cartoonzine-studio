@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Fushigi%20no%20Umi%20no%20Nadia%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/aeac26b1e78990ecd22c285570385f37.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--fushigi-no-umi-no-nadia--capa-92f20d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--fushigi-no-umi-no-nadia--banner-b8f378.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--fushigi-no-umi-no-nadia--logo-d3ebf8.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--fushigi-no-umi-no-nadia--previa-d55dc0.png",
   "descricao": "Desenvolvido pela Namco, os ocidentais só puderam ter uma tradução não oficial do título. Fushigi no Umi no Nadia é baseado na animação feita pelo estúdio Gainax, e tem como objetivo coletar itens e resolver enigmas ao longo do jogo. Não há as tradicionais batalhas em turnos do gênero, tornando-o mais semelhante aos jogos de &quot;aponte-e-clique&quot; para computadores do que um RPG de fato.",
   "ano": 1991,
   "generos": [
@@ -12,17 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Fushigi no Umi no Nadia (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1067,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "08702f05728bb7bccb8bf08afe94e417",
   "_ssMd5_caixa3d": "1be59db71427d8fdff024414a52a1cac",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "92f20d99d49f36daa9574f224f4d62db",
+  "_ssMd5_logo": "d3ebf8596c4269451df2aa140f741649",
+  "_ssMd5_banner": "b8f378bb6f09ca17f1e4d2a464d7a902",
+  "_ssMd5_previa": "d55dc0098e48d0032df85c28065626b3"
 }

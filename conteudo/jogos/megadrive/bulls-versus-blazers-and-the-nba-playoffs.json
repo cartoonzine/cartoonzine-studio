@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Bulls%20versus%20Blazers%20and%20the%20NBA%20Playoffs%20(US%20-%20EU).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--bulls-vs-blazers-and-the-nba-playoffs--capa-3107c1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--bulls-vs-blazers-and-the-nba-playoffs--banner-e0862c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--bulls-vs-blazers-and-the-nba-playoffs--logo-445dd3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--bulls-vs-blazers-and-the-nba-playoffs--previa-b81148.png",
   "descricao": "Outra atualização na série de basquete da Electronic Arts, desta vez apresentando as equipes e os jogadores das eliminatórias da NBA de 1992, mais as Estrelas do Leste e do Oeste.\r\n\r\nOs recursos inalterados dos jogos anteriores incluem estatísticas detalhadas, replay instantâneo, substituições, T-meter de lançamento livre e movimentos típicos (signature move), alguns dos quais são novos.\r\n\r\nExclusivo para a versão de Mega Drive é a capacidade de criar suas próprias equipes All-Star e fazer jogadas defensivas.",
   "ano": 1993,
   "generos": [
@@ -12,13 +16,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Bulls versus Blazers and the NBA Playoffs (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 554,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "445dd3c7840a7d40d8fd8f7c7c623a21",
+  "_ssMd5_capa": "3107c1cfa276ad6649a0aa25673a1fa6",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "b811480a2afaf51ff741398760c87512",
+  "_ssMd5_cartucho": "6b3dceacde4871fa39e0084cb01c530b",
+  "_ssMd5_caixa3d": "46ab6bee8f1def020faa88b146de5f3e",
+  "_ssMd5_banner": "e0862c31bb663a5b05826adc2c646fc9"
 }

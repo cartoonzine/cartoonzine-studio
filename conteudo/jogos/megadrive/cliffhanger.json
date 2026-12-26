@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cliffhanger%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Cliffhanger%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5e4895500dbde306d029b711e2ea238b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/c5a5352ec9f29fcb8b16d2db06130fa9.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/7be43bdf8f44afd350a76e1a8df9fbf4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cliffhanger--capa-33a64b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cliffhanger--banner-ab7aff.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cliffhanger--logo-5e40b3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cliffhanger--previa-909daf.png",
   "descricao": "Beat'em up side-scrolling padrão baseado no filme do Stallone, &quot;Risco Total&quot;. Você deve lutar contra os bandidos e o mau tempo enquanto malas de dinheiro roubado cairam ao redor dos picos das Montanhas Rochosas. Combate segue o padrão &quot;Streets of Rage&quot;, quebrado por algumas escaladas e fuga de avalanches.\r\n\r\nOs inimigos são os criminosos padrão de luta, ocasionalmente carregando armas e facas que o jogador pode pegar. O jogo tende a seguir um padrão de você ter que lidar com um perigo natural (escalando um penhasco, saltando sobre as lacunas), então bloqueando a tela para um segmento de luta, natureza de novo, lutando de novo, etc. Os golpes de luta disponíveis são limitados, em comparação com outros jogos deste tipo, e a capacidade de atingir um personagem inimigo é visivelmente menos precisa.\r\n\r\nO enredo é idêntico ao filme, com fases baseadas em/ou inspiradas por cenas do filme. Cenas animadas movem a história nos sistemas de cartuchos, enquanto clipes breves do filme tocam entre as fases no Sega CD.",
   "ano": 1993,
   "generos": [
@@ -19,10 +20,29 @@
   "_romArquivo": "Cliffhanger (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 531,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "33a64be3b76a05a85c23a25d73708abf",
+  "_ssMd5_logo": "5e40b3fda755962ad2a313753198f5a2",
+  "_ssMd5_banner": "ab7afff166ea56c973e44458e7c95245",
+  "_ssCartEm": "2026-12-26",
+  "_ssMd5_previa": "909daf24762ac3f264461bf0455611fe",
+  "_ssMd5_cartucho": "7a698775c46bf7a539102038d507a052",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,us",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "2880681c1e900cc2d225f8e8bd8beb45",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cliffhanger--cartucho-us-a5505f.png"
+  },
+  "_ssMd5_cartucho_us": "a5505f9cc068ee750590f36222360b14",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--cliffhanger--caixa3d-us-120f98.png"
+  },
+  "_ssMd5_caixa3d_us": "120f98b32cf90c7c469b10b7a83214f9"
 }

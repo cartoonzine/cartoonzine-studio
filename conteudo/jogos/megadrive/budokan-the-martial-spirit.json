@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Budokan%20-%20The%20Martial%20Spirit%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/28d6f49c82523560541b4a828a2bb5fc.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/1e3cad5329ca7d6266f2c620d37e9685.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/a5419b34e791ffdd85f5cc39993faf90.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--budokan-the-martial-spirit--capa-e415d3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--budokan-the-martial-spirit--banner-c14b54.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--budokan-the-martial-spirit--logo-74bac4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--budokan-the-martial-spirit--previa-db02f8.png",
   "descricao": "Construído para os Jogos Olímpicos de 64 em Tóquio, o Budokan tem sido desde então o mais procurado dos palcos para lutas marciais.\r\nParticipar dos torneios do Budokan representa enfrentar os maiores mestres atuais dessas artes, surgidas com os samurais, os &quot;servidores do imperador&quot;, na Idade Média.\r\nÉ preciso dominar o Karatê, o Kendô, o Bô e o Nunchaku, pois só vence quem souber escolher corretamente a melhor arte para enfrentar cada adversário.\r\n&quot;Não basta ter espirito guerreiro, é preciso disciplina. Sempre existirá alguém mais experiente e mais bem preparado que você. Mas só o treino leva á vitória&quot;. Estes são os ensinamentos do Sensei. Lembre-se deles antes de entrar para este desafiante torneio!",
   "ano": 1990,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Budokan - The Martial Spirit (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 388,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "74bac4fa3ed9709c9dcbb5e4f58d6ce6",
+  "_ssMd5_banner": "c14b541e383138c75fcc3910566603b2",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "db02f88c19f674f0a25580dad5fffdc3",
+  "_ssMd5_capa": "e415d3f8ca70ef9135da9f4fa232c07f",
+  "_ssMd5_cartucho": "90b466a87d3bf8ca391a6f9510e1ad34",
+  "_ssMd5_caixa3d": "58d4d34a3a1ff6dcbb169648822aa494"
 }

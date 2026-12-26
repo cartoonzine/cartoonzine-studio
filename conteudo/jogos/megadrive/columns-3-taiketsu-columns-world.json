@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Columns%203%20-%20Taiketsu!%20Columns%20World%20(JP%20-%20KR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/189b709187821a19f2875be16364787b.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/f0837f171aae7ccf1a8909b6a0cc3559.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/533a42a835b25ce0b262e20e29e6d689.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--columns-iii--capa-ac1b31.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--columns-iii--banner-44178a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--columns-iii--logo-a1190f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--columns-iii--previa-9eb215.png",
   "descricao": "Terceiro jogo da série Columns. Neste caótico quebra-cabeça rápido, seu objetivo é organizar três ou mais joias da mesma cor na horizontal, vertical ou diagonal para removê-las da tela do jogo. Enquanto as joias estão caindo, você pode mudar a ordem de suas cores. Nos modos Arcade, Versus e Time Trial, você pode testar suas habilidades contra um adversário, um relógio ou uma tarefa específica, como remover uma determinada joia. Os novos recursos incluem uma barra ascendente que pode ser usada para irritar oponentes e itens mágicos que tenham valor estratégico para alterar o resultado no meio do jogo.",
   "ano": 1993,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Columns 3 - Taiketsu! Columns World (JP - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 567,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "a1190fae3ed7e2cce466b816e7b58aaa",
+  "_ssMd5_capa": "ac1b31fb6859372df758ea35f5712a30",
+  "_ssMd5_banner": "44178acee520fff40524137da708761a",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "9eb2156f05a2c8e4f9c6aa8838b89207",
+  "_ssMd5_cartucho": "40822fd3b5219328fe84ea9e7688adf3",
+  "_ssMd5_caixa3d": "e9587edc56143ce1056d6f9562ab1d44"
 }

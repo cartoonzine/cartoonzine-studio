@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/College%20Slam%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/7906af87379ed6e23c10d52fa13e6d2a.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/62251d9a0e05ca28bd860ae3d1c6ab78.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/077dbccbfb0357df14616bffee5852b5.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--college-slam--capa-8634c3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--college-slam--banner-fd9051.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--college-slam--logo-6896f5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--college-slam--previa-45e8ea.png",
   "descricao": "Parte da série de jogos de basquete &quot;NBA Jam&quot;, College Slam permite que você escolha entre mais de 40 times universitários reais e participe de jogos frente a frente, torneios e jogos de longa temporada. A jogabilidade é a ação rápida dois-em-dois estilo arcade, com estouro de tabelas em enterradas selvagens, power-ups e outros movimentos loucos. O jogo também apresenta músicas de luta de todas as equipes disponíveis.",
   "ano": 1996,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "College Slam (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 658,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "6896f5606593dfcf437daaa42183e4e7",
+  "_ssMd5_capa": "8634c3c08963f42c684ff0f357d7fd14",
+  "_ssMd5_banner": "fd90513afcc0841ab79b44aed97da1ee",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "45e8ea68a904412494b299a59383d342",
+  "_ssMd5_cartucho": "aa09b589a4e83b278cc36245569a48f2",
+  "_ssMd5_caixa3d": "190ea2583e97479fe819263f327b22d2"
 }

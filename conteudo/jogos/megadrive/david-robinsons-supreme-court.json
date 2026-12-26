@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/David%20Robinsons%20Supreme%20Court%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1168945019c5891f173e13b614700457.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--david-robinson-s-supreme-court--capa-139b7a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--david-robinson-s-supreme-court--banner-a9dfdb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--david-robinson-s-supreme-court--logo-0a25bb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--david-robinson-s-supreme-court--previa-076263.png",
   "descricao": "Para os fãs deste esporte e para os ainda iniciantes, uma grande oportunidade: um jogo emocionante, com gráficos incríveis e fotos digitalizadas de cenas reais do basquete. Será como estar em plena quadra!\nCorra com garra, passe a bola com perfeição, faça dribles memoráveis e, é caro, arremesse somente na hora certa, para que a bola não fique rodando no aro. E se quiser levantar a torcida, dê aquela enterrada!!\nO primeiro tempo foi duro e você está perdendo? Não se desespere, pois durante o intervalo o próprio David Robinson irá fazer comentários sofre ambos os times. Então, preste atenção aos seus conselhos, fique atento a todos os lances e não tire os olhos da bola! O jogo ainda não acabou!!",
   "ano": 1992,
   "generos": [
@@ -13,13 +16,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "David Robinsons Supreme Court (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 539,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "139b7a73749880ba9f2ad3bf1863b566",
+  "_ssMd5_logo": "0a25bb7a1fb40821595ef653d3d1f0d2",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_banner": "a9dfdb8dd231072e097ffb57ae53e793",
+  "_ssMd5_cartucho": "a17325d68f2023dc99c9689f26e2f3d9",
+  "_ssMd5_previa": "0762639e6da83aa4bf63e2bea8091644",
+  "_ssMd5_caixa3d": "d608077ef351c7714d6edb883dfdef16"
 }

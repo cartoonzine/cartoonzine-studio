@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hellfire%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Hellfire%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hellfire--capa-1975dd.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/d28ce9c0c1582d6543299276bc80bc95.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f1b10d55008569bea228d59af4229365.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--hellfire--capa-584b54.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hellfire--banner-dba61b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--hellfire--logo-11d70c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hellfire--previa-27964b.png",
   "descricao": "No ano de 2998, a humanidade finalmente alcançou as estrelas e foi capaz de construir uma sociedade próspera e pacífica. No entanto, uma matéria espacial conhecida como Nebulosa Negra começou a se espalhar, ameaçando engolir as galáxias controladas por humanos. Descobriu-se que um ditador robótico chamado Super Mech estava por trás dessa ocorrência. A Terra envia o Capitão Lancer, um habilidoso piloto que navega no poderoso avião CNCS1, equipado com a arma mais poderosa: o Hellfire. Este é um shooter espacial horizontal, com a premissa tradicional de um piloto solitário atravessando áreas hostis e superando manobras e/ou destruindo inimigos rápidos e numerosos. O jogo tem um conjunto padrão itens: ícones P para alimentar as armas, ícones S para aumentar a velocidade do navio, ícones B para bombas e ícones de pontuação.",
   "ano": 1990,
   "generos": [
@@ -21,16 +22,33 @@
   "_romArquivo": "Hellfire (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 196,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssMd5_capa": "1975dd79291eabaf083453aaeccac249",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssMd5_capa": "584b549c83757108100047f7b87b08f5",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "b19622e2db87a15083d08f5a462da386",
-  "_ssMd5_caixa3d": "b5df1e80aad5c31eab07ca3c97722ca7"
+  "_ssMd5_caixa3d": "b5df1e80aad5c31eab07ca3c97722ca7",
+  "_ssMd5_logo": "11d70c7422c6e2bdb930efb94caad7d7",
+  "_ssMd5_banner": "dba61b1c57f89d0195e23e821b7af1f2",
+  "_ssMd5_previa": "27964b2fff566a9238c54fad30eebca6",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--hellfire--cartucho-jp-1837a6.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--hellfire--cartucho-us-fea7e3.png"
+  },
+  "_ssMd5_cartucho_jp": "1837a6bbbcce467212b58f7284e98158",
+  "_ssCartsEm": "2026-12-26",
+  "_ssCartsRegs": "eu,jp,us",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--hellfire--caixa3d-jp-b1233e.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--hellfire--caixa3d-us-312a81.png"
+  },
+  "_ssMd5_caixa3d_jp": "b1233e3cea5aaef39a5348407643f572",
+  "_ssMd5_cartucho_us": "fea7e3ed63e480ce592b6ab5183d1349",
+  "_ssMd5_caixa3d_us": "312a81666db81fcf934e7a500005429e"
 }

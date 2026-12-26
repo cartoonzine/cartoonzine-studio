@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dragon%20Slayer%20-%20Eiyuu%20Densetsu%202%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-slayer-eiyuu-densetsu-2--capa-194f76.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-slayer-eiyuu-densetsu-2--banner-1fa7d8.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-slayer-eiyuu-densetsu-2--logo-3bc374.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dragon-slayer-eiyuu-densetsu-2--previa-c658c9.png",
   "descricao": "Anos se passaram desde que o príncipe Selios, o herói do primeiro jogo, derrotou o deus demônio Agunija na batalha final. A paz retornou à terra de Iseruhasa. Selios se casou com sua amada Dina, e eles tiveram um filho, a quem deram o nome de Atlas. Na idade de quinze anos, Atlas já era um guerreiro forte, graças às lições de seu professor Lowel. Tudo parecia pacífico no país, até que dois guerreiros avistaram criaturas estranhas perto da capital. Aqueles eram... homens de trajes espaciais! É claro que os guerreiros não poderiam saber disso e acreditavam que fossem monstros. Os misteriosos estranhos têm intenções pacíficas ou são uma nova ameaça para o reino?\r\n\r\nO segundo Dragon Slayer: Eiyuu Densetsu é muito semelhante ao primeiro jogo, graficamente e em termos de jogabilidade. A única grande diferença é o fato de que os inimigos agora estão completamente visíveis na tela antes das batalhas, de modo que o jogador pode evitar combatê-los se quiser. Por outro lado, é um tradicional RPG japonês com combate baseado em turnos visto de perspectiva em primeira pessoa. A versão de Mega Drive mais uma vez atualizou os gráficos.",
   "ano": 1995,
   "generos": [
@@ -12,13 +16,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Dragon Slayer - Eiyuu Densetsu 2 (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 641,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_completadoEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_completadoEm": "2026-12-08",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "194f7680d3d0974b7f55123a74aec04a",
+  "_ssMd5_logo": "3bc3740bf5a3f38bf2fcce73e47ec3fd",
+  "_ssMd5_banner": "1fa7d85144f53dd43f75f5dbb6ec0731",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "c658c938999cb31b05d4b0e9ebc96761",
+  "_ssMd5_cartucho": "543548a05383c2b79dea1868b14f6818",
+  "_ssMd5_caixa3d": "1338af935a2268e7a6adf0a51f081f6b"
 }

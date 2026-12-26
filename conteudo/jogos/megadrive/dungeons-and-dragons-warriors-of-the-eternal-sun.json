@@ -4,8 +4,9 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Dungeons%20and%20Dragons%20-%20Warriors%20of%20the%20Eternal%20Sun%20(US%20-%20EU).md"
   ],
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--dungeons-e-dragons-warriors-of-the-eternal-sun--capa-b6bfac.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/46ef2239cda0197a1986b72134a4de51.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/252cab665f5afdc3ceb0798582b485da.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dungeons-e-dragons-warriors-of-the-eternal-sun--banner-e85eff.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--dungeons-e-dragons-warriors-of-the-eternal-sun--logo-d3d946.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--dungeons-e-dragons-warriors-of-the-eternal-sun--previa-387a2d.png",
   "descricao": "Dungeon & Dragons: Warriors of the Eternal Sun é ambientado no mundo de Mystara, um cenário do jogo Dungeons & Dragons. Os personagens encontram-se em um mundo estranho, em tons de vermelho, no qual o horizonte se inclina para cima em todas as direções, eventualmente desaparecendo em uma névoa carmesim nos limites da visão. Sua missão é encontrar e fazer aliados neste novo mundo ou então o reino e sua cultura perecerão.\n\nO jogador lidera um grupo de quatro personagens (tanto o grupo padrão ou um que o jogador tenha criado). Personagens e raças podem ser escolhidos entre as opções normais de D&D. O mundo do jogo é visto de uma perspectiva isométrica e os personagens podem se movimentar em tempo real. As batalhas são baseadas em turnos. Como a maioria dos RPGs, a experiência de jogo se concentra na exploração, gerenciamento de inventário e desenvolvimento de personagens.",
   "ano": 1992,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Dungeons and Dragons - Warriors of the Eternal Sun (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 135,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssMd5_capa": "b6bfac074da842c2a875a5c37a95ce35",
   "_ssVideoEm": "2026-12-08",
   "_ssMd5_cartucho": "8b25cdbba6db6c5f792ba9b621db1fce",
   "_ssMd5_caixa3d": "a936a194a4306efc591a3e4993d48050",
-  "_ssCartEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08",
-  "_ssMidiaOk": "2026-12-08"
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "d3d94671f0504b5d9f124cff1501226e",
+  "_ssMd5_banner": "e85effa9f25b5c46a3cbd7c32265a0d9",
+  "_ssMd5_previa": "387a2de386a6eeaa05fd2f7bb52fa709"
 }

@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Coach%20K%20College%20Basketball%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b7c303ae8cf280c09b6b11840bf09f49.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--coach-k-college-basketball--capa-73d4dc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--coach-k-college-basketball--banner-774d5b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--coach-k-college-basketball--logo-e92802.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--coach-k-college-basketball--previa-b01660.png",
   "descricao": "Mike Krzyzewski, o treinador de toda a vida da equipe de basquete da Duke University, apoia este spin-off licenciado pela NCAA da engine do &quot;NBA Live&quot;. O jogo inclui 32 equipes da NCAA (incluindo o &quot;Duke Blue Devils&quot; do &quot;Coach K&quot; e o campeão do NCAA de 1994 &quot;Arkansas Razorbacks&quot;), bem como oito equipes clássicas, porém a licença não inclui nomes de jogadores.\r\n\r\nExistem três modos de jogo: Temporada, Tourneio (com três espaços de salvamento para ambos) e Exibição, e as opções seguem o conjunto padrão da série &quot;NBA Live&quot;. A jogabilidade também permanece inalterada, com as três ações básicas típicas (corrida rápida/roubar, passe e lançar/bloquear para os botões A, B e C) e a capacidade de fazer movimentos na hora apertando um dos botões junto do START (três ou seis movimentos podem ser configurados, dependendo do controle usado).",
   "ano": 1995,
   "generos": [
@@ -13,13 +16,23 @@
   "versao": "EUA",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Coach K College Basketball (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 1035,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "73d4dce00fec464f325638944b1180d9",
+  "_ssMd5_logo": "e9280279837ab65d0550a478ab97540a",
+  "_ssMd5_banner": "774d5b707bf17b18a0c44334b198c1b8",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "b01660a97ea4da50ea525a9578fc298f",
+  "_ssMd5_cartucho": "19127f6c5bd4b2a42b966da2dc6a50e8",
+  "_ssMd5_caixa3d": "0cf228f6da6c96e23dc82ba44b0641ad"
 }

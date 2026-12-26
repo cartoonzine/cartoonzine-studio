@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chibi%20Maruko-chan%20-%20Wakuwaku%20Shopping%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e8c15f243102a9d3ff937296017b8447.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/cfd409e2946c26ded0e142743da2af58.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chibi-maruko-chan-waku-waku-shopping--capa-127252.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chibi-maruko-chan-waku-waku-shopping--banner-6e54b3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chibi-maruko-chan-waku-waku-shopping--logo-e08e76.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chibi-maruko-chan-waku-waku-shopping--previa-3eb6f9.png",
   "descricao": "É hora das férias para Maruko e seus amigos. Hanawa, o mulherengo com pais ricos, convida Maruko e Tamae para uma ilha ao sul para relaxarem, e completando o grupo, Maruo se aproxima e vem também. Uma vez que eles vão pegar lembrancinhas enquanto estiverem lá, eles decidem fazer um jogo e ver quem é o melhor em fazer compras!\r\n\r\nWaku Waku Shopping é um jogo de tabuleiro estilo sugoroku baseado nos personagens populares criados por Momoko Sakura. O jogo ocorre em um tabuleiro formado por vários espaços: há espaços que aumentam ou diminuem o dinheiro ou felicidade do personagem, espaços onde o jogador pode gastar seu dinheiro para comprar coisas para aumentar a felicidade e espaços que desencadeiam diversos eventos. O jogo termina quando o objetivo for atingindo um número definido de vezes e o vencedor é o jogador com maior felicidade no final do jogo. Até quatro jogadores podem jogar, com o computador assumindo o controle de qualquer personagem restante.",
   "ano": 1992,
   "generos": [
@@ -13,13 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Chibi Maruko-chan - Wakuwaku Shopping (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 18373,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "e08e7667620c7b4672f5fb1e025eb509",
+  "_ssMd5_capa": "12725207bd5def035a151e96fffd85f2",
+  "_ssMd5_banner": "6e54b3761994d6d05a7a5a0ba938d4ca",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "3eb6f9c55bc8e7c8f97a9f9a3eb67343",
+  "_ssMd5_cartucho": "61eab8eefc1795840b1491796dd157b0",
+  "_ssMd5_caixa3d": "83efcd444f8a45c959755cc32fa3ac42"
 }

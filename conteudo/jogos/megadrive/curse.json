@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Curse%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/fa3ba3bea70d9299375a387b376856b6.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/29b97ecc5839e61efb7bdc25e979d8c6.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/523b756b3f9ac7193d32cc5ce3b6d4a7.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--curse--capa-ab0a6c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--curse--banner-dc8656.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--curse--logo-75c08a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--curse--previa-1f06fb.png",
   "descricao": "Curse é um básico shoot 'em up de rolagem horizontal, um dos primeiros lançados para o Mega Drive, onde um piloto pilota um caça espacial através de ambientes mortais, como uma selva mutante, uma cidade em ruínas e um vulcão subterrâneo. O jogo apresenta cinco fases, e em vários pontos em cada fase, um chefão aparece, que deve ser destruído para continuar.\r\n\r\nHá uma variedade de power-ups de armas para coletar, cada uma com três níveis de poder. Há um tiro espalhado que pode cobrir quase toda a tela, uma bomba que explode em estilhaços quando se conecta, e um tiro largo que pode passar por obstáculos ambientais. Há também mísseis teleguiados, bombas inteligentes, aceleradores e uma opção que pode ser colocada em qualquer lado da nave. A nave também tem um escudo que pode absorver dano de balas menores, o que significa que pode levar alguns golpes antes de explodir, a menos que seja atingido por uma nave inimiga, parte da paisagem ou algumas armas inimigas especiais que simplesmente ignoram o escudo.",
   "ano": 1989,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Curse (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 150,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "ab0a6c5af43b48bfad31a164e14da23a",
+  "_ssMd5_logo": "75c08a105401a238e4783c261e4cbbc1",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "1f06fbe5bc834ae67a7f476c739a6cd1",
+  "_ssMd5_cartucho": "ae45253f709d2bdd835b2b42f86928f0",
+  "_ssMd5_banner": "dc865611acae065095e7ba5c6755b379",
+  "_ssMd5_caixa3d": "80d081f76052e0ac6598792ee0808763"
 }

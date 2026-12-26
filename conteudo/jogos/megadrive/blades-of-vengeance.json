@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Blades%20of%20Vengeance%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2da986af9358454b8bef7feaed13edb9.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/f128f3677b24f22168a78a82014b38d4.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/6ad35f559e7937dc2e8eeb0f22fced7e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blades-of-vengeance--capa-459c3e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blades-of-vengeance--banner-368092.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blades-of-vengeance--logo-7c8073.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--blades-of-vengeance--previa-77978e.png",
   "descricao": "Blades of Vengeance é um jogo de plataforma que incorpora leves elementos de RPG e estilo de personagem, reminiscente de &quot;Gods&quot; da &quot;The Bitmap Brothers&quot;. A Dama das Trevas libertou hordas de monstros que você deve matar.\r\n\r\nO jogador pode escolher entre três personagens principais - o Caçador, o Guerreiro e o Feiticeiro, todos com habilidades diferentes. Ao longo do jogo, o jogador tem a opção de melhorar seus poderes coletando armaduras e armas (como uma clava e uma besta) ou usando feitiços. Cada uma das oito fases termina com um chefão.",
   "ano": 1993,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Blades of Vengeance (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 333,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "459c3eb2a5eb289fdf46211e7d58b646",
+  "_ssMd5_logo": "7c807389c4f7fa944fe6b8f21ce99ea3",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_banner": "368092d8b5001596b3acd390a47aa9bb",
+  "_ssMd5_caixa3d": "9e275eab4a29f0e6197f3cd7bedf9429",
+  "_ssMd5_cartucho": "597c276b9c626bc338eb87f20da35f67",
+  "_ssMd5_previa": "77978e671548387ce73998b76bd6bdce"
 }

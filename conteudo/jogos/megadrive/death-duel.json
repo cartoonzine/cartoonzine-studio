@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Death%20Duel%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/7d09fa034cfe4a2f7d07b446e164cc49.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/972df5472899fef9bec07a4365717066.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/f61072e5eaa60e775aeba5ecee040106.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--death-duel--capa-82c98a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--death-duel--banner-ae6c71.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--death-duel--logo-bce08a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--death-duel--previa-c5d61b.png",
   "descricao": "No futuro, todas as disputas intergalácticas devem ser resolvidas por um duelo até a morte. Nove superpotências galácticas assumem o controle das rotas de vôo, deixando a Federação incapaz de operar. Para recuperar os caminhos, a Federação envia Barrett Jade dentro de um ciborgue gigante. Ele tem que lutar até a morte e derrotar os concorrentes das outras nove superpotências para recuperar o controle.",
   "ano": 1992,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Death Duel (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 629,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "82c98ac209c609dad1f11231dfd1cd76",
+  "_ssMd5_logo": "bce08aa01a585fe834477549ed61a727",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "c5d61be75f53ac8b20196506354971c2",
+  "_ssMd5_cartucho": "651367e57f2ed84ced5ea8ceefa66545",
+  "_ssMd5_caixa3d": "221c64211b2c2ca7f6f16232273a97f5",
+  "_ssMd5_banner": "ae6c71394b578e95a86a8a731fd91a6b"
 }

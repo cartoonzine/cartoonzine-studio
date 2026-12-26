@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Contra%20-%20The%20Hard%20Corps%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Contra%20-%20The%20Hard%20Corps%20(WR)%20(Contra%20Anniversary%20Collection).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3e83a95248c6129066bb19f63b649282.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/9a48e8a2eca9f25f0de569ddcc07c4a0.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/1f2414bfb07e61e2f1f857ada3db76cd.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--contra-hard-corps--capa-38cc56.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--contra-hard-corps--banner-03ae2c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--contra-hard-corps--logo-225b90.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--contra-hard-corps--previa-f59203.png",
   "descricao": "Uma facção militar criminosa roubou uma célula alienígena remanescente da Alien War ocorrida no último game da franquia, Contra III, e planeja com ela ressuscitar e clonar um alien chamado Red Falcon, o mais perigoso ser que já existiu. Assim, o jogador é apresentado então aos Hard Corps, uma organização militar de defesa terrestre que conta com quatro soldados altamente treinados em técnicas e operações especiais de contenção alienígena e, na pele de um deles, deverá passar por diversas e dificílimas etapas de modo a impedir que os criminosos consigam realizar seus planos, algo que pode colocar o planeta inteiro em perigo.",
   "ano": 1994,
   "generos": [
@@ -21,10 +22,19 @@
   "_romArquivo": "Contra - The Hard Corps (JP) (Mega Drive Mini).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 69,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "225b909ace5835121c0a9314fb9d4761",
+  "_ssMd5_capa": "38cc5606b51dbc52509988b879ffd77a",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "f592033ad5a200ab87ad388ba4c2ddc7",
+  "_ssMd5_cartucho": "7b36d74dcc545aaae096b0a10f1fedfe",
+  "_ssMd5_caixa3d": "57edb581bb3f9d36f74164508a87f4a7",
+  "_ssMd5_banner": "03ae2cc53f85e10a79dc708ebea0573d"
 }

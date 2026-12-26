@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Classic%20Collection%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6c27c04fe5d1327f5e246648f7d31e41.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/14c3eb8771891efffb837717ea96a8c9.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/5a0948634378d18b07e1615c0f953076.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--classic-collection--capa-deefe9.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--classic-collection--banner-ffb5a3.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--classic-collection--logo-38eb29.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--classic-collection--previa-ad52ac.png",
   "descricao": "Uma coleção de quatro jogos em um único cartucho, selecionável a partir de um menu no jogo. Os jogos incluídos são:\r\n\r\n1. Alex Kidd in the Enchanted Castle\r\n2. Altered Beast\r\n3. Flicky\r\n4. Gunstar Heroes",
   "ano": 1994,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Classic Collection (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 18374,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "deefe93c7221ace502ee2eff1fffa5bd",
+  "_ssMd5_logo": "38eb29dd33b7e7fe5ed3880b3396acb7",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_banner": "ffb5a3eed1cfd2f15075df84d6a3a15e",
+  "_ssMd5_previa": "ad52ac0041d550fe1fd7f09d1041e7be",
+  "_ssMd5_cartucho": "440b7aae65f202cb07871d6a5fac7e44",
+  "_ssMd5_caixa3d": "49ddc4b25910b86fc2a5509dd72718ed"
 }

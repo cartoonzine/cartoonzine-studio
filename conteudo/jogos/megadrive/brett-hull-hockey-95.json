@@ -3,8 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Brett%20Hull%20Hockey%2095%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/fdf7ef1cd463fe310a5e40d8540c0dc8.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/9322539775192c9da01e293b650ba797.jpg",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--brett-hull-hockey-95--capa-c722ed.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--brett-hull-hockey-95--banner-7d7e50.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--brett-hull-hockey-95--logo-0ad987.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--brett-hull-hockey-95--previa-e811e1.png",
   "descricao": "Brett Hull Hockey '95 é um jogo de hóquei de 1994 para o Sega Mega Drive criado pela Accolade e Radical Entertainment, lançado exclusivamente nos EUA.\r\n\r\nÉ um jogo de hóquei isométrico, de estilo similar ao FIFA International Soccer e NBA Live 95, que optam pela jogatina isométrica para futebol e basquete, respectivamente (embora aqui o jogo use um ângulo diferente - &quot;lado esquerdo pra cima&quot;, &quot;lado direito pra baixo&quot;). O jogo tem uma licença oficial NHLPA (e, portanto, pode usar os nomes dos jogadores da NHL), mas não tem uma licença completa da NHL, então os nomes das equipes são por padrão as suas cidades de origem. Também tem incluído comentários em jogo.",
   "ano": 1994,
   "generos": [
@@ -18,10 +20,19 @@
   "_romArquivo": "Brett Hull Hockey 95 (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 741,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "c722edea3dc2bcaf1dcf7079e32870ee",
+  "_ssMd5_logo": "0ad987462bd9ea4cc45316fec8f88f70",
+  "_ssMd5_banner": "7d7e50ebf7a9bd73e9c4af609059837c",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_cartucho": "747627cdcc154c9a208a5e00cfc320f2",
+  "_ssMd5_previa": "e811e18de5419badfc4d9d9f9fcb5560",
+  "_ssMd5_caixa3d": "5449ef20c8ef2b27a14ca3bd8dda6d0b"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Chase%20H.Q.%202%20(US).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/dc8c20d56af0dbb6d372253ebf03aa22.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/ded29ee9cbc5524fc74b5f170370c225.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/75de3c734b6b6ebac42f40629591a34a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chase-h-q-ii--capa-aa5e2d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chase-h-q-ii--banner-eb44d4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chase-h-q-ii--logo-ef99f4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--chase-h-q-ii--previa-d17eac.png",
   "descricao": "Semelhante a Chase H.Q. de certa forma: mesma jogabilidade, mesmo número de fases e mesmo objetivo. Se você ainda não conhece esse jogo, basicamente, você dirige uma rodovia tentando alcançar cinco criminosos que cometeram crimes, mas o tempo está contra você. Se você acompanhar o veículo dos criminosos, você pode encurralar para fazer algum dano. Se você causar danos suficientes, o carro danificará e você prenderá os suspeitos. Você também pode usar até três impulsionadores turbo que vem equipado com o carro se você estiver muito atrás dos suspeitos.\r\n\r\nNo entanto, o que torna este jogo diferente é o fato de que você pode escolher um dos três veículos para dirigir: um carro esportivo, um carro 4x4 e um caminhão articulado, cada um deles com suas vantagens e desvantagens. Por exemplo, o caminhão pode ser lento na velocidade, mas pode causar uma enorme quantidade de dano. O carro esportivo, por outro lado, pode funcionar a velocidades mais altas, mas tem uma má eficiência de ataque. Além de ultrapassar carros, sua tarefa é dificultada por obstáculos, como barricadas, na rodovia. Finalmente, alguns veículos no jogo terão alguém atirando em você. E cuidado com o helicóptero que tenta jogar bombas em você.",
   "ano": 1993,
   "generos": [
@@ -18,10 +19,19 @@
   "_romArquivo": "Chase H.Q. 2 (US).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 423,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_logo": "ef99f4f32502411ae3bdae927520c59b",
+  "_ssMd5_capa": "aa5e2ddfb6cf6ee4c7c53fc5cd1a6fa9",
+  "_ssMd5_banner": "eb44d48e1549359809b4ce0fc809f26e",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_previa": "d17eace8116df6fa7644ac05fd2bfb29",
+  "_ssMd5_cartucho": "e3eadcdb64a3aefd7da14b59b5f6d8b3",
+  "_ssMd5_caixa3d": "cf2ed1572bb38ec5d36c9f66d8e19922"
 }

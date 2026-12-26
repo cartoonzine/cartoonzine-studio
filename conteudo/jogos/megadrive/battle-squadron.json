@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Battle%20Squadron%20(US%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/0be7a091252e36e2e42838b9ac58ca38.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/4016a6495c54271733743f1f86e898c2.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/a8d270c32b2b86a79ae2bddaf14f02ee.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battle-squadron--capa-04220e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battle-squadron--banner-6d769d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battle-squadron--logo-59c999.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--battle-squadron--previa-915833.png",
   "descricao": "Os comandantes Berry D. Mayers e Lori Bergin estavam retornando de uma bem sucedida missão em Urânia. Eles traziam importantes informações que são necessárias para a defesa da Terra quando, de repente, foram atacados pelas forças de Barrax. Última mensagem recebida: &quot;...capacidade de se tornar invisível por um período limitado de tempo... claridade enorme vindo em nossa direção...&quot;\r\nUma enorme fonte de energia foi identificada no local do ataque e agora ela está se deslocando para Terrânia. Acredita-se que os comandantes estejam presos no interior deste planeta.\r\nEntretanto, Terrânia possui radares precisos e, por isto, nesta missão só poderá ir um único piloto que deverá valer por muitos. Treine a pontaria, pois nenhum dos seus disparos poderá ser desperdiçado. Se isto acontecer, não somente a sua vida correrá perigo, mas também o futuro de nosso planeta. Boa sorte!",
   "ano": 1990,
   "generos": [
@@ -19,10 +20,19 @@
   "_romArquivo": "Battle Squadron (US - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-07",
-  "_ssEm": "2026-12-08",
-  "_ssRomEm": "2026-12-08",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 338,
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-08",
-  "_ssPreviaEm": "2026-12-08"
+  "_ssPreviaEm": "2026-12-26",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssMd5_capa": "04220e0f3ade45469a8e78cb92c4ecaf",
+  "_ssMd5_logo": "59c9992eee50414e203e0662c6be6277",
+  "_ssMd5_banner": "6d769d714bf9f39b716b2e1b43888cdd",
+  "_ssCartEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
+  "_ssMd5_caixa3d": "ca0d3cabba43d7c542a46bbbf93287e6",
+  "_ssMd5_cartucho": "eca6d62cc3f61e6256c43644bb0aba9e",
+  "_ssMd5_previa": "9158332037e82161b1b7958f08c1346f"
 }

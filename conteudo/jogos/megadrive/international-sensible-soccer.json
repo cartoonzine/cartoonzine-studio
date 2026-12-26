@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/International%20Sensible%20Soccer%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/6bed08480c115ae5d75521199d630510.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/5e1d1c5aebf7a317926cc6c9f195c89a.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/632cf911cef92b8e3ff18b8bd848bde2.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--sensible-soccer-international-edition--capa-62e846.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--sensible-soccer-international-edition--banner-32015c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--sensible-soccer-international-edition--logo-e16b6a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--sensible-soccer-international-edition--previa-0569ad.png",
   "descricao": "Lançada ao lado da Copa do Mundo de 1994, esta foi a primeira versão do Sensible Soccer a contar com equipes de fora da Europa. O torneio da Copa do Mundo é apresentado na íntegra, e você pode ajustar as 24 equipes que participam, um recurso particularmente crucial para os fãs ingleses e franceses, já que suas nações não conseguiram se classificar. Pela primeira vez na série, um árbitro na tela é destaque. Os dados da equipe do clube foram atualizados para levar em conta as transferências e as alterações do kit desde a versão anterior. A jogabilidade é muito parecida com as edições anteriores, sendo vista de cima com pequenos sprites e controle de perca de bola.",
   "ano": 1994,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "International Sensible Soccer (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-08",
-  "_ssEm": "2026-12-09",
-  "_ssRomEm": "2026-12-09",
+  "_ssEm": "2026-12-26",
+  "_ssRomEm": "2026-12-26",
   "_ssId": 591,
-  "_ssRegiaoOk": "2026-12-09",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-26",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-09",
-  "_ssCartEm": "2026-12-09",
-  "_ssPreviaEm": "2026-12-09",
-  "_ssMidiaOk": "2026-12-09",
+  "_ssCartEm": "2026-12-26",
+  "_ssPreviaEm": "2026-12-26",
+  "_ssMidiaOk": "2026-12-26",
   "_ssMd5_cartucho": "d9b88cfc124d104221d20ccb9aff5320",
-  "_ssMd5_caixa3d": "d2d0ed0c4df7a02ba66c99477d31c85c"
+  "_ssMd5_caixa3d": "d2d0ed0c4df7a02ba66c99477d31c85c",
+  "_ssMd5_capa": "62e8460bc41d9cff8a217e3eb0a3cf8f",
+  "_ssMd5_logo": "e16b6af795edc6a79beba44b8f3f44f4",
+  "_ssMd5_banner": "32015cfe25be579bc86b400281ddb6eb",
+  "_ssMd5_previa": "0569ad0f6be2ed362953a995a0de7169"
 }
