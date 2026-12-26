@@ -248353,7 +248353,9 @@
       "ativo": true,
       "tipoLista": "mista",
       "destino": {
-        "colecao": ""
+        "colecao": "canais",
+        "pais": "BR",
+        "idioma": "pt-BR"
       },
       "rotas": [
         {
