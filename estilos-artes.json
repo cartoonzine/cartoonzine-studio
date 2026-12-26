@@ -1,20 +1,34 @@
 {
   "megadrive": {
-    "versao": "2026-12-08T04:58:56.465Z",
+    "versao": "2026-12-26T02:51:50.755Z",
     "capa": [
-      "box-2D:us"
+      "box-2D"
     ],
     "logo": [
-      "wheel-hd:us"
+      "wheel-hd",
+      "wheel"
     ],
     "banner": [
-      "fanart:us"
-    ],
-    "video": [
-      "video-normalized:us"
+      "fanart:wor",
+      "fanart"
     ],
     "previa": [
-      "sstitle:us"
-    ]
+      "mixrbv2",
+      "sstitle"
+    ],
+    "cartucho": [
+      "support-2D"
+    ],
+    "caixa3d": [
+      "box-3D"
+    ],
+    "video": [
+      "video:wor",
+      "video",
+      "video-normalized"
+    ],
+    "app": {
+      "fundoImagem": "banner"
+    }
   }
 }
