@@ -248307,6 +248307,108 @@
       "fichasSerie": {},
       "criadoEm": "2026-12-10T04:22:12.237Z",
       "tmdbPedidoEm": "2026-12-10T04:24:30.433Z"
+    },
+    {
+      "id": "envio-8",
+      "nome": "Envio 8",
+      "url": "",
+      "listas": [],
+      "ativo": true,
+      "tipoLista": "unica",
+      "destino": {
+        "colecao": ""
+      },
+      "rotas": [],
+      "gruposNovos": "esperar",
+      "modo": "auto",
+      "soVivos": null,
+      "filtros": {
+        "idiomas": [],
+        "tipos": [],
+        "paises": [],
+        "categorias": [],
+        "excluirTipos": [
+          "Adulto"
+        ],
+        "busca": "",
+        "confiancaMin": 0
+      },
+      "avulsa": false,
+      "tmdb": false,
+      "tmdbModo": "falta",
+      "tmdbFundo": true,
+      "pularStudio": true,
+      "desvios": {},
+      "regras": [],
+      "ajustes": {},
+      "gruposRevisados": {},
+      "fichasSerie": {},
+      "criadoEm": "2026-12-26T05:09:20.929Z"
+    },
+    {
+      "id": "canais-sm",
+      "nome": "Canais SM",
+      "url": "https://raw.githubusercontent.com/cartoonzine/sm-scraper-bridge/refs/heads/main/listas/canais_sm.json",
+      "listas": [],
+      "ativo": true,
+      "tipoLista": "mista",
+      "destino": {
+        "colecao": ""
+      },
+      "rotas": [
+        {
+          "id": "rmy3z6vq81",
+          "destino": "ignorar",
+          "grupos": []
+        },
+        {
+          "id": "rmy3z6vq82",
+          "destino": {
+            "colecao": "canais"
+          },
+          "grupos": [
+            "TV Aberta",
+            "Esportes",
+            "Filmes e Séries",
+            "Variedades",
+            "24 Horas",
+            "Notícias",
+            "Infantil",
+            "Documentários",
+            "Música",
+            "PPV",
+            "Adulto"
+          ]
+        }
+      ],
+      "gruposNovos": "esperar",
+      "modo": "auto",
+      "soVivos": null,
+      "filtros": {
+        "idiomas": [],
+        "tipos": [],
+        "paises": [],
+        "categorias": [],
+        "excluirTipos": [
+          "Adulto"
+        ],
+        "busca": "",
+        "confiancaMin": 0
+      },
+      "avulsa": false,
+      "tmdb": false,
+      "tmdbModo": "falta",
+      "tmdbFundo": true,
+      "pularStudio": true,
+      "desvios": {},
+      "regras": [],
+      "ajustes": {},
+      "gruposRevisados": {
+        "TV Aberta": "2026-12-26T05:27:47.155Z"
+      },
+      "fichasSerie": {},
+      "criadoEm": "2026-12-26T05:24:13.151Z",
+      "bandeira": "BR"
     }
   ]
 }
