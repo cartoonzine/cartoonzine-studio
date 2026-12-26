@@ -1041,7 +1041,7 @@
         const idi = L.IDIOMAS.find(i => i.cod === d.idioma);
         return `<div class="le-sc-dest" data-prefixo="${prefixo}">
           <label>${opts.rotulo || 'Enviar para'} <select class="le-campo" data-sc="${prefixo}-col">${opts.ignorar ? `<option value="ignorar">🚫 Ignorar (fica de fora)</option>` : ''}${opts.padrao ? `<option value="">↩ Voltar ao destino do envio</option>` : ''}${opts.nenhum ? `<option value="" ${!d.colecao ? 'selected' : ''}>— nenhuma (só lista avulsa)</option>` : `<option value="" ${!d.colecao && !opts.padrao ? 'selected' : ''} disabled hidden>escolha…</option>`}${cols.map(c => `<option value="${esc(c.id)}" ${c.id === d.colecao ? 'selected' : ''}>${esc((c.icone ? c.icone + ' ' : '') + c.nome)}</option>`).join('')}</select></label>
-          <label class="le-sc-tv" ${comPais(col) ? '' : 'hidden'} title="O país e o idioma vão na fonte do Cloud: o canal nunca vai para outro país">País · idioma <select class="le-campo" data-sc="${prefixo}-idi"><option value="">pelo canal (detectar)</option>${L.IDIOMAS.filter(i => i.pais).map(i => `<option value="${esc(i.cod)}" ${idi && i.cod === idi.cod ? 'selected' : ''}>${esc(i.pais + ' · ' + i.nome)}</option>`).join('')}</select></label>
+          <label class="le-sc-tv" ${comPais(col) ? '' : 'hidden'} title="O país e o idioma vão na fonte do Cloud: o canal nunca vai para outro país">País · idioma <select class="le-campo" data-sc="${prefixo}-idi"><option value="">🌎 cada canal para o seu país (detectar)</option>${L.IDIOMAS.filter(i => i.pais).map(i => `<option value="${esc(i.cod)}" ${idi && i.cod === idi.cod ? 'selected' : ''}>${esc(i.pais + ' · ' + i.nome)}</option>`).join('')}</select></label>
           <label class="le-sc-tv" ${comPais(col) ? '' : 'hidden'}>Categoria <select class="le-campo" data-sc="${prefixo}-cat"><option value="">automática (pelo grupo)</option>${L.CATEGORIAS.map(c => `<option ${c === d.categoria ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
           <label class="le-sc-vid" ${col && !comPais(col) ? '' : 'hidden'}>Idioma <select class="le-campo" data-sc="${prefixo}-idv"><option value="">o da lista</option>${L.IDIOMAS.map(i => `<option value="${esc(i.cod)}" ${i.cod === d.idioma && !comPais(col) ? 'selected' : ''}>${esc(i.nome)}</option>`).join('')}</select></label>
         </div>`;
@@ -1569,7 +1569,32 @@
         if (cardEl && !ev.target.closest('.le-sd-mk')) { const cd = SC.sdVista[+cardEl.dataset.sdCard]; SC.saida = { envio: e, canais }; abrirFichaItem(cd.itens[0]); return true; }
         return false;
     }
+    // 🌎 países do envio: quantos foram para cada país (e por qual pista) e a fila dos que ficaram sem país
+    const PISTA_TXT = { rota: 'pela rota', lista: 'pela lista', 'tvg-id': 'pelo tvg-id', bandeira: 'pela bandeira', nome: 'pelo nome', grupo: 'pelo grupo', link: 'pelo link', studio: 'pelo Studio' };
+    function paisesHTML(r, e) {
+        if (!r || (!Object.keys(r.paises || {}).length && !r.semPaisN)) return '';
+        const ps = Object.entries(r.paises || {}).sort((a, b) => b[1] - a[1]);
+        const pistas = Object.entries(r.pistas || {}).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${numSC(n)} ${esc(PISTA_TXT[k] || k)}`).join(' · ');
+        const porGrupo = new Map(); (r.semPais || []).forEach(x => { const g = x.grupo || '(sem grupo)'; porGrupo.set(g, (porGrupo.get(g) || 0) + 1); });
+        const opts = L.IDIOMAS.filter(i => i.pais).map(i => `<option value="${esc(i.cod)}">${bandeira(i.pais)} ${esc(i.pais)} · ${esc(i.nome)}</option>`).join('');
+        SC.semPaisGrupos = [...porGrupo.keys()];
+        return `<div class="le-sc-paises"><div class="le-rot">🌎 Países</div>
+            <div class="le-sc-dests">${ps.map(([p, n]) => `<span>${bandeira(p)} <b>${numSC(n)}</b> ${esc(p)}</span>`).join('')}${r.semPaisN ? `<span style="color:#fbbf24"><b>${numSC(r.semPaisN)}</b> sem país</span>` : ''}</div>
+            ${pistas ? `<p class="le-dica">Como o país foi descoberto: ${pistas}</p>` : ''}
+            ${r.semPaisN && e ? `<div class="le-rot" style="margin-top:8px">⚠ Sem país (no app vão para Internacional) — escolha o país por grupo</div>
+              <div class="le-sc-sempais">${[...porGrupo].sort((a, b) => b[1] - a[1]).slice(0, 60).map(([g, n], i) => `<div><span><b>${esc(g)}</b> <small>${numSC(n)} canal(is)${n <= 3 ? ': ' + esc((r.semPais || []).filter(x => (x.grupo || '(sem grupo)') === g).map(x => x.nome).join(', ')) : ''}</small></span>
+                <select class="le-campo" data-sc-pgp="${i}"><option value="">país…</option>${opts}</select><button class="le-bt" data-sc-pg="${i}">+ Regra</button></div>`).join('')}</div>
+              ${porGrupo.size > 60 ? `<p class="le-dica">…e mais ${porGrupo.size - 60} grupo(s).</p>` : ''}
+              <p class="le-dica">"+ Regra" cria uma regra no envio: todo canal desse grupo vai para o país escolhido (vale para os que chegarem depois). Rode a simulação de novo para ver.</p>` : ''}
+          </div>`;
+    }
+    // 📺 envio de canais (TVzine) ou rádios = algum destino dele vai para uma coleção com país
+    function envioDeCanais(x) {
+        const tem = (d) => d && d !== 'ignorar' && comPais(colSC(d.colecao));
+        return tem(x.destino) || (x.rotas || []).some(r => tem(r.destino)) || (x.regras || []).some(r => tem(r.para));
+    }
     async function abrirSidechain(id) {
+        if (SC.filtroEnv == null) { try { SC.filtroEnv = localStorage.getItem('czs-sc-filtro') || 'todos'; } catch (x) { SC.filtroEnv = 'todos'; } }
         if (!S.ler || !S.gravar || !S.config) return S.aviso('Abra o Link Edit pelo Studio para usar o Sidechain.', 'ruim');
         if (!SC.envios) {               // 1ª vez: abre a página na hora e lê os arquivos; clique repetido não dispara outra leitura
             if (SC.abrindo) return;
@@ -1599,7 +1624,8 @@
           <div class="le-rc">
             <div class="le-rc-lista">
               <div class="le-rot">Envios</div>
-              ${SC.envios.map(x => { const n = novidadesSC(x); return `<button class="le-rc-item${e && x.id === e.id ? ' on' : ''}" data-sc-abrir="${esc(x.id)}"><b>${esc(x.nome)}${n.novos ? ` <span class="le-sc-sino">🔔${n.novos}</span>` : ''}${n.pendentes ? ` <span class="le-sc-pend">⏳${n.pendentes}</span>` : ''}</b><small>→ ${esc(x.tipoLista === 'mista' ? '🔀 mista · ' + (x.rotas || []).length + ' rota(s)' : x.destino && x.destino.colecao ? L.destinoTexto(x.destino, cols) : 'só lista avulsa')}${x.ativo === false ? ' · ⏸ pausado' : ''}${problemaSC(SC.estado.envios && SC.estado.envios[x.id]) ? ' · <span style="color:#fbbf24">⚠ ' + esc(problemaSC(SC.estado.envios[x.id])) + '</span>' : ''}</small></button>`; }).join('') || '<p class="le-dica">Nenhum envio ainda.</p>'}
+              <div class="le-sc-fe">${[['todos', 'Todos'], ['canais', '📺 Canais'], ['videos', '🎬 Vídeos']].map(([k, r]) => `<button class="le-chip${(SC.filtroEnv || 'todos') === k ? ' on' : ''}" data-sc-fe="${k}">${r} <small>${SC.envios.filter(x => k === 'todos' || (k === 'canais') === envioDeCanais(x)).length}</small></button>`).join('')}</div>
+              ${SC.envios.filter(x => !SC.filtroEnv || SC.filtroEnv === 'todos' || (SC.filtroEnv === 'canais') === envioDeCanais(x)).map(x => { const n = novidadesSC(x); return `<button class="le-rc-item${e && x.id === e.id ? ' on' : ''}" data-sc-abrir="${esc(x.id)}"><b>${esc(x.nome)}${n.novos ? ` <span class="le-sc-sino">🔔${n.novos}</span>` : ''}${n.pendentes ? ` <span class="le-sc-pend">⏳${n.pendentes}</span>` : ''}</b><small>→ ${esc(x.tipoLista === 'mista' ? '🔀 mista · ' + (x.rotas || []).length + ' rota(s)' : x.destino && x.destino.colecao ? L.destinoTexto(x.destino, cols) : 'só lista avulsa')}${x.ativo === false ? ' · ⏸ pausado' : ''}${problemaSC(SC.estado.envios && SC.estado.envios[x.id]) ? ' · <span style="color:#fbbf24">⚠ ' + esc(problemaSC(SC.estado.envios[x.id])) + '</span>' : ''}</small></button>`; }).join('') || '<p class="le-dica">Nenhum envio ainda.</p>'}
               <button class="le-rc-item${SC.atual === '__fluxo' ? ' on' : ''}" data-sc-abrir="__fluxo" style="margin-top:6px"><b>📊 Fluxo (relatório)</b><small>da nascente até o app · tudo contado</small></button>
               <button class="le-rc-item${SC.atual === '__copias' ? ' on' : ''}" data-sc-abrir="__copias" style="margin-top:6px"><b>🧬 Cópias entre listas</b><small>${SC.copias ? numSC(totalCopias()) + ' título(s) repetido(s) · informativo' : 'quais vídeos chegaram repetidos e de que lista'}</small></button>
               <button class="le-rc-item${SC.atual === '__globais' ? ' on' : ''}" data-sc-abrir="__globais" style="margin-top:6px"><b>⚙ Regras para todos os envios</b><small>${(SC.globais || []).length} regra(s) · valem depois das regras de cada envio</small></button>
@@ -1677,7 +1703,7 @@
               <div class="le-sc-painel" ${SC.passo === 4 ? '' : 'hidden'}>
                 <div class="le-rot">O que está acontecendo</div>
                 ${st ? `<div>Última rodada do robô ${haQuanto(st.em)} · <b>${st.total}</b> itens${st.mantido ? ` · <span style="color:#fbbf24">⚠ usando a última versão boa (${esc(st.erro || 'lista com problema')})</span>` : ''}</div>
-                  <div class="le-sc-dests">${Object.entries(st.porDestino || {}).map(([k, n]) => `<span><b>${n}</b> → ${esc(k)}</span>`).join('') || '<span>nada enviado</span>'}${st.filtrados ? `<span><b>${st.filtrados}</b> fora pelos filtros</span>` : ''}${st.tipoErrado ? `<span style="color:#fbbf24" title="O destino do envio é de outro tipo: use o 🔀 Sidechain para mandar estes para a coleção certa"><b>${st.tipoErrado}</b> de outro tipo (esperando)</span>` : ''}${st.ignorados ? `<span><b>${st.ignorados}</b> ignorados</span>` : ''}${st.mortos ? `<span style="color:#f87171"><b>${st.mortos}</b> mortos (fora)</span>` : ''}</div>
+                  ${paisesHTML(st, null)}<div class="le-sc-dests">${Object.entries(st.porDestino || {}).map(([k, n]) => `<span><b>${n}</b> → ${esc(k)}</span>`).join('') || '<span>nada enviado</span>'}${st.filtrados ? `<span><b>${st.filtrados}</b> fora pelos filtros</span>` : ''}${st.tipoErrado ? `<span style="color:#fbbf24" title="O destino do envio é de outro tipo: use o 🔀 Sidechain para mandar estes para a coleção certa"><b>${st.tipoErrado}</b> de outro tipo (esperando)</span>` : ''}${st.ignorados ? `<span><b>${st.ignorados}</b> ignorados</span>` : ''}${st.mortos ? `<span style="color:#f87171"><b>${st.mortos}</b> mortos (fora)</span>` : ''}</div>
                   ${(st.novos || []).length ? `<div class="le-sc-novos"><b>🔔 ${st.novos.length} novos na última rodada:</b> ${st.novos.slice(0, 12).map(x => `<span>${esc(x.nome)}${x.motivo === 'regra' ? ' <small>(regra)</small>' : x.motivo === 'pendente' ? ' <small>⏳</small>' : ''}</span>`).join('')}${st.novos.length > 12 ? ' …' : ''}</div>` : ''}
                   ${(st.pendentes || []).length ? `<div style="color:#fbbf24">⏳ <b>${st.pendentes.length}</b> esperando você decidir — abra o 🔀 Sidechain e use o filtro "Esperando".</div>` : ''}
                   ${st.naStudio ? `<div class="le-dica">🗂️ <b>${st.naStudio}</b> já estão cadastrados na mesma coleção da Studio: não entraram de novo (no app ficariam dobrados).</div>` : ''}
@@ -1734,6 +1760,21 @@
             { const tr = !b && ev.target.closest('[data-cp-abrir]'); if (tr && SC.cpVista) return abrirConferir(SC.cpVista[+tr.dataset.cpAbrir]); }
             if (!b) return;
             if (b.dataset.scAbrir) { lerForm(); return abrirSidechain(b.dataset.scAbrir); }
+            if (b.dataset.scPg != null && e) {
+                const i = +b.dataset.scPg, g = (SC.semPaisGrupos || [])[i], sel = j.querySelector(`[data-sc-pgp="${i}"]`), idi = L.IDIOMAS.find(x => x.cod === (sel && sel.value));
+                if (!g || !idi) { S.aviso('Escolha o país primeiro.', 'ruim'); return; }
+                if (g === '(sem grupo)') { S.aviso('Canais sem grupo não viram regra: use ✎ Vai para em cada um (no 🔀 Sidechain).', 'ruim'); return; }
+                const destCanal = [e.destino].concat((e.rotas || []).map(r => r.destino)).find(d => d && d !== 'ignorar' && comPais(colSC(d.colecao)));
+                if (!destCanal) { S.aviso('Este envio não manda nada para Canais/Rádios.', 'ruim'); return; }
+                lerForm();
+                e.regras = e.regras || [];
+                e.regras.unshift({ campo: 'grupo', contem: g.replace(/[|,;]+/g, ' ').replace(/\s+/g, ' ').trim(), para: Object.assign({}, destCanal, { pais: idi.pais, idioma: idi.cod }) });
+                SC.sujo = true;
+                b.disabled = true; b.textContent = '✓ Regra';
+                S.aviso(`Regra criada: grupo "${g}" → ${bandeira(idi.pais)} ${idi.pais}. Salve o envio para valer.`, 'ok');
+                return;
+            }
+            if (b.dataset.scFe) { lerForm(); SC.filtroEnv = b.dataset.scFe; try { localStorage.setItem('czs-sc-filtro', SC.filtroEnv); } catch (x) { /* */ } return abrirSidechain(SC.atual); }
             if (b.dataset.cpSo != null) { SC.cpUI.so = b.dataset.cpSo; return abrirSidechain('__copias'); }
             if (b.dataset.cpCol != null) { SC.cpUI.col = b.dataset.cpCol; SC.cpUI.busca = ''; return abrirSidechain('__copias'); }
             if (b.dataset.scNovo) {
@@ -1817,7 +1858,7 @@
                     const r = relatorios[e.id];
                     SC.sugestoes = L.sugerirRegras(canais, e);
                     res.innerHTML = `<div class="le-sc-painel"><div class="le-rot">Simulação (agora, sem teste dos links)</div>
-                      <div class="le-sc-dests">${Object.entries(r.porDestino).map(([k, n]) => `<span><b>${n}</b> → ${esc(k)}</span>`).join('')}${r.filtrados ? `<span><b>${r.filtrados}</b> fora pelos filtros</span>` : ''}${r.naStudio ? `<span><b>${r.naStudio}</b> já na Studio</span>` : ''}${r.tipoErrado ? `<span style="color:#fbbf24" title="Canal ao vivo numa coleção de vídeo (ou o contrário): mande pelo 🔀 Sidechain"><b>${r.tipoErrado}</b> de outro tipo (esperando)</span>` : ''}${r.ignorados ? `<span><b>${r.ignorados}</b> ignorados</span>` : ''}${r.pendentes.length ? `<span style="color:#fbbf24"><b>${r.pendentes.length}</b> esperando revisão</span>` : ''}</div>
+                      ${paisesHTML(r, e)}<div class="le-sc-dests">${Object.entries(r.porDestino).map(([k, n]) => `<span><b>${n}</b> → ${esc(k)}</span>`).join('')}${r.filtrados ? `<span><b>${r.filtrados}</b> fora pelos filtros</span>` : ''}${r.naStudio ? `<span><b>${r.naStudio}</b> já na Studio</span>` : ''}${r.tipoErrado ? `<span style="color:#fbbf24" title="Canal ao vivo numa coleção de vídeo (ou o contrário): mande pelo 🔀 Sidechain"><b>${r.tipoErrado}</b> de outro tipo (esperando)</span>` : ''}${r.ignorados ? `<span><b>${r.ignorados}</b> ignorados</span>` : ''}${r.pendentes.length ? `<span style="color:#fbbf24"><b>${r.pendentes.length}</b> esperando revisão</span>` : ''}</div>
                       <div class="le-dica">${canais.length} itens na lista · vai gerar ${saidas.map(s => `<code>${esc(s.chave)}</code>`).join(', ') || 'nada'}${r.novos.length ? ` · <b>${r.novos.length} novos</b> desde a última rodada` : ''}</div>
                       ${SC.sugestoes.length ? `<div class="le-sc-sug">💡 ${SC.sugestoes.map((sg, i) => `<button class="le-chip" data-sc-sug="${i}">Regra: grupo "${esc(sg.contem)}" → ${esc(L.destinoTexto(sg.para, cols))} (${sg.n}/${sg.de})</button>`).join('')}</div>` : ''}</div>`;
                 } catch (x) { res.innerHTML = `<p class="le-dica" style="color:#f87171">Não deu para ler a lista: ${esc(x.message)}${local() ? '' : ' (online, o site precisa liberar CORS; no painel do PC sempre funciona)'}</p>`; }
@@ -2723,6 +2764,10 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
 .le-sc-link{width:100%;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap;margin-top:8px}
 .le-sc-painel[hidden]{display:none}
 .le-sc-painel{margin-top:10px;padding:10px 12px;border-radius:10px;background:#0d1a1f;border:1px solid #1f5560;font-size:12.5px;display:flex;flex-direction:column;gap:6px}
+.le-sc-fe{display:flex;gap:4px;flex-wrap:wrap;margin:2px 0 6px}.le-sc-fe small{opacity:.7}
+.le-sc-paises{margin:6px 0 10px;padding:10px;border-radius:10px;background:rgba(56,189,248,.05);border:1px solid rgba(56,189,248,.18)}
+.le-sc-sempais{display:flex;flex-direction:column;gap:5px;max-height:320px;overflow:auto}.le-sc-sempais>div{display:grid;grid-template-columns:minmax(0,1fr) 220px auto;gap:6px;align-items:center}
+.le-sc-sempais span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.le-sc-sempais small{opacity:.7}
 .le-sc-dests{display:flex;flex-wrap:wrap;gap:6px}.le-sc-dests span{padding:3px 9px;border-radius:99px;background:#161b24}
 .le-sc-novos{display:flex;flex-wrap:wrap;gap:4px;align-items:center}.le-sc-novos span{font-size:11.5px;padding:2px 7px;border-radius:99px;background:#2a2108;color:#fde68a}
 .le-sc-regra{display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:7px;background:#161b24;flex-wrap:wrap}.le-sc-regra.off{opacity:.45}.le-sc-regra small{color:var(--s)}.le-sc-regra button{background:none;border:0;color:#9aa3ad;cursor:pointer}.le-sc-regra button[data-rg-sobe]{margin-left:auto}
@@ -3613,6 +3658,7 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
         $('#le-assets').onclick = () => abrirAssets();
         $('#le-importar').onclick = () => abrirImportarLista();
         $('#le-sidechain').onclick = () => (SC.modo ? sairModoSC(true) : abrirSidechain(SC.atual || undefined));
+        if (location.hash === '#sidechain' && !SC.modo) setTimeout(() => abrirSidechain(SC.atual || undefined), 0);   // 🔀 entrou pelo botão do topo
         pintarBarraSC();
         if (S.ler && !SC.envios) lerSidechain().catch(() => {}); else pintarAvisoSC();
         let tb = 0;
@@ -3766,5 +3812,5 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
         tocar: (box, url, titulo) => tocarEm(box, {}, url, titulo),
         parar: (box) => pararFicha(box && box.querySelector('video'))
     };
-    window.CZLinkEdit = { desenhar, parar: pararVideo, testador, _estado: E };
+    window.CZLinkEdit = { desenhar, parar: pararVideo, testador, sidechain: () => abrirSidechain(SC.atual || undefined), _estado: E };
 })();
