@@ -4,9 +4,11 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Aero%20the%20Acro-Bat%202%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Aero%20the%20Acro-Bat%202%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--aero-the-acro-bat-2--capa-b54bcd.png",
+  "capa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/aero-the-acro-bat-2--capa-b54bcd.png",
   "banner": "https://cdn2.steamgriddb.com/hero/1e921f5116329f5833a059a5f7aede2c.png",
   "logo": "https://cdn2.steamgriddb.com/logo/8e442169207ea63ab845124efb1143e3.png",
+  "video": "https://cartoonzine.github.io/cartoonzine-studio/midia/jogos/jogos/megadrive/aero-the-acro-bat-2--video-85ef1a.mp4",
+  "previa": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/midia/jogos/jogos/megadrive/aero-the-acro-bat-2--previa-9a38b2.png",
   "descricao": "Na sequência de Aero the Acro-Bat você tem que derrotar o malvado industrialista Edgar Ektor mais uma vez. Ele está de volta e de novo com idéias ruins, então você - no papel de Aero - tem que encontrá-lo e destruí-lo antes que ele realize seu diabólico &quot;Plano B&quot;. Como no último jogo, você tem que pular, escapar de obstáculos letais e progredir no tempo. Este jogo apresenta mais movimentos para o Aero, mais mecanismos para usar e mais itens para colecionar.",
   "ano": 1995,
   "generos": [
@@ -17,7 +19,6 @@
   "jogadores": 1,
   "fundoImagem": "banner",
   "_romArquivo": "Aero the Acro-Bat 2 (EU).md",
-  "_rascunho": true,
   "_ssEm": "2026-12-19",
   "_ssRomEm": "2026-12-19",
   "_ssId": 556,
@@ -40,5 +41,7 @@
   "_caixas3d": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--aero-the-acro-bat-2--caixa3d-us-b37fc2.png"
   },
-  "_ssMd5_caixa3d_us": "b37fc263c2da4238cd120c2814c362f4"
+  "_ssMd5_caixa3d_us": "b37fc263c2da4238cd120c2814c362f4",
+  "_ssMd5_previa": "9a38b25ac9f12baa40a4ed3b9bc86ec0",
+  "_ssMd5_video": "85ef1ad6fc2a8ec0cab5d994d25e0e0e"
 }
