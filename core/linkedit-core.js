@@ -240,7 +240,9 @@
     }
 
     const PAISES_TAG = { br: 'BR', bra: 'BR', brasil: 'BR', brazil: 'BR', pt: 'PT', por: 'PT', portugal: 'PT', us: 'US', usa: 'US', uk: 'GB', gb: 'GB', es: 'ES', esp: 'ES', espana: 'ES', mx: 'MX', mex: 'MX', mexico: 'MX', ar: 'AR', arg: 'AR', argentina: 'AR', co: 'CO', col: 'CO', cl: 'CL', pe: 'PE', fr: 'FR', de: 'DE', it: 'IT', jp: 'JP', latino: 'LAT', latam: 'LAT', ao: 'AO', mz: 'MZ' };
-    const IDIOMA_DO_PAIS = { BR: 'pt-BR', PT: 'pt-PT', AO: 'pt-AO', MZ: 'pt-MZ', US: 'en', GB: 'en', ES: 'es-ES', MX: 'es-MX', AR: 'es-AR', CO: 'es-CO', CL: 'es-CL', PE: 'es-PE', LAT: 'es', FR: 'fr', DE: 'de', IT: 'it', JP: 'ja' };
+    const IDIOMA_DO_PAIS = { BR: 'pt-BR', PT: 'pt-PT', AO: 'pt-AO', MZ: 'pt-MZ', US: 'en', GB: 'en', ES: 'es-ES', MX: 'es-MX', AR: 'es-AR', CO: 'es-CO', CL: 'es-CL', PE: 'es-PE', LAT: 'es', FR: 'fr', DE: 'de', IT: 'it', JP: 'ja',
+        VE: 'es-VE', UY: 'es-UY', PY: 'es-PY', BO: 'es-BO', EC: 'es-EC', CR: 'es-CR', PA: 'es-PA', GT: 'es-GT', HN: 'es-HN', SV: 'es-SV', NI: 'es-NI', DO: 'es-DO', CU: 'es-CU', PR: 'es-PR',
+        CA: 'en', AU: 'en', CV: 'pt-CV', NL: 'nl', KR: 'ko', CN: 'zh', RU: 'ru', TR: 'tr', PL: 'pl', IN: 'hi' };
     const IDIOMAS_NOME = { portugues: 'pt', portuguese: 'pt', por: 'pt', pt: 'pt', 'pt-br': 'pt-BR', 'pt br': 'pt-BR', english: 'en', ingles: 'en', eng: 'en', en: 'en', espanol: 'es', spanish: 'es', espanhol: 'es', spa: 'es', es: 'es', frances: 'fr', french: 'fr', fr: 'fr', japones: 'ja', japanese: 'ja', ja: 'ja', italiano: 'it', italian: 'it', alemao: 'de', german: 'de' };
 
     /**
@@ -250,7 +252,11 @@
     const IDIOMAS = [
         ['pt-BR', 'Português (Brasil)', 'BR'], ['pt-PT', 'Português (Portugal)', 'PT'], ['pt-AO', 'Português (Angola)', 'AO'], ['pt-MZ', 'Português (Moçambique)', 'MZ'],
         ['es-MX', 'Espanhol (México)', 'MX'], ['es-AR', 'Espanhol (Argentina)', 'AR'], ['es-ES', 'Espanhol (Espanha)', 'ES'], ['es-CO', 'Espanhol (Colômbia)', 'CO'],
-        ['es-CL', 'Espanhol (Chile)', 'CL'], ['es-PE', 'Espanhol (Peru)', 'PE'], ['es-US', 'Espanhol (EUA)', 'US'], ['es', 'Espanhol (Latino, sem país)', ''],
+        ['es-CL', 'Espanhol (Chile)', 'CL'], ['es-PE', 'Espanhol (Peru)', 'PE'], ['es-VE', 'Espanhol (Venezuela)', 'VE'], ['es-UY', 'Espanhol (Uruguai)', 'UY'],
+        ['es-PY', 'Espanhol (Paraguai)', 'PY'], ['es-BO', 'Espanhol (Bolívia)', 'BO'], ['es-EC', 'Espanhol (Equador)', 'EC'], ['es-CR', 'Espanhol (Costa Rica)', 'CR'],
+        ['es-PA', 'Espanhol (Panamá)', 'PA'], ['es-GT', 'Espanhol (Guatemala)', 'GT'], ['es-HN', 'Espanhol (Honduras)', 'HN'], ['es-SV', 'Espanhol (El Salvador)', 'SV'],
+        ['es-NI', 'Espanhol (Nicarágua)', 'NI'], ['es-DO', 'Espanhol (Rep. Dominicana)', 'DO'], ['es-CU', 'Espanhol (Cuba)', 'CU'], ['es-PR', 'Espanhol (Porto Rico)', 'PR'],
+        ['es-US', 'Espanhol (EUA)', 'US'], ['es', 'Espanhol (Latino, sem país)', ''],
         ['en-US', 'Inglês (EUA)', 'US'], ['en-GB', 'Inglês (Reino Unido)', 'GB'], ['en-CA', 'Inglês (Canadá)', 'CA'], ['en-AU', 'Inglês (Austrália)', 'AU'], ['en', 'Inglês (sem país)', ''],
         ['fr-FR', 'Francês (França)', 'FR'], ['fr-CA', 'Francês (Canadá)', 'CA'], ['it-IT', 'Italiano', 'IT'], ['de-DE', 'Alemão', 'DE'], ['nl-NL', 'Holandês', 'NL'],
         ['ja-JP', 'Japonês', 'JP'], ['ko-KR', 'Coreano', 'KR'], ['zh-CN', 'Chinês', 'CN'], ['ru-RU', 'Russo', 'RU'], ['ar', 'Árabe (sem país)', ''],
@@ -1050,8 +1056,21 @@
     function montarSidechain(lotes, config, opts = {}) {
         const cols = colecoesSidechain(config);
         const porSaida = new Map(), relatorios = {}, avulsas = [], reservasStudio = {}, naStudioCopias = new Map();
+        // 🌎 o mesmo canal já cadastrado no Studio num país só → o canal sem país da lista vai para lá
+        let paisPeloStudio = null;
+        if (opts.studio && opts.studio.size) {
+            const tipos = new Map(cols.map(c => [c.id, c.tipo])), conta = new Map();
+            for (const [k, v] of opts.studio) {
+                if (!k.startsWith('c|') || !v || !scComPais({ tipo: tipos.get(v.colecao) })) continue;
+                const partes = k.split('|'), n = partes[1], p = String(partes[2] || '').toUpperCase();
+                if (!n || !/^[A-Z]{2}$/.test(p)) continue;
+                if (!conta.has(n)) conta.set(n, new Set()); conta.get(n).add(p);
+            }
+            paisPeloStudio = new Map([...conta].filter(([, ps]) => ps.size === 1).map(([n, ps]) => [n, [...ps][0]]));
+        }
         for (const { envio, canais, mantido, erro } of lotes) {
-            const rel = { total: canais.length, porDestino: {}, novos: [], pendentes: [], gruposNovos: {}, ignorados: 0, filtrados: 0, mortos: 0, mantido: !!mantido, erro: erro || '' };
+            const rel = { total: canais.length, porDestino: {}, novos: [], pendentes: [], gruposNovos: {}, ignorados: 0, filtrados: 0, mortos: 0, mantido: !!mantido, erro: erro || '',
+                paises: {}, pistas: {}, semPais: [], semPaisN: 0 };   // 🌎 de que país saiu cada canal (e por qual pista) · os sem país
             envio._mapaGrupos = mapaGrupos(envio); envio._cols = cols;
             const avulsa = envio.avulsa ? [] : null;
             const viver = envio.soVivos != null ? envio.soVivos : null;
@@ -1091,6 +1110,12 @@
                 const testar = viver != null ? viver : (col.tipo !== 'video');
                 if (testar && c.teste && !VIVO_RECEITA(c.teste.status)) { rel.mortos++; continue; }
                 const it = itemNoDestino(c, r.destino, col);
+                if (scComPais(col)) {
+                    if (!it.pais && paisPeloStudio) { const p = paisPeloStudio.get(norm(it.nome)); if (p) { it.pais = p; it.paisPista = 'studio'; if (!it.idioma) it.idioma = idiomaDe({}, p); } }
+                    if (r.destino && r.destino.pais) it.paisPista = 'rota';
+                    if (it.pais) { rel.paises[it.pais] = (rel.paises[it.pais] || 0) + 1; const pi = it.paisPista || 'lista'; rel.pistas[pi] = (rel.pistas[pi] || 0) + 1; }
+                    else { rel.semPaisN++; if (rel.semPais.length < 500) rel.semPais.push({ nome: it.nome, grupo: it.grupo || '', chave: chaveSC(c) }); }
+                }
                 it._env = envio.nome; it._envId = envio.id;                           // 🧬 de que lista veio (para o relatório de cópias)
                 const sd = saidaDe(r.destino, col, it);
                 if (!porSaida.has(sd.chave)) porSaida.set(sd.chave, Object.assign(sd, { brutos: [] }));
@@ -1259,6 +1284,54 @@
         if (dom) return dom[1].toUpperCase();
         return '';
     }
+    // 🌎 DETECTOR DE PAÍS v2: só entra quando o paisDe() acima não acha nada (assim a chave dos canais não muda).
+    //    Pistas: bandeira 🇧🇷 · tvg-id com mais países · sigla [VE] / "VE |" · nome do país em qualquer lugar do
+    //    grupo ("Canais Venezuela") ou do nome · domínio do link (.com.ve). Devolve { pais, pista }.
+    const PAISES_V2 = (() => {
+        const m = Object.assign({}, PAISES_TAG);
+        const add = (cod, ...nomes) => { m[cod.toLowerCase()] = cod; nomes.forEach(n => { m[norm(n)] = cod; }); };
+        add('BR', 'brasil', 'brazil', 'brasileiro', 'brasileiros'); add('PT', 'portugal', 'portugues', 'portuguesa'); add('VE', 'venezuela', 'venezolano', 'venezolana', 'ven');
+        add('AR', 'argentina'); add('CO', 'colombia', 'colombiano'); add('CL', 'chile', 'chileno', 'chilena', 'chi'); add('PE', 'peru', 'peruano', 'per');
+        add('UY', 'uruguai', 'uruguay', 'uru'); add('PY', 'paraguai', 'paraguay', 'par'); add('BO', 'bolivia', 'bol'); add('EC', 'equador', 'ecuador', 'ecu');
+        add('MX', 'mexico', 'mexicano'); add('ES', 'espanha', 'espana', 'spain', 'espanola'); add('US', 'usa', 'eua', 'estados unidos', 'united states', 'american');
+        add('CA', 'canada', 'can'); add('GB', 'reino unido', 'united kingdom', 'inglaterra', 'england', 'britain'); add('FR', 'franca', 'france', 'fra');
+        add('DE', 'alemanha', 'germany', 'deutschland', 'ger'); add('IT', 'italia', 'italy', 'ita'); add('NL', 'holanda', 'netherlands', 'paises baixos');
+        add('CR', 'costa rica'); add('PA', 'panama', 'pan'); add('GT', 'guatemala', 'gua'); add('HN', 'honduras', 'hon'); add('SV', 'el salvador', 'salvador');
+        add('NI', 'nicaragua', 'nic'); add('DO', 'republica dominicana', 'dominicana', 'dominican', 'dom'); add('CU', 'cuba', 'cub'); add('PR', 'porto rico', 'puerto rico');
+        add('AO', 'angola', 'ang'); add('MZ', 'mocambique', 'mozambique', 'moz'); add('CV', 'cabo verde', 'cape verde');
+        add('JP', 'japao', 'japan', 'jpn'); add('KR', 'coreia', 'korea', 'kor'); add('IN', 'india', 'ind'); add('TR', 'turquia', 'turkey', 'tur'); add('RU', 'russia', 'rus'); add('PL', 'polonia', 'poland', 'pol');
+        add('AU', 'australia', 'aus');
+        return m;
+    })();
+    // siglas de 2 letras que também são palavras comuns: só valem entre colchetes/barras, nunca soltas no texto
+    const SO_DELIMITADO = new Set(['es', 'de', 'it', 'pa', 'do', 'in', 'co', 'pe', 'ca', 'ar', 'pr', 'cu', 'sv', 'ni', 'pt', 'us', 'mx', 'cl', 'uy', 'py', 'bo', 'ec', 'cr', 'gt', 'hn', 'ao', 'mz', 'cv', 'jp', 'kr', 'tr', 'ru', 'pl', 'au', 'nl', 'fr', 'gb', 'uk', 've', 'br']);
+    function bandeiraEmoji(t) {
+        const m = /([\u{1F1E6}-\u{1F1FF}])([\u{1F1E6}-\u{1F1FF}])/u.exec(String(t || ''));
+        if (!m) return '';
+        const cod = String.fromCharCode(m[1].codePointAt(0) - 0x1F1E6 + 65, m[2].codePointAt(0) - 0x1F1E6 + 65);
+        return cod === 'UK' ? 'GB' : cod;
+    }
+    function paisDeExtra(c) {
+        const nome = c.nomeOriginal || c.nome || '', grupo = String(c.grupo || '');
+        const b = bandeiraEmoji(nome) || bandeiraEmoji(grupo);
+        if (b) return { pais: b, pista: 'bandeira' };
+        if (c.pais) { const x = PAISES_V2[norm(String(c.pais).split(/[,;|]/)[0])]; if (x) return { pais: x, pista: 'lista' }; }
+        const id = /\.([a-z]{2})(@|$)/i.exec(c.tvgId || '');
+        if (id && id[1].toLowerCase() !== 'tv' && PAISES_V2[id[1].toLowerCase()]) return { pais: PAISES_V2[id[1].toLowerCase()], pista: 'tvg-id' };
+        // [VE] · (VE) · "VE |" · "| VE" · "VE:" no nome ou no grupo
+        for (const t of [nome, grupo]) {
+            const d = /(?:^|[\[(|:])\s*([A-Za-z]{2,3})\s*(?:[\])|:]|\s[-–]\s|$)/.exec(t);
+            if (d && PAISES_V2[d[1].toLowerCase()] && (d[1] === d[1].toUpperCase() || !SO_DELIMITADO.has(d[1].toLowerCase()))) return { pais: PAISES_V2[d[1].toLowerCase()], pista: t === nome ? 'nome' : 'grupo' };
+        }
+        // nome do país escrito por inteiro no grupo ou no nome ("Canais Venezuela", "TV Chile Abertos", "Puerto Rico Noticias")
+        for (const [t, pista] of [[grupo, 'grupo'], [nome, 'nome']]) {
+            const n = ' ' + norm(t) + ' ';
+            for (const k of Object.keys(PAISES_V2)) if (k.length >= 4 && n.includes(' ' + k + ' ')) return { pais: PAISES_V2[k], pista };
+        }
+        const dom = /^[a-z]+:\/\/[^/]+\.(ve|uy|py|bo|ec|pe|cr|pa|gt|hn|sv|ni|do|cu|pr|ca|ao|mz|cv)(:\d+)?(\/|$)/i.exec(c.url || '');
+        if (dom) return { pais: dom[1].toUpperCase(), pista: 'link' };
+        return { pais: '', pista: '' };
+    }
     function idiomaDe(c, pais) {
         if (c.idioma) { const k = norm(c.idioma); if (IDIOMAS_NOME[k]) return k === 'pt' && pais === 'BR' ? 'pt-BR' : k === 'pt' && pais === 'PT' ? 'pt-PT' : IDIOMAS_NOME[k]; return c.idioma; }
         return IDIOMA_DO_PAIS[pais] || '';
@@ -1328,11 +1401,13 @@
         if (fim && PAISES_TAG[fim[2].toLowerCase()] && fim[2] === fim[2].toUpperCase()) { if (!o.pais) o.pais = PAISES_TAG[fim[2].toLowerCase()]; o.nome = fim[1]; }
         else if (ini && PAISES_TAG[ini[1].toLowerCase()] && ini[1] === ini[1].toUpperCase()) { if (!o.pais) o.pais = PAISES_TAG[ini[1].toLowerCase()]; o.nome = ini[2]; }
         o.pais = paisDe(o);
+        const paisDaChave = o.pais;                        // 🔑 a chave usa o país do detector antigo (ajustes e desvios não se perdem)
+        if (!o.pais) { const x = paisDeExtra(o); if (x.pais) { o.pais = x.pais; o.paisPista = x.pista; } }
         o.idioma = idiomaDe(c, o.pais);
         o.tipo = o.tipo || tipoDe(o);
         o.qualidade = o.qualidade || qualidadeDe(Object.assign({}, o, { nome: o.nomeOriginal }));
         o.formato = formatoDe(o.url);
-        o.chave = chaveDe(o);
+        o.chave = chaveDe(Object.assign({}, o, { pais: paisDaChave }));
         if (!o.id) o.id = idDe(o.url);
         detectarVideo(o);
         return o;
@@ -1561,7 +1636,7 @@
         NATUREZAS, dadosDaLista, analisarVideo, naturezaDe, ehVideo, colecaoVideo, detectarVideo, ajustarVideo, videoTexto,
         CAMPOS_FICHA_SC, juntarFicha, chaveSerie, aplicarAjustesEnvio, generosDe,
         SEM_GRUPO, grupoDe, mapaGrupos, sugerirGrupo, analisarGrupos, aplicarSugestoes, moverGrupo,
-        colecoesSidechain, envioPadrao, linksDoEnvio, parteAuto, linksFixosDoEnvio, PARTES_MAX, passaFiltros, idEnvio, chaveSC, mesmoDestino, destinoTexto, passaRegra, rotaDe, itemNoDestino, saidaDe, montarSidechain, fonteDaSaida, sugerirRegras, marcarVistos, categoriaSugerida, definirCategoria, nomeEPG, chavesEPG, dataXMLTV, canaisXMLTV, programasXMLTV, acharNoGuia, ligarGuia, guiasDaLista, lerLista, lerM3U, lerJSON, lerTexto, ehStreamHLS, ehLinkDeCanal, linkDireto, nomeDoLink, canalDoLink, completar, limparNome, qualidadeDe, paisDe, idiomaDe, tipoDe, formatoDe, chaveDe, idDe,
+        colecoesSidechain, envioPadrao, linksDoEnvio, parteAuto, linksFixosDoEnvio, PARTES_MAX, passaFiltros, idEnvio, chaveSC, mesmoDestino, destinoTexto, passaRegra, rotaDe, itemNoDestino, saidaDe, paisDeExtra, bandeiraEmoji, montarSidechain, fonteDaSaida, sugerirRegras, marcarVistos, categoriaSugerida, definirCategoria, nomeEPG, chavesEPG, dataXMLTV, canaisXMLTV, programasXMLTV, acharNoGuia, ligarGuia, guiasDaLista, lerLista, lerM3U, lerJSON, lerTexto, ehStreamHLS, ehLinkDeCanal, linkDireto, nomeDoLink, canalDoLink, completar, limparNome, qualidadeDe, paisDe, idiomaDe, tipoDe, formatoDe, chaveDe, idDe,
         agrupar, nota, filtrar, contar, gerarM3U, gerarJSON, objetosJSON, chaveVitrineSC, gerarTXT, canalComReservas, norm, TIPOS: TIPOS.map(t => t[0]).concat('Variados')
     };
 });

@@ -263,7 +263,7 @@
     const colecaoAtual = () => estado.config.colecoes.find(c => c.id === estado.col) || estado.config.colecoes[0];
     const itensDaColecao = id => estado.indice.filter(i => i.caminho.startsWith('conteudo/' + id + '/'));
 
-    const telaDoHash = () => location.hash === '#vitrine' ? 'vitrine' : location.hash === '#prateleira' ? 'prateleira' : location.hash === '#linkedit' ? 'linkedit' : location.hash === '#multicopy' ? 'multicopy' : location.hash === '#czcloud' ? 'czcloud' : location.hash === '#chatmestre' ? 'chatmestre' : 'colecoes';
+    const telaDoHash = () => location.hash === '#vitrine' ? 'vitrine' : location.hash === '#prateleira' ? 'prateleira' : location.hash === '#linkedit' || location.hash === '#sidechain' ? 'linkedit' : location.hash === '#multicopy' ? 'multicopy' : location.hash === '#czcloud' ? 'czcloud' : location.hash === '#chatmestre' ? 'chatmestre' : 'colecoes';
 
     async function conectar(repo) {
         estado.repo = await repo.iniciar();
@@ -278,6 +278,7 @@
         $('#btn-vitrine').hidden = false;
         $('#btn-prateleira').hidden = false;
         $('#btn-linkedit').hidden = false;
+        $('#btn-sidechain').hidden = false;
         $('#btn-multicopy').hidden = false;
         $('#btn-czcloud').hidden = false;
         $('#btn-chatmestre').hidden = false;
@@ -366,7 +367,8 @@
         }));
         $('#btn-vitrine').classList.toggle('ativo', estado.tela === 'vitrine');
         $('#btn-prateleira').classList.toggle('ativo', estado.tela === 'prateleira');
-        $('#btn-linkedit').classList.toggle('ativo', estado.tela === 'linkedit');
+        $('#btn-linkedit').classList.toggle('ativo', estado.tela === 'linkedit' && location.hash !== '#sidechain');
+        $('#btn-sidechain').classList.toggle('ativo', estado.tela === 'linkedit' && location.hash === '#sidechain');
         $('#btn-multicopy').classList.toggle('ativo', estado.tela === 'multicopy');
         $('#btn-czcloud').classList.toggle('ativo', estado.tela === 'czcloud');
         $('#btn-chatmestre').classList.toggle('ativo', estado.tela === 'chatmestre');
@@ -3157,6 +3159,8 @@ https://archive.org/details/algum_desenho
     $('#btn-vitrine').addEventListener('click', () => { if (location.hash !== '#vitrine') location.hash = 'vitrine'; });
     $('#btn-prateleira').addEventListener('click', () => { if (location.hash !== '#prateleira') location.hash = 'prateleira'; });
     $('#btn-linkedit').addEventListener('click', () => { if (location.hash !== '#linkedit') location.hash = 'linkedit'; });
+    // 🔀 entrada direta da Sidechain (abre o Link Edit já com a Sidechain aberta)
+    $('#btn-sidechain').addEventListener('click', () => { if (location.hash !== '#sidechain') location.hash = 'sidechain'; else if (window.CZLinkEdit && window.CZLinkEdit.sidechain) window.CZLinkEdit.sidechain(); });
     $('#btn-multicopy').addEventListener('click', () => { if (location.hash !== '#multicopy') location.hash = 'multicopy'; });
     $('#btn-czcloud').addEventListener('click', () => { if (location.hash !== '#czcloud') location.hash = 'czcloud'; });
     $('#btn-chatmestre').addEventListener('click', () => { if (location.hash !== '#chatmestre') location.hash = 'chatmestre'; });
@@ -3173,7 +3177,15 @@ https://archive.org/details/algum_desenho
     window.addEventListener('hashchange', () => {
         if (!estado.repo) return;
         const quer = telaDoHash();
-        if (quer === estado.tela) return;
+        if (quer === estado.tela) {
+            // Link Edit ↔ Sidechain: a mesma tela; só abre a Sidechain e acende o botão certo
+            if (quer === 'linkedit') {
+                $('#btn-linkedit').classList.toggle('ativo', location.hash !== '#sidechain');
+                $('#btn-sidechain').classList.toggle('ativo', location.hash === '#sidechain');
+                if (location.hash === '#sidechain' && window.CZLinkEdit && window.CZLinkEdit.sidechain) window.CZLinkEdit.sidechain();
+            }
+            return;
+        }
         if (estado.tela === 'vitrine' && !sairDaVitrineOk()) { history.replaceState(null, '', '#vitrine'); return; }
         estado.tela = quer;
         desenharApp();
@@ -3183,7 +3195,7 @@ https://archive.org/details/algum_desenho
         guardar.apagar('czs-github');
         estado.repo = null;
         $('#status').textContent = 'desconectado'; $('#status').className = 'chip';
-        $('#btn-sair').hidden = true; $('#btn-publicacao').hidden = true; $('#btn-chaves').hidden = true; $('#btn-vitrine').hidden = true; $('#btn-prateleira').hidden = true; $('#btn-linkedit').hidden = true; $('#btn-multicopy').hidden = true; $('#btn-czcloud').hidden = true; $('#btn-chatmestre').hidden = true; $('#btn-colecoes').hidden = true;
+        $('#btn-sair').hidden = true; $('#btn-sidechain').hidden = true; $('#btn-publicacao').hidden = true; $('#btn-chaves').hidden = true; $('#btn-vitrine').hidden = true; $('#btn-prateleira').hidden = true; $('#btn-linkedit').hidden = true; $('#btn-multicopy').hidden = true; $('#btn-czcloud').hidden = true; $('#btn-chatmestre').hidden = true; $('#btn-colecoes').hidden = true;
         vit.lista = null; limparAjustes();
         telaConectar();
     });

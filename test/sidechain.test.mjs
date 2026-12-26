@@ -305,3 +305,48 @@ test('📋 listas comuns continuam iguais (M3U, JSON de canais e JSON simples de
     const tm = L.lerLista('#EXTM3U\n#EXTINF:-1 tvg-tmdb="603" group-title="Filmes",Matrix\nhttp://v/m.mp4\n', 't').canais[0];
     assert.equal(L.chaveTMDB(tm), 'id|movie/603');
 });
+
+// 🌎 detector de país v2 (canais que antes iam para Internacional)
+test('🌎 país v2: bandeira, nome do país no grupo, sigla [XX], domínio — e a chave não muda', () => {
+    const c = (nome, grupo, extra) => L.completar(Object.assign({ nome, grupo, url: 'http://a.b/c.m3u8' }, extra));
+    assert.equal(c('Venevision', 'Venezuela').pais, 'VE');
+    assert.equal(c('Televen', 'VE | Abiertos').pais, 'VE');
+    assert.equal(c('🇨🇱 TVN', '').pais, 'CL');
+    assert.equal(c('Canal 10', 'Canales Uruguay').pais, 'UY');
+    assert.equal(c('Unitel [BO]', '').pais, 'BO');
+    assert.equal(c('Ecuavisa', '', { url: 'http://tv.ecuavisa.ec/live.m3u8' }).pais, 'EC');
+    assert.equal(c('Canal de', 'Destaques do dia').pais, '');          // "de" solto não é Alemanha
+    assert.equal(c('ESPN', 'Esportes').pais, '');
+    // o detector antigo continua igual (e manda na chave)
+    const g = c('Globo SP', 'Brasil | Abertos');
+    assert.equal(g.pais, 'BR'); assert.equal(g.chave, 'n:globo sp|BR'); assert.ok(!g.paisPista);
+    // país novo NÃO entra na chave (ajustes, desvios e vistos de antes continuam valendo)
+    const v = c('Venevision', 'Venezuela');
+    assert.equal(v.chave, 'n:venevision|'); assert.equal(v.paisPista, 'grupo');
+});
+
+test('🌎 Sidechain: cada canal para o seu país; relatório conta países, pistas e os sem país; país pelo Studio', () => {
+    const lista = `#EXTM3U
+#EXTINF:-1 group-title="Venezuela",Venevision
+http://v/vv.m3u8
+#EXTINF:-1 tvg-country="BR" group-title="Abertos",Globo
+http://v/globo.m3u8
+#EXTINF:-1 group-title="Noticias",DW Espanol
+http://v/dw.m3u8
+#EXTINF:-1 group-title="Noticias",Telemundo Local
+http://v/tm.m3u8
+`;
+    const cs = vivo(L.lerLista(lista, 't').canais);
+    const envio = L.envioPadrao({ id: 'tv', destino: { colecao: 'canais' } });
+    const studio = new Map([['c|telemundo local|US', { colecao: 'canais', nome: 'Telemundo Local', pais: 'US' }]]);
+    const { saidas, relatorios } = L.montarSidechain([{ envio, canais: cs }], config, { studio });
+    const r = relatorios.tv;
+    assert.deepEqual(r.paises, { VE: 1, BR: 1, US: 1 });
+    assert.equal(r.semPaisN, 1); assert.equal(r.semPais[0].nome, 'DW Espanol'); assert.equal(r.semPais[0].grupo, 'Noticias');
+    assert.equal(r.pistas.grupo, 1); assert.equal(r.pistas.studio, 1);
+    const chaves = saidas.map(s => s.chave).sort();
+    assert.deepEqual(chaves, ['sc-canais-br', 'sc-canais-mundo', 'sc-canais-us', 'sc-canais-ve']);
+    // rota com país força o país (como sempre)
+    const forcado = L.montarSidechain([{ envio: L.envioPadrao({ id: 'tv2', destino: { colecao: 'canais', pais: 'PT', idioma: 'pt-PT' } }), canais: cs }], config).relatorios.tv2;
+    assert.deepEqual(forcado.paises, { PT: 4 }); assert.equal(forcado.pistas.rota, 4);
+});
