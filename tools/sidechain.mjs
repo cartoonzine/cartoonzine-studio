@@ -259,7 +259,7 @@ for (const s of saidas) {
         if (dSC && dSC.has(k)) { o.destaque = true; if (dSC.get(k)) o.destaqueOrdem = dSC.get(k); nDestaques++; }
         const fz = fundosSC[s.colecao + '|' + k];
         if (fz) {
-            if (fz.fundoImagem === 'banner') o.bgImg = 'banner'; else delete o.bgImg;
+            if (fz.fundoImagem === 'banner') o.bgImg = 'banner'; else if (fz.fundoImagem === 'capa') delete o.bgImg;
             const n = fz.posFundo === '' || fz.posFundo == null ? NaN : +fz.posFundo;
             if (Number.isFinite(n)) o.bgPosY = Math.max(0, Math.min(100, Math.round(n))); else delete o.bgPosY;
         }

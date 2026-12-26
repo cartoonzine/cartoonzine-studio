@@ -60,21 +60,23 @@
         if (!f.sc) {
             base = S.api.estado.indice.filter(i => i.caminho.startsWith('conteudo/' + f.col.id + '/') && !i.rascunho).map(i => ({
                 id: i.caminho, nome: i.nome || i.caminho.split('/').pop().replace(/\.json$/, ''), ano: i.ano, capa: i.capa, banner: i.banner,
-                fundoImagem: i.fundoImagem === 'banner' ? 'banner' : '', posFundo: numPos(i.posFundo), bannerOk: !!i.bannerOk
+                fundoImagem: i.fundoImagem === 'banner' || i.fundoImagem === 'capa' ? i.fundoImagem : '', posFundo: numPos(i.posFundo), bannerOk: !!i.bannerOk
             }));
         } else {
             const fz = (S.fundosSC && S.fundosSC.itens) || {};
             base = (S.sc.itens || []).filter(v => v._sc && !v._sc.sumiu && v._sc.col === f.col.id).map(v => {
                 const g = fz[chaveSC(v)];
                 return { id: v.caminho, sc: v._sc, nome: v.nome, ano: v.ano, capa: v.capa, banner: v.banner,
-                    fundoImagem: g ? (g.fundoImagem === 'banner' ? 'banner' : '') : (v.fundoImagem || ''),
+                    fundoImagem: g ? (g.fundoImagem === 'banner' || g.fundoImagem === 'capa' ? g.fundoImagem : '') : (v.fundoImagem || ''),
                     posFundo: g ? numPos(g.posFundo) : numPos(v.posFundo), bannerOk: !!(g && g.bannerOk) };
             });
         }
         base.forEach(it => { const p = S.pend.get(it.id); if (p) Object.assign(it, p); });
         return base.sort((a, b) => String(a.nome).localeCompare(String(b.nome), 'pt', { numeric: true }));
     }
-    const imagemDe = (it) => (it.fundoImagem === 'banner' && it.banner) || it.capa || it.banner || '';
+    // 🎞️ mesma regra do app: com banner, o banner (a capa só se escolhida à mão)
+    const usaBanner = (it) => !!it.banner && it.fundoImagem !== 'capa';
+    const imagemDe = (it) => (usaBanner(it) && it.banner) || it.capa || it.banner || '';
     const estadoLed = (it) => (!imagemDe(it) ? 'sem' : it.bannerOk ? 'ok' : 'falta');
     function filtrar(itens) {
         const q = S.busca.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -115,7 +117,7 @@
                 if (id.startsWith('sidechain/')) continue;
                 const bruto = await estado.repo.ler(id);
                 const novo = Object.assign({}, bruto);
-                if (v.fundoImagem === 'banner') novo.fundoImagem = 'banner'; else delete novo.fundoImagem;
+                if (v.fundoImagem === 'banner' || v.fundoImagem === 'capa') novo.fundoImagem = v.fundoImagem; else delete novo.fundoImagem;
                 if (v.posFundo != null) novo.posFundo = v.posFundo; else delete novo.posFundo;
                 if (v.bannerOk) novo.bannerOk = true; else delete novo.bannerOk;
                 mudancas.push({ caminho: id, conteudo: C.serializar(novo) });
@@ -127,7 +129,7 @@
                 for (const id of scs) {
                     const v = lote.get(id), sc = (S.sc.porCaminho.get(id) || {})._sc; if (!sc) continue;
                     const o = {};
-                    if (v.fundoImagem === 'banner') o.fundoImagem = 'banner';
+                    if (v.fundoImagem === 'banner' || v.fundoImagem === 'capa') o.fundoImagem = v.fundoImagem;
                     if (v.posFundo != null) o.posFundo = v.posFundo;
                     if (v.bannerOk) o.bannerOk = true;
                     itens[sc.col + '|' + sc.k] = o;
@@ -293,7 +295,7 @@
         return `<button type="button" class="bfx-card ${it.id === S.atual ? 'atual' : ''}" data-bfx="${esc(it.id)}" title="${esc(it.nome)} — ${LED_TXT[e]}">
             <span class="bfx-capa" style="${it.capa ? `background-image:${cssUrl(it.capa)}` : ''}"></span>
             <i class="bfx-led ${e}"></i>
-            <span class="bfx-selo">${it.fundoImagem === 'banner' ? '🎞️' : '🖼️'} ${posTxt(it)}</span>
+            <span class="bfx-selo">${usaBanner(it) ? '🎞️' : '🖼️'} ${posTxt(it)}</span>
             <span class="bfx-nome">${esc(it.nome)}</span>
           </button>`;
     }
@@ -335,8 +337,8 @@
               </div>
               <div class="bfx-ferr">
                 <span class="seg-fundo" role="radiogroup" aria-label="Imagem do topo">
-                  <label><input type="radio" name="bfx-img" value="capa" ${it && it.fundoImagem !== 'banner' ? 'checked' : ''} ${it ? '' : 'disabled'}><span>🖼️ Capa</span></label>
-                  <label title="${it && !it.banner ? 'Este item não tem banner: o app usaria a capa' : 'Usar o banner no topo (B)'}"><input type="radio" name="bfx-img" value="banner" ${it && it.fundoImagem === 'banner' ? 'checked' : ''} ${it && it.banner ? '' : 'disabled'}><span>🎞️ Banner</span></label>
+                  <label><input type="radio" name="bfx-img" value="capa" ${it && !usaBanner(it) ? 'checked' : ''} ${it ? '' : 'disabled'}><span>🖼️ Capa</span></label>
+                  <label title="${it && !it.banner ? 'Este item não tem banner: o app usaria a capa' : 'Usar o banner no topo (B)'}"><input type="radio" name="bfx-img" value="banner" ${it && usaBanner(it) ? 'checked' : ''} ${it && it.banner ? '' : 'disabled'}><span>🎞️ Banner</span></label>
                 </span>
                 <button type="button" class="btn mini" id="bfx-centro" ${it ? '' : 'disabled'} title="Centro (C)">◎ Centro</button>
                 <button type="button" class="btn mini" id="bfx-sugerir" ${it ? '' : 'disabled'} title="Procura a parte da imagem com mais detalhe">✨ Sugerir</button>
@@ -354,7 +356,7 @@
                 ${it ? `<div class="bfx-it"><span class="bfx-it-capa" style="${it.capa ? `background-image:${cssUrl(it.capa)}` : ''}"></span>
                   <div><b>${esc(it.nome)}</b><span class="dica">${esc(f.col.nome)}${it.ano ? ' · ' + esc(it.ano) : ''}${it.sc ? ' · 🔀 Sidechain' : ''}</span>
                   <span class="bfx-it-led"><i class="bfx-led ${estadoLed(it)}"></i>${LED_TXT[estadoLed(it)].replace(/^\S+ /, '')}</span>
-                  <span class="dica" id="bfx-it-pos">${it.fundoImagem === 'banner' ? '🎞️ banner' : '🖼️ capa'} · ${posTxt(it)}</span></div></div>
+                  <span class="dica" id="bfx-it-pos">${usaBanner(it) ? '🎞️ banner' : '🖼️ capa'} · ${posTxt(it)}</span></div></div>
                   <div class="bfx-mini" id="bfx-mini" style="${imagemDe(it) ? `background-image:${cssUrl(imagemDe(it))};` : ''}background-position:center ${it.posFundo != null ? it.posFundo : 50}%"><span>mesma posição no + Novo e no Link Edit</span></div>` : '<p class="dica">Escolha um card.</p>'}
               </div>
               <div class="painel bfx-bloco"><h3 class="vit-h">Atalhos</h3>
@@ -427,9 +429,9 @@
         const mini = $('#bfx-mini'); if (mini) { mini.style.backgroundImage = url ? cssUrl(url) : 'none'; mini.style.backgroundPosition = `center ${y}%`; }
         const knob = $('#bfx-knob'); if (knob) knob.style.top = y + '%';
         const n = $('#bfx-knob-n'); if (n) n.textContent = it.posFundo == null ? 'centro' : y + '%';
-        const p = $('#bfx-it-pos'); if (p) p.textContent = `${it.fundoImagem === 'banner' ? '🎞️ banner' : '🖼️ capa'} · ${posTxt(it)}`;
+        const p = $('#bfx-it-pos'); if (p) p.textContent = `${usaBanner(it) ? '🎞️ banner' : '🖼️ capa'} · ${posTxt(it)}`;
         const card = document.querySelector(`.bfx-card[data-bfx="${CSS.escape(it.id)}"]`);
-        if (card) { card.querySelector('.bfx-selo').textContent = `${it.fundoImagem === 'banner' ? '🎞️' : '🖼️'} ${posTxt(it)}`; const l = card.querySelector('.bfx-led'); l.className = 'bfx-led ' + estadoLed(it); }
+        if (card) { card.querySelector('.bfx-selo').textContent = `${usaBanner(it) ? '🎞️' : '🖼️'} ${posTxt(it)}`; const l = card.querySelector('.bfx-led'); l.className = 'bfx-led ' + estadoLed(it); }
         dimensoes(url).then(d => { const l = $('#bfx-largo'); if (l && imagemDe(it) === url) l.hidden = !d || sobra(d) > 1; });
         pintarStatus();
         const dz = $('#bfx-desfazer'); if (dz) dz.disabled = !S.desfazer.length;
@@ -448,7 +450,7 @@
     function moverPos(it, novo, junta) { mudar(it, { posFundo: novo == null ? null : lim(novo) }, junta ? 'junta' : true); pintarPos(it); }
     function trocarImagem(it, qual) {
         if (qual === 'banner' && !it.banner) { S.api.aviso('Este item não tem banner.', ''); return; }
-        mudar(it, { fundoImagem: qual === 'banner' ? 'banner' : '' }); desenhar(S.raiz, S.api, true);
+        mudar(it, { fundoImagem: qual === 'banner' ? 'banner' : (it.banner ? 'capa' : '') });   // capa à mão só se houver banner desenhar(S.raiz, S.api, true);
     }
     function ajustadoProximo() {
         const it = itemAtual(); if (!it || !imagemDe(it)) return;
@@ -495,7 +497,7 @@
             const url = imagemDe(it), d = await dimensoes(url), n = await sugerir(url, d);
             b.disabled = false; b.textContent = '✨ Sugerir';
             if (!d || !sobra(d)) { S.api.aviso('Esta imagem já cabe inteira na largura do topo: a altura não muda nada.', ''); return; }
-            if (n == null) { moverPos(it, it.fundoImagem === 'banner' ? 35 : 22); S.api.aviso('Não deu para ler a imagem (o site não deixa). Usei a regra geral: parte de cima, onde costumam ficar os rostos.', ''); return; }
+            if (n == null) { moverPos(it, usaBanner(it) ? 35 : 22); S.api.aviso('Não deu para ler a imagem (o site não deixa). Usei a regra geral: parte de cima, onde costumam ficar os rostos.', ''); return; }
             moverPos(it, n); S.api.aviso(`✨ Sugestão: ${n}%. Confira e aperte ⏎ se ficou bom.`, 'ok');
         };
         // trilho: a bolinha vai direto para onde o dedo está
@@ -539,7 +541,7 @@
             else if (k === 'ArrowLeft') andar(-1);
             else if (k === 'ArrowRight') andar(1);
             else if (k === 'Enter') ajustadoProximo();
-            else if ((k === 'b' || k === 'B') && it) trocarImagem(it, it.fundoImagem === 'banner' ? 'capa' : 'banner');
+            else if ((k === 'b' || k === 'B') && it) trocarImagem(it, usaBanner(it) ? 'capa' : 'banner');
             else if ((k === 'c' || k === 'C') && it) moverPos(it, null);
             else if (k === 'z' || k === 'Z') desfazer();
             else feito = false;
