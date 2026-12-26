@@ -1063,7 +1063,7 @@
     async function gravarSidechain(msg) {
         const lista = SC.envios.map(e => { const o = Object.assign({}, e); delete o.vistos; delete o._globais; delete o._novos; delete o._sep; return o; });
         await S.gravar([{ caminho: ARQ_SC, conteudo: JSON.stringify({ versao: 1, regrasGlobais: SC.globais || [], separacoes: SC.sep || {}, conferidos: SC.conf || {}, envios: lista }, null, 2) + '\n' }], msg);
-        SC.sujo = false;
+        SC.sujo = false; SC.ordemMudou = false;
     }
     async function canaisDoEnvio(e, forcar) {
         const chave = L.linksDoEnvio(e).join('\n');
@@ -1588,6 +1588,59 @@
               <p class="le-dica">"+ Regra" cria uma regra no envio: todo canal desse grupo vai para o país escolhido (vale para os que chegarem depois). Rode a simulação de novo para ver.</p>` : ''}
           </div>`;
     }
+    // 🏳️ bandeira do envio (só para organizar a lista no Studio): escolhida à mão, ou a do país da rota, 🌎 nas mistas
+    const PAISES_BANDEIRA = (() => { const vistos = new Set(), out = [];
+        L.IDIOMAS.forEach(i => { if (!i.pais || vistos.has(i.pais)) return; vistos.add(i.pais); out.push({ pais: i.pais, nome: (/\(([^)]+)\)/.exec(i.nome) || [, i.nome])[1] }); });
+        return out.sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
+    })();
+    function iconeEnvio(x) {
+        if (x.bandeira === 'mundo') return '🌎';
+        if (/^[A-Z]{2}$/.test(x.bandeira || '')) return bandeira(x.bandeira);
+        if (!envioDeCanais(x)) return '🎬';
+        const ps = [x.destino].concat((x.rotas || []).map(r => r.destino)).filter(d => d && d !== 'ignorar' && comPais(colSC(d.colecao))).map(d => d.pais || '');
+        const um = [...new Set(ps)];
+        return um.length === 1 && um[0] ? bandeira(um[0]) : '🌎';
+    }
+    function bandeiraForm(e) {
+        return `<label class="le-dica" style="display:flex;align-items:center;gap:8px">🏳️ Bandeira do envio <select class="le-campo" id="le-sc-band" style="max-width:280px">
+            <option value="" ${!e.bandeira ? 'selected' : ''}>automática (${iconeEnvio(Object.assign({}, e, { bandeira: '' }))})</option>
+            <option value="mundo" ${e.bandeira === 'mundo' ? 'selected' : ''}>🌎 Vários países</option>
+            ${PAISES_BANDEIRA.map(p => `<option value="${p.pais}" ${e.bandeira === p.pais ? 'selected' : ''}>${bandeira(p.pais)} ${esc(p.nome)}</option>`).join('')}
+          </select><small>só para organizar a lista de envios</small></label>`;
+    }
+    // ↕ ordem dos envios: arrastar o quadrado (ou Alt + ↑ ↓ com o item em foco)
+    function moverEnvio(id, alvoId, depois) {
+        const de = SC.envios.findIndex(x => x.id === id); if (de < 0 || id === alvoId) return false;
+        const [x] = SC.envios.splice(de, 1);
+        let para = alvoId ? SC.envios.findIndex(y => y.id === alvoId) : SC.envios.length;
+        if (para < 0) para = SC.envios.length; else if (depois) para++;
+        SC.envios.splice(para, 0, x); SC.sujo = true; SC.ordemMudou = true; return true;
+    }
+    function ligarArrastoEnvios(j) {
+        const caixa = j.querySelector('.le-rc-lista'); if (!caixa) return;
+        let arrastando = null;
+        caixa.addEventListener('dragstart', ev => { const b = ev.target.closest('[data-sc-arrasta]'); if (!b) return; arrastando = b.dataset.scArrasta; b.classList.add('arrastando'); try { ev.dataTransfer.setData('text/plain', arrastando); ev.dataTransfer.effectAllowed = 'move'; } catch (x) { /* */ } });
+        caixa.addEventListener('dragend', () => { arrastando = null; caixa.querySelectorAll('.arrastando,.alvo-cima,.alvo-baixo').forEach(b => b.classList.remove('arrastando', 'alvo-cima', 'alvo-baixo')); });
+        caixa.addEventListener('dragover', ev => {
+            const b = ev.target.closest('[data-sc-arrasta]'); if (!arrastando || !b) return;
+            ev.preventDefault(); const r = b.getBoundingClientRect(), baixo = ev.clientY > r.top + r.height / 2;
+            caixa.querySelectorAll('.alvo-cima,.alvo-baixo').forEach(x => { if (x !== b) x.classList.remove('alvo-cima', 'alvo-baixo'); });
+            b.classList.toggle('alvo-baixo', baixo); b.classList.toggle('alvo-cima', !baixo);
+        });
+        caixa.addEventListener('drop', ev => {
+            const b = ev.target.closest('[data-sc-arrasta]'); if (!arrastando || !b) return;
+            ev.preventDefault(); const r = b.getBoundingClientRect();
+            if (moverEnvio(arrastando, b.dataset.scArrasta, ev.clientY > r.top + r.height / 2)) abrirSidechain(SC.atual);
+        });
+        caixa.addEventListener('keydown', ev => {
+            const b = ev.target.closest('[data-sc-arrasta]'); if (!b || !ev.altKey || (ev.key !== 'ArrowUp' && ev.key !== 'ArrowDown')) return;
+            ev.preventDefault();
+            const vis = [...caixa.querySelectorAll('[data-sc-arrasta]')].map(x => x.dataset.scArrasta), i = vis.indexOf(b.dataset.scArrasta), k = ev.key === 'ArrowUp' ? i - 1 : i + 1;
+            if (k < 0 || k >= vis.length) return;
+            const id = b.dataset.scArrasta;
+            if (moverEnvio(id, vis[k], ev.key === 'ArrowDown')) { abrirSidechain(SC.atual).then(() => { const nb = document.querySelector(`[data-sc-arrasta="${CSS.escape(id)}"]`); if (nb) nb.focus(); }); }
+        });
+    }
     // 📺 envio de canais (TVzine) ou rádios = algum destino dele vai para uma coleção com país
     function envioDeCanais(x) {
         const tem = (d) => d && d !== 'ignorar' && comPais(colSC(d.colecao));
@@ -1625,12 +1678,12 @@
             <div class="le-rc-lista">
               <div class="le-rot">Envios</div>
               <div class="le-sc-fe">${[['todos', 'Todos'], ['canais', '📺 Canais'], ['videos', '🎬 Vídeos']].map(([k, r]) => `<button class="le-chip${(SC.filtroEnv || 'todos') === k ? ' on' : ''}" data-sc-fe="${k}">${r} <small>${SC.envios.filter(x => k === 'todos' || (k === 'canais') === envioDeCanais(x)).length}</small></button>`).join('')}</div>
-              ${SC.envios.filter(x => !SC.filtroEnv || SC.filtroEnv === 'todos' || (SC.filtroEnv === 'canais') === envioDeCanais(x)).map(x => { const n = novidadesSC(x); return `<button class="le-rc-item${e && x.id === e.id ? ' on' : ''}" data-sc-abrir="${esc(x.id)}"><b>${esc(x.nome)}${n.novos ? ` <span class="le-sc-sino">🔔${n.novos}</span>` : ''}${n.pendentes ? ` <span class="le-sc-pend">⏳${n.pendentes}</span>` : ''}</b><small>→ ${esc(x.tipoLista === 'mista' ? '🔀 mista · ' + (x.rotas || []).length + ' rota(s)' : x.destino && x.destino.colecao ? L.destinoTexto(x.destino, cols) : 'só lista avulsa')}${x.ativo === false ? ' · ⏸ pausado' : ''}${problemaSC(SC.estado.envios && SC.estado.envios[x.id]) ? ' · <span style="color:#fbbf24">⚠ ' + esc(problemaSC(SC.estado.envios[x.id])) + '</span>' : ''}</small></button>`; }).join('') || '<p class="le-dica">Nenhum envio ainda.</p>'}
+              ${SC.envios.filter(x => !SC.filtroEnv || SC.filtroEnv === 'todos' || (SC.filtroEnv === 'canais') === envioDeCanais(x)).map(x => { const n = novidadesSC(x); return `<button class="le-rc-item${e && x.id === e.id ? ' on' : ''}" data-sc-abrir="${esc(x.id)}" draggable="true" data-sc-arrasta="${esc(x.id)}" title="Arraste para mudar a ordem (ou Alt + ↑ ↓)"><b><span class="le-sc-band" aria-hidden="true">${iconeEnvio(x)}</span> ${esc(x.nome)}${n.novos ? ` <span class="le-sc-sino">🔔${n.novos}</span>` : ''}${n.pendentes ? ` <span class="le-sc-pend">⏳${n.pendentes}</span>` : ''}</b><small>→ ${esc(x.tipoLista === 'mista' ? '🔀 mista · ' + (x.rotas || []).length + ' rota(s)' : x.destino && x.destino.colecao ? L.destinoTexto(x.destino, cols) : 'só lista avulsa')}${x.ativo === false ? ' · ⏸ pausado' : ''}${problemaSC(SC.estado.envios && SC.estado.envios[x.id]) ? ' · <span style="color:#fbbf24">⚠ ' + esc(problemaSC(SC.estado.envios[x.id])) + '</span>' : ''}</small></button>`; }).join('') || '<p class="le-dica">Nenhum envio ainda.</p>'}
               <button class="le-rc-item${SC.atual === '__fluxo' ? ' on' : ''}" data-sc-abrir="__fluxo" style="margin-top:6px"><b>📊 Fluxo (relatório)</b><small>da nascente até o app · tudo contado</small></button>
               <button class="le-rc-item${SC.atual === '__copias' ? ' on' : ''}" data-sc-abrir="__copias" style="margin-top:6px"><b>🧬 Cópias entre listas</b><small>${SC.copias ? numSC(totalCopias()) + ' título(s) repetido(s) · informativo' : 'quais vídeos chegaram repetidos e de que lista'}</small></button>
               <button class="le-rc-item${SC.atual === '__globais' ? ' on' : ''}" data-sc-abrir="__globais" style="margin-top:6px"><b>⚙ Regras para todos os envios</b><small>${(SC.globais || []).length} regra(s) · valem depois das regras de cada envio</small></button>
               <button class="le-bt p" data-sc-novo="1" style="margin-top:6px">+ Criar envio</button>
-              ${SC.sujo ? '<p class="le-dica" style="color:#fbbf24">● mudanças não salvas</p>' : ''}
+              ${SC.sujo ? `<p class="le-dica" style="color:#fbbf24">● mudanças não salvas</p>${SC.ordemMudou ? '<button class="le-bt p" data-sc-salvar-ordem="1">💾 Salvar a ordem</button>' : ''}` : ''}
             </div>
             <div class="le-rc-form">${e ? `
               <div class="le-sc-passos">${PASSOS_SC.map((t, i) => `<button class="${SC.passo === i + 1 ? 'on' : ''}${i + 1 < SC.passo ? ' feito' : ''}" data-sc-passo="${i + 1}"><b>${i + 1}</b> ${t}</button>`).join('')}</div>
@@ -1638,6 +1691,7 @@
                 <div class="le-rot">1 · Link da lista</div>
                 <input class="le-campo le-sc-link" id="le-sc-url" value="${esc(e.url)}" placeholder="Cole aqui o link da lista (M3U, JSON, TXT…)" spellcheck="false">
                 <input class="le-campo" id="le-sc-nome" value="${esc(e.nome)}" placeholder="Nome do envio" style="height:32px">
+                ${bandeiraForm(e)}
                 <div class="le-imp-op"><button class="le-bt" data-sc-ler="1">📥 Ler lista</button><span class="le-dica">${grupos ? `✓ lida: <b>${grupos.reduce((t, g) => t + g.n, 0)}</b> itens · <b>${grupos.length}</b> grupos` : 'ainda não lida'}</span></div>
                 <label class="le-dica">Outras listas que entram neste envio <small>(opcional · um link por linha — cada uma com a sua proteção)</small></label>
                 <textarea class="le-campo" id="le-sc-listas" style="height:52px;resize:vertical" spellcheck="false">${esc((e.listas || []).join('\n'))}</textarea>
@@ -1703,7 +1757,7 @@
               <div class="le-sc-painel" ${SC.passo === 4 ? '' : 'hidden'}>
                 <div class="le-rot">O que está acontecendo</div>
                 ${st ? `<div>Última rodada do robô ${haQuanto(st.em)} · <b>${st.total}</b> itens${st.mantido ? ` · <span style="color:#fbbf24">⚠ usando a última versão boa (${esc(st.erro || 'lista com problema')})</span>` : ''}</div>
-                  ${paisesHTML(st, null)}<div class="le-sc-dests">${Object.entries(st.porDestino || {}).map(([k, n]) => `<span><b>${n}</b> → ${esc(k)}</span>`).join('') || '<span>nada enviado</span>'}${st.filtrados ? `<span><b>${st.filtrados}</b> fora pelos filtros</span>` : ''}${st.tipoErrado ? `<span style="color:#fbbf24" title="O destino do envio é de outro tipo: use o 🔀 Sidechain para mandar estes para a coleção certa"><b>${st.tipoErrado}</b> de outro tipo (esperando)</span>` : ''}${st.ignorados ? `<span><b>${st.ignorados}</b> ignorados</span>` : ''}${st.mortos ? `<span style="color:#f87171"><b>${st.mortos}</b> mortos (fora)</span>` : ''}</div>
+                  ${paisesHTML(st, e)}<div class="le-sc-dests">${Object.entries(st.porDestino || {}).map(([k, n]) => `<span><b>${n}</b> → ${esc(k)}</span>`).join('') || '<span>nada enviado</span>'}${st.filtrados ? `<span><b>${st.filtrados}</b> fora pelos filtros</span>` : ''}${st.tipoErrado ? `<span style="color:#fbbf24" title="O destino do envio é de outro tipo: use o 🔀 Sidechain para mandar estes para a coleção certa"><b>${st.tipoErrado}</b> de outro tipo (esperando)</span>` : ''}${st.ignorados ? `<span><b>${st.ignorados}</b> ignorados</span>` : ''}${st.mortos ? `<span style="color:#f87171"><b>${st.mortos}</b> mortos (fora)</span>` : ''}</div>
                   ${(st.novos || []).length ? `<div class="le-sc-novos"><b>🔔 ${st.novos.length} novos na última rodada:</b> ${st.novos.slice(0, 12).map(x => `<span>${esc(x.nome)}${x.motivo === 'regra' ? ' <small>(regra)</small>' : x.motivo === 'pendente' ? ' <small>⏳</small>' : ''}</span>`).join('')}${st.novos.length > 12 ? ' …' : ''}</div>` : ''}
                   ${(st.pendentes || []).length ? `<div style="color:#fbbf24">⏳ <b>${st.pendentes.length}</b> esperando você decidir — abra o 🔀 Sidechain e use o filtro "Esperando".</div>` : ''}
                   ${st.naStudio ? `<div class="le-dica">🗂️ <b>${st.naStudio}</b> já estão cadastrados na mesma coleção da Studio: não entraram de novo (no app ficariam dobrados).</div>` : ''}
@@ -1722,7 +1776,7 @@
               <div class="le-jan-botoes" style="justify-content:flex-start"><button class="le-bt p" id="le-sc-salvar-g">💾 Salvar regras</button></div>` : SC.atual === '__copias' ? copiasHTML() : SC.atual === '__fluxo' ? fluxoHTML() : '<p class="le-dica" style="padding:20px">Clique em <b>+ Criar envio</b>: cole o link de uma lista boa, escolha para onde ela vai e salve.</p>'}
             </div>
           </div>`, 'pagina');
-        ligarDestino(j);
+        ligarArrastoEnvios(j); ligarDestino(j);
         { const bs = j.querySelector('#le-sd-busca'); if (bs && SC.sdUI) { if (SC.sdUI._foco) { bs.focus(); bs.setSelectionRange(bs.value.length, bs.value.length); SC.sdUI._foco = false; } let t; bs.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { SC.sdUI.busca = bs.value; SC.sdUI.pag = 1; SC.sdUI._foco = true; abrirSidechain(SC.atual); }, 250); }); } }
         { const bc = j.querySelector('#le-cp-busca'); if (bc) bc.addEventListener('input', () => { SC.cpUI.busca = bc.value; j.querySelector('#le-cp-lista').innerHTML = copiasLinhasHTML(); }); }
         j.querySelectorAll('.le-jan, .le-sc-gtab').forEach((x, i) => { if (rolagem[i]) x.scrollTop = rolagem[i]; });
@@ -1734,6 +1788,7 @@
                 else if (j.querySelector('[data-sc="env-col"]').value === '') e.destino = { colecao: '' };
             }
             const gn = j.querySelector('#le-sc-gnovos'); if (gn) e.gruposNovos = gn.value;
+            const bd = j.querySelector('#le-sc-band'); if (bd) { if (bd.value) e.bandeira = bd.value; else delete e.bandeira; }
             e.listas = j.querySelector('#le-sc-listas').value.split(/\s+/).map(x => x.trim()).filter(x => /^https?:\/\//i.test(x) && x !== e.url);
             e.filtros.paises = j.querySelector('#le-sc-paises').value.toUpperCase().split(/[^A-Z]+/).filter(x => x.length === 2);
             e.filtros.busca = j.querySelector('#le-sc-busca').value.trim();
@@ -1774,6 +1829,7 @@
                 S.aviso(`Regra criada: grupo "${g}" → ${bandeira(idi.pais)} ${idi.pais}. Salve o envio para valer.`, 'ok');
                 return;
             }
+            if (b.dataset.scSalvarOrdem) { lerForm(); b.disabled = true; try { await gravarSidechain('Sidechain: ordem dos envios'); SC.ordemMudou = false; S.aviso('Ordem dos envios salva.', 'ok'); } catch (x) { S.aviso('Não deu para salvar: ' + x.message, 'ruim'); } return abrirSidechain(SC.atual); }
             if (b.dataset.scFe) { lerForm(); SC.filtroEnv = b.dataset.scFe; try { localStorage.setItem('czs-sc-filtro', SC.filtroEnv); } catch (x) { /* */ } return abrirSidechain(SC.atual); }
             if (b.dataset.cpSo != null) { SC.cpUI.so = b.dataset.cpSo; return abrirSidechain('__copias'); }
             if (b.dataset.cpCol != null) { SC.cpUI.col = b.dataset.cpCol; SC.cpUI.busca = ''; return abrirSidechain('__copias'); }
@@ -2764,7 +2820,9 @@ button.le-logo-c{border:0;padding:0;cursor:zoom-in}button.le-logo-c:hover,button
 .le-sc-link{width:100%;font-family:'JetBrains Mono',monospace;font-size:12px;white-space:nowrap;margin-top:8px}
 .le-sc-painel[hidden]{display:none}
 .le-sc-painel{margin-top:10px;padding:10px 12px;border-radius:10px;background:#0d1a1f;border:1px solid #1f5560;font-size:12.5px;display:flex;flex-direction:column;gap:6px}
-.le-sc-fe{display:flex;gap:4px;flex-wrap:wrap;margin:2px 0 6px}.le-sc-fe small{opacity:.7}
+.le-sc-fe{display:flex;gap:4px;flex-wrap:wrap;margin:2px 0 6px}
+.le-sc-band{display:inline-block;min-width:1.3em}.le-rc-item[draggable="true"]{cursor:grab}.le-rc-item.arrastando{opacity:.4}
+.le-rc-item.alvo-cima{box-shadow:inset 0 3px 0 #38bdf8}.le-rc-item.alvo-baixo{box-shadow:inset 0 -3px 0 #38bdf8}.le-sc-fe small{opacity:.7}
 .le-sc-paises{margin:6px 0 10px;padding:10px;border-radius:10px;background:rgba(56,189,248,.05);border:1px solid rgba(56,189,248,.18)}
 .le-sc-sempais{display:flex;flex-direction:column;gap:5px;max-height:320px;overflow:auto}.le-sc-sempais>div{display:grid;grid-template-columns:minmax(0,1fr) 220px auto;gap:6px;align-items:center}
 .le-sc-sempais span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.le-sc-sempais small{opacity:.7}
