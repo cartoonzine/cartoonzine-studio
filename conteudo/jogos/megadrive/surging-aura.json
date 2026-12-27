@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Surging%20Aura%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/506562eec14bdbe0089eb547e8431a97.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/c411fcc0b7f0f270042d924fc2e98bd7.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/6185e56c2cc78ba47a751d63d62b7488.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--surging-aura--capa-f2d807.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--surging-aura--banner-263e9e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--surging-aura--logo-814e50.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--surging-aura--previa-4d4db3.png",
   "descricao": "Em &quot;Surging Aura&quot;, você faz o papel do jovem príncipe Muu, filho do rei do país Pasfelda. Um dia, durante uma cerimônia importante, o reino é atacado por um exército de monstros. O mago real não tem escolha senão usar magia amaldiçoada. Como resultado, o poderoso demônio Rufid aparece e desafia o príncipe a lutar. Derrotado pelo demônio, o príncipe é salvo por uma força misteriosa e é teleportado para fora da cidade, para uma aldeia remota, onde sua aventura realmente começa. &quot;Surging Aura&quot; é um RPG japonês em estilo anime. Inimigos regulares são aleatórios e as batalhas são travadas a partir da visão em primeira pessoa. O combate é uma mistura entre estilos baseados em turnos e em tempo real, como nos jogos contemporâneos de Final Fantasy. Inimigos atacarão mesmo que você não realize nenhuma ação durante a batalha.",
   "ano": 1995,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Surging Aura (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1200,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "6feb9c01411bcfe0b3ef4b54003c70f0",
-  "_ssMd5_caixa3d": "13ed9c9327dc42f4ebc1c0f7e8951140"
+  "_ssMd5_caixa3d": "13ed9c9327dc42f4ebc1c0f7e8951140",
+  "_ssMd5_capa": "f2d807f6577f5860f27ee94882f330d3",
+  "_ssMd5_logo": "814e50f7fc71a91f468707309e86aa18",
+  "_ssMd5_previa": "4d4db3ee4f120a1a84a4cadc58521964",
+  "_ssMd5_banner": "263e9ea1cd7fa68393d27580f439613c"
 }

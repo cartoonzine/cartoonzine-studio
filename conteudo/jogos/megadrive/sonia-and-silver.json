@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Sonia%20and%20Silver%20(WR).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-the-hedgehog--capa-4dd44f.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/6ed8bf18b9e47690553f3f9e21a8db38.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/5cc339a149d6da8e14c4d682d8e5e3e4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog--capa-4940f2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog--banner-0f8116.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog--logo-589e2f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog--previa-52dbbb.png",
   "descricao": "Sonic the Hedgehog é o primeiro de muitos jogos estrelando o principal roedor da SEGA, Sonic. É um jogo de plataforma side scrolling com uma diferença: velocidade. Sonic corre através dos níveis com incrível velocidade, o permitindo atravessar loops e saltos com facilidade.\r\n\r\nO enredo do jogo é simples. O malvado Dr. Robotnik capturou muitos dos amigos animais de Sonic em South Island, e os prendeu dentro de robôs. Felizmente, Sonic pode libertar seus amigos destruindo os robôs com seu Spin Attack. Enquanto isso, o Dr. Robotnik está tentando controlar as toda-poderosas Chaos Emeralds. Sonic deve pegá-las antes dele nas fases especiais giratórias.",
   "ano": 1991,
   "generos": [
@@ -17,16 +18,19 @@
   "_romArquivo": "Sonia and Silver (WR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 5,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_capa": "4dd44fc010116d17c76bc512de699e87",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_capa": "4940f21365c6c599381c73f1f7cc04e3",
   "_ssMd5_cartucho": "095204b38e6caafe7f0c73e4d23937f5",
-  "_ssMd5_caixa3d": "1bbe6b309ae2169b926a47953ce3b82d"
+  "_ssMd5_caixa3d": "1bbe6b309ae2169b926a47953ce3b82d",
+  "_ssMd5_logo": "589e2f885cea7c8d00536607032b26bf",
+  "_ssMd5_banner": "0f8116035ac91e29eb6f54a3528272a1",
+  "_ssMd5_previa": "52dbbb96397b3b9445c853a70a470287"
 }

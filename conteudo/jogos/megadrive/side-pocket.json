@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Side%20Pocket%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Side%20Pocket%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--side-pocket--capa-ce44ee.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/81fa8ad16b19f8cd9091408b15570f14.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/ee7f18a35a02dc1e2e9ba29982dedbd3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--side-pocket--capa-6c7f9e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--side-pocket--banner-44ae39.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--side-pocket--logo-bd0ca1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--side-pocket--previa-214ac4.png",
   "descricao": "O objetivo principal é atravessar diferentes cidades dos EUA e alcançar as pontuações predeterminadas para seguir em frente. Mas lembre-se: você terá apenas 16 bolas e cada erro pode ser letal! O jogo também vem com modos para 2 jogadores com duas variantes: 2P Pocket Game (o modo tradicional) e 2P 9-Ball Game, onde a premissa é afundar 9 bolas antes que o outro jogador as faça primeiro. Se preferir, teste seu alvo no Trick Game ou até mesmo ouça sua música favorita no Jukebox. Após cada etapa concluída (e alguma sorte), uma fase de bônus aparecerá, assim como a chance de ganhar bolas extras. Você só precisará de um bom alvo no bloco de tacos!",
   "ano": 1992,
   "generos": [
@@ -21,16 +22,33 @@
   "_romArquivo": "Side Pocket (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 522,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "ce44eec78f16e7e26d163a2eb4fb6d38",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "6c7f9edb471b89e00a5752a53eee1de6",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "617a40d22cbdee133cbc78491bca21e2",
-  "_ssMd5_caixa3d": "73503e84d82dfaea248ff1013704b6e1"
+  "_ssMd5_caixa3d": "73503e84d82dfaea248ff1013704b6e1",
+  "_ssMd5_logo": "bd0ca1a439294bd0971fd72e85ef5c18",
+  "_ssMd5_banner": "44ae39a08e59a77f9f0eb97517b10627",
+  "_ssMd5_previa": "214ac4d80b13cb7b34a0b70161e6b404",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--side-pocket--cartucho-jp-21b95c.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--side-pocket--cartucho-us-1a21ac.png"
+  },
+  "_ssMd5_cartucho_jp": "21b95c1309d01ae51e7f9c2261d348c1",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,jp,us",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--side-pocket--caixa3d-jp-e3928a.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--side-pocket--caixa3d-us-eab8ec.png"
+  },
+  "_ssMd5_caixa3d_jp": "e3928a4bd223b8ce8b7755592088b570",
+  "_ssMd5_cartucho_us": "1a21ac840a79e5701ce3de665daf4de9",
+  "_ssMd5_caixa3d_us": "eab8ece26d62003a65cea73deae394c6"
 }

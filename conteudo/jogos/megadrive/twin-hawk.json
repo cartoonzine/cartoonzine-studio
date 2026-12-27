@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Twin%20Hawk%20(JP%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/804f3ce74ef2f047184a1ee9cf7c85fb.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/1506c055e487079a81c6c7407c0fdc76.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/6a1b7b799de3b005babc07cf7f4e5a4f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--twin-hawk--capa-09c11f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--twin-hawk--banner-11f8ed.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--twin-hawk--logo-764d4c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--twin-hawk--previa-04d878.png",
   "descricao": "Lançado exclusivamente nos mercados japonês e europeu, Twin Hawk iniciou sua trajetória nos arcades em 1989 e ganhou uma conversão para Mega Drive no ano seguinte. A história coloca você em uma missão dramática junto à sua equipe de elite pela soberania de seu país. A ação de jogo acontece em progressão vertical por quatro grandes fases. Você poderá atirar com tiros normais e conseguirá recolher três tipos de power-ups durante o percurso. O botão B chama a sua equipe para um ataque em conjunto ou para lançar uma poderosa bomba, você decide.",
   "ano": 1990,
   "generos": [
@@ -19,15 +20,19 @@
   "_romArquivo": "Twin Hawk (JP - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 474,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "8f3252e126d6b83e45f7b88190abf28e",
-  "_ssMd5_caixa3d": "09b0a002bbdaa068ecd94e16f70e189f"
+  "_ssMd5_caixa3d": "09b0a002bbdaa068ecd94e16f70e189f",
+  "_ssMd5_logo": "764d4c14f9928ab3d0f69f09cba1ec13",
+  "_ssMd5_capa": "09c11fe7bc4c2617e4acde1c51e236cd",
+  "_ssMd5_previa": "04d8783c3d756ee1996d39dae37a53c3",
+  "_ssMd5_banner": "11f8edd3de26fb0fc99c9942a50e195a"
 }

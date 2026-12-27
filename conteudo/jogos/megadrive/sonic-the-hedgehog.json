@@ -6,9 +6,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%20(US%20-%20EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%20(WR)%20(Sonic%20-%20Mega%20Collection).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-the-hedgehog--capa-4dd44f.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/9fe06b33ea459f011178ef3156ff09c7.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/47c95199b010148056eda6ac6f961c63.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog--capa-e95d63.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog--banner-0f8116.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog--logo-0c50ff.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog--previa-e5e8dd.png",
   "descricao": "Sonic the Hedgehog é o primeiro de muitos jogos estrelando o principal roedor da SEGA, Sonic. É um jogo de plataforma side scrolling com uma diferença: velocidade. Sonic corre através dos níveis com incrível velocidade, o permitindo atravessar loops e saltos com facilidade.\r\n\r\nO enredo do jogo é simples. O malvado Dr. Robotnik capturou muitos dos amigos animais de Sonic em South Island, e os prendeu dentro de robôs. Felizmente, Sonic pode libertar seus amigos destruindo os robôs com seu Spin Attack. Enquanto isso, o Dr. Robotnik está tentando controlar as toda-poderosas Chaos Emeralds. Sonic deve pegá-las antes dele nas fases especiais giratórias.",
   "ano": 1991,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Sonic - The Hedgehog (JP - EU - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 5,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "4dd44fc010116d17c76bc512de699e87",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "e95d63dfab4782faefaeb6bd9f4de0c8",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "7fddcf14fa57d7d95dd7e86165932e49",
-  "_ssMd5_caixa3d": "6785aca69f3e8d9ffe0cd6c0ad70b31d"
+  "_ssMd5_caixa3d": "6785aca69f3e8d9ffe0cd6c0ad70b31d",
+  "_ssMd5_logo": "0c50fffcd9edc7dbeca47e38d340f7e4",
+  "_ssMd5_banner": "0f8116035ac91e29eb6f54a3528272a1",
+  "_ssMd5_previa": "e5e8dd641c316bef86d615acabe92573",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "jp,us",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog--caixa3d-us-5105f3.png"
+  },
+  "_ssMd5_caixa3d_us": "5105f372078346f6dcef6ef26c3f1ad8",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog--cartucho-us-19847d.png"
+  },
+  "_ssMd5_cartucho_us": "19847dd1b62d98ede20ed48bc4f3a340"
 }

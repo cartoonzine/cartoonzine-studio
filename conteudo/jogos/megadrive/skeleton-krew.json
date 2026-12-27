@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Skeleton%20Krew%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Skeleton%20Krew%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--skeleton-krew--capa-cb77c2.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/0e9e7edad8cdcbd20502f0a7ce78dadb.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--skeleton-krew--capa-c85ee2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--skeleton-krew--banner-8f2901.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--skeleton-krew--logo-59dfec.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--skeleton-krew--previa-b99993.png",
   "descricao": "Você quer ser o portador de uma arma com munição suficiente para acabar com uma cidade?nnVocê quer desbravar violentas zonas secretas com armadilhas fatais. Invadir edificios obscuros e enfrentar esquizofrênicos chefes no final de cada fase?nnVocê quer percorrer seis fases de um tridimensional descontrole. Vestindo um exo-esqueleto neutralizador de artilharia pesada e tremendamente avançado.\nPara isso você terá que se unir a Spine, Joint e Rib, também conhecidos como Skeleton Krew na sua primeira e espetacular aventura.",
   "ano": 1995,
   "generos": [
@@ -14,19 +16,33 @@
   "versao": "Europa",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Skeleton Krew (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 398,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "cb77c2b9e0d7712947eabbe0d9a8590c",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "c85ee2cc7843e4431a4e5eb317ea51ca",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "f741de133de9a052b67f6ed8b493efdc",
-  "_ssMd5_caixa3d": "dbe4310ccd81b3afd27aa49a0322dd3f"
+  "_ssMd5_caixa3d": "dbe4310ccd81b3afd27aa49a0322dd3f",
+  "_ssMd5_logo": "59dfece0f121e6aaae058ad328120ffb",
+  "_ssMd5_banner": "8f2901d4bad6fb3965449f8a30dc5e06",
+  "_ssMd5_previa": "b99993741e6028c3a7fba469498d0231",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--skeleton-krew--caixa3d-us-126bc8.png"
+  },
+  "_ssMd5_caixa3d_us": "126bc84f9e83154b90674e0ad2eb42c8",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--skeleton-krew--cartucho-us-9e6885.png"
+  },
+  "_ssMd5_cartucho_us": "9e68856870efb0bde8f595fc66857d98"
 }

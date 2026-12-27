@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Task%20Force%20Harrier%20EX%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Task%20Force%20Harrier%20EX%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--task-force-harrier-ex--capa-0c1c16.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/34a699c964a740fca3e768f3c9ceb5ef.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--task-force-harrier-ex--capa-ff7f95.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--task-force-harrier-ex--banner-a3f772.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--task-force-harrier-ex--logo-cb26b0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--task-force-harrier-ex--previa-ab4ae3.png",
   "descricao": "Um poderoso grupo terrorista resolve simplesmente dominar o nosso mundo. Sem muitas alternativas, a ONU convoca você, um notável piloto de caça, para deter os terroristas a todo custo. Os tiranos conseguiram desenvolver uma poderosa bomba para destruir cidades pelo mundo, o TU-190, tornando assim o trabalho de Falcon ainda mais importante. O jogador precisa atravessar oito fases pegando diversos power-ups pelo caminho para incrementar seus tiros. Você poderá atirar bombas para maior destruição e precisará de muita habilidade para se safar da artilharia inimiga.",
   "ano": 1991,
   "generos": [
@@ -15,19 +17,33 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Task Force Harrier EX (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 689,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "0c1c161b1aee4822e3f186a88b3f5454",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "ff7f95163eb8fa98661f1ce3b887dd4e",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "cf0a57129071bee43432aad93cee873d",
-  "_ssMd5_caixa3d": "865a8ca86fc3d1ba01898d7c2e4f6546"
+  "_ssMd5_caixa3d": "865a8ca86fc3d1ba01898d7c2e4f6546",
+  "_ssMd5_logo": "cb26b066ce8e2f4dfee99a18f8c62da0",
+  "_ssMd5_banner": "a3f7726ba091cbc1d8a693109cc2cbf8",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--task-force-harrier-ex--cartucho-us-a9e8d3.png"
+  },
+  "_ssMd5_cartucho_us": "a9e8d33ff91a2a52e5e5974e48317779",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--task-force-harrier-ex--caixa3d-us-cbf0be.png"
+  },
+  "_ssMd5_caixa3d_us": "cbf0becd20083414c54b00de8dc75c15",
+  "_ssMd5_previa": "ab4ae360674ce4cc0e5c65ba6da05c35"
 }

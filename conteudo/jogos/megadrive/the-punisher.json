@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Punisher%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Punisher%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-punisher--capa-3aae77.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/a13dc47c4b83187f1e645a65c936b837.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/51664f0519dc74d4ceb12b79d1d66442.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-punisher--capa-40825b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-punisher--banner-0be1e5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-punisher--logo-cc7403.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-punisher--previa-eb450e.png",
   "descricao": "Junte-se à cruzada de Frank Castle por justiça e vingança neste port do arcade beat 'em up. Baseado nos quadrinhos da Marvel de mesmo nome, você joga como o vigilante de sangue frio ou seu amigo Nick Fury (da SHIELD) com sua missão de romper as muitas contravenções e pontos usados por criminosos do submundo para enfraquecer o império criminoso do Kingpin e finalmente o próprio homem, trazendo a paz para Nova York. O jogo é como um beat 'em-scrolling lateral padrão com o objetivo de limpar todos os estágios dos inimigos, atacando-os com seu arsenal de golpes ou qualquer outra arma que você possa encontrar. Apresenta jogabilidade única e cooperativa para 2 jogadores.",
   "ano": 1994,
   "generos": [
@@ -19,19 +20,19 @@
   "_romArquivo": "The Punisher (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 288,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssMd5_capa": "3aae77cb287020bcbc6925ab87d68fe1",
-  "_ssCartEm": "2026-12-11",
+  "_ssMd5_capa": "40825bd59c22e64a986d78bd24874249",
+  "_ssCartEm": "2026-12-27",
   "_ssMd5_cartucho": "007e1ccce8355a600e087cb7af4b4527",
-  "_ssCartsEm": "2026-12-11",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "eu,us",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_caixa3d": "8f662b355634c6bdc8cd1d05a2561cdf",
   "_cartuchos": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-punisher--cartucho-us-e3c280.png"
@@ -40,5 +41,8 @@
   "_caixas3d": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-punisher--caixa3d-us-64df55.png"
   },
-  "_ssMd5_caixa3d_us": "64df556b6dabb40a9e7652ec4ce06f63"
+  "_ssMd5_caixa3d_us": "64df556b6dabb40a9e7652ec4ce06f63",
+  "_ssMd5_logo": "cc740370c68f992825b904286aae08ec",
+  "_ssMd5_banner": "0be1e5b4fad7d378ad2dfce3c3339f26",
+  "_ssMd5_previa": "eb450ebe358366d833dcb53f42acc804"
 }

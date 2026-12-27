@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spider-Man%20X-Men%20-%20Arcades%20Revenge%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spider-Man%20X-Men%20-%20Arcades%20Revenge%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--spider-man-e-x-men-arcade-s-revenge--capa-1f7958.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/03c9565f4e1fb79af34ca742ac3e1db2.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/05d4d1064a3f35425953bef00657d133.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spider-man-e-x-men-arcade-s-revenge--capa-7b66aa.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spider-man-e-x-men-arcade-s-revenge--banner-2e4c66.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spider-man-e-x-men-arcade-s-revenge--logo-de68c3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spider-man-e-x-men-arcade-s-revenge--previa-2c2eec.png",
   "descricao": "O Homem-Aranha e os membros do X-Men se uniram neste jogo de ação para lutar contra Arcade, que construiu um parque de diversões gigante com o único propósito de capturar e destruir os super-heróis. Você joga primeiro como Homem-Aranha, que vê os X-Men sendo sequestrados pelo Arcade e os segue. Depois de entrar no parque do Arcade, você pode optar por jogar como Homem-Aranha, Ciclope, Tempestade, Gambit ou Wolverine, cada um dos quais está preso em uma parte diferente do labirinto de armadilhas mortais de Arcade. Você deve libertar todos os cinco em segurança, usando suas diferentes habilidades enquanto derrota bandidos e chefes ao longo do caminho.",
   "ano": 1993,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "Spider-Man X-Men - Arcades Revenge (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 207,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "1f79588b449b2dbcb8fb30d6fcd0656f",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "7b66aaece898a279990d11c068c8cb99",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "18f2def704ecdadba33bf4efdf3216f8",
-  "_ssMd5_caixa3d": "4bdb5fbad4b1f731cc2276f5e7d285e7"
+  "_ssMd5_caixa3d": "4bdb5fbad4b1f731cc2276f5e7d285e7",
+  "_ssMd5_logo": "de68c30abc56781f42e36f00365a13a3",
+  "_ssMd5_banner": "2e4c66b1dab075779375053f7bbe5345",
+  "_ssMd5_previa": "2c2eecc327791a8b81cc298c3d42cf66",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spider-man-e-x-men-arcade-s-revenge--cartucho-us-117630.png"
+  },
+  "_ssMd5_cartucho_us": "117630c6464c3056fd1af4f62dc248bd",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spider-man-e-x-men-arcade-s-revenge--caixa3d-us-02e8b3.png"
+  },
+  "_ssMd5_caixa3d_us": "02e8b3cc58430a2d58e0742c6a472037"
 }

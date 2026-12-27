@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Eraser%20(JP)%20(SegaNet).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/227bf180c11a736e50cf8cde600b4176.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/c54c06a5015e5b3670281eb32711221b.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/d645959cbc0d365520b54320c4266be1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-eraser--capa-154913.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-eraser--banner-b127d4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-eraser--logo-4a166c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-eraser--previa-7c7e9e.png",
   "descricao": "Sonic Eraser é um jogo de quebra-cabeça muito semelhante a Columns que apresenta o mascote da Sega Sonic the Hedgehog. Peças em arranjos diferentes caem em um poço; Se duas ou mais peças correspondentes tocam, elas desaparecem e as peças acima caem para tomar seu lugar. Existem quatro modos de jogo para um jogador:\r\n\r\nRound: Cada fase começa com peças já no poço. Existem várias peças verdes, que devem ser destruídas para terminar a fase.\r\n\r\nNormal: Um modo interminável padrão no qual a velocidade do jogo aumenta continuamente conforme as combinações são feitas.\r\n\r\nDoubt: Não aparecerão blocos de cor branca nas formações de queda, mas muitas vezes um bloco aleatório na formação mudará para um bloco branco depois que ele for colocado.\r\n\r\nBlock: Semelhante ao modo Normal, mas os blocos não cairão da formação até que uma combinação seja feita, permitindo combos impressionantes.\r\n\r\nEstes modos podem ser jogados em um ou dois jogadores simultâneos em campos separados. Há também um modo versus para um ou dois jogadores, em que a criação de uma combinação de três ou mais atacará o jogador adversário, o que faz com que ele perca o controle de suas peças por um curto período de tempo.",
   "ano": 1991,
   "generos": [
@@ -18,14 +19,18 @@
   "_romArquivo": "Sonic - Eraser (JP) (SegaNet).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 291,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "670af674c77518b6e0a5943c5bee80c7"
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "670af674c77518b6e0a5943c5bee80c7",
+  "_ssMd5_logo": "4a166ca53f960d76b1fa5a4529fcbec4",
+  "_ssMd5_capa": "1549135c985c14ed14839b693b63e04b",
+  "_ssMd5_banner": "b127d4c5d4c51cc2e9565334c95513a1",
+  "_ssMd5_previa": "7c7e9ef24c337da13e9db6fca66e69ab"
 }

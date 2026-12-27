@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Top%20Pro%20Golf%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/cb1db4f757a347b89d35a325ed682d63.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--top-pro-golf--capa-0b28a6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--top-pro-golf--banner-9f5620.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--top-pro-golf--logo-1c2ed5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--top-pro-golf--previa-507ff4.png",
   "descricao": "Lançado exclusivamente no mercado japonês, Top Pro Golf coloca o jogador nos campos de golfe ao redor do Japão para disputar diversos torneios e campeonatos. São quatro modos de jogo: Stroke, Match, Handy e Tournament, sendo possível salvar seu progresso com passwords. São 15 jogadores à disposição para disputar as partidas. Você consegue escolher a profundidade dos lançamentos e precisará ficar atento à barra de energia para não &quot;espirrar o taco&quot; e lançar a bolinha num banco de areia.",
   "ano": 1992,
   "generos": [
@@ -13,18 +16,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Top Pro Golf (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1211,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "e56d5a35960a13cf07c06b1aa1d5ea29",
-  "_ssMd5_caixa3d": "9f67b78f622ac87c77c3e3bf47aebd7c"
+  "_ssMd5_caixa3d": "9f67b78f622ac87c77c3e3bf47aebd7c",
+  "_ssMd5_capa": "0b28a6038a9454141555177e0d3dc75c",
+  "_ssMd5_logo": "1c2ed557a9e919033b9b5f0b35ce6132",
+  "_ssMd5_banner": "9f562057004e0884e9b4c10838e89d23",
+  "_ssMd5_previa": "507ff40ca33e3d899264dd531ab9ec83"
 }

@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sparkster%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sparkster%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sparkster--capa-556be0.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/31429ccef08e1dfc4839ba23a3d2443a.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/396f686cd84859fa94f9279f7e58236c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sparkster--capa-343c6f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sparkster--banner-778059.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sparkster--logo-f1bce0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sparkster--previa-e6f8ba.png",
   "descricao": "O rei Gedol e seus asseclas trouxeram perigo e destruição ao mundo de Sparkster. Nosso herói, munido de seu jetpack, precisará encarar o desafio em oito fases de tirar o fôlego. Os lagartos não darão sossego ao nosso herói, que nessa aventura ainda precisará coletar seis espadas douradas durante as fases para aumentar significativamente seus poderes e, assim, acessar o verdadeiro final da aventura.",
   "ano": 1994,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "Sparkster (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 219,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "556be0fd0ec3bc6fc21520f2eeaf7fbb",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "343c6ff56c46068ddbc542a9c7cc6d24",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "b17493732be522425b877cf093ab65f0",
-  "_ssMd5_caixa3d": "f982a3150b15a939b05636503fea0484"
+  "_ssMd5_caixa3d": "f982a3150b15a939b05636503fea0484",
+  "_ssMd5_logo": "f1bce06a85b1ecdc4d45984e2132ac46",
+  "_ssMd5_banner": "778059567a8948c8ecf14148dcd491cb",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_ssMd5_previa": "e6f8ba8e18651b39d0477afc9ba60676",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sparkster--cartucho-us-5295c8.png"
+  },
+  "_ssMd5_cartucho_us": "5295c83cae4252d3d030fc8d5d144daa",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sparkster--caixa3d-us-d58e41.png"
+  },
+  "_ssMd5_caixa3d_us": "d58e41a06e4cacfed1474858e2112402"
 }

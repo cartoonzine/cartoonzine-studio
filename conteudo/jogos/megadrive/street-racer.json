@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Street%20Racer%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/56e35bb7fdbbc6570acb607ad4ab4be0.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--street-racer--capa-dade28.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--street-racer--banner-d1f35e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--street-racer--logo-edccdb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--street-racer--previa-ae8dc1.png",
   "descricao": "É rápido. É violento. É divertido. É Street Racer.\r\n\r\nPrepare-se para participar de uma corrida como você jamais viu, enfrentando até 4 corredores ao mesmo tempo.\r\n\r\nEncare circuitos malucos tentando superar os mais diferentes adversários: um lutador de sumô, uma linda gatinha surfista, um playboy num carro envenenado e muitos outros. Neste desafio das ruas, ás vezes, vale mais a pena acertar a cabeça do seu concorrente do que pisar fundo no acelerador.",
   "ano": 1995,
   "generos": [
@@ -12,18 +15,23 @@
   "versao": "Europa",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "Street Racer (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 166,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
   "_ssMd5_cartucho": "88ff97c9aa70ef8581d57eee970fe039",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "f47b177ba69b374343cf0426ed3acd7b"
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "f47b177ba69b374343cf0426ed3acd7b",
+  "_ssMd5_logo": "edccdb14949628fba13753a590415614",
+  "_ssMd5_capa": "dade284cf16e11adf6c946a204b1ff15",
+  "_ssMd5_banner": "d1f35eb0d8f756bf3cd862140e5ce1cd",
+  "_ssMd5_previa": "ae8dc13f0dffb331f7b3371e65b5b7d7"
 }

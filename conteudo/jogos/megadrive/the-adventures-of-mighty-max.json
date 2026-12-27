@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Adventures%20of%20Mighty%20Max%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Adventures%20of%20Mighty%20Max%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-mighty-max--capa-78dec0.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/b08289b350517a29da27635624b95811.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--the-adventures-of-mighty-max--capa-2a4c71.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--the-adventures-of-mighty-max--banner-267208.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--the-adventures-of-mighty-max--logo-702c05.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--the-adventures-of-mighty-max--previa-42f4e4.png",
   "descricao": "Baseado na série animada, você controla o jovem Mighty Max, que possui um boné mágico e consegue viajar para diferentes dimensões. O vilão SkullMaster espalhou pedaços de uma poderosa arma e você precisará viajar por 50 diferentes mundos para salvar o nosso planeta da destruição. A jogabilidade envolve atravessar as fases com progressão lateral e atirar nos inimigos com seu canhão de bolinhas de tênis. Inimigos virão em seu encalço, mas você poderá lançá-los para longe junto a outros objetos pelo cenário desta divertida aventura.",
   "ano": 1994,
   "generos": [
@@ -18,16 +20,29 @@
   "_romArquivo": "The Adventures of Mighty Max (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 303,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "78dec09e69d11f79bfe910bbb586b3af",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "2a4c71742e5b8e1c0b379fdcbbab58a0",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "72e9b15fbf0ce5b6e5aae3926762bd3d",
-  "_ssMd5_caixa3d": "2e0ffcb3252cd9d21d07493e2ad86b44"
+  "_ssMd5_caixa3d": "2e0ffcb3252cd9d21d07493e2ad86b44",
+  "_ssMd5_logo": "702c0560add69f4b32d84265824b692a",
+  "_ssMd5_banner": "267208a85158ad7aedf58b86550cb970",
+  "_ssMd5_previa": "42f4e4c9dfef9a150dd61232bf576695",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-mighty-max--cartucho-us-bd3f0c.png"
+  },
+  "_ssMd5_cartucho_us": "bd3f0cd6b2a8db25d24ab89d1f5a0811",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-mighty-max--caixa3d-us-4c168e.png"
+  },
+  "_ssMd5_caixa3d_us": "4c168e819a0fd358e8dc601c0217e8d9"
 }

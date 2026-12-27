@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Slap%20Fight%20MD%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f759b1b9838c3a0359d5f1dfa4dcf8f6.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/9286a9932d06fe579abb5e11492f09d9.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/2690fbd4e01dc1610db7c23ca1fee1b8.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--slap-fight-md--capa-cc8379.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--slap-fight-md--banner-9be2d1.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--slap-fight-md--logo-c183f6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--slap-fight-md--previa-3dfc7a.png",
   "descricao": "Slap Fight foi lançado nos arcades em 1986 e a Tengen decidiu lançar uma versão melhorada para o Mega Drive, exclusivamente no território japonês. Nessa versão, novas fases foram adicionadas, assim como power-ups na ação de jogo. Slap Fight MD traz gráficos atualizados e uma trilha sonora para lá de especial composta pelo mago Yuzo Koshiro. O jogo oferece ainda a possibilidade de jogar a versão original de arcade.",
   "ano": 1993,
   "generos": [
@@ -19,15 +20,19 @@
   "_romArquivo": "Slap Fight MD (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1177,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "a4eb1841388c70733048734c399e02b8",
-  "_ssMd5_caixa3d": "4eb6c672a0691d89294c6be83c2bfb18"
+  "_ssMd5_caixa3d": "4eb6c672a0691d89294c6be83c2bfb18",
+  "_ssMd5_capa": "cc8379c9e1ad1ae44cbf3ed6d689a6e0",
+  "_ssMd5_logo": "c183f6580053054da3c62f0df508673d",
+  "_ssMd5_banner": "9be2d1ffbba8f5e9944e952492e75544",
+  "_ssMd5_previa": "3dfc7a1a3c989b76376f99d77d2c2a25"
 }

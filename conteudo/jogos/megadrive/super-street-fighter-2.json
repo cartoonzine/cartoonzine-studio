@@ -6,9 +6,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Street%20Fighter%202%20(US)%20(Virtual%20Console).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Street%20Fighter%202%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-street-fighter-ii--capa-1a2f91.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/2cb8f89f760e8f5ce2b5a5a591fa3e9a.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/a5e308070bd6dd3cc56283f2313522de.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-street-fighter-ii--capa-fe696b.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-street-fighter-ii--banner-6f17ae.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-street-fighter-ii--logo-8f4f9b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-street-fighter-ii--previa-b08500.png",
   "descricao": "Durante anos os doze maiores lutadores do mundo se enfrentaram. E tornaram-se os grandes mestres. Mas chegou a hora do novo desafio. Quatro lutadores surgiram com muitas promessas, habilidades e uma certeza: podem destruir Bison! Mas será que eles são capazes de enfrentar os famosos Street Fighters e seus novos golpes?\n\n4 personagens inéditos: Cammy, Dee Jay, T. Hawk e Fei Long. Golpes ainda melhores para os fantásticos Street Fighters originais. Mais opções de modos de batalha: Group Battle, Tournament Battle e o desafio contra o relógio no Time Challenge. Cenários com gráficos incríveis!",
   "ano": 1994,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Super Street Fighter 2 (EU) (Virtual Console).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 80,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_capa": "1a2f918e404a6e14d28543b5f1b408f1",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_capa": "fe696b7d51fff7bc1587cc537b179507",
   "_ssMd5_cartucho": "afad69607c40e1889f7a41be1cfadd8a",
-  "_ssMd5_caixa3d": "65ea1f62c292d876499084a8d65059e3"
+  "_ssMd5_caixa3d": "65ea1f62c292d876499084a8d65059e3",
+  "_ssMd5_logo": "8f4f9bb0a9ef6735df0b797bf09fe0f1",
+  "_ssMd5_banner": "6f17ae8d3ff202168194998dc6c0f149",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-street-fighter-ii--cartucho-us-1b3a13.png"
+  },
+  "_ssMd5_cartucho_us": "1b3a13ac2f37bd2daa31bf12ee0991fd",
+  "_ssMd5_previa": "b08500db5307073a7c7d7de8edc468ca",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-street-fighter-ii--caixa3d-us-73c569.png"
+  },
+  "_ssMd5_caixa3d_us": "73c5693a319218f9ca48fd1d90907c04"
 }

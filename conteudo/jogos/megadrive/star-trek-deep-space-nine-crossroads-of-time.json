@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Star%20Trek%20-%20Deep%20Space%20Nine%20-%20Crossroads%20of%20Time%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Star%20Trek%20-%20Deep%20Space%20Nine%20-%20Crossroads%20of%20Time%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--star-trek-deep-space-nine-crossroads-of-time--capa-149515.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/485c9dd9f966911391e65c4f24f46abe.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/a43b9aceb2eaf35bc652bb388f71b48e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--star-trek-deep-space-nine-crossroads-of-time--capa-0be04a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--star-trek-deep-space-nine-crossroads-of-time--banner-dd62a7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--star-trek-deep-space-nine-crossroads-of-time--logo-50c44e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--star-trek-deep-space-nine-crossroads-of-time--previa-825b70.png",
   "descricao": "Junte-se à tripulação da mais famosa nave espacial da galáxia. Uma grande aventura lhe espera enquanto você ajuda o Comandante Sisko a resolver uma série de mistérios a bordo da Estação Espacial &quot;Deep Space Nine&quot;.\r\nVocê se sentirá dentro de um envolvente episódio da série. Boa sorte, humano!\r\n\r\n- Colete informações e converse com todos os tripulantes para solucionar a trama.\r\n- Todo o elenco da nova geração de Jornada nas Estrelas está presente: Benjamin Sisko, Major Kira, Doutor Julian e o chefe da segurança, Odo.\r\n- Todos os cenários foram detalhados meticulosamente para recriar a aparência da estação espacial.",
   "ano": 1995,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "Star Trek - Deep Space Nine - Crossroads of Time (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 546,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "14951536b3261b2df9fe594c2a343444",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "0be04a566643a8a38f45dea311ee45e8",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "87b35465db34cf098f0b44f01a2bed04",
-  "_ssMd5_caixa3d": "64518e5eaf00e2d95bd854d493c1d0b5"
+  "_ssMd5_caixa3d": "64518e5eaf00e2d95bd854d493c1d0b5",
+  "_ssMd5_logo": "50c44e06b6ef6330c63b79fb77fb80f1",
+  "_ssMd5_previa": "825b70090b8c9216be26125aa8a1fc67",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--star-trek-deep-space-nine-crossroads-of-time--cartucho-us-d9490a.png"
+  },
+  "_ssMd5_cartucho_us": "d9490a81f4f9a5c725cddc68a07e6e44",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--star-trek-deep-space-nine-crossroads-of-time--caixa3d-us-92668c.png"
+  },
+  "_ssMd5_caixa3d_us": "92668c85e78c796f83c228dfd2ba0ad1",
+  "_ssMd5_banner": "dd62a72398b3bf08bbb4e29f3b78743f"
 }

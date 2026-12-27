@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20NewZealand%20Story%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--newzealand-story-the--capa-225dc1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--newzealand-story-the--banner-85a37c.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--newzealand-story-the--logo-8223a4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--newzealand-story-the--previa-c4b83d.png",
   "descricao": "Você é um simpático quiuí, uma ave proveniente da Oceania. Por não conseguirem voar, uma grande ninhada dessas aves acabou sendo sequestrada por uma morsa má. Uma das avezinhas consegue escapar e será a responsável por atravessar as fases em busca de seus amiguinhos. O jogo acontece no melhor estilo plataforma e você poderá atirar flechas e precisará se preocupar em não ser atingido de nenhuma forma. Você poderá recolher frutas e usar os balões que os inimigos deixam para se locomover durante as fases. A missão será resgatar um quiuí preso a cada fase.",
   "ano": 1990,
   "generos": [
@@ -11,18 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "The NewZealand Story (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 520,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "8645b6038bd0f6c8dca3f3664ddca50c",
-  "_ssMd5_caixa3d": "e38b51ba39d899f431019e8992864ce8"
+  "_ssMd5_caixa3d": "e38b51ba39d899f431019e8992864ce8",
+  "_ssMd5_capa": "225dc1656346f01d906a34ca9f58cf66",
+  "_ssMd5_logo": "8223a40bdc2c1423897dbd26068861ff",
+  "_ssMd5_previa": "c4b83dc75376b049a29e8965f34a0c53",
+  "_ssMd5_banner": "85a37c82c320ead4e98eb7adfc7a449d"
 }

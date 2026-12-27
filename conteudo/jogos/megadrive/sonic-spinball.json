@@ -7,9 +7,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Spinball%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Spinball%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-the-hedgehog-spinball--capa-766b49.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/11baf1bde36bd1eb159631fb99d25d4b.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/4855678ca8b08b092ab353309336db8a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-spinball--capa-88102e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-spinball--banner-d40cd0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-spinball--logo-6a6bc6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-spinball--previa-6ff5ba.png",
   "descricao": "O maior astro dos video games está de volta! E o culpado, como sempre, é o terrível Dr. Robotnik. Desta vez ele passou dos limites, transformou uma ilha vulcânica em uma fábrica de robôs, aprisionando milhares de animais! Você conhece este porco-espinho... isto não vai ficar assim!\r\n\r\nA ilha é protegida pelo Pinball Defense System, um sistema de segurança no qual os visitantes são recebidos (e expulsos) de uma maneira nada gentil: dentro de máquinas de fliperama! Nosso herói supersônico vai encarar 5 fases da mais maluca aventura, atravessando cavernas perigosas, piscinas tóxicas e passando por verdadeiros rios de lava!\r\n\r\nSonic está impossível! Correndo para as alturas, e até mesmo voando, ele está disposto a encontrar as Esmeraldas Caóticas e acabar com os planoss do vilão gordinho. Você precisa ajudá-lo, desta vez ele ainda terá a companhia, nada agradável, dos terríveis Roboheads, Krondors e Buzz Bombers! Prepare-se, quando Sonic está ao seu lado a diversão é garantida!",
   "ano": 1993,
   "generos": [
@@ -22,16 +23,33 @@
   "_romArquivo": "Sonic - Spinball (EU) (Mega Drive Mini).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 115,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "766b49f04a7b4c4991cd7e7fa9c8a8dc",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "88102e00b02995170dbf9396338b0d2a",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_caixa3d": "c8de5085ea4e44b57a377a2e0bb23cb5",
-  "_ssMd5_cartucho": "e7f5c21c0aacba30e8e5e7eb5b70c329"
+  "_ssMd5_cartucho": "e7f5c21c0aacba30e8e5e7eb5b70c329",
+  "_ssMd5_logo": "6a6bc64a253f6df5858fc1beebd0a722",
+  "_ssMd5_banner": "d40cd0ba3711235351ff21f8f6712360",
+  "_ssMd5_previa": "6ff5ba804785b7ecbdb0bd73a1764fff",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,jp,us",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-spinball--cartucho-jp-71db66.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-spinball--cartucho-us-95daca.png"
+  },
+  "_ssMd5_cartucho_jp": "71db66e22046ce71c2b24f76a1448bba",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-spinball--caixa3d-jp-d2c47a.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-spinball--caixa3d-us-689dcc.png"
+  },
+  "_ssMd5_caixa3d_jp": "d2c47a0f26d1c1b804103a0c00b9ecd0",
+  "_ssMd5_cartucho_us": "95dacad34700ae7b5f137ed229903bf4",
+  "_ssMd5_caixa3d_us": "689dcc81b418c7d6e40a478a7b69fe49"
 }

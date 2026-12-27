@@ -3,7 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/You%20Shall%20Not%20Steal%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/55465909b2ce6e26a1b604758aef5793.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--you-shall-not-steal--capa-c5b798.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--you-shall-not-steal--logo-74846a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--you-shall-not-steal--previa-d182bf.png",
   "descricao": "The game opens with two unlucky thieves escaping the police before crashing into a truck — and when one of them wakes up, he finds himself trapped in a nightmarish mansion filled with monsters and dark secrets.",
   "ano": 2023,
   "generos": [
@@ -14,14 +16,17 @@
   "_romArquivo": "You Shall Not Steal (WR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 540932,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
-  "_ssMd5_caixa3d": "651a9a6481ce12b1091281dedcd16da6"
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssVideoEm": "2026-12-27",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "651a9a6481ce12b1091281dedcd16da6",
+  "_ssMd5_capa": "c5b79897048d9a7be9e9677433abc1fe",
+  "_ssMd5_logo": "74846a6f8bd6e5efe49ed2a3738bea5c",
+  "_ssMd5_previa": "d182bf97092ce636d318be9fd4fb4cb0"
 }

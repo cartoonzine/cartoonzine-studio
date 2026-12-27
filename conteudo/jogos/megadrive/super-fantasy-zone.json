@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Fantasy%20Zone%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Fantasy%20Zone%20(US)%20(Genesis%20Mini).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/c17d1a8aab6b9358083bc3c4bec3f778.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/0bfad113286cf6b1bc6dedbdbfc7e5ef.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/7af451c5ca299fcf0d689e9c7f102742.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--super-fantasy-zone--capa-894542.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--super-fantasy-zone--banner-376f11.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--super-fantasy-zone--logo-456a87.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--super-fantasy-zone--previa-7207e9.png",
   "descricao": "Fantasy Zone está novamente cercada pelos aliados de Dark Menon (o inimigo das versões anteriores) e cabe a você juntar forças a Opa-Opa para livrar esse mundo do mal. O jogador precisará encarar oito fases cuja jogabilidade envolve progredir lateralmente pelas fases cilíndricas até encontrar o chefão do local. O botão B dispara tiros, o botão C lança bombas e o botão A dispara tiros especiais, caso o jogador os compre nas lojinhas. Basta acertar os balões para ter acesso a elas e de quebra conseguir melhorar sua nave nas batalhas.",
   "ano": 1993,
   "generos": [
@@ -21,15 +22,29 @@
   "_romArquivo": "Super Fantasy Zone (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 379,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
   "_ssMd5_cartucho": "fe8e2819acc8510e736e5c3e08cb350a",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "3b8c7729d2f28cb121fbb47259c7f9e1"
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "3b8c7729d2f28cb121fbb47259c7f9e1",
+  "_ssMd5_capa": "8945429d4bafd2a5046343e763a3d543",
+  "_ssMd5_logo": "456a8735b3b2755d2c3ac562c844419f",
+  "_ssMd5_previa": "7207e915d6e089adea623a68e08a65ca",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,jp,us",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--super-fantasy-zone--cartucho-jp-169225.png"
+  },
+  "_ssMd5_cartucho_jp": "169225b22f6cd67e9173574155cf5979",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--super-fantasy-zone--caixa3d-jp-01780b.png"
+  },
+  "_ssMd5_caixa3d_jp": "01780bb722e6f6732d980dbde35810ed",
+  "_ssMd5_banner": "376f1156409ba7b4968a9029d693912f"
 }

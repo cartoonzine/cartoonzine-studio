@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tel-Tel%20Stadium%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tel-tel-stadium--capa-2f9c2a.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tel-tel-stadium--logo-f89a1e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tel-tel-stadium--previa-18ba83.png",
   "descricao": "Tel-Tel Stadium é um jogo de basebol de 1990 da Sunsoft para o Sega Mega Drive. Possui suporte ao Sega Mega Modem. É um jogo de basebol com times japoneses genéricos. O principal atrativo desta versão em particular é o jogo online através de uma linha telefônica, mas este serviço há muito tempo foi descontinuado. Ao contrário de muitos jogos de basebol, o Tel-Tel Stadium adota uma abordagem bastante prática à ação, permitindo que o jogador dê comandos ao batedor, ao arremessador e aos jogadores de campo em vez de controlá-los diretamente. Além do modo on-line agora extinto, ele pode ser jogado para um jogador off-line com uma partida de exibição, bem como um &quot;modo de flâmula&quot;, onde o jogador constrói seu próprio time e joga durante uma temporada completa. Há também a opção de assistir a uma partida controlada pelo computador.",
   "ano": 1990,
   "generos": [
@@ -15,15 +18,18 @@
   "_romArquivo": "Tel-Tel Stadium (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1207,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "144d91affefafcd7231707db3417bcf7",
-  "_ssMd5_caixa3d": "8046022fa09eb47fc4426c038f520637"
+  "_ssMd5_caixa3d": "8046022fa09eb47fc4426c038f520637",
+  "_ssMd5_capa": "2f9c2ae0497d8f103322f21ae506f47e",
+  "_ssMd5_logo": "f89a1e3a96d54478191e77569254a48b",
+  "_ssMd5_previa": "18ba831c0272db0745ea0c661dc7578e"
 }

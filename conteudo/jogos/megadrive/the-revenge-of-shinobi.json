@@ -9,8 +9,9 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Revenge%20of%20Shinobi%20(WR)%20(Rev-B)%20(Virtual%20Console).md"
   ],
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-revenge-of-shinobi--capa-19ced8.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/1e932f24dc0aa4e7a6ac2beec387416d.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/99bddc0e3c7548714c48171b8595faac.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-revenge-of-shinobi--banner-a7923a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-revenge-of-shinobi--logo-e9b6cf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-revenge-of-shinobi--previa-90fe13.png",
   "descricao": "Você é Musashi, o mestre ninja. Como um dos guerreiros místicos, você tem o poder de ver e saber de tudo, e agora tem que destruir o malígno exército de Neo Zeed. Se falhar, Naoko, a bela refém, morrerá. Ataque com a espada Ninja e com os punhais. Dê cambalhotas sobre cercas enquanto arremessa facas mortais. Desvie das bombas, das estrelas mortíferas e dos carros velhos, saltando, virando-se e chutando! Os Neo Zeed são quase imbatíveis, e estarão atrás de você em 24 cenas traiçoeiras. Mas você tem uma arma secreta: a magia ninja.",
   "ano": 1989,
   "generos": [
@@ -24,19 +25,19 @@
   "_romArquivo": "The Revenge of Shinobi (jump and colors fix) (US) (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 39,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
   "_ssMd5_capa": "19ced83bc41ad8d0b317a13e8156bd28",
-  "_ssCartEm": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
   "_ssMd5_cartucho": "5f3a5d132cd886e6a705a09160306d1b",
-  "_ssCartsEm": "2026-12-11",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "jp,us",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_caixa3d": "78c4d67098cdc649aeeb0f15134169bd",
   "_cartuchos": {
     "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-revenge-of-shinobi--cartucho-jp-2be308.png"
@@ -45,5 +46,8 @@
   "_caixas3d": {
     "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-revenge-of-shinobi--caixa3d-jp-d33ac0.png"
   },
-  "_ssMd5_caixa3d_jp": "d33ac0aa9e83644325052aba42b95866"
+  "_ssMd5_caixa3d_jp": "d33ac0aa9e83644325052aba42b95866",
+  "_ssMd5_logo": "e9b6cfa4bfe2669ffa5f80009dad5300",
+  "_ssMd5_banner": "a7923a35ab2cf8945a12c045a8a5c297",
+  "_ssMd5_previa": "90fe13978f70af9ac34fa0cba63e0b20"
 }

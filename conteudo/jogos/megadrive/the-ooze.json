@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Ooze%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Ooze%20(JP%20-%20US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-ooze--capa-4a09e2.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/f22a5384213b7680efa4397cf6bec745.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/fba058470460d044d887af9c598f1cb3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-ooze--capa-3479a6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-ooze--banner-59ad1d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-ooze--logo-4b316e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-ooze--previa-c2e575.png",
   "descricao": "A ação em The Ooze começa quando o cientista Dr. Daniel Caine resolve adentrar furtivamente seu antigo laboratório de pesquisas a fim de provar que sua invenção será usada para matar pessoas. Ele descobre a &quot;Operation: Omega&quot;, um plano em que um gás nocivo seria jogado sobre a população e o laboratório &quot;The Corporation&quot; se revelaria como opção de cura a todos. O cientista foi descoberto e acabou recebendo um ataque com perigosos resíduos químicos que o transformaram numa espécie de gosma conhecida como The Ooze. A ação começa quando o cientista precisa se mover pelo solo em sua forma gosmenta para captar traços de DNA humano para conseguir restabelecer sua forma humana e vingar o ocorrido.",
   "ano": 1995,
   "generos": [
@@ -20,19 +21,19 @@
   "_romArquivo": "The Ooze (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 392,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssMd5_capa": "4a09e2969469c26ba2071843a9eeb1c3",
-  "_ssCartEm": "2026-12-11",
+  "_ssMd5_capa": "3479a6837c45ad70768b44bc2d24d0de",
+  "_ssCartEm": "2026-12-27",
   "_ssMd5_cartucho": "a016fc2f84082b5ae1648113fd61e24a",
-  "_ssCartsEm": "2026-12-11",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "eu,jp",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_caixa3d": "1cd57e5b74b8498ee0fd989cbee63a23",
   "_cartuchos": {
     "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-ooze--cartucho-jp-f64051.png"
@@ -41,5 +42,8 @@
   "_caixas3d": {
     "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-ooze--caixa3d-jp-a3756a.png"
   },
-  "_ssMd5_caixa3d_jp": "a3756a3d0d58813754817e031b348617"
+  "_ssMd5_caixa3d_jp": "a3756a3d0d58813754817e031b348617",
+  "_ssMd5_logo": "4b316ef2f2a6c424ee50735bab4ac08d",
+  "_ssMd5_previa": "c2e575bdfb8f093ea65f81c7a4a0ad14",
+  "_ssMd5_banner": "59ad1d901ab688f6b46404f84528efbe"
 }

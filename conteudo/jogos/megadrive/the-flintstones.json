@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Flintstones%20(JP)%20(Taito).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Flintstones%20(US)%20(Taito).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--the-flintstones--capa-a482ff.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/5103622823b97e2dd42aed77d2911d8c.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/bb8fab48c58e21a6e63eb8f9be0e7717.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-flintstones--capa-129d94.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--the-flintstones--banner-3c86d5.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-flintstones--logo-92b30e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--the-flintstones--previa-c34895.png",
   "descricao": "Este é um jogo de plataforma baseado na famosa série Flintstones. O jogo apresenta muitos personagens originais dos Flintstones, como Fred, Wilma, Barney e outros. Em vez do habitual &quot;salvar a princesa&quot; ou &quot;libertar o mundo&quot;, &quot;The Flintstones&quot; é principalmente baseado em pequenas missões: Fred tem que recuperar um item perdido, etc. Os grandes níveis são divididos em estágios menores. No final de cada nível, há uma batalha de chefe. A jogabilidade envolve principalmente saltar e acertar os inimigos na cabeça com um taco. A saúde é medida pelos corações. Durante o jogo, Fred encontrará muitos itens úteis, incluindo alguns que aumentarão seu nível de saúde.",
   "ano": 1993,
   "generos": [
@@ -20,16 +21,33 @@
   "_romArquivo": "The Flintstones (EU) (Taito).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 324,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "661f990bc6d64b6d2454b5621a470a1c",
-  "_ssMd5_capa": "a482ff6efc77fc0f1961b9f0a8e3d73e",
-  "_ssMd5_caixa3d": "6e9e4ad24a024de495b38e6c482f9225"
+  "_ssMd5_capa": "129d94fc706c07093ba860356ead30ba",
+  "_ssMd5_caixa3d": "6e9e4ad24a024de495b38e6c482f9225",
+  "_ssMd5_logo": "92b30e155cbea74c320d71f1ad0037cc",
+  "_ssMd5_banner": "3c86d5df353edd3dae50bdc745b4a747",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--the-flintstones--cartucho-jp-ad6800.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--the-flintstones--cartucho-us-5b87c4.png"
+  },
+  "_ssMd5_cartucho_jp": "ad68005745cdab33e6a409c46f064641",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,jp,us",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-12/jogos--megadrive--the-flintstones--caixa3d-jp-0275be.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--the-flintstones--caixa3d-us-3a6800.png"
+  },
+  "_ssMd5_caixa3d_jp": "0275be5ac7f625f634826f738d259bd6",
+  "_ssMd5_previa": "c34895dce924eb4a7837335b1d98d46f",
+  "_ssMd5_cartucho_us": "5b87c49ccfd9b96a581f09d64f931fe6",
+  "_ssMd5_caixa3d_us": "3a6800e7695c7656e49897afd7bd509e"
 }

@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Steel%20Talons%20(JP%20-%20KR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Steel%20Talons%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--steel-talons--capa-8ff903.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/14bbeece20fd039fe7b599e6b91cc0f3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--steel-talons--capa-82922d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--steel-talons--banner-b39197.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--steel-talons--logo-053ea0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--steel-talons--previa-d930bc.png",
   "descricao": "Diretamente dos arcades, esse simulador de voo e de combate com alta tecnologia vai fazer você pilotar um helicóptero de ataque sem estar no exército. O jogador terá que encarar 12 missões em campo de guerra. Ficar atento no painel da aeronave é imprescindível para se manter no ar. Você pode dividir as ações e colocar o seu amigo como copiloto nessa missão que envolverá o confronto com inimigos terrestres e também aéreos.",
   "ano": 1992,
   "generos": [
@@ -14,19 +16,33 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Steel Talons (JP - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 655,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "8ff9039a7670a0b59906df4dcb999c59",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "82922d4d4153b2029059129780ed4ed2",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "c3597e5d36bb3690cea5cc0640793a60",
-  "_ssMd5_caixa3d": "7924d3b0c0ab647498154a8059c746bb"
+  "_ssMd5_caixa3d": "7924d3b0c0ab647498154a8059c746bb",
+  "_ssMd5_logo": "053ea04927df58a5b555dd3205681ba4",
+  "_ssMd5_banner": "b39197e0e760825d1da54fee6147da84",
+  "_ssMd5_previa": "d930bc14f4c560b2ced2bb706ff99f45",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--steel-talons--cartucho-us-263d66.png"
+  },
+  "_ssMd5_cartucho_us": "263d66baec95d26334bb628ccee6bf61",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--steel-talons--caixa3d-us-451243.png"
+  },
+  "_ssMd5_caixa3d_us": "4512439296ae3b476f6d212652e336f1"
 }

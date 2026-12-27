@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Taikou%20Risshiden%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/ec2b3c22b7e434a8ff244fb34d3963eb.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/f112aacb9dfd810e5971ea4188cd276f.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/069ee64c84b92c92c25764d677a7023f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--taikou-risshiden--capa-9f85bb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--taikou-risshiden--banner-c745e0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--taikou-risshiden--logo-538b3b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--taikou-risshiden--previa-7ce32b.png",
   "descricao": "A Koei se especializou em contar a história do Japão através de jogos que exploram a narrativa no gênero de estratégia. A ação em Taikou Risshiden acontece por volta dos séculos XV e XVI. Nesse período, o Japão sofreu com guerras civis entre diversos grupos. Você precisa explorar diversas regiões nipônicas, misturando o estilo RPG tradicional com simulação de um período real.",
   "ano": 1993,
   "generos": [
@@ -19,15 +20,19 @@
   "_romArquivo": "Taikou Risshiden (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 39842,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
   "_ssMd5_cartucho": "75b7e0db075d650b440a69a257fd163f",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "03525feccc26557bcc65684fbd51dc20"
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "03525feccc26557bcc65684fbd51dc20",
+  "_ssMd5_capa": "9f85bbe1b3bbb04d49f9242ccb1f4fd5",
+  "_ssMd5_logo": "538b3b3560a2ccc08ff519c3618890c9",
+  "_ssMd5_banner": "c745e091ec88175840000d4e5518b3a6",
+  "_ssMd5_previa": "7ce32bdf0f9eeea20d0928877ef2c586"
 }

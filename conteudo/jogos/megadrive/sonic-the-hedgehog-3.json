@@ -6,9 +6,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%203%20(US)%20(Sonic%20-%20Classic%20Collection).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20The%20Hedgehog%203%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-the-hedgehog-3--capa-bbb955.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/b985de8d8021da3bd6cf452f11a1e450.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/671355f4110cbbec1ff35af7e0754971.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-3--capa-494e29.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-3--banner-fbb6b4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-3--logo-2fba40.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-3--previa-73ecf8.png",
   "descricao": "O Death Egg do Dr. Robotnik aterrissou na Angel Island, também conhecida como Ilha Flutuante porque aproveita o poder da Master Emerald para flutuar no ar. Robotnik precisa dela para reparar o Death Egg, então ele diz ao guardião da ilha, Knuckles the Echidna que Sonic e Tails estão lá para roubá-la. Com Knuckles enganado e tentando parar os heróis, eles serão capazes de impedir Robotnik a tempo?",
   "ano": 1994,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Sonic - The Hedgehog 3 (JP - KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1187,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "bbb9555fdbdc334940a0531c39f740a7",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "494e29afb0ac97732af75b8047212bf8",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "48f36d4d3e05de0533a98260cb32bf65",
-  "_ssMd5_caixa3d": "e2beb1f3dfd9c87baf4ec716315a00e5"
+  "_ssMd5_caixa3d": "e2beb1f3dfd9c87baf4ec716315a00e5",
+  "_ssMd5_logo": "2fba40beaab6b619070339ed2aca04ee",
+  "_ssMd5_banner": "fbb6b4c2647d5c45b55a6e76c057b074",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "jp,us",
+  "_ssMd5_previa": "73ecf84e789a116ff3cbebcfa741827f",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-3--cartucho-us-f13fba.png"
+  },
+  "_ssMd5_cartucho_us": "f13fba1dd0ca4e6ce1edd28ccef6dc98",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-the-hedgehog-3--caixa3d-us-222cc1.png"
+  },
+  "_ssMd5_caixa3d_us": "222cc1b772f2d75a238052d367bfe2ad"
 }

@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sub-Terrania%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sub-Terrania%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sub-terrania--capa-fc22b9.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/956e37b00a1b1dfde5e9cb9c722be1ab.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/5b9a872ce0312c835e4e4a857858c7c0.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sub-terrania--capa-9fbb81.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sub-terrania--banner-161326.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sub-terrania--logo-7ace1c.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sub-terrania--previa-c148a7.png",
   "descricao": "Enfim o ser humano ultrapassa os limites, do espaço e da superfície. Os mistérios do subterrâneo começam a ser desvendados, colônias de pesquisadores e mineiros são instaladas a quilômetros de profundidade. Mas estranhos alienígenas invadiram estas colônias e tudo pode ser destruído. A menos que você mergulhe nesta aventura! Uma nave especial será sua arma para resgatar os mineiros e derrotar os aliens. É preciso ter reflexos rápidos para vencer os inimigos e a ação da força da gravidade. Encontre equipamentos e transforme sua nave em uma poderosa máquina submergível, para incríveis combates sub-aquáticos. Você é capaz de aguentar a pressão?",
   "ano": 1994,
   "generos": [
@@ -20,16 +21,33 @@
   "_romArquivo": "Sub-Terrania (AS).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1194,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "fc22b921a35a46f032a2090f74c5aecf",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "9fbb811eac81d616517c7ece9ccd4ad6",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "bb816e73e631712cc94e187d04004032",
-  "_ssMd5_caixa3d": "f235821ed924f435990d1f73f737829e"
+  "_ssMd5_caixa3d": "f235821ed924f435990d1f73f737829e",
+  "_ssMd5_logo": "7ace1c752cca58e6cfbcfe05c66cedfe",
+  "_ssMd5_banner": "161326e456306d8c8d80c3c0a60144ee",
+  "_ssMd5_previa": "c148a7d95ce2d3ec71e91be44c210d5d",
+  "_caixas3d": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sub-terrania--caixa3d-eu-d264ae.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sub-terrania--caixa3d-us-65b987.png"
+  },
+  "_ssMd5_caixa3d_eu": "d264ae11d144358781c5ad3dae5f1790",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sub-terrania--cartucho-eu-6b1661.png",
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sub-terrania--cartucho-us-bf7ab5.png"
+  },
+  "_ssMd5_cartucho_eu": "6b1661be371740a97b004bd3e421d01f",
+  "_ssMd5_cartucho_us": "bf7ab5c0f4e8da5aee1cfa0e42c86c7c",
+  "_ssMd5_caixa3d_us": "65b9879b2cdcb2c96d2c4dcb12f8327e"
 }

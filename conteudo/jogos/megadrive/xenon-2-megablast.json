@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Xenon%202%20-%20Megablast%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/aa0c1c360585020e8fb2d9f34fa25e7b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/32b76454dacaf2a380fe63eaa61d1ed1.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/bc42458049cdc2a24f25bb3af5f53c57.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--xenon-2-megablast--capa-c1f281.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--xenon-2-megablast--banner-c17447.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--xenon-2-megablast--logo-b55e37.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--xenon-2-megablast--previa-69ddd5.png",
   "descricao": "O primeiro Xenon lançado em 1988 para os computadores europeus colocou a nave Megablaster num confronto contra os Xenites, no chamado &quot;Conflito Galáctico&quot;. Os Xenites voltaram nessa continuação colocando quatro poderosas bombas em áreas determinadas. Eles fundiram um grande animal desses locais junto às bombas, sendo necessário destruir ambos para evitar uma destruição maior. A ação acontece em cinco fases divididas em duas seções. A progressão é vertical e você possui uma barra de energia com três vidas. Você deve atirar nos inimigos para recolher dinheiro e comprar os power-ups especiais em lojas.",
   "ano": 1992,
   "generos": [
@@ -19,15 +20,19 @@
   "_romArquivo": "Xenon 2 - Megablast (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 306,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "3b5e2b257caa444306e4ef0a5eab1ea5",
-  "_ssMd5_caixa3d": "b941238c7afdb4fc63a5e1bed3b84f3b"
+  "_ssMd5_caixa3d": "b941238c7afdb4fc63a5e1bed3b84f3b",
+  "_ssMd5_capa": "c1f2815edf0b0f8a09b8aaf26d8a8e28",
+  "_ssMd5_logo": "b55e37f45f1780a87af91fc566c5f1e7",
+  "_ssMd5_previa": "69ddd5910c0997a6b44887ca54f2100f",
+  "_ssMd5_banner": "c17447bdc07239097368b12f7492fafc"
 }

@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20Bowl%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20Bowl%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl--capa-8430aa.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl--capa-5dfacd.png",
   "banner": "https://cdn2.steamgriddb.com/hero/aacfe532ad5037a09894ea841d6ff2ba.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/81e50a7fa265a8449a3e26bacb9d1c88.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl--logo-87365e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl--previa-0803bc.png",
   "descricao": "Jogue com equipes reais da National Football League neste jogo arcade de deslocamento lateral. Todos os recursos do jogo de 8 bits permanecem intactos, com novos adicionados para um futebol eletrônico ainda mais divertido! As adições incluem listas atualizadas de jogadores, opções para efeitos climáticos (chuva, neve), jogo de várias temporadas (três horários regulares disponíveis em todos), duração de jogo ajustável e um manual ofensivo que pode ser editado mesmo durante um jogo.",
   "ano": 1993,
   "generos": [
@@ -20,16 +21,28 @@
   "_romArquivo": "Tecmo Super Bowl (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 748,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_capa": "8430aa897144aa3af9a1b3a67ac83330",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_capa": "5dfacdef2f77dd62b63c2eb09f162d21",
   "_ssMd5_cartucho": "b14fbcbaa5675b20fd78c0bc1802375e",
-  "_ssMd5_caixa3d": "ab898f05efcfed324d135fa8b5c991cc"
+  "_ssMd5_caixa3d": "ab898f05efcfed324d135fa8b5c991cc",
+  "_ssMd5_logo": "87365e0bce78978b7dd6d538587915b1",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl--cartucho-us-d4a2a5.png"
+  },
+  "_ssMd5_cartucho_us": "d4a2a57c05f52cbd7745e330be78a1fb",
+  "_ssMd5_previa": "0803bccfefc5344554f658b858833824",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl--caixa3d-us-db4e2b.png"
+  },
+  "_ssMd5_caixa3d_us": "db4e2bd650c17712a87ba14fc7e00a85"
 }

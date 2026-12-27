@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zero%20the%20Kamikaze%20Squirrel%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zero%20the%20Kamikaze%20Squirrel%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zero-the-kamikaze-squirrel--capa-a7cd22.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/b4abf3d319afe2544a5dd0966141ef10.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/8ab70731b1553f17c11a3bbc87e0b605.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--zero-the-kamikaze-squirrel--capa-45878c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--zero-the-kamikaze-squirrel--banner-a8ef4e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--zero-the-kamikaze-squirrel--logo-624aa9.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--zero-the-kamikaze-squirrel--previa-72c017.png",
   "descricao": "O perverso lenhador Jacques Le Sheets decidiu fabricar seu próprio dinheiro falso. Para isso, ele precisa cortar árvores para obter a celulose. Nesse momento, o lar de Zero, o nosso esquilo kamikaze, corre perigo. A ação acontece em fases com plataformas por 15 níveis, com o personagem recolhendo diversos itens pelo cenário. A jogabilidade envolve saltar pelas fases desferindo um golpe giratório e também atacar com shurikens, que precisam ser recolhidas pelo caminho. A missão é impedir a derrubada das árvores até o confronto com Jacques ao final do jogo.",
   "ano": 1994,
   "generos": [
@@ -19,20 +20,20 @@
   "_romArquivo": "Zero the Kamikaze Squirrel (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-11",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 600,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssMd5_capa": "a7cd2245de2edb5e10822e691c6cba32",
-  "_ssCartEm": "2026-12-11",
+  "_ssMd5_capa": "45878cf9120508bee05827aee3bb7f10",
+  "_ssCartEm": "2026-12-27",
   "_ssMd5_cartucho": "94b91ac2b9510995b817eeff7280f71f",
   "_ssMd5_caixa3d": "58b74b3bb871fbdc2103a71406f5e4ce",
-  "_ssCartsEm": "2026-12-11",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "eu,us",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_cartuchos": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zero-the-kamikaze-squirrel--cartucho-us-7ca527.png"
   },
@@ -40,5 +41,8 @@
   "_caixas3d": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zero-the-kamikaze-squirrel--caixa3d-us-5f3534.png"
   },
-  "_ssMd5_caixa3d_us": "5f3534ae90d71c15c565ea503c217f18"
+  "_ssMd5_caixa3d_us": "5f3534ae90d71c15c565ea503c217f18",
+  "_ssMd5_logo": "624aa96eb87ec1283c7ca1a51f1d171f",
+  "_ssMd5_banner": "a8ef4e226bc06d14f3dcd975e92f9ac7",
+  "_ssMd5_previa": "72c017549d82b48b274f701de60cb772"
 }

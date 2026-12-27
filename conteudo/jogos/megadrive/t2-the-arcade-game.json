@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/T2%20-%20The%20Arcade%20Game%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/T2%20-%20The%20Arcade%20Game%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--t2-the-arcade-game--capa-377f72.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/be35d08cf3ef6f114e9935f6d72c49fa.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--t2-the-arcade-game--capa-3c3492.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--t2-the-arcade-game--banner-6f7d90.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--t2-the-arcade-game--logo-27b52e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--t2-the-arcade-game--previa-801893.png",
   "descricao": "A data: 29 de agosto de 1997. Três bilhões de vidas humanas encontram um trágico destino, O Dia do Julgamento Final. E foi só o começo. A partir de agora o problema será vencer a guerra contra as máquinas que dominam as ruínas do planeta. O supercomputador Skynet, responsável pela tragédia, enviou um exterminador para acabar com a mãe de John Connor, o futuro líder da Resistência. Ele falhou. Mas dez anos depois, o alvo é o próprio John. E o assassino é um Protótipo Avançado T-1000, de metal líquido. Quem poderá detê-lo? Você, um exterminador T-800. Mas antes você terá que derrotar muitas outras máquinas, nas ruínas de Los Angeles em 2029. Seu objetivo é o Gerador de Tempo, para voltar e defender seu futuro chefe. E aí então destruir o Skynet, e descarregar sua metralhadora no terrível T-1000. Agora é com você. Hasta la vista, baby!",
   "ano": 1992,
   "generos": [
@@ -15,19 +17,33 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "T2 - The Arcade Game (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 295,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "377f72082c9297f2dcef6f8b28d6f44e",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "3c3492085769f4ca42d9c71d8ffc3a59",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "e282d03b2be2236de5d709af37c66036",
-  "_ssMd5_caixa3d": "de5b6fb310cf02d67ce98e7d2f061b4a"
+  "_ssMd5_caixa3d": "de5b6fb310cf02d67ce98e7d2f061b4a",
+  "_ssMd5_logo": "27b52e11bac74430100c5c36923e9a6b",
+  "_ssMd5_banner": "6f7d905af53287f0f8dbc553b3b05562",
+  "_ssMd5_previa": "801893e267ef7da6996d342bc08cdabe",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--t2-the-arcade-game--cartucho-us-af5d6a.png"
+  },
+  "_ssMd5_cartucho_us": "af5d6abfba315942c4e3e98df8b81f9e",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--t2-the-arcade-game--caixa3d-us-2f76cd.png"
+  },
+  "_ssMd5_caixa3d_us": "2f76cd05919d2f289812ac40d28fb834"
 }

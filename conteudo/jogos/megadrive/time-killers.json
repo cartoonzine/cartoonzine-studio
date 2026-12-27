@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Time%20Killers%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Time%20Killers%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--time-killers--capa-60cedd.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/5d72aa81c615b3e31cbce199fd677a04.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/934cdec56d450281ac096f0755dac1f2.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--time-killers--capa-aff75c.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--time-killers--banner-9c8726.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--time-killers--logo-6d39fd.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--time-killers--previa-cf712b.png",
   "descricao": "Time Killers estreou nos arcades em 1992 e quatro anos depois ganhou uma versão para o Mega Drive. Na história, Vida e Morte sempre se enfrentaram, desde os períodos remotos da humanidade até o futuro. A Morte acabou derrotando muitos heróis nesse ínterim e, planejando uma vingança, resolveu congelar esses guerreiros para eles se enfrentarem em lutas de vida e morte. Você poderá escolher entre oito lutadores: bárbaro, viking, punk, cavaleiro, samurai, homem da caverna, uma jovem do futuro e um animal misterioso, com armas, socos, chutes e tudo mais em cenários que remetem à origem de cada lutador.",
   "ano": 1996,
   "generos": [
@@ -19,18 +20,18 @@
   "_romArquivo": "Time Killers (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 572,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssMd5_capa": "60cedd138f9e855a5944f06cc1a0dd69",
-  "_ssCartEm": "2026-12-11",
-  "_ssCartsEm": "2026-12-11",
+  "_ssMd5_capa": "aff75cf267fce846f57763f541acab3a",
+  "_ssCartEm": "2026-12-27",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "eu,us",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "aacef6edbfc0fd16fe2be482f07886a9",
   "_ssMd5_caixa3d": "f98c5ff9895ac0d4ea796168d4f9ac58",
   "_cartuchos": {
@@ -40,5 +41,8 @@
   "_caixas3d": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--time-killers--caixa3d-us-886b56.png"
   },
-  "_ssMd5_caixa3d_us": "886b5634cf45e8fb8cdab14cf3199780"
+  "_ssMd5_caixa3d_us": "886b5634cf45e8fb8cdab14cf3199780",
+  "_ssMd5_logo": "6d39fddf6c97cacc997376709093148e",
+  "_ssMd5_banner": "9c87260abcbfd6ca500c946675358727",
+  "_ssMd5_previa": "cf712b92c6c080a9c08b8fa76aeba9d6"
 }

@@ -3,7 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Xump%202%20-%20Back%20to%20Space%20(WR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/f63dbc3aadd5797895fa5a1b1abebd16.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--xump-2-back-to-space--capa-85c6b3.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--xump-2-back-to-space--logo-d74fa6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--xump-2-back-to-space--previa-c68002.png",
   "descricao": "Help Misuki clean up deserted space fields. Her compatriot Holger lent out his headbot Xump to aid the mission.\r\n\r\nClear all dissolving tiles on single-screen levels by stepping on them on at a time. Some fields contain mines and need extra care in cleaning. Mines can be detonated when passing by or disarmed when Xump occupies that location for a short duration.\r\n\r\nThe mission briefing sounds easier said than done!",
   "ano": 2020,
   "generos": [
@@ -14,15 +16,18 @@
   "_romArquivo": "Xump 2 - Back to Space (WR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 540512,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssVideoEm": "2026-12-27",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "b67c997de74116767280eeeb36dfbfb6",
-  "_ssMd5_caixa3d": "e893b5fa63d482a898d62aae776a5b3b"
+  "_ssMd5_caixa3d": "e893b5fa63d482a898d62aae776a5b3b",
+  "_ssMd5_logo": "d74fa64c4b79f2faa5b488b89ccbad64",
+  "_ssMd5_capa": "85c6b3969c99e2f0ee366d2a954b9def",
+  "_ssMd5_previa": "c6800244fe41ee2607095d688fb708d8"
 }

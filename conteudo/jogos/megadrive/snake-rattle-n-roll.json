@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Snake%20Rattle%20n%20Roll%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9bace0d0cd7a5ec559aca8ac8bf67700.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/c9189afc15496c5852ed9ad80f328e6c.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/ad7dfc879a60e3fc17b63ee2b1c779d0.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--snake-rattle-n-roll--capa-ab5385.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--snake-rattle-n-roll--banner-17e92b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--snake-rattle-n-roll--logo-ed950b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--snake-rattle-n-roll--previa-a07f34.png",
   "descricao": "A ação em Snake Rattle 'n' Roll coloca duas cobrinhas (Rattle e Roll) que se apresentam inicialmente apenas com suas cabeças para adquirir o &quot;corpo&quot;. São 11 fases de jogo em perspectiva isométrica e a missão primordial dos jogadores será &quot;comer&quot; os Nibbley Pibblies para encorpar a cobra, formando o corpo do animal. Com isso, ela poderá tocar o sino ao final da fase, habilitando assim a próxima fase. O jogo foi desenvolvido por Tim Stamper e Mark Betteridge com a trilha sonora sendo assinada pelo mítico David Wise.",
   "ano": 1993,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Snake Rattle n Roll (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1178,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "cd495749c62f0f40ed239e6f09818b4b",
-  "_ssMd5_caixa3d": "124c2535170690b5da6542017f7e04b3"
+  "_ssMd5_caixa3d": "124c2535170690b5da6542017f7e04b3",
+  "_ssMd5_logo": "ed950bb84739492189258fb5a44349fb",
+  "_ssMd5_banner": "17e92b782714b21e52711a63600359cf",
+  "_ssMd5_previa": "a07f3483b1b1750b77cb8ff0514ab454",
+  "_ssMd5_capa": "ab53859afb6f5e3f6959cf46a36e27fb"
 }

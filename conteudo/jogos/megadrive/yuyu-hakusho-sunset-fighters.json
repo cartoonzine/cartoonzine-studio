@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/YuYu%20Hakusho%20-%20Sunset%20Fighters%20(BR).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5e9aca993ff33a3cf9feba584bcc6464.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--yuyu-hakusho-sunset-fighters--capa-81c491.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--yuyu-hakusho-sunset-fighters--banner-66eb34.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--yuyu-hakusho-sunset-fighters--logo-71ec2e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--yuyu-hakusho-sunset-fighters--previa-63e1f1.png",
   "descricao": "Yu Yu Hakusho Makyō Tōitsusen, conhecido no Brasil como “Sunset Fighters”, é um jogo de luta 2D lançado para o Mega Drive baseado no anime Yu Yu Hakusho. O jogo se destaca pelas batalhas rápidas e intensas, permitindo até quatro personagens lutando ao mesmo tempo na mesma arena, algo inovador para a época.\r\n\r\nCada personagem possui golpes físicos, ataques espirituais e habilidades únicas inspiradas no anime, com lutadores como Yusuke, Hiei, Kurama e Toguro. O jogo conta com modos versus, batalhas em equipe e torneios, além de cenários amplos e ótima trilha sonora.\r\n\r\nAté hoje é considerado um dos melhores jogos de luta do Mega Drive e um clássico entre os fãs de anime e jogos retrô.",
   "ano": 1999,
   "generos": [
@@ -12,18 +15,23 @@
   "versao": "Brasil",
   "console": "megadrive",
   "jogadores": 4,
+  "fundoImagem": "banner",
   "_romArquivo": "YuYu Hakusho - Sunset Fighters (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-11",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 362,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
   "_ssMd5_cartucho": "37bf3d43f31d414770af022cd7e280b7",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
-  "_ssMd5_caixa3d": "f1d91529d14b6ec9212b91742247c386"
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "f1d91529d14b6ec9212b91742247c386",
+  "_ssMd5_capa": "81c491271b90f00a476f0c1543f42f02",
+  "_ssMd5_logo": "71ec2ef8e247d96ad8a019f553a565d0",
+  "_ssMd5_banner": "66eb341f9bf0e2f262addde7b303da53",
+  "_ssMd5_previa": "63e1f1ad5128789724a204d3b83e1f4e"
 }

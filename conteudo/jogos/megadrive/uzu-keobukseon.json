@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Uzu%20Keobukseon%20(KR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--uzu-keobukseon--capa-c395d3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--uzu-keobukseon--banner-40df2d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--uzu-keobukseon--logo-690a8e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--uzu-keobukseon--previa-328154.png",
   "descricao": "Uzu Keobukseon é um shoot-'em-up da Samsung lançado em 1992 exclusivamente na Coréia para o Sega Mega Drive. É o único título de Mega Drive produzido pela Samsung, que era o distribuidor de hardware e o tradutor de software da Sega na Coréia.",
   "ano": 1992,
   "generos": [
@@ -11,18 +15,23 @@
   "versao": "Coreia",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Uzu Keobukseon (KR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1220,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "39af05d1db144b15c0efb916e440e363",
-  "_ssMd5_caixa3d": "e0fd3545b625e562fa675cd184f4a6b8"
+  "_ssMd5_caixa3d": "e0fd3545b625e562fa675cd184f4a6b8",
+  "_ssMd5_capa": "c395d35082a9998521b1c782210f8f2b",
+  "_ssMd5_logo": "690a8e6b52f27d30afdc5ed72efb8587",
+  "_ssMd5_previa": "32815485457863a297d8c3ccaa3cc0c7",
+  "_ssMd5_banner": "40df2debbc5f74a71a471ef6f39f50ef"
 }

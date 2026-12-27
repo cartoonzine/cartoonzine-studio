@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ultraman%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/3c235e37aab7f883079f34be8d5e14ac.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/ff1d218cb29c3b93378e14dd2b586987.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/d71c675dc66cc6ea722b2e226edab4fd.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--ultraman--capa-335d14.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--ultraman--banner-2ebb17.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--ultraman--logo-1d21ce.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--ultraman--previa-498a69.png",
   "descricao": "Com lançamento exclusivo no Japão e na Coréia do Sul, Ultraman coloca os jogadores imersos na série com batalhas de &quot;um contra um&quot; contra monstros gigantes e perigosos, como no seriado. Você pode desferir socos, chutes e ataques especiais e uma barra de energia vai definir o combate que conta ainda com uma barra auxiliar e mais quatro atributos. Vença os inimigos em dez combates de tirar o fôlego e termine a luta com um super ataque devastador.",
   "ano": 1993,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Ultraman (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1218,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "12b3923d059baf45aa19599bd4eee25b",
-  "_ssMd5_caixa3d": "bd1c67d71c9220162b88dd5b51292ab0"
+  "_ssMd5_caixa3d": "bd1c67d71c9220162b88dd5b51292ab0",
+  "_ssMd5_capa": "335d1450b84e2da7f28ae2aeaa8814cc",
+  "_ssMd5_logo": "1d21ce9dfc5f9400bec74f3f02302f73",
+  "_ssMd5_banner": "2ebb17aa27165f0a5d5aebaf3c259d84",
+  "_ssMd5_previa": "498a6962522bf5d5ad34ab1c0c2e5f7f"
 }

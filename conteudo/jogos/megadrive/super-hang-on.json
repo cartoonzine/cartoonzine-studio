@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Hang-On%20(JP%20-%20US).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Super%20Hang-On%20(WR)%20(Sega%20Smash%20Pack%202).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-hang-on--capa-8da017.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/a843614335162ccd4b657efdc8f3e636.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/303807c0c0db7db426d7b6d2081a276f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--super-hang-on--capa-ae7767.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--super-hang-on--banner-288a1d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--super-hang-on--logo-1a4d0a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--super-hang-on--previa-4cba2f.png",
   "descricao": "Contagem regressiva para grandes emoções. SUPER HANG ON espera por você em atemorizantes corridas que garantem acelerar a sua máquina. Você correrá contra o tempo, percorrendo caminhos através de quatro continentes diferentes. Não há vibração melhor do que o ronco dos escapamentos quando se impõe um ritmo forte, em sincronismo com sua rapidez em pilotar. Há mais prêmios do que uma simples bandeira quadriculada. Dinheiro é um deles, e poderá ajudá-lo a transformar sua motocicleta numa máquina formidável. A glória da vitória não pára aqui. É uma exaustiva corrida contra o relógio, onde você corre por puro prazer. Apanhe seu capacete, vista-se e mostre a sua coragem, pois é hora de arrancar para ser o rei do asfalto. As oportunidades o aguardam, mas primeiro você deve provar que é fera! Dê a partida e prepare-se para vencer!",
   "ano": 1991,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Super Hang-On (EU) (Rev-A).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 114,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "8da017e48367d4508897e861e86c3c12",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "ae776777d52e39a18dd4e3b905bf3d92",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "d0f35c35e378a5c203bdb4a75270c047",
-  "_ssMd5_caixa3d": "b6fb650a403e952d6ef95f430795c245"
+  "_ssMd5_caixa3d": "b6fb650a403e952d6ef95f430795c245",
+  "_ssMd5_logo": "1a4d0ad03fccf9300ac5ea92c2271df9",
+  "_ssMd5_previa": "4cba2f6ae05e480b92866012bc927253",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,jp",
+  "_ssMd5_banner": "288a1ddf884ddbba084aa3b0fe7f7039",
+  "_cartuchos": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-hang-on--cartucho-jp-67eff9.png"
+  },
+  "_ssMd5_cartucho_jp": "67eff9298f6d234ff80914db8d81b888",
+  "_caixas3d": {
+    "jp": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--super-hang-on--caixa3d-jp-9dc5dc.png"
+  },
+  "_ssMd5_caixa3d_jp": "9dc5dc0e0c17b9c756b80009be740e94"
 }

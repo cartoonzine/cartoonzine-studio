@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Lost%20Vikings%20(US)%20(Ver-1993).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Lost%20Vikings%20(US)%20(Ver-1995).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-lost-vikings--capa-4eed9e.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/429d874a49b9f943f384c52da297fce5.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/b63bd2fe92e285e5793ab5ebcb39742f.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-lost-vikings--capa-07689f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-lost-vikings--banner-f80db7.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--the-lost-vikings--logo-a91bd2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-lost-vikings--previa-5d6fa5.png",
   "descricao": "The Lost Vikings narra a história de três guerreiros Vikings que acabaram sendo sequestrados por uma nave espacial e se encontram agora confinados nessa prisão. Cada viking possui uma característica que auxiliará na resolução dos quebra-cabeças: Baleog possui uma espada para atacar os inimigos, Olaf consegue defender a trupe com seu escudo e Erik consegue saltar mais alto que todos. Até três jogadores poderão participar da ação, que envolverá a pré-história, o Egito, uma grande fábrica e um mundo totalmente maluco, através de 40 fases onde usar a cabeça valerá mais que qualquer coisa.",
   "ano": 1994,
   "generos": [
@@ -21,20 +22,20 @@
   "_romArquivo": "The Lost Vikings (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 43,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssMd5_capa": "4eed9e45d86b5d3aea8f2edbd159e0cc",
-  "_ssCartEm": "2026-12-11",
+  "_ssMd5_capa": "07689f2f8bcd4f31b69df03067c68826",
+  "_ssCartEm": "2026-12-27",
   "_ssMd5_cartucho": "25767750628f985c31a0f87250408f81",
   "_ssMd5_caixa3d": "2b709cbeb54a652acc8f6131c9683b80",
-  "_ssCartsEm": "2026-12-11",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "eu,us",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_cartuchos": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-lost-vikings--cartucho-us-edb1f8.png"
   },
@@ -42,5 +43,8 @@
   "_caixas3d": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-lost-vikings--caixa3d-us-7aeee5.png"
   },
-  "_ssMd5_caixa3d_us": "7aeee5f602a243b023d69fd9879ea0da"
+  "_ssMd5_caixa3d_us": "7aeee5f602a243b023d69fd9879ea0da",
+  "_ssMd5_logo": "a91bd2b8e1a4c9d4ad0b8a5a4ed370ea",
+  "_ssMd5_banner": "f80db7107696fa164b5faaeca47233d1",
+  "_ssMd5_previa": "5d6fa5141d49e97a4194d9a0749630b0"
 }

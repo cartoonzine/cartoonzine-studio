@@ -7,8 +7,9 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Streets%20of%20Rage%203%20(US).md"
   ],
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--streets-of-rage-3--capa-507a51.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/f3067d687ee39c3cbfa75573457e479d.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/4e9e9815a54fc4d54e960e96c843c4cb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--streets-of-rage-3--banner-4b90c0.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--streets-of-rage-3--logo-468915.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--streets-of-rage-3--previa-9c2676.png",
   "descricao": "O Sindicato do Crime contra-ataca! Mr-X, o mais terrível dos vilões está de volta com um plano diabólico: trocar todos os líderes da cidade por robôs. E dominá-los com um simples controle remoto! Assim, ele terá toda a cidade em suas mãos, e poderá se vingar dos responsáveis pelo seu último fracasso... Mas as coisas não serão assim tão fáceis para o Sindicato. Blaze, Axel, Skate e um novo membro da equipe, Dr. Zan, estão mais do que dispostos a colocar as coisas em ordem. Para isso, só precisam de algum líder com coragem. Vai encarar?\n\nNovos movimentos, e golpes secretos! Ataques em conjunto e com dois jogadores e batalhas Head-to-Head! Quatro finais diferentes. Quem jogar melhor verá! Efeitos sonoros e músicas incríveis! Muitas fases e cenários inéditos!",
   "ano": 1994,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Streets of Rage 3 (US) (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 143230,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
   "_ssMd5_capa": "507a51065a20e5cf98c5e5eec4d24562",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_caixa3d": "101123ba921b118283c72d6b746e74fd",
-  "_ssMd5_cartucho": "f526da42e9eea89a45835b1ee7404bd5"
+  "_ssMd5_cartucho": "f526da42e9eea89a45835b1ee7404bd5",
+  "_ssMd5_logo": "4689154325ac1487feb1114242a2f169",
+  "_ssMd5_banner": "4b90c0e44867a8fe95ee4580cac2253d",
+  "_ssMd5_previa": "9c2676889197a01ab11a5c1bcbbe6e5e",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--streets-of-rage-3--cartucho-eu-2a12ba.png"
+  },
+  "_ssMd5_cartucho_eu": "2a12ba28df1faee4ae9a89f4b046e416",
+  "_caixas3d": {
+    "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--streets-of-rage-3--caixa3d-eu-41e913.png"
+  },
+  "_ssMd5_caixa3d_eu": "41e9134b3ae8f44bde8912cd46042762"
 }

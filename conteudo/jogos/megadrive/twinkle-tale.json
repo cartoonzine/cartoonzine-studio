@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Twinkle%20Tale%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/be0474ff2cee916c235ff318e53c67ac.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/dd24a0df06a66fdfd2e90030df25aa3f.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/609145334a7c987505ef24db36818708.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--twinkle-tale--capa-197b29.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--twinkle-tale--banner-529015.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--twinkle-tale--logo-424d7a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--twinkle-tale--previa-c296ea.png",
   "descricao": "A criação do mundo de Alpherion foi precedida pelo nascimento de três luzes. Essas energias buscavam dominar umas às outras e, nesse processo, a luz branca trancou as três luzes junto à escuridão em cristais, dando origem ao mundo. A aprendiza Saria descobre a mando do seu mestre que o mago negro Gadou anseia prender os magos de Alpherion para conseguir os cristais. A jogabilidade envolve encarnar Saria e sair atirando nos inimigos com movimentação total pela tela. Você consegue recolher power-ups e mandar ataques de magias nesse confronto pela paz em Alpherion.",
   "ano": 1992,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Twinkle Tale (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 553,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "3af9b6d899bc34cf872a85eef94e849f",
-  "_ssMd5_caixa3d": "e6fe289ab5c5a5a511caacc70ce1011e"
+  "_ssMd5_caixa3d": "e6fe289ab5c5a5a511caacc70ce1011e",
+  "_ssMd5_logo": "424d7acf38f9f593e90f8216f47f9c62",
+  "_ssMd5_capa": "197b29ff3a97442cb2de198e7380bc7a",
+  "_ssMd5_banner": "52901531b09e846ed213c0d00ca91264",
+  "_ssMd5_previa": "c296eac0ba690ae50120dd470e886464"
 }

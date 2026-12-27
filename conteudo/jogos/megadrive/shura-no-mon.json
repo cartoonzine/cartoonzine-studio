@@ -3,7 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Shura%20no%20Mon%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/4eb82690a5b2cb536642fd9544134f31.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--shura-no-mon--capa-ebe3bc.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--shura-no-mon--banner-e40da4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--shura-no-mon--logo-b69abb.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--shura-no-mon--previa-d226b0.png",
   "descricao": "Com origem nos mangás, Shura no Mon iniciou sua trajetória em 1987 pelo autor Masatoshi Kawahara. A história apresenta um jovem praticante de karatê, cujo nome é Tsukumo Mutsu, e ele é o 40º mestre do estilo Mutsu Enmei Ryu. O jogo narra as aventuras do herói pelos campeonatos, mesclando o gênero da pancadaria com a estratégia de se escolher o melhor golpe no jogo. Você enfrentará grandes lutadores e precisará tomar a decisão correta para não perder.",
   "ano": 1992,
   "generos": [
@@ -12,18 +15,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Shura no Mon (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 18432,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
   "_ssMd5_cartucho": "0e41756c81f459f31f02f8bbcd29ad97",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "6586c80d346fc1d9679ebd65d107fd86"
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "6586c80d346fc1d9679ebd65d107fd86",
+  "_ssMd5_capa": "ebe3bcb6e35f0b44c301fa40f3dff40d",
+  "_ssMd5_logo": "b69abb8270fa0057fc6168fd432bd242",
+  "_ssMd5_banner": "e40da410673f2bca875197c7046e9980",
+  "_ssMd5_previa": "d226b04192b0f7363825e44450eb687b"
 }

@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20NBA%20Basketball%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20NBA%20Basketball%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-nba-basketball--capa-0e454e.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/05f0cc36e41080795a7f23cf91fc6dcd.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-nba-basketball--capa-00937a.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-nba-basketball--banner-640ce6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-nba-basketball--logo-6db337.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-nba-basketball--previa-f05d92.png",
   "descricao": "O Tecmo Super NBA possui equipes reais (todos os 27 times contemporâneos) e uma lista de jogadores reais (mais de 320). Um ou dois jogadores podem competir em temporadas regulares, reduzidas ou curtas, ou jogar um jogo de exibição. Os elementos esperados de basquete estão presentes tais como substituições, penalidades, roubos e bloqueios, tempo limite, prorrogações.",
   "ano": 1994,
   "generos": [
@@ -15,19 +17,33 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 2,
+  "fundoImagem": "banner",
   "_romArquivo": "Tecmo Super NBA Basketball (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 447,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "0e454e361d87261e507eabdf03a048ef",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "00937a0cf487bf4b0cb806ccfbfa3db5",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_caixa3d": "cb29b79e77339d6fa955b47f51f035a3",
-  "_ssMd5_cartucho": "551c0249f41138e6e6b48b876daea2eb"
+  "_ssMd5_cartucho": "551c0249f41138e6e6b48b876daea2eb",
+  "_ssMd5_logo": "6db337e5fdf06d7e67d0a659db26efb0",
+  "_ssMd5_banner": "640ce60bc3c32a1979a49d3df9a3cafc",
+  "_ssMd5_previa": "f05d924ddf26174cb955a59063686ea8",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-nba-basketball--cartucho-us-2d85e0.png"
+  },
+  "_ssMd5_cartucho_us": "2d85e0b5f124d802759a5dd9b92696bf",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-nba-basketball--caixa3d-us-5949de.png"
+  },
+  "_ssMd5_caixa3d_us": "5949de0b1c74213bddff45b8a912707d"
 }

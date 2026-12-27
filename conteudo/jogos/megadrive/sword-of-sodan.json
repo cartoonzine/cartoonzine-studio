@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sword%20of%20Sodan%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sword%20of%20Sodan%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sword-of-sodan--capa-3d4258.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/46b04be5e22b73ac89f8495bb3bfda9b.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sword-of-sodan--capa-b5fa41.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sword-of-sodan--banner-d665b4.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sword-of-sodan--logo-261b66.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sword-of-sodan--previa-5f5350.png",
   "descricao": "Zoras, o malévolo feiticeiro, por muito tempo viveu exilado em uma torre de ossos dedicando seus dias a odiar a humanidade. Numa certa manhã porém, decidiu que era chegada a hora de usar seus poderes e vingar-se. O feiticeiro tomou então o trono do bom rei com um redemoinho de fogo demoníaco. Mas Zoras cantou vitória cedo demais. Nem todos os legítimos donos do trono tinham sido eliminados. O casal de filhos do rei havia sido retirado secretamente do palácio e entregue aos cuidados de um lendário guerreiro: Sodan. Eles iriam crescer sob a égide da espada. Shardan e Brodan cresceram sabendo que um dia seria deles a missão de punir Zoras e libertar as cidades da tirania. De Sodan receberam a espada e os conselhos. Não demorou muito para que saíssem para o combate.",
   "ano": 1992,
   "generos": [
@@ -14,19 +16,33 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Sword of Sodan (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 278,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_capa": "3d4258e7cfd2b9b84a8babeb45a7f672",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_capa": "b5fa418a6aec6942fde35cfbfc40aeab",
   "_ssMd5_cartucho": "840348431e94e8ec34874e7ee52af2f6",
-  "_ssMd5_caixa3d": "155f174291f4e1190e714e98dee5e9d6"
+  "_ssMd5_caixa3d": "155f174291f4e1190e714e98dee5e9d6",
+  "_ssMd5_logo": "261b66cd4d51beb34052a18eac908d35",
+  "_ssMd5_previa": "5f53500e958bbca2228488a38921b89d",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sword-of-sodan--cartucho-us-c60dcd.png"
+  },
+  "_ssMd5_cartucho_us": "c60dcda6fbd1f4f1c1316f9970a8a488",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sword-of-sodan--caixa3d-us-fdabb4.png"
+  },
+  "_ssMd5_caixa3d_us": "fdabb4bd31bc8a49e8dcb211054229a9",
+  "_ssMd5_banner": "d665b459dfaf80c53305507071a25888"
 }

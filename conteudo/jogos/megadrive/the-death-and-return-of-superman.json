@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Death%20and%20Return%20of%20Superman%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Death%20and%20Return%20of%20Superman%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-death-and-return-of-superman--capa-f6895e.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/d33e104b12012e41cdfa8d254ec902e1.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/6d70ce6a76432df607a25c6cbd486700.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--the-death-and-return-of-superman--capa-2427d1.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-death-and-return-of-superman--banner-3781ce.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--the-death-and-return-of-superman--logo-61f09b.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-death-and-return-of-superman--previa-d1763a.png",
   "descricao": "Baseado inteiramente em uma série de quadrinhos, você inicia a aventura como Superman em uma batalha contra os Underworlders liderados por Clawster, após isso, Apocalypse aparece e acaba vencendo o Homem de Aço, deixando a cidade sem um salvador. A partir daí, teremos mais quatro personagens que conduzirão a história: O Superciborgue, O Erradicador, O Aço e o Superboy. Eles enfrentarão a horda de inimigos num total de dez fases de ação. O botão A desfere o golpe especial, o B ataca e o C salta. Pelo caminho existem itens especiais e muito inimigos querendo que Metrópolis caia nas mãos do crime.",
   "ano": 1995,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "The Death and Return of Superman (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 262,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "f6895eb661289060ce1bf8ec6252dfbc",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "2427d110869003a5af137c5ac68749e5",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "9e337f4eeb5382981f10fe482a654fcf",
-  "_ssMd5_caixa3d": "d8fd914c67fefa13ff25313ad4092e77"
+  "_ssMd5_caixa3d": "d8fd914c67fefa13ff25313ad4092e77",
+  "_ssMd5_logo": "61f09bac57f50ab85c50e1f5dc8642d4",
+  "_ssMd5_banner": "3781cec6064ccfd3319285908c422ab8",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_ssMd5_previa": "d1763a544593b7df19c1780c21c5b974",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-death-and-return-of-superman--cartucho-us-c0ad25.png"
+  },
+  "_ssMd5_cartucho_us": "c0ad25066ac750f07599b39ff23be530",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-death-and-return-of-superman--caixa3d-us-7cc7f0.png"
+  },
+  "_ssMd5_caixa3d_us": "7cc7f0fdb87b14cd9e8d02aa25e57de3"
 }

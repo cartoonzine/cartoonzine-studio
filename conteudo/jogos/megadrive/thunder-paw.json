@@ -4,6 +4,8 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/Thunder%20Paw%20(WR).md"
   ],
   "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--thunder-paw--capa-63a9e3.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--thunder-paw--logo-6fb08e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--thunder-paw--previa-aba354.png",
   "descricao": "In a day, Thunder was playing ball near the house when suddenly a loud explosion was heard, so powerful that it destroyed the windows of the family home and dropped the trees nearby. «Mom! Dad!» Thunder screamed alarmed. He ran home, but found nobody there. He found only a letter lying on the ground, in which it was written that his parents had been kidnapped. The brave Thunder decided to save his parents and find the culprit.\r\n\r\nDiscover a pixel-art platformer with five different levels and different scenarios, as well as a ton of weapons to be used to annihilate each level boss.",
   "ano": 2022,
   "generos": [
@@ -14,15 +16,17 @@
   "_romArquivo": "Thunder Paw (WR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 543146,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
-  "_ssVideoEm": "2026-12-11",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
+  "_ssVideoEm": "2026-12-27",
   "_ssMd5_capa": "63a9e3691462a1bfafb55e216723c910",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
-  "_ssMd5_caixa3d": "6cd8a780472022bdede5c13c7466eebd"
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "6cd8a780472022bdede5c13c7466eebd",
+  "_ssMd5_logo": "6fb08e9068747767b6c87e15f56f8e7f",
+  "_ssMd5_previa": "aba354d8fead94a8e73352b18a1f2ef1"
 }

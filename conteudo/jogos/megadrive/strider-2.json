@@ -3,10 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Strider%202%20(EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--strider-returns-journey-from-darkness--capa-71e78e.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/d6c4516dce9459a651944de3729e7427.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/ffad99a1f556e0e0595aec7b8060662d.png",
-  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-2/jogos--megadrive--strider-returns-journey-from-darkness--previa-db3e79.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--strider-returns-journey-from-darkness--capa-ff615d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--strider-returns-journey-from-darkness--banner-1abdfb.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--strider-returns-journey-from-darkness--logo-666c69.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--strider-returns-journey-from-darkness--previa-6606f3.png",
   "descricao": "A história de Strider Returns é bem interessante, a Tiertex foi a responsável pelos ports da primeira versão para os computadores europeus. Confiante que poderia dar prosseguimento à saga, a U.S. Gold colocou Strider novamente em ação agora no Mega Drive. A jogabilidade é falha e infelizmente não consegue empolgar nem o mais fanático fã da série e o enredo coloca uma linda donzela em perigo, o que pode motivar a honra do verdadeiro jogador em encarar essa missão.",
   "ano": 1993,
   "generos": [
@@ -20,17 +20,19 @@
   "_romArquivo": "Strider 2 (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 237,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "d31eef52a0f9caf5b8b91ce1037d1af7",
-  "_ssMd5_capa": "71e78e02e6624d7f5443f35ecd1a3d20",
+  "_ssMd5_capa": "ff615d4a52c96567565af8eeaac4762d",
   "_ssMd5_caixa3d": "510c5164ea6bb0cb231a840a41d08ee0",
-  "_ssMd5_previa": "db3e7996e1797f94090e177b4f7fd828"
+  "_ssMd5_previa": "6606f3a8ea7f7e34b4c69f0ce5f99f24",
+  "_ssMd5_logo": "666c69d7faabdfa2f09389af9abe3ab0",
+  "_ssMd5_banner": "1abdfbcc35da94c06e1ade0ff74e077a"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Nao%20Oficiais/WaterWorld%20(WR)%20(Sega%20Channel).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/b97c0367a60a221632483e0024d7ed74.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/920ef47bb1ac6c6b5abe61c978738b4e.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/1c209e031f5ab9e5322af431618f1e8a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--waterworld--capa-ce8ff4.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--waterworld--banner-65224a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--waterworld--logo-757a47.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--waterworld--previa-91d202.png",
   "descricao": "Waterworld é um jogo de ação de plataforma desenvolvido pela Ocean Software para o Sega Mega Drive, Sega 32X e Sega Saturn baseados no filme Waterworld - O Segredo das Águas de 1995. O jogo seria lançado em setembro de 1995, mas foi cancelado por razões desconhecidas. O desenvolvimento do jogo foi concluído, com lançamentos para o SNES, PC, Game Boy e Virtual Boy. Uma cópia da ROM do Mega Drive foi lançada e liberada na internet.",
   "ano": 1995,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "WaterWorld (WR) (Sega Channel).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1226,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
   "_ssMd5_cartucho": "f61d1c24158b13f5be745bd6e6c41126",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
-  "_ssMd5_caixa3d": "5a26f42cce172435e4f6aab1e97ee961"
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "5a26f42cce172435e4f6aab1e97ee961",
+  "_ssMd5_capa": "ce8ff4dbaeb2d99562ce5294d166588e",
+  "_ssMd5_logo": "757a4788b0fd10e00341aa4dda193ed6",
+  "_ssMd5_banner": "65224afb539625b2d547e2b3f8a99f91",
+  "_ssMd5_previa": "91d202782a9f2714c25c2e3d811eed43"
 }

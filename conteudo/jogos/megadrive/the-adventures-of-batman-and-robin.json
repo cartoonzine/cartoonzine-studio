@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Adventures%20of%20Batman%20and%20Robin%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Adventures%20of%20Batman%20and%20Robin%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-batman-e-robin--capa-49a2b2.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/555de622a59f737b14387a9cac6b12f7.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/760ecd81f16f7038adaeef079aa1b69e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-batman-e-robin--capa-c4fa31.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-batman-e-robin--banner-f0d933.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-batman-e-robin--logo-214a9e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-batman-e-robin--previa-d56d3a.png",
   "descricao": "Nessa aventura, baseada na premiada série de TV, O homem morcego se meteu numa fria. Seu arque-inimigo, o Sr. Frio, pretende transformar Gotham em uma grande geleira. E para piorar as coisas, ele se juntou ao Coringa, ao Duas-Caras e a outros malfeitores para eliminar nossos herois de uma vez por todas.",
   "ano": 1995,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "The Adventures of Batman and Robin (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 52,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "49a2b27b7a5280cd4c96fc38c8520ac4",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "c4fa311dc256bdc7e920206c13734c02",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "111b9b39eae75c0a35ada44da7f6d47b",
-  "_ssMd5_caixa3d": "d6f2902fb4aef304080e0470e71ec1d9"
+  "_ssMd5_caixa3d": "d6f2902fb4aef304080e0470e71ec1d9",
+  "_ssMd5_logo": "214a9e272cc2897c4e3dbb8833df53b3",
+  "_ssMd5_banner": "f0d933df021b0414161e44bb206ac787",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-batman-e-robin--cartucho-us-f60a92.png"
+  },
+  "_ssMd5_cartucho_us": "f60a92ea25e21ac49f18dbbaaf5f65dd",
+  "_ssMd5_previa": "d56d3a5d79eadfe158aab1611b7859d3",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--the-adventures-of-batman-e-robin--caixa3d-us-5f9998.png"
+  },
+  "_ssMd5_caixa3d_us": "5f99981ec03e277396502f36cb40ba07"
 }

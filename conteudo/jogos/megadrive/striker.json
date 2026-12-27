@@ -3,8 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Striker%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/2ee530cfbe073e4d1fbe7bf1b983e0ae.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b1930b61fe9011a84ab4eb80af65ec45.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--striker--capa-e110c3.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--striker--logo-edea58.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--striker--previa-d7c5f5.png",
   "descricao": "Striker vai colocar o jogador em campo com quase 350 clubes e algumas seleções para escolher. Você poderá customizar seu time e encarar a disputa com o seu amigo no modo versus. Dispute a League Tournament, World Cup e Friendly Matches. Caso o jogador queira disputar só as penalidades máximas, também é possível, assim como ajustar a câmera e a formação do seu time em campo.",
   "ano": 1995,
   "generos": [
@@ -17,15 +18,18 @@
   "_romArquivo": "Striker (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 349,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
   "_ssMd5_cartucho": "b2dbce132da45d18ac1039d5ade757e7",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_caixa3d": "219e9960bd246f0f10d0a0d6556f8549"
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "219e9960bd246f0f10d0a0d6556f8549",
+  "_ssMd5_capa": "e110c3521c9e27355ac6b3d85019e340",
+  "_ssMd5_logo": "edea586ccfd89c2a691803447745b09a",
+  "_ssMd5_previa": "d7c5f5ead1ddbb8bb421d56dc660abaf"
 }

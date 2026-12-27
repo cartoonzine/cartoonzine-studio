@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Ultimate%20Soccer%20(EU).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--ultimate-soccer--capa-23b7f8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--ultimate-soccer--banner-a095cf.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--ultimate-soccer--logo-4c7b73.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--ultimate-soccer--previa-2d476a.png",
   "descricao": "A versão de Mega Drive do jogo Ultimate Soccer é uma adaptação do jogo Striker lançado para o Amiga em 1992. A jogabilidade coloca você em um campo com orientação vertical com a possibilidade de escolher entre 64 seleções nacionais de todos os continentes, com diversas opções de jogo e a possibilidade de encarar uma partida com até oito jogadores. Uma curiosidade interessante é a aparição de Sonic no menu dos modos de jogo.",
   "ano": 1993,
   "generos": [
@@ -12,18 +16,23 @@
   "versao": "Europa",
   "console": "megadrive",
   "jogadores": 8,
+  "fundoImagem": "banner",
   "_romArquivo": "Ultimate Soccer (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 413,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "f9589b897d054d31863df01574bd86b2",
-  "_ssMd5_caixa3d": "41f2fad6a2aa570aeaa9cf76bfb01636"
+  "_ssMd5_caixa3d": "41f2fad6a2aa570aeaa9cf76bfb01636",
+  "_ssMd5_logo": "4c7b73013c6671be333fb6c4fb01212c",
+  "_ssMd5_capa": "23b7f82ac1c5092ff34f568abdb1090e",
+  "_ssMd5_banner": "a095cf5db6bb580947fdc4a12ccc9a19",
+  "_ssMd5_previa": "2d476a861ff470abbc89b43bd66de467"
 }

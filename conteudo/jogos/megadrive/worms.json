@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Worms%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e110761eaf7da2a6a514091b57328643.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/8cbaa1cf297b251c6f905d55b0b866bf.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/3c26496c57764077d8ef078e75185ba3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--worms--capa-aa4dc2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--worms--banner-a03a94.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--worms--logo-6f7fe5.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--worms--previa-dc9ac7.png",
   "descricao": "Worms coloca o instinto de sobrevivência e o trabalho em equipe em evidência. Com uma estratégia de combate para vencer o time adversário em mente, você se armará com shotguns, mísseis, granadas, bombas e até uma bazuca. A jogabilidade envolve equipar-se com diferentes armas e sair em combate para dominar o campo inimigo. O terreno pode ser destruído com explosões, alterando drasticamente a estratégia da equipe. Essa versão de Mega Drive permite que até 16 jogadores assumam o controle em partidas de turno com quatro equipes.",
   "ano": 1996,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Worms (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 158,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "f0d5386c55264b108d5e99556e466db6",
-  "_ssMd5_caixa3d": "47c79975202b58172ed6e19e97de779f"
+  "_ssMd5_caixa3d": "47c79975202b58172ed6e19e97de779f",
+  "_ssMd5_capa": "aa4dc21767d7bc2f48c6af19d76d6ade",
+  "_ssMd5_logo": "6f7fe5e45c45ccd9742eb6dcb22f38a8",
+  "_ssMd5_banner": "a03a948b57b84d0d3bce5fe3b1a30245",
+  "_ssMd5_previa": "dc9ac7173ad71a603d9051d40f880e46"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Killing%20Game%20Show%20(JP).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--fatal-rewind--capa-8a47b9.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/f59cde6347594ba16d056e97b920a373.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/9fca0cde755c3322ddd4e8c702aea6c2.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--fatal-rewind--capa-d81597.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fatal-rewind--banner-f88e4d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fatal-rewind--logo-c560bc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-11/jogos--megadrive--fatal-rewind--previa-26165d.png",
   "descricao": "Você está parado, ligeiramente atordoado, no fundo da primeira cova da morte. De repente, estranhas formas de vida artificiais aparecem e um líquido mortal começa a pingar em sua direção. Prepare-se: sua vida está começando a se transformar num terrível pesadelo.\r\n\r\nAssustado? Esperamos que não, pois você não tem tempo a perder ficando paralisado. Escale paredes, esquive-se das cachoeiras de ácido e derrote centenas de seres estranhos que vêm em sua direção.\r\n\r\nPara lhe ajudar conte com a sua própria armadura que lhe promoverá um pouco de proteção. Além disto procure por recipientes camuflados, que escondem armas, ferramentas e chaves de acesso a lugares incríveis. Última dica: olhe bem por onde pisa, pois o perigo está em todo o lugar!",
   "ano": 1991,
   "generos": [
@@ -18,16 +19,19 @@
   "_romArquivo": "The Killing Game Show (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 402,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
-  "_ssMd5_capa": "8a47b9f66f823672c7d7fe0567c723a5",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_capa": "d81597f831a02cac6e70aa359d4ca31c",
   "_ssMd5_cartucho": "c86807de0f9a1be7f378fce1706e2de9",
-  "_ssMd5_caixa3d": "778e664bb19647d5607cb4a0ff885b94"
+  "_ssMd5_caixa3d": "778e664bb19647d5607cb4a0ff885b94",
+  "_ssMd5_logo": "c560bcd2a217d2ff9652cbd836d6439c",
+  "_ssMd5_banner": "f88e4df0383b306549a2568d8cdffdb8",
+  "_ssMd5_previa": "26165db93cea2e0c2e8c8ff091e31598"
 }

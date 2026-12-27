@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wonder%20Boy%203%20-%20Monster%20Lair%20(JP%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/eaf735ae4f6a1ec5aeb1f1bf20d67dca.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/f0dc93c88adb92bda4c16ff5ad2b3346.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/b88764f1c889943b3800a04d001e29c0.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--wonder-boy-3-monster-lair--capa-f632da.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--wonder-boy-3-monster-lair--banner-c6a129.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--wonder-boy-3-monster-lair--logo-6588c6.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--wonder-boy-3-monster-lair--previa-b42fcf.png",
   "descricao": "Wonder Boy III: Monster Lair é um jogo completamente diferente da maioria dos jogos da série Wonder Boy. Você é um cara de cabelos verdes que deve atacar os invasores que tentam coletar armas e usá-las para destruir a terra. O jogo começa como um simples jogo de plataforma, mas é justamente quando Wonder Boy entra no crânio mais adiante que o jogo é transformado em shoot'em up, então basicamente a jogabilidade consiste em cenas de ação e de shooter.\n\nNas cenas de ação, sua vitalidade diminui à medida que você se aproxima do crânio, mas isso pode ser restaurado com a coleta de frutas. Uma grande variedade de armas pode ser escolhida, e isso não apenas permite que você use as armas por um período limitado de tempo, mas elas também aumentam sua vitalidade.\n\nNas cenas de tiro, você monta seu amigo cor-de-rosa enquanto faz o seu caminho através da cena. Aqui, sua vitalidade permanece estática, a menos que você seja atingido por um inimigo que esteja passando. Como de costume, há um chefe esperando por você no final que você deve derrotar. Cada chefe muda de cor para mostrar quanto dano foi causado a ela. Você tem que derrotar alguns chefes em dois estágios.\n\nSe a sua vitalidade ficar baixa em cada cena, você perderá uma vida. Você também pode escolher que a Wonder Girl se junte a você, pois dois jogadores podem jogar o jogo.",
   "ano": 1991,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Wonder Boy 3 - Monster Lair (JP - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 202,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "9519a14a5f59dd12f9006bb8ed753619",
-  "_ssMd5_caixa3d": "2dd4f1715a30e3c6cccdb847224068dc"
+  "_ssMd5_caixa3d": "2dd4f1715a30e3c6cccdb847224068dc",
+  "_ssMd5_logo": "6588c62c14f88b5c105eff29341417a0",
+  "_ssMd5_capa": "f632da3e1bb4117a1378f5da3338f5fc",
+  "_ssMd5_previa": "b42fcfd4c86f9a5953e1c5937dd6855c",
+  "_ssMd5_banner": "c6a1299a24b471935d9c32eab7fdaf85"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Disney%20Collection%20-%20QuackShot%20Starring%20Donald%20Duck%20%2B%20Castle%20of%20Illusion%20Starring%20Mickey%20Mouse%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/9458a2f8516751e16831dfba0c019582.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/894db62f7b7a6ed2f2a277dae56a017c.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/76b6bc63289595c217847bfba8463470.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--disney-collection-the--capa-29fbd0.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--disney-collection-the--banner-a70112.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--disney-collection-the--logo-a0dce2.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--disney-collection-the--previa-de3354.png",
   "descricao": "Disney Collection é um cartucho de Megadrive que contém dois jogos de plataforma da Disney. O primeiro é o Castle of Illusion, estrelado por Mickey Mouse, e o segundo é o QuackShot, estrelado pelo Pato Donald.",
   "ano": 1996,
   "generos": [
@@ -19,15 +20,19 @@
   "_romArquivo": "The Disney Collection - QuackShot Starring Donald Duck + Castle of Illusion Starring Mickey Mouse (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 209,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "289b109763a60a20c87a551a2f40ffc5",
-  "_ssMd5_caixa3d": "45d30707ecd82e9dea68502ade6c9024"
+  "_ssMd5_caixa3d": "45d30707ecd82e9dea68502ade6c9024",
+  "_ssMd5_logo": "a0dce25dd4ddf7e146ad118c5a741ab0",
+  "_ssMd5_capa": "29fbd0fb336790be094186183a7829a4",
+  "_ssMd5_banner": "a7011252eb49d1ed6c2851720e41bf9a",
+  "_ssMd5_previa": "de3354fff193daf2f35efe67749151f5"
 }

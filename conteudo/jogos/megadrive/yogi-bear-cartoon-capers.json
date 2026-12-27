@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Yogi%20Bear%20-%20Cartoon%20Capers%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/93e6c0b3e978fce4091fee1161dff5c2.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/9ac02e8dee903da68d3e0dd0af2cb976.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/7e0f69ef2eb6e17a79c7ac366f22a05c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--yogi-bear-cartoon-capers--capa-439688.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--yogi-bear-cartoon-capers--banner-8e9d1f.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--yogi-bear-cartoon-capers--logo-2f6a72.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--yogi-bear-cartoon-capers--previa-ae933d.png",
   "descricao": "Lançado exclusivamente no mercado europeu, Yogi Bear (mais conhecido no Brasil como Zé Colmeia) precisa alertar o guarda Smith sobre uma fábrica suspeita que está trabalhando com produtos químicos no coração do Parque Jellystone. Zé Colmeia conta com a ajuda de Catatau nessa aventura ao longo de cinco mundos com quatro fases cada um. A ação envolve ultrapassar as fases, recolher os relógios e tentar pegar as cestas de piquenique. Zé Colmeia consegue correr e também atacar os inimigos esmagando-os com seu peso.",
   "ano": 1994,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Yogi Bear - Cartoon Capers (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 377,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "97f3c73540f05bf2421b2dcafd17cb00",
-  "_ssMd5_caixa3d": "571fcf8f609e267881dcba5426db226c"
+  "_ssMd5_caixa3d": "571fcf8f609e267881dcba5426db226c",
+  "_ssMd5_capa": "439688b25b578f4310996e57b87f574d",
+  "_ssMd5_logo": "2f6a72e219db6760c1a7dd3e8eb5fbab",
+  "_ssMd5_banner": "8e9d1fda0ad20f833fa65d59423053d7",
+  "_ssMd5_previa": "ae933ddb8ce5c0d150b7c1a22d53c063"
 }

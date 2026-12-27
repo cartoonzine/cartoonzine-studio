@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sport%20Games%20(BR).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sport-games--capa-e9bf16.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sport-games--logo-65f275.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sport-games--previa-3f5e69.png",
   "descricao": "Os torcedores estão incontroláveis, enquanto a ôla toma conta de toda arquibancada. E é você que está por trás deste show.\n\nSuper VolleyballnnSaques forçados, largadas de segunda bola, recepções perfeitas, jogadas ensaiadas, cortadas de ponta, meio e dos três metros. Todas as emoções da Liga Mundial de Volleyball esperando por mais um craque das quadras.\n\nWorld Championship Soccer IInnDribles, carrinhos, jogos-de-corpo, lançamentos, jogadas de linha de fundo, cabeçadas, bicicletas, gols de placa e até frangos do goleiro fazem parte deste incrível desafio dos gramados internacionais.\n\nSuper Real BasketballnnCestas de três pontos, lances livres, assistências, tocos, bandejas, enterradas. Mostre o que você é capaz de fazer com uma bola de basquete nas mãos.\n\nPREPARE-SE PARA SUAR A CAMISA... E OS BOTÕES DE SEU JOYSTICK.",
   "ano": 1998,
   "generos": [
@@ -14,15 +17,18 @@
   "_romArquivo": "Sport Games (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 190219,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "2f12f5ae717ac4d7427101112b44645a",
-  "_ssMd5_caixa3d": "93541cb59459f7880f4d85bf9140bf61"
+  "_ssMd5_caixa3d": "93541cb59459f7880f4d85bf9140bf61",
+  "_ssMd5_capa": "e9bf16c532b83475cb32c48353e739d7",
+  "_ssMd5_logo": "65f27538e8104b06c9233f0f1777d9c7",
+  "_ssMd5_previa": "3f5e6977ef01ed05ad3fb18aa4f36332"
 }

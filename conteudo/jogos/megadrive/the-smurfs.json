@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Smurfs%20(BR).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/The%20Smurfs%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/a3d66b960ccbd5bac6179ff3cfe2ab08.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/e3cfe7e0a4271a14d3dad39253b15f1d.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/5f5e194f53a1954f7b842d439bfb80ff.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--schtroumpfs-les--capa-beb58e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--schtroumpfs-les--banner-767133.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--schtroumpfs-les--logo-482d0f.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--schtroumpfs-les--previa-84b5e5.png",
   "descricao": "Em um simpático jogo de plataforma 2D, o jogador controla um Smurf que vai atrás de seus companheiros sequestrados por Gargamel. Os sprites e fases são extremamente variados e bem coloridos, dando a impressão de se estar jogando no desenho animado. Com uma jogabilidade simples, mas acessível, o jogo tem poucas mudanças para cada plataforma, sendo que a versão de Super Nintendo e Mega Drive escondem fases bônus e a surpreendente possibilidade de entrar na vila dos Smurfs logo no início do jogo.",
   "ano": 1994,
   "generos": [
@@ -19,19 +20,19 @@
   "_romArquivo": "The Smurfs (BR).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 56,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
   "_ssMd5_cartucho": "8f9a33cc4c573419f1ee208696665583",
   "_ssMd5_caixa3d": "27ddda6358b8f599b02e814e1a0c77cd",
-  "_ssCartsEm": "2026-12-11",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "br,eu",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_cartuchos": {
     "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--schtroumpfs-les--cartucho-eu-8f9a33.png"
   },
@@ -39,5 +40,9 @@
   "_caixas3d": {
     "eu": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--schtroumpfs-les--caixa3d-eu-27ddda.png"
   },
-  "_ssMd5_caixa3d_eu": "27ddda6358b8f599b02e814e1a0c77cd"
+  "_ssMd5_caixa3d_eu": "27ddda6358b8f599b02e814e1a0c77cd",
+  "_ssMd5_capa": "beb58e753d77e6ad9888f20540aae8b0",
+  "_ssMd5_logo": "482d0fd491b87c8030593c7813c1a0f8",
+  "_ssMd5_previa": "84b5e5425ef5cc8474874f23bc7afa87",
+  "_ssMd5_banner": "767133f5fc7de2d293c4c56dea9144cd"
 }

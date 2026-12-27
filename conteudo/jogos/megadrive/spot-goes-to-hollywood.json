@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spot%20Goes%20to%20Hollywood%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Spot%20Goes%20to%20Hollywood%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--spot-goes-to-hollywood--capa-3e601d.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/947012328fee40cde21a21a66162ac94.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/1416e98269cd6eb339872f1de8681b39.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spot-goes-to-hollywood--capa-1de73f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spot-goes-to-hollywood--banner-d17d0e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spot-goes-to-hollywood--logo-970d77.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spot-goes-to-hollywood--previa-135088.png",
   "descricao": "Luz! Câmera! Ação! Spot, o garoto propaganda da Seven Up nos E.U.A. virou astro do cinema e herói dos video game. Você terá que ajudá-lo a procurar e recolher os outros Spots escondidos nos diferentes sets de filmagem: a bordo de um navio pirata, num castelo mal-assombrado, numa cidade no meio de um continente perdido ou num mundo de ficção científica. Esta não será uma tarefa fácil pois Spot não contará com nenhum dublê nas cenas de perigo. Vai arriscar?",
   "ano": 1996,
   "generos": [
@@ -19,16 +20,29 @@
   "_romArquivo": "Spot Goes to Hollywood (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 345,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "3e601db7d54631c4f87ccb0518217163",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "1de73f7deb2e27e3521ff24205f0d554",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "615db7714854be619eda7eefe058905a",
-  "_ssMd5_caixa3d": "30078da2ba6d078950fcdf9deffbe7bf"
+  "_ssMd5_caixa3d": "30078da2ba6d078950fcdf9deffbe7bf",
+  "_ssMd5_logo": "970d77f32cbafa1ed8054331ded48640",
+  "_ssMd5_previa": "13508812074a930f05afa4da2cb06f4c",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_ssMd5_banner": "d17d0e55d91a39809ecd231b2b8d3f8f",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spot-goes-to-hollywood--cartucho-us-035e00.png"
+  },
+  "_ssMd5_cartucho_us": "035e00b6140b94ce7e5aa805d19452ec",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--spot-goes-to-hollywood--caixa3d-us-c4b793.png"
+  },
+  "_ssMd5_caixa3d_us": "c4b79313151d04e07196f0687388f91a"
 }

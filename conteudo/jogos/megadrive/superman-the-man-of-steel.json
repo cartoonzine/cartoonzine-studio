@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Superman%20-%20The%20Man%20of%20Steel%20(EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--superman--capa-942ec4.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/09d4dbee251587a452795e571c5960f9.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/5a2b18375de7f48025d85018748d326e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--superman--capa-6a7de8.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--superman--banner-fb604a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--superman--logo-43fc48.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--superman--previa-bad413.png",
   "descricao": "O vilão Brainiac planeja destruir a Terra com a sua Doom Star. Para entreter o Homem de Aço, ele planejou sequestrar diversos cidadãos, incluindo Lois Lane. Você encarna o herói e precisa avançar pelas cinco fases em busca das pessoas desaparecidas, enfrentando diversos inimigos oriundos da história em quadrinhos. As habilidades de Superman são diversas: você pode voar, desferir a visão de calor, um poderoso soco e um ataque giratório contra os inimigos.",
   "ano": 1992,
   "generos": [
@@ -18,16 +19,19 @@
   "_romArquivo": "Superman - The Man of Steel (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1199,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "942ec4f7dfb5b017383f7705c6d0ae1b",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "6a7de874c74dcfe93a962193d35a24fb",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "8e5a13c8bdd28f4fbfbed0d9802a85b9",
-  "_ssMd5_caixa3d": "ecbb1a0bd5dab95ff2d2bf87078becd4"
+  "_ssMd5_caixa3d": "ecbb1a0bd5dab95ff2d2bf87078becd4",
+  "_ssMd5_logo": "43fc481d94839b63d213465bc02c4fef",
+  "_ssMd5_banner": "fb604aa593dc9bacb2937b3d553d7c8f",
+  "_ssMd5_previa": "bad41361b3ac630dfdc826e99d21e19f"
 }

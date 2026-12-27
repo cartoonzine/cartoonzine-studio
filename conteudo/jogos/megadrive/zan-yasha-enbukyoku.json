@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Zan%20-%20Yasha%20Enbukyoku%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/701d043a95e3f56897bb277dbb0ec52b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/66e13b742fd241e9d0624424d8f9d728.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/d8de81eff6dfe582a05bc6981879f01a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-5/jogos--megadrive--zan-yasha-enbukyoku--capa-7b35e3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--zan-yasha-enbukyoku--banner-dcba01.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--zan-yasha-enbukyoku--logo-88e899.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--zan-yasha-enbukyoku--previa-91daba.png",
   "descricao": "Lançado exclusivamente no mercado japonês pela Wolf Team, a ação em Zan: Yasha Enbukyoku acontece no campo da &quot;estratégia&quot; com movimentação de tropas. É preciso movimentar seus nobres guerreiros na obtenção de territórios contra poderosos demônios. O jogo o coloca no papel de um comandante que precisa implantar uma forte defesa, mas também ir rumo ao ataque contra inimigos. Desastres naturais irão acontecer de forma aleatória na ação de jogo e você precisará sair vitorioso ao final de tudo.",
   "ano": 1991,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Zan - Yasha Enbukyoku (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-11",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 18455,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "722cc5b35df0012bf27e15f6107a6dfa",
-  "_ssMd5_caixa3d": "a18635c7b405950eca78af8c7d3fa1c3"
+  "_ssMd5_caixa3d": "a18635c7b405950eca78af8c7d3fa1c3",
+  "_ssMd5_logo": "88e8994f8213d856ae56d6b247d3c8ad",
+  "_ssMd5_capa": "7b35e34b7b9c64c53f8da588672e4f6a",
+  "_ssMd5_previa": "91daba4132597521fdb3c7cb11c945cf",
+  "_ssMd5_banner": "dcba01cf2144b2c3ba4099287a03f5f5"
 }

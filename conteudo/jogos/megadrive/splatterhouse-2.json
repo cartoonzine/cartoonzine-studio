@@ -5,9 +5,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Splatterhouse%202%20(US)%20(Sega%20Channel).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Splatterhouse%202%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--splatterhouse-2--capa-96dd55.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/5f5e194f53a1954f7b842d439bfb80ff.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/e780f27306d79f9a040f90a9f042b046.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--splatterhouse-2--capa-bc73f6.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--splatterhouse-2--banner-5a7731.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--splatterhouse-2--logo-ccac4d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--splatterhouse-2--previa-e0fbc4.png",
   "descricao": "A versão original apareceu nos arcades em 1998 e esta continuação apresenta o herói Rick usando sua poderosa máscara (que concede poderes especiais ao seu guardião) em troca da possibilidade de resgatar sua namorada Jennifer. A ação acontece na mansão da versão original e, através de oito fases, você precisará encarar os mais diversos inimigos pelo resgate. O jogador poderá desferir socos, chutes e até mesmo empunhar armas brancas para auxiliar no combate.",
   "ano": 1992,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Splatterhouse 2 (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 120,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "96dd550a71f157573bfe0f03c563802d",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "bc73f69da968b1fe5b3ddbded8bd783c",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "cfa1699227b3e7893a669cdfa0c3df4e",
-  "_ssMd5_caixa3d": "c4c2c397ec716d3360a9e4b02a605d22"
+  "_ssMd5_caixa3d": "c4c2c397ec716d3360a9e4b02a605d22",
+  "_ssMd5_logo": "ccac4d09cfc95648d03bbc511a98273f",
+  "_ssMd5_banner": "5a7731e289f71c2b059be51cc885012b",
+  "_ssMd5_previa": "e0fbc4a33d8a417584426a7f5175c684",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--splatterhouse-2--cartucho-us-299547.png"
+  },
+  "_ssMd5_cartucho_us": "29954783fc61ee80a4b6c997744efeba",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--splatterhouse-2--caixa3d-us-0b85e3.png"
+  },
+  "_ssMd5_caixa3d_us": "0b85e32104fa131cc20634b6271365e2"
 }

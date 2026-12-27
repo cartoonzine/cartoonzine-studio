@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20Bowl%202%20-%20Special%20Edition%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Tecmo%20Super%20Bowl%202%20-%20Special%20Edition%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl-ii-special-edition--capa-bc8dd7.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/12e7333a1e33ee463332ea2f0749b1ce.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/e425259873dfecfa5ee4af6848915df4.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl-ii-special-edition--capa-78481e.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl-ii-special-edition--banner-7c2fbf.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl-ii-special-edition--logo-216f0e.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl-ii-special-edition--previa-41d522.png",
   "descricao": "A Tecmo continuou investindo na sua franquia Super Bowl e no ano seguinte lançou a versão Special Edition. As principais características são a presença das 28 equipes oficiais da NFL junto às estatísticas de todos os jogadores pertencentes à NFLPA. Os jogos podem acontecer com tempo ensolarado, chuvoso ou em meio à neve. A Tecmo aprimorou os sistemas de jogo colocando os jogadores no controle de esquemas ofensivos e defensivos, dando maior realismo às partidas.",
   "ano": 1994,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Tecmo Super Bowl 2 - Special Edition (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 710,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
-  "_ssMd5_capa": "bc8dd7cf2f2225b9e6400cfe9fe0161d",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_capa": "78481e3c52554900d06b584dccf08f5c",
   "_ssMd5_cartucho": "4679703ae6c8b50f632e50513e6f2879",
-  "_ssMd5_caixa3d": "a1ac5f5f6626699a6aa2b3f91aea6a37"
+  "_ssMd5_caixa3d": "a1ac5f5f6626699a6aa2b3f91aea6a37",
+  "_ssMd5_logo": "216f0e21a78466c0c89a4a3efafed881",
+  "_ssMd5_banner": "7c2fbf828bf592ff4d993cfb6840fe20",
+  "_ssMd5_previa": "41d522b55bc225c4a9930a318720f6d2",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "jp,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl-ii-special-edition--cartucho-us-402e85.png"
+  },
+  "_ssMd5_cartucho_us": "402e850eab28f9c1cc69bad89a5a6ebc",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--tecmo-super-bowl-ii-special-edition--caixa3d-us-3ddbdb.png"
+  },
+  "_ssMd5_caixa3d_us": "3ddbdb0f267f58d8cb0d6c825e7ca925"
 }

@@ -6,9 +6,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Street%20Fighter%202%20-%20Special%20Champion%20Edition%20(US)%20(Virtual%20Console).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Street%20Fighter%202%20-%20Special%20Champion%20Edition%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--street-fighter-ii-special-champion-edition--capa-a3d4bd.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/914f00d339b76822d1af2648bbc967f4.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/2e6e94b105f71eb20729ab88aab78b22.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--street-fighter-ii-special-champion-edition--capa-9ae921.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--street-fighter-ii-special-champion-edition--banner-b04096.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--street-fighter-ii-special-champion-edition--logo-0d109a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--street-fighter-ii-special-champion-edition--previa-aa4743.png",
   "descricao": "Tudo começou em um simples campeonato de artes marciais. Mas simples não é uma palavra correta para os lutadores que participavam deste torneio. Eram os doze melhores do mundo, e tinham uma coisa em comum: um forte motivo para lutar. O mais cruel deles é M. Bison, o primeiro do ranking e o pior vilão de todos, responsável pela morte do maio amigo de Guile. Sagat tem como objetivo a vingança contra Ryu, causador de sua cicatriz. E. Honda quer provar que o sumô é a mais poderosa forma de luta. Chun Li quer vingar a more do pai. Assim são os doze monstros das lutas, com seus golpes e estilos próprios. O objetivo: a vitória! São 24 Mega de ação constante! Nos mais diversos locais do mundo você poderá jogar a incrível Champion Edition ou o super veloz Hyper Mode. Encare o Group Battle Mode, onde você monta sua equipe com estas feras e enfrenta qualquer adversário em torneios eliminatórios exclusivos para o Mega Drive! Prepare-se, tudo o que você sempre pensou a respeito de jogos de luta acaba de passar por uma revolução: Special Champion Edition!",
   "ano": 1993,
   "generos": [
@@ -21,16 +22,29 @@
   "_romArquivo": "Street Fighter 2 - Special Champion Edition (EU) (Virtual Console).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 57,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "a3d4bd0c803d4c9028f71cc6b7aebb55",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "9ae921f47e7020aebf605ecc4ec19129",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "6c56bbfcd808e4d9a98b127393cf7929",
-  "_ssMd5_caixa3d": "fc62c1aaea585a927bbb1fe4d8a4da0a"
+  "_ssMd5_caixa3d": "fc62c1aaea585a927bbb1fe4d8a4da0a",
+  "_ssMd5_logo": "0d109af291dcae0313bde40440e3be7d",
+  "_ssMd5_previa": "aa4743797b85029e88caf3b1969ca569",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_ssMd5_banner": "b040963c780bef086ecf4554616e9758",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--street-fighter-ii-special-champion-edition--cartucho-us-a6a398.png"
+  },
+  "_ssMd5_cartucho_us": "a6a3981de05f5fb272d0f2c0d5a08d11",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--street-fighter-ii-special-champion-edition--caixa3d-us-fabf7f.png"
+  },
+  "_ssMd5_caixa3d_us": "fabf7fd24566badd23dc4def63608e2e"
 }

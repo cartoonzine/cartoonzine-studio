@@ -4,8 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Stormlord%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Stormlord%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--stormlord--capa-d4ceda.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/3ec27c2cff04bc5fd2586ca36c62044e.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--stormlord--capa-621bcb.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--stormlord--banner-0f7f73.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--stormlord--logo-12bfaf.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--stormlord--previa-55509f.png",
   "descricao": "Você precisará percorrer as fases em progressão horizontal em busca das princesas aprisionadas em sepulturas por uma velha bruxa, cuja intenção maligna é conquistar a terra que o próprio StormLord habita. Você precisa resgatar as princesas e defender a paz do reino a todo custo. A jogabilidade consiste em lançar magias e atacar com espadas todos os inimigos do jogo. Uma particularidade interessante se dá na polêmica das fadas nuas que apareciam em sprites nas fases e que a Sega não gostou nem um pouco e rescindiu a licença da RazorSoft de publicar jogos para o Mega Drive até que a nudez fosse censurada.",
   "ano": 1990,
   "generos": [
@@ -14,19 +16,33 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "Stormlord (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 509,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "d4ceda3d6106dc31847d24b2dd139ec1",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "621bcbd48a7c61243b791415e208d981",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "7240c2fd476eb60aed85c45b195d67de",
-  "_ssMd5_caixa3d": "26e7b3e1a67b4b400dbf0b6e7face971"
+  "_ssMd5_caixa3d": "26e7b3e1a67b4b400dbf0b6e7face971",
+  "_ssMd5_logo": "12bfafa84b39af22d0d535b46cfe2f29",
+  "_ssMd5_banner": "0f7f7318417734e379ec1c81e5cb5a97",
+  "_ssMd5_previa": "55509fb7aa66c798f9500e3fee688e42",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "jp,us",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--stormlord--caixa3d-us-f454cb.png"
+  },
+  "_ssMd5_caixa3d_us": "f454cbd3e9a8e0c9dbf1cd14b3e5ff1a",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--stormlord--cartucho-us-7330f2.png"
+  },
+  "_ssMd5_cartucho_us": "7330f24d63a0ed70e69d4a16eeaf52f9"
 }

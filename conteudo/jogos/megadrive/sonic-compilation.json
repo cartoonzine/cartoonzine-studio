@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Compilation%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sonic%20-%20Compilation%20(US%20-%20EU%20-%20KR)%20(Rev-A).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sonic-classics--capa-01975b.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/fc1f8ede36fb77f2de1f89ca3990e92a.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/f775ec264c01adf8189da19ec86676fe.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-classics--capa-e1dde3.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-classics--banner-eac851.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-classics--logo-82ed7a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-classics--previa-445224.png",
   "descricao": "Sonic Classics compila três jogos da série Sonic the Hedgehog em um cartucho. Eles são:\n\nSonic the HedgehognnSonic the Hedgehog 2nnDr. Robotnik's Mean Bean Machine\n\nCada um dos três jogos tem o mesmo controle de suas versões separadas. Os jogos são selecionados a partir de um menu, no entanto apenas um jogo pode ser jogado por vez. Além disso, mesmo que Sonic the Hedgehog 2 esteja neste cartucho, não é possível para este jogo se juntar com Sonic & Knuckles e liberar Knuckles the Echidna.",
   "ano": 1997,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Sonic - Compilation (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 18435,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "01975b688c19f1a81e45c2e42cb56e29",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "e1dde3e2e3a06bbeda506859beb646c5",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "6ad0a3c3e3c456cb099bb992094744d1",
-  "_ssMd5_caixa3d": "500130e7f72a92ba5b046cc44d18f0ef"
+  "_ssMd5_caixa3d": "500130e7f72a92ba5b046cc44d18f0ef",
+  "_ssMd5_logo": "82ed7abf3c398f473eee71847db71e89",
+  "_ssMd5_banner": "eac851a684db16061173fcabfc26d297",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_ssMd5_previa": "4452244d9532be36dde1c454a8e81381",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-classics--cartucho-us-e88dfa.png"
+  },
+  "_ssMd5_cartucho_us": "e88dfadc52c7e63d7a7764369be29b00",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sonic-classics--caixa3d-us-3b9c7e.png"
+  },
+  "_ssMd5_caixa3d_us": "3b9c7e7bca35d93e34c423fd2172ffef"
 }

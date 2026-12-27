@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Wrestle%20War%20(JP%20-%20EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/68283d8c2c3b6f9440ba7207af489c4e.jpg",
-  "banner": "https://cdn2.steamgriddb.com/hero/1b68701d9f3edfdc0135e0cd3f236f07.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/1996a22474064a8fefda6b29a77112ff.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--wrestle-war--capa-ac2bcd.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--wrestle-war--banner-be3e1d.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--wrestle-war--logo-9444cd.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--wrestle-war--previa-1ea59b.png",
   "descricao": "Vindo diretamente da placa de arcade System 16 da Sega em 1989, a versão de Mega Drive chegou ao mercado dois anos depois. Wrestle War coloca no ringue diversos lutadores de luta-livre, muitos deles inspirados em lutadores reais, como o grandalhão Hulk Hogan. Os personagens estão bem grandes e a luta acontece dentro e fora do ringue. Ao medir forças, uma barra de &quot;power&quot; vai determinar o vencedor do braço de ferro. A missão envolve socar, chutar e aplicar diversos golpes característicos deste esporte, até chegar à disputa do título.",
   "ano": 1991,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Wrestle War (JP - EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 680,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "afe6e5b5c27b4f8428db10bce3903915",
-  "_ssMd5_caixa3d": "fc9b1b1bde915bb9b40020ecadcb0c08"
+  "_ssMd5_caixa3d": "fc9b1b1bde915bb9b40020ecadcb0c08",
+  "_ssMd5_capa": "ac2bcd999e0ea40aa9b0513a42952671",
+  "_ssMd5_logo": "9444cd5cda62d26adc5b2cfef1ea9cda",
+  "_ssMd5_banner": "be3e1dedafe38a580a9978a22e325830",
+  "_ssMd5_previa": "1ea59b1af818a3376cef48fc4b0c588a"
 }

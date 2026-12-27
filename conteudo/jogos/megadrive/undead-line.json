@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Undead%20Line%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/1eeaa435415ae19ae9b8890d09263159.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/bb55408ead5dcb75a28618dbc998a0a9.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/ec721811e61b2ea5fa515964ceb95067.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--undead-line--capa-49db8f.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--undead-line--banner-6f5cae.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--undead-line--logo-dafbf1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--undead-line--previa-7c73ee.png",
   "descricao": "Nos primórdios da criação, gigantes e deuses travavam batalhas para definir a soberania. Os gigantes resolveram criar quatro poderosas criaturas que acabaram saindo do controle. No presente, Conde Brahzen decide invadir o Reino de Gitane e para isso precisaria reviver o espirito de Roshufa (uma das criaturas). O Rei descobriu essa intenção e mandou Leon em uma jornada para conseguir o espirito antes do invasor. A jogabilidade acontece em progressão vertical e você precisa atirar contra a horda de inimigos. É possível ativar um poderoso escudo e também recolher valiosos itens pelo caminho.",
   "ano": 1991,
   "generos": [
@@ -18,15 +19,19 @@
   "_romArquivo": "Undead Line (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1219,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "c36039f7a1900d670a932bd4ce28f0ee",
-  "_ssMd5_caixa3d": "0716124af506355b70f3515992437b84"
+  "_ssMd5_caixa3d": "0716124af506355b70f3515992437b84",
+  "_ssMd5_capa": "49db8f4a7bf701397239a07a94709b5c",
+  "_ssMd5_logo": "dafbf1deabab6924c2ba54834152cf1a",
+  "_ssMd5_banner": "6f5caed6c6dd90dc56c1621c69b46c61",
+  "_ssMd5_previa": "7c73eec1b66e924a4630551d0587df8e"
 }

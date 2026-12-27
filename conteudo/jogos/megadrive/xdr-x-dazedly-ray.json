@@ -3,6 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/XDR%20-%20X-Dazedly-Ray%20(JP).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--xdr-x-dazedly-ray--capa-37f054.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--xdr-x-dazedly-ray--banner-4dda6e.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-3/jogos--megadrive--xdr-x-dazedly-ray--logo-619219.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--xdr-x-dazedly-ray--previa-f88df2.png",
   "descricao": "Lançado exclusivamente no território japonês, XDR: X-Dazedly-Ray coloca o planeta Sephiroth em perigo. Anos atrás, um perigoso senhor da guerra chamado Guardia foi banido do planeta devido à sua violência extrema. Ele voltou com um exército poderoso e dominou facilmente as forças de defesa, restando à nave XDR o caminho da vitória. A progressão acontece em ação horizontal e é possível disparar tiros com o botão A, mísseis com o botão B e controlar a propulsão da nave com o botão C. É possível recolher power-ups pelo caminho para melhorar seu poder de ataque nessa guerra contra o exército de Guardia.",
   "ano": 1990,
   "generos": [
@@ -12,18 +16,23 @@
   "versao": "Japão",
   "console": "megadrive",
   "jogadores": 1,
+  "fundoImagem": "banner",
   "_romArquivo": "XDR - X-Dazedly-Ray (JP).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-10",
-  "_ssEm": "2026-12-11",
-  "_ssRomEm": "2026-12-11",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1237,
-  "_ssRegiaoOk": "2026-12-11",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-11",
-  "_ssCartEm": "2026-12-11",
-  "_ssPreviaEm": "2026-12-11",
-  "_ssMidiaOk": "2026-12-11",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "6c39ca76f70d0df758ded612dbdf7356",
-  "_ssMd5_caixa3d": "9d985f907fe8f57beeb431b456bcf021"
+  "_ssMd5_caixa3d": "9d985f907fe8f57beeb431b456bcf021",
+  "_ssMd5_capa": "37f054ef8dca0b4f20a652d89fe25570",
+  "_ssMd5_logo": "619219cd075dae6c22e4b1d1f8d80b00",
+  "_ssMd5_banner": "4dda6e79f4b89e7f46d2de1671dcb1b7",
+  "_ssMd5_previa": "f88df27000e3e179c714f9f532e52308"
 }

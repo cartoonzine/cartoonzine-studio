@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sunset%20Riders%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Sunset%20Riders%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-4/jogos--megadrive--sunset-riders--capa-d5cafe.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/0385463adce5f1040bb43d3ecfdc36c2.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/21d58309d158bcb0e3e70a3827221e7c.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sunset-riders--capa-a7ae6d.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sunset-riders--banner-781492.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sunset-riders--logo-1a575d.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sunset-riders--previa-d188ae.png",
   "descricao": "Em Sunset Riders, o que vale é caçar recompensas perseguindo os bandidos mais perigosos do velho oeste. Está em suas mãos a captura de Greedwell, Paco Loco, Chief Scalpen e Sir Richard Rose, mas eles não estarão sozinhos nessa empreitada que envolve desde pistoleiros a bandidos que roubam cavalos. A versão de Mega traz apenas dois personagens (Billy e Cormano) sendo possível andar e atirar ao mesmo tempo. O jogo conta com quatro capítulos divididos em duas fases cada e caso os jogadores decidam ver quem é o gatilho mais rápido do oeste, basta encarar o modo versus da aventura.",
   "ano": 1992,
   "generos": [
@@ -20,16 +21,29 @@
   "_romArquivo": "Sunset Riders (EU).md",
   "_rascunho": true,
   "_completadoEm": "2026-12-09",
-  "_ssEm": "2026-12-10",
-  "_ssRomEm": "2026-12-10",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 81,
-  "_ssRegiaoOk": "2026-12-10",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-10",
-  "_ssMd5_capa": "d5cafed2906a3130da167453c9a309a5",
-  "_ssCartEm": "2026-12-10",
-  "_ssPreviaEm": "2026-12-10",
-  "_ssMidiaOk": "2026-12-10",
+  "_ssMd5_capa": "a7ae6d84ba4202c38f58d00c36c5608f",
+  "_ssCartEm": "2026-12-27",
+  "_ssPreviaEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "e4a4c27a9f4286676b0f4568dce9d82b",
-  "_ssMd5_caixa3d": "f706927eea0e08778f8bd96ce3930589"
+  "_ssMd5_caixa3d": "f706927eea0e08778f8bd96ce3930589",
+  "_ssMd5_logo": "1a575d5d1f298def33e13c2379765536",
+  "_ssMd5_banner": "781492f27ad0685966eb952d42da9814",
+  "_ssMd5_previa": "d188ae58e1960c991a9b0903532638f5",
+  "_ssCartsEm": "2026-12-27",
+  "_ssCartsRegs": "eu,us",
+  "_cartuchos": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sunset-riders--cartucho-us-4449ad.png"
+  },
+  "_ssMd5_cartucho_us": "4449adc1147b4f9bc28b696a0fdb9515",
+  "_caixas3d": {
+    "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-13/jogos--megadrive--sunset-riders--caixa3d-us-3667f3.png"
+  },
+  "_ssMd5_caixa3d_us": "3667f3c1e0e6b23109f15966a6e7cdc4"
 }
