@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Arcus%20Odyssey%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Arcus%20Odyssey%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--arcus-odyssey--capa-6b799f.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/6b5322d17af4aefa40f0f09a0cb81bff.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/c14713a0056d6f3e2471ddd2aa9622f1.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--arcus-odyssey--capa-d89d26.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--arcus-odyssey--banner-64971b.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--arcus-odyssey--logo-c0a8f0.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--arcus-odyssey--previa-02dced.png",
   "descricao": "Há muito tempo, a feiticeira malvada Castomira decidiu dominar o mundo. Mas uma boa princesa se revoltou contra ela, e em uma grande luta derrotou a feiticeira. Mas, para selar completamente os poderes da feiticeira, a princesa teve que forjar uma espada mágica. Por muito tempo, essa espada manteve a paz dos cidadãos de Arcus. Mas agora os seguidores de Castomira a roubaram, e o mundo enfrenta um grande perigo...\r\n\r\nEste é um jogo parecido com Gauntlet: muita ação e magia, com itens para coletar e muitas masmorras para livrar dos monstros. O jogo também é visto a partir de uma perspectiva isométrica, típica do gênero. Escolha um dos quatro personagens para lutar através de masmorras e castelos, ou jogar com um amigo em um modo de 2 jogadores.",
   "ano": 1991,
   "generos": [
@@ -18,20 +19,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Arcus Odyssey (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-19",
-  "_ssRomEm": "2026-12-19",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 433,
-  "_ssPreviaEm": "2026-12-19",
+  "_ssPreviaEm": "2026-12-27",
   "_completadoEm": "2026-12-07",
-  "_ssRegiaoOk": "2026-12-19",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-19",
-  "_ssCartEm": "2026-12-19",
-  "_ssMd5_capa": "6b799fd6d2e43fa690f69477c5fc52e6",
+  "_ssCartEm": "2026-12-27",
+  "_ssMd5_capa": "d89d264621f00e740b3f86c677d72822",
   "_ssMd5_cartucho": "a6d4d5561caebf811e68b3b2d1912df0",
-  "_ssCartsEm": "2026-12-19",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "jp,us",
-  "_ssMidiaOk": "2026-12-19",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_caixa3d": "16f1e644845397e16c7c910d9e3a6691",
   "_cartuchos": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--arcus-odyssey--cartucho-us-9fcd88.png"
@@ -40,5 +41,8 @@
   "_caixas3d": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--arcus-odyssey--caixa3d-us-d1276f.png"
   },
-  "_ssMd5_caixa3d_us": "d1276f59ba0ede09e2e91f0d75adc7ba"
+  "_ssMd5_caixa3d_us": "d1276f59ba0ede09e2e91f0d75adc7ba",
+  "_ssMd5_logo": "c0a8f0c52fae7e28b220f1a755da6b3e",
+  "_ssMd5_previa": "02dcedd590e2f2683ae2f60468fab880",
+  "_ssMd5_banner": "64971b02777caa8a054141fbce12fdb9"
 }

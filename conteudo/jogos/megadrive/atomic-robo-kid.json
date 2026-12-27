@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Atomic%20Robo-Kid%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Atomic%20Robo-Kid%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--atomic-robo-kid--capa-4a909c.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/b440369bceb6aecbd0ffa5b66301ca66.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/6d68b90ff6dc9b9643087f852113bfd2.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--atomic-robo-kid--capa-b65241.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--atomic-robo-kid--banner-649217.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--atomic-robo-kid--logo-1d41e4.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--atomic-robo-kid--previa-e34603.png",
   "descricao": "Como a máquina voadora meio-cyborg meio-humana do título, você encara 28 fases para eliminar os inimigos. A jogabilidade é rolagem horizontal. Sua unidade é capaz de voar. Os inimigos derrotados geralmente liberam gemas, que podem ser coletadas para ganhar power-ups. Estes incluem disparos mais poderosos ou multidirecionais.",
   "ano": 1990,
   "generos": [
@@ -19,20 +20,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Atomic Robo-Kid (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-19",
-  "_ssRomEm": "2026-12-19",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 363,
-  "_ssPreviaEm": "2026-12-19",
+  "_ssPreviaEm": "2026-12-27",
   "_completadoEm": "2026-12-07",
-  "_ssRegiaoOk": "2026-12-19",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-19",
-  "_ssMd5_capa": "4a909c346c2c5d65f97078d75581d677",
-  "_ssCartEm": "2026-12-19",
+  "_ssMd5_capa": "b65241e9668d7faef4a10f0d5447f0d8",
+  "_ssCartEm": "2026-12-27",
   "_ssMd5_cartucho": "d56117a0c2d8b024fbed8028d512c83f",
-  "_ssCartsEm": "2026-12-19",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "jp,us",
-  "_ssMidiaOk": "2026-12-19",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_caixa3d": "f1cd41da71fdac07e564e2bd3f79fe3f",
   "_cartuchos": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--atomic-robo-kid--cartucho-us-a077fe.png"
@@ -41,5 +42,8 @@
   "_caixas3d": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--atomic-robo-kid--caixa3d-us-667db0.png"
   },
-  "_ssMd5_caixa3d_us": "667db0d94c625c577b6788d64c08886d"
+  "_ssMd5_caixa3d_us": "667db0d94c625c577b6788d64c08886d",
+  "_ssMd5_logo": "1d41e4b7c7b7d62e0fbfcd96a532338b",
+  "_ssMd5_previa": "e346030a1786865d6efeeee9995040dd",
+  "_ssMd5_banner": "649217409cb36c9f2c28149a16c51f25"
 }

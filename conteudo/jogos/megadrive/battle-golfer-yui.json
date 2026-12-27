@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Battle%20Golfer%20Yui%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/e6dee254629ab8bc27fc08768eca4ae3.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/10d00dfe9fbb579bc105d807556fed73.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/43e530c8a5728d7738fbf989900cd2bc.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--battle-golfer-yui--capa-e5b9ee.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--battle-golfer-yui--banner-5bda12.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--battle-golfer-yui--logo-0afafa.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--battle-golfer-yui--previa-019715.png",
   "descricao": "Gil Hazard, presidente da Fundação Hazard, é secretamente o professor G, líder da organização maligna Dark Hazard. Ele tem projetos de dominação mundial e tem planos de usar o poder do golfe para este fim; Este é o projeto Battle Golfer. Yui Mizuhara e Ran Ryuzaki são duas meninas comuns do ensino médio que por um acaso são prodígios do golfe, e também são as principais candidatas para o projeto Battle Golfer. Elas são abduzidas pelo professor G, mas são resgatadas por um homem misterioso antes de serem tomadas sob seu controle. Tendo escapado, Yui ouve sobre um torneio de golfe que está sendo realizado pela Fundação Hazard, e suspeitando de planos mais nefastos, ela secretamente entra no torneio para detê-lo para sempre.\r\n\r\nBattle Golfer Yui é uma fusão de gênero única entre um jogo de golfe e um jogo de aventura no estilo japonês. O modo de aventura principal coloca o jogador como Yui competindo no torneio Hazard Cup. O jogador pode interagir com outros personagens no curso e precisará derrotar vários oponentes diferentes no jogo de partida em cursos de temática estranha para prosseguir. O sistema é bastante simples e rápido; simplesmente escolha uma direção, um taco, gire e acione a barra no tempo certo para ajustar o poder de disparo. Cada personagem também tem habilidades especiais para ajudar, mas estas são limitados em uso. Há também um modo de golfe regular para um ou dois jogadores, oferecidos como partidas por tacadas ou por buracos.",
   "ano": 1991,
   "generos": [
@@ -18,16 +19,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Battle Golfer Yui (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-19",
-  "_ssRomEm": "2026-12-19",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1021,
-  "_ssPreviaEm": "2026-12-19",
+  "_ssPreviaEm": "2026-12-27",
   "_completadoEm": "2026-12-07",
-  "_ssRegiaoOk": "2026-12-19",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-19",
-  "_ssCartEm": "2026-12-19",
-  "_ssMidiaOk": "2026-12-19",
+  "_ssCartEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "a9d2582f95c42aabd5dead65dc853a27",
-  "_ssMd5_caixa3d": "68e6c9d9c257792c7251ab76e3825ce6"
+  "_ssMd5_caixa3d": "68e6c9d9c257792c7251ab76e3825ce6",
+  "_ssMd5_logo": "0afafa9dbce525d8d73be319725767d9",
+  "_ssMd5_capa": "e5b9eeeeeae23d4b3a6d0d3c4f3ae310",
+  "_ssMd5_previa": "019715c5dcb28553c1642c2e738b02d0",
+  "_ssMd5_banner": "5bda12c4d628e58e0f504d2672bc4890"
 }

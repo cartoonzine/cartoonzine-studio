@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Asterix%20and%20the%20Power%20of%20the%20Gods%20(EU).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/986f21e4092f6ebf904bdfddd663a7fe.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/61f8989d339e87307148fc3720a24f50.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/bce937a80e9972f6bac2c0f6baf94bc9.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--asterix-and-the-power-of-the-gods--capa-7febda.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--asterix-and-the-power-of-the-gods--banner-e3d626.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--asterix-and-the-power-of-the-gods--logo-db767a.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--asterix-and-the-power-of-the-gods--previa-5dd180.png",
   "descricao": "Com base na série de quadrinhos francesa Asterix. Asterix e Obelix são grandes guerreiros da Gália (atual França), que foi conquistada pelo Império Romano 50 aC Vercingetórix, o grande líder dos gauleses, foi derrotado por Júlio César, e perdeu seu escudo pra ele. Agora cabe a Asterix recuperar este escudo dos romanos!\r\n\r\nNeste jogo de plataforma, você guia Asterix através de várias fases. Você pode se mover em um mapa de visão geral isométrica para acessar diferentes locais. Você pode pular, correr e derrotar seus inimigos girando e batendo neles. Há uma variedade de itens a serem coletados e obstáculos a superar.",
   "ano": 1995,
   "generos": [
@@ -17,16 +18,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Asterix and the Power of the Gods (EU).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-19",
-  "_ssRomEm": "2026-12-19",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 100,
-  "_ssPreviaEm": "2026-12-19",
+  "_ssPreviaEm": "2026-12-27",
   "_completadoEm": "2026-12-07",
-  "_ssRegiaoOk": "2026-12-19",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-19",
-  "_ssCartEm": "2026-12-19",
-  "_ssMidiaOk": "2026-12-19",
+  "_ssCartEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "0fecb174a3a2c3397f4463ad80781560",
-  "_ssMd5_caixa3d": "39f7fffc9683d0400a7d9b31cfe74c16"
+  "_ssMd5_caixa3d": "39f7fffc9683d0400a7d9b31cfe74c16",
+  "_ssMd5_logo": "db767a8a58379e1b906af019783f37f7",
+  "_ssMd5_capa": "7febda88b3be7720796fee34eb248efe",
+  "_ssMd5_banner": "e3d62611be871a61a1ce8ee5d81f6f54",
+  "_ssMd5_previa": "5dd180a1a1f25d63778a7ef6034ec55b"
 }

@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/Art%20of%20Fighting%20(EU).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/Art%20of%20Fighting%20(US).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--art-of-fighting--capa-00a1d5.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/d4d0144bbd63942f6b936d4e9eff1676.jpg",
-  "logo": "https://cdn2.steamgriddb.com/logo/58fbab9a84c7c9ef0b226ec58881e66a.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--art-of-fighting--capa-b7b588.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--art-of-fighting--banner-1b165a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--art-of-fighting--logo-c6a647.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--art-of-fighting--previa-8177d0.png",
   "descricao": "Yuri Sakazaki foi sequestrada! Seu irmão mais velho, Ryo Sakazaki e Robert Garcia, seu melhor amigo, vão buscá-la nas ruas de South Town. À medida que vão mais e mais fundo, encontrarão pistas sobre quem ordenou o seqüestro, a relação da família Sakazaki com a máfia e uma pessoa de seu passado.\r\n\r\nA jogabilidade difere da maioria dos jogos de luta. Neste jogo, você tem um medidor Spirit. O medidor Spirit está no jogo e diminuirá conforme você executa golpes especiais. Pode ser recarregado, mas fazer isso o deixa aberto a ataques. Quando sua saúde está quase no fim, você pode executar um golpe secreto que irá desencadear um ataque mortal sobre o seu adversário - desde que você tenha um medidor Spirit cheio.",
   "ano": 1994,
   "generos": [
@@ -19,20 +20,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Art of Fighting (EU).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-19",
-  "_ssRomEm": "2026-12-19",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 456,
-  "_ssPreviaEm": "2026-12-19",
+  "_ssPreviaEm": "2026-12-27",
   "_completadoEm": "2026-12-07",
-  "_ssRegiaoOk": "2026-12-19",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-19",
-  "_ssCartEm": "2026-12-19",
-  "_ssMd5_capa": "00a1d555af63ab7d7e1a7bcb7dc3ce7f",
+  "_ssCartEm": "2026-12-27",
+  "_ssMd5_capa": "b7b588057f7a9e122b41af91a2d14fc7",
   "_ssMd5_cartucho": "f655ef9ed03ace12fc26ce2b8939eeee",
-  "_ssCartsEm": "2026-12-19",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "eu,us",
-  "_ssMidiaOk": "2026-12-19",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_caixa3d": "7bb05991195ccf07b167e7f6d918ea52",
   "_cartuchos": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--art-of-fighting--cartucho-us-9664a6.png"
@@ -41,5 +42,8 @@
   "_caixas3d": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--art-of-fighting--caixa3d-us-fc13a2.png"
   },
-  "_ssMd5_caixa3d_us": "fc13a23079e1320c86c4848f8ff65ede"
+  "_ssMd5_caixa3d_us": "fc13a23079e1320c86c4848f8ff65ede",
+  "_ssMd5_logo": "c6a64795614c200e8704efa54c532d89",
+  "_ssMd5_previa": "8177d04aba1b074a404135d07718ad02",
+  "_ssMd5_banner": "1b165a3f3d62509f92d6a0197f59cc88"
 }

@@ -3,7 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Asa%20Delta%20(BR)%20(Mega%20Drive%204).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/5df685a4caa0e97a2cc990037b8a8ca3.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--asa-delta--capa-e756e6.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--asa-delta--logo-dd9775.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--asa-delta--previa-1b6530.png",
   "descricao": "Jogo de esporte (asa delta). Você está em um vôo de asa delta. Seu objetivo é pousar no alvo. Quanto mais próximo ao centro, mais pontos você ganhará! A cada nova fase o alvo vai ficando mais distante. Use A, B ou C para ganhar altitude e o direcional para frente para ganhar velocidade.\r\nLançado exclusivamente no Mega Drive. O game não foi lançado em mídia física no Brasil, sendo vendido apenas na memória de alguns modelos de Mega Drive da TecToy.",
   "ano": 2005,
   "generos": [
@@ -15,16 +17,19 @@
   "jogadores": 1,
   "_romArquivo": "Asa Delta (BR) (Mega Drive 4).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-19",
-  "_ssRomEm": "2026-12-19",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 189120,
-  "_ssPreviaEm": "2026-12-19",
+  "_ssPreviaEm": "2026-12-27",
   "_completadoEm": "2026-12-07",
-  "_ssRegiaoOk": "2026-12-19",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-19",
-  "_ssCartEm": "2026-12-19",
-  "_ssMidiaOk": "2026-12-19",
+  "_ssCartEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "7fa906ae2b1854aeb42ae6b5b20f9f7b",
-  "_ssMd5_caixa3d": "6a0ac20675624cbacfa9a88af5dac807"
+  "_ssMd5_caixa3d": "6a0ac20675624cbacfa9a88af5dac807",
+  "_ssMd5_capa": "e756e6c6dbce8e74d7e21b3e2d118a7b",
+  "_ssMd5_logo": "dd97758fe63aa2604b811f731ee4cde2",
+  "_ssMd5_previa": "1b6530694e0d8596a11c6afe3a775d9e"
 }

@@ -3,9 +3,10 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Aa%20Harimanada%20(JP).md"
   ],
-  "capa": "https://cdn2.steamgriddb.com/grid/35bad3d11479c9637bb9fc289d425625.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/eb2c0a0b3fdc421a49ff5a98d1e85309.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/a8573e231edaaedfb49ebfc14f4be808.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--aa-harimanada--capa-8bc0b2.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--aa-harimanada--banner-fb339a.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--aa-harimanada--logo-edcbf3.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--aa-harimanada--previa-343c4f.png",
   "descricao": "Aa Harimanada é um jogo de sumô baseado no mangá e animê criado por Kei Sadayasu. Como no esporte real, o objetivo é empurrar o adversário pra fora do ringue. No entanto, não é uma interpretação particularmente realista de sumô, parecendo muito mais com um tradicional jogo de luta 1-vs-1. Há agarrões, lances, e movimentos especiais, e o jogador também pode ganhar por nocaute drenando resistência do oponente. Existe um modo para um jogador que segue a história do protagonista Harimanada, bem como um modo versus para um ou dois jogadores onde qualquer um dos 15 personagens pode ser usado.",
   "ano": 1993,
   "generos": [
@@ -18,16 +19,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "Aa Harimanada (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-19",
-  "_ssRomEm": "2026-12-19",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 1012,
-  "_ssPreviaEm": "2026-12-19",
+  "_ssPreviaEm": "2026-12-27",
   "_completadoEm": "2026-12-07",
-  "_ssRegiaoOk": "2026-12-19",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-19",
-  "_ssCartEm": "2026-12-19",
-  "_ssMidiaOk": "2026-12-19",
+  "_ssCartEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_cartucho": "8b6a9408d28dc98913d7e90e9b34c1e0",
-  "_ssMd5_caixa3d": "aac89da4a7c6ba64ae2d0db68a87b2c7"
+  "_ssMd5_caixa3d": "aac89da4a7c6ba64ae2d0db68a87b2c7",
+  "_ssMd5_logo": "edcbf3f115d56a23268a7f05a74f5f52",
+  "_ssMd5_capa": "8bc0b29747a5124884d65df685db9651",
+  "_ssMd5_banner": "fb339ac016534ab4d0c328f8e7fe3544",
+  "_ssMd5_previa": "343c4f96a133d2d58ef7f3ae026a16f7"
 }

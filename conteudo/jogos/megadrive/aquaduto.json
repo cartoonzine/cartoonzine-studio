@@ -3,6 +3,9 @@
   "links": [
     "https://archive.org/download/CentralArquivista-Mega-Drive/Aquaduto%20(BR)%20(Mega%20Drive%204).md"
   ],
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--aquaduto--capa-32579e.png",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--aquaduto--logo-bc38bc.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--aquaduto--previa-e71125.png",
   "descricao": "Jogo de quebra-cabeça inspirado em Pipe Mania. O objetivo do jogador é montar um encanamento entre o hidrante e o conector do reservatório. Se houver algum registro no caminho, o encanamento deve passar por ele.\r\nAlém do Mega Drive (lançado na memória de alguns consoles produzidos pela Tectoy), o game também foi lançado para Master System (também na memória de alguns modelos do console produzidos pela Tectoy). Jamais foi lançado em mídia física.",
   "ano": 2007,
   "generos": [
@@ -13,15 +16,18 @@
   "jogadores": 1,
   "_romArquivo": "Aquaduto (BR) (Mega Drive 4).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-19",
-  "_ssRomEm": "2026-12-19",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 189108,
-  "_ssPreviaEm": "2026-12-19",
+  "_ssPreviaEm": "2026-12-27",
   "_completadoEm": "2026-12-07",
-  "_ssRegiaoOk": "2026-12-19",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-19",
-  "_ssCartEm": "2026-12-19",
-  "_ssMidiaOk": "2026-12-19",
-  "_ssMd5_caixa3d": "0e9df40a930a56dbb204cb7e6f1e6b10"
+  "_ssCartEm": "2026-12-27",
+  "_ssMidiaOk": "2026-12-27",
+  "_ssMd5_caixa3d": "0e9df40a930a56dbb204cb7e6f1e6b10",
+  "_ssMd5_logo": "bc38bcb950bb20b84b2c3fbfb0b3ee98",
+  "_ssMd5_capa": "32579e667254925e6ca021dd65f87d4b",
+  "_ssMd5_previa": "e711253e437ab07e2a5796368387d9be"
 }

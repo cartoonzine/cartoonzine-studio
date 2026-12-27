@@ -4,9 +4,10 @@
     "https://archive.org/download/CentralArquivista-Mega-Drive/After%20Burner%202%20(JP).md",
     "https://archive.org/download/CentralArquivista-Mega-Drive/After%20Burner%202%20(US%20-%20EU).md"
   ],
-  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--after-burner-ii--capa-95fd01.png",
-  "banner": "https://cdn2.steamgriddb.com/hero/173e2619a507a324eb10f969df13a372.png",
-  "logo": "https://cdn2.steamgriddb.com/logo/553e47e969b4b7fe2b2999bada2bf72d.png",
+  "capa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--after-burner-ii--capa-4b9364.png",
+  "banner": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--after-burner-ii--banner-5336f6.jpg",
+  "logo": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--after-burner-ii--logo-036aa1.png",
+  "previa": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-14/jogos--megadrive--after-burner-ii--previa-db0eeb.png",
   "descricao": "Você decola de forma estridente do porta-aviões, sem tempo para pensar! Você se vê entre aeronaves inimigas e ainda há mais pela frente. Elas voam a Mach 5 quando suas metralhadoras começam a disparar.\r\n\r\nQueime o céu com seu pássaro de metal! Atento ao radar, responda com mísseis aos ataques frontais. Seus inimigos surgem no horizonte e de repente estão face a face com você, lançando mísseis tão rápidos quanto os seus!\r\n\r\nPrepare-se para a incrível velocidade do combate! Ataque! Mergulhe e gire! Arremesse sua nave numa manobra de 360 graus quando o inimigo passar perto e suas asas quase se tocarem.\r\nNão importa se é dia ou noite. Será um atemorizante duelo de mísseis num céu de ameaças! Ataque!\r\n\r\nAfter Burner II é um re-lançamento atualizado do jogo After Burner. Além de fases extras, alguns novos inimigos, alguns toques na trilha sonora e mais mísseis descartáveis, a maior adição é a capacidade de desacelerar ou acelerar manualmente. O resto da jogabilidade permanece idêntico.",
   "ano": 1991,
   "generos": [
@@ -19,20 +20,20 @@
   "fundoImagem": "banner",
   "_romArquivo": "After Burner 2 (JP).md",
   "_rascunho": true,
-  "_ssEm": "2026-12-19",
-  "_ssRomEm": "2026-12-19",
+  "_ssEm": "2026-12-27",
+  "_ssRomEm": "2026-12-27",
   "_ssId": 198,
-  "_ssPreviaEm": "2026-12-19",
+  "_ssPreviaEm": "2026-12-27",
   "_completadoEm": "2026-12-07",
-  "_ssRegiaoOk": "2026-12-19",
-  "_ssEstilo": "2026-12-08T04:58:56.465Z",
+  "_ssRegiaoOk": "2026-12-27",
+  "_ssEstilo": "2026-12-26T02:51:50.755Z",
   "_ssVideoEm": "2026-12-19",
-  "_ssMd5_capa": "95fd01fb0b1f78c3e47d80dfbbbb39bf",
-  "_ssCartEm": "2026-12-19",
+  "_ssMd5_capa": "4b9364c81cde11f95c343cfa046992e1",
+  "_ssCartEm": "2026-12-27",
   "_ssMd5_cartucho": "0912fc510297ac9814029e6576a8e66c",
-  "_ssCartsEm": "2026-12-19",
+  "_ssCartsEm": "2026-12-27",
   "_ssCartsRegs": "jp,us",
-  "_ssMidiaOk": "2026-12-19",
+  "_ssMidiaOk": "2026-12-27",
   "_ssMd5_caixa3d": "27ef5103754df5063cf51b71765f63f6",
   "_cartuchos": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--after-burner-ii--cartucho-us-b2ff09.png"
@@ -41,5 +42,8 @@
   "_caixas3d": {
     "us": "https://github.com/cartoonzine/cartoonzine-studio/releases/download/midia-jogos-10/jogos--megadrive--after-burner-ii--caixa3d-us-639af4.png"
   },
-  "_ssMd5_caixa3d_us": "639af4f1bb7bfdccc0af1610efd4f151"
+  "_ssMd5_caixa3d_us": "639af4f1bb7bfdccc0af1610efd4f151",
+  "_ssMd5_logo": "036aa10cd768e34cec992955b09d0ce1",
+  "_ssMd5_previa": "db0eeb877971574e0d88c037b09b6716",
+  "_ssMd5_banner": "5336f6371207c25665f5542be631ded7"
 }
