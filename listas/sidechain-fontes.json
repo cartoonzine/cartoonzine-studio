@@ -67,15 +67,6 @@
     "paisExclusivo": true
   },
   {
-    "nome": "TVzine - Canais (Studio) · Sidechain PT",
-    "tipo": "tvzine_worker",
-    "prefixoId": "TV_SCPT",
-    "_colecao": "sidechain",
-    "url": "https://raw.githubusercontent.com/cartoonzine/cartoonzine-studio/main/listas/sc-canais-pt.json",
-    "pais": "pt",
-    "paisExclusivo": true
-  },
-  {
     "nome": "TVzine - Canais (Studio) · Sidechain SV",
     "tipo": "tvzine_worker",
     "prefixoId": "TV_SCSV",
