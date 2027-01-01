@@ -89006,7 +89006,8 @@
       "ativo": true,
       "tipoLista": "unica",
       "destino": {
-        "colecao": "filmes"
+        "colecao": "filmes",
+        "idioma": "pt-BR"
       },
       "rotas": [
         {
@@ -245467,7 +245468,7 @@
         }
       },
       "criadoEm": "2026-11-24T01:43:00.783Z",
-      "tmdbPedidoEm": "2026-11-24T03:13:12.595Z",
+      "tmdbPedidoEm": "2027-01-01T23:02:16.015Z",
       "revisados": {
         "n:as aventuras de jimmy neutron o menino genio s01e01|": "2026-11-26",
         "n:as aventuras de jimmy neutron o menino genio s01e02|": "2026-11-26",
