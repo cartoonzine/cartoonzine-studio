@@ -378,6 +378,7 @@
         if (estado.tela !== 'czcloud' && window.CZCloud) window.CZCloud.parar();
         $('#btn-colecoes').classList.toggle('ativo', estado.tela === 'colecoes');
         if (estado.tela !== 'linkedit' && window.CZLinkEdit) window.CZLinkEdit.parar();     // saiu do Link Edit: o visualizador para
+        try {
         if (estado.tela === 'vitrine') desenharVitrine();
         else if (estado.tela === 'atendimento') window.CZAtendimento.desenhar($('#area'), { esc, aviso });
         else if (estado.tela === 'chatmestre') window.CZChatMestre.desenhar($('#area'), { esc, aviso, guardar, C, config: () => estado.config, indice: () => estado.indice, ler: (c) => estado.repo.ler(c) });
@@ -401,6 +402,10 @@
             }
         });
         else desenharArea();
+        } catch (e) {     // uma aba quebrou: mostra o erro em vez de tela vazia
+            console.error(e);
+            const a = $('#area'); if (a) a.innerHTML = `<div class="painel" style="margin:20px;padding:18px"><h2>⚠️ Esta aba não abriu</h2><p class="dica">Tire um print desta mensagem e mande para o Claude:</p><pre style="white-space:pre-wrap">${esc(String(e && e.stack || e))}</pre></div>`;
+        }
     }
 
     // aba "Cópias": coleções cujos itens têm links (filmes, canais, rádios)

@@ -926,3 +926,7 @@ select.le-card-rota.misto { color: #fbbf24; border-color: #a16207; }
 .ca-liga:not(.on) { border-color: rgba(255, 84, 112, .5); color: var(--erro); }
 .ca-motivo { padding: 6px 8px; font-size: 12.5px; }
 @media (max-width: 900px) { .ca-linha { grid-template-columns: 1fr 1fr; } }
+
+/* topo: atendimento/administração | conteúdo */
+.topo-sep { width: 1px; align-self: stretch; margin: 6px 6px; background: linear-gradient(180deg, transparent, rgba(34,211,238,.9), transparent); flex: 0 0 2px; width: 2px; margin: 4px 10px; }
+#btn-czcentral { color: inherit; }
