@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CZ Central · Cartoonzine Studio</title>
+  <meta name="description" content="Painel da equipe: clientes, pagamentos, planos, cupons, testes e atendimento dos apps Cartoonzine.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Orbitron:wght@700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../painel/painel.css">
+  <link rel="stylesheet" href="central.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%B0%EF%B8%8F%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topo">
+    <div class="logo">CARTOONZINE <span>STUDIO</span></div>
+    <span class="chip" id="ct-status">desconectado</span>
+    <div class="espaco"></div>
+    <a class="btn fantasma mini" href="../painel/index.html">📚<span class="longo">&nbsp;Voltar ao Studio</span></a>
+    <span class="btn mini ativo-sel">🛰️<span class="longo">&nbsp;CZ Central</span></span>
+    <button class="btn fantasma mini" id="ct-sair" hidden>Sair</button>
+  </header>
+  <div class="wrap">
+    <nav class="rail" id="ct-rail" hidden></nav>
+    <main class="main" id="ct-main"><p class="dica">Carregando…</p></main>
+  </div>
+  <div id="aviso" class="aviso" hidden></div>
+  <script src="../painel/atendimento.js"></script>
+  <script src="central.js"></script>
+</body>
+</html>

@@ -263,7 +263,7 @@
     const colecaoAtual = () => estado.config.colecoes.find(c => c.id === estado.col) || estado.config.colecoes[0];
     const itensDaColecao = id => estado.indice.filter(i => i.caminho.startsWith('conteudo/' + id + '/'));
 
-    const telaDoHash = () => location.hash === '#vitrine' ? 'vitrine' : location.hash === '#prateleira' ? 'prateleira' : location.hash === '#linkedit' || location.hash === '#sidechain' ? 'linkedit' : location.hash === '#multicopy' ? 'multicopy' : location.hash === '#czcloud' ? 'czcloud' : location.hash === '#chatmestre' ? 'chatmestre' : 'colecoes';
+    const telaDoHash = () => location.hash === '#vitrine' ? 'vitrine' : location.hash === '#prateleira' ? 'prateleira' : location.hash === '#linkedit' || location.hash === '#sidechain' ? 'linkedit' : location.hash === '#multicopy' ? 'multicopy' : location.hash === '#czcloud' ? 'czcloud' : location.hash === '#chatmestre' ? 'chatmestre' : location.hash === '#atendimento' ? 'atendimento' : 'colecoes';
 
     async function conectar(repo) {
         estado.repo = await repo.iniciar();
@@ -282,6 +282,7 @@
         $('#btn-multicopy').hidden = false;
         $('#btn-czcloud').hidden = false;
         $('#btn-chatmestre').hidden = false;
+        $('#btn-atendimento').hidden = false;
         $('#btn-colecoes').hidden = false;
         estado.tela = telaDoHash();
         await recarregarIndice();
@@ -372,10 +373,13 @@
         $('#btn-multicopy').classList.toggle('ativo', estado.tela === 'multicopy');
         $('#btn-czcloud').classList.toggle('ativo', estado.tela === 'czcloud');
         $('#btn-chatmestre').classList.toggle('ativo', estado.tela === 'chatmestre');
+        $('#btn-atendimento').classList.toggle('ativo', estado.tela === 'atendimento');
+        if (estado.tela !== 'atendimento' && window.CZAtendimento) window.CZAtendimento.parar();
         if (estado.tela !== 'czcloud' && window.CZCloud) window.CZCloud.parar();
         $('#btn-colecoes').classList.toggle('ativo', estado.tela === 'colecoes');
         if (estado.tela !== 'linkedit' && window.CZLinkEdit) window.CZLinkEdit.parar();     // saiu do Link Edit: o visualizador para
         if (estado.tela === 'vitrine') desenharVitrine();
+        else if (estado.tela === 'atendimento') window.CZAtendimento.desenhar($('#area'), { esc, aviso });
         else if (estado.tela === 'chatmestre') window.CZChatMestre.desenhar($('#area'), { esc, aviso, guardar, C, config: () => estado.config, indice: () => estado.indice, ler: (c) => estado.repo.ler(c) });
         else if (estado.tela === 'czcloud') window.CZCloud.desenhar($('#area'), { RepoGitHub, esc, aviso, guardar, lerStudio: (c) => estado.repo ? estado.repo.ler(c) : Promise.reject(new Error('sem repositório')), config: () => estado.config, token: () => (estado.repo && estado.repo.token) || (guardar.ler('czs-github') || {}).token || '' });
         else if (estado.tela === 'multicopy') window.CZMultiCopy.desenhar($('#area'), { C, esc, aviso, config: () => estado.config, indice: () => estado.indice, ler: (c) => estado.repo.ler(c), gravar: (m, msg) => gravar(m, msg), local: () => !!(estado.repo && estado.repo.usaProxy) });
@@ -3168,6 +3172,7 @@ https://archive.org/details/algum_desenho
     $('#btn-multicopy').addEventListener('click', () => { if (location.hash !== '#multicopy') location.hash = 'multicopy'; });
     $('#btn-czcloud').addEventListener('click', () => { if (location.hash !== '#czcloud') location.hash = 'czcloud'; });
     $('#btn-chatmestre').addEventListener('click', () => { if (location.hash !== '#chatmestre') location.hash = 'chatmestre'; });
+    $('#btn-atendimento').addEventListener('click', () => { if (location.hash !== '#atendimento') location.hash = 'atendimento'; });
     // volta para as coleções (de qualquer tela: Link Edit, Vitrine, Prateleira)
     const irParaColecoes = () => {
         if (!estado.repo || estado.tela === 'colecoes') return;
@@ -3199,7 +3204,7 @@ https://archive.org/details/algum_desenho
         guardar.apagar('czs-github');
         estado.repo = null;
         $('#status').textContent = 'desconectado'; $('#status').className = 'chip';
-        $('#btn-sair').hidden = true; $('#btn-sidechain').hidden = true; $('#btn-publicacao').hidden = true; $('#btn-chaves').hidden = true; $('#btn-vitrine').hidden = true; $('#btn-prateleira').hidden = true; $('#btn-linkedit').hidden = true; $('#btn-multicopy').hidden = true; $('#btn-czcloud').hidden = true; $('#btn-chatmestre').hidden = true; $('#btn-colecoes').hidden = true;
+        $('#btn-sair').hidden = true; $('#btn-sidechain').hidden = true; $('#btn-publicacao').hidden = true; $('#btn-chaves').hidden = true; $('#btn-vitrine').hidden = true; $('#btn-prateleira').hidden = true; $('#btn-linkedit').hidden = true; $('#btn-multicopy').hidden = true; $('#btn-czcloud').hidden = true; $('#btn-chatmestre').hidden = true; $('#btn-atendimento').hidden = true; $('#btn-colecoes').hidden = true;
         vit.lista = null; limparAjustes();
         telaConectar();
     });
